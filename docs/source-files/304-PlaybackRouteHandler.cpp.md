@@ -13,6 +13,9 @@
 | Linkage | hidden 97, file-local 3 |
 | Main owners | `PlaybackRouteHandler` 32, `PlaybackRouteSoundHandler` 23, `PlaybackRouteVirtInstPluginHandler` 16, `PlaybackRouteMIDIHandler` 13, `FinVector<BankSetupData>` 5 |
 | Cold parts at the end of the code | 2 (168 bytes) |
+| Data placed here | 39 objects: file-local static 21, function-local static 3, guard variable 3, typeinfo 4, typeinfo name 4, vtable 4 |
+| Data bytes | 1,043 exact, plus at most 584 more |
+| Exception tables | 37 (1,256 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -125,7 +128,195 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b12ab0` | 104 | cold clone | file-local | `PlaybackRouteSoundHandler::SetupSlotAndChannel(int, short&) (.cold.1)`<br>part of `0x10051b0c0` |
 | `0x100b12b18` | 64 | cold clone | file-local | `PlaybackRouteSoundHandler::SetupSlotAndChannel(int, short&) (.cold.2)`<br>part of `0x10051b0c0` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102868cd1` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PlaybackRouteHandler` | most functions of `PlaybackRouteHandler` are here |  | `20PlaybackRouteHandler` |
+| `0x102868ce8` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PlaybackRouteVirtInstPluginHandler` | most functions of `PlaybackRouteVirtInstPluginHandler` are here |  | `34PlaybackRouteVirtInstPluginHandler` |
+| `0x102868d0d` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PlaybackRouteSoundHandler` | most functions of `PlaybackRouteSoundHandler` are here |  | `25PlaybackRouteSoundHandler` |
+| `0x102868d29` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PlaybackRouteMIDIHandler` | most functions of `PlaybackRouteMIDIHandler` are here |  | `24PlaybackRouteMIDIHandler` |
+| `0x1028ef428` | 208 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PlaybackRouteHandler` | virtual functions of `PlaybackRouteHandler` are in this file | 2 functions (`PlaybackRouteHandler::PlaybackRouteHandler`, `PlaybackRouteHandler::~PlaybackRouteHandler`) | 1 group, 24 slots; see Classes |
+| `0x1028ef4f8` | 208 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PlaybackRouteVirtInstPluginHandler` | virtual functions of `PlaybackRouteVirtInstPluginHandler` are in this file | 6 functions (`PlaybackRouteVirtInstPluginHandler::PlaybackRouteVirtInstPluginHandler`, `PlaybackRouteVirtInstPluginHandler::PlaybackRouteVirtInstPluginHandler`, …) | 1 group, 24 slots; see Classes |
+| `0x1028ef5c8` | 208 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PlaybackRouteSoundHandler` | used by code in this file only | 3 functions (`PlaybackRouteHandler::MakePlaybackRouteHandler`, `PlaybackRouteSoundHandler::PlaybackRouteSoundHandler`, …) | 1 group, 24 slots; see Classes |
+| `0x1028ef698` | 216 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PlaybackRouteMIDIHandler` | used by code in this file only | 1 function (`PlaybackRouteMIDIHandler::PlaybackRouteMIDIHandler`) | 1 group, 25 slots; see Classes |
+| `0x1028ef770` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PlaybackRouteHandler` | most functions of `PlaybackRouteHandler` are here |  | no base |
+| `0x1028ef780` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PlaybackRouteVirtInstPluginHandler` | most functions of `PlaybackRouteVirtInstPluginHandler` are here |  | single base: `PlaybackRouteHandler` (public) |
+| `0x1028ef798` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PlaybackRouteSoundHandler` | most functions of `PlaybackRouteSoundHandler` are here |  | single base: `PlaybackRouteVirtInstPluginHandler` (public) |
+| `0x1028ef7b0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PlaybackRouteMIDIHandler` | most functions of `PlaybackRouteMIDIHandler` are here |  | single base: `PlaybackRouteHandler` (public) |
+| `0x102958448` | ≤ 88 | `__DATA,__data` | function-local static | hidden | `FinVector<BankSetupData>::operator[](int)::dummy` | static in `FinVector<BankSetupData>::operator[](int)` | 1 function (`FinVector<BankSetupData>::operator[]`): write 2 at +0x0; write 8 at +0x4; write 1 at +0xc; write 16 at +0xc; write 4 at +0xe; write 1 at +0x12; … |  |
+| `0x1029584a0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<BankSetupData>::operator[](int)::dummy` | static in `FinVector<BankSetupData>::operator[](int)` | 1 function (`FinVector<BankSetupData>::operator[]`) |  |
+| `0x1029584a8` | ≤ 88 | `__DATA,__data` | function-local static | hidden | `FinVector<BankSetupData>::operator[](int) const::dummy` | static in `FinVector<BankSetupData>::operator[](int) const` | 1 function (`FinVector<BankSetupData>::operator[]`): write 2 at +0x0; write 8 at +0x4; write 1 at +0xc; write 16 at +0xc; write 4 at +0xe; write 1 at +0x12; … |  |
+| `0x102958500` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<BankSetupData>::operator[](int) const::dummy` | static in `FinVector<BankSetupData>::operator[](int) const` | 1 function (`FinVector<BankSetupData>::operator[]`) |  |
+| `0x102958508` | ≤ 40 | `__DATA,__data` | function-local static | hidden | `FinVector<SlotSetupData>::operator[](int)::dummy` | static in `FinVector<SlotSetupData>::operator[](int)` | 1 function (`FinVector<SlotSetupData>::operator[]`): write 2 at +0x6 |  |
+| `0x102958530` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<SlotSetupData>::operator[](int)::dummy` | static in `FinVector<SlotSetupData>::operator[](int)` | 1 function (`FinVector<SlotSetupData>::operator[]`) |  |
+| `0x102b766f8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`) | zero-filled |
+| `0x102b76710` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76720` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76730` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76740` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76750` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76760` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76770` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76780` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76790` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b767a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b767b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b767c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b767d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b767e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b767f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76800` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76810` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76820` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76830` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76840` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaybackRouteHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `PlaybackRouteHandler`
+
+Vtable `0x1028ef428`, 208 bytes, 1 group(s), 24 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | function `PlaybackRouteHandler::SetupStaffOrStylePlaybackRoute(short, bool, short, bool)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 3 | function `PlaybackRouteHandler::AddBank(int&, short, short)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 4 | function `PlaybackRouteHandler::GetFinPatch(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 5 | function `PlaybackRouteHandler::GetPercussionMapName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 6 | function `PlaybackRouteHandler::GetPercussionMapFileName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 7 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 8 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 9 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 10 | function `PlaybackRouteHandler::UpdatePlaybackRoute(short&)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 11 | function `PlaybackRouteHandler::SetupLayerPlaybackRoute(short, short)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 12 | function `PlaybackRouteHandler::GetNeedNewRoute(short)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 13 | function `EnigmaCachedFile<LIBFILE>::CreateEnigmaFile(bool)` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 14 | function `PlaybackRouteHandler::SetupSlotAndChannel(int, short&)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 15 | function `PlaybackRouteHandler::GetPercussionMapName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 16 | function `PlaybackRouteHandler::GetPluginID() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 17 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 18 | function `PlaybackRouteHandler::GetPercussionMapFileName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 19 | function `PlaybackRouteHandler::IsBankCompatible(BankSetupData const&) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 20 | function `PlaybackRouteHandler::GetMaxNumChannels() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 21 | function `PlaybackRouteHandler::GetSoundUUID() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 22 | function `PlaybackRouteHandler::GetNextAvailableChannel(BankSetupData const&)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 23 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+
+</details>
+### `PlaybackRouteVirtInstPluginHandler`
+
+Vtable `0x1028ef4f8`, 208 bytes, 1 group(s), 24 slot(s). Typeinfo: single base: `PlaybackRouteHandler` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `PlaybackRouteSoundHandler::~PlaybackRouteSoundHandler()` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 1 | function `PlaybackRouteSoundHandler::~PlaybackRouteSoundHandler()` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 2 | function `PlaybackRouteVirtInstPluginHandler::SetupStaffOrStylePlaybackRoute(short, bool, short, bool)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 3 | function `PlaybackRouteVirtInstPluginHandler::AddBank(int&, short, short)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 4 | function `PlaybackRouteHandler::GetFinPatch(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 5 | function `PlaybackRouteHandler::GetPercussionMapName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 6 | function `PlaybackRouteHandler::GetPercussionMapFileName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 7 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 8 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 9 | function `PlaybackRouteVirtInstPluginHandler::BuildBankList()` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 10 | function `PlaybackRouteHandler::UpdatePlaybackRoute(short&)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 11 | function `PlaybackRouteHandler::SetupLayerPlaybackRoute(short, short)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 12 | function `PlaybackRouteHandler::GetNeedNewRoute(short)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 13 | function `EnigmaCachedFile<LIBFILE>::CreateEnigmaFile(bool)` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 14 | function `PlaybackRouteHandler::SetupSlotAndChannel(int, short&)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 15 | function `PlaybackRouteVirtInstPluginHandler::GetRouteName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 16 | function `PlaybackRouteVirtInstPluginHandler::GetPluginID() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 17 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 18 | function `PlaybackRouteHandler::GetPercussionMapFileName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 19 | function `PlaybackRouteVirtInstPluginHandler::IsBankCompatible(BankSetupData const&) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 20 | function `PlaybackRouteHandler::GetMaxNumChannels() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 21 | function `PlaybackRouteHandler::GetSoundUUID() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 22 | function `PlaybackRouteHandler::GetNextAvailableChannel(BankSetupData const&)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 23 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+
+</details>
+### `PlaybackRouteSoundHandler`
+
+Vtable `0x1028ef5c8`, 208 bytes, 1 group(s), 24 slot(s). Typeinfo: single base: `PlaybackRouteVirtInstPluginHandler` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `PlaybackRouteSoundHandler::~PlaybackRouteSoundHandler()` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 1 | function `PlaybackRouteSoundHandler::~PlaybackRouteSoundHandler()` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 2 | function `PlaybackRouteSoundHandler::SetupStaffOrStylePlaybackRoute(short, bool, short, bool)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 3 | function `PlaybackRouteVirtInstPluginHandler::AddBank(int&, short, short)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 4 | function `PlaybackRouteSoundHandler::GetFinPatch(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 5 | function `PlaybackRouteSoundHandler::GetPercussionMapName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 6 | function `PlaybackRouteSoundHandler::GetPercussionMapFileName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 7 | function `PlaybackRouteSoundHandler::UpdateExistingPlaybackRoute(short)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 8 | function `PlaybackRouteSoundHandler::LoadSoundIntoPlayer(NamedPlaybackRoute const&)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 9 | function `PlaybackRouteVirtInstPluginHandler::BuildBankList()` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 10 | function `PlaybackRouteSoundHandler::UpdatePlaybackRoute(short&)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 11 | function `PlaybackRouteHandler::SetupLayerPlaybackRoute(short, short)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 12 | function `PlaybackRouteSoundHandler::GetNeedNewRoute(short)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 13 | function `PlaybackRouteSoundHandler::FindMatchingRoute(FC_PlaySpec const&, short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 14 | function `PlaybackRouteSoundHandler::SetupSlotAndChannel(int, short&)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 15 | function `PlaybackRouteVirtInstPluginHandler::GetRouteName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 16 | function `PlaybackRouteSoundHandler::GetPluginID() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 17 | function `PlaybackRouteSoundHandler::IsEnsembleRoute() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 18 | function `PlaybackRouteSoundHandler::GetSampleFileName() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 19 | function `PlaybackRouteVirtInstPluginHandler::IsBankCompatible(BankSetupData const&) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 20 | function `PlaybackRouteSoundHandler::GetMaxNumChannels() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 21 | function `PlaybackRouteSoundHandler::GetSoundUUID() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 22 | function `PlaybackRouteHandler::GetNextAvailableChannel(BankSetupData const&)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 23 | function `PlaybackRouteSoundHandler::IsSoundAnAriaEnsemble() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+
+</details>
+### `PlaybackRouteMIDIHandler`
+
+Vtable `0x1028ef698`, 216 bytes, 1 group(s), 25 slot(s). Typeinfo: single base: `PlaybackRouteHandler` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `PlaybackRouteMIDIHandler::~PlaybackRouteMIDIHandler()` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 1 | function `PlaybackRouteMIDIHandler::~PlaybackRouteMIDIHandler()` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 2 | function `PlaybackRouteHandler::SetupStaffOrStylePlaybackRoute(short, bool, short, bool)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 3 | function `PlaybackRouteHandler::AddBank(int&, short, short)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 4 | function `PlaybackRouteMIDIHandler::GetFinPatch(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 5 | function `PlaybackRouteMIDIHandler::GetPercussionMapName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 6 | function `PlaybackRouteMIDIHandler::GetPercussionMapFileName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 7 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 8 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 9 | function `PlaybackRouteMIDIHandler::BuildBankList()` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 10 | function `PlaybackRouteHandler::UpdatePlaybackRoute(short&)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 11 | function `PlaybackRouteHandler::SetupLayerPlaybackRoute(short, short)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 12 | function `PlaybackRouteHandler::GetNeedNewRoute(short)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 13 | function `PlaybackRouteMIDIHandler::FindMatchingRoute(FC_PlaySpec const&, short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 14 | function `PlaybackRouteHandler::SetupSlotAndChannel(int, short&)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 15 | function `PlaybackRouteMIDIHandler::GetRouteName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 16 | function `PlaybackRouteHandler::GetPluginID() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 17 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 18 | function `PlaybackRouteHandler::GetPercussionMapFileName(short) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 19 | function `PlaybackRouteMIDIHandler::IsBankCompatible(BankSetupData const&) const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 20 | function `PlaybackRouteHandler::GetMaxNumChannels() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 21 | function `PlaybackRouteHandler::GetSoundUUID() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 22 | function `PlaybackRouteHandler::GetNextAvailableChannel(BankSetupData const&)` | [304](304-PlaybackRouteHandler.cpp.md) |
+| 0 (0) | 23 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 24 | function `PlaybackRouteMIDIHandler::GetBank() const` | [304](304-PlaybackRouteHandler.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 79, file-local 22 |
 | Main owners | `ftool::expr_tool` 36, `edlg` 15, `ftool::expr_tool::OnScoreShapeStuff` 7, (unqualified) 6, `FCPercMIDIMapMenu` 5 |
 | Cold parts at the end of the code | 6 (332 bytes) |
+| Data placed here | 59 objects: file-local static 22, function-local static 5, guard variable 4, qualified variable 3, typeinfo 9, typeinfo name 8, vtable 8 |
+| Data bytes | 766 exact, plus at most 584 more |
+| Exception tables | 35 (2,448 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -126,7 +129,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b18434` | 52 | cold clone | file-local | `edlg::DefaultPositionStaffNameDialog(EWND, bool) (.cold.1)`<br>part of `0x10076adf0` |
 | `0x100b18468` | 52 | cold clone | file-local | `edlg::PositionGroupNameDialog(EWND, short, bool, StaffGroup*) (.cold.1)`<br>part of `0x10076b520` |
@@ -134,3 +137,176 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b184c0` | 120 | cold clone | file-local | `ftool::expr_tool::ExprSelection::IsGroupMaster() const (.cold.1)`<br>part of `0x10076ffe8` |
 | `0x100b18538` | 36 | cold clone | file-local | `ftool::expr_tool::AddNewExpression(unsigned short, edraw::IMTRACKER const&, bool, bool, int, int, int, bool, int, int, ftool::expr_tool::ExprKeyInfo&, short, MeasExprAssign&, bool, bool) (.cold.1)`<br>part of `0x100771004` |
 | `0x100b1855c` | 36 | cold clone | file-local | `ftool::expr_tool::AddNewExpression(unsigned short, edraw::IMTRACKER const&, bool, bool, int, int, int, bool, int, int, ftool::expr_tool::ExprKeyInfo&, short, MeasExprAssign&, bool, bool) (.cold.2)`<br>part of `0x100771004` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286fa11` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::XYPOSSTUFF` | most functions of `edlg::XYPOSSTUFF` are here |  | `N4edlg10XYPOSSTUFFE` |
+| `0x10286fa25` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::STAFFNAMESTUFF` | most functions of `edlg::STAFFNAMESTUFF` are here |  | `N4edlg14STAFFNAMESTUFFE` |
+| `0x10286fa3d` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::GROUPNAMESTUFF` | most functions of `edlg::GROUPNAMESTUFF` are here |  | `N4edlg14GROUPNAMESTUFFE` |
+| `0x10286fa55` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::SmartShapeTextStuff` | lies between data placed in this file (other evidence, “most functions of `edlg::SmartShapeTextStuff` are here”, pointed to range 72) |  | `N4edlg19SmartShapeTextStuffE` |
+| `0x10286fa90` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FCPercMIDIMapMenu` | most functions of `FCPercMIDIMapMenu` are here |  | `17FCPercMIDIMapMenu` |
+| `0x10286faae` | 60 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::expr_tool::FinaleBuildOnScoreShapeStuffFromSelTest` | lies between data placed in this file (other evidence, “most functions of `ftool::expr_tool::FinaleBuildOnScoreShapeStuffFromSelTest` are here”, pointed to range 78) |  | `N5ftool9expr_tool39FinaleBuildOnScoreShapeStuffFromSelTestE` |
+| `0x10286faea` | 47 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<ftool::expr_tool::ExprDeletePair>` | most functions of `FinVector<ftool::expr_tool::ExprDeletePair>` are here |  | `9FinVectorIN5ftool9expr_tool14ExprDeletePairEE` |
+| `0x10286fb19` | 46 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<ftool::expr_tool::ExprAddStruct>` | most functions of `FinVector<ftool::expr_tool::ExprAddStruct>` are here |  | `9FinVectorIN5ftool9expr_tool13ExprAddStructEE` |
+| `0x1028fdda8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::MEASNUMSTUFF` | used by code in this file only | 1 function (`edlg::PositionMeasureNumberDialog`) | 1 group, 2 slots; see Classes |
+| `0x1028fddc8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::XYPOSSTUFF` | most functions of `edlg::XYPOSSTUFF` are here |  | no base |
+| `0x1028fddd8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::MEASNUMSTUFF` | lies between data placed in this file (other evidence, “most functions of `edlg::MEASNUMSTUFF` are here”, pointed to range 72) |  | single base: `edlg::XYPOSSTUFF` (public) |
+| `0x1028fddf0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::STAFFNAMESTUFF` | used by code in this file only | 3 functions (`edlg::doPositionStaffNameDialog`, `edlg::STAFFNAMESTUFF::~STAFFNAMESTUFF`, …) | 1 group, 2 slots; see Classes |
+| `0x1028fde10` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::STAFFNAMESTUFF` | most functions of `edlg::STAFFNAMESTUFF` are here |  | single base: `edlg::XYPOSSTUFF` (public) |
+| `0x1028fde28` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::GROUPNAMESTUFF` | used by code in this file only | 4 functions (`edlg::PositionGroupNameDialog`, `edlg::GROUPNAMESTUFF::~GROUPNAMESTUFF`, …) | 1 group, 2 slots; see Classes |
+| `0x1028fde48` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::GROUPNAMESTUFF` | most functions of `edlg::GROUPNAMESTUFF` are here |  | single base: `edlg::XYPOSSTUFF` (public) |
+| `0x1028fde60` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::SmartShapeTextStuff` | used by code in this file only | 1 function (`edlg::PositionSmartShapeTextDialog`) | 1 group, 2 slots; see Classes |
+| `0x1028fde80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::SmartShapeTextStuff` | lies between data placed in this file (other evidence, “most functions of `edlg::SmartShapeTextStuff` are here”, pointed to range 72) |  | single base: `edlg::XYPOSSTUFF` (public) |
+| `0x1028fde98` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FCPercMIDIMapMenu` | virtual functions of `FCPercMIDIMapMenu` are in this file | 4 functions (`fcdlg::FCExpressionPlaybackPage::FCExpressionPlaybackPage`, `fcdlg::FCPercussionInputMapsDialog::FCPercussionInputMapsDialog`, …) | 1 group, 5 slots; see Classes |
+| `0x1028fded0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FCPercMIDIMapMenu` | most functions of `FCPercMIDIMapMenu` are here |  | single base: `UFCMenuPopupMenu` (public) |
+| `0x1028fdee8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::expr_tool::FinaleBuildOnScoreShapeStuffFromSelTest` | used by code in this file only | 1 function (`ftool::expr_tool::FinaleBuildOnScoreShapeStuffFromSelTest::FinaleBuildOnScoreShapeStuffFromSelTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fdf10` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::expr_tool::FinaleBuildOnScoreShapeStuffFromSelTest` | lies between data placed in this file (other evidence, “most functions of `ftool::expr_tool::FinaleBuildOnScoreShapeStuffFromSelTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fdf28` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<ftool::expr_tool::ExprDeletePair>` | used by code in this file only | 3 functions (`ftool::expr_tool::DeleteExpression`, `FinVector<ftool::expr_tool::ExprDeletePair>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028fdf50` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<ftool::expr_tool::ExprDeletePair>` | most functions of `FinVector<ftool::expr_tool::ExprDeletePair>` are here |  | no base |
+| `0x1028fdf60` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<ftool::expr_tool::ExprAddStruct>` | used by code in this file only | 3 functions (`ftool::expr_tool::NewExpression`, `FinVector<ftool::expr_tool::ExprAddStruct>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028fdf88` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<ftool::expr_tool::ExprAddStruct>` | most functions of `FinVector<ftool::expr_tool::ExprAddStruct>` are here |  | no base |
+| `0x102959580` | ≤ 8 | `__DATA,__data` | function-local static | file-local | `ftool::expr_tool::NewExpression(TM_MOUSECLICK_DATA const&, short, short, int, int)::bTextObject` | static in `ftool::expr_tool::NewExpression(TM_MOUSECLICK_DATA const&, short, short, int, int)` | 1 function (`ftool::expr_tool::NewExpression`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102959588` | ≤ 128 | `__DATA,__data` | function-local static | hidden | `FinVector<edraw::Expression_Object>::operator[](int) const::dummy` | static in `FinVector<edraw::Expression_Object>::operator[](int) const` | 1 function (`FinVector<edraw::Expression_Object>::operator[]`): write 8 at +0x0; write 16 at +0x8; write 16 at +0x18; write 4 at +0x28; write 8 at +0x2c; write 8 at +0x34; … |  |
+| `0x102959608` | ≤ 10 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<edraw::Expression_Object>::operator[](int) const::dummy` | static in `FinVector<edraw::Expression_Object>::operator[](int) const` | 1 function (`FinVector<edraw::Expression_Object>::operator[]`) |  |
+| `0x102959612` | ≤ 6 | `__DATA,__data` | function-local static | hidden | `FinVector<ftool::expr_tool::ExprDeletePair>::operator[](int)::dummy` | static in `FinVector<ftool::expr_tool::ExprDeletePair>::operator[](int)` | 1 function (`FinVector<ftool::expr_tool::ExprDeletePair>::operator[]`): write 4 at +0x0 |  |
+| `0x102959618` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<ftool::expr_tool::ExprDeletePair>::operator[](int)::dummy` | static in `FinVector<ftool::expr_tool::ExprDeletePair>::operator[](int)` | 1 function (`FinVector<ftool::expr_tool::ExprDeletePair>::operator[]`) |  |
+| `0x102959620` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<ftool::expr_tool::ExprAddStruct>::operator[](int)::dummy` | static in `FinVector<ftool::expr_tool::ExprAddStruct>::operator[](int)` | 1 function (`FinVector<ftool::expr_tool::ExprAddStruct>::operator[]`): write 4 at +0x0 |  |
+| `0x102959628` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<ftool::expr_tool::ExprAddStruct>::operator[](int)::dummy` | static in `FinVector<ftool::expr_tool::ExprAddStruct>::operator[](int)` | 1 function (`FinVector<ftool::expr_tool::ExprAddStruct>::operator[]`) |  |
+| `0x102b8d6b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b8d6c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d6d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d6e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d6f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d708` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d718` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d728` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d738` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d748` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d758` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d768` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d778` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d788` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d798` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d7a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d7b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d7c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d7d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d7e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d7f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8d808` | ≤ 26 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`) | zero-filled |
+| `0x102b8d822` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `ftool::expr_tool::MasterDragOverrideDown` | used only by code in this file | 4 functions (`ftool::expr_tool::SetMasterDragOverrideDown`, `ftool::expr_tool::MoveExpressionSelection`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b8d823` | ≤ 5 | `__DATA,__bss` | qualified variable | file-local | `ftool::expr_tool::AttachToActiveLayer` | used only by code in this file | 3 functions (`ftool::expr_tool::GetAttachExpressionToActiveLayer`, `ftool::expr_tool::SetAttachExpressionToActiveLayer`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b8d828` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `ftool::expr_tool::GetExpressionAttachmentLine()::al` | static in `ftool::expr_tool::GetExpressionAttachmentLine()` | 12 functions (`ftool::expr_tool::NewExpression`, `ftool::expr_tool::ClearExprSelection`, …): write 8 at +0x0 | zero-filled |
+| `0x102b8d830` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for ftool::expr_tool::GetExpressionAttachmentLine()::al` | static in `ftool::expr_tool::GetExpressionAttachmentLine()` | 1 function (`ftool::expr_tool::GetExpressionAttachmentLine`) | zero-filled |
+| `0x102bc46f0` | ≤ 24 | `__DATA,__common` | qualified variable | hidden | `ftool::expr_tool::FinaleBuildOnScoreShapeStuffFromSelInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_DYNAMICS.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `edlg::MEASNUMSTUFF`
+
+Vtable `0x1028fdda8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `edlg::XYPOSSTUFF` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `edlg::STAFFNAMESTUFF`
+
+Vtable `0x1028fddf0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `edlg::XYPOSSTUFF` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edlg::STAFFNAMESTUFF::~STAFFNAMESTUFF()` | [446](446-DYNAMICS.CPP.md) |
+| 0 (0) | 1 | function `edlg::STAFFNAMESTUFF::~STAFFNAMESTUFF()` | [446](446-DYNAMICS.CPP.md) |
+
+</details>
+### `edlg::GROUPNAMESTUFF`
+
+Vtable `0x1028fde28`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `edlg::XYPOSSTUFF` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edlg::GROUPNAMESTUFF::~GROUPNAMESTUFF()` | [446](446-DYNAMICS.CPP.md) |
+| 0 (0) | 1 | function `edlg::GROUPNAMESTUFF::~GROUPNAMESTUFF()` | [446](446-DYNAMICS.CPP.md) |
+
+</details>
+### `edlg::SmartShapeTextStuff`
+
+Vtable `0x1028fde60`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `edlg::XYPOSSTUFF` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `FCPercMIDIMapMenu`
+
+Vtable `0x1028fde98`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `UFCMenuPopupMenu` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FCPercMIDIMapMenu::~FCPercMIDIMapMenu()` | [446](446-DYNAMICS.CPP.md) |
+| 0 (0) | 1 | function `FCPercMIDIMapMenu::~FCPercMIDIMapMenu()` | [446](446-DYNAMICS.CPP.md) |
+| 0 (0) | 2 | function `PopupMenuCommandable::UpdateCommandStatus(EHICommand const&)` | [18](018-CMSERVC.cpp.md) |
+| 0 (0) | 3 | function `UFCMenuPopupMenu::ProcessCommand(EHICommand const&)` | [166](166-InfoDynamic.cpp.md) |
+| 0 (0) | 4 | function `FCPercMIDIMapMenu::Set(int, bool)` | [446](446-DYNAMICS.CPP.md) |
+
+</details>
+### `ftool::expr_tool::FinaleBuildOnScoreShapeStuffFromSelTest`
+
+Vtable `0x1028fdee8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `ftool::expr_tool::FinaleBuildOnScoreShapeStuffFromSelTest::run(TestResult&)` | [446](446-DYNAMICS.CPP.md) |
+
+</details>
+### `FinVector<ftool::expr_tool::ExprDeletePair>`
+
+Vtable `0x1028fdf28`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<ftool::expr_tool::ExprDeletePair>::~FinVector()` | [446](446-DYNAMICS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<ftool::expr_tool::ExprDeletePair>::~FinVector()` | [446](446-DYNAMICS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<ftool::expr_tool::ExprAddStruct>::SetSize(int)` | [446](446-DYNAMICS.CPP.md) |
+
+</details>
+### `FinVector<ftool::expr_tool::ExprAddStruct>`
+
+Vtable `0x1028fdf60`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<ftool::expr_tool::ExprAddStruct>::~FinVector()` | [446](446-DYNAMICS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<ftool::expr_tool::ExprAddStruct>::~FinVector()` | [446](446-DYNAMICS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<ftool::expr_tool::ExprAddStruct>::SetSize(int)` | [446](446-DYNAMICS.CPP.md) |
+
+</details>

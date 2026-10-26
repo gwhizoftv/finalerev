@@ -13,6 +13,9 @@
 | Linkage | hidden 225, file-local 70 |
 | Main owners | `std::__1::__function` 36, `boost::property_tree::json_parser::detail::external_ascii_superset_encoding` 27, `edb::GraphicList` 17, `fcdlg::FCMacDialog` 17, `boost::property_tree::json_parser::detail::parser<boost::property_tree::json_parser::detail::standard_callbacks<boost::property_tree::basic_ptree<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>, boost::property_tree::json_parser::detail::encoding<char>, std::__1::istreambuf_iterator<char, std::__1::char_traits<char>>, std::__1::istreambuf_iterator<char, std::__1::char_traits<char>>>` 15 |
 | Cold parts at the end of the code | 7 (224 bytes) |
+| Data placed here | 114 objects: file-local static 34, function-local static 3, global 1, qualified variable 22, typeinfo 19, typeinfo name 21, vtable 14 |
+| Data bytes | 2,739 exact, plus at most 1,423 more |
+| Exception tables | 58 (4,944 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -320,7 +323,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b16b50` | 36 | cold clone | file-local | `AdjustMacDebugMenu() (.cold.1)`<br>part of `0x100694da4` |
 | `0x100b16b74` | 36 | cold clone | file-local | `DebugCommand(int) (.cold.1)`<br>part of `0x100696f60` |
@@ -329,3 +332,384 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b16bc8` | 36 | cold clone | file-local | `DebugCommand(int) (.cold.4)`<br>part of `0x100696f60` |
 | `0x100b16bec` | 36 | cold clone | file-local | `DebugCommand(int) (.cold.5)`<br>part of `0x100696f60` |
 | `0x100b16c10` | 32 | cold clone | file-local | `void boost::property_tree::json_parser::detail::read_json_internal<boost::property_tree::basic_ptree<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>(std::__1::basic_istream<boost::property_tree::basic_ptree<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>::key_type::value_type, std::__1::char_traits<boost::property_tree::basic_ptree<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>::key_type>>&, boost::property_tree::basic_ptree<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) (.cold.1)`<br>part of `0x10069ead0` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286cf1f` | ≤ 465 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 14 functions (`edb::GraphicList::CreateGraphic`, `edb::GraphicList::SaveGraphic`, …) |  |
+| `0x10286d0f0` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleTestPragmaAlignTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestPragmaAlignTest` are here”, pointed to range 78) |  | `25FinaleTestPragmaAlignTest` |
+| `0x10286d10c` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TestRunOptions` | lies between data placed in this file (other evidence, “most functions of `TestRunOptions` are here”, pointed to range 22) |  | `14TestRunOptions` |
+| `0x10286d11e` | 106 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for std::__1::__function::__func<CompareAutoFontAnnotationModes()::$_0, std::__1::allocator<CompareAutoFontAnnotationModes()::$_0>, void (FinUString const&)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZL30CompareAutoFontAnnotationMode` |
+| `0x10286d188` | 47 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__base<void (FinUString const&)>` | lies between data placed in this file |  | `NSt3__110__function6__baseIFvRK10FinUStringEEE` |
+| `0x10286d1b7` | 41 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for CompareAutoFontAnnotationModes()::$_0` | lies between data placed in this file |  | `ZL30CompareAutoFontAnnotationModesvE3$_0` |
+| `0x10286d1e0` | 111 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes()::$_1, std::__1::allocator<CompareSMuFLAutoFontAnnotationModes()::$_1>, void (FinUString const&)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZL35CompareSMuFLAutoFontAnnotatio` |
+| `0x10286d24f` | 46 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for CompareSMuFLAutoFontAnnotationModes()::$_1` | lies between data placed in this file |  | `ZL35CompareSMuFLAutoFontAnnotationModesvE3$_1` |
+| `0x10286d27d` | 103 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for std::__1::__function::__func<DumpSMuFLStemConnectionData()::$_2, std::__1::allocator<DumpSMuFLStemConnectionData()::$_2>, void (FinUString const&)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZL27DumpSMuFLStemConnectionDatavE` |
+| `0x10286d2e4` | 38 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for DumpSMuFLStemConnectionData()::$_2` | lies between data placed in this file |  | `ZL27DumpSMuFLStemConnectionDatavE3$_2` |
+| `0x10286d30a` | 56 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::property_tree::json_parser::json_parser_error` | most functions of `boost::property_tree::json_parser::json_parser_error` are here |  | `N5boost13property_tree11json_parser17json_parser_errorE` |
+| `0x10286d342` | 43 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::property_tree::file_parser_error` | most functions of `boost::property_tree::file_parser_error` are here |  | `N5boost13property_tree17file_parser_errorE` |
+| `0x10286d36d` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::property_tree::ptree_error` | most functions of `boost::property_tree::ptree_error` are here |  | `N5boost13property_tree11ptree_errorE` |
+| `0x10286d392` | 90 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for std::__1::__function::__func<DoIdMenuDebug1()::$_3, std::__1::allocator<DoIdMenuDebug1()::$_3>, void (FinUString const&)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZL14DoIdMenuDebug1vE3$_3NS_9alloc` |
+| `0x10286d3ec` | 25 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for DoIdMenuDebug1()::$_3` | lies between data placed in this file |  | `ZL14DoIdMenuDebug1vE3$_3` |
+| `0x10286d405` | 48 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::basic_ifstream<char, std::__1::char_traits<char>>` | most functions of `std::__1::basic_ifstream<char, std::__1::char_traits<char>>` are here |  | `NSt3__114basic_ifstreamIcNS_11char_traitsIcEEEE` |
+| `0x10286d435` | 47 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::basic_filebuf<char, std::__1::char_traits<char>>` | most functions of `std::__1::basic_filebuf<char, std::__1::char_traits<char>>` are here |  | `NSt3__113basic_filebufIcNS_11char_traitsIcEEEE` |
+| `0x10286d464` | 74 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>` | most functions of `boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>` are here |  | `N5boost10wrapexceptINS_13property_tree11json_parser17json_pa` |
+| `0x10286d4ae` | 69 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>` are here”, pointed to range 618) |  | `NSt3__118basic_stringstreamIcNS_11char_traitsIcEENS_9allocat` |
+| `0x10286d4f3` | ≤ 16 | `__TEXT,__const` | function-local static | hidden | `boost::property_tree::json_parser::detail::utf8_utf8_encoding::trail_table(unsigned char) const::table` | used by code in this file only | 1 function (`boost::property_tree::json_parser::detail::utf8_utf8_encoding::transcode_codepoint<std::__1::istreambuf_iterator<char, std::__1::char_traits<char>>, std::__1::istreambuf_iterator<char, std::__1::char_traits<char>>, boost::_bi::bind_t<void, boost::_mfi::mf1<void, boost::property_tree::json_parser::detail::standard_callbacks<boost::property_tree::basic_ptree<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>, char>, boost::_bi::list2<boost::reference_wrapper<boost::property_tree::json_parser::detail::standard_callbacks<boost::property_tree::basic_ptree<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>>, boost::arg<1>>>, boost::_bi::bind_t<void, boost::_mfi::mf1<void, boost::property_tree::json_parser::detail::parser<boost::property_tree::json_parser::detail::standard_callbacks<boost::property_tree::basic_ptree<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>, boost::property_tree::json_parser::detail::encoding<char>, std::__1::istreambuf_iterator<char, std::__1::char_traits<char>>, std::__1::istreambuf_iterator<char, std::__1::char_traits<char>>>, char const*>, boost::_bi::list2<boost::_bi::value<boost::property_tree::json_parser::detail::parser<boost::property_tree::json_parser::detail::standard_callbacks<boost::property_tree::basic_ptree<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>, boost::property_tree::json_parser::detail::encoding<char>, std::__1::istreambuf_iterator<char, std::__1::char_traits<char>>, std::__1::istreambuf_iterator<char, std::__1::char_traits<char>>>*>, boost::_bi::value<char const*>>>>`) |  |
+| `0x10286d503` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::OtherRec` | lies between data placed in this file (other evidence, “most functions of `edb::OtherRec` are here”, pointed to range 147) |  | `N3edb8OtherRecE` |
+| `0x10286d513` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::DetailRec` | lies between data placed in this file (other evidence, “most functions of `edb::DetailRec` are here”, pointed to range 274) |  | `N3edb9DetailRecE` |
+| `0x10286d524` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::TestTabDialog` | most functions of `fcdlg::TestTabDialog` are here |  | `N5fcdlg13TestTabDialogE` |
+| `0x102887aa2` | ≤ 4 | `__TEXT,__ustring` | qualified variable | file-local | `edlg::DrawCharDef` | used only by code in this file | 1 function (`edlg::SetDebugShape`) |  |
+| `0x102887aa6` | ≤ 4 | `__TEXT,__ustring` | qualified variable | file-local | `edlg::LineWidthDef` | used only by code in this file | 1 function (`edlg::SetDebugShape`) |  |
+| `0x102887aaa` | ≤ 4 | `__TEXT,__ustring` | qualified variable | file-local | `edlg::RMoveToDef` | used only by code in this file | 1 function (`edlg::SetDebugShape`) |  |
+| `0x102887aae` | ≤ 6 | `__TEXT,__ustring` | qualified variable | file-local | `edlg::SetDashDef` | used only by code in this file | 1 function (`edlg::SetDebugShape`) |  |
+| `0x102887ab4` | ≤ 4 | `__TEXT,__ustring` | qualified variable | file-local | `edlg::SetFontDef` | used only by code in this file | 1 function (`edlg::SetDebugShape`) |  |
+| `0x102887ab8` | ≤ 8 | `__TEXT,__ustring` | qualified variable | file-local | `edlg::TieDef` | used only by code in this file | 1 function (`edlg::SetDebugShape`): read 2 at +0x0 |  |
+| `0x102887ac0` | ≤ 4 | `__TEXT,__ustring` | qualified variable | file-local | `edlg::SetGrayDef` | used only by code in this file | 1 function (`edlg::SetDebugShape`) |  |
+| `0x102887ac4` | ≤ 4 | `__TEXT,__ustring` | qualified variable | file-local | `edlg::RectangleDef` | used only by code in this file | 1 function (`edlg::SetDebugShape`) |  |
+| `0x102887ac8` | ≤ 6 | `__TEXT,__ustring` | qualified variable | file-local | `edlg::ExtGraphicDef` | used only by code in this file | 1 function (`edlg::SetDebugShape`) |  |
+| `0x102887ace` | ≤ 14 | `__TEXT,__ustring` | qualified variable | file-local | `edlg::StartGroupDef` | used only by code in this file | 1 function (`edlg::SetDebugShape`) |  |
+| `0x102887adc` | ≤ 8 | `__TEXT,__ustring` | qualified variable | file-local | `edlg::CloneCharDef` | used only by code in this file | 1 function (`edlg::SetDebugShape`) |  |
+| `0x102887ae4` | ≤ 4 | `__TEXT,__ustring` | qualified variable | file-local | `edlg::BracketDef` | used only by code in this file | 1 function (`edlg::SetDebugShape`) |  |
+| `0x1028f8d58` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestPragmaAlignTest` | used by code in this file only | 1 function (`FinaleTestPragmaAlignTest::FinaleTestPragmaAlignTest`) | 1 group, 3 slots; see Classes |
+| `0x1028f8d80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestPragmaAlignTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestPragmaAlignTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028f8d98` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<CompareAutoFontAnnotationModes()::$_0, std::__1::allocator<CompareAutoFontAnnotationModes()::$_0>, void (FinUString const&)>` | used only by code in this file | 3 functions (`DebugCommand`, `std::__1::__function::__func<CompareAutoFontAnnotationModes`, …) | 1 group, 9 slots; see Classes |
+| `0x1028f8df0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<void (FinUString const&)>` | lies between data placed in this file |  | no base |
+| `0x1028f8e00` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<CompareAutoFontAnnotationModes()::$_0, std::__1::allocator<CompareAutoFontAnnotationModes()::$_0>, void (FinUString const&)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (FinUString const&)>` (public) |
+| `0x1028f8e18` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for CompareAutoFontAnnotationModes()::$_0` | used only by code in this file | 2 functions (`std::__1::__function::__func<CompareAutoFontAnnotationModes`, `std::__1::__function::__func<CompareAutoFontAnnotationModes`) | no base |
+| `0x1028f8e28` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes()::$_1, std::__1::allocator<CompareSMuFLAutoFontAnnotationModes()::$_1>, void (FinUString const&)>` | used only by code in this file | 3 functions (`DebugCommand`, `std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes`, …) | 1 group, 9 slots; see Classes |
+| `0x1028f8e80` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes()::$_1, std::__1::allocator<CompareSMuFLAutoFontAnnotationModes()::$_1>, void (FinUString const&)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (FinUString const&)>` (public) |
+| `0x1028f8e98` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for CompareSMuFLAutoFontAnnotationModes()::$_1` | used only by code in this file | 2 functions (`std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes`, `std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes`) | no base |
+| `0x1028f8ea8` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<DumpSMuFLStemConnectionData()::$_2, std::__1::allocator<DumpSMuFLStemConnectionData()::$_2>, void (FinUString const&)>` | used only by code in this file | 3 functions (`DebugCommand`, `std::__1::__function::__func<DumpSMuFLStemConnectionData`, …) | 1 group, 9 slots; see Classes |
+| `0x1028f8f00` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<DumpSMuFLStemConnectionData()::$_2, std::__1::allocator<DumpSMuFLStemConnectionData()::$_2>, void (FinUString const&)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (FinUString const&)>` (public) |
+| `0x1028f8f18` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for DumpSMuFLStemConnectionData()::$_2` | used only by code in this file | 2 functions (`std::__1::__function::__func<DumpSMuFLStemConnectionData`, `std::__1::__function::__func<DumpSMuFLStemConnectionData`) | no base |
+| `0x1028f8f28` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::property_tree::ptree_error` | most functions of `boost::property_tree::ptree_error` are here |  | single base: `std::runtime_error` (external) (public) |
+| `0x1028f8f40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::property_tree::file_parser_error` | most functions of `boost::property_tree::file_parser_error` are here |  | single base: `boost::property_tree::ptree_error` (public) |
+| `0x1028f8f58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::property_tree::json_parser::json_parser_error` | most functions of `boost::property_tree::json_parser::json_parser_error` are here |  | single base: `boost::property_tree::file_parser_error` (public) |
+| `0x1028f8f70` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<DoIdMenuDebug1()::$_3, std::__1::allocator<DoIdMenuDebug1()::$_3>, void (FinUString const&)>` | used only by code in this file | 3 functions (`DebugCommand`, `std::__1::__function::__func<DoIdMenuDebug1`, …) | 1 group, 9 slots; see Classes |
+| `0x1028f8fc8` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<DoIdMenuDebug1()::$_3, std::__1::allocator<DoIdMenuDebug1()::$_3>, void (FinUString const&)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (FinUString const&)>` (public) |
+| `0x1028f8fe0` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for DoIdMenuDebug1()::$_3` | used only by code in this file | 2 functions (`std::__1::__function::__func<DoIdMenuDebug1`, `std::__1::__function::__func<DoIdMenuDebug1`) | no base |
+| `0x1028f8ff0` | ≤ 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::basic_ifstream<char, std::__1::char_traits<char>>` | most functions of `std::__1::basic_ifstream<char, std::__1::char_traits<char>>` are here | 14 functions (`ENCODETEXT_SMUFL::BuildLegacyToSMuFLMapWithData`, `FontAnnotation::DoAutoAnnotateAllFromSMuFLMetadata`, …) | 0 groups, 0 slots; see Classes |
+| `0x1028f9040` | ≤ 32 | `__DATA_CONST,__const` | qualified variable | hidden | `VTT for std::__1::basic_ifstream<char, std::__1::char_traits<char>>` | lies between data placed in this file | 14 functions (`ENCODETEXT_SMUFL::BuildLegacyToSMuFLMapWithData`, `FontAnnotation::DoAutoAnnotateAllFromSMuFLMetadata`, …) | 4 pointers: +0x0 address `0x1028f9008` in __DATA_CONST,__const; +0x8 address `0x1028f9078` in __DATA_CONST,__const; +0x10 address `0x1028f90a0` in __DATA_CONST,__const; … 1 more |
+| `0x1028f9060` | ≤ 80 | `__DATA_CONST,__const` | qualified variable | hidden | `construction vtable for std::__1::basic_istream<char, std::__1::char_traits<char>>-in-std::__1::basic_ifstream<char, std::__1::char_traits<char>>` | lies between data placed in this file | 10 functions (`ENCODETEXT_SMUFL::BuildLegacyToSMuFLMapWithData`, `FontAnnotation::DoAutoAnnotateAllFromSMuFLMetadata`, …) | 6 pointers: +0x10 external `__ZTINSt3__113basic_istreamIcNS_11char_traitsIcEEEE`; +0x18 external `__ZNSt3__113basic_istreamIcNS_11char_traitsIcEEED1Ev`; +0x20 external `__ZNSt3__113basic_istreamIcNS_11char_traitsIcEEED0Ev`; … 3 more |
+| `0x1028f90b0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::basic_ifstream<char, std::__1::char_traits<char>>` | most functions of `std::__1::basic_ifstream<char, std::__1::char_traits<char>>` are here |  | single base: `std::__1::basic_istream<char, std::__1::char_traits<char>>` (external) (public) |
+| `0x1028f90c8` | 128 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::basic_filebuf<char, std::__1::char_traits<char>>` | used by code in this file only | 2 functions (`std::__1::basic_filebuf<char, std::__1::char_traits<char>>::basic_filebuf`, `std::__1::basic_filebuf<char, std::__1::char_traits<char>>::~basic_filebuf`) | 1 group, 14 slots; see Classes |
+| `0x1028f9148` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::basic_filebuf<char, std::__1::char_traits<char>>` | most functions of `std::__1::basic_filebuf<char, std::__1::char_traits<char>>` are here |  | single base: `std::__1::basic_streambuf<char, std::__1::char_traits<char>>` (external) (public) |
+| `0x1028f9160` | 72 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>` | used by code in this file only | 2 functions (`boost::throw_exception<boost::property_tree::json_parser::json_parser_error>`, `boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::rethrow`) | multiple or virtual bases (3): `boost::exception_detail::clone_base` (public, offset 0), `boost::property_tree::json_parser::json_parser_error` (public, offset 8), `boost::exception` (public, offset 80) |
+| `0x1028f91a8` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>` | used by code in this file only | 3 functions (`boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::wrapexcept`, `boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::clone`, …) | 3 groups, 9 slots; see Classes |
+| `0x1028f9220` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::property_tree::json_parser::json_parser_error` | most functions of `boost::property_tree::json_parser::json_parser_error` are here | 12 functions (`BuildLegacyToSMuFLMapWithDataFrom_fontInfoStream_json`, `DebugCommand`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f9248` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::property_tree::file_parser_error` | virtual functions of `boost::property_tree::file_parser_error` are in this file | 18 functions (`BuildLegacyToSMuFLMapWithDataFrom_fontInfoStream_json`, `DebugCommand`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f9270` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::property_tree::ptree_error` | most functions of `boost::property_tree::ptree_error` are here | 2 functions (`boost::property_tree::file_parser_error::file_parser_error`, `boost::property_tree::basic_ptree<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>::get_child`) | 1 group, 3 slots; see Classes |
+| `0x1028f9298` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::OtherRec` | virtual functions of `edb::OtherRec` are in this file | 6 functions (`edb::OtherRec::OtherRec`, `DebugCommand`, …) | 1 group, 2 slots; see Classes |
+| `0x1028f92b8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::OtherRec` | lies between data placed in this file (other evidence, “most functions of `edb::OtherRec` are here”, pointed to range 147) |  | no base |
+| `0x1028f92c8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::DetailRec` | virtual functions of `edb::DetailRec` are in this file | 4 functions (`edb::DetailRec::DetailRec`, `DebugCommand`, …) | 1 group, 2 slots; see Classes |
+| `0x1028f92e8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::DetailRec` | lies between data placed in this file (other evidence, “most functions of `edb::DetailRec` are here”, pointed to range 274) |  | no base |
+| `0x1028f92f8` | 384 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::TestTabDialog` | used by code in this file only | 4 functions (`DebugCommand`, `fcdlg::TestTabDialog::~TestTabDialog`, …) | 1 group, 46 slots; see Classes |
+| `0x1028f9478` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::TestTabDialog` | most functions of `fcdlg::TestTabDialog` are here |  | single base: `fcdlg::FCFinPropertySheet` (public) |
+| `0x1029591c0` | ≤ 1 | `__DATA,__data` | file-local static | file-local | `bEncryptSMAudio` | used only by code in this file | 2 functions (`AdjustMacDebugMenu`, `DebugCommand`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x1029591c1` | ≤ 1 | `__DATA,__data` | file-local static | file-local | `bEncryptSMMIDI` | used only by code in this file | 2 functions (`AdjustMacDebugMenu`, `DebugCommand`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x1029591c2` | ≤ 2 | `__DATA,__data` | qualified variable | hidden | `edlg::DebugOthersData::g_NumBaseControlID` | used by code in this file only | 2 functions (`edlg::DebugOthersData::RestoreState`, `edlg::DebugOthersData::SaveState`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x1029591c4` | ≤ 4 | `__DATA,__data` | qualified variable | hidden | `edlg::DebugDetailsData::g_NumBaseControlID` | used by code in this file only | 2 functions (`edlg::DebugDetailsData::RestoreState`, `edlg::DebugDetailsData::SaveState`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102b7e3d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e3e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e3f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e400` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e410` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e420` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e430` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e440` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e450` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e460` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e470` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e480` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e490` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e4a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e4b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e4c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e4d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e4e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e4f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e500` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e510` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b7e520` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`) | zero-filled |
+| `0x102b7e538` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `ServerToUse` | used only by code in this file | 2 functions (`AdjustMacDebugMenu`, `DebugCommand`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b7e53c` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `DocWindowUsesCompositing` | used only by code in this file | 2 functions (`AdjustMacDebugMenu`, `DebugCommand`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7e53d` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `DialogsUseCompositing` | used only by code in this file | 2 functions (`AdjustMacDebugMenu`, `DebugCommand`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7e53e` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `g_flashFullRedraws` | used only by code in this file | 2 functions (`AdjustMacDebugMenu`, `DebugCommand`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7e53f` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `gDebuggerInited` | used only by code in this file | 2 functions (`AdjustMacDebugMenu`, `DebugCommand`): read 1 at +0x0 | zero-filled |
+| `0x102b7e540` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `AdjustMacDebugMenu()::isBuilt` | static in `AdjustMacDebugMenu()` | 1 function (`AdjustMacDebugMenu`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7e548` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gDebugMenu` | used only by code in this file | 2 functions (`AdjustMacDebugMenu`, `DebugCommand`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b7e550` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gTextSubMenu` | used only by code in this file | 1 function (`AdjustMacDebugMenu`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b7e558` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gSMuFLSubMenu` | used only by code in this file | 1 function (`AdjustMacDebugMenu`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b7e560` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `DebugCommand(int)::i` | static in `DebugCommand(int)` | 1 function (`DebugCommand`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b7e568` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kSpeedyStackTraceFileName` | used only by code in this file | 2 functions (`DebugCommand`, `__GLOBAL__sub_I_FDEBUG.CPP`) | zero-filled |
+| `0x102b7e580` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `speedyStackTraceOn` | used only by code in this file | 1 function (`DebugCommand`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7e588` | ≤ 200 | `__DATA,__bss` | qualified variable | file-local | `edlg::DebugPathData` | used only by code in this file | 5 functions (`edlg::DebugPathBoxProc`, `edlg::DebugPathDisplayProc`, …): read 2 at +0x0; write 2 at +0x0; write 4 at +0x0; read 1 at +0x2; write 1 at +0x2; read 1 at +0x3; … | zero-filled |
+| `0x102bc38a0` | ≤ 2 | `__DATA,__common` | qualified variable | hidden | `edlg::DebugOthersData::g_bIsAscii` | used by code in this file only | 2 functions (`edlg::DebugOthersData::RestoreState`, `edlg::DebugOthersData::SaveState`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc38a2` | ≤ 2 | `__DATA,__common` | qualified variable | hidden | `edlg::DebugOthersData::g_tag` | used by code in this file only | 2 functions (`edlg::DebugOthersData::RestoreState`, `edlg::DebugOthersData::SaveState`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bc38a4` | ≤ 2 | `__DATA,__common` | qualified variable | hidden | `edlg::DebugDetailsData::g_bIsAscii` | used by code in this file only | 2 functions (`edlg::DebugDetailsData::RestoreState`, `edlg::DebugDetailsData::SaveState`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc38a6` | ≤ 2 | `__DATA,__common` | qualified variable | hidden | `edlg::DebugDetailsData::g_tag` | used by code in this file only | 2 functions (`edlg::DebugDetailsData::RestoreState`, `edlg::DebugDetailsData::SaveState`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bc38a8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestPragmaAlignInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FDEBUG.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleTestPragmaAlignTest`
+
+Vtable `0x1028f8d58`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestPragmaAlignTest::run(TestResult&)` | [389](389-FDEBUG.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<CompareAutoFontAnnotationModes()::$_0, std::__1::allocator<CompareAutoFontAnnotationModes()::$_0>, void (FinUString const&)>`
+
+Vtable `0x1028f8d98`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (FinUString const&)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<CompareAutoFontAnnotationModes()::$_0, std::__1::allocator<CompareAutoFontAnnotationModes()::$_0>, void (FinUString const&)>::~__func()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<CompareAutoFontAnnotationModes()::$_0, std::__1::allocator<CompareAutoFontAnnotationModes()::$_0>, void (FinUString const&)>::~__func()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<CompareAutoFontAnnotationModes()::$_0, std::__1::allocator<CompareAutoFontAnnotationModes()::$_0>, void (FinUString const&)>::__clone() const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<CompareAutoFontAnnotationModes()::$_0, std::__1::allocator<CompareAutoFontAnnotationModes()::$_0>, void (FinUString const&)>::__clone(std::__1::__function::__base<void (FinUString const&)>*) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<CompareAutoFontAnnotationModes()::$_0, std::__1::allocator<CompareAutoFontAnnotationModes()::$_0>, void (FinUString const&)>::destroy()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<CompareAutoFontAnnotationModes()::$_0, std::__1::allocator<CompareAutoFontAnnotationModes()::$_0>, void (FinUString const&)>::destroy_deallocate()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<CompareAutoFontAnnotationModes()::$_0, std::__1::allocator<CompareAutoFontAnnotationModes()::$_0>, void (FinUString const&)>::operator()(FinUString const&)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<CompareAutoFontAnnotationModes()::$_0, std::__1::allocator<CompareAutoFontAnnotationModes()::$_0>, void (FinUString const&)>::target(std::type_info const&) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<CompareAutoFontAnnotationModes()::$_0, std::__1::allocator<CompareAutoFontAnnotationModes()::$_0>, void (FinUString const&)>::target_type() const` | [389](389-FDEBUG.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes()::$_1, std::__1::allocator<CompareSMuFLAutoFontAnnotationModes()::$_1>, void (FinUString const&)>`
+
+Vtable `0x1028f8e28`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (FinUString const&)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes()::$_1, std::__1::allocator<CompareSMuFLAutoFontAnnotationModes()::$_1>, void (FinUString const&)>::~__func()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes()::$_1, std::__1::allocator<CompareSMuFLAutoFontAnnotationModes()::$_1>, void (FinUString const&)>::~__func()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes()::$_1, std::__1::allocator<CompareSMuFLAutoFontAnnotationModes()::$_1>, void (FinUString const&)>::__clone() const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes()::$_1, std::__1::allocator<CompareSMuFLAutoFontAnnotationModes()::$_1>, void (FinUString const&)>::__clone(std::__1::__function::__base<void (FinUString const&)>*) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes()::$_1, std::__1::allocator<CompareSMuFLAutoFontAnnotationModes()::$_1>, void (FinUString const&)>::destroy()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes()::$_1, std::__1::allocator<CompareSMuFLAutoFontAnnotationModes()::$_1>, void (FinUString const&)>::destroy_deallocate()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes()::$_1, std::__1::allocator<CompareSMuFLAutoFontAnnotationModes()::$_1>, void (FinUString const&)>::operator()(FinUString const&)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes()::$_1, std::__1::allocator<CompareSMuFLAutoFontAnnotationModes()::$_1>, void (FinUString const&)>::target(std::type_info const&) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<CompareSMuFLAutoFontAnnotationModes()::$_1, std::__1::allocator<CompareSMuFLAutoFontAnnotationModes()::$_1>, void (FinUString const&)>::target_type() const` | [389](389-FDEBUG.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<DumpSMuFLStemConnectionData()::$_2, std::__1::allocator<DumpSMuFLStemConnectionData()::$_2>, void (FinUString const&)>`
+
+Vtable `0x1028f8ea8`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (FinUString const&)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<DumpSMuFLStemConnectionData()::$_2, std::__1::allocator<DumpSMuFLStemConnectionData()::$_2>, void (FinUString const&)>::~__func()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<DumpSMuFLStemConnectionData()::$_2, std::__1::allocator<DumpSMuFLStemConnectionData()::$_2>, void (FinUString const&)>::~__func()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<DumpSMuFLStemConnectionData()::$_2, std::__1::allocator<DumpSMuFLStemConnectionData()::$_2>, void (FinUString const&)>::__clone() const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<DumpSMuFLStemConnectionData()::$_2, std::__1::allocator<DumpSMuFLStemConnectionData()::$_2>, void (FinUString const&)>::__clone(std::__1::__function::__base<void (FinUString const&)>*) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<DumpSMuFLStemConnectionData()::$_2, std::__1::allocator<DumpSMuFLStemConnectionData()::$_2>, void (FinUString const&)>::destroy()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<DumpSMuFLStemConnectionData()::$_2, std::__1::allocator<DumpSMuFLStemConnectionData()::$_2>, void (FinUString const&)>::destroy_deallocate()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<DumpSMuFLStemConnectionData()::$_2, std::__1::allocator<DumpSMuFLStemConnectionData()::$_2>, void (FinUString const&)>::operator()(FinUString const&)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<DumpSMuFLStemConnectionData()::$_2, std::__1::allocator<DumpSMuFLStemConnectionData()::$_2>, void (FinUString const&)>::target(std::type_info const&) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<DumpSMuFLStemConnectionData()::$_2, std::__1::allocator<DumpSMuFLStemConnectionData()::$_2>, void (FinUString const&)>::target_type() const` | [389](389-FDEBUG.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<DoIdMenuDebug1()::$_3, std::__1::allocator<DoIdMenuDebug1()::$_3>, void (FinUString const&)>`
+
+Vtable `0x1028f8f70`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (FinUString const&)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<DoIdMenuDebug1()::$_3, std::__1::allocator<DoIdMenuDebug1()::$_3>, void (FinUString const&)>::~__func()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<DoIdMenuDebug1()::$_3, std::__1::allocator<DoIdMenuDebug1()::$_3>, void (FinUString const&)>::~__func()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<DoIdMenuDebug1()::$_3, std::__1::allocator<DoIdMenuDebug1()::$_3>, void (FinUString const&)>::__clone() const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<DoIdMenuDebug1()::$_3, std::__1::allocator<DoIdMenuDebug1()::$_3>, void (FinUString const&)>::__clone(std::__1::__function::__base<void (FinUString const&)>*) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<DoIdMenuDebug1()::$_3, std::__1::allocator<DoIdMenuDebug1()::$_3>, void (FinUString const&)>::destroy()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<DoIdMenuDebug1()::$_3, std::__1::allocator<DoIdMenuDebug1()::$_3>, void (FinUString const&)>::destroy_deallocate()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<DoIdMenuDebug1()::$_3, std::__1::allocator<DoIdMenuDebug1()::$_3>, void (FinUString const&)>::operator()(FinUString const&)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<DoIdMenuDebug1()::$_3, std::__1::allocator<DoIdMenuDebug1()::$_3>, void (FinUString const&)>::target(std::type_info const&) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<DoIdMenuDebug1()::$_3, std::__1::allocator<DoIdMenuDebug1()::$_3>, void (FinUString const&)>::target_type() const` | [389](389-FDEBUG.CPP.md) |
+
+</details>
+### `std::__1::basic_ifstream<char, std::__1::char_traits<char>>`
+
+Vtable `0x1028f8ff0`, 0 bytes, 0 group(s), 0 slot(s). Typeinfo: typeinfo not decoded.
+
+### `std::__1::basic_filebuf<char, std::__1::char_traits<char>>`
+
+Vtable `0x1028f90c8`, 128 bytes, 1 group(s), 14 slot(s). Typeinfo: single base: `std::__1::basic_streambuf<char, std::__1::char_traits<char>>` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::basic_filebuf<char, std::__1::char_traits<char>>::~basic_filebuf()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 1 | function `std::__1::basic_filebuf<char, std::__1::char_traits<char>>::~basic_filebuf()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 2 | function `std::__1::basic_filebuf<char, std::__1::char_traits<char>>::imbue(std::__1::locale const&)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 3 | function `std::__1::basic_filebuf<char, std::__1::char_traits<char>>::setbuf(char*, long)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 4 | function `std::__1::basic_filebuf<char, std::__1::char_traits<char>>::seekoff(long long, std::__1::ios_base::seekdir, unsigned int)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 5 | function `std::__1::basic_filebuf<char, std::__1::char_traits<char>>::seekpos(std::__1::fpos<__mbstate_t>, unsigned int)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 6 | function `std::__1::basic_filebuf<char, std::__1::char_traits<char>>::sync()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 7 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE9showmanycEv` |  |
+| 0 (0) | 8 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE6xsgetnEPcl` |  |
+| 0 (0) | 9 | function `std::__1::basic_filebuf<char, std::__1::char_traits<char>>::underflow()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 10 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE5uflowEv` |  |
+| 0 (0) | 11 | function `std::__1::basic_filebuf<char, std::__1::char_traits<char>>::pbackfail(int)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 12 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE6xsputnEPKcl` |  |
+| 0 (0) | 13 | function `std::__1::basic_filebuf<char, std::__1::char_traits<char>>::overflow(int)` | [389](389-FDEBUG.CPP.md) |
+
+</details>
+### `boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>`
+
+Vtable `0x1028f91a8`, 120 bytes, 3 group(s), 9 slot(s). Typeinfo: multiple or virtual bases (3): `boost::exception_detail::clone_base` (public, offset 0), `boost::property_tree::json_parser::json_parser_error` (public, offset 8), `boost::exception` (public, offset 80).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::clone() const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 1 | function `boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::rethrow() const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 2 | function `boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::~wrapexcept()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 3 | function `boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::~wrapexcept()` | [389](389-FDEBUG.CPP.md) |
+| 1 (8) | 0 | function `non-virtual thunk to boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::~wrapexcept()` | [389](389-FDEBUG.CPP.md) |
+| 1 (8) | 1 | function `non-virtual thunk to boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::~wrapexcept()` | [389](389-FDEBUG.CPP.md) |
+| 1 (8) | 2 | external `__ZNKSt13runtime_error4whatEv` |  |
+| 2 (80) | 0 | function `non-virtual thunk to boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::~wrapexcept()` | [389](389-FDEBUG.CPP.md) |
+| 2 (80) | 1 | function `non-virtual thunk to boost::wrapexcept<boost::property_tree::json_parser::json_parser_error>::~wrapexcept()` | [389](389-FDEBUG.CPP.md) |
+
+</details>
+### `boost::property_tree::json_parser::json_parser_error`
+
+Vtable `0x1028f9220`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `boost::property_tree::file_parser_error` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::property_tree::file_parser_error::~file_parser_error()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 1 | function `boost::property_tree::file_parser_error::~file_parser_error()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 2 | external `__ZNKSt13runtime_error4whatEv` |  |
+
+</details>
+### `boost::property_tree::file_parser_error`
+
+Vtable `0x1028f9248`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `boost::property_tree::ptree_error` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::property_tree::file_parser_error::~file_parser_error()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 1 | function `boost::property_tree::file_parser_error::~file_parser_error()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 2 | external `__ZNKSt13runtime_error4whatEv` |  |
+
+</details>
+### `boost::property_tree::ptree_error`
+
+Vtable `0x1028f9270`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `std::runtime_error` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::math::evaluation_error::~evaluation_error()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 1 | function `boost::math::evaluation_error::~evaluation_error()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 2 | external `__ZNKSt13runtime_error4whatEv` |  |
+
+</details>
+### `edb::OtherRec`
+
+Vtable `0x1028f9298`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::OtherRec::~OtherRec()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 1 | function `edb::OtherRec::~OtherRec()` | [389](389-FDEBUG.CPP.md) |
+
+</details>
+### `edb::DetailRec`
+
+Vtable `0x1028f92c8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::DetailRec::~DetailRec()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 1 | function `edb::DetailRec::~DetailRec()` | [389](389-FDEBUG.CPP.md) |
+
+</details>
+### `fcdlg::TestTabDialog`
+
+Vtable `0x1028f92f8`, 384 bytes, 1 group(s), 46 slot(s). Typeinfo: single base: `fcdlg::FCFinPropertySheet` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::TestTabDialog::~TestTabDialog()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 1 | function `fcdlg::TestTabDialog::~TestTabDialog()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 2 | function `fcdlg::FCMacPropertySheet::DoModal()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::FCMacPropertySheet::DoModeless(EWND)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 4 | function `fcdlg::FCMacPropertySheet::EndModeless()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 5 | function `fcdlg::FCMacDialog::OnCancel()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 6 | function `fcdlg::FCMacPropertySheet::OnOK()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 7 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 8 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 9 | function `fcdlg::FCMacDialog::OnMacPreDestroy(long)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 10 | function `fcdlg::FCMacDialog::OnMSG(unsigned int, long, long)` | [2](002-findata.cpp.md) |
+| 0 (0) | 11 | function `fcdlg::FCMacDialog::DoDataExchange(void*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 12 | function `fcdlg::FCMacDialog::IsCheckboxChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 13 | function `fcdlg::FCMacDialog::IsRadioButtonChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 14 | function `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 15 | function `fcdlg::FCMacDialog::CheckFCDlgRadioButton(short, short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 16 | function `fcdlg::FCMacDialog::CheckFCDlgButton(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 17 | function `fcdlg::FCMacDialog::SetFCDlgItemText(short, char const*)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 18 | function `fcdlg::FCMacDialog::SetFCDlgItemText(short, char const*, int)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 19 | function `fcdlg::FCMacDialog::SetFCDlgItemText(short, FinString const&)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 20 | function `fcdlg::FCMacDialog::SetFCDlgItemText(short, FinUString const&)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 21 | function `fcdlg::FCMacDialog::SetFCDlgItemText(short, int)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 22 | function `fcdlg::FCMacDialog::SetFCDlgItemText(short, icu::UnicodeString const&)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 23 | function `fcdlg::FCMacDialog::SetFCDlgItemText(short, __CFString const*)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 24 | function `fcdlg::FCMacDialog::GetFCDlgItem(short) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 25 | function `fcdlg::FCMacDialog::GetFCDlgItemText(short, char*, int) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 26 | function `fcdlg::FCMacDialog::GetFCDlgItemText(short, unsigned short*, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 27 | function `fcdlg::FCMacDialog::GetFCDlgItemText(short, FinString&, int) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 28 | function `fcdlg::FCMacDialog::GetFCDlgItemText(short, FinUString&, int) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 29 | function `fcdlg::FCMacDialog::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 30 | function `fcdlg::FCMacDialog::GetFCDlgItemChar(short) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 31 | function `fcdlg::FCMacDialog::GetFCDlgItemCharForFont(short, short) const` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 32 | function `fcdlg::FCMacDialog::SetFCDlgItemChar(short, unsigned int)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 33 | function `fcdlg::FCMacDialog::SetFCDlgItemCharForFont(short, unsigned int, short)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 34 | function `fcdlg::FCMacDialog::EnableFCDlgItem(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 35 | function `fcdlg::FCMacPropertySheet::EndDialog(int)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 36 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 37 | function `fcdlg::FCMacPropertySheet::SetActivePage(int)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 38 | function `fcdlg::FCMacPropertySheet::SetActivePage(fcdlg::FCFinPropertyPage*)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 39 | function `fcdlg::FCMacPropertySheet::HideFCDlgControl(short)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 40 | function `fcdlg::FCMacPropertySheet::ShowFCDLGControl(short)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 41 | function `fcdlg::FCMacPropertySheet::DisableFCDlgControl(short)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 42 | function `fcdlg::FCMacPropertySheet::EnableFCDlgControl(short)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 43 | function `fcdlg::FCMacPropertySheet::SetFCDlgFocus(short)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 44 | function `fcdlg::FCMacPropertySheet::IsFCDlgItemEnabled(short)` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 45 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>

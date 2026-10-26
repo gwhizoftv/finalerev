@@ -13,6 +13,10 @@
 | Linkage | hidden 9, file-local 143 |
 | Main owners | `HP_Techniques_Tab_Controller` 125, `TechniqueDataNode` 17, (unqualified) 10 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 32 objects: file-local static 21, global 11 |
+| Data bytes | 0 exact, plus at most 744 more |
+| Exception tables | 13 (1,420 bytes) |
+| Objective-C metadata | `HP_Techniques_Tab_Controller` 53, `TechniqueDataNode` 10 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -172,3 +176,42 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100586d48` | 8 | Objective-C method | file-local | `-[TechniqueDataNode techniqueDef]` |
 | `0x100586d50` | 8 | Objective-C method | file-local | `-[TechniqueDataNode setTechniqueDef:]` |
 | `0x100586d58` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Techniques.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102958628` | ≤ 4 | `__DATA,__data` | global | hidden | `_anyTech` | used by code in this file only | 1 function (`-[HP_Techniques_Tab_Controller init]`) |  |
+| `0x10295862c` | ≤ 36 | `__DATA,__data` | global | hidden | `_sustainTech` | used by code in this file only | 1 function (`-[HP_Techniques_Tab_Controller init]`) |  |
+| `0x102958650` | ≤ 116 | `__DATA,__data` | global | hidden | `_stringTech` | used by code in this file only | 1 function (`-[HP_Techniques_Tab_Controller init]`) |  |
+| `0x1029586c4` | ≤ 44 | `__DATA,__data` | global | hidden | `_windsTech` | used by code in this file only | 1 function (`-[HP_Techniques_Tab_Controller init]`) |  |
+| `0x1029586f0` | ≤ 72 | `__DATA,__data` | global | hidden | `_brassTech` | used by code in this file only | 1 function (`-[HP_Techniques_Tab_Controller init]`) |  |
+| `0x102958738` | ≤ 24 | `__DATA,__data` | global | hidden | `_harpTech` | used by code in this file only | 1 function (`-[HP_Techniques_Tab_Controller init]`) |  |
+| `0x102958750` | ≤ 16 | `__DATA,__data` | global | hidden | `_percTech` | used by code in this file only | 1 function (`-[HP_Techniques_Tab_Controller init]`) |  |
+| `0x102958760` | ≤ 16 | `__DATA,__data` | global | hidden | `_malletTech` | used by code in this file only | 1 function (`-[HP_Techniques_Tab_Controller init]`) |  |
+| `0x102958770` | ≤ 8 | `__DATA,__data` | global | hidden | `_organTech` | used by code in this file only | 1 function (`-[HP_Techniques_Tab_Controller init]`) |  |
+| `0x102958778` | ≤ 48 | `__DATA,__data` | global | hidden | `_filterHeadings` | used by code in this file only | 1 function (`-[HP_Techniques_Tab_Controller init]`) |  |
+| `0x1029587a8` | ≤ 8 | `__DATA,__data` | global | hidden | `_customFilterHeading` | used by code in this file only | 1 function (`-[HP_Techniques_Tab_Controller init]`) |  |
+| `0x102b77788` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77798` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b777a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b777b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b777c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b777d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b777e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b777f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77808` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77818` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77828` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77838` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77848` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77858` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77868` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77878` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77888` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b77898` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b778a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b778b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b778c8` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_Options_Techniques.cpp`) | zero-filled |

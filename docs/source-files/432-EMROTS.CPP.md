@@ -13,6 +13,9 @@
 | Linkage | hidden 75, file-local 23 |
 | Main owners | `BASELINE_WINDOW` 23, `BASELINES` 23, `ftool::NoteMoverTool` 11, `ftool` 9, `std::__1::__function` 9 |
 | Cold parts at the end of the code | 3 (108 bytes) |
+| Data placed here | 48 objects: file-local static 20, qualified variable 9, typeinfo 7, typeinfo name 8, vtable 4 |
+| Data bytes | 885 exact, plus at most 848 more |
+| Exception tables | 24 (1,876 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -123,8 +126,141 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b18124` | 36 | cold clone | file-local | `ftool::DoFind(bool, short&, short&) (.cold.1)`<br>part of `0x100740de8` |
 | `0x100b18148` | 36 | cold clone | file-local | `ftool::DoFind(bool, short&, short&) (.cold.2)`<br>part of `0x100740de8` |
 | `0x100b1816c` | 36 | cold clone | file-local | `ftool::DoFind(bool, short&, short&) (.cold.3)`<br>part of `0x100740de8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286f476` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::NoteMoverTool` | most functions of `ftool::NoteMoverTool` are here |  | `N5ftool13NoteMoverToolE` |
+| `0x10286f48e` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::EMOVE_DRAG` | most functions of `ftool::EMOVE_DRAG` are here |  | `N5ftool10EMOVE_DRAGE` |
+| `0x10286f4a6` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::StReportGlobals` | most functions of `ftool::StReportGlobals` are here |  | `N5ftool15StReportGlobalsE` |
+| `0x10286f4c0` | 151 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZN5ftoolL35BuildNoteSelectionTabl` |
+| `0x10286f557` | 73 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__base<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>` | lies between data placed in this file |  | `NSt3__110__function6__baseIFbRKN5edraw9ENTREPORTERKNS2_9IMTR` |
+| `0x10286f5a0` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for NoteCallBackEntryReportAndENote` | most functions of `NoteCallBackEntryReportAndENote` are here |  | `31NoteCallBackEntryReportAndENote` |
+| `0x10286f5c2` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for NoteCallBackEntryData` | lies between data placed in this file |  | `21NoteCallBackEntryData` |
+| `0x10286f5da` | 60 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0` | used only by code in this file | 1 function (`std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr`) | `ZN5ftoolL35BuildNoteSelectionTableFromEPageMgrEssRsS0_E3$_0` |
+| `0x1028fc828` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::NoteMoverTool` | most functions of `ftool::NoteMoverTool` are here |  | single base: `ftool::FinaleTool` (public) |
+| `0x1028fc840` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::EMOVE_DRAG` | used by code in this file only | 1 function (`ftool::NoteMoverTool::DoMouseClickHandler`) | 1 group, 13 slots; see Classes |
+| `0x1028fc8b8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::EMOVE_DRAG` | most functions of `ftool::EMOVE_DRAG` are here |  | single base: `FinDragger` (public) |
+| `0x1028fc8d0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::StReportGlobals` | used by code in this file only | 2 functions (`ftool::StReportGlobals::StReportGlobals`, `ftool::StReportGlobals::~StReportGlobals`) | 1 group, 2 slots; see Classes |
+| `0x1028fc8f0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::StReportGlobals` | most functions of `ftool::StReportGlobals` are here |  | no base |
+| `0x1028fc900` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>` | used only by code in this file | 3 functions (`ftool::BuildNoteSelectionTableFromEPageMgr`, `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr`, …) | 1 group, 9 slots; see Classes |
+| `0x1028fc958` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>` | lies between data placed in this file |  | no base |
+| `0x1028fc968` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>` (public) |
+| `0x1028fc980` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for NoteCallBackEntryReportAndENote` | used by code in this file only | 1 function (`std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr`) | 1 group, 9 slots; see Classes |
+| `0x1028fc9d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for NoteCallBackEntryReportAndENote` | most functions of `NoteCallBackEntryReportAndENote` are here |  | single base: `NoteCallBackEntryData` (public) |
+| `0x1028fc9f0` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0` | used only by code in this file | 1 function (`std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr`) | no base |
+| `0x102959558` | ≤ 8 | `__DATA,__data` | qualified variable | file-local | `ftool::EMoverOp` | used only by code in this file | 5 functions (`ftool::NoteMoverTool::DoMouseClickHandler`, `ftool::NoteMoverTool::DoMenuHandler`, …): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102b8ce68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8ce78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8ce88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8ce98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cea8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8ceb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cec8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8ced8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cee8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cef8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cf08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cf18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cf28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cf38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cf48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cf58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cf68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cf78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cf88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cf98` | ≤ 12 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EMROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cfa4` | ≤ 12 | `__DATA,__bss` | qualified variable | file-local | `ftool::EditDest` | used only by code in this file | 5 functions (`ftool::NoteMoverTool::DoKeyDownHandler`, `ftool::NoteMoverTool::DoMouseClickHandler`, …): read 2 at +0x0; write 4 at +0x0; write 8 at +0x0; read 2 at +0x4; write 2 at +0x4; write 2 at +0x8 | zero-filled |
+| `0x102b8cfb0` | ≤ 300 | `__DATA,__bss` | qualified variable | file-local | `ftool::SrchFindList` | used only by code in this file | 5 functions (`ftool::NoteMoverTool::DoToolInitHandler`, `ftool::NoteMoverTool::DoMenuHandler`, …): read 2 at +0x0; read 8 at +0x0; write 8 at +0x0; read 4 at +0x4; read 2 at +0x8; write 2 at +0x8 | zero-filled |
+| `0x102b8d0dc` | ≤ 200 | `__DATA,__bss` | qualified variable | file-local | `ftool::SrchReplaceList` | used only by code in this file | 6 functions (`ftool::NoteMoverTool::DoToolInitHandler`, `ftool::NoteMoverTool::DoMenuHandler`, …): read 4 at +0x0; read 8 at +0x0; read 2 at +0x4; read 2 at +0x6; write 2 at +0x6; read 4 at +0x8 | zero-filled |
+| `0x102b8d1a4` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `ftool::SearchEnabled` | used only by code in this file | 4 functions (`ftool::NoteMoverTool::DoToolInitHandler`, `ftool::NoteMoverTool::DoMenuHandler`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b8d1a5` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `ftool::ReplaceMenuEnabled` | used only by code in this file | 4 functions (`ftool::NoteMoverTool::DoToolInitHandler`, `ftool::NoteMoverTool::DoMenuHandler`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b8d1a6` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `ftool::SrchNextSel` | used only by code in this file | 4 functions (`ftool::NoteMoverTool::DoToolInitHandler`, `ftool::NoteMoverTool::DoMenuHandler`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b8d1a8` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `ftool::SrchRepMode` | used only by code in this file | 2 functions (`ftool::NoteMoverTool::DoMenuHandler`, `ftool::DoFind`): read 2 at +0x0 | zero-filled |
+| `0x102b8d1aa` | ≤ 6 | `__DATA,__bss` | qualified variable | file-local | `ftool::SrchMax` | used only by code in this file | 3 functions (`ftool::NoteMoverTool::DoMenuHandler`, `edlg::ReplaceSpecialBoxProc`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ftool::EMOVE_DRAG`
+
+Vtable `0x1028fc840`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `ftool::EMOVE_DRAG::UpdateStartDrag()` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 11 | function `ftool::EMOVE_DRAG::UpdateEndDrag()` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 12 | function `ftool::EMOVE_DRAG::UpdateTrackMouseCallback()` | [432](432-EMROTS.CPP.md) |
+
+</details>
+### `ftool::StReportGlobals`
+
+Vtable `0x1028fc8d0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::StReportGlobals::~StReportGlobals()` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 1 | function `ftool::StReportGlobals::~StReportGlobals()` | [432](432-EMROTS.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>`
+
+Vtable `0x1028fc900`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::~__func()` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::~__func()` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::__clone() const` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::__clone(std::__1::__function::__base<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>*) const` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::destroy()` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::destroy_deallocate()` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::operator()(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short&&, short&&, bool&&)` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::target(std::type_info const&) const` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0, std::__1::allocator<ftool::BuildNoteSelectionTableFromEPageMgr(short, short, short&, short&)::$_0>, bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::target_type() const` | [432](432-EMROTS.CPP.md) |
+
+</details>
+### `NoteCallBackEntryReportAndENote`
+
+Vtable `0x1028fc980`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `NoteCallBackEntryData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `NoteCallBackEntryReportAndENote::GetEntryNumber() const` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 3 | function `NoteCallBackEntryReportAndENote::GetNoteID() const` | [252](252-ClickGenerator.cpp.md) |
+| 0 (0) | 4 | function `NoteCallBackEntryReportAndENote::GetSymbolicDuration() const` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 5 | function `NoteCallBackEntryReportAndENote::GetEduPos() const` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 6 | function `NoteCallBackEntryReportAndENote::GetActDur() const` | [432](432-EMROTS.CPP.md) |
+| 0 (0) | 7 | function `NoteCallBackEntryReportAndENote::GetENote() const` | [252](252-ClickGenerator.cpp.md) |
+| 0 (0) | 8 | function `NoteCallBackEntryReportAndENote::GetCheckedEnharmonics() const` | [432](432-EMROTS.CPP.md) |
+
+</details>

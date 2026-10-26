@@ -13,6 +13,9 @@
 | Linkage | hidden 16, file-local 5 |
 | Main owners | `ahLibFConv::MMFile` 10, `edb` 8, `edb::FinaleCheckOldDetailTagsTest` 2, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 13 objects: function-local static 5, guard variable 4, qualified variable 3, vtable 1 |
+| Data bytes | 40 exact, plus at most 1,013 more |
+| Exception tables | 6 (124 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -41,3 +44,41 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1007261d0` | 16 | namespace function | file-local | `edb::NewOldCmpFunc(void const*, void const*)` |
 | `0x1007261e0` | 108 | constructor | hidden | `edb::FinaleCheckOldDetailTagsTest::FinaleCheckOldDetailTagsTest()` |
 | `0x10072624c` | 60 | static initializer | file-local | `__GLOBAL__sub_I_dtailtag.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028fc0c8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::FinaleCheckOldDetailTagsTest` | used by code in this file only | 1 function (`edb::FinaleCheckOldDetailTagsTest::FinaleCheckOldDetailTagsTest`) | 1 group, 3 slots; see Classes |
+| `0x102959290` | ≤ 464 | `__DATA,__data` | qualified variable | file-local | `edb::OldToNewDetailTagList` | used only by code in this file | 3 functions (`edb::OldToNewDetailTag`, `edb::InitDetailTagLists`, …) |  |
+| `0x102b8c570` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `edb::OldToNewDetailTag(short, bool)::init` | static in `edb::OldToNewDetailTag(short, bool)` | 1 function (`edb::OldToNewDetailTag`): write 1 at +0x0 | zero-filled |
+| `0x102b8c578` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for edb::OldToNewDetailTag(short, bool)::init` | static in `edb::OldToNewDetailTag(short, bool)` | 1 function (`edb::OldToNewDetailTag`) | zero-filled |
+| `0x102b8c580` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `edb::GetOldDetailTag(int)::init` | static in `edb::GetOldDetailTag(int)` | 1 function (`edb::GetOldDetailTag`): write 1 at +0x0 | zero-filled |
+| `0x102b8c588` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for edb::GetOldDetailTag(int)::init` | static in `edb::GetOldDetailTag(int)` | 1 function (`edb::GetOldDetailTag`) | zero-filled |
+| `0x102b8c590` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `edb::GetOldDetailTagCount()::init` | static in `edb::GetOldDetailTagCount()` | 1 function (`edb::GetOldDetailTagCount`): write 1 at +0x0 | zero-filled |
+| `0x102b8c598` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for edb::GetOldDetailTagCount()::init` | static in `edb::GetOldDetailTagCount()` | 1 function (`edb::GetOldDetailTagCount`) | zero-filled |
+| `0x102b8c5a0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `edb::NewToOldDetailTag(short, bool)::init` | static in `edb::NewToOldDetailTag(short, bool)` | 1 function (`edb::NewToOldDetailTag`): write 1 at +0x0 | zero-filled |
+| `0x102b8c5a8` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for edb::NewToOldDetailTag(short, bool)::init` | static in `edb::NewToOldDetailTag(short, bool)` | 1 function (`edb::NewToOldDetailTag`) | zero-filled |
+| `0x102b8c5b0` | ≤ 460 | `__DATA,__bss` | qualified variable | file-local | `edb::NewToOldDetailTagList` | used only by code in this file | 2 functions (`edb::InitDetailTagLists`, `edb::NewToOldDetailTag`) | zero-filled |
+| `0x102b8c77c` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `edb::InitDetailTagLists()::inited` | static in `edb::InitDetailTagLists()` | 1 function (`edb::InitDetailTagLists`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc4248` | ≤ 24 | `__DATA,__common` | qualified variable | hidden | `edb::FinaleCheckOldDetailTagsInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_dtailtag.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `edb::FinaleCheckOldDetailTagsTest`
+
+Vtable `0x1028fc0c8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `edb::FinaleCheckOldDetailTagsTest::run(TestResult&)` | [428](428-dtailtag.cpp.md) |
+
+</details>

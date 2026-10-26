@@ -13,6 +13,9 @@
 | Linkage | hidden 90, file-local 21 |
 | Main owners | `LyricOptions` 41, `std::__1` 11, `std::__1::__function` 10, `LY_SYLL_POS_STYLE` 6, (unqualified) 5 |
 | Cold parts at the end of the code | 6 (216 bytes) |
+| Data placed here | 67 objects: file-local static 21, function-local static 19, qualified variable 4, static member 17, typeinfo 4, vtable 2 |
+| Data bytes | 256 exact, plus at most 1,449 more |
+| Exception tables | 41 (1,808 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -136,7 +139,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b18ca4` | 36 | cold clone | file-local | `LyricOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&) (.cold.1)`<br>part of `0x1007aa2a8` |
 | `0x100b18cc8` | 36 | cold clone | file-local | `LyricOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&) (.cold.2)`<br>part of `0x1007aa2a8` |
@@ -144,3 +147,120 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b18d10` | 36 | cold clone | file-local | `LyricOptions::CreateLyricOptions(MarkupElement const&, void*) (.cold.1)`<br>part of `0x1007ab588` |
 | `0x100b18d34` | 36 | cold clone | file-local | `LyricOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.1)`<br>part of `0x1007ab800` |
 | `0x100b18d58` | 36 | cold clone | file-local | `LyricOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.2)`<br>part of `0x1007ab800` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102870674` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 6 functions (`LyricAutoNumTypeMarkup::CreateMarkupMap`, `LyricSyllPosTypeMarkup::CreateMarkupMap`, …) |  |
+| `0x1028ffd48` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*)>, ENIGMA_ERROR (LIBFILE&, void*)>` | used by code in this file only | 3 functions (`std::__1::function<ENIGMA_ERROR`, `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>`, …) | 1 group, 9 slots; see Classes |
+| `0x1028ffda0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*)>, ENIGMA_ERROR (LIBFILE&, void*)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<ENIGMA_ERROR (LIBFILE&, void*)>` (public) |
+| `0x1028ffdb8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*)` | used by code in this file only | 2 functions (`std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>`, `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>`) | no base |
+| `0x1028ffdc8` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*)>, ENIGMA_ERROR (LIBFILE&, void const*)>` | used by code in this file only | 3 functions (`std::__1::function<ENIGMA_ERROR`, `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>`, …) | 1 group, 9 slots; see Classes |
+| `0x1028ffe20` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*)>, ENIGMA_ERROR (LIBFILE&, void const*)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<ENIGMA_ERROR (LIBFILE&, void const*)>` (public) |
+| `0x1028ffe38` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*)` | used by code in this file only | 2 functions (`std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>`, `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>`) | no base |
+| `0x102b8f148` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f158` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f168` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f178` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f188` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f198` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f1a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f1b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f1c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f1d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f1e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f1f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f208` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f218` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f228` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f238` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f248` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f258` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f268` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f278` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f288` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b8f298` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyricAutoNumStagger` | used only by code in this file | 3 functions (`LyricAutoNumTypeMarkup::CreateMarkupMap`, `LyricAutoNumTypeMarkup::GetMarkupTextFromLyricAutoNumType`, …) | zero-filled |
+| `0x102b8f2b8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyricAutoNumAlign` | used only by code in this file | 3 functions (`LyricAutoNumTypeMarkup::CreateMarkupMap`, `LyricAutoNumTypeMarkup::GetMarkupTextFromLyricAutoNumType`, …) | zero-filled |
+| `0x102b8f2d8` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyricSyllPosTypeDefault` | used only by code in this file | 3 functions (`LyricSyllPosTypeMarkup::CreateMarkupMap`, `LyricSyllPosTypeMarkup::GetMarkupTextFromLyricSyllPosType`, …) | zero-filled |
+| `0x102b8f2f0` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyricSyllPosTypeWordExt` | used only by code in this file | 3 functions (`LyricSyllPosTypeMarkup::CreateMarkupMap`, `LyricSyllPosTypeMarkup::GetMarkupTextFromLyricSyllPosType`, …) | zero-filled |
+| `0x102b8f308` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyricSyllPosTypeFirst` | used only by code in this file | 3 functions (`LyricSyllPosTypeMarkup::CreateMarkupMap`, `LyricSyllPosTypeMarkup::GetMarkupTextFromLyricSyllPosType`, …) | zero-filled |
+| `0x102b8f320` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyricSyllPosTypeSystemStart` | used only by code in this file | 3 functions (`LyricSyllPosTypeMarkup::CreateMarkupMap`, `LyricSyllPosTypeMarkup::GetMarkupTextFromLyricSyllPosType`, …) | zero-filled |
+| `0x102b8f338` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SmartHyphenStartAlways` | used only by code in this file | 3 functions (`SmartHyphenStartMarkup::CreateMarkupMap`, `SmartHyphenStartMarkup::GetMarkupTextFromSmartHyphenStart`, …) | zero-filled |
+| `0x102b8f358` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SmartHyphenStartSometimes` | used only by code in this file | 3 functions (`SmartHyphenStartMarkup::CreateMarkupMap`, `SmartHyphenStartMarkup::GetMarkupTextFromSmartHyphenStart`, …) | zero-filled |
+| `0x102b8f378` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::SmartHyphenStartNever` | used only by code in this file | 3 functions (`SmartHyphenStartMarkup::CreateMarkupMap`, `SmartHyphenStartMarkup::GetMarkupTextFromSmartHyphenStart`, …) | zero-filled |
+| `0x102b8f398` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::WordExtConnectDefaultStart` | used only by code in this file | 3 functions (`WordExtConnectIdxMarkup::CreateMarkupMap`, `WordExtConnectIdxMarkup::GetMarkupTextFromWordExtConnectIdx`, …) | zero-filled |
+| `0x102b8f3b0` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::WordExtConnectDefaultEnd` | used only by code in this file | 3 functions (`WordExtConnectIdxMarkup::CreateMarkupMap`, `WordExtConnectIdxMarkup::GetMarkupTextFromWordExtConnectIdx`, …) | zero-filled |
+| `0x102b8f3c8` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::WordExtConnectSystemStart` | used only by code in this file | 3 functions (`WordExtConnectIdxMarkup::CreateMarkupMap`, `WordExtConnectIdxMarkup::GetMarkupTextFromWordExtConnectIdx`, …) | zero-filled |
+| `0x102b8f3e0` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::WordExtConnectSystemEnd` | used only by code in this file | 3 functions (`WordExtConnectIdxMarkup::CreateMarkupMap`, `WordExtConnectIdxMarkup::GetMarkupTextFromWordExtConnectIdx`, …) | zero-filled |
+| `0x102b8f3f8` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::WordExtConnectDottedEnd` | used only by code in this file | 3 functions (`WordExtConnectIdxMarkup::CreateMarkupMap`, `WordExtConnectIdxMarkup::GetMarkupTextFromWordExtConnectIdx`, …) | zero-filled |
+| `0x102b8f410` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::WordExtConnectDurationEnd` | used only by code in this file | 3 functions (`WordExtConnectIdxMarkup::CreateMarkupMap`, `WordExtConnectIdxMarkup::GetMarkupTextFromWordExtConnectIdx`, …) | zero-filled |
+| `0x102b8f428` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::WordExtConnectOneEntryEnd` | used only by code in this file | 3 functions (`WordExtConnectIdxMarkup::CreateMarkupMap`, `WordExtConnectIdxMarkup::GetMarkupTextFromWordExtConnectIdx`, …) | zero-filled |
+| `0x102b8f440` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::WordExtConnectZeroLengthEnd` | used only by code in this file | 3 functions (`WordExtConnectIdxMarkup::CreateMarkupMap`, `WordExtConnectIdxMarkup::GetMarkupTextFromWordExtConnectIdx`, …) | zero-filled |
+| `0x102b8f458` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::WordExtConnectZeroOffset` | used only by code in this file | 3 functions (`WordExtConnectIdxMarkup::CreateMarkupMap`, `WordExtConnectIdxMarkup::GetMarkupTextFromWordExtConnectIdx`, …) | zero-filled |
+| `0x102b8f470` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundHyphenChar` | used only by code in this file | 2 functions (`LyricOptions::SetHyphenChar`, `LyricOptions::CreateLyricOptions`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc4a50` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `LyricOptionsTags::instance` | used by code in this file only | 1 function (`LyricOptionsTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc4a58` | ≤ 24 | `__DATA,__common` | static member | hidden | `LyricAutoNumTypeMarkup::m_markupMap` | used by code in this file only | 2 functions (`LyricOptions::SetLyricAutoNumType`, `__GLOBAL__sub_I_LyricOptions.cpp`) | zero-filled |
+| `0x102bc4a70` | ≤ 48 | `__DATA,__common` | static member | hidden | `LyricAutoNumTypeMarkup::m_markupEnumReader` | most functions of `LyricAutoNumTypeMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `LyricOptions::SetLyricAutoNumType`, …) | zero-filled |
+| `0x102bc4aa0` | ≤ 24 | `__DATA,__common` | static member | hidden | `LyricSyllPosTypeMarkup::m_markupMap` | used by code in this file only | 2 functions (`LyricOptions::SetLyricSyllPosStyle`, `__GLOBAL__sub_I_LyricOptions.cpp`) | zero-filled |
+| `0x102bc4ab8` | ≤ 48 | `__DATA,__common` | static member | hidden | `LyricSyllPosTypeMarkup::m_markupEnumReader` | most functions of `LyricSyllPosTypeMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `LyricOptions::SetLyricSyllPosStyle`, …) | zero-filled |
+| `0x102bc4ae8` | ≤ 24 | `__DATA,__common` | static member | hidden | `SmartHyphenStartMarkup::m_markupMap` | used by code in this file only | 2 functions (`LyricOptions::SetSmartHyphenStart`, `__GLOBAL__sub_I_LyricOptions.cpp`) | zero-filled |
+| `0x102bc4b00` | ≤ 48 | `__DATA,__common` | static member | hidden | `SmartHyphenStartMarkup::m_markupEnumReader` | most functions of `SmartHyphenStartMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `LyricOptions::SetSmartHyphenStart`, …) | zero-filled |
+| `0x102bc4b30` | ≤ 24 | `__DATA,__common` | static member | hidden | `WordExtConnectIdxMarkup::m_markupMap` | used by code in this file only | 2 functions (`LyricOptions::SetWordExtConnectStyle`, `__GLOBAL__sub_I_LyricOptions.cpp`) | zero-filled |
+| `0x102bc4b48` | ≤ 48 | `__DATA,__common` | static member | hidden | `WordExtConnectIdxMarkup::m_markupEnumReader` | most functions of `WordExtConnectIdxMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `LyricOptions::SetWordExtConnectStyle`, …) | zero-filled |
+| `0x102bc4b78` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `LY_SYLL_POS_STYLE::markupReader` | most functions of `LY_SYLL_POS_STYLE` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `LyricOptions::SetLyricSyllPosStyle`, …) | zero-filled |
+| `0x102bc4bc0` | ≤ 24 | `__DATA,__common` | static member | hidden | `LY_SYLL_POS_STYLE::m_markupMap` | used by code in this file only | 2 functions (`LY_SYLL_POS_STYLE::GetLySyllPosStyleSetterFromTag`, `__GLOBAL__sub_I_LyricOptions.cpp`) | zero-filled |
+| `0x102bc4bd8` | ≤ 6 | `__DATA,__common` | static member | hidden | `LyricOptions::s_kDefaultAlternateHyphenFont` | most functions of `LyricOptions` are here | 3 functions (`NumericGlobalLibraryReader::ConvertOlderLibraryIfNeeded`, `LyricOptions::Reset`, …): read 2 at +0x0; read 4 at +0x0; write 4 at +0x0; read 2 at +0x2; read 2 at +0x4; write 2 at +0x4 | zero-filled |
+| `0x102bc4bde` | ≤ 2 | `__DATA,__common` | static member | hidden | `LyricOptions::s_kDefaultWordExtLineWidth` | used by code in this file only | 2 functions (`LyricOptions::Reset`, `__GLOBAL__sub_I_LyricOptions.cpp`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bc4be0` | ≤ 32 | `__DATA,__common` | static member | hidden | `LyricOptions::s_kDefaultLyricSyllPosStyles` | used by code in this file only | 2 functions (`LyricOptions::Reset`, `__GLOBAL__sub_I_LyricOptions.cpp`): write 16 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x102bc4c00` | ≤ 56 | `__DATA,__common` | static member | hidden | `LyricOptions::s_kDefaultWordExtConnectStyles` | used by code in this file only | 2 functions (`LyricOptions::Reset`, `__GLOBAL__sub_I_LyricOptions.cpp`): write 32 at +0x0; write 16 at +0x20; write 4 at +0x30; write 2 at +0x34 | zero-filled |
+| `0x102bc4c38` | ≤ 12 | `__DATA,__common` | static member | hidden | `LyricOptions::s_kDefaultHyphenConnectStyles` | used by code in this file only | 1 function (`__GLOBAL__sub_I_LyricOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102bc4c44` | ≤ 12 | `__DATA,__common` | static member | hidden | `LyricOptions::s_hyphenConnectStyles` | most functions of `LyricOptions` are here | 3 functions (`SmartShape::SetHyphenOffset`, `EPOINT_ANCHOR::GetHyphenLyricConnectPt`, …) | zero-filled |
+| `0x102bc4c50` | ≤ 24 | `__DATA,__common` | static member | hidden | `LyricOptions::s_libIOItems` | used by code in this file only | 4 functions (`LyricOptions::InitializeLibIOList`, `LyricOptions::ReadLibRecord`, …): write 16 at +0x0; read 8 at +0x8; read 8 at +0x10; write 8 at +0x10 | zero-filled |
+| `0x102bc4c68` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `LyricOptions::markupReader` | most functions of `LyricOptions` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `LyricOptions::CreateLyricOptions`, …) | zero-filled |
+| `0x102bc4cb0` | ≤ 24 | `__DATA,__common` | static member | hidden | `LyricOptions::m_markupMap` | used by code in this file only | 2 functions (`LyricOptions::GetLyricOptionsSetterFromTag`, `__GLOBAL__sub_I_LyricOptions.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*)>, ENIGMA_ERROR (LIBFILE&, void*)>`
+
+Vtable `0x1028ffd48`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<ENIGMA_ERROR (LIBFILE&, void*)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*)>, ENIGMA_ERROR (LIBFILE&, void*)>::__clone() const` | [463](463-LyricOptions.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*)>, ENIGMA_ERROR (LIBFILE&, void*)>::__clone(std::__1::__function::__base<ENIGMA_ERROR (LIBFILE&, void*)>*) const` | [463](463-LyricOptions.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*)>, ENIGMA_ERROR (LIBFILE&, void*)>::operator()(LIBFILE&, void*&&)` | [463](463-LyricOptions.cpp.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*)>, ENIGMA_ERROR (LIBFILE&, void*)>::target(std::type_info const&) const` | [463](463-LyricOptions.cpp.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void*)>, ENIGMA_ERROR (LIBFILE&, void*)>::target_type() const` | [463](463-LyricOptions.cpp.md) |
+
+</details>
+### `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*)>, ENIGMA_ERROR (LIBFILE&, void const*)>`
+
+Vtable `0x1028ffdc8`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<ENIGMA_ERROR (LIBFILE&, void const*)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*)>, ENIGMA_ERROR (LIBFILE&, void const*)>::__clone() const` | [463](463-LyricOptions.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*)>, ENIGMA_ERROR (LIBFILE&, void const*)>::__clone(std::__1::__function::__base<ENIGMA_ERROR (LIBFILE&, void const*)>*) const` | [463](463-LyricOptions.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*)>, ENIGMA_ERROR (LIBFILE&, void const*)>::operator()(LIBFILE&, void const*&&)` | [463](463-LyricOptions.cpp.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*)>, ENIGMA_ERROR (LIBFILE&, void const*)>::target(std::type_info const&) const` | [463](463-LyricOptions.cpp.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*), std::__1::allocator<LibIOItem::LibIOItem<FinUString>(FinUString, unsigned long)::'lambda'(LIBFILE&, void const*)>, ENIGMA_ERROR (LIBFILE&, void const*)>::target_type() const` | [463](463-LyricOptions.cpp.md) |
+
+</details>

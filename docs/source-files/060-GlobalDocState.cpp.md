@@ -13,6 +13,9 @@
 | Linkage | hidden 240, file-local 18 |
 | Main owners | `CQuartzContextImpl` 136, (unqualified) 47, `MIDI_DEV` 9, `CQuartzImage` 8, `CQuartzBitmapContext` 6 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 25 objects: file-local static 5, global 1, qualified variable 1, static member 1, typeinfo 6, typeinfo name 6, vtable 5 |
+| Data bytes | 2,098 exact, plus at most 96 more |
+| Exception tables | 25 (568 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -278,3 +281,311 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1000fc200` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
 | `0x1000fc22c` | 96 | library | hidden | `std::__1::deque<GlobalDocState*, std::__1::allocator<GlobalDocState*>>::pop_back()` |
 | `0x1000fc28c` | 40 | static initializer | file-local | `__GLOBAL__sub_I_GlobalDocState.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c29d30` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CQuartzContextImpl` | most functions of `CQuartzContextImpl` are here |  | `18CQuartzContextImpl` |
+| `0x100c29d45` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CQuartzContext` | lies between data placed in this file |  | `14CQuartzContext` |
+| `0x100c29d56` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CQuartzBitmapContext` | most functions of `CQuartzBitmapContext` are here |  | `20CQuartzBitmapContext` |
+| `0x100c29d6d` | 42 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::HomeUploadedDocumentNoSharePage` | most functions of `fcdlg::HomeUploadedDocumentNoSharePage` are here |  | `N5fcdlg31HomeUploadedDocumentNoSharePageE` |
+| `0x100c29d9f` | 10 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MIDI_DEV` | most functions of `MIDI_DEV` are here |  | `8MIDI_DEV` |
+| `0x100c29da9` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for GlobalDocState` | most functions of `GlobalDocState` are here |  | `14GlobalDocState` |
+| `0x1028d1aa8` | 1,040 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CQuartzContextImpl` | used by code in this file only | 2 functions (`CQuartzContextImpl::CQuartzContextImpl`, `CQuartzContextImpl::~CQuartzContextImpl`) | 1 group, 128 slots; see Classes |
+| `0x1028d1eb8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CQuartzBitmapContext` | used by code in this file only | 3 functions (`CQuartzBitmapContext::CQuartzBitmapContext`, `CQuartzBitmapContext::CQuartzBitmapContext`, …) | 1 group, 2 slots; see Classes |
+| `0x1028d1ed8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CQuartzContext` | lies between data placed in this file |  | no base |
+| `0x1028d1ee8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CQuartzContextImpl` | most functions of `CQuartzContextImpl` are here |  | single base: `CQuartzContext` (public) |
+| `0x1028d1f00` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CQuartzBitmapContext` | most functions of `CQuartzBitmapContext` are here |  | no base |
+| `0x1028d1f10` | 688 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::HomeUploadedDocumentNoSharePage` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 312) | 1 function (`fcdlg::MusicSharingDialog::InitializePageLayoutMap`) | 1 group, 84 slots; see Classes |
+| `0x1028d21c0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::HomeUploadedDocumentNoSharePage` | most functions of `fcdlg::HomeUploadedDocumentNoSharePage` are here |  | single base: `fcdlg::MusicSharingPropertyPageLayout` (public) |
+| `0x1028d21d8` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MIDI_DEV` | used by code in this file only | 1 function (`MIDI_DEV::MIDI_DEV`) | 1 group, 5 slots; see Classes |
+| `0x1028d2210` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MIDI_DEV` | most functions of `MIDI_DEV` are here |  | single base: `FINOBJECT` (public) |
+| `0x1028d2228` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for GlobalDocState` | used by code in this file only | 2 functions (`GlobalDocState::GlobalDocState`, `GlobalDocState::~GlobalDocState`) | 1 group, 2 slots; see Classes |
+| `0x1028d2248` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for GlobalDocState` | most functions of `GlobalDocState` are here |  | no base |
+| `0x1029544c8` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `sentinelcolor` | used only by code in this file | 2 functions (`CQuartzContextImpl::CQuartzContextImpl`, `CQuartzContextImpl::InitForNSView`) |  |
+| `0x1029544d0` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `shouldAntialias` | used only by code in this file | 5 functions (`CQuartzContextImpl::CQuartzContextImpl`, `CQuartzContextImpl::InitForNSView`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x1029544d8` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `MusicViewUpdater::updateMusicView` | used by code in this file only | 1 function (`UpdateMusicView`): read 8 at +0x0 | 1 pointer: +0x0 function `MusicViewUpdater::UpdateMusicView(unsigned short)` |
+| `0x1029544e0` | ≤ 8 | `__DATA,__data` | global | hidden | `_setRebuildCodePtr` | used by code in this file only | 1 function (`GetCurrentMusicWindowRebuildCode`): read 8 at +0x0 | 1 pointer: +0x0 function `Production_GetCurrentMusicWindowRebuildCode()` |
+| `0x1029623e8` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `bAntiAliasBarlines` | used only by code in this file | 2 functions (`GetAntiAliasBarlines`, `SetAntiAliasBarlines`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029623e9` | ≤ 7 | `__DATA,__bss` | file-local static | file-local | `bAntiAliasStafflines` | used only by code in this file | 2 functions (`GetAntiAliasStafflines`, `SetAntiAliasStafflines`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029623f0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `BitmapContext` | used only by code in this file | 1 function (`StQuartzContext::StQuartzContext`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbc2b8` | ≤ 48 | `__DATA,__common` | static member | hidden | `GlobalDocState::m_stack` | used by code in this file only | 3 functions (`GlobalDocState::push`, `GlobalDocState::pop`, …): write 16 at +0x0; read 8 at +0x8; write 32 at +0x10; read 16 at +0x20 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `CQuartzContextImpl`
+
+Vtable `0x1028d1aa8`, 1,040 bytes, 1 group(s), 128 slot(s). Typeinfo: single base: `CQuartzContext` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CQuartzContextImpl::~CQuartzContextImpl()` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 1 | function `CQuartzContextImpl::~CQuartzContextImpl()` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 2 | function `CQuartzContextImpl::InitForNSView(CGContext*, CGRect, double)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 3 | function `CQuartzContextImpl::SetFlushOnDestruct(bool)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 4 | function `CQuartzContextImpl::GetFlushOnDestruct() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 5 | function `CQuartzContextImpl::GetCGContext() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 6 | function `CQuartzContextImpl::GetPortRect() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 7 | function `CQuartzContextImpl::SetPortRect(EHRECT const&)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 8 | function `CQuartzContextImpl::UpdateTranslate()` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 9 | function `CQuartzContextImpl::SaveGState()` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 10 | function `CQuartzContextImpl::RestoreGState()` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 11 | function `CQuartzContextImpl::ScaleCTM(double, double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 12 | function `CQuartzContextImpl::TranslateCTM(double, double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 13 | function `CQuartzContextImpl::RotateCTM(double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 14 | function `CQuartzContextImpl::ConcatCTM(CGAffineTransform) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 15 | function `CQuartzContextImpl::GetCTM() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 16 | function `CQuartzContextImpl::SetPrintingPageHeight(double)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 17 | function `CQuartzContextImpl::SetLineWidth(double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 18 | function `CQuartzContextImpl::SetLineCap(CGLineCap) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 19 | function `CQuartzContextImpl::SetLineJoin(CGLineJoin) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 20 | function `CQuartzContextImpl::SetMiterLimit(double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 21 | function `CQuartzContextImpl::SetLineDash(double, double const*, unsigned long) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 22 | function `CQuartzContextImpl::SetFlatness(double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 23 | function `CQuartzContextImpl::SetAlpha(double)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 24 | function `CQuartzContextImpl::BeginPath() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 25 | function `CQuartzContextImpl::MoveTo(double, double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 26 | function `CQuartzContextImpl::MoveTo(DPOINT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 27 | function `CQuartzContextImpl::MoveTo(Efix32POINT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 28 | function `CQuartzContextImpl::MoveToQD(EHPOINT) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 29 | function `CQuartzContextImpl::MoveToQD(double, double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 30 | function `CQuartzContextImpl::AddLineTo(double, double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 31 | function `CQuartzContextImpl::AddLineTo(DPOINT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 32 | function `CQuartzContextImpl::AddLineTo(Efix32POINT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 33 | function `CQuartzContextImpl::AddLineToQD(EHPOINT) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 34 | function `CQuartzContextImpl::AddLineToQD(double, double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 35 | function `CQuartzContextImpl::AddCurveTo(DPOINT const&, DPOINT const&, DPOINT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 36 | function `CQuartzContextImpl::AddCurveToQD(int, int, int, int, int, int) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 37 | function `CQuartzContextImpl::AddQuadCurveToQD(double, double, double, double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 38 | function `CQuartzContextImpl::ClosePath() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 39 | function `CQuartzContextImpl::AddRect(CGRect const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 40 | function `CQuartzContextImpl::AddRect(EDRECT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 41 | function `CQuartzContextImpl::AddRect(Efix32RECT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 42 | function `CQuartzContextImpl::AddRectQD(EHRECT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 43 | function `CQuartzContextImpl::AddArc(double, double, double, double, double, int) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 44 | function `CQuartzContextImpl::AddArcQD(double, double, double, double, double, int) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 45 | function `CQuartzContextImpl::IsPathEmpty() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 46 | function `CQuartzContextImpl::DrawPath(CGPathDrawingMode) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 47 | function `CQuartzContextImpl::FillPath() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 48 | function `CQuartzContextImpl::StrokePath() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 49 | function `CQuartzContextImpl::FillRect(CGRect const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 50 | function `CQuartzContextImpl::FillRect(EDRECT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 51 | function `CQuartzContextImpl::FillRect(Efix32RECT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 52 | function `CQuartzContextImpl::FillRectQD(EHRECT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 53 | function `CQuartzContextImpl::StrokeRect(CGRect const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 54 | function `CQuartzContextImpl::StrokeRect(EDRECT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 55 | function `CQuartzContextImpl::StrokeRectQD(EHRECT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 56 | function `CQuartzContextImpl::StrokeRectWithWidth(CGRect const&, double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 57 | function `CQuartzContextImpl::StrokeRectWithWidth(EDRECT const&, double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 58 | function `CQuartzContextImpl::StrokeRectWithWidthQD(EHRECT const&, int) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 59 | function `CQuartzContextImpl::ClearRect(CGRect const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 60 | function `CQuartzContextImpl::ClearRect(EDRECT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 61 | function `CQuartzContextImpl::ClearRectQD(EHRECT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 62 | function `CQuartzContextImpl::Clip() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 63 | function `CQuartzContextImpl::EOClip() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 64 | function `CQuartzContextImpl::ClipToRect(CGRect const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 65 | function `CQuartzContextImpl::ClipToRect(EDRECT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 66 | function `CQuartzContextImpl::ClipToRect(Efix32RECT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 67 | function `CQuartzContextImpl::ClipToRectQD(EHRECT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 68 | function `CQuartzContextImpl::GetClipBoundingBox(CGRect&)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 69 | function `CQuartzContextImpl::GetClipBoundingBox(ERECT&)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 70 | function `CQuartzContextImpl::GetClipBoundingBox(EDRECT&)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 71 | function `CQuartzContextImpl::GetClipBoundingBoxQD(EHRECT&)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 72 | function `CQuartzContextImpl::SetFillColor(double const*)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 73 | function `CQuartzContextImpl::SetFillColor(ECOLOR const&)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 74 | function `CQuartzContextImpl::SetStrokeColor(double const*)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 75 | function `CQuartzContextImpl::SetStrokeColor(ECOLOR const&)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 76 | function `CQuartzContextImpl::SetGrayFillColor(double, double)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 77 | function `CQuartzContextImpl::SetGrayStrokeColor(double, double)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 78 | function `CQuartzContextImpl::SetBlendMode(CGBlendMode)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 79 | function `CQuartzContextImpl::DrawImage(int, int, int, int, CQuartzImage const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 80 | function `CQuartzContextImpl::DrawImageQD(EHRECT const&, CQuartzImage const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 81 | function `CQuartzContextImpl::DrawImageQD(EDRECT const&, CQuartzImage const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 82 | function `CQuartzContextImpl::DrawSubImageQD(CQuartzImage const&, EHRECT const&, EHRECT const&, double)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 83 | function `CQuartzContextImpl::DrawTiledImageQD(EDRECT const&, CQuartzImage const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 84 | function `CQuartzContextImpl::SetTextPosition(double, double)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 85 | function `CQuartzContextImpl::SetTextPosition(DPOINT const&)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 86 | function `CQuartzContextImpl::SetTextDrawingMode(CGTextDrawingMode)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 87 | function `CQuartzContextImpl::DrawPDFDocument(int, int, int, int, CGPDFDocument*, int) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 88 | function `CQuartzContextImpl::Synchronize() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 89 | function `CQuartzContextImpl::SetShouldAntialias(bool) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 90 | function `CQuartzContextImpl::GetData() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 91 | function `CQuartzContextImpl::GetWidth() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 92 | function `CQuartzContextImpl::GetHeight() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 93 | function `CQuartzContextImpl::GetBitsPerComponent() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 94 | function `CQuartzContextImpl::GetBitsPerPixel() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 95 | function `CQuartzContextImpl::GetBytesPerRow() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 96 | function `CQuartzContextImpl::GetColorSpace() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 97 | function `CQuartzContextImpl::GetAlphaInfo() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 98 | function `CQuartzContextImpl::TranslateCTM(int, int) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 99 | function `CQuartzContextImpl::TranslateCTM(Efix32POINT&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 100 | function `CQuartzContextImpl::EHRECTtoCGRect(EHRECT const&, CGRect&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 101 | function `CQuartzContextImpl::CGRectToEHRECT(CGRect const&, EHRECT&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 102 | function `CQuartzContextImpl::CGRectToDunitDoubleRECT(CGRect const&, DunitDoubleRECT&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 103 | function `CQuartzContextImpl::SetColor(ECOLOR const&)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 104 | function `CQuartzContextImpl::SetInterpolatedColor(short, bool)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 105 | function `CQuartzContextImpl::GetStrokeColor(ECOLOR&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 106 | function `CQuartzContextImpl::GetFillColor(ECOLOR&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 107 | function `CQuartzContextImpl::UpdateScaling()` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 108 | function `CQuartzContextImpl::UpdatePen(bool)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 109 | function `CQuartzContextImpl::GetXDisp() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 110 | function `CQuartzContextImpl::GetYDisp() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 111 | function `CQuartzContextImpl::GetHIThemeOrientation() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 112 | function `CQuartzContextImpl::GetBackingScaleFactor() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 113 | function `CQuartzContextImpl::ClipRectToCGRect(ERECT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 114 | function `CQuartzContextImpl::QDxToCGx(short) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 115 | function `CQuartzContextImpl::QDyToCGy(short) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 116 | function `CQuartzContextImpl::QDxToCGx(int) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 117 | function `CQuartzContextImpl::QDyToCGy(int) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 118 | function `CQuartzContextImpl::CGxToQDx(int) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 119 | function `CQuartzContextImpl::CGyToQDy(int) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 120 | function `CQuartzContextImpl::CGxToQDx(double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 121 | function `CQuartzContextImpl::CGyToQDy(double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 122 | function `CQuartzContextImpl::QDxToCGx(double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 123 | function `CQuartzContextImpl::QDyToCGy(double) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 124 | function `CQuartzContextImpl::xformEDToCG(DPOINT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 125 | function `CQuartzContextImpl::xformEFToCG(DPOINT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 126 | function `CQuartzContextImpl::xformCGToED(DPOINT const&) const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 127 | function `CQuartzContextImpl::IsCMYKColorSpace() const` | [60](060-GlobalDocState.cpp.md) |
+
+</details>
+### `CQuartzBitmapContext`
+
+Vtable `0x1028d1eb8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CQuartzBitmapContext::~CQuartzBitmapContext()` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 1 | function `CQuartzBitmapContext::~CQuartzBitmapContext()` | [60](060-GlobalDocState.cpp.md) |
+
+</details>
+### `fcdlg::HomeUploadedDocumentNoSharePage`
+
+Vtable `0x1028d1f10`, 688 bytes, 1 group(s), 84 slot(s). Typeinfo: single base: `fcdlg::MusicSharingPropertyPageLayout` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::HomeUploadedDocumentNoSharePage::~HomeUploadedDocumentNoSharePage()` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 1 | function `fcdlg::HomeUploadedDocumentNoSharePage::~HomeUploadedDocumentNoSharePage()` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 2 | function `fcdlg::FCMacDialog::DoModal()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::FCMacDialog::DoModeless(EWND)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 4 | function `fcdlg::FCMacDialog::EndModeless()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 5 | function `fcdlg::FCMacPropertyPage::OnCancel()` | [2](002-findata.cpp.md) |
+| 0 (0) | 6 | function `fcdlg::FCMacPropertyPage::OnOK()` | [2](002-findata.cpp.md) |
+| 0 (0) | 7 | function `fcdlg::HomeUploadedDocumentNoSharePage::OnInitDialog()` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 8 | function `fcdlg::HomeUploadedDocumentNoSharePage::OnWM_COMMAND(int, int, long, long)` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 9 | function `fcdlg::FCMacPropertyPage::OnMacPreDestroy(long)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 10 | function `fcdlg::FCMacDialog::OnMSG(unsigned int, long, long)` | [2](002-findata.cpp.md) |
+| 0 (0) | 11 | function `fcdlg::FCMacDialog::DoDataExchange(void*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 12 | function `fcdlg::FCFinPropertyPage::IsCheckboxChecked(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 13 | function `fcdlg::FCFinPropertyPage::IsRadioButtonChecked(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 14 | function `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 15 | function `fcdlg::FCFinPropertyPage::CheckFCDlgRadioButton(short, short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 16 | function `fcdlg::FCFinPropertyPage::CheckFCDlgButton(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 17 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, char const*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 18 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, char const*, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 19 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, FinString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 20 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, FinUString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 21 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 22 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, icu::UnicodeString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 23 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, __CFString const*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 24 | function `fcdlg::FCFinPropertyPage::GetFCDlgItem(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 25 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, char*, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 26 | function `fcdlg::FCMacDialog::GetFCDlgItemText(short, unsigned short*, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 27 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, FinString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 28 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, FinUString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 29 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 30 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemChar(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 31 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemCharForFont(short, short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 32 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemChar(short, unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 33 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemCharForFont(short, unsigned int, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 34 | function `fcdlg::FCFinPropertyPage::EnableFCDlgItem(short, bool)` | [2](002-findata.cpp.md) |
+| 0 (0) | 35 | function `fcdlg::FCMacPropertyPage::OnReset()` | [2](002-findata.cpp.md) |
+| 0 (0) | 36 | function `fcdlg::FCMacPropertyPage::OnApply()` | [2](002-findata.cpp.md) |
+| 0 (0) | 37 | function `fcdlg::FCMacPropertyPage::OnQueryCancel()` | [2](002-findata.cpp.md) |
+| 0 (0) | 38 | function `fcdlg::FCMacPropertyPage::OnKillActive()` | [2](002-findata.cpp.md) |
+| 0 (0) | 39 | function `fcdlg::FCFinPropertyPage::OnSetActive()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 40 | function `fcdlg::FCMacPropertyPage::OnWizardBack()` | [2](002-findata.cpp.md) |
+| 0 (0) | 41 | function `fcdlg::FCMacPropertyPage::OnWizardNext()` | [2](002-findata.cpp.md) |
+| 0 (0) | 42 | function `fcdlg::FCMacPropertyPage::OnWizardFinish()` | [2](002-findata.cpp.md) |
+| 0 (0) | 43 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemBlank(short, bool)` | [2](002-findata.cpp.md) |
+| 0 (0) | 44 | function `fcdlg::FCFinPropertyPage::IsFCDlgItemBlank(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 45 | function `fcdlg::FCFinPropertyPage::WhichRadioIsChecked(short, short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 46 | function `fcdlg::FCFinPropertyPage::SetFCDlgFocus(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 47 | function `fcdlg::FCFinPropertyPage::ResetFCDlgButton(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 48 | function `fcdlg::FCFinPropertyPage::SetFCDlgButton(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 49 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemTwobyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 50 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemTwobyte(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 51 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUtwobyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 52 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUtwobyte(short, unsigned short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 53 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemFourbyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 54 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemFourbyte(short, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 55 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUfourbyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 56 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUfourbyte(short, unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 57 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemFloat(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 58 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemFloat(short, float, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 59 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemDouble(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 60 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemDouble(short, double, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 61 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemTextLength(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 62 | function `fcdlg::FCFinPropertyPage::SelectFCDlgText(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 63 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemTextLimit(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 64 | function `fcdlg::FCFinPropertyPage::GetEFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 65 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUser(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 66 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEvpu32(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 67 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEvpu16(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 68 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEfix32(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 69 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEfix16(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 70 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUser(short, double, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 71 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 72 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 73 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEfix32(short, int, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 74 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEfix16(short, short, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 75 | function `fcdlg::FCFinPropertyPage::GetControlRect(short, EHRECT&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 76 | function `fcdlg::FCFinPropertyPage::ShowFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 77 | function `fcdlg::FCFinPropertyPage::HideFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 78 | function `fcdlg::FCFinPropertyPage::ShowHideFCDlgControl(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 79 | function `fcdlg::FCFinPropertyPage::UpdateFCDlgControl(short, bool, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 80 | function `fcdlg::FCFinPropertyPage::DisableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 81 | function `fcdlg::FCFinPropertyPage::EnableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 82 | function `fcdlg::FCFinPropertyPage::DestroyFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 83 | function `fcdlg::FCFinPropertyPage::IsFCDlgItemEnabled(short)` | [2](002-findata.cpp.md) |
+
+</details>
+### `MIDI_DEV`
+
+Vtable `0x1028d21d8`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `FINOBJECT` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MIDI_DEV::~MIDI_DEV()` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 1 | function `MIDI_DEV::~MIDI_DEV()` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 2 | function `MIDI_DEV::GetMIDISystemID() const` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 3 | function `MIDI_DEV::GetType()` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 4 | function `MIDI_DEV::CheckConnection()` | [4](004-InternalSound.cpp.md) |
+
+</details>
+### `GlobalDocState`
+
+Vtable `0x1028d2228`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `GlobalDocState::~GlobalDocState()` | [60](060-GlobalDocState.cpp.md) |
+| 0 (0) | 1 | function `GlobalDocState::~GlobalDocState()` | [60](060-GlobalDocState.cpp.md) |
+
+</details>

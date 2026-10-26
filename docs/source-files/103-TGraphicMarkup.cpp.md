@@ -13,6 +13,9 @@
 | Linkage | hidden 64, file-local 9 |
 | Main owners | `TGRAPHIC` 41, `std::__1` 4, `std::__1::__tree<std::__1::__value_type<FinString, unsigned short>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, unsigned short>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, unsigned short>>>` 4, (unqualified) 3, `GraphicCmpers` 3 |
 | Cold parts at the end of the code | 2 (104 bytes) |
+| Data placed here | 27 objects: function-local static 12, qualified variable 6, static member 9 |
+| Data bytes | 0 exact, plus at most 929 more |
+| Exception tables | 29 (1,100 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -98,7 +101,41 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0a1c8` | 52 | cold clone | file-local | `TENTRY::DrawFlag(FinVector<Efix32BoundRect>&, FinVector<Efix32BoundRect>&, bool) (.cold.1)`<br>part of `0x1001cb47c` |
 | `0x100b0a1fc` | 52 | cold clone | file-local | `SlashGrace(int, int, int, bool, bool) (.cold.1)`<br>part of `0x1001cbaf8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285a103` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 6 functions (`GraphicDisplayMarkup::CreateMarkupMap`, `GraphicHrzAlignMarkup::CreateMarkupMap`, …) |  |
+| `0x1029e6718` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GraphicNone` | used only by code in this file | 9 functions (`GraphicDisplayMarkup::CreateMarkupMap`, `GraphicDisplayMarkup::GetMarkupTextFromGraphicDisplay`, …) | zero-filled |
+| `0x1029e6738` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GraphicDisplayTypeOne` | used only by code in this file | 3 functions (`GraphicDisplayMarkup::CreateMarkupMap`, `GraphicDisplayMarkup::GetMarkupTextFromGraphicDisplay`, …) | zero-filled |
+| `0x1029e6758` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GraphicDisplayTypeAll` | used only by code in this file | 3 functions (`GraphicDisplayMarkup::CreateMarkupMap`, `GraphicDisplayMarkup::GetMarkupTextFromGraphicDisplay`, …) | zero-filled |
+| `0x1029e6778` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GraphicDisplayTypeOdd` | used only by code in this file | 3 functions (`GraphicDisplayMarkup::CreateMarkupMap`, `GraphicDisplayMarkup::GetMarkupTextFromGraphicDisplay`, …) | zero-filled |
+| `0x1029e6798` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GraphicDisplayTypeEven` | used only by code in this file | 3 functions (`GraphicDisplayMarkup::CreateMarkupMap`, `GraphicDisplayMarkup::GetMarkupTextFromGraphicDisplay`, …) | zero-filled |
+| `0x1029e67b8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GraphicAlignLeft` | used only by code in this file | 3 functions (`GraphicHrzAlignMarkup::CreateMarkupMap`, `GraphicHrzAlignMarkup::GetMarkupTextFromGraphicHrzAlign`, …) | zero-filled |
+| `0x1029e67d8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GraphicAlignRight` | used only by code in this file | 3 functions (`GraphicHrzAlignMarkup::CreateMarkupMap`, `GraphicHrzAlignMarkup::GetMarkupTextFromGraphicHrzAlign`, …) | zero-filled |
+| `0x1029e67f8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GraphicAlignCenter` | used only by code in this file | 5 functions (`GraphicHrzAlignMarkup::CreateMarkupMap`, `GraphicHrzAlignMarkup::GetMarkupTextFromGraphicHrzAlign`, …) | zero-filled |
+| `0x1029e6818` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GraphicAlignTop` | used only by code in this file | 3 functions (`GraphicVrtAlignMarkup::CreateMarkupMap`, `GraphicVrtAlignMarkup::GetMarkupTextFromGraphicVrtAlign`, …) | zero-filled |
+| `0x1029e6838` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GraphicAlignBottom` | used only by code in this file | 3 functions (`GraphicVrtAlignMarkup::CreateMarkupMap`, `GraphicVrtAlignMarkup::GetMarkupTextFromGraphicVrtAlign`, …) | zero-filled |
+| `0x1029e6858` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GraphicPosFromMargins` | used only by code in this file | 3 functions (`GraphicPosFromMarkup::CreateMarkupMap`, `GraphicPosFromMarkup::GetMarkupTextFromGraphicPosFrom`, …) | zero-filled |
+| `0x1029e6878` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::GraphicPosFromPaper` | used only by code in this file | 3 functions (`GraphicPosFromMarkup::CreateMarkupMap`, `GraphicPosFromMarkup::GetMarkupTextFromGraphicPosFrom`, …) | zero-filled |
+| `0x102bbd370` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `GraphicTags::instance` | used by code in this file only | 1 function (`GraphicTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbd378` | ≤ 24 | `__DATA,__common` | static member | hidden | `GraphicDisplayMarkup::m_markupMap` | used by code in this file only | 2 functions (`TGRAPHIC::SetDisplayType`, `__GLOBAL__sub_I_TGraphicMarkup.cpp`) | zero-filled |
+| `0x102bbd390` | ≤ 48 | `__DATA,__common` | static member | hidden | `GraphicDisplayMarkup::m_markupEnumReader` | most functions of `GraphicDisplayMarkup` are here | 3 functions (`TGRAPHIC::SetDisplayType`, `__GLOBAL__sub_I_TGraphicMarkup.cpp`, …) | zero-filled |
+| `0x102bbd3c0` | ≤ 24 | `__DATA,__common` | static member | hidden | `GraphicHrzAlignMarkup::m_markupMap` | used by code in this file only | 3 functions (`TGRAPHIC::SetHalign`, `TGRAPHIC::SetRightPgHAlign`, …) | zero-filled |
+| `0x102bbd3d8` | ≤ 48 | `__DATA,__common` | static member | hidden | `GraphicHrzAlignMarkup::m_markupEnumReader` | most functions of `GraphicHrzAlignMarkup` are here | 4 functions (`TGRAPHIC::SetHalign`, `TGRAPHIC::SetRightPgHAlign`, …) | zero-filled |
+| `0x102bbd408` | ≤ 24 | `__DATA,__common` | static member | hidden | `GraphicVrtAlignMarkup::m_markupMap` | used by code in this file only | 3 functions (`TGRAPHIC::SetValign`, `TGRAPHIC::SetRightPgVAlign`, …) | zero-filled |
+| `0x102bbd420` | ≤ 48 | `__DATA,__common` | static member | hidden | `GraphicVrtAlignMarkup::m_markupEnumReader` | most functions of `GraphicVrtAlignMarkup` are here | 4 functions (`TGRAPHIC::SetValign`, `TGRAPHIC::SetRightPgVAlign`, …) | zero-filled |
+| `0x102bbd450` | ≤ 24 | `__DATA,__common` | static member | hidden | `GraphicPosFromMarkup::m_markupMap` | used by code in this file only | 3 functions (`TGRAPHIC::SetPosFrom`, `TGRAPHIC::SetRightPgPosFrom`, …) | zero-filled |
+| `0x102bbd468` | ≤ 48 | `__DATA,__common` | static member | hidden | `GraphicPosFromMarkup::m_markupEnumReader` | most functions of `GraphicPosFromMarkup` are here | 4 functions (`TGRAPHIC::SetPosFrom`, `TGRAPHIC::SetRightPgPosFrom`, …) | zero-filled |
+| `0x102bbd498` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `GraphicCmpers::instance` | used by code in this file only | 3 functions (`GraphicCmpers::AddToMap`, `GraphicCmpers::GetFDescIDFromMap`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbd4a0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `TGRAPHIC::measGraphicMarkupReader` | lies between data placed in this file (other evidence, “most functions of `TGRAPHIC` are here”, pointed to range 545) | 3 functions (`TGRAPHIC::CreateMeasGraphic`, `__GLOBAL__sub_I_TGraphicMarkup.cpp`, …) | zero-filled |
+| `0x102bbd4e8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `TGRAPHIC::pageGraphicMarkupReader` | lies between data placed in this file (other evidence, “most functions of `TGRAPHIC` are here”, pointed to range 545) | 3 functions (`TGRAPHIC::CreatePageGraphic`, `__GLOBAL__sub_I_TGraphicMarkup.cpp`, …) | zero-filled |
+| `0x102bbd530` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `TGRAPHIC::shapeGraphicMarkupReader` | lies between data placed in this file (other evidence, “most functions of `TGRAPHIC` are here”, pointed to range 545) | 3 functions (`TGRAPHIC::CreateShapeGraphic`, `__GLOBAL__sub_I_TGraphicMarkup.cpp`, …) | zero-filled |
+| `0x102bbd578` | ≤ 24 | `__DATA,__common` | static member | hidden | `TGRAPHIC::m_markupMap` | used by code in this file only | 4 functions (`TGRAPHIC::GetMeasGraphicSetterFromTag`, `TGRAPHIC::GetPageGraphicSetterFromTag`, …) | zero-filled |

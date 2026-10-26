@@ -13,6 +13,9 @@
 | Linkage | hidden 12, file-local 1 |
 | Main owners | (unqualified) 13 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 1 object: qualified variable 1 |
+| Data bytes | 0 exact, plus at most 8 more |
+| Exception tables | 3 (100 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -33,3 +36,11 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100424b20` | 36 | C++ function | hidden | `VIH_DoInputSignalMagnitudeCalc(bool)` |
 | `0x100424b44` | 28 | C++ function | hidden | `VIH_PlayTestSound()` |
 | `0x100424b60` | 12 | static initializer | file-local | `__GLOBAL__sub_I_VIH_HelperFunctions.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b724d8` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VIH_HelperFunctions.cpp`) | zero-filled |

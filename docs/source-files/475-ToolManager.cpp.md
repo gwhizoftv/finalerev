@@ -13,6 +13,9 @@
 | Linkage | hidden 22, file-local 6 |
 | Main owners | `ftool::FinaleTool` 18, (unqualified) 6, `ftool::FinaleIsToolSupportedTest` 2, `ftool::FinaleToolManager` 1, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 5 (296 bytes) |
+| Data placed here | 29 objects: block data 1, file-local static 20, qualified variable 1, static member 5, typeinfo 1, vtable 1 |
+| Data bytes | 56 exact, plus at most 408 more |
+| Exception tables | 5 (188 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -53,10 +56,64 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b19440` | 32 | cold clone | file-local | `ftool::FinaleTool::RunCallbackOnGUIThread(ftool::FinaleTool*, void*, std::__1::function<void (void*)>) (.cold.1)`<br>part of `0x1007d1094` |
 | `0x100b19460` | 80 | cold clone | file-local | `ftool::FinaleTool::PublishToolUsageStopEvent(ftool::FINTOOLID) (.cold.1)`<br>part of `0x1007d156c` |
 | `0x100b194b0` | 52 | cold clone | file-local | `ftool::FinaleTool::PublishToolUsageStopEvent(ftool::FINTOOLID) (.cold.2)`<br>part of `0x1007d156c` |
 | `0x100b194e4` | 80 | cold clone | file-local | `ftool::FinaleTool::PublishSmartAndSpecialToolUsageEvents(ftool::FINTOOLID) (.cold.1)`<br>part of `0x1007d1c24` |
 | `0x100b19534` | 52 | cold clone | file-local | `ftool::FinaleTool::PublishSmartAndSpecialToolUsageEvents(ftool::FINTOOLID) (.cold.2)`<br>part of `0x1007d1c24` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102900d58` | ≤ 48 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_88_e8_40c47_ZTSN5ftool10FinaleTool21GUICallbackParametersE_e8_v16?0Q8l` | used by code in this file only | 1 function (`ftool::FinaleTool::RunCallbackOnGUIThread`) | 4 pointers: +0x10 function `___copy_helper_block_e8_40c47_ZTSN5ftool10FinaleTool21GUICallbackParametersE`; +0x18 function `___destroy_helper_block_e8_40c47_ZTSN5ftool10FinaleTool21GUICallbackParametersE`; +0x20 string `v16@?0Q8`; … 1 more |
+| `0x102900d88` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::FinaleTool` | lies between data placed in this file (other evidence, “most functions of `ftool::FinaleTool` are here”, pointed to range 2) |  | no base |
+| `0x102900d98` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::FinaleIsToolSupportedTest` | used by code in this file only | 1 function (`ftool::FinaleIsToolSupportedTest::FinaleIsToolSupportedTest`) | 1 group, 3 slots; see Classes |
+| `0x1029597c0` | ≤ 4 | `__DATA,__data` | static member | hidden | `ftool::FinaleTool::m_InitializedToolID` | used by code in this file only | 10 functions (`ftool::FinaleTool::DoToolExit`, `ftool::FinaleTool::DoToolInit`, …): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x1029597c4` | ≤ 4 | `__DATA,__data` | static member | hidden | `ftool::FinaleTool::m_nLastStartEventToolID` | used by code in this file only | 2 functions (`ftool::FinaleTool::PublishToolUsageStartEvent`, `ftool::FinaleTool::PublishSmartAndSpecialToolUsageEvents`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102b8ffc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ToolManager.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8ffd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ToolManager.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8ffe8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ToolManager.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8fff8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | lies between data placed in this file | 2 functions (`__GLOBAL__sub_I_ToolManager.cpp`, `edlg::ShapeDashBoxProc`): write 8 at +0x0; write 4 at +0x8; write 8 at +0x8 | zero-filled |
+| `0x102b90008` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ToolManager.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90018` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | lies between data placed in this file | 2 functions (`__GLOBAL__sub_I_ToolManager.cpp`, `edlg::ShapeDashBoxProc`): write 8 at +0x0; write 16 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90028` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ToolManager.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90038` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | lies between data placed in this file | 2 functions (`__GLOBAL__sub_I_ToolManager.cpp`, `edlg::ShapeDashBoxProc`): write 8 at +0x0; write 4 at +0x8; write 16 at +0x8 | zero-filled |
+| `0x102b90048` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ToolManager.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90058` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ToolManager.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90068` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | lies between data placed in this file | 2 functions (`__GLOBAL__sub_I_ToolManager.cpp`, `edlg::ShapeDashBoxProc`): write 8 at +0x0; write 16 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90078` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ToolManager.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90088` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | lies between data placed in this file | 2 functions (`__GLOBAL__sub_I_ToolManager.cpp`, `edlg::ShapeDashBoxProc`): write 8 at +0x0; write 4 at +0x8; write 16 at +0x8 | zero-filled |
+| `0x102b90098` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ToolManager.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b900a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ToolManager.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b900b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | lies between data placed in this file | 2 functions (`__GLOBAL__sub_I_ToolManager.cpp`, `edlg::ShapeDashBoxProc`): write 8 at +0x0; write 16 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b900c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ToolManager.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b900d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | lies between data placed in this file | 2 functions (`__GLOBAL__sub_I_ToolManager.cpp`, `edlg::ShapeDashBoxProc`): write 8 at +0x0; write 4 at +0x8; write 16 at +0x8 | zero-filled |
+| `0x102b900e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ToolManager.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b900f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ToolManager.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102bc4eb0` | ≤ 24 | `__DATA,__common` | qualified variable | hidden | `ftool::FinaleIsToolSupportedInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_ToolManager.cpp`) | zero-filled |
+| `0x102bc4ec8` | ≤ 1 | `__DATA,__common` | static member | hidden | `ftool::FinaleTool::m_IsToolInitialized` | lies between data placed in this file (other evidence, “most functions of `ftool::FinaleTool` are here”, pointed to range 2) | 3 functions (`FinPlugIn::Invoke`, `ftool::FinaleTool::DoToolExit`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc4ec9` | ≤ 1 | `__DATA,__common` | static member | hidden | `ftool::FinaleTool::m_bToolUsageTrackingStarted` | used by code in this file only | 2 functions (`ftool::FinaleTool::PublishToolUsageStartEvent`, `ftool::FinaleTool::PublishToolUsageStopEvent`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc4eca` | ≤ 6 | `__DATA,__common` | static member | hidden | `ftool::FinaleTool::m_nLastStartEventDocID` | used by code in this file only | 2 functions (`ftool::FinaleTool::PublishToolUsageStartEvent`, `ftool::FinaleTool::PublishSmartAndSpecialToolUsageEvents`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ftool::FinaleIsToolSupportedTest`
+
+Vtable `0x102900d98`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `ftool::FinaleIsToolSupportedTest::run(TestResult&)` | [475](475-ToolManager.cpp.md) |
+
+</details>

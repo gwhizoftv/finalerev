@@ -13,6 +13,9 @@
 | Linkage | hidden 25, file-local 7 |
 | Main owners | `BEATCHART` 10, `BEATCHARTCONTROL` 9, `std::__1` 8, `BeatChartTags` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 5 objects: qualified variable 3, static member 2 |
+| Data bytes | 0 exact, plus at most 200 more |
+| Exception tables | 11 (468 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -52,3 +55,15 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10087ac98` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BEATCHART&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BEATCHART&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BEATCHART&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BEATCHART&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BEATCHART&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
 | `0x10087ad04` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BEATCHART&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BEATCHART&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x10087ad50` | 312 | static initializer | file-local | `__GLOBAL__sub_I_BeatChartMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102bc5a70` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `BeatChartTags::instance` | used by code in this file only | 1 function (`BeatChartTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc5a78` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `BEATCHARTCONTROL::markupReader` | most functions of `BEATCHARTCONTROL` are here | 4 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `BEATCHARTCONTROL::IterateControlElement`, …): write 1 at +0x38 | zero-filled |
+| `0x102bc5ac0` | ≤ 24 | `__DATA,__common` | static member | hidden | `BEATCHARTCONTROL::m_markupMap` | used by code in this file only | 2 functions (`BEATCHARTCONTROL::GetBeatChartControlSetterFromTag`, `__GLOBAL__sub_I_BeatChartMarkup.cpp`) | zero-filled |
+| `0x102bc5ad8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `BEATCHART::markupReader` | most functions of `BEATCHART` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `BEATCHART::CreateBeatChart`, …) | zero-filled |
+| `0x102bc5b20` | ≤ 24 | `__DATA,__common` | static member | hidden | `BEATCHART::m_markupMap` | used by code in this file only | 2 functions (`BEATCHART::GetBeatChartSetterFromTag`, `__GLOBAL__sub_I_BeatChartMarkup.cpp`) | zero-filled |

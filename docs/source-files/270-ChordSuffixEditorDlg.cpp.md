@@ -13,6 +13,9 @@
 | Linkage | hidden 63, file-local 30 |
 | Main owners | `fcdlg::CSmartFindDlg` 26, (unqualified) 21, `edlg` 15, `egraf::FINPAINT` 5, `fcdlg::CDetailedTENTRY` 4 |
 | Cold parts at the end of the code | 13 (612 bytes) |
+| Data placed here | 38 objects: file-local static 22, qualified variable 1, static member 3, typeinfo 4, typeinfo name 4, vtable 4 |
+| Data bytes | 898 exact, plus at most 392 more |
+| Exception tables | 22 (724 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -118,7 +121,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b114f4` | 68 | cold clone | file-local | `fcdlg::CSmartFindDlg::OnFind() (.cold.1)`<br>part of `0x100485c64` |
 | `0x100b11538` | 36 | cold clone | file-local | `fcdlg::CSmartFindDlg::OnFind() (.cold.2)`<br>part of `0x100485c64` |
@@ -133,3 +136,176 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b116cc` | 36 | cold clone | file-local | `fcdlg::CSmartFindDlg::FindNextPattern(bool&) (.cold.2)`<br>part of `0x100486cc8` |
 | `0x100b116f0` | 52 | cold clone | file-local | `edlg::ChordSuffixStuff::LoadCHSFXBox(EDLG) (.cold.1)`<br>part of `0x10048a248` |
 | `0x100b11724` | 52 | cold clone | file-local | `edlg::ChangeChordSuffixBoxProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x10048b0b4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286610b` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::CSmartFindDlg` | most functions of `fcdlg::CSmartFindDlg` are here |  | `N5fcdlg13CSmartFindDlgE` |
+| `0x102866123` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SSCopyLogElem>` | most functions of `FinVector<SSCopyLogElem>` are here |  | `9FinVectorI13SSCopyLogElemE` |
+| `0x10286613f` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<FINMUSICPOINT>` | most functions of `FinVector<FINMUSICPOINT>` are here |  | `9FinVectorI13FINMUSICPOINTE` |
+| `0x10286615b` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::FINPAINT` | most functions of `egraf::FINPAINT` are here |  | `N5egraf8FINPAINTE` |
+| `0x1028661ce` | ≤ 8 | `__TEXT,__const` | static member | file-local | `edlg::s_kDataEntryControlIDs` | used only by code in this file | 2 functions (`edlg::LoadChKeys`, `edlg::FetchChKeys`) |  |
+| `0x1028661d6` | ≤ 8 | `__TEXT,__const` | static member | file-local | `edlg::s_kDataLabelControlIDs` | used only by code in this file | 1 function (`edlg::LoadChKeys`) |  |
+| `0x1028eb0c0` | 616 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::CSmartFindDlg` | used by code in this file only | 2 functions (`fcdlg::CSmartFindDlg::CSmartFindDlg`, `fcdlg::CSmartFindDlg::~CSmartFindDlg`) | 1 group, 75 slots; see Classes |
+| `0x1028eb328` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::CSmartFindDlg` | most functions of `fcdlg::CSmartFindDlg` are here |  | single base: `fcdlg::FCFinaleDialog` (public) |
+| `0x1028eb340` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SSCopyLogElem>` | used by code in this file only | 4 functions (`fcdlg::CSmartFindDlg::CSmartFindDlg`, `FinVector<SSCopyLogElem>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028eb368` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SSCopyLogElem>` | most functions of `FinVector<SSCopyLogElem>` are here |  | no base |
+| `0x1028eb378` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<FINMUSICPOINT>` | used by code in this file only | 8 functions (`fcdlg::CSmartFindDlg::HasNotes`, `fcdlg::CSmartFindDlg::BeginsWithRest`, …) | 1 group, 3 slots; see Classes |
+| `0x1028eb3a0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<FINMUSICPOINT>` | most functions of `FinVector<FINMUSICPOINT>` are here |  | no base |
+| `0x1028eb3b0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::FINPAINT` | used by code in this file only | 2 functions (`egraf::FINPAINT::FINPAINT`, `egraf::FINPAINT::~FINPAINT`) | 1 group, 2 slots; see Classes |
+| `0x1028eb3d0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::FINPAINT` | most functions of `egraf::FINPAINT` are here |  | no base |
+| `0x102957f48` | ≤ 8 | `__DATA,__data` | static member | hidden | `fcdlg::CSmartFindDlg::m_Settings` | most functions of `fcdlg::CSmartFindDlg` are here | 4 functions (`+[MCPreferences copyGeneralProgramOptionsToGlobals:]`, `+[MCPreferences saveGeneralProgramOptionsFromGlobals:useDefaults:]`, …): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102b738e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b738f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73900` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73910` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73920` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73930` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73940` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73950` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73960` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73970` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73980` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73990` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b739a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b739b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b739c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b739d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b739e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b739f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73a00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73a10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b73a20` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`) | zero-filled |
+| `0x102b73a38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordSuffixEditorDlg.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b73a48` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `edlg::gInTrack` | used only by code in this file | 2 functions (`edlg::ChordSuffixStuff::PaintCHSFXFrame`, `edlg::CHSFXFrameProc`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `fcdlg::CSmartFindDlg`
+
+Vtable `0x1028eb0c0`, 616 bytes, 1 group(s), 75 slot(s). Typeinfo: single base: `fcdlg::FCFinaleDialog` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::CSmartFindDlg::~CSmartFindDlg()` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+| 0 (0) | 1 | function `fcdlg::CSmartFindDlg::~CSmartFindDlg()` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+| 0 (0) | 2 | function `fcdlg::FCMacDialog::DoModal()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::FCMacDialog::DoModeless(EWND)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 4 | function `fcdlg::FCMacDialog::EndModeless()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 5 | function `fcdlg::CSmartFindDlg::OnCancel()` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+| 0 (0) | 6 | function `fcdlg::CSmartFindDlg::OnOK()` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+| 0 (0) | 7 | function `fcdlg::CSmartFindDlg::OnInitDialog()` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+| 0 (0) | 8 | function `fcdlg::CSmartFindDlg::OnWM_COMMAND(int, int, long, long)` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+| 0 (0) | 9 | function `fcdlg::FCMacDialog::OnMacPreDestroy(long)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 10 | function `fcdlg::CSmartFindDlg::OnMSG(unsigned int, long, long)` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+| 0 (0) | 11 | function `fcdlg::FCMacDialog::DoDataExchange(void*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 12 | function `fcdlg::FCMacDialog::IsCheckboxChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 13 | function `fcdlg::FCMacDialog::IsRadioButtonChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 14 | function `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 15 | function `fcdlg::FCMacDialog::CheckFCDlgRadioButton(short, short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 16 | function `fcdlg::FCMacDialog::CheckFCDlgButton(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 17 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 18 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 19 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 20 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinUString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 21 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 22 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, icu::UnicodeString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 23 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, __CFString const*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 24 | function `fcdlg::FCFinaleDialog::GetFCDlgItem(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 25 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, char*, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 26 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, unsigned short*, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 27 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 28 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinUString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 29 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 30 | function `fcdlg::FCFinaleDialog::GetFCDlgItemChar(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 31 | function `fcdlg::FCFinaleDialog::GetFCDlgItemCharForFont(short, short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 32 | function `fcdlg::FCFinaleDialog::SetFCDlgItemChar(short, unsigned int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 33 | function `fcdlg::FCFinaleDialog::SetFCDlgItemCharForFont(short, unsigned int, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 34 | function `fcdlg::FCMacDialog::EnableFCDlgItem(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 35 | function `fcdlg::FCFinaleDialog::SetFCDlgItemBlank(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 36 | function `fcdlg::FCFinaleDialog::IsFCDlgItemBlank(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 37 | function `fcdlg::FCFinaleDialog::WhichRadioIsChecked(short, short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 38 | function `fcdlg::FCFinaleDialog::SetFCDlgFocus(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 39 | function `fcdlg::FCFinaleDialog::ResetFCDlgButton(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 40 | function `fcdlg::FCFinaleDialog::SetFCDlgButton(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 41 | function `fcdlg::FCFinaleDialog::GetFCDlgItemTwobyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 42 | function `fcdlg::FCFinaleDialog::SetFCDlgItemTwobyte(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 43 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUtwobyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 44 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUtwobyte(short, unsigned short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 45 | function `fcdlg::FCFinaleDialog::GetFCDlgItemFourbyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 46 | function `fcdlg::FCFinaleDialog::SetFCDlgItemFourbyte(short, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 47 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUfourbyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 48 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUfourbyte(short, unsigned int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 49 | function `fcdlg::FCFinaleDialog::GetFCDlgItemFloat(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 50 | function `fcdlg::FCFinaleDialog::SetFCDlgItemFloat(short, float, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 51 | function `fcdlg::FCFinaleDialog::GetFCDlgItemDouble(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 52 | function `fcdlg::FCFinaleDialog::SetFCDlgItemDouble(short, double, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 53 | function `fcdlg::FCFinaleDialog::GetFCDlgItemTextLength(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 54 | function `fcdlg::FCFinaleDialog::SetFCDlgItemTextLimit(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 55 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUser(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 56 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu32(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 57 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu16(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 58 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix32(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 59 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix16(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 60 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUser(short, double, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 61 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 62 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 63 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix32(short, int, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 64 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix16(short, short, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 65 | function `fcdlg::FCFinaleDialog::GetControlRect(short, EHRECT&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 66 | function `fcdlg::FCFinaleDialog::ShowFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 67 | function `fcdlg::FCFinaleDialog::HideFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 68 | function `fcdlg::FCFinaleDialog::ShowHideFCDlgControl(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 69 | function `fcdlg::FCFinaleDialog::UpdateFCDlgControl(short, bool, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 70 | function `fcdlg::FCFinaleDialog::DisableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 71 | function `fcdlg::FCFinaleDialog::EnableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 72 | function `fcdlg::FCFinaleDialog::SetFCDlgControlState(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 73 | function `fcdlg::FCFinaleDialog::DestroyFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 74 | function `fcdlg::FCFinaleDialog::IsFCDlgItemEnabled(short)` | [32](032-UDOCUMENT.CPP.md) |
+
+</details>
+### `FinVector<SSCopyLogElem>`
+
+Vtable `0x1028eb340`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SSCopyLogElem>::~FinVector()` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+| 0 (0) | 1 | function `FinVector<SSCopyLogElem>::~FinVector()` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+| 0 (0) | 2 | function `FinVector<SSCopyLogElem>::SetSize(int)` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+
+</details>
+### `FinVector<FINMUSICPOINT>`
+
+Vtable `0x1028eb378`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<FINMUSICPOINT>::~FinVector()` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+| 0 (0) | 1 | function `FinVector<FINMUSICPOINT>::~FinVector()` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+| 0 (0) | 2 | function `FinVector<FINMUSICPOINT>::SetSize(int)` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+
+</details>
+### `egraf::FINPAINT`
+
+Vtable `0x1028eb3b0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `egraf::FINPAINT::~FINPAINT()` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+| 0 (0) | 1 | function `egraf::FINPAINT::~FINPAINT()` | [270](270-ChordSuffixEditorDlg.cpp.md) |
+
+</details>

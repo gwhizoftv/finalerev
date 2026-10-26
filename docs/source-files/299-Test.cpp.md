@@ -13,6 +13,9 @@
 | Linkage | hidden 12, file-local 1 |
 | Main owners | (unqualified) 10, `Test` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 3 objects: file-local static 3 |
+| Data bytes | 0 exact, plus at most 40 more |
+| Exception tables | 3 (60 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -33,3 +36,13 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1005069bc` | 8 | method | hidden | `Test::setNext(Test*)` |
 | `0x1005069c4` | 256 | C++ function | hidden | `RunUnitTestsCppUnitLite(TestRunOptions const&)` |
 | `0x100506ac4` | 88 | static initializer | file-local | `__GLOBAL__sub_I_Test.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b760b0` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `s_runUnitTestsOnLaunch` | used only by code in this file | 2 functions (`GetRunUnitTestsOnLaunchCppUnitLite`, `SetRunUnitTestsOnLaunchCppUnitLite`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b760b1` | ≤ 7 | `__DATA,__bss` | file-local static | file-local | `s_runUnitTestsFromCommandLineAndQuit` | used only by code in this file | 3 functions (`GetRunCPPUnitLiteTestsFromCommandLineAndQuit`, `SetRunCPPUnitLiteTestsFromCommandLineAndQuit`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b760b8` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `s_testRunOptionsForCommandLine` | used only by code in this file | 3 functions (`GetTestRunOptionsForCommandLine`, `SetTestRunOptionsForCommandLine`, …): write 8 at +0x0; write 1 at +0x8; write 1 at +0x18 | zero-filled |

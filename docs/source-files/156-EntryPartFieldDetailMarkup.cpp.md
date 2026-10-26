@@ -13,6 +13,9 @@
 | Linkage | hidden 54, file-local 12 |
 | Main owners | `EGraphicsPath` 9, `EntryPartFieldDetail` 9, `std::__1` 8, (unqualified) 5, `HITPOINTSTUFF` 4 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Data placed here | 20 objects: qualified variable 5, static member 2, typeinfo 5, typeinfo name 4, vtable 4 |
+| Data bytes | 435 exact, plus at most 129 more |
+| Exception tables | 18 (736 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -91,6 +94,102 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0c7e4` | 64 | cold clone | file-local | `TENTRY::preflag(BEAMINFO const&, bool) const (.cold.1)`<br>part of `0x1002e1554` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285e2f4` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for HITPOINTSTUFF` | most functions of `HITPOINTSTUFF` are here |  | `13HITPOINTSTUFF` |
+| `0x10285e304` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for HITLINESTUFF` | most functions of `HITLINESTUFF` are here |  | `12HITLINESTUFF` |
+| `0x10285e313` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for HITYINTERCEPTSTUFF` | most functions of `HITYINTERCEPTSTUFF` are here |  | `18HITYINTERCEPTSTUFF` |
+| `0x10285e328` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for HITRECTSTUFF` | most functions of `HITRECTSTUFF` are here |  | `12HITRECTSTUFF` |
+| `0x10285e337` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`EntryPartFieldDetail::CreateMarkupMap`) |  |
+| `0x1028dffb0` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for HITPOINTSTUFF` | used by code in this file only | 1 function (`EGraphicsPath::HitTestPath`) | 1 group, 6 slots; see Classes |
+| `0x1028dfff0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FINHITTEST` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 83) | 2 functions (`EGraphicsPath::FillPath`, `EGraphicsPath::OnFillDrawChar`) | no base |
+| `0x1028e0000` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for HITPOINTSTUFF` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 83) | 2 functions (`EGraphicsPath::FillPath`, `EGraphicsPath::OnFillDrawChar`) | single base: `FINHITTEST` (public) |
+| `0x1028e0018` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for HITLINESTUFF` | used by code in this file only | 1 function (`EGraphicsPath::CollectPathLineIntersections`) | 1 group, 6 slots; see Classes |
+| `0x1028e0058` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for HITLINESTUFF` | most functions of `HITLINESTUFF` are here |  | single base: `FINHITTEST` (public) |
+| `0x1028e0070` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for HITYINTERCEPTSTUFF` | used by code in this file only | 1 function (`EGraphicsPath::GetPlayPathIntersection`) | 1 group, 6 slots; see Classes |
+| `0x1028e00b0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for HITYINTERCEPTSTUFF` | most functions of `HITYINTERCEPTSTUFF` are here |  | single base: `FINHITTEST` (public) |
+| `0x1028e00c8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for HITRECTSTUFF` | used by code in this file only | 1 function (`EGraphicsPath::HitTestPath`) | 1 group, 6 slots; see Classes |
+| `0x1028e0108` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for HITRECTSTUFF` | most functions of `HITRECTSTUFF` are here |  | single base: `FINHITTEST` (public) |
+| `0x102955178` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `EntryPartFieldDetail::loadMask` | used by code in this file only | 2 functions (`EntryPartFieldDetail::CreateEntryPartFieldDetail`, `EntryPartFieldDetail::GetMarkupText`): read 8 at +0x0 | 1 pointer: +0x0 function `EntryPartFieldDetail::LoadMask(EntryPartFieldDetail&, int, short)` |
+| `0x1029ebe80` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `edlg::DBoxStateGuideUnits` | used only by code in this file | 1 function (`edlg::GuideDlgBoxProc`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bbe670` | ≤ 8 | `__DATA,__common` | static member | hidden | `ConversionHelper::s_instance` | used by code in this file only | 2 functions (`ConversionHelper::GetInstance`, `ConversionHelper::DeleteInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbe678` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `EntryPartFieldDetailTags::instance` | used by code in this file only | 1 function (`EntryPartFieldDetailTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbe680` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `EntryPartFieldDetail::markupReader` | lies between data placed in this file (other evidence, “most functions of `EntryPartFieldDetail` are here”, pointed to range 606) | 3 functions (`EntryPartFieldDetail::CreateEntryPartFieldDetail`, `__GLOBAL__sub_I_EntryPartFieldDetailMarkup.cpp`, …) | zero-filled |
+| `0x102bbe6c8` | ≤ 24 | `__DATA,__common` | static member | hidden | `EntryPartFieldDetail::m_markupMap` | used by code in this file only | 2 functions (`EntryPartFieldDetail::GetEntryPartFieldDetailSetterFromTag`, `__GLOBAL__sub_I_EntryPartFieldDetailMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `HITPOINTSTUFF`
+
+Vtable `0x1028dffb0`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `FINHITTEST` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `HITPOINTSTUFF::HitTestLine(short, double, double, double, double, bool)` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+| 0 (0) | 3 | function `HITPOINTSTUFF::HitTestEllipse(short, double, double, double, double, bool)` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+| 0 (0) | 4 | function `HITPOINTSTUFF::HitTestRectangle(short, Efix32BoundRect const&, bool)` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+| 0 (0) | 5 | function `HITPOINTSTUFF::TestEarlyExit()` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+
+</details>
+### `HITLINESTUFF`
+
+Vtable `0x1028e0018`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `FINHITTEST` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `HITLINESTUFF::HitTestLine(short, double, double, double, double, bool)` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+| 0 (0) | 3 | function `HITLINESTUFF::HitTestEllipse(short, double, double, double, double, bool)` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+| 0 (0) | 4 | function `HITLINESTUFF::HitTestRectangle(short, Efix32BoundRect const&, bool)` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+| 0 (0) | 5 | function `HITLINESTUFF::TestEarlyExit()` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+
+</details>
+### `HITYINTERCEPTSTUFF`
+
+Vtable `0x1028e0070`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `FINHITTEST` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `HITYINTERCEPTSTUFF::HitTestLine(short, double, double, double, double, bool)` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+| 0 (0) | 3 | function `HITYINTERCEPTSTUFF::HitTestEllipse(short, double, double, double, double, bool)` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+| 0 (0) | 4 | function `HITYINTERCEPTSTUFF::HitTestRectangle(short, Efix32BoundRect const&, bool)` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+| 0 (0) | 5 | function `HITYINTERCEPTSTUFF::TestEarlyExit()` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+
+</details>
+### `HITRECTSTUFF`
+
+Vtable `0x1028e00c8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `FINHITTEST` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `HITRECTSTUFF::HitTestLine(short, double, double, double, double, bool)` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+| 0 (0) | 3 | function `HITRECTSTUFF::HitTestEllipse(short, double, double, double, double, bool)` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+| 0 (0) | 4 | function `HITRECTSTUFF::HitTestRectangle(short, Efix32BoundRect const&, bool)` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+| 0 (0) | 5 | function `HITRECTSTUFF::TestEarlyExit()` | [156](156-EntryPartFieldDetailMarkup.cpp.md) |
+
+</details>

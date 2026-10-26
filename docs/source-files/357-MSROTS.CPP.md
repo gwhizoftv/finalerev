@@ -13,6 +13,9 @@
 | Linkage | hidden 67, file-local 30 |
 | Main owners | (unqualified) 33, `ftool::MeasureTool` 30, `MeasNumbDragHelper` 6, `MeasNumbDragger` 6, `edlg` 5 |
 | Cold parts at the end of the code | 19 (772 bytes) |
+| Data placed here | 54 objects: file-local static 27, typeinfo 9, typeinfo name 11, vtable 7 |
+| Data bytes | 970 exact, plus at most 376 more |
+| Exception tables | 27 (2,952 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -122,7 +125,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b15278` | 36 | cold clone | file-local | `ftool::MeasureTool::DoAdjustMenusHandler(EMENU const&) (.cold.1)`<br>part of `0x100619ed8` |
 | `0x100b1529c` | 36 | cold clone | file-local | `ftool::MeasureTool::DoAdjustMenusHandler(EMENU const&) (.cold.2)`<br>part of `0x100619ed8` |
@@ -143,3 +146,191 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b15510` | 36 | cold clone | file-local | `ftool::MeasureTool::DoMenuHandler(TM_MENU_DATA const&) (.cold.2)`<br>part of `0x10061ef14` |
 | `0x100b15534` | 36 | cold clone | file-local | `BarlineDragger::BarlineDragger(ECNTL) (.cold.1)`<br>part of `0x100624218` |
 | `0x100b15558` | 36 | cold clone | file-local | `ExtraSpaceDragger::ExtraSpaceDragger(ECNTL, bool) (.cold.1)`<br>part of `0x1006243f8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286b910` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::MeasureTool` | most functions of `ftool::MeasureTool` are here |  | `N5ftool11MeasureToolE` |
+| `0x10286b926` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MeasNumbDragHelper` | most functions of `MeasNumbDragHelper` are here |  | `18MeasNumbDragHelper` |
+| `0x10286b93b` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::MEASNUMBSTUFF` | lies between data placed in this file (other evidence, “most functions of `edlg::MEASNUMBSTUFF` are here”, pointed to range 72) |  | `N4edlg13MEASNUMBSTUFFE` |
+| `0x10286b954` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<EHRECT>` | lies between data placed in this file (other evidence, “most functions of `FinVector<EHRECT>` are here”, pointed to range 27) |  | `9FinVectorI6EHRECTE` |
+| `0x10286b968` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for BarlineDragger` | lies between data placed in this file (other evidence, “most functions of `BarlineDragger` are here”, pointed to range 78) |  | `14BarlineDragger` |
+| `0x10286b979` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ExtraSpaceDragger` | most functions of `ExtraSpaceDragger` are here |  | `17ExtraSpaceDragger` |
+| `0x10286b98d` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TM_ITEM_CONTEXTMENU_DISPLAY_DATA` | most functions of `TM_ITEM_CONTEXTMENU_DISPLAY_DATA` are here |  | `32TM_ITEM_CONTEXTMENU_DISPLAY_DATA` |
+| `0x10286b9b0` | 9 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TM_DATA` | lies between data placed in this file |  | `7TM_DATA` |
+| `0x10286b9b9` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TM_ITEM_CONTEXTMENU_COMMAND_DATA` | most functions of `TM_ITEM_CONTEXTMENU_COMMAND_DATA` are here |  | `32TM_ITEM_CONTEXTMENU_COMMAND_DATA` |
+| `0x10286b9dc` | 14 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinRecorder` | lies between data placed in this file (other evidence, “most functions of `FinRecorder` are here”, pointed to range 468) |  | `11FinRecorder` |
+| `0x10286b9ea` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MeasNumbDragger` | most functions of `MeasNumbDragger` are here |  | `15MeasNumbDragger` |
+| `0x1028f4a08` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::MeasureTool` | most functions of `ftool::MeasureTool` are here |  | single base: `ftool::EditSelectTool` (public) |
+| `0x1028f4a20` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MeasNumbDragHelper` | used by code in this file only | 3 functions (`ftool::MeasureTool::DoDragItemPrepareHandler`, `MeasNumbDragger::MeasNumbDragger`, …) | 1 group, 4 slots; see Classes |
+| `0x1028f4a50` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MeasNumbDragHelper` | used by code in this file only | 1 function (`ftool::MeasureTool::DoDragItemHandler`) | single base: `FinDragHelper` (public) |
+| `0x1028f4a68` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::MEASNUMBSTUFF` | used by code in this file only | 1 function (`edlg::MeasureNumberEnclosureDialog`) | 1 group, 3 slots; see Classes |
+| `0x1028f4a90` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ENCLCALLBACK` | lies between data placed in this file |  | no base |
+| `0x1028f4aa0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::MEASNUMBSTUFF` | lies between data placed in this file (other evidence, “most functions of `edlg::MEASNUMBSTUFF` are here”, pointed to range 72) |  | single base: `ENCLCALLBACK` (public) |
+| `0x1028f4ab8` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for BarlineDragger` | used by code in this file only | 1 function (`BarlineDragger::BarlineDragger`) | 1 group, 13 slots; see Classes |
+| `0x1028f4b30` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for BarlineDragger` | lies between data placed in this file (other evidence, “most functions of `BarlineDragger` are here”, pointed to range 78) |  | single base: `FinDragger` (public) |
+| `0x1028f4b48` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ExtraSpaceDragger` | used by code in this file only | 1 function (`ExtraSpaceDragger::ExtraSpaceDragger`) | 1 group, 13 slots; see Classes |
+| `0x1028f4bc0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ExtraSpaceDragger` | most functions of `ExtraSpaceDragger` are here |  | single base: `FinDragger` (public) |
+| `0x1028f4bd8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TM_ITEM_CONTEXTMENU_DISPLAY_DATA` | virtual functions of `TM_ITEM_CONTEXTMENU_DISPLAY_DATA` are in this file | 5 functions (`ftool::MeasureTool::DoRightMouseUpHandler`, `TM_ITEM_CONTEXTMENU_DISPLAY_DATA::~TM_ITEM_CONTEXTMENU_DISPLAY_DATA`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f4c00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TM_ITEM_CONTEXTMENU_DISPLAY_DATA` | most functions of `TM_ITEM_CONTEXTMENU_DISPLAY_DATA` are here |  | single base: `TM_DATA` (public) |
+| `0x1028f4c18` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TM_ITEM_CONTEXTMENU_COMMAND_DATA` | virtual functions of `TM_ITEM_CONTEXTMENU_COMMAND_DATA` are in this file | 5 functions (`ftool::MeasureTool::DoRightMouseUpHandler`, `TM_ITEM_CONTEXTMENU_COMMAND_DATA::~TM_ITEM_CONTEXTMENU_COMMAND_DATA`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f4c40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TM_ITEM_CONTEXTMENU_COMMAND_DATA` | most functions of `TM_ITEM_CONTEXTMENU_COMMAND_DATA` are here |  | single base: `TM_DATA` (public) |
+| `0x1028f4c58` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MeasNumbDragger` | used by code in this file only | 4 functions (`ftool::MeasureTool::DoMouseClickHandler`, `MeasNumbDragger::~MeasNumbDragger`, …) | 1 group, 13 slots; see Classes |
+| `0x1028f4cd0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MeasNumbDragger` | most functions of `MeasNumbDragger` are here |  | single base: `FinObjectDragger` (public) |
+| `0x102b7af00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7af10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7af20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7af30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7af40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7af50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7af60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7af70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7af80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7af90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7afa0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7afb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7afc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7afd0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7afe0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7aff0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b000` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b010` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b020` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b030` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b040` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b7b050` | ≤ 26 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSROTS.CPP`) | zero-filled |
+| `0x102b7b06a` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `ShowMeasSpacingHandles` | used only by code in this file | 5 functions (`GetShowMeasSpacingHandles`, `SetShowMeasSpacingHandles`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7b06b` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `toolOpen` | used only by code in this file | 2 functions (`ftool::MeasureTool::DoToolInitHandler`, `ftool::MeasureTool::DoToolExitHandler`): write 1 at +0x0 | zero-filled |
+| `0x102b7b06c` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `ToolIsHidden` | used only by code in this file | 3 functions (`ftool::MeasureTool::DoToolInitHandler`, `BuildMeasureToolHandles`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7b070` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `MeasAttrToolState` | used only by code in this file | 7 functions (`ftool::MeasureTool::DoToolInitHandler`, `MS_reset`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b7b074` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `MeasAttrSelectionsHighlighted` | used only by code in this file | 2 functions (`ftool::MeasureTool::DoMouseClickHandler`, `BarlineDragger::UpdateTrackMouseCallback`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `MeasNumbDragHelper`
+
+Vtable `0x1028f4a20`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FinDragHelper` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MeasNumbDragHelper::~MeasNumbDragHelper()` | [357](357-MSROTS.CPP.md) |
+| 0 (0) | 1 | function `MeasNumbDragHelper::~MeasNumbDragHelper()` | [357](357-MSROTS.CPP.md) |
+| 0 (0) | 2 | function `MeasNumbDragHelper::UpdateStartDrag()` | [357](357-MSROTS.CPP.md) |
+| 0 (0) | 3 | function `MeasNumbDragHelper::UpdateEndDrag()` | [357](357-MSROTS.CPP.md) |
+
+</details>
+### `edlg::MEASNUMBSTUFF`
+
+Vtable `0x1028f4a68`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `ENCLCALLBACK` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edlg::MEASNUMBSTUFF::CallBack(int, int, ERECT*) const` | [357](357-MSROTS.CPP.md) |
+
+</details>
+### `BarlineDragger`
+
+Vtable `0x1028f4ab8`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `FinDragger::UpdateStartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 11 | function `FinDragger::UpdateEndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 12 | function `BarlineDragger::UpdateTrackMouseCallback()` | [357](357-MSROTS.CPP.md) |
+
+</details>
+### `ExtraSpaceDragger`
+
+Vtable `0x1028f4b48`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `ExtraSpaceDragger::UpdateStartDrag()` | [357](357-MSROTS.CPP.md) |
+| 0 (0) | 11 | function `ExtraSpaceDragger::UpdateEndDrag()` | [357](357-MSROTS.CPP.md) |
+| 0 (0) | 12 | function `ExtraSpaceDragger::UpdateTrackMouseCallback()` | [357](357-MSROTS.CPP.md) |
+
+</details>
+### `TM_ITEM_CONTEXTMENU_DISPLAY_DATA`
+
+Vtable `0x1028f4bd8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `TM_DATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TM_ITEM_CONTEXTMENU_DISPLAY_DATA::~TM_ITEM_CONTEXTMENU_DISPLAY_DATA()` | [357](357-MSROTS.CPP.md) |
+| 0 (0) | 1 | function `TM_ITEM_CONTEXTMENU_DISPLAY_DATA::~TM_ITEM_CONTEXTMENU_DISPLAY_DATA()` | [357](357-MSROTS.CPP.md) |
+| 0 (0) | 2 | function `TM_ITEM_CONTEXTMENU_DISPLAY_DATA::Clone() const` | [357](357-MSROTS.CPP.md) |
+
+</details>
+### `TM_ITEM_CONTEXTMENU_COMMAND_DATA`
+
+Vtable `0x1028f4c18`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `TM_DATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TM_ITEM_CONTEXTMENU_COMMAND_DATA::~TM_ITEM_CONTEXTMENU_COMMAND_DATA()` | [357](357-MSROTS.CPP.md) |
+| 0 (0) | 1 | function `TM_ITEM_CONTEXTMENU_COMMAND_DATA::~TM_ITEM_CONTEXTMENU_COMMAND_DATA()` | [357](357-MSROTS.CPP.md) |
+| 0 (0) | 2 | function `TM_ITEM_CONTEXTMENU_COMMAND_DATA::Clone() const` | [357](357-MSROTS.CPP.md) |
+
+</details>
+### `MeasNumbDragger`
+
+Vtable `0x1028f4c58`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinObjectDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MeasNumbDragger::~MeasNumbDragger()` | [357](357-MSROTS.CPP.md) |
+| 0 (0) | 1 | function `MeasNumbDragger::~MeasNumbDragger()` | [357](357-MSROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `MeasNumbDragger::UpdateStartDrag()` | [357](357-MSROTS.CPP.md) |
+| 0 (0) | 11 | function `MeasNumbDragger::UpdateEndDrag()` | [357](357-MSROTS.CPP.md) |
+| 0 (0) | 12 | function `MeasNumbDragger::UpdateTrackMouseCallback()` | [357](357-MSROTS.CPP.md) |
+
+</details>

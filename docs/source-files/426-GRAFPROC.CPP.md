@@ -13,6 +13,9 @@
 | Linkage | hidden 49, file-local 18 |
 | Main owners | `ftool::lyric_tool` 14, `PERFDATA` 10, (unqualified) 8, `XMLWriteTemplate<SoundmapPriorityWriter>` 8, `XMLParseTemplate<SoundmapPriorityParser>` 6 |
 | Cold parts at the end of the code | 12 (460 bytes) |
+| Data placed here | 4 objects: file-local static 4 |
+| Data bytes | 0 exact, plus at most 60 more |
+| Exception tables | 23 (1,480 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -92,7 +95,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b17c74` | 64 | cold clone | file-local | `LTGRAF::FlipTie(short, short, short, EKeySig const&, short, short) (.cold.1)`<br>part of `0x100714a10` |
 | `0x100b17cb4` | 36 | cold clone | file-local | `ftool::lyric_tool::LY_ContextMenu(DeprecatedSelectionHandle&, EWND, EHPOINT const&, bool) (.cold.1)`<br>part of `0x1007162bc` |
@@ -106,3 +109,14 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b17dd4` | 36 | cold clone | file-local | `ftool::lyric_tool::DoLyricMenuCommand(TM_MENU_DATA const&) (.cold.8)`<br>part of `0x100717148` |
 | `0x100b17df8` | 36 | cold clone | file-local | `ftool::lyric_tool::DoLyricMenuCommand(TM_MENU_DATA const&) (.cold.9)`<br>part of `0x100717148` |
 | `0x100b17e1c` | 36 | cold clone | file-local | `ftool::lyric_tool::EnableLyricMenuItems(EMENU) (.cold.1)`<br>part of `0x100718184` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286ec0c` | ≤ 17 | `__TEXT,__const` | file-local static | file-local | `kSoundmapPriorityElement` | used only by code in this file | 3 functions (`SoundmapPriorityParser::StartElement`, `SoundmapPriorityParser::EndElement`, …) |  |
+| `0x10286ec1d` | ≤ 9 | `__TEXT,__const` | file-local static | file-local | `kSoundmapPluginIDAttribute` | used only by code in this file | 2 functions (`SoundmapPriorityParser::StartElement`, `SoundmapPriorityWriter::StartDocument`) |  |
+| `0x10286ec26` | ≤ 10 | `__TEXT,__const` | file-local static | file-local | `kSoundmapLibraryIDAttribute` | used only by code in this file | 2 functions (`SoundmapPriorityParser::StartElement`, `SoundmapPriorityWriter::StartDocument`) |  |
+| `0x102b8c3f0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GRAFPROC.CPP`) | zero-filled |

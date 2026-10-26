@@ -13,6 +13,9 @@
 | Linkage | hidden 44, file-local 4 |
 | Main owners | (unqualified) 20, `BEATCHART` 8, `BEATCHARTCONTROL` 5, `FinVector<BEATCHARTSTUFF>` 3, `FinVector<BEATCHART>` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 11 objects: file-local static 5, typeinfo 2, typeinfo name 2, vtable 2 |
+| Data bytes | 164 exact, plus at most 40 more |
+| Exception tables | 2 (44 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -68,3 +71,52 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100a7b16c` | 64 | destructor | hidden | `FinVector<BEATCHARTSTUFF>::~FinVector()` |
 | `0x100a7b1ac` | 12 | template instantiation | hidden | `FinVector<BEATCHARTSTUFF>::SetSize(int)` |
 | `0x100a7b1b8` | 48 | static initializer | file-local | `__GLOBAL__sub_I_BEATCHRT.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10287a3ba` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<BEATCHART>` | most functions of `FinVector<BEATCHART>` are here |  | `9FinVectorI9BEATCHARTE` |
+| `0x10287a3d1` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<BEATCHARTSTUFF>` | most functions of `FinVector<BEATCHARTSTUFF>` are here |  | `9FinVectorI14BEATCHARTSTUFFE` |
+| `0x1029106f0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<BEATCHART>` | virtual functions of `FinVector<BEATCHART>` are in this file | 6 functions (`ApplyBeatSpacing`, `ApplyNoteSpacing`, …) | 1 group, 3 slots; see Classes |
+| `0x102910718` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<BEATCHART>` | most functions of `FinVector<BEATCHART>` are here |  | no base |
+| `0x102910728` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<BEATCHARTSTUFF>` | used by code in this file only | 3 functions (`FinVector<BEATCHARTSTUFF>::~FinVector`, `FinVector<BEATCHARTSTUFF>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102910750` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<BEATCHARTSTUFF>` | most functions of `FinVector<BEATCHARTSTUFF>` are here |  | no base |
+| `0x102b9c770` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `BeatChartArray` | used only by code in this file | 17 functions (`ReloadBeatChartArray`, `FreeBeatChartArray`, …): read 8 at +0x0; write 16 at +0x0; read 4 at +0x8; read 16 at +0x8; read 4 at +0x10; write 16 at +0x10 | zero-filled |
+| `0x102b9c790` | ≤ 2 | `__DATA,__bss` | file-local static | file-local | `BeatChartMeas` | used only by code in this file | 8 functions (`LoadBeatChartArray`, `ReloadBeatChartArray`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b9c792` | ≤ 2 | `__DATA,__bss` | file-local static | file-local | `BeatChartDocument` | used only by code in this file | 1 function (`LoadBeatChartArray`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b9c794` | ≤ 2 | `__DATA,__bss` | file-local static | file-local | `BeatChartPart` | used only by code in this file | 1 function (`LoadBeatChartArray`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b9c796` | ≤ 2 | `__DATA,__bss` | file-local static | file-local | `BeatChartWidth` | used only by code in this file | 10 functions (`ReloadBeatChartArray`, `FreeBeatChartArray`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<BEATCHART>`
+
+Vtable `0x1029106f0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<BEATCHART>::~FinVector()` | [612](612-BEATCHRT.CPP.md) |
+| 0 (0) | 1 | function `FinVector<BEATCHART>::~FinVector()` | [612](612-BEATCHRT.CPP.md) |
+| 0 (0) | 2 | function `FinVector<BEATCHART>::SetSize(int)` | [612](612-BEATCHRT.CPP.md) |
+
+</details>
+### `FinVector<BEATCHARTSTUFF>`
+
+Vtable `0x102910728`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<BEATCHARTSTUFF>::~FinVector()` | [612](612-BEATCHRT.CPP.md) |
+| 0 (0) | 1 | function `FinVector<BEATCHARTSTUFF>::~FinVector()` | [612](612-BEATCHRT.CPP.md) |
+| 0 (0) | 2 | function `FinVector<BEATCHARTSTUFF>::SetSize(int)` | [612](612-BEATCHRT.CPP.md) |
+
+</details>

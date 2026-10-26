@@ -13,6 +13,9 @@
 | Linkage | hidden 24, file-local 11 |
 | Main owners | `humanplayback::DataFetcher` 23, (unqualified) 11, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 5 (244 bytes) |
+| Data placed here | 36 objects: file-local static 24, function-local static 4, guard variable 4, typeinfo 2, typeinfo name 1, vtable 1 |
+| Data bytes | 119 exact, plus at most 1,400 more |
+| Exception tables | 13 (1,472 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -60,10 +63,70 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b17e80` | 68 | cold clone | file-local | `humanplayback::DataFetcher::FetchNotes() (.cold.1)`<br>part of `0x10072a8e8` |
 | `0x100b17ec4` | 36 | cold clone | file-local | `humanplayback::DataFetcher::FetchNotes() (.cold.2)`<br>part of `0x10072a8e8` |
 | `0x100b17ee8` | 68 | cold clone | file-local | `humanplayback::DataFetcher::FetchNotes() (.cold.3)`<br>part of `0x10072a8e8` |
 | `0x100b17f2c` | 36 | cold clone | file-local | `humanplayback::DataFetcher::FetchNotes() (.cold.4)`<br>part of `0x10072a8e8` |
 | `0x100b17f50` | 36 | cold clone | file-local | `humanplayback::DataFetcher::SetGraceNoteParameters() (.cold.1)`<br>part of `0x10072e198` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286f21a` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for humanplayback::DataFetcher` | most functions of `humanplayback::DataFetcher` are here |  | `N13humanplayback11DataFetcherE` |
+| `0x1028fc2c8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for humanplayback::DataFetcher` | used by code in this file only | 3 functions (`humanplayback::DataFetcher::DataFetcher`, `humanplayback::DataFetcher::~DataFetcher`, …) | 1 group, 2 slots; see Classes |
+| `0x1028fc2e8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for humanplayback::ProgressListenerUser` | lies between data placed in this file |  | no base |
+| `0x1028fc2f8` | 40 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for humanplayback::DataFetcher` | most functions of `humanplayback::DataFetcher` are here |  | multiple or virtual bases (1): `humanplayback::ProgressListenerUser` (public, offset 8) |
+| `0x102b8c780` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`) | zero-filled |
+| `0x102b8c7a0` | ≤ 688 | `__DATA,__bss` | file-local static | file-local | `_presets` | used only by code in this file | 2 functions (`___cxx_global_array_dtor`, `__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`) | zero-filled |
+| `0x102b8ca50` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`) | zero-filled |
+| `0x102b8ca68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b8ca78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8ca88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8ca98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8caa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cab8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cac8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cad8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cae8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8caf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cb08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cb18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cb28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cb38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cb48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cb58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cb68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cb78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cb88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cb98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cba8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HP_DataFetcher_Core.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8cbb8` | ≤ 88 | `__DATA,__bss` | function-local static | file-local | `humanplayback::DataFetcher::FetchSmartShape(unsigned short)::expressionInfo` | static in `humanplayback::DataFetcher::FetchSmartShape(unsigned short)` | 1 function (`humanplayback::DataFetcher::FetchSmartShape`): read 2 at +0xc; write 2 at +0xc; write 2 at +0x10; write 4 at +0x18; read 1 at +0x1b; read 1 at +0x1c; … | zero-filled |
+| `0x102b8cc10` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for humanplayback::DataFetcher::FetchSmartShape(unsigned short)::expressionInfo` | static in `humanplayback::DataFetcher::FetchSmartShape(unsigned short)` | 1 function (`humanplayback::DataFetcher::FetchSmartShape`) | zero-filled |
+| `0x102b8cc18` | ≤ 88 | `__DATA,__bss` | function-local static | file-local | `humanplayback::DataFetcher::FetchSmartShape(unsigned short)::libraryItemInfo` | static in `humanplayback::DataFetcher::FetchSmartShape(unsigned short)` | 1 function (`humanplayback::DataFetcher::FetchSmartShape`): read 2 at +0x8; write 32 at +0x8; read 2 at +0xa; read 2 at +0xc; write 2 at +0xc; read 4 at +0xe; … | zero-filled |
+| `0x102b8cc70` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for humanplayback::DataFetcher::FetchSmartShape(unsigned short)::libraryItemInfo` | static in `humanplayback::DataFetcher::FetchSmartShape(unsigned short)` | 1 function (`humanplayback::DataFetcher::FetchSmartShape`) | zero-filled |
+| `0x102b8cc78` | ≤ 96 | `__DATA,__bss` | function-local static | file-local | `humanplayback::DataFetcher::FetchSmartShape(unsigned short)::theShape` | static in `humanplayback::DataFetcher::FetchSmartShape(unsigned short)` | 1 function (`humanplayback::DataFetcher::FetchSmartShape`): read 2 at +0x0; write 32 at +0x0; read 4 at +0x2; read 2 at +0x6; read 4 at +0x6; read 2 at +0x8; … | zero-filled |
+| `0x102b8ccd8` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for humanplayback::DataFetcher::FetchSmartShape(unsigned short)::theShape` | static in `humanplayback::DataFetcher::FetchSmartShape(unsigned short)` | 1 function (`humanplayback::DataFetcher::FetchSmartShape`) | zero-filled |
+| `0x102b8cce0` | ≤ 16 | `__DATA,__bss` | function-local static | file-local | `humanplayback::DataFetcher::FetchUserNotePerformanceData(humanplayback::InfoNote&)::pData` | static in `humanplayback::DataFetcher::FetchUserNotePerformanceData(humanplayback::InfoNote&)` | 1 function (`humanplayback::DataFetcher::FetchUserNotePerformanceData`): write 8 at +0x0; read 2 at +0x2; read 2 at +0x4; read 2 at +0x8; write 2 at +0x8 | zero-filled |
+| `0x102b8ccf0` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for humanplayback::DataFetcher::FetchUserNotePerformanceData(humanplayback::InfoNote&)::pData` | static in `humanplayback::DataFetcher::FetchUserNotePerformanceData(humanplayback::InfoNote&)` | 1 function (`humanplayback::DataFetcher::FetchUserNotePerformanceData`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `humanplayback::DataFetcher`
+
+Vtable `0x1028fc2c8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: multiple or virtual bases (1): `humanplayback::ProgressListenerUser` (public, offset 8).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `humanplayback::DataFetcher::~DataFetcher()` | [430](430-HP_DataFetcher_Core.cpp.md) |
+| 0 (0) | 1 | function `humanplayback::DataFetcher::~DataFetcher()` | [430](430-HP_DataFetcher_Core.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 27, file-local 1 |
 | Main owners | `ftool::chord_tool` 15, `ftool::chord_tool::ChordDragHelper` 6, `ftool::chord_tool::ChordDragger` 6, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 8 objects: file-local static 1, qualified variable 1, typeinfo 2, typeinfo name 2, vtable 2 |
+| Data bytes | 289 exact, plus at most 88 more |
+| Exception tables | 4 (196 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -48,3 +51,60 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10048d8d0` | 72 | method | hidden | `ftool::chord_tool::ChordDragger::UpdateTrackMouseCallback()` |
 | `0x10048d918` | 112 | destructor | hidden | `ftool::chord_tool::ChordDragHelper::~ChordDragHelper()` |
 | `0x10048d988` | 104 | static initializer | file-local | `__GLOBAL__sub_I_ChordMouse.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028661de` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::chord_tool::ChordDragHelper` | most functions of `ftool::chord_tool::ChordDragHelper` are here |  | `N5ftool10chord_tool15ChordDragHelperE` |
+| `0x102866204` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::chord_tool::ChordDragger` | most functions of `ftool::chord_tool::ChordDragger` are here |  | `N5ftool10chord_tool12ChordDraggerE` |
+| `0x1028eb3e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::chord_tool::ChordDragHelper` | used by code in this file only | 2 functions (`ftool::chord_tool::ChordTool_Drag`, `ftool::chord_tool::ChordTool_DragEnd`) | single base: `FinDragHelper` (public) |
+| `0x1028eb3f8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::chord_tool::ChordDragHelper` | used by code in this file only | 3 functions (`ftool::chord_tool::ChordTool_DragBegin`, `ftool::chord_tool::ChordDragger::ChordDragger`, …) | 1 group, 4 slots; see Classes |
+| `0x1028eb428` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::chord_tool::ChordDragger` | used by code in this file only | 4 functions (`ftool::chord_tool::ChordTool_MouseClickTask`, `ftool::chord_tool::ChordDragger::~ChordDragger`, …) | 1 group, 13 slots; see Classes |
+| `0x1028eb4a0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::chord_tool::ChordDragger` | most functions of `ftool::chord_tool::ChordDragger` are here |  | single base: `FinObjectDragger` (public) |
+| `0x102b73a50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ChordMouse.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b73a60` | ≤ 72 | `__DATA,__bss` | qualified variable | file-local | `ftool::chord_tool::ChordBaseLineWindow` | used only by code in this file | 13 functions (`ftool::chord_tool::ProcessClickInChordBaseline`, `ftool::chord_tool::ChordTool_MouseClickTask`, …): read 16 at +0x2c | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ftool::chord_tool::ChordDragHelper`
+
+Vtable `0x1028eb3f8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FinDragHelper` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::chord_tool::ChordDragHelper::~ChordDragHelper()` | [271](271-ChordMouse.cpp.md) |
+| 0 (0) | 1 | function `ftool::chord_tool::ChordDragHelper::~ChordDragHelper()` | [271](271-ChordMouse.cpp.md) |
+| 0 (0) | 2 | function `ftool::chord_tool::ChordDragHelper::UpdateStartDrag()` | [271](271-ChordMouse.cpp.md) |
+| 0 (0) | 3 | function `ftool::chord_tool::ChordDragHelper::UpdateEndDrag()` | [271](271-ChordMouse.cpp.md) |
+
+</details>
+### `ftool::chord_tool::ChordDragger`
+
+Vtable `0x1028eb428`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinObjectDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::chord_tool::ChordDragger::~ChordDragger()` | [271](271-ChordMouse.cpp.md) |
+| 0 (0) | 1 | function `ftool::chord_tool::ChordDragger::~ChordDragger()` | [271](271-ChordMouse.cpp.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `ftool::chord_tool::ChordDragger::UpdateStartDrag()` | [271](271-ChordMouse.cpp.md) |
+| 0 (0) | 11 | function `ftool::chord_tool::ChordDragger::UpdateEndDrag()` | [271](271-ChordMouse.cpp.md) |
+| 0 (0) | 12 | function `ftool::chord_tool::ChordDragger::UpdateTrackMouseCallback()` | [271](271-ChordMouse.cpp.md) |
+
+</details>

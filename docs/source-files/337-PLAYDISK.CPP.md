@@ -13,6 +13,10 @@
 | Linkage | hidden 45, file-local 44 |
 | Main owners | `FCBeatChartView` 28, `STYLE_RUN_LIST` 16, `eplay::FC_NewPlaybackCursor` 11, `FCBeatChartDlgController` 9, `FinVector<STYLERUN>` 7 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 31 objects: file-local static 22, function-local static 1, guard variable 1, typeinfo 2, typeinfo name 2, vtable 3 |
+| Data bytes | 207 exact, plus at most 376 more |
+| Exception tables | 8 (544 bytes) |
+| Objective-C metadata | `FCBeatChartView` 8, `FCBeatChartDlgController` 5 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -109,3 +113,86 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1005e12f4` | 96 | method | hidden | `eplay::OverlayPlaybackCursorDraw::GetInstance()` |
 | `0x1005e1354` | 1,272 | method | hidden | `eplay::PLAYFILE::InitDiskPlayback(bool, bool, bool)` |
 | `0x1005e184c` | 596 | static initializer | file-local | `__GLOBAL__sub_I_PLAYDISK.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286b385` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for STYLE_RUN_LIST` | most functions of `STYLE_RUN_LIST` are here |  | `14STYLE_RUN_LIST` |
+| `0x10286b396` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<STYLERUN>` | most functions of `FinVector<STYLERUN>` are here |  | `9FinVectorI8STYLERUNE` |
+| `0x1028f3558` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for STYLE_RUN_LIST` | used by code in this file only | 2 functions (`STYLE_RUN_LIST::STYLE_RUN_LIST`, `STYLE_RUN_LIST::STYLE_RUN_LIST`) | 1 group, 3 slots; see Classes |
+| `0x1028f3580` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<STYLERUN>` | most functions of `FinVector<STYLERUN>` are here |  | no base |
+| `0x1028f3590` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for STYLE_RUN_LIST` | most functions of `STYLE_RUN_LIST` are here |  | single base: `FinVector<STYLERUN>` (public) |
+| `0x1028f35a8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<STYLERUN>` | used by code in this file only | 5 functions (`STYLE_RUN_LIST::STYLE_RUN_LIST`, `STYLE_RUN_LIST::~STYLE_RUN_LIST`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f35d0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for eplay::OverlayPlaybackCursorDraw` | used by code in this file only | 1 function (`eplay::OverlayPlaybackCursorDraw::GetInstance`) | 1 group, 4 slots; see Classes |
+| `0x102958e08` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `eplay::OverlayPlaybackCursorDraw::GetInstance()::opcd` | static in `eplay::OverlayPlaybackCursorDraw::GetInstance()` | 1 function (`eplay::OverlayPlaybackCursorDraw::GetInstance`): write 8 at +0x0 |  |
+| `0x102958e10` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for eplay::OverlayPlaybackCursorDraw::GetInstance()::opcd` | static in `eplay::OverlayPlaybackCursorDraw::GetInstance()` | 1 function (`eplay::OverlayPlaybackCursorDraw::GetInstance`) |  |
+| `0x102b795c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b795d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b795e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b795f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79600` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79610` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79620` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79630` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79640` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79650` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79660` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79670` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79680` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79690` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b796a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b796b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b796c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b796d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b796e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b796f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79700` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`) | zero-filled |
+| `0x102b79718` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYDISK.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `STYLE_RUN_LIST`
+
+Vtable `0x1028f3558`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<STYLERUN>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `STYLE_RUN_LIST::~STYLE_RUN_LIST()` | [337](337-PLAYDISK.CPP.md) |
+| 0 (0) | 1 | function `STYLE_RUN_LIST::~STYLE_RUN_LIST()` | [337](337-PLAYDISK.CPP.md) |
+| 0 (0) | 2 | function `FinVector<STYLERUN>::SetSize(int)` | [337](337-PLAYDISK.CPP.md) |
+
+</details>
+### `FinVector<STYLERUN>`
+
+Vtable `0x1028f35a8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<STYLERUN>::~FinVector()` | [337](337-PLAYDISK.CPP.md) |
+| 0 (0) | 1 | function `FinVector<STYLERUN>::~FinVector()` | [337](337-PLAYDISK.CPP.md) |
+| 0 (0) | 2 | function `FinVector<STYLERUN>::SetSize(int)` | [337](337-PLAYDISK.CPP.md) |
+
+</details>
+### `eplay::OverlayPlaybackCursorDraw`
+
+Vtable `0x1028f35d0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `OverlayDrawing` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `OverlayDrawing::CurrentDocOnly() const` | [32](032-UDOCUMENT.CPP.md) |
+
+</details>

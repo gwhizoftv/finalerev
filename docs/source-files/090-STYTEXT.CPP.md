@@ -13,6 +13,9 @@
 | Linkage | hidden 308, file-local 15 |
 | Main owners | `FORMATTED_TEXT_BLOCK` 80, `STYLED_TEXT_STREAM` 69, (unqualified) 29, `RAW_TEXT_STREAM` 24, `STRIPPED_TEXT_STREAM` 15 |
 | Cold parts at the end of the code | 8 (288 bytes) |
+| Data placed here | 97 objects: file-local static 24, function-local static 5, global 9, guard variable 5, qualified variable 1, static member 1, typeinfo 17, typeinfo name 18, vtable 17 |
+| Data bytes | 1,978 exact, plus at most 2,381 more |
+| Exception tables | 107 (14,368 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -348,7 +351,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b098c8` | 36 | cold clone | file-local | `RAW_TEXT_STREAM::CountSpaces(int, int) const (.cold.1)`<br>part of `0x1001835dc` |
 | `0x100b098ec` | 36 | cold clone | file-local | `STYLED_TEXT_STREAM::GetInsertChars(INSERTINFO&, unsigned short*, int, int&) const (.cold.1)`<br>part of `0x100185f5c` |
@@ -358,3 +361,385 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0997c` | 36 | cold clone | file-local | `FORMATTED_TEXT_BLOCK::DrawStyledText(int, int, TEXTSTYLE_LISTELEM const&, int, int, int, int, bool, ERECT&) const (.cold.1)`<br>part of `0x10019ced4` |
 | `0x100b099a0` | 36 | cold clone | file-local | `FORMATTED_TEXT_BLOCK::HitTestStyledText(int, int, TEXTSTYLE_LISTELEM const&, int, int, int&, int) const (.cold.1)`<br>part of `0x1001a011c` |
 | `0x100b099c4` | 36 | cold clone | file-local | `FORMATTED_TEXT_BLOCK::SetupDefaultStyle(TEXTRACK const*, EFONTIDX, TextColorAttributes const&, char const*, unsigned short const*) (.cold.1)`<br>part of `0x1001a0a2c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102859a1e` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FORMATTED_TEXT_BLOCK` | most functions of `FORMATTED_TEXT_BLOCK` are here |  | `20FORMATTED_TEXT_BLOCK` |
+| `0x102859a35` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for STYLED_TEXT_STREAM` | most functions of `STYLED_TEXT_STREAM` are here |  | `18STYLED_TEXT_STREAM` |
+| `0x102859a4a` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for RAW_TEXT_STREAM` | most functions of `RAW_TEXT_STREAM` are here |  | `15RAW_TEXT_STREAM` |
+| `0x102859a5c` | 14 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<unsigned short>` | lies between data placed in this file (other evidence, “most functions of `FinVector<unsigned short>` are here”, pointed to range 57) |  | `9FinVectorItE` |
+| `0x102859a6a` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for STRIPPED_TEXT_STREAM` | most functions of `STRIPPED_TEXT_STREAM` are here |  | `20STRIPPED_TEXT_STREAM` |
+| `0x102859a81` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleModifyTextStyleForInsertTest` | lies between data placed in this file (other evidence, “most functions of `FinaleModifyTextStyleForInsertTest` are here”, pointed to range 78) |  | `34FinaleModifyTextStyleForInsertTest` |
+| `0x102859aa8` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinalettiTagToINSERTSYMTest` | lies between data placed in this file (other evidence, “most functions of `FinalettiTagToINSERTSYMTest` are here”, pointed to range 78) |  | `27FinalettiTagToINSERTSYMTest` |
+| `0x102859ac6` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleGetFileInfoTextTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetFileInfoTextTest` are here”, pointed to range 78) |  | `25FinaleGetFileInfoTextTest` |
+| `0x102859ae2` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleGetFileInfoTextIDTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetFileInfoTextIDTest` are here”, pointed to range 78) |  | `27FinaleGetFileInfoTextIDTest` |
+| `0x102859b00` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleGetDefaultFileInfoTextIDTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetDefaultFileInfoTextIDTest` are here”, pointed to range 78) |  | `34FinaleGetDefaultFileInfoTextIDTest` |
+| `0x102859b25` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleGetFileInfoStringStrippedTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetFileInfoStringStrippedTest` are here”, pointed to range 78) |  | `35FinaleGetFileInfoStringStrippedTest` |
+| `0x102859b4b` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleSaveAndGetFileInfoStringWTest` | lies between data placed in this file (other evidence, “most functions of `FinaleSaveAndGetFileInfoStringWTest` are here”, pointed to range 78) |  | `35FinaleSaveAndGetFileInfoStringWTest` |
+| `0x102859b71` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleSaveAndGetTextBlockRawTextTest` | lies between data placed in this file (other evidence, “most functions of `FinaleSaveAndGetTextBlockRawTextTest` are here”, pointed to range 78) |  | `36FinaleSaveAndGetTextBlockRawTextTest` |
+| `0x102859b98` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleGetCaretTestsTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetCaretTestsTest` are here”, pointed to range 78) |  | `23FinaleGetCaretTestsTest` |
+| `0x102859bb4` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<TEXTSTYLE_LISTELEM>` | most functions of `FinVector<TEXTSTYLE_LISTELEM>` are here |  | `9FinVectorI18TEXTSTYLE_LISTELEME` |
+| `0x102859bd6` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<TEXTSEGMENT>` | most functions of `FinVector<TEXTSEGMENT>` are here |  | `9FinVectorI11TEXTSEGMENTE` |
+| `0x102859bf0` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<TEXTLINE>` | most functions of `FinVector<TEXTLINE>` are here |  | `9FinVectorI8TEXTLINEE` |
+| `0x102859c07` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`STYLED_TEXT_STREAM::CharEncode`) |  |
+| `0x102859c08` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<TEXTISECT>` | most functions of `FinVector<TEXTISECT>` are here |  | `9FinVectorI9TEXTISECTE` |
+| `0x1028d7550` | 104 | `__DATA_CONST,__const` | vtable | hidden | `vtable for RAW_TEXT_STREAM` | used by code in this file only | 8 functions (`RAW_TEXT_STREAM::RAW_TEXT_STREAM`, `RAW_TEXT_STREAM::GetStrippedText`, …) | 1 group, 11 slots; see Classes |
+| `0x1028d75b8` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for STRIPPED_TEXT_STREAM` | used by code in this file only | 1 function (`STRIPPED_TEXT_STREAM::STRIPPED_TEXT_STREAM`) | 1 group, 15 slots; see Classes |
+| `0x1028d7640` | 152 | `__DATA_CONST,__const` | vtable | hidden | `vtable for STYLED_TEXT_STREAM` | virtual functions of `STYLED_TEXT_STREAM` are in this file | 32 functions (`STYLED_TEXT_STREAM::STYLED_TEXT_STREAM`, `STYLED_TEXT_STREAM::STYLED_TEXT_STREAM`, …): read 8 at +0x0; read 16 at +0x0; write 16 at +0x0; write 4 at +0x2; read 16 at +0xe; write 16 at +0xe | 1 group, 17 slots; see Classes |
+| `0x1028d76d8` | 184 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FORMATTED_TEXT_BLOCK` | used by code in this file only | 3 functions (`FORMATTED_TEXT_BLOCK::FORMATTED_TEXT_BLOCK`, `FORMATTED_TEXT_BLOCK::FORMATTED_TEXT_BLOCK`, …) | 1 group, 21 slots; see Classes |
+| `0x1028d7790` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for RAW_TEXT_STREAM` | most functions of `RAW_TEXT_STREAM` are here |  | single base: `FinVector<unsigned short>` (public) |
+| `0x1028d77a8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for STYLED_TEXT_STREAM` | most functions of `STYLED_TEXT_STREAM` are here |  | single base: `RAW_TEXT_STREAM` (public) |
+| `0x1028d77c0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FORMATTED_TEXT_BLOCK` | used by code in this file only | 4 functions (`FORMATTED_TEXT_BLOCK::DrawShape`, `FORMATTED_TEXT_BLOCK::Draw`, …) | single base: `STYLED_TEXT_STREAM` (public) |
+| `0x1028d77d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for STRIPPED_TEXT_STREAM` | most functions of `STRIPPED_TEXT_STREAM` are here |  | single base: `RAW_TEXT_STREAM` (public) |
+| `0x1028d77f0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleModifyTextStyleForInsertTest` | used by code in this file only | 1 function (`FinaleModifyTextStyleForInsertTest::FinaleModifyTextStyleForInsertTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d7818` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleModifyTextStyleForInsertTest` | lies between data placed in this file (other evidence, “most functions of `FinaleModifyTextStyleForInsertTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028d7830` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinalettiTagToINSERTSYMTest` | used by code in this file only | 1 function (`FinalettiTagToINSERTSYMTest::FinalettiTagToINSERTSYMTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d7858` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinalettiTagToINSERTSYMTest` | lies between data placed in this file (other evidence, “most functions of `FinalettiTagToINSERTSYMTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028d7870` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleGetFileInfoTextTest` | used by code in this file only | 1 function (`FinaleGetFileInfoTextTest::FinaleGetFileInfoTextTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d7898` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleGetFileInfoTextTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetFileInfoTextTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028d78b0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleGetFileInfoTextIDTest` | used by code in this file only | 1 function (`FinaleGetFileInfoTextIDTest::FinaleGetFileInfoTextIDTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d78d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleGetFileInfoTextIDTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetFileInfoTextIDTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028d78f0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleGetDefaultFileInfoTextIDTest` | used by code in this file only | 1 function (`FinaleGetDefaultFileInfoTextIDTest::FinaleGetDefaultFileInfoTextIDTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d7918` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleGetDefaultFileInfoTextIDTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetDefaultFileInfoTextIDTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028d7930` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleGetFileInfoStringStrippedTest` | used by code in this file only | 1 function (`FinaleGetFileInfoStringStrippedTest::FinaleGetFileInfoStringStrippedTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d7958` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleGetFileInfoStringStrippedTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetFileInfoStringStrippedTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028d7970` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleSaveAndGetFileInfoStringWTest` | used by code in this file only | 1 function (`FinaleSaveAndGetFileInfoStringWTest::FinaleSaveAndGetFileInfoStringWTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d7998` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleSaveAndGetFileInfoStringWTest` | lies between data placed in this file (other evidence, “most functions of `FinaleSaveAndGetFileInfoStringWTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028d79b0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleSaveAndGetTextBlockRawTextTest` | used by code in this file only | 1 function (`FinaleSaveAndGetTextBlockRawTextTest::FinaleSaveAndGetTextBlockRawTextTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d79d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleSaveAndGetTextBlockRawTextTest` | lies between data placed in this file (other evidence, “most functions of `FinaleSaveAndGetTextBlockRawTextTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028d79f0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleGetCaretTestsTest` | used by code in this file only | 1 function (`FinaleGetCaretTestsTest::FinaleGetCaretTestsTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d7a18` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleGetCaretTestsTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetCaretTestsTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028d7a30` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<TEXTSTYLE_LISTELEM>` | virtual functions of `FinVector<TEXTSTYLE_LISTELEM>` are in this file | 5 functions (`STYLED_TEXT_STREAM::STYLED_TEXT_STREAM`, `FinVector<TEXTSTYLE_LISTELEM>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d7a58` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<TEXTSTYLE_LISTELEM>` | most functions of `FinVector<TEXTSTYLE_LISTELEM>` are here |  | no base |
+| `0x1028d7a68` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<TEXTSEGMENT>` | virtual functions of `FinVector<TEXTSEGMENT>` are in this file | 5 functions (`FORMATTED_TEXT_BLOCK::FORMATTED_TEXT_BLOCK`, `FinVector<TEXTSEGMENT>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d7a90` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<TEXTSEGMENT>` | most functions of `FinVector<TEXTSEGMENT>` are here |  | no base |
+| `0x1028d7aa0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<TEXTLINE>` | virtual functions of `FinVector<TEXTLINE>` are in this file | 5 functions (`FORMATTED_TEXT_BLOCK::FORMATTED_TEXT_BLOCK`, `FinVector<TEXTLINE>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d7ac8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<TEXTLINE>` | most functions of `FinVector<TEXTLINE>` are here |  | no base |
+| `0x1028d7ad8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<TEXTISECT>` | used by code in this file only | 3 functions (`FORMATTED_TEXT_BLOCK::FormatLine`, `FinVector<TEXTISECT>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d7b00` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<TEXTISECT>` | most functions of `FinVector<TEXTISECT>` are here |  | no base |
+| `0x102954784` | ≤ 28 | `__DATA,__data` | function-local static | hidden | `FinVector<STYLERUN>::operator[](int) const::dummy` | static in `FinVector<STYLERUN>::operator[](int) const` | 1 function (`FinVector<STYLERUN>::operator[]`): write 8 at +0x0; write 2 at +0x8; write 8 at +0x8; write 4 at +0xc; write 2 at +0x10; write 4 at +0x14; … |  |
+| `0x1029547a0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<STYLERUN>::operator[](int) const::dummy` | static in `FinVector<STYLERUN>::operator[](int) const` | 1 function (`FinVector<STYLERUN>::operator[]`) |  |
+| `0x1029547a8` | ≤ 72 | `__DATA,__data` | function-local static | hidden | `FinVector<TEXTSTYLE_LISTELEM>::operator[](int) const::dummy` | static in `FinVector<TEXTSTYLE_LISTELEM>::operator[](int) const` | 1 function (`FinVector<TEXTSTYLE_LISTELEM>::operator[]`): write 8 at +0x0; write 16 at +0x30; write 2 at +0x40 |  |
+| `0x1029547f0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<TEXTSTYLE_LISTELEM>::operator[](int) const::dummy` | static in `FinVector<TEXTSTYLE_LISTELEM>::operator[](int) const` | 1 function (`FinVector<TEXTSTYLE_LISTELEM>::operator[]`) |  |
+| `0x1029547f8` | ≤ 32 | `__DATA,__data` | function-local static | hidden | `FinVector<STYLERUN>::operator[](int)::dummy` | static in `FinVector<STYLERUN>::operator[](int)` | 1 function (`FinVector<STYLERUN>::operator[]`): write 8 at +0x0; write 2 at +0x8; write 8 at +0x8; write 4 at +0xc; write 2 at +0x10; write 4 at +0x14; … |  |
+| `0x102954818` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<STYLERUN>::operator[](int)::dummy` | static in `FinVector<STYLERUN>::operator[](int)` | 1 function (`FinVector<STYLERUN>::operator[]`) |  |
+| `0x102954820` | ≤ 72 | `__DATA,__data` | function-local static | hidden | `FinVector<TEXTSTYLE_LISTELEM>::operator[](int)::dummy` | static in `FinVector<TEXTSTYLE_LISTELEM>::operator[](int)` | 1 function (`FinVector<TEXTSTYLE_LISTELEM>::operator[]`): write 8 at +0x0; write 16 at +0x30; write 2 at +0x40 |  |
+| `0x102954868` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<TEXTSTYLE_LISTELEM>::operator[](int)::dummy` | static in `FinVector<TEXTSTYLE_LISTELEM>::operator[](int)` | 1 function (`FinVector<TEXTSTYLE_LISTELEM>::operator[]`) |  |
+| `0x1029e5090` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e50a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e50b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e50c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e50d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e50e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e50f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5100` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5110` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5120` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5130` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5140` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5150` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5160` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5170` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5180` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5190` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e51a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e51b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e51c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e51d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029e51e0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`) | zero-filled |
+| `0x1029e51f8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `ECOLOR_UNDEFINED_INSERT` | used only by code in this file | 3 functions (`STYLED_TEXT_STREAM::ProcessTextRegion`, `FORMATTED_TEXT_BLOCK::DrawStyledText`, …): write 8 at +0x0 | zero-filled |
+| `0x1029e5200` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `k_ttiTagToInsertSymMap` | used only by code in this file | 2 functions (`ttiTagToINSERTSYM`, `__GLOBAL__sub_I_STYTEXT.CPP`): write 8 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x1029e5218` | ≤ 1,520 | `__DATA,__bss` | function-local static | file-local | `GetCaretHeaderString(short, char*, int)::caretHeaders` | used only by code in this file | 2 functions (`STYLED_TEXT_STREAM::GetCaret`, `___cxx_global_array_dtor`): read 2 at +0x0; write 2 at +0x0; write 4 at +0x4; write 2 at +0x28; write 4 at +0x2c; write 2 at +0x50; … | zero-filled |
+| `0x1029e5808` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for GetCaretHeaderString(short, char*, int)::caretHeaders` | used only by code in this file | 1 function (`STYLED_TEXT_STREAM::GetCaret`) | zero-filled |
+| `0x102bbc6e0` | ≤ 8 | `__DATA,__common` | static member | hidden | `STYLED_TEXT_STREAM::m_nRecursionCount` | used by code in this file only | 2 functions (`STYLED_TEXT_STREAM::AddTextRun`, `STYLED_TEXT_STREAM::AddInsertedObject`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bbc6e8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleModifyTextStyleForInsertInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`) | zero-filled |
+| `0x102bbc700` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinalettiTagToINSERTSYMInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`) | zero-filled |
+| `0x102bbc718` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleGetFileInfoTextInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`) | zero-filled |
+| `0x102bbc730` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleGetFileInfoTextIDInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`) | zero-filled |
+| `0x102bbc748` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleGetDefaultFileInfoTextIDInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`) | zero-filled |
+| `0x102bbc760` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleGetFileInfoStringStrippedInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`) | zero-filled |
+| `0x102bbc778` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleSaveAndGetFileInfoStringWInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`) | zero-filled |
+| `0x102bbc790` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleSaveAndGetTextBlockRawTextInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`) | zero-filled |
+| `0x102bbc7a8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleGetCaretTestsInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_STYTEXT.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `RAW_TEXT_STREAM`
+
+Vtable `0x1028d7550`, 104 bytes, 1 group(s), 11 slot(s). Typeinfo: single base: `FinVector<unsigned short>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `RAW_TEXT_STREAM::~RAW_TEXT_STREAM()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 1 | function `RAW_TEXT_STREAM::~RAW_TEXT_STREAM()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 2 | function `FinVector<unsigned short>::SetSize(int)` | [57](057-MacFontMenu.cpp.md) |
+| 0 (0) | 3 | function `RAW_TEXT_STREAM::GetText(int, int, char*, int, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 4 | function `RAW_TEXT_STREAM::GetText(int, int, unsigned short*, int, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 5 | function `RAW_TEXT_STREAM::GetText(int, int, FinString&, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 6 | function `RAW_TEXT_STREAM::GetText(char*, int) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 7 | function `RAW_TEXT_STREAM::GetText(unsigned short*, int) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 8 | function `RAW_TEXT_STREAM::GetText(FinString&) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 9 | function `RAW_TEXT_STREAM::LoadText(char const*)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 10 | function `RAW_TEXT_STREAM::LoadText(unsigned short const*)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `STRIPPED_TEXT_STREAM`
+
+Vtable `0x1028d75b8`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `RAW_TEXT_STREAM` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `STRIPPED_TEXT_STREAM::~STRIPPED_TEXT_STREAM()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 1 | function `STRIPPED_TEXT_STREAM::~STRIPPED_TEXT_STREAM()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 2 | function `FinVector<unsigned short>::SetSize(int)` | [57](057-MacFontMenu.cpp.md) |
+| 0 (0) | 3 | function `STRIPPED_TEXT_STREAM::GetText(int, int, char*, int, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 4 | function `STRIPPED_TEXT_STREAM::GetText(int, int, unsigned short*, int, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 5 | function `STRIPPED_TEXT_STREAM::GetText(int, int, FinString&, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 6 | function `STRIPPED_TEXT_STREAM::GetText(char*, int) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 7 | function `STRIPPED_TEXT_STREAM::GetText(unsigned short*, int) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 8 | function `STRIPPED_TEXT_STREAM::GetText(FinString&) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 9 | function `STRIPPED_TEXT_STREAM::LoadText(char const*)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 10 | function `STRIPPED_TEXT_STREAM::LoadText(unsigned short const*)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 11 | function `STRIPPED_TEXT_STREAM::GetText(int, int, FinUString&, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 12 | function `STRIPPED_TEXT_STREAM::GetText(FinUString&) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 13 | function `STRIPPED_TEXT_STREAM::LoadText(unsigned short const*, EGC_TEXT_ENCODING)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 14 | function `STRIPPED_TEXT_STREAM::LoadText(char const*, EGC_TEXT_ENCODING)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `STYLED_TEXT_STREAM`
+
+Vtable `0x1028d7640`, 152 bytes, 1 group(s), 17 slot(s). Typeinfo: single base: `RAW_TEXT_STREAM` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `STYLED_TEXT_STREAM::~STYLED_TEXT_STREAM()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 1 | function `STYLED_TEXT_STREAM::~STYLED_TEXT_STREAM()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 2 | function `FinVector<unsigned short>::SetSize(int)` | [57](057-MacFontMenu.cpp.md) |
+| 0 (0) | 3 | function `STYLED_TEXT_STREAM::GetText(int, int, char*, int, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 4 | function `STYLED_TEXT_STREAM::GetText(int, int, unsigned short*, int, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 5 | function `STYLED_TEXT_STREAM::GetText(int, int, FinString&, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 6 | function `STYLED_TEXT_STREAM::GetText(char*, int) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 7 | function `STYLED_TEXT_STREAM::GetText(unsigned short*, int) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 8 | function `STYLED_TEXT_STREAM::GetText(FinString&) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 9 | function `STYLED_TEXT_STREAM::LoadText(char const*)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 10 | function `STYLED_TEXT_STREAM::LoadText(unsigned short const*)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 11 | function `STYLED_TEXT_STREAM::ReplaceTextSection(int, int, TEXTSTYLE_LISTELEM const*, char const*, unsigned short const*, EGC_TEXT_ENCODING, bool, bool)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 12 | function `STYLED_TEXT_STREAM::GetTextList(int, int, CHAR_LIST&, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 13 | function `STYLED_TEXT_STREAM::GetText(int, int, FinUString&, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 14 | function `STYLED_TEXT_STREAM::GetText(FinUString&) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 15 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 16 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `FORMATTED_TEXT_BLOCK`
+
+Vtable `0x1028d76d8`, 184 bytes, 1 group(s), 21 slot(s). Typeinfo: single base: `STYLED_TEXT_STREAM` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FORMATTED_TEXT_BLOCK::~FORMATTED_TEXT_BLOCK()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 1 | function `FORMATTED_TEXT_BLOCK::~FORMATTED_TEXT_BLOCK()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 2 | function `FinVector<unsigned short>::SetSize(int)` | [57](057-MacFontMenu.cpp.md) |
+| 0 (0) | 3 | function `STYLED_TEXT_STREAM::GetText(int, int, char*, int, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 4 | function `STYLED_TEXT_STREAM::GetText(int, int, unsigned short*, int, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 5 | function `STYLED_TEXT_STREAM::GetText(int, int, FinString&, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 6 | function `STYLED_TEXT_STREAM::GetText(char*, int) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 7 | function `STYLED_TEXT_STREAM::GetText(unsigned short*, int) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 8 | function `STYLED_TEXT_STREAM::GetText(FinString&) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 9 | function `STYLED_TEXT_STREAM::LoadText(char const*)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 10 | function `STYLED_TEXT_STREAM::LoadText(unsigned short const*)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 11 | function `FORMATTED_TEXT_BLOCK::ReplaceTextSection(int, int, TEXTSTYLE_LISTELEM const*, char const*, unsigned short const*, EGC_TEXT_ENCODING, bool, bool)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 12 | function `STYLED_TEXT_STREAM::GetTextList(int, int, CHAR_LIST&, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 13 | function `STYLED_TEXT_STREAM::GetText(int, int, FinUString&, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 14 | function `STYLED_TEXT_STREAM::GetText(FinUString&) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 15 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 16 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 17 | function `FORMATTED_TEXT_BLOCK::ReloadTextBlock(short)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 18 | function `FORMATTED_TEXT_BLOCK::ReloadTextBlock(short, FinVersion const&)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 19 | function `FORMATTED_TEXT_BLOCK::GetSelRectXRange(int&, int&) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 20 | function `FORMATTED_TEXT_BLOCK::ReloadTextBlock(unsigned short const*)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinaleModifyTextStyleForInsertTest`
+
+Vtable `0x1028d77f0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleModifyTextStyleForInsertTest::run(TestResult&)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinalettiTagToINSERTSYMTest`
+
+Vtable `0x1028d7830`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinalettiTagToINSERTSYMTest::run(TestResult&)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinaleGetFileInfoTextTest`
+
+Vtable `0x1028d7870`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleGetFileInfoTextTest::run(TestResult&)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinaleGetFileInfoTextIDTest`
+
+Vtable `0x1028d78b0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleGetFileInfoTextIDTest::run(TestResult&)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinaleGetDefaultFileInfoTextIDTest`
+
+Vtable `0x1028d78f0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleGetDefaultFileInfoTextIDTest::run(TestResult&)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinaleGetFileInfoStringStrippedTest`
+
+Vtable `0x1028d7930`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleGetFileInfoStringStrippedTest::run(TestResult&)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinaleSaveAndGetFileInfoStringWTest`
+
+Vtable `0x1028d7970`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleSaveAndGetFileInfoStringWTest::run(TestResult&)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinaleSaveAndGetTextBlockRawTextTest`
+
+Vtable `0x1028d79b0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleSaveAndGetTextBlockRawTextTest::run(TestResult&)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinaleGetCaretTestsTest`
+
+Vtable `0x1028d79f0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleGetCaretTestsTest::run(TestResult&)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinVector<TEXTSTYLE_LISTELEM>`
+
+Vtable `0x1028d7a30`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<TEXTSTYLE_LISTELEM>::~FinVector()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 1 | function `FinVector<TEXTSTYLE_LISTELEM>::~FinVector()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 2 | function `FinVector<TEXTSTYLE_LISTELEM>::SetSize(int)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinVector<TEXTSEGMENT>`
+
+Vtable `0x1028d7a68`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<TEXTSEGMENT>::~FinVector()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 1 | function `FinVector<TEXTSEGMENT>::~FinVector()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 2 | function `FinVector<TEXTSEGMENT>::SetSize(int)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinVector<TEXTLINE>`
+
+Vtable `0x1028d7aa0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<TEXTLINE>::~FinVector()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 1 | function `FinVector<TEXTLINE>::~FinVector()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 2 | function `FinVector<TEXTLINE>::SetSize(int)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinVector<TEXTISECT>`
+
+Vtable `0x1028d7ad8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<TEXTISECT>::~FinVector()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 1 | function `FinVector<TEXTISECT>::~FinVector()` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 2 | function `FinVector<TEXTISECT>::SetSize(int)` | [90](090-STYTEXT.CPP.md) |
+
+</details>

@@ -13,6 +13,10 @@
 | Linkage | hidden 129, file-local 66 |
 | Main owners | `edlg` 81, (unqualified) 50, `FCMultiMeasureRestDlgController` 32, `FCEnigmaImage` 15, `FCRunGetFilePanel` 9 |
 | Cold parts at the end of the code | 4 (264 bytes) |
+| Data placed here | 28 objects: block data 1, file-local static 22, function-local static 2, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 70 exact, plus at most 424 more |
+| Exception tables | 68 (2,932 bytes) |
+| Objective-C metadata | `FCMultiMeasureRestDlgController` 27, `FCEnigmaImage` 9, `FCRunGetFilePanel` 7 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -220,9 +224,61 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b08758` | 80 | cold clone | file-local | `-[FCMultiMeasureRestDlgController windowDidLoad].cold.1`<br>part of `0x1000e6210` |
 | `0x100b087a8` | 52 | cold clone | file-local | `-[FCMultiMeasureRestDlgController windowDidLoad].cold.2`<br>part of `0x1000e6210` |
 | `0x100b087dc` | 80 | cold clone | file-local | `-[FCMultiMeasureRestDlgController onOK:].cold.1`<br>part of `0x1000e69f4` |
 | `0x100b0882c` | 52 | cold clone | file-local | `-[FCMultiMeasureRestDlgController onOK:].cold.2`<br>part of `0x1000e69f4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c29720` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for StWaitAndSpinCursor` | most functions of `StWaitAndSpinCursor` are here |  | `19StWaitAndSpinCursor` |
+| `0x1028d1600` | ≤ 48 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_40_e8_32o_e25_v32?0"NSString"8Q16^B24l` | used by code in this file only | 1 function (`-[FCRunGetFilePanel prepareForRunningPanelWithFileTypes:wantTypesPopup:defaultLocation:wantLinkCheckbox:allowMultiFiles:linkState:]`) | 3 pointers: +0x10 function `___copy_helper_block_e8_32o`; +0x18 function `___destroy_helper_block_e8_32o`; +0x20 string `v32@?0@"NSString"8Q16^B24` |
+| `0x1028d1630` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for StWaitAndSpinCursor` | used by code in this file only | 2 functions (`StWaitAndSpinCursor::StWaitAndSpinCursor`, `StWaitAndSpinCursor::~StWaitAndSpinCursor`) | 1 group, 2 slots; see Classes |
+| `0x1028d1650` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for StWaitAndSpinCursor` | most functions of `StWaitAndSpinCursor` are here |  | no base |
+| `0x1029619e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `hCaptureWnd` | used only by code in this file | 2 functions (`FinCntlCaptureMouse`, `FinCntlReleaseMouse`): read 16 at +0x0; write 16 at +0x0 | zero-filled |
+| `0x1029619f8` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `KeyStatus(long, long*, long*)::gKALibBundle` | static in `KeyStatus(long, long*, long*)` | 1 function (`KeyStatus`): read 8 at +0x0 | zero-filled |
+| `0x102961a00` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `KeyStatus(long, long*, long*)::gKALibErr` | static in `KeyStatus(long, long*, long*)` | 1 function (`KeyStatus`): read 1 at +0x0 | zero-filled |
+| `0x102961a08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961a18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961a28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961a38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961a48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961a58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961a68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961a78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961a88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961a98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961aa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961ab8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961ac8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961ad8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961ae8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961af8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961b08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961b18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961b28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961b38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961b48` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCMultiMeasureRestDlgController.mm`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `StWaitAndSpinCursor`
+
+Vtable `0x1028d1630`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `StWaitAndSpinCursor::~StWaitAndSpinCursor()` | [53](053-FCMultiMeasureRestDlgController.mm.md) |
+| 0 (0) | 1 | function `StWaitAndSpinCursor::~StWaitAndSpinCursor()` | [53](053-FCMultiMeasureRestDlgController.mm.md) |
+
+</details>

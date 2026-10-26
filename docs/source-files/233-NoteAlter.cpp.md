@@ -13,6 +13,9 @@
 | Linkage | hidden 72, file-local 11 |
 | Main owners | `NoteAlterBase` 21, `eedit::NoteAlterEdit` 15, `resourcestring::ResourceStrings` 9, `resourcestring::DictionaryEntry` 5, `resourcestring::EntryContent` 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 18 objects: file-local static 1, qualified variable 5, typeinfo 4, typeinfo name 4, vtable 4 |
+| Data bytes | 328 exact, plus at most 81 more |
+| Exception tables | 13 (584 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -103,3 +106,81 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1004094b4` | 116 | method | hidden | `eedit::NoteAlterEdit::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` |
 | `0x100409528` | 116 | method | hidden | `eedit::NoteAlterEdit::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` |
 | `0x10040959c` | 64 | static initializer | file-local | `__GLOBAL__sub_I_NoteAlter.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102864632` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for resourcestring::Dictionary` | most functions of `resourcestring::Dictionary` are here |  | `N14resourcestring10DictionaryE` |
+| `0x102864651` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for resourcestring::ResourceStrings` | most functions of `resourcestring::ResourceStrings` are here |  | `N14resourcestring15ResourceStringsE` |
+| `0x102864675` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 4 functions (`resourcestring::ResourceStrings::AddDictionary`, `resourcestring::Dictionary::AddEntry`, …) |  |
+| `0x102864676` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for resourcestring::DictionaryEntry` | most functions of `resourcestring::DictionaryEntry` are here |  | `N14resourcestring15DictionaryEntryE` |
+| `0x10286469a` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for resourcestring::EntryContent` | most functions of `resourcestring::EntryContent` are here |  | `N14resourcestring12EntryContentE` |
+| `0x1028e8218` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for resourcestring::Dictionary` | used by code in this file only | 5 functions (`resourcestring::Dictionary::~Dictionary`, `resourcestring::Dictionary::~Dictionary`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e8238` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for resourcestring::ResourceStrings` | used by code in this file only | 3 functions (`resourcestring::ResourceStrings::ResourceStrings`, `resourcestring::ResourceStrings::~ResourceStrings`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e8258` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for resourcestring::Dictionary` | most functions of `resourcestring::Dictionary` are here |  | no base |
+| `0x1028e8268` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for resourcestring::ResourceStrings` | most functions of `resourcestring::ResourceStrings` are here |  | no base |
+| `0x1028e8278` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for resourcestring::DictionaryEntry` | used by code in this file only | 5 functions (`std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, resourcestring::DictionaryEntry>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, resourcestring::DictionaryEntry>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, resourcestring::DictionaryEntry>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>`, `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, resourcestring::DictionaryEntry>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, resourcestring::DictionaryEntry>, void*>>>>::~unique_ptr`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e8298` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for resourcestring::DictionaryEntry` | most functions of `resourcestring::DictionaryEntry` are here |  | no base |
+| `0x1028e82a8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for resourcestring::EntryContent` | used by code in this file only | 4 functions (`std::__1::allocator_traits<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, resourcestring::EntryContent>, void*>>>::destroy<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, resourcestring::EntryContent>, void, void>`, `resourcestring::EntryContent::~EntryContent`, …) | 1 group, 2 slots; see Classes |
+| `0x1028e82c8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for resourcestring::EntryContent` | most functions of `resourcestring::EntryContent` are here |  | no base |
+| `0x102b722e0` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `resourcestring::_defaultLanguage` | used only by code in this file | 3 functions (`resourcestring::ResourceStrings::ResourceStrings`, `resourcestring::ResourceStrings::LoadFromXmlResource`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b722e8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `_emptyContent` | used only by code in this file | 2 functions (`resourcestring::ResourceStrings::ResourceStrings`, `resourcestring::ResourceStrings::GetString`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc0400` | ≤ 20 | `__DATA,__common` | qualified variable | hidden | `NoteAlterBase::LinkNoOpAllMask` | used by code in this file only | 1 function (`__GLOBAL__sub_I_NoteAlter.cpp`): write 16 at +0x0; write 4 at +0x10 | zero-filled |
+| `0x102bc0414` | ≤ 20 | `__DATA,__common` | qualified variable | hidden | `NoteAlterBase::LinkAllMask` | used by code in this file only | 2 functions (`NoteAlterBase::SaveNoteAlterByIncidentForPart`, `__GLOBAL__sub_I_NoteAlter.cpp`): write 16 at +0x0; write 4 at +0x10 | zero-filled |
+| `0x102bc0428` | ≤ 24 | `__DATA,__common` | qualified variable | hidden | `NoteAlterBase::LinkNoneMask` | most functions of `NoteAlterBase` are here | 13 functions (`NoteAlterBase::SaveNoteAlterByIncidentForPart`, `__GLOBAL__sub_I_NoteAlter.cpp`, …): write 8 at +0x0; write 2 at +0x8; write 8 at +0xa; write 2 at +0x12 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `resourcestring::Dictionary`
+
+Vtable `0x1028e8218`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `resourcestring::Dictionary::~Dictionary()` | [233](233-NoteAlter.cpp.md) |
+| 0 (0) | 1 | function `resourcestring::Dictionary::~Dictionary()` | [233](233-NoteAlter.cpp.md) |
+
+</details>
+### `resourcestring::ResourceStrings`
+
+Vtable `0x1028e8238`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `resourcestring::ResourceStrings::~ResourceStrings()` | [233](233-NoteAlter.cpp.md) |
+| 0 (0) | 1 | function `resourcestring::ResourceStrings::~ResourceStrings()` | [233](233-NoteAlter.cpp.md) |
+
+</details>
+### `resourcestring::DictionaryEntry`
+
+Vtable `0x1028e8278`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `resourcestring::DictionaryEntry::~DictionaryEntry()` | [233](233-NoteAlter.cpp.md) |
+| 0 (0) | 1 | function `resourcestring::DictionaryEntry::~DictionaryEntry()` | [233](233-NoteAlter.cpp.md) |
+
+</details>
+### `resourcestring::EntryContent`
+
+Vtable `0x1028e82a8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `resourcestring::EntryContent::~EntryContent()` | [233](233-NoteAlter.cpp.md) |
+| 0 (0) | 1 | function `resourcestring::EntryContent::~EntryContent()` | [233](233-NoteAlter.cpp.md) |
+
+</details>

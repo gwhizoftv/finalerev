@@ -13,6 +13,9 @@
 | Linkage | hidden 16, file-local 32 |
 | Main owners | `edlg` 32, `edlg::KEYFORMATSTUFF` 4, `edlg::KECLFStuff` 3, `edlg::KEAOAStuff` 3, `edlg::KETONStuff` 2 |
 | Cold parts at the end of the code | 2 (104 bytes) |
+| Data placed here | 23 objects: file-local static 22, qualified variable 1 |
+| Data bytes | 0 exact, plus at most 368 more |
+| Exception tables | 12 (524 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -73,7 +76,37 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1ea64` | 52 | cold clone | file-local | `edlg::KeyAttributesBoxProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x100a01674` |
 | `0x100b1ea98` | 52 | cold clone | file-local | `edlg::KeyAttributesBoxProc(EDLG, unsigned int, long, long, void*) (.cold.2)`<br>part of `0x100a01674` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b9b350` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b360` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b370` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b380` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b390` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b3a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b3b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b3c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b3d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b3e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b3f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b400` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b410` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b420` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b430` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b440` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b450` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b460` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b470` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b480` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9b490` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b9b4a0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_NonstandardKeySigDlg.cpp`) | zero-filled |
+| `0x102b9b4b8` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `edlg::gKMStuff` | used only by code in this file | 3 functions (`edlg::KEYFORMATSTUFF::KeyMapEditorDialog`, `edlg::KeyStepAreaProc`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |

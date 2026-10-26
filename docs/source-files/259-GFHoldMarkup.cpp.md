@@ -13,6 +13,9 @@
 | Linkage | hidden 178, file-local 17 |
 | Main owners | `TENTRY` 74, `ViewStyle` 24, `GFHOLD` 15, `RawCharGlyphInfo` 12, (unqualified) 8 |
 | Cold parts at the end of the code | 7 (260 bytes) |
+| Data placed here | 19 objects: file-local static 1, function-local static 3, qualified variable 5, static member 5, typeinfo 2, typeinfo name 1, vtable 2 |
+| Data bytes | 227 exact, plus at most 305 more |
+| Exception tables | 37 (1,892 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -220,7 +223,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b109b8` | 36 | cold clone | file-local | `TENTRY::ToggleGraceNote() (.cold.1)`<br>part of `0x1004550d4` |
 | `0x100b109dc` | 36 | cold clone | file-local | `TENTRY::CalcFirstFlagBoundingRect(double, bool, int) const (.cold.1)`<br>part of `0x100455dec` |
@@ -229,3 +232,70 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b10a48` | 36 | cold clone | file-local | `TENTRY::CalcFlagHoistHeight(EDRECT, bool, int, double) (.cold.1)`<br>part of `0x10045612c` |
 | `0x100b10a6c` | 36 | cold clone | file-local | `TENTRY::CalcFlagHoistHeight(EDRECT, bool, int, double) (.cold.2)`<br>part of `0x10045612c` |
 | `0x100b10a90` | 44 | cold clone | file-local | `RawCharGlyphInfo::isOwningEnigmaFontHidden() const (.cold.1)`<br>part of `0x100459e18` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102865ab0` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for RawCharGlyphInfo` | most functions of `RawCharGlyphInfo` are here |  | `16RawCharGlyphInfo` |
+| `0x102865ac3` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 2 functions (`ClefModeMarkup::CreateMarkupMap`, `GFHOLD::CreateMarkupMap`) |  |
+| `0x1028ea550` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<STEMCONNECT, std::__1::allocator<STEMCONNECT>>` | used by code in this file only | 3 functions (`NoteWidthCache::NoteWidthCache`, `std::__1::__shared_ptr_emplace<STEMCONNECT, std::__1::allocator<STEMCONNECT>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028ea588` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<STEMCONNECT, std::__1::allocator<STEMCONNECT>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<STEMCONNECT, std::__1::allocator<STEMCONNECT>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028ea5a0` | 104 | `__DATA_CONST,__const` | vtable | hidden | `vtable for RawCharGlyphInfo` | used by code in this file only | 3 functions (`RawCharGlyphInfo::RawCharGlyphInfo`, `RawCharGlyphInfo::~RawCharGlyphInfo`, …) | 1 group, 11 slots; see Classes |
+| `0x1028ea608` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for RawCharGlyphInfo` | most functions of `RawCharGlyphInfo` are here | 2 functions (`RealizedInstalledFontSMuFL::createNewRawCharGlyphInfo`, `RealizedInstalledFontLegacy::createNewRawCharGlyphInfo`) | single base: `IRawCharGlyphInfo` (public) |
+| `0x102957df0` | ≤ 8 | `__DATA,__data` | static member | hidden | `ViewStyle::s_newViewDefaultPageSubstyle` | used by code in this file only | 5 functions (`ViewStyle::ViewStyle`, `ViewStyle::ViewStyle`, …): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102b73520` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `pFTCDParams` | used only by code in this file | 3 functions (`compare_tcd`, `TENTRY::SortNotes`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b73528` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ClefModeTagNormal` | used only by code in this file | 3 functions (`ClefModeMarkup::CreateMarkupMap`, `ClefModeMarkup::GetMarkupTextFromClefMode`, …) | zero-filled |
+| `0x102b73548` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ClefModeTagHidden` | used only by code in this file | 3 functions (`ClefModeMarkup::CreateMarkupMap`, `ClefModeMarkup::GetMarkupTextFromClefMode`, …) | zero-filled |
+| `0x102b73568` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ClefModeTagForced` | used only by code in this file | 3 functions (`ClefModeMarkup::CreateMarkupMap`, `ClefModeMarkup::GetMarkupTextFromClefMode`, …) | zero-filled |
+| `0x102bc0eb0` | ≤ 4 | `__DATA,__common` | qualified variable | hidden | `TENTRY::selEntNum` | most functions of `TENTRY` are here | 25 functions (`STGRAF::SimpleEntryWorker`, `TENTRY::DeleteTGFNote`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bc0eb4` | ≤ 4 | `__DATA,__common` | qualified variable | hidden | `TENTRY::selNotes` | most functions of `TENTRY` are here | 27 functions (`STGRAF::SimpleEntryWorker`, `TENTRY::DeleteTGFNote`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bc0eb8` | ≤ 8 | `__DATA,__common` | static member | hidden | `ViewStyle::s_newViewDefaultStyle` | used by code in this file only | 4 functions (`ViewStyle::ViewStyle`, `ViewStyle::ViewStyle`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bc0ec0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `GFHoldTags::instance` | used by code in this file only | 1 function (`GFHoldTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc0ec8` | ≤ 24 | `__DATA,__common` | static member | hidden | `ClefModeMarkup::m_markupMap` | used by code in this file only | 3 functions (`ClefModeMarkup::GetClefModeFromMarkupText`, `GFHOLD::SetClefMode`, …) | zero-filled |
+| `0x102bc0ee0` | ≤ 48 | `__DATA,__common` | static member | hidden | `ClefModeMarkup::m_markupEnumReader` | most functions of `ClefModeMarkup` are here | 4 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `ClefModeMarkup::GetClefModeFromMarkupText`, …) | zero-filled |
+| `0x102bc0f10` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `GFHOLD::markupReader` | lies between data placed in this file (other evidence, “most functions of `GFHOLD` are here”, pointed to range 485) | 3 functions (`GFHOLD::CreateGFHOLD`, `__GLOBAL__sub_I_GFHoldMarkup.cpp`, …) | zero-filled |
+| `0x102bc0f58` | ≤ 24 | `__DATA,__common` | static member | hidden | `GFHOLD::m_markupMap` | used by code in this file only | 2 functions (`GFHOLD::GetGFHoldSetterFromTag`, `__GLOBAL__sub_I_GFHoldMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `std::__1::__shared_ptr_emplace<STEMCONNECT, std::__1::allocator<STEMCONNECT>>`
+
+Vtable `0x1028ea550`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<STEMCONNECT, std::__1::allocator<STEMCONNECT>>::~__shared_ptr_emplace()` | [259](259-GFHoldMarkup.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<STEMCONNECT, std::__1::allocator<STEMCONNECT>>::~__shared_ptr_emplace()` | [259](259-GFHoldMarkup.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `RawCharGlyphInfo`
+
+Vtable `0x1028ea5a0`, 104 bytes, 1 group(s), 11 slot(s). Typeinfo: single base: `IRawCharGlyphInfo` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `RawCharGlyphInfo::~RawCharGlyphInfo()` | [259](259-GFHoldMarkup.cpp.md) |
+| 0 (0) | 1 | function `RawCharGlyphInfo::~RawCharGlyphInfo()` | [259](259-GFHoldMarkup.cpp.md) |
+| 0 (0) | 2 | function `RawCharGlyphInfo::getCodePoint() const` | [259](259-GFHoldMarkup.cpp.md) |
+| 0 (0) | 3 | function `RawCharGlyphInfo::isUnicode() const` | [259](259-GFHoldMarkup.cpp.md) |
+| 0 (0) | 4 | function `RawCharGlyphInfo::getLegacyASCIICodePoint() const` | [259](259-GFHoldMarkup.cpp.md) |
+| 0 (0) | 5 | function `RawCharGlyphInfo::getRawWidth() const` | [259](259-GFHoldMarkup.cpp.md) |
+| 0 (0) | 6 | function `RawCharGlyphInfo::getIdealBaselineAdjustment() const` | [259](259-GFHoldMarkup.cpp.md) |
+| 0 (0) | 7 | function `RawCharGlyphInfo::getOwningEnigmaFont() const` | [259](259-GFHoldMarkup.cpp.md) |
+| 0 (0) | 8 | function `RawCharGlyphInfo::isOwningEnigmaFontHidden() const` | [259](259-GFHoldMarkup.cpp.md) |
+| 0 (0) | 9 | function `RawCharGlyphInfo::setIdealBaselineAdjustment(double)` | [259](259-GFHoldMarkup.cpp.md) |
+| 0 (0) | 10 | function `RawCharGlyphInfo::setRawWidth(double)` | [259](259-GFHoldMarkup.cpp.md) |
+
+</details>

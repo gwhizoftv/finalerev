@@ -13,6 +13,10 @@
 | Linkage | hidden 12, file-local 21 |
 | Main owners | `FCCarbonMenuCell` 18, `SoundFontSelect` 8, (unqualified) 7 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 35 objects: file-local static 24, function-local static 5, guard variable 3, qualified variable 3 |
+| Data bytes | 0 exact, plus at most 45,080 more |
+| Exception tables | 8 (300 bytes) |
+| Objective-C metadata | `FCCarbonMenuCell` 7 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -53,3 +57,45 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1006ec73c` | 52 | C function | file-local | `___cxx_global_array_dtor` |
 | `0x1006ec770` | 52 | C function | file-local | `___cxx_global_array_dtor.26` |
 | `0x1006ec7a4` | 688 | static initializer | file-local | `__GLOBAL__sub_I_FCCarbonMenuCell.mm` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b7faf0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fb00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fb10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fb20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fb30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fb40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fb50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fb60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fb70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fb80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fb90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fba0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fbb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fbc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fbd0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fbe0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fbf0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fc00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fc10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fc20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fc30` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCCarbonMenuCell.mm`) | zero-filled |
+| `0x102b7fc48` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `PatchPopupInitedSM` | used only by code in this file | 3 functions (`GetPatchPopupMenu`, `ResetPatchPopups`, …) | zero-filled |
+| `0x102b7fc60` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `PatchNameInited` | used only by code in this file | 3 functions (`GetPatchNameFromPopup`, `ResetPatchPopups`, …) | zero-filled |
+| `0x102b7fc78` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `PatchPopupInited` | used only by code in this file | 3 functions (`GetPatchPopupMenu`, `ResetPatchPopups`, …) | zero-filled |
+| `0x102b7fc90` | ≤ 21,504 | `__DATA,__bss` | function-local static | file-local | `GetPatchPopupMenu(short, short, objc_object*, bool)::patchPopupMenu` | static in `GetPatchPopupMenu(short, short, objc_object*, bool)` | 2 functions (`GetPatchPopupMenu`, `___cxx_global_array_dtor`) | zero-filled |
+| `0x102b85090` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for GetPatchPopupMenu(short, short, objc_object*, bool)::patchPopupMenu` | static in `GetPatchPopupMenu(short, short, objc_object*, bool)` | 1 function (`GetPatchPopupMenu`) | zero-filled |
+| `0x102b85098` | ≤ 21,504 | `__DATA,__bss` | function-local static | file-local | `GetPatchPopupMenu(short, short, objc_object*, bool)::patchPopupMenuSM` | static in `GetPatchPopupMenu(short, short, objc_object*, bool)` | 2 functions (`GetPatchPopupMenu`, `___cxx_global_array_dtor.26`) | zero-filled |
+| `0x102b8a498` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for GetPatchPopupMenu(short, short, objc_object*, bool)::patchPopupMenuSM` | static in `GetPatchPopupMenu(short, short, objc_object*, bool)` | 1 function (`GetPatchPopupMenu`) | zero-filled |
+| `0x102b8a4a0` | ≤ 1,024 | `__DATA,__bss` | function-local static | file-local | `GetPatchNameFromPopup(FIN_PATCH const&, short, short, objc_object*)::patchName` | static in `GetPatchNameFromPopup(FIN_PATCH const&, short, short, objc_object*)` | 1 function (`GetPatchNameFromPopup`) | zero-filled |
+| `0x102b8a8a0` | ≤ 512 | `__DATA,__bss` | function-local static | file-local | `GetPatchNameFromPopup(FIN_PATCH const&, short, short, objc_object*)::finPatch` | static in `GetPatchNameFromPopup(FIN_PATCH const&, short, short, objc_object*)` | 1 function (`GetPatchNameFromPopup`) | zero-filled |
+| `0x102b8aaa0` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for GetPatchNameFromPopup(FIN_PATCH const&, short, short, objc_object*)::finPatch` | static in `GetPatchNameFromPopup(FIN_PATCH const&, short, short, objc_object*)` | 1 function (`GetPatchNameFromPopup`) | zero-filled |
+| `0x102b8aaa8` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `GetPatchNameFromPopup(FIN_PATCH const&, short, short, objc_object*)::initedToNull` | static in `GetPatchNameFromPopup(FIN_PATCH const&, short, short, objc_object*)` | 1 function (`GetPatchNameFromPopup`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc3cf0` | ≤ 80 | `__DATA,__common` | qualified variable | hidden | `SoundFontSelect::soundFontFileRep` | used by code in this file only | 7 functions (`SoundFontSelect::SetToDefaultSoundFont`, `SoundFontSelect::GetSoundFontFileRep`, …): write 16 at +0x0; write 32 at +0x0; write 32 at +0x10; write 32 at +0x20; write 32 at +0x30; write 16 at +0x40 | zero-filled |
+| `0x102bc3d40` | ≤ 1 | `__DATA,__common` | qualified variable | hidden | `SoundFontSelect::isSoundFontFileRepValid` | used by code in this file only | 5 functions (`SoundFontSelect::SetToDefaultSoundFont`, `SoundFontSelect::SetSoundFontFileRep`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc3d41` | ≤ 7 | `__DATA,__common` | qualified variable | hidden | `SoundFontSelect::staticInitialized` | used by code in this file only | 6 functions (`SoundFontSelect::GetSoundFontFileRep`, `SoundFontSelect::SetSoundFontFileRep`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |

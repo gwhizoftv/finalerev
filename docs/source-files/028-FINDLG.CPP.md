@@ -13,6 +13,10 @@
 | Linkage | hidden 107, file-local 41 |
 | Main owners | `edlg` 34, `FCSelectRegionDlgController` 21, (unqualified) 13, `edlg::FINDLGSTUFF` 9, `FCMeasNumBar` 7 |
 | Cold parts at the end of the code | 4 (264 bytes) |
+| Data placed here | 51 objects: file-local static 21, qualified variable 4, typeinfo 10, typeinfo name 9, vtable 7 |
+| Data bytes | 802 exact, plus at most 457 more |
+| Exception tables | 21 (668 bytes) |
+| Objective-C metadata | `FCSelectRegionDlgController` 17, `FCMeasNumBar` 4 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -173,9 +177,174 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b07454` | 80 | cold clone | file-local | `-[FCSelectRegionDlgController windowDidLoad].cold.1`<br>part of `0x10007db38` |
 | `0x100b074a4` | 52 | cold clone | file-local | `-[FCSelectRegionDlgController windowDidLoad].cold.2`<br>part of `0x10007db38` |
 | `0x100b074d8` | 80 | cold clone | file-local | `-[FCSelectRegionDlgController onOK:].cold.1`<br>part of `0x10007e59c` |
 | `0x100b07528` | 52 | cold clone | file-local | `-[FCSelectRegionDlgController onOK:].cold.2`<br>part of `0x10007e59c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c2787f` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::EDLGItem` | most functions of `edlg::EDLGItem` are here |  | `N4edlg8EDLGItemE` |
+| `0x100c27890` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::DlgEditItem` | lies between data placed in this file |  | `N4edlg11DlgEditItemE` |
+| `0x100c278a5` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::DlgRadioItem` | used by code in this file only | 1 function (`edlg::FINDLGSTUFF::InitEDLGItem`) | `N4edlg12DlgRadioItemE` |
+| `0x100c278bb` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::DlgCBItem` | most functions of `edlg::DlgCBItem` are here |  | `N4edlg9DlgCBItemE` |
+| `0x100c278cd` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::DlgHelpItem` | lies between data placed in this file |  | `N4edlg11DlgHelpItemE` |
+| `0x100c278e2` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 2 functions (`NibNameMap::GetNibNameFromID`, `NibNameMap::AddNibNameToMap`) |  |
+| `0x100c278e3` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PTRLIST<edlg::EDLGItem>` | most functions of `PTRLIST<edlg::EDLGItem>` are here |  | `7PTRLISTIN4edlg8EDLGItemEE` |
+| `0x100c278fe` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edlg::EDLGItem*>` | most functions of `FinVector<edlg::EDLGItem*>` are here |  | `9FinVectorIPN4edlg8EDLGItemEE` |
+| `0x100c2791c` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::DlgCheckBoxDialogItem` | most functions of `edlg::DlgCheckBoxDialogItem` are here |  | `N4edlg21DlgCheckBoxDialogItemE` |
+| `0x100c2793b` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::DlgEditTextDialogItem` | most functions of `edlg::DlgEditTextDialogItem` are here |  | `N4edlg21DlgEditTextDialogItemE` |
+| `0x1028cf760` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::EDLGItem` | most functions of `edlg::EDLGItem` are here | 10 functions (`edlg::FINDLGSTUFF::SetRadioButton`, `edlg::FINDLGSTUFF::WhichRadioIsChecked`, …) | no base |
+| `0x1028cf770` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::DlgEditItem` | lies between data placed in this file | 2 functions (`edlg::SetEDLGItemTextLimit`, `edlg::IsEDLGItemEditText`) | single base: `edlg::EDLGItem` (public) |
+| `0x1028cf788` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::EDLGItem` | used by code in this file only | 2 functions (`edlg::FINDLGSTUFF::InitEDLGItem`, `edlg::EDLGItem::Clone`) | 1 group, 6 slots; see Classes |
+| `0x1028cf7c8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::DlgRadioItem` | used by code in this file only | 2 functions (`edlg::FINDLGSTUFF::InitEDLGItem`, `edlg::DlgRadioItem::Clone`) | 1 group, 6 slots; see Classes |
+| `0x1028cf808` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::DlgRadioItem` | used by code in this file only | 6 functions (`edlg::FINDLGSTUFF::SetRadioButton`, `edlg::FINDLGSTUFF::WhichRadioIsChecked`, …) | single base: `edlg::EDLGItem` (public) |
+| `0x1028cf820` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::DlgCBItem` | used by code in this file only | 2 functions (`edlg::SetEDLGItemAutoCheck`, `edlg::GetDialogCallbackItem`) | single base: `edlg::EDLGItem` (public) |
+| `0x1028cf838` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::DlgHelpItem` | used by code in this file only | 1 function (`edlg::FINDLGSTUFF::GetHelpItemID`) | single base: `edlg::EDLGItem` (public) |
+| `0x1028cf850` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for NibNameMap` | virtual functions of `NibNameMap` are in this file | 8 functions (`NibNameMap::~NibNameMap`, `NibNameMap::NibNameMap`, …) | 1 group, 2 slots; see Classes |
+| `0x1028cf870` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for NibNameMap` | most functions of `NibNameMap` are here |  | no base |
+| `0x1028cf880` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PTRLIST<edlg::EDLGItem>` | used by code in this file only | 2 functions (`edlg::FinaleModelessDialog`, `PTRLIST<edlg::EDLGItem>::~PTRLIST`) | 1 group, 3 slots; see Classes |
+| `0x1028cf8a8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edlg::EDLGItem*>` | most functions of `FinVector<edlg::EDLGItem*>` are here |  | no base |
+| `0x1028cf8b8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PTRLIST<edlg::EDLGItem>` | most functions of `PTRLIST<edlg::EDLGItem>` are here |  | single base: `FinVector<edlg::EDLGItem*>` (public) |
+| `0x1028cf8d0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edlg::EDLGItem*>` | used by code in this file only | 4 functions (`FinVector<edlg::EDLGItem*>::~FinVector`, `FinVector<edlg::EDLGItem*>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028cf8f8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::DlgCheckBoxDialogItem` | used by code in this file only | 2 functions (`edlg::FINDLGSTUFF::InitEDLGItem`, `edlg::DlgCheckBoxDialogItem::Clone`) | 1 group, 6 slots; see Classes |
+| `0x1028cf938` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::DlgCheckBoxDialogItem` | most functions of `edlg::DlgCheckBoxDialogItem` are here |  | single base: `edlg::DlgCBItem` (public) |
+| `0x1028cf950` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::DlgEditTextDialogItem` | used by code in this file only | 2 functions (`edlg::FINDLGSTUFF::InitEDLGItem`, `edlg::DlgEditTextDialogItem::Clone`) | 1 group, 6 slots; see Classes |
+| `0x1028cf990` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::DlgEditTextDialogItem` | most functions of `edlg::DlgEditTextDialogItem` are here |  | single base: `edlg::DlgEditItem` (public) |
+| `0x10295e1d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e1e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e1f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e208` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e218` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e228` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e238` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e248` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e258` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e268` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e278` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e288` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e298` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e2a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e2b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e2c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e2d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e2e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e2f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e308` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e318` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINDLG.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x10295e328` | ≤ 48 | `__DATA,__bss` | qualified variable | file-local | `edlg::gModalDialogStack` | used only by code in this file | 6 functions (`edlg::AddToModalDialogStack`, `edlg::RemoveFromModalDialogStack`, …): write 16 at +0x0; read 8 at +0x8; write 32 at +0x10; read 8 at +0x20; read 8 at +0x28 | zero-filled |
+| `0x10295e358` | ≤ 40 | `__DATA,__bss` | qualified variable | file-local | `edlg::lastDlg` | used only by code in this file | 2 functions (`edlg::FinaleModelessDialog`, `__GLOBAL__sub_I_FINDLG.CPP`): write 16 at +0x0; write 32 at +0x0; write 8 at +0x10; write 16 at +0x18; write 8 at +0x20 | zero-filled |
+| `0x10295e380` | ≤ 32 | `__DATA,__bss` | qualified variable | file-local | `edlg::NibNames` | used only by code in this file | 2 functions (`edlg::FinaleModelessDialog`, `__GLOBAL__sub_I_FINDLG.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `edlg::EDLGItem`
+
+Vtable `0x1028cf788`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edlg::EDLGItem::~EDLGItem()` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 1 | function `edlg::EDLGItem::~EDLGItem()` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 2 | function `edlg::EDLGItem::GetWantsFocus(EDLG)` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 3 | function `edlg::EDLGItem::ProcessEDLGItemHit(edlg::FINDLGSTUFF&, short)` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 4 | function `edlg::EDLGItem::EDLGItemProc(EDLG, unsigned int, long, long)` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 5 | function `edlg::EDLGItem::Clone() const` | [28](028-FINDLG.CPP.md) |
+
+</details>
+### `edlg::DlgRadioItem`
+
+Vtable `0x1028cf7c8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `edlg::EDLGItem` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edlg::DlgRadioItem::~DlgRadioItem()` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 1 | function `edlg::DlgRadioItem::~DlgRadioItem()` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 2 | function `edlg::EDLGItem::GetWantsFocus(EDLG)` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 3 | function `edlg::DlgRadioItem::ProcessEDLGItemHit(edlg::FINDLGSTUFF&, short)` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 4 | function `edlg::EDLGItem::EDLGItemProc(EDLG, unsigned int, long, long)` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 5 | function `edlg::DlgRadioItem::Clone() const` | [28](028-FINDLG.CPP.md) |
+
+</details>
+### `NibNameMap`
+
+Vtable `0x1028cf850`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `NibNameMap::~NibNameMap()` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 1 | function `NibNameMap::~NibNameMap()` | [28](028-FINDLG.CPP.md) |
+
+</details>
+### `PTRLIST<edlg::EDLGItem>`
+
+Vtable `0x1028cf880`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<edlg::EDLGItem*>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `PTRLIST<edlg::EDLGItem>::~PTRLIST()` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 1 | function `PTRLIST<edlg::EDLGItem>::~PTRLIST()` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 2 | function `PTRLIST<edlg::EDLGItem>::SetSize(int)` | [28](028-FINDLG.CPP.md) |
+
+</details>
+### `FinVector<edlg::EDLGItem*>`
+
+Vtable `0x1028cf8d0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edlg::EDLGItem*>::~FinVector()` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edlg::EDLGItem*>::~FinVector()` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edlg::EDLGItem*>::SetSize(int)` | [28](028-FINDLG.CPP.md) |
+
+</details>
+### `edlg::DlgCheckBoxDialogItem`
+
+Vtable `0x1028cf8f8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `edlg::DlgCBItem` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edlg::DlgCheckBoxDialogItem::~DlgCheckBoxDialogItem()` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 1 | function `edlg::DlgCheckBoxDialogItem::~DlgCheckBoxDialogItem()` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 2 | function `edlg::EDLGItem::GetWantsFocus(EDLG)` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 3 | function `edlg::DlgCBItem::ProcessEDLGItemHit(edlg::FINDLGSTUFF&, short)` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 4 | function `edlg::EDLGItem::EDLGItemProc(EDLG, unsigned int, long, long)` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 5 | function `edlg::DlgCheckBoxDialogItem::Clone() const` | [28](028-FINDLG.CPP.md) |
+
+</details>
+### `edlg::DlgEditTextDialogItem`
+
+Vtable `0x1028cf950`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `edlg::DlgEditItem` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edlg::DlgEditTextDialogItem::~DlgEditTextDialogItem()` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 1 | function `edlg::DlgEditTextDialogItem::~DlgEditTextDialogItem()` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 2 | function `edlg::EDLGItem::GetWantsFocus(EDLG)` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 3 | function `edlg::EDLGItem::ProcessEDLGItemHit(edlg::FINDLGSTUFF&, short)` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 4 | function `edlg::EDLGItem::EDLGItemProc(EDLG, unsigned int, long, long)` | [28](028-FINDLG.CPP.md) |
+| 0 (0) | 5 | function `edlg::DlgEditTextDialogItem::Clone() const` | [28](028-FINDLG.CPP.md) |
+
+</details>

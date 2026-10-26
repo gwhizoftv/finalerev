@@ -12,6 +12,10 @@
 | Linkage | hidden 243, file-local 104 |
 | Main owners | (unqualified) 284, `std::__1` 10, `FinaleSMInstrumentsMap` 7, `MusicSharingIntegrationHelper` 5, `std::__1::__tree<std::__1::__value_type<boost::uuids::uuid, std::__1::tuple<FinUString, int>>, std::__1::__map_value_compare<boost::uuids::uuid, std::__1::__value_type<boost::uuids::uuid, std::__1::tuple<FinUString, int>>, std::__1::less<boost::uuids::uuid>, true>, std::__1::allocator<std::__1::__value_type<boost::uuids::uuid, std::__1::tuple<FinUString, int>>>>` 5 |
 | Cold parts at the end of the code | 1 (32 bytes) |
+| Data placed here | 221 objects: file-local static 153, function-local static 1, global 49, guard variable 1, qualified variable 1, typeinfo 7, typeinfo name 7, vtable 2 |
+| Data bytes | 710 exact, plus at most 228,685 more |
+| Exception tables | 30 (1,828 bytes) |
+| Source files in this range | at least 2: 2 copies of the file-local `_win` are placed here |
 
 These functions follow the last static initializer, so no file name is known for them. The last few lie among the cold parts at the end of the code, so the range's end minus its start exceeds its bytes. Cold parts whose parent function is unknown are also listed here.
 
@@ -371,6 +375,273 @@ These functions follow the last static initializer, so no file name is known for
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b2572c` | 32 | cold clone | file-local | `MusicSharingIntegrationHelper::MusicSharingIntegrationHelper() (.cold.1)`<br>part of `0x100ada600` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10287b176` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 2 functions (`GetMusicXmlPartIDToIUMasterSlotMap`, `ParseJsonInstruments`) |  |
+| `0x10287b177` | 125 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_pointer<MusicSharing*, std::__1::shared_ptr<MusicSharing>::__shared_ptr_default_delete<MusicSharing, MusicSharing>, std::__1::allocator<MusicSharing>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_pointer<MusicSharing*, std::__1::shared_ptr<MusicSharing>::__shared_ptr_default_delete<MusicSharing, MusicSharing>, std::__1::allocator<MusicSharing>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_pointerIP12MusicSharingNS_10shared_ptr` |
+| `0x10287b1f4` | 74 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::shared_ptr<MusicSharing>::__shared_ptr_default_delete<MusicSharing, MusicSharing>` | lies between data placed in this file |  | `NSt3__110shared_ptrI12MusicSharingE27__shared_ptr_default_de` |
+| `0x10287b23e` | 41 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::default_delete<MusicSharing>` | lies between data placed in this file |  | `NSt3__114default_deleteI12MusicSharingEE` |
+| `0x10287b267` | 87 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__func<MusicSharing* (*)(SharingConfig const&), std::__1::allocator<MusicSharing* (*)(SharingConfig const&)>, MusicSharing* (SharingConfig const&)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIPFP12MusicSharingRK13SharingConfi` |
+| `0x10287b2be` | 64 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__base<MusicSharing* (SharingConfig const&)>` | lies between data placed in this file |  | `NSt3__110__function6__baseIFP12MusicSharingRK13SharingConfig` |
+| `0x10287b2fe` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MusicSharing* (*)(SharingConfig const&)` | lies between data placed in this file |  | `PFP12MusicSharingRK13SharingConfigE` |
+| `0x10287b322` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MusicSharing* (SharingConfig const&)` | lies between data placed in this file |  | `FP12MusicSharingRK13SharingConfigE` |
+| `0x10287b360` | ≤ 8,262 | `__TEXT,__const` | file-local static | file-local | `_crc_table` | used only by code in this file | 3 functions (`_get_crc_table`, `_crc32`, …) |  |
+| `0x10287d3a6` | ≤ 38 | `__TEXT,__const` | file-local static | file-local | `_inflate.order` | used only by code in this file | 1 function (`_inflate`) |  |
+| `0x10287d3cc` | ≤ 2,048 | `__TEXT,__const` | file-local static | file-local | `_fixedtables.lenfix` | used only by code in this file | 1 function (`_inflate`) |  |
+| `0x10287dbcc` | ≤ 128 | `__TEXT,__const` | file-local static | file-local | `_fixedtables.distfix` | used only by code in this file | 1 function (`_inflate`) |  |
+| `0x10287dc4c` | ≤ 62 | `__TEXT,__const` | file-local static | file-local | `_inflate_table.lbase` | used only by code in this file | 1 function (`_inflate_table`) |  |
+| `0x10287dc8a` | ≤ 62 | `__TEXT,__const` | file-local static | file-local | `_inflate_table.lext` | used only by code in this file | 1 function (`_inflate_table`) |  |
+| `0x10287dcc8` | ≤ 64 | `__TEXT,__const` | file-local static | file-local | `_inflate_table.dbase` | used only by code in this file | 1 function (`_inflate_table`) |  |
+| `0x10287dd08` | ≤ 64 | `__TEXT,__const` | file-local static | file-local | `_inflate_table.dext` | used only by code in this file | 1 function (`_inflate_table`) |  |
+| `0x10287dd48` | ≤ 512 | `__TEXT,__const` | global | hidden | `__dist_code` | used by code in this file only | 4 functions (`_deflate`, `_deflate_fast`, …): read 1 at +0x0 |  |
+| `0x10287df48` | ≤ 256 | `__TEXT,__const` | global | hidden | `__length_code` | used by code in this file only | 4 functions (`_deflate`, `_deflate_fast`, …) |  |
+| `0x10287e048` | ≤ 1,152 | `__TEXT,__const` | file-local static | file-local | `_static_ltree` | used only by code in this file | 1 function (`__tr_flush_block`) |  |
+| `0x10287e4c8` | ≤ 120 | `__TEXT,__const` | file-local static | file-local | `_static_dtree` | used only by code in this file | 1 function (`__tr_flush_block`) |  |
+| `0x10287e540` | ≤ 116 | `__TEXT,__const` | file-local static | file-local | `_extra_lbits` | used only by code in this file | 1 function (`_compress_block`) |  |
+| `0x10287e5b4` | ≤ 120 | `__TEXT,__const` | file-local static | file-local | `_extra_dbits` | used only by code in this file | 1 function (`_compress_block`) |  |
+| `0x10287e62c` | ≤ 76 | `__TEXT,__const` | file-local static | file-local | `_extra_blbits` | lies between data placed in this file |  |  |
+| `0x10287e678` | ≤ 20 | `__TEXT,__const` | file-local static | file-local | `_bl_order` | used only by code in this file | 1 function (`__tr_flush_block`): read 1 at +0x0 |  |
+| `0x10287e68c` | ≤ 116 | `__TEXT,__const` | file-local static | file-local | `_base_length` | used only by code in this file | 1 function (`_compress_block`) |  |
+| `0x10287e700` | ≤ 192 | `__TEXT,__const` | file-local static | file-local | `_base_dist` | used only by code in this file | 5 functions (`_compress_block`, `_gz_open`, …): read 8 at +0x78; read 16 at +0x90; read 8 at +0xa0; read 8 at +0xa8; read 8 at +0xb0; read 8 at +0xb8 |  |
+| `0x10287e7c0` | ≤ 36 | `__TEXT,__const` | file-local static | file-local | `_lame_encode_mp3_frame.fircoef` | used only by code in this file | 1 function (`_lame_encode_mp3_frame`) |  |
+| `0x10287e7e4` | ≤ 128 | `__TEXT,__const` | file-local static | file-local | `_rv_tbl` | used only by code in this file | 2 functions (`_fft_short`, `_fft_long`): read 1 at +0x7c |  |
+| `0x10287e864` | ≤ 60 | `__TEXT,__const` | file-local static | file-local | `_costab` | used only by code in this file | 3 functions (`_fht`, `_filterYule`, …): read 8 at +0x0; read 8 at +0x24; read 8 at +0x2c; read 4 at +0x34; read 4 at +0x38 |  |
+| `0x10287e8a0` | ≤ 756 | `__TEXT,__const` | file-local static | file-local | `_ABYule` | used only by code in this file | 1 function (`_AnalyzeSamples`) |  |
+| `0x10287eb94` | ≤ 660 | `__TEXT,__const` | file-local static | file-local | `_ABButter` | used only by code in this file | 14 functions (`_flush_bitstream`, `_AnalyzeSamples`, …): read 8 at +0xb4; read 8 at +0xbc; read 8 at +0xc4; read 8 at +0xcc; read 8 at +0xd4; read 8 at +0xdc; … |  |
+| `0x10287ee28` | ≤ 128 | `__TEXT,__const` | file-local static | file-local | `_order` | used only by code in this file | 1 function (`_mdct_sub48`) |  |
+| `0x10287eea8` | ≤ 576 | `__TEXT,__const` | file-local static | file-local | `_win` | used only by code in this file | 1 function (`_mdct_sub48`): read 4 at +0x120 |  |
+| `0x10287f0e8` | ≤ 2,100 | `__TEXT,__const` | file-local static | file-local | `_enwindow` | used only by code in this file | 3 functions (`_window_subband`, `_apply_preset`, …) |  |
+| `0x10287f91c` | ≤ 660 | `__TEXT,__const` | file-local static | file-local | `_vbr_old_switch_map` | used only by code in this file | 1 function (`_apply_vbr_preset`) |  |
+| `0x10287fbb0` | ≤ 896 | `__TEXT,__const` | file-local static | file-local | `_vbr_psy_switch_map` | used only by code in this file | 11 functions (`_mdct_sub48`, `_apply_abr_preset`, …): read 8 at +0x298; read 4 at +0x2a0; read 4 at +0x2a4; read 4 at +0x2a8; read 4 at +0x2ac; read 4 at +0x2b0; … |  |
+| `0x10287ff30` | ≤ 36 | `__TEXT,__const` | file-local static | file-local | `_tab` | used only by code in this file | 2 functions (`_L3psycho_anal_ns`, `_L3psycho_anal_vbr`) |  |
+| `0x10287ff54` | ≤ 100 | `__TEXT,__const` | file-local static | file-local | `_mask_add.table1` | used only by code in this file | 1 function (`_L3psycho_anal_ns`) |  |
+| `0x10287ffb8` | ≤ 56 | `__TEXT,__const` | file-local static | file-local | `_mask_add.table3` | used only by code in this file | 1 function (`_L3psycho_anal_ns`) |  |
+| `0x10287fff0` | ≤ 48 | `__TEXT,__const` | file-local static | file-local | `_pecalc_s.regcoef_s` | used only by code in this file | 1 function (`_pecalc_s`) |  |
+| `0x102880020` | ≤ 84 | `__TEXT,__const` | file-local static | file-local | `_pecalc_l.regcoef_l` | used only by code in this file | 1 function (`_pecalc_l`) |  |
+| `0x102880074` | ≤ 40 | `__TEXT,__const` | file-local static | file-local | `_vbrpsy_attack_detection.fircoef` | used only by code in this file | 2 functions (`_L3psycho_anal_ns`, `_L3psycho_anal_vbr`) |  |
+| `0x10288009c` | ≤ 300 | `__TEXT,__const` | file-local static | file-local | `_vbrpsy_mask_add.table2` | used only by code in this file | 19 functions (`_AnalyzeSamples`, `_L3psycho_anal_ns`, …): read 8 at +0x2c; read 8 at +0x34; read 8 at +0x3c; read 8 at +0x44; read 8 at +0x4c; read 8 at +0x54; … |  |
+| `0x1028801c8` | ≤ 288 | `__TEXT,__const` | global | hidden | `_nr_of_sfb_block` | used by code in this file only | 2 functions (`_init_outer_loop`, `_scale_bitcount_lsf`) |  |
+| `0x1028802e8` | ≤ 88 | `__TEXT,__const` | global | hidden | `_pretab` | used by code in this file only | 9 functions (`_outer_loop`, `_calc_noise`, …): read 4 at +0x0 |  |
+| `0x102880340` | ≤ 1,840 | `__TEXT,__const` | global | hidden | `_sfBandIndex` | used by code in this file only | 2 functions (`_lame_init_params`, `_ResvFrameBegin`): read 4 at +0x72c |  |
+| `0x102880a70` | ≤ 4 | `__TEXT,__const` | global | hidden | `_t1l` | lies between data placed in this file |  |  |
+| `0x102880a74` | ≤ 9 | `__TEXT,__const` | global | hidden | `_t2l` | lies between data placed in this file |  |  |
+| `0x102880a7d` | ≤ 9 | `__TEXT,__const` | global | hidden | `_t3l` | lies between data placed in this file |  |  |
+| `0x102880a86` | ≤ 16 | `__TEXT,__const` | global | hidden | `_t5l` | lies between data placed in this file |  |  |
+| `0x102880a96` | ≤ 16 | `__TEXT,__const` | global | hidden | `_t6l` | lies between data placed in this file |  |  |
+| `0x102880aa6` | ≤ 36 | `__TEXT,__const` | global | hidden | `_t7l` | lies between data placed in this file |  |  |
+| `0x102880aca` | ≤ 36 | `__TEXT,__const` | global | hidden | `_t8l` | lies between data placed in this file |  |  |
+| `0x102880aee` | ≤ 36 | `__TEXT,__const` | global | hidden | `_t9l` | lies between data placed in this file |  |  |
+| `0x102880b12` | ≤ 64 | `__TEXT,__const` | global | hidden | `_t10l` | lies between data placed in this file |  |  |
+| `0x102880b52` | ≤ 64 | `__TEXT,__const` | global | hidden | `_t11l` | lies between data placed in this file |  |  |
+| `0x102880b92` | ≤ 64 | `__TEXT,__const` | global | hidden | `_t12l` | lies between data placed in this file |  |  |
+| `0x102880bd2` | ≤ 256 | `__TEXT,__const` | global | hidden | `_t13l` | lies between data placed in this file |  |  |
+| `0x102880cd2` | ≤ 256 | `__TEXT,__const` | global | hidden | `_t15l` | lies between data placed in this file |  |  |
+| `0x102880dd2` | ≤ 256 | `__TEXT,__const` | global | hidden | `_t16_5l` | lies between data placed in this file |  |  |
+| `0x102880ed2` | ≤ 256 | `__TEXT,__const` | global | hidden | `_t16l` | lies between data placed in this file |  |  |
+| `0x102880fd2` | ≤ 256 | `__TEXT,__const` | global | hidden | `_t24l` | lies between data placed in this file |  |  |
+| `0x1028810d2` | ≤ 16 | `__TEXT,__const` | global | hidden | `_t32l` | used by code in this file only | 2 functions (`_noquant_count_bits`, `_best_huffman_divide`) |  |
+| `0x1028810e2` | ≤ 16 | `__TEXT,__const` | global | hidden | `_t33l` | used by code in this file only | 2 functions (`_noquant_count_bits`, `_best_huffman_divide`) |  |
+| `0x1028810f2` | ≤ 8 | `__TEXT,__const` | file-local static | file-local | `_t1HB` | lies between data placed in this file |  |  |
+| `0x1028810fa` | ≤ 18 | `__TEXT,__const` | file-local static | file-local | `_t2HB` | lies between data placed in this file |  |  |
+| `0x10288110c` | ≤ 18 | `__TEXT,__const` | file-local static | file-local | `_t3HB` | lies between data placed in this file |  |  |
+| `0x10288111e` | ≤ 32 | `__TEXT,__const` | file-local static | file-local | `_t5HB` | lies between data placed in this file |  |  |
+| `0x10288113e` | ≤ 32 | `__TEXT,__const` | file-local static | file-local | `_t6HB` | lies between data placed in this file |  |  |
+| `0x10288115e` | ≤ 72 | `__TEXT,__const` | file-local static | file-local | `_t7HB` | lies between data placed in this file |  |  |
+| `0x1028811a6` | ≤ 72 | `__TEXT,__const` | file-local static | file-local | `_t8HB` | lies between data placed in this file |  |  |
+| `0x1028811ee` | ≤ 72 | `__TEXT,__const` | file-local static | file-local | `_t9HB` | lies between data placed in this file |  |  |
+| `0x102881236` | ≤ 128 | `__TEXT,__const` | file-local static | file-local | `_t10HB` | lies between data placed in this file |  |  |
+| `0x1028812b6` | ≤ 128 | `__TEXT,__const` | file-local static | file-local | `_t11HB` | lies between data placed in this file |  |  |
+| `0x102881336` | ≤ 128 | `__TEXT,__const` | file-local static | file-local | `_t12HB` | lies between data placed in this file |  |  |
+| `0x1028813b6` | ≤ 512 | `__TEXT,__const` | file-local static | file-local | `_t13HB` | lies between data placed in this file |  |  |
+| `0x1028815b6` | ≤ 512 | `__TEXT,__const` | file-local static | file-local | `_t15HB` | lies between data placed in this file |  |  |
+| `0x1028817b6` | ≤ 512 | `__TEXT,__const` | file-local static | file-local | `_t16HB` | lies between data placed in this file |  |  |
+| `0x1028819b6` | ≤ 512 | `__TEXT,__const` | file-local static | file-local | `_t24HB` | lies between data placed in this file |  |  |
+| `0x102881bb6` | ≤ 32 | `__TEXT,__const` | file-local static | file-local | `_t32HB` | lies between data placed in this file |  |  |
+| `0x102881bd6` | ≤ 34 | `__TEXT,__const` | file-local static | file-local | `_t33HB` | lies between data placed in this file |  |  |
+| `0x102881bf8` | ≤ 1,024 | `__TEXT,__const` | global | hidden | `_largetbl` | used by code in this file only | 1 function (`_choose_table_nonMMX`) |  |
+| `0x102881ff8` | ≤ 36 | `__TEXT,__const` | global | hidden | `_table23` | used by code in this file only | 1 function (`_choose_table_nonMMX`) |  |
+| `0x10288201c` | ≤ 64 | `__TEXT,__const` | global | hidden | `_table56` | used by code in this file only | 1 function (`_choose_table_nonMMX`) |  |
+| `0x10288205c` | ≤ 192 | `__TEXT,__const` | global | hidden | `_bitrate_table` | used by code in this file only | 8 functions (`_getframebits`, `_compute_flushbits`, …) |  |
+| `0x10288211c` | ≤ 48 | `__TEXT,__const` | global | hidden | `_samplerate_table` | used by code in this file only | 1 function (`_GetVbrTag`) |  |
+| `0x10288214c` | ≤ 44 | `__TEXT,__const` | global | hidden | `_scfsi_band` | used by code in this file only | 3 functions (`_noquant_count_bits`, `_count_bits`, …): read 4 at +0x0; read 8 at +0x14; read 8 at +0x1c; read 8 at +0x24 |  |
+| `0x102882178` | ≤ 64 | `__TEXT,__const` | global | hidden | `_slen1_tab` | used by code in this file only | 2 functions (`_format_bitstream`, `_best_scalefac_store`) |  |
+| `0x1028821b8` | ≤ 64 | `__TEXT,__const` | global | hidden | `_slen2_tab` | used by code in this file only | 2 functions (`_format_bitstream`, `_best_scalefac_store`) |  |
+| `0x1028821f8` | ≤ 64 | `__TEXT,__const` | file-local static | file-local | `_scale_short` | used only by code in this file | 1 function (`_scale_bitcount`) |  |
+| `0x102882238` | ≤ 64 | `__TEXT,__const` | file-local static | file-local | `_scale_mixed` | used only by code in this file | 1 function (`_scale_bitcount`) |  |
+| `0x102882278` | ≤ 64 | `__TEXT,__const` | file-local static | file-local | `_scale_long` | used only by code in this file | 1 function (`_scale_bitcount`) |  |
+| `0x1028822b8` | ≤ 64 | `__TEXT,__const` | file-local static | file-local | `_slen1_n` | used only by code in this file | 2 functions (`_best_scalefac_store`, `_scale_bitcount`) |  |
+| `0x1028822f8` | ≤ 64 | `__TEXT,__const` | file-local static | file-local | `_slen2_n` | used only by code in this file | 2 functions (`_best_scalefac_store`, `_scale_bitcount`) |  |
+| `0x102882338` | ≤ 96 | `__TEXT,__const` | file-local static | file-local | `_max_range_sfac_tab` | used only by code in this file | 1 function (`_scale_bitcount_lsf`) |  |
+| `0x102882398` | ≤ 64 | `__TEXT,__const` | file-local static | file-local | `_scale_bitcount_lsf.log2tab` | used only by code in this file | 1 function (`_scale_bitcount_lsf`) |  |
+| `0x1028823d8` | ≤ 184 | `__TEXT,__const` | file-local static | file-local | `_subdv_table` | used only by code in this file | 1 function (`_huffman_init`) |  |
+| `0x102882490` | ≤ 280 | `__TEXT,__const` | file-local static | file-local | `_choose_table_nonMMX.huf_tbl_noESC` | used only by code in this file | 10 functions (`_best_huffman_divide`, `_count_bits`, …): read 4 at +0x54; read 4 at +0x5c; read 8 at +0xa0; read 8 at +0xa8; read 8 at +0xb0; read 8 at +0xb8; … |  |
+| `0x1028825a8` | ≤ 39 | `__TEXT,__const` | file-local static | file-local | `_max_range_short` | used only by code in this file | 1 function (`_short_block_constrain`): read 1 at +0x0 |  |
+| `0x1028825cf` | ≤ 22 | `__TEXT,__const` | file-local static | file-local | `_max_range_long` | used only by code in this file | 1 function (`_long_block_constrain`): read 1 at +0x0 |  |
+| `0x1028825e5` | ≤ 23 | `__TEXT,__const` | file-local static | file-local | `_max_range_long_lsf_pretab` | used only by code in this file | 1 function (`_long_block_constrain`) |  |
+| `0x1028825fc` | ≤ 1,024 | `__TEXT,__const` | file-local static | file-local | `_crc16_lookup` | used only by code in this file | 1 function (`_UpdateMusicCRC`) |  |
+| `0x1028829fc` | ≤ 108 | `__TEXT,__const` | file-local static | file-local | `_lame_decode1_headersB_clipchoice.smpls` | used only by code in this file | 2 functions (`_lame_decode1_headersB_clipchoice`, `_decode_header`): read 16 at +0x24; read 16 at +0x34; read 16 at +0x44; read 16 at +0x54; read 8 at +0x64 |  |
+| `0x102882a68` | ≤ 384 | `__TEXT,__const` | global | hidden | `_tabsel_123` | used by code in this file only | 2 functions (`_lame_decode1_headersB_clipchoice`, `_decode_header`) |  |
+| `0x102882be8` | ≤ 88 | `__TEXT,__const` | global | hidden | `_freqs` | used by code in this file only | 3 functions (`_lame_decode1_headersB_clipchoice`, `_decode_header`, …): read 16 at +0x48 |  |
+| `0x102882c40` | ≤ 1,152 | `__TEXT,__const` | global | hidden | `_alloc_0` | lies between data placed in this file |  |  |
+| `0x1028830c0` | ≤ 1,200 | `__TEXT,__const` | global | hidden | `_alloc_1` | lies between data placed in this file |  |  |
+| `0x102883570` | ≤ 320 | `__TEXT,__const` | global | hidden | `_alloc_2` | lies between data placed in this file |  |  |
+| `0x1028836b0` | ≤ 448 | `__TEXT,__const` | global | hidden | `_alloc_3` | lies between data placed in this file |  |  |
+| `0x102883870` | ≤ 784 | `__TEXT,__const` | global | hidden | `_alloc_4` | lies between data placed in this file |  |  |
+| `0x102883b80` | ≤ 216 | `__TEXT,__const` | file-local static | file-local | `_init_layer2.mulmul` | used only by code in this file | 1 function (`_init_layer2`) |  |
+| `0x102883c58` | ≤ 108 | `__TEXT,__const` | file-local static | file-local | `_init_layer2.base` | used only by code in this file | 1 function (`_init_layer2`) |  |
+| `0x102883cc4` | ≤ 12 | `__TEXT,__const` | file-local static | file-local | `_init_layer2.tablen` | used only by code in this file | 1 function (`_init_layer2`) |  |
+| `0x102883cd0` | ≤ 384 | `__TEXT,__const` | file-local static | file-local | `_II_select_table.translate` | used only by code in this file | 1 function (`_do_layer2`) |  |
+| `0x102883e50` | ≤ 144 | `__TEXT,__const` | file-local static | file-local | `_II_select_table.sblims` | used only by code in this file | 3 functions (`_do_layer2`, `_init_layer3`, …): read 16 at +0x20; read 16 at +0x30; read 16 at +0x40; read 16 at +0x50; read 8 at +0x60; read 8 at +0x68; … |  |
+| `0x102883ee0` | ≤ 1,296 | `__TEXT,__const` | global | hidden | `_bandInfo` | used by code in this file only | 3 functions (`_init_layer3`, `_do_layer3_sideinfo`, …) |  |
+| `0x1028843f0` | ≤ 64 | `__TEXT,__const` | file-local static | file-local | `_init_layer3.Ci` | used only by code in this file | 1 function (`_init_layer3`): read 16 at +0x0 |  |
+| `0x102884430` | ≤ 16 | `__TEXT,__const` | file-local static | file-local | `_init_layer3.len` | used only by code in this file | 1 function (`_init_layer3`) |  |
+| `0x102884440` | ≤ 72 | `__TEXT,__const` | file-local static | file-local | `_III_get_scale_factors_2.stab` | used only by code in this file | 1 function (`_III_get_scale_factors_2`) |  |
+| `0x102884488` | ≤ 32 | `__TEXT,__const` | file-local static | file-local | `_III_get_scale_factors_1.slen` | used only by code in this file | 1 function (`_III_get_scale_factors_1`) |  |
+| `0x1028844a8` | ≤ 88 | `__TEXT,__const` | file-local static | file-local | `_pretab1` | used only by code in this file | 1 function (`_III_dequantize_sample`) |  |
+| `0x102884500` | ≤ 88 | `__TEXT,__const` | file-local static | file-local | `_pretab2` | used only by code in this file | 1 function (`_III_dequantize_sample`) |  |
+| `0x102884558` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `_tab0` | lies between data placed in this file |  |  |
+| `0x10288455a` | ≤ 14 | `__TEXT,__const` | file-local static | file-local | `_tab1` | lies between data placed in this file |  |  |
+| `0x102884568` | ≤ 34 | `__TEXT,__const` | file-local static | file-local | `_tab2` | lies between data placed in this file |  |  |
+| `0x10288458a` | ≤ 34 | `__TEXT,__const` | file-local static | file-local | `_tab3` | lies between data placed in this file |  |  |
+| `0x1028845ac` | ≤ 62 | `__TEXT,__const` | file-local static | file-local | `_tab5` | lies between data placed in this file |  |  |
+| `0x1028845ea` | ≤ 62 | `__TEXT,__const` | file-local static | file-local | `_tab6` | lies between data placed in this file |  |  |
+| `0x102884628` | ≤ 142 | `__TEXT,__const` | file-local static | file-local | `_tab7` | lies between data placed in this file |  |  |
+| `0x1028846b6` | ≤ 142 | `__TEXT,__const` | file-local static | file-local | `_tab8` | lies between data placed in this file |  |  |
+| `0x102884744` | ≤ 142 | `__TEXT,__const` | file-local static | file-local | `_tab9` | lies between data placed in this file |  |  |
+| `0x1028847d2` | ≤ 254 | `__TEXT,__const` | file-local static | file-local | `_tab10` | lies between data placed in this file |  |  |
+| `0x1028848d0` | ≤ 254 | `__TEXT,__const` | file-local static | file-local | `_tab11` | lies between data placed in this file |  |  |
+| `0x1028849ce` | ≤ 254 | `__TEXT,__const` | file-local static | file-local | `_tab12` | lies between data placed in this file |  |  |
+| `0x102884acc` | ≤ 1,022 | `__TEXT,__const` | file-local static | file-local | `_tab13` | lies between data placed in this file |  |  |
+| `0x102884eca` | ≤ 1,022 | `__TEXT,__const` | file-local static | file-local | `_tab15` | lies between data placed in this file |  |  |
+| `0x1028852c8` | ≤ 1,022 | `__TEXT,__const` | file-local static | file-local | `_tab16` | lies between data placed in this file |  |  |
+| `0x1028856c6` | ≤ 1,022 | `__TEXT,__const` | file-local static | file-local | `_tab24` | lies between data placed in this file |  |  |
+| `0x102885ac4` | ≤ 62 | `__TEXT,__const` | file-local static | file-local | `_tab_c0` | lies between data placed in this file |  |  |
+| `0x102885b02` | ≤ 62 | `__TEXT,__const` | file-local static | file-local | `_tab_c1` | lies between data placed in this file |  |  |
+| `0x102885b40` | ≤ 4,096 | `__TEXT,__const` | file-local static | file-local | `_dewin` | used only by code in this file | 1 function (`_make_decode_tables`): read 8 at +0x800 |  |
+| `0x102914978` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_pointer<MusicSharing*, std::__1::shared_ptr<MusicSharing>::__shared_ptr_default_delete<MusicSharing, MusicSharing>, std::__1::allocator<MusicSharing>>` | used by code in this file only | 1 function (`std::__1::shared_ptr<MusicSharing>::shared_ptr<MusicSharing>`) | 1 group, 5 slots; see Classes |
+| `0x1029149b0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_pointer<MusicSharing*, std::__1::shared_ptr<MusicSharing>::__shared_ptr_default_delete<MusicSharing, MusicSharing>, std::__1::allocator<MusicSharing>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_pointer<MusicSharing*, std::__1::shared_ptr<MusicSharing>::__shared_ptr_default_delete<MusicSharing, MusicSharing>, std::__1::allocator<MusicSharing>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1029149c8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::default_delete<MusicSharing>` | lies between data placed in this file |  | no base |
+| `0x1029149d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::shared_ptr<MusicSharing>::__shared_ptr_default_delete<MusicSharing, MusicSharing>` | used by code in this file only | 1 function (`std::__1::__shared_ptr_pointer<MusicSharing*, std::__1::shared_ptr<MusicSharing>::__shared_ptr_default_delete<MusicSharing, MusicSharing>, std::__1::allocator<MusicSharing>>::__get_deleter`) | single base: `std::__1::default_delete<MusicSharing>` (public) |
+| `0x1029149f0` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__function::__func<MusicSharing* (*)(SharingConfig const&), std::__1::allocator<MusicSharing* (*)(SharingConfig const&)>, MusicSharing* (SharingConfig const&)>` | used by code in this file only | 3 functions (`MusicSharingIntegrationHelper::LoadFunctionFromMusicSharingFramework`, `std::__1::__function::__func<MusicSharing*`, …) | 1 group, 9 slots; see Classes |
+| `0x102914a48` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<MusicSharing* (SharingConfig const&)>` | lies between data placed in this file |  | no base |
+| `0x102914a58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__func<MusicSharing* (*)(SharingConfig const&), std::__1::allocator<MusicSharing* (*)(SharingConfig const&)>, MusicSharing* (SharingConfig const&)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<MusicSharing* (SharingConfig const&)>` (public) |
+| `0x102914a70` | ≤ 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MusicSharing* (SharingConfig const&)` | lies between data placed in this file |  | function_type_info |
+| `0x102914a80` | ≤ 32 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MusicSharing* (*)(SharingConfig const&)` | used by code in this file only | 2 functions (`std::__1::__function::__func<MusicSharing*`, `std::__1::__function::__func<MusicSharing*`) | pointer |
+| `0x102914aa0` | ≤ 160 | `__DATA_CONST,__const` | file-local static | file-local | `_configuration_table` | used only by code in this file | 2 functions (`_deflateReset`, `_deflate`) | 10 pointers: +0x8 function `_deflate_stored`; +0x18 function `_deflate_fast`; +0x28 function `_deflate_fast`; … 7 more |
+| `0x102914b40` | ≤ 104 | `__DATA_CONST,__const` | global | hidden | `_z_errmsg` | used by code in this file only | 3 functions (`_deflateInit2_`, `_deflate`, …): read 8 at +0x20; read 8 at +0x30; read 8 at +0x38 | 13 pointers: +0x0 string `need dictionary`; +0x8 string `stream end`; +0x10 string ``; … 10 more |
+| `0x102914ba8` | ≤ 816 | `__DATA_CONST,__const` | global | hidden | `_ht` | used by code in this file only | 4 functions (`_format_bitstream`, `_ShortHuffmancodebits`, …): read 8 at +0x28 | 63 pointers: +0x20 file-local static `_t1HB`; +0x28 global `_t1l`; +0x38 file-local static `_t2HB`; … 60 more |
+| `0x102914ed8` | ≤ 24 | `__DATA_CONST,__const` | file-local static | file-local | `_init_layer2.tables` | used only by code in this file | 1 function (`_init_layer2`) | 3 pointers: +0x0 file-local static `_grp_3tab`; +0x8 file-local static `_grp_5tab`; +0x10 file-local static `_grp_9tab` |
+| `0x102914ef0` | ≤ 40 | `__DATA_CONST,__const` | file-local static | file-local | `_II_select_table.tables` | used only by code in this file | 1 function (`_do_layer2`) | 5 pointers: +0x0 global `_alloc_0`; +0x8 global `_alloc_1`; +0x10 global `_alloc_2`; … 2 more |
+| `0x102914f18` | ≤ 80 | `__DATA_CONST,__const` | file-local static | file-local | `_II_step_two.table.1` | used only by code in this file | 1 function (`_do_layer2`) | 3 pointers: +0x18 file-local static `_grp_3tab`; +0x28 file-local static `_grp_5tab`; +0x48 file-local static `_grp_9tab` |
+| `0x102914f68` | ≤ 512 | `__DATA_CONST,__const` | file-local static | file-local | `_ht` | used only by code in this file | 1 function (`_III_dequantize_sample`) | 32 pointers: +0x8 file-local static `_tab0`; +0x18 file-local static `_tab1`; +0x28 file-local static `_tab2`; … 29 more |
+| `0x102915168` | ≤ 32 | `__DATA_CONST,__const` | file-local static | file-local | `_htc` | used only by code in this file | 1 function (`_III_dequantize_sample`) | 2 pointers: +0x8 file-local static `_tab_c0`; +0x18 file-local static `_tab_c1` |
+| `0x10295b7a8` | ≤ 24 | `__DATA,__data` | function-local static | hidden | `FinaleSMInstrumentsMap::GetInstance()::instance` | static in `FinaleSMInstrumentsMap::GetInstance()` | 1 function (`FinaleSMInstrumentsMap::GetInstance`): write 8 at +0x0; write 8 at +0x10 |  |
+| `0x10295b7c0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinaleSMInstrumentsMap::GetInstance()::instance` | static in `FinaleSMInstrumentsMap::GetInstance()` | 1 function (`FinaleSMInstrumentsMap::GetInstance`) |  |
+| `0x10295b7c8` | ≤ 32 | `__DATA,__data` | file-local static | file-local | `_static_l_desc` | used only by code in this file | 1 function (`__tr_init`) | 2 pointers: +0x0 file-local static `_static_ltree`; +0x8 file-local static `_extra_lbits` |
+| `0x10295b7e8` | ≤ 32 | `__DATA,__data` | file-local static | file-local | `_static_d_desc` | used only by code in this file | 1 function (`__tr_init`) | 2 pointers: +0x0 file-local static `_static_dtree`; +0x8 file-local static `_extra_dbits` |
+| `0x10295b808` | ≤ 32 | `__DATA,__data` | file-local static | file-local | `_static_bl_desc` | used only by code in this file | 1 function (`__tr_init`) | 1 pointer: +0x8 file-local static `_extra_blbits` |
+| `0x10295b828` | ≤ 40 | `__DATA,__data` | global | hidden | `_pnts` | used by code in this file only | 2 functions (`_dct64`, `_make_decode_tables`): read 16 at +0x0; read 16 at +0x10; read 8 at +0x20 | 5 pointers: +0x0 file-local static `_cos64`; +0x8 file-local static `_cos32`; +0x10 file-local static `_cos16`; … 2 more |
+| `0x102b9de04` | ≤ 512 | `__DATA,__bss` | file-local static | file-local | `_window_s` | used only by code in this file | 2 functions (`_fft_short`, `_init_fft`) | zero-filled |
+| `0x102b9e004` | ≤ 4,096 | `__DATA,__bss` | file-local static | file-local | `_window` | used only by code in this file | 2 functions (`_fft_long`, `_init_fft`) | zero-filled |
+| `0x102b9f004` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `_ma_max_i2` | used only by code in this file | 3 functions (`_L3psycho_anal_ns`, `_L3psycho_anal_vbr`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b9f008` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `_ma_max_i1` | used only by code in this file | 3 functions (`_L3psycho_anal_ns`, `_L3psycho_anal_vbr`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b9f00c` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `_ma_max_m` | used only by code in this file | 2 functions (`_L3psycho_anal_ns`, `_psymodel_init`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b9f010` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `_init_log_table.init` | used only by code in this file | 1 function (`_init_log_table`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b9f014` | ≤ 2,052 | `__DATA,__bss` | file-local static | file-local | `_log_table` | used only by code in this file | 2 functions (`_init_log_table`, `_fast_log2`) | zero-filled |
+| `0x102b9f818` | ≤ 8,192 | `__DATA,__bss` | file-local static | file-local | `_lame_decode1_headersB.out` | used only by code in this file | 1 function (`_lame_decode1_headers`) | zero-filled |
+| `0x102ba1818` | ≤ 9,216 | `__DATA,__bss` | file-local static | file-local | `_lame_decode1_unclipped.out` | used only by code in this file | 1 function (`_lame_decode1_unclipped`) | zero-filled |
+| `0x102ba3c18` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `_init_layer2.itable` | used only by code in this file | 1 function (`_init_layer2`): write 8 at +0x0 | zero-filled |
+| `0x102ba3c20` | ≤ 384 | `__DATA,__bss` | file-local static | file-local | `_grp_3tab` | lies between data placed in this file |  | zero-filled |
+| `0x102ba3da0` | ≤ 1,536 | `__DATA,__bss` | file-local static | file-local | `_grp_5tab` | lies between data placed in this file |  | zero-filled |
+| `0x102ba43a0` | ≤ 12,288 | `__DATA,__bss` | file-local static | file-local | `_grp_9tab` | lies between data placed in this file |  | zero-filled |
+| `0x102ba73a0` | ≤ 256 | `__DATA,__bss` | file-local static | file-local | `_II_step_one.scfsi_buf` | used only by code in this file | 1 function (`_do_layer2`): read 2 at +0x0; read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102ba74a0` | ≤ 1,512 | `__DATA,__bss` | file-local static | file-local | `_gainpow2` | used only by code in this file | 2 functions (`_init_layer3`, `_do_layer3_sideinfo`) | zero-filled |
+| `0x102ba7a88` | ≤ 32,828 | `__DATA,__bss` | file-local static | file-local | `_ispow` | used only by code in this file | 2 functions (`_init_layer3`, `_III_dequantize_sample`) | zero-filled |
+| `0x102bafac4` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `_aa_cs` | used only by code in this file | 2 functions (`_init_layer3`, `_do_layer3`) | zero-filled |
+| `0x102bafae4` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `_aa_ca` | used only by code in this file | 2 functions (`_init_layer3`, `_do_layer3`) | zero-filled |
+| `0x102bafb04` | ≤ 576 | `__DATA,__bss` | file-local static | file-local | `_win` | used only by code in this file | 2 functions (`_init_layer3`, `_do_layer3`): write 4 at +0xd8; write 4 at +0xf0; write 4 at +0x108; write 4 at +0x1b0; write 4 at +0x1c8; write 4 at +0x1e0 | zero-filled |
+| `0x102bafd44` | ≤ 36 | `__DATA,__bss` | file-local static | file-local | `_COS9` | used only by code in this file | 2 functions (`_init_layer3`, `_dct36`): read 8 at +0x4; read 8 at +0xc; read 8 at +0x14; read 8 at +0x1c | zero-filled |
+| `0x102bafd68` | ≤ 36 | `__DATA,__bss` | file-local static | file-local | `_tfcos36` | used only by code in this file | 2 functions (`_init_layer3`, `_dct36`): read 4 at +0x0; read 4 at +0x4; read 4 at +0x8; read 4 at +0xc; read 4 at +0x10; read 4 at +0x14; … | zero-filled |
+| `0x102bafd8c` | ≤ 12 | `__DATA,__bss` | file-local static | file-local | `_tfcos12` | used only by code in this file | 2 functions (`_init_layer3`, `_dct12`): read 4 at +0x0; read 4 at +0x4; read 4 at +0x8 | zero-filled |
+| `0x102bafd98` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `_COS6_1` | used only by code in this file | 2 functions (`_init_layer3`, `_dct12`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bafd9c` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `_COS6_2` | used only by code in this file | 2 functions (`_init_layer3`, `_dct12`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bafda0` | ≤ 576 | `__DATA,__bss` | file-local static | file-local | `_win1` | used only by code in this file | 2 functions (`_init_layer3`, `_do_layer3`) | zero-filled |
+| `0x102baffe0` | ≤ 64 | `__DATA,__bss` | file-local static | file-local | `_tan1_1` | used only by code in this file | 2 functions (`_init_layer3`, `_do_layer3`) | zero-filled |
+| `0x102bb0020` | ≤ 64 | `__DATA,__bss` | file-local static | file-local | `_tan2_1` | used only by code in this file | 2 functions (`_init_layer3`, `_do_layer3`) | zero-filled |
+| `0x102bb0060` | ≤ 64 | `__DATA,__bss` | file-local static | file-local | `_tan1_2` | used only by code in this file | 2 functions (`_init_layer3`, `_do_layer3`) | zero-filled |
+| `0x102bb00a0` | ≤ 64 | `__DATA,__bss` | file-local static | file-local | `_tan2_2` | used only by code in this file | 2 functions (`_init_layer3`, `_do_layer3`) | zero-filled |
+| `0x102bb00e0` | ≤ 128 | `__DATA,__bss` | file-local static | file-local | `_pow1_1` | used only by code in this file | 2 functions (`_init_layer3`, `_do_layer3`) | zero-filled |
+| `0x102bb0160` | ≤ 128 | `__DATA,__bss` | file-local static | file-local | `_pow2_1` | used only by code in this file | 2 functions (`_init_layer3`, `_do_layer3`) | zero-filled |
+| `0x102bb01e0` | ≤ 128 | `__DATA,__bss` | file-local static | file-local | `_pow1_2` | used only by code in this file | 2 functions (`_init_layer3`, `_do_layer3`) | zero-filled |
+| `0x102bb0260` | ≤ 128 | `__DATA,__bss` | file-local static | file-local | `_pow2_2` | used only by code in this file | 2 functions (`_init_layer3`, `_do_layer3`) | zero-filled |
+| `0x102bb02e0` | ≤ 5,472 | `__DATA,__bss` | file-local static | file-local | `_mapbuf0` | used only by code in this file | 1 function (`_init_layer3`) | zero-filled |
+| `0x102bb1840` | ≤ 216 | `__DATA,__bss` | file-local static | file-local | `_map` | used only by code in this file | 2 functions (`_init_layer3`, `_III_dequantize_sample`) | zero-filled |
+| `0x102bb1918` | ≤ 216 | `__DATA,__bss` | file-local static | file-local | `_mapend` | used only by code in this file | 2 functions (`_init_layer3`, `_III_dequantize_sample`) | zero-filled |
+| `0x102bb19f0` | ≤ 5,616 | `__DATA,__bss` | file-local static | file-local | `_mapbuf1` | used only by code in this file | 1 function (`_init_layer3`) | zero-filled |
+| `0x102bb2fe0` | ≤ 1,584 | `__DATA,__bss` | file-local static | file-local | `_mapbuf2` | used only by code in this file | 1 function (`_init_layer3`) | zero-filled |
+| `0x102bb3610` | ≤ 828 | `__DATA,__bss` | file-local static | file-local | `_longLimit` | used only by code in this file | 2 functions (`_init_layer3`, `_III_dequantize_sample`) | zero-filled |
+| `0x102bb394c` | ≤ 504 | `__DATA,__bss` | file-local static | file-local | `_shortLimit` | used only by code in this file | 2 functions (`_init_layer3`, `_III_dequantize_sample`) | zero-filled |
+| `0x102bb3b44` | ≤ 1,024 | `__DATA,__bss` | file-local static | file-local | `_i_slen2` | used only by code in this file | 2 functions (`_init_layer3`, `_III_get_scale_factors_2`) | zero-filled |
+| `0x102bb3f44` | ≤ 2,048 | `__DATA,__bss` | file-local static | file-local | `_n_slen2` | used only by code in this file | 2 functions (`_init_layer3`, `_III_get_scale_factors_2`) | zero-filled |
+| `0x102bb4744` | ≤ 4,608 | `__DATA,__bss` | file-local static | file-local | `_do_layer3.hybridIn` | used only by code in this file | 1 function (`_do_layer3`): read 4 at +0x900 | zero-filled |
+| `0x102bb5944` | ≤ 4,608 | `__DATA,__bss` | file-local static | file-local | `_do_layer3.hybridOut` | used only by code in this file | 1 function (`_do_layer3`) | zero-filled |
+| `0x102bb6b44` | ≤ 64 | `__DATA,__bss` | file-local static | file-local | `_cos64` | lies between data placed in this file |  | zero-filled |
+| `0x102bb6b84` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `_cos32` | lies between data placed in this file |  | zero-filled |
+| `0x102bb6ba4` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `_cos16` | lies between data placed in this file |  | zero-filled |
+| `0x102bb6bb4` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `_cos8` | lies between data placed in this file |  | zero-filled |
+| `0x102bb6bbc` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `_cos4` | lies between data placed in this file |  | zero-filled |
+| `0x102bb6bc0` | ≤ 40 | `__DATA,__bss` | file-local static | file-local | `__MergedGlobals` | used only by code in this file | 2 functions (`___isPlatformVersionAtLeast`, `__initializeAvailabilityCheck`): read 4 at +0x0; read 4 at +0x4; read 4 at +0x8; read 8 at +0x10; read 8 at +0x18; read 8 at +0x20; … | zero-filled |
+| `0x102bc8150` | ≤ 32,832 | `__DATA,__common` | global | hidden | `_adj43asm` | used by code in this file only | 5 functions (`_iteration_init`, `_quantize_lines_xrpow`, …): write 4 at +0x0 | zero-filled |
+| `0x102bd0190` | ≤ 1,028 | `__DATA,__common` | global | hidden | `_ipow20` | used by code in this file only | 6 functions (`_outer_loop`, `_iteration_init`, …): read 4 at +0x328 | zero-filled |
+| `0x102bd0594` | ≤ 1,496 | `__DATA,__common` | global | hidden | `_pow20` | used by code in this file only | 3 functions (`_iteration_init`, `_calc_noise`, …) | zero-filled |
+| `0x102bd0b6c` | ≤ 32,832 | `__DATA,__common` | global | hidden | `_pow43` | used by code in this file only | 3 functions (`_iteration_init`, `_calc_noise`, …): write 4 at +0x0 | zero-filled |
+| `0x102bd8bac` | ≤ 6,916 | `__DATA,__common` | global | hidden | `_muls` | used by code in this file only | 3 functions (`_do_layer1`, `_init_layer2`, …) | zero-filled |
+| `0x102bda6b0` | ≤ 488 | `__DATA,__common` | global | hidden | `_sideinfo` | used by code in this file only | 2 functions (`_do_layer3_sideinfo`, `_do_layer3`): read 4 at +0x0; write 4 at +0x0; write 4 at +0x4 | zero-filled |
+| `0x102bda898` | ≤ 2,176 | `__DATA,__common` | global | hidden | `_decwin` | used by code in this file only | 3 functions (`_synth_1to1`, `_synth_1to1_unclipped`, …) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `std::__1::__shared_ptr_pointer<MusicSharing*, std::__1::shared_ptr<MusicSharing>::__shared_ptr_default_delete<MusicSharing, MusicSharing>, std::__1::allocator<MusicSharing>>`
+
+Vtable `0x102914978`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::~__shared_ptr_pointer()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::~__shared_ptr_pointer()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::__on_zero_shared()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__shared_ptr_pointer<MusicSharing*, std::__1::shared_ptr<MusicSharing>::__shared_ptr_default_delete<MusicSharing, MusicSharing>, std::__1::allocator<MusicSharing>>::__get_deleter(std::type_info const&) const` | [635](635-after-last-initializer.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__function::__func<MusicSharing* (*)(SharingConfig const&), std::__1::allocator<MusicSharing* (*)(SharingConfig const&)>, MusicSharing* (SharingConfig const&)>`
+
+Vtable `0x1029149f0`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<MusicSharing* (SharingConfig const&)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<MusicSharing* (*)(SharingConfig const&), std::__1::allocator<MusicSharing* (*)(SharingConfig const&)>, MusicSharing* (SharingConfig const&)>::__clone() const` | [635](635-after-last-initializer.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<MusicSharing* (*)(SharingConfig const&), std::__1::allocator<MusicSharing* (*)(SharingConfig const&)>, MusicSharing* (SharingConfig const&)>::__clone(std::__1::__function::__base<MusicSharing* (SharingConfig const&)>*) const` | [635](635-after-last-initializer.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ENIGMA_ERROR (*)(ENIGMAFILE const&), std::__1::allocator<ENIGMA_ERROR (*)(ENIGMAFILE const&)>, ENIGMA_ERROR (ENIGMAFILE const&)>::operator()(ENIGMAFILE const&)` | [164](164-MarkupFileWrite.cpp.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<MusicSharing* (*)(SharingConfig const&), std::__1::allocator<MusicSharing* (*)(SharingConfig const&)>, MusicSharing* (SharingConfig const&)>::target(std::type_info const&) const` | [635](635-after-last-initializer.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<MusicSharing* (*)(SharingConfig const&), std::__1::allocator<MusicSharing* (*)(SharingConfig const&)>, MusicSharing* (SharingConfig const&)>::target_type() const` | [635](635-after-last-initializer.md) |
+
+</details>

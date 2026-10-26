@@ -13,6 +13,9 @@
 | Linkage | hidden 35, file-local 2 |
 | Main owners | `edlg::MSATT_DATA` 11, `std::__1` 6, `escrb::FloatQuantBeatList` 5, `escrb::FloatQuantChopList` 4, `NativeGraphic` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 24 objects: file-local static 21, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 240 exact, plus at most 344 more |
+| Exception tables | 2 (212 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -57,3 +60,72 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10085fdd4` | 120 | qualified function | hidden | `edlg::MSATT_DATA::LeftBarlineIDToStyle(short, MSPEC&)` |
 | `0x10085fe4c` | 16 | qualified function | hidden | `edlg::MSATT_DATA::IsSpecialBarline(short)` |
 | `0x10085fe5c` | 552 | static initializer | file-local | `__GLOBAL__sub_I_MSATTDLG.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102874107` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for NativeGraphic` | most functions of `NativeGraphic` are here |  | `13NativeGraphic` |
+| `0x102903cb8` | 200 | `__DATA_CONST,__const` | vtable | hidden | `vtable for NativeGraphic` | virtual functions of `NativeGraphic` are in this file | 2 functions (`EPSGraphic::IXGraphic`, `GraphicGroup::CreateGraphic`) | 1 group, 23 slots; see Classes |
+| `0x102903d80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for NativeGraphic` | most functions of `NativeGraphic` are here |  | single base: `XGraphic` (public) |
+| `0x102b93e20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93e30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93e40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93e50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93e60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93e70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93e80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93e90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93ea0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93eb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93ec0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93ed0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93ee0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93ef0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93f00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93f10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93f20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93f30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93f40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93f50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93f60` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MSATTDLG.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `NativeGraphic`
+
+Vtable `0x102903cb8`, 200 bytes, 1 group(s), 23 slot(s). Typeinfo: single base: `XGraphic` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MetafileGraphic::~MetafileGraphic()` | [455](455-XGRAFGRP.CPP.md) |
+| 0 (0) | 1 | function `MetafileGraphic::~MetafileGraphic()` | [455](455-XGRAFGRP.CPP.md) |
+| 0 (0) | 2 | function `edraw::Report_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `XGraphic::GetBoundRect() const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 4 | function `XGraphic::GetBoundRect(bool) const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `XGraphic::GetBoundRect(Efix32BoundRect&) const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 8 | function `XGraphic::GetBoundRect(Efix32BoundRect&, bool) const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `NativeGraphic::IsTypeInLineage(ReportObjectType) const` | [514](514-MSATTDLG.CPP.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `XGraphic::GetObjectTool() const` | [455](455-XGRAFGRP.CPP.md) |
+| 0 (0) | 14 | function `XGraphic::Clone() const` | [455](455-XGRAFGRP.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `NativeGraphic::IXGraphic(EHPOINT const&)` | [514](514-MSATTDLG.CPP.md) |
+| 0 (0) | 19 | function `NativeGraphic::DrawGraphic(int, int, int, int) const` | [514](514-MSATTDLG.CPP.md) |
+| 0 (0) | 20 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 21 | function `XGraphic::GetType(unsigned short*, short) const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 22 | function `XGraphic::SetDeviceRect(EHRECT const&)` | [545](545-TestRegistry.cpp.md) |
+
+</details>

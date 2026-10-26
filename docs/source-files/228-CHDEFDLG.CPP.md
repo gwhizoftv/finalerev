@@ -13,6 +13,9 @@
 | Linkage | hidden 56, file-local 26 |
 | Main owners | `TEMP_ENTREPORT_LIST` 19, (unqualified) 18, `edlg` 9, `edlg::CHORD_DEF_DATA` 7, `FinVector<edraw::TEMP_ENTREPORT>` 5 |
 | Cold parts at the end of the code | 18 (680 bytes) |
+| Data placed here | 30 objects: file-local static 22, function-local static 1, qualified variable 1, typeinfo 2, typeinfo name 2, vtable 2 |
+| Data bytes | 170 exact, plus at most 374 more |
+| Exception tables | 23 (1,232 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -107,7 +110,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0f6c8` | 36 | cold clone | file-local | `TEMP_ENTREPORT_LIST::ResolveAndCreateTie(EPOINT*, TieInfo const&, TieSpec const*, short, edraw::ENTREPORT const&, edraw::ENTREPORT const&, edraw::ENTREPORT const&, STAFF_ASPECT const&, TIE_DRAW_CONTEXT&, bool&, TIE_CALLBACK_DATA&, TIEDIR&, bool&) (.cold.1)`<br>part of `0x1003f8c74` |
 | `0x100b0f6ec` | 36 | cold clone | file-local | `TEMP_ENTREPORT_LIST::ResolveAndCreateTie(EPOINT*, TieInfo const&, TieSpec const*, short, edraw::ENTREPORT const&, edraw::ENTREPORT const&, edraw::ENTREPORT const&, STAFF_ASPECT const&, TIE_DRAW_CONTEXT&, bool&, TIE_CALLBACK_DATA&, TIEDIR&, bool&) (.cold.2)`<br>part of `0x1003f8c74` |
@@ -127,3 +130,71 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0f8e4` | 36 | cold clone | file-local | `TieCanShiftForSeconds(edraw::ENTREPORT const&, short, bool, TIEDIR) (.cold.1)`<br>part of `0x1003fc6ac` |
 | `0x100b0f908` | 52 | cold clone | file-local | `edlg::CHORD_DEF_DATA::UpdateDependencies() (.cold.1)`<br>part of `0x1003fe2e0` |
 | `0x100b0f93c` | 52 | cold clone | file-local | `edlg::InitChordSuffixes(ChordSuffix*, int) (.cold.1)`<br>part of `0x1003ff62c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102864552` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<TieInfo>` | most functions of `FinVector<TieInfo>` are here |  | `9FinVectorI7TieInfoE` |
+| `0x102864567` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::TEMP_ENTREPORT>` | most functions of `FinVector<edraw::TEMP_ENTREPORT>` are here |  | `9FinVectorIN5edraw14TEMP_ENTREPORTEE` |
+| `0x1028e7e98` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<TieInfo>` | used by code in this file only | 5 functions (`FinVector<TieInfo>::~FinVector`, `TEMP_ENTREPORT_LIST::TEMP_ENTREPORT_LIST`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7ec0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<TieInfo>` | most functions of `FinVector<TieInfo>` are here |  | no base |
+| `0x1028e7ed0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::TEMP_ENTREPORT>` | used by code in this file only | 5 functions (`TEMP_ENTREPORT_LIST::TEMP_ENTREPORT_LIST`, `TEMP_ENTREPORT_LIST::TEMP_ENTREPORT_LIST`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e7ef8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::TEMP_ENTREPORT>` | most functions of `FinVector<edraw::TEMP_ENTREPORT>` are here |  | no base |
+| `0x102b71af2` | ≤ 6 | `__DATA,__bss` | function-local static | file-local | `TEMP_ENTREPORT_LIST::DrawLoggedTie(TieInfo&, int)::hits` | static in `TEMP_ENTREPORT_LIST::DrawLoggedTie(TieInfo&, int)` | 1 function (`TEMP_ENTREPORT_LIST::DrawLoggedTie`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b71af8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b71b08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71b18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71b28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71b38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71b48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71b58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71b68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71b78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71b88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71b98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71ba8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71bb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71bc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71bd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71be8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71bf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71c08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71c18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71c28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71c38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b71c48` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CHDEFDLG.CPP`) | zero-filled |
+| `0x102b71c60` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `edlg::ChListenBase` | used only by code in this file | 2 functions (`edlg::ChordBoxProc`, `edlg::SuffixListenProc`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<TieInfo>`
+
+Vtable `0x1028e7e98`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<TieInfo>::~FinVector()` | [228](228-CHDEFDLG.CPP.md) |
+| 0 (0) | 1 | function `FinVector<TieInfo>::~FinVector()` | [228](228-CHDEFDLG.CPP.md) |
+| 0 (0) | 2 | function `FinVector<TieInfo>::SetSize(int)` | [228](228-CHDEFDLG.CPP.md) |
+
+</details>
+### `FinVector<edraw::TEMP_ENTREPORT>`
+
+Vtable `0x1028e7ed0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::TEMP_ENTREPORT>::~FinVector()` | [228](228-CHDEFDLG.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::TEMP_ENTREPORT>::~FinVector()` | [228](228-CHDEFDLG.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::TEMP_ENTREPORT>::SetSize(int)` | [228](228-CHDEFDLG.CPP.md) |
+
+</details>

@@ -13,6 +13,10 @@
 | Linkage | hidden 6, file-local 91 |
 | Main owners | `FCPageFormatDlgController` 70, `CAMusicViewLayer` 9, (unqualified) 7, `FCPageFormatForScore` 3, `FCPageFormatForParts` 3 |
 | Cold parts at the end of the code | 9 (420 bytes) |
+| Data placed here | 22 objects: file-local static 22 |
+| Data bytes | 0 exact, plus at most 360 more |
+| Exception tables | 8 (376 bytes) |
+| Objective-C metadata | `FCPageFormatDlgController` 61, `CAMusicViewLayer` 7, `FCPageFormatForScore` 4, `FCPageFormatForParts` 4 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -122,7 +126,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b08fb8` | 104 | cold clone | file-local | `-[FCPageFormatDlgController onOK:].cold.1`<br>part of `0x10010f4c4` |
 | `0x100b09020` | 36 | cold clone | file-local | `-[FCPageFormatDlgController onOK:].cold.2`<br>part of `0x10010f4c4` |
@@ -133,3 +137,32 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b090d4` | 36 | cold clone | file-local | `-[FCPageFormatForParts initWithWindow:].cold.1`<br>part of `0x100110fe4` |
 | `0x100b090f8` | 36 | cold clone | file-local | `-[FCPageFormatForParts initWithWindowNibName:].cold.1`<br>part of `0x100111104` |
 | `0x100b0911c` | 64 | cold clone | file-local | `-[CAMusicViewLayer drawInContext:].cold.1`<br>part of `0x100111a90` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102962918` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102962928` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962938` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962948` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962958` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962968` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962978` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962988` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962998` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029629a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029629b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029629c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029629d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029629e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029629f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962a08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962a18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962a28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962a38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962a48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962a58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962a68` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CAMusicViewLayer.mm`) | zero-filled |

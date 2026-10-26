@@ -13,6 +13,9 @@
 | Linkage | hidden 80, file-local 10 |
 | Main owners | `MidiFile` 38, `ClipMidiFile` 8, (unqualified) 6, `InstalledFontMac` 5, `escrb::ScrbList` 5 |
 | Cold parts at the end of the code | 3 (168 bytes) |
+| Data placed here | 76 objects: file-local static 30, function-local static 3, typeinfo 15, typeinfo name 15, vtable 13 |
+| Data bytes | 1,667 exact, plus at most 1,127 more |
+| Exception tables | 17 (1,116 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -115,8 +118,312 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1299c` | 64 | cold clone | file-local | `InstalledFontMac::createInstalledFont(std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>> const&, ENIGMAFONT const&, std::__1::weak_ptr<InstalledFontManager> const&) (.cold.1)`<br>part of `0x100506e5c` |
 | `0x100b129dc` | 52 | cold clone | file-local | `MidiFile::FetchMIDIFileEvent(int*, unsigned char*, unsigned char*, bool, bool, bool, unsigned char const*, bool*, int) (.cold.1)`<br>part of `0x100507af0` |
 | `0x100b12a10` | 52 | cold clone | file-local | `MidiFile::MTrkInfo_IU() (.cold.1)`<br>part of `0x10050bd14` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102868a57` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for InstalledFontMac` | most functions of `InstalledFontMac` are here |  | `16InstalledFontMac` |
+| `0x102868a6a` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for InstalledFont` | lies between data placed in this file (other evidence, “most functions of `InstalledFont` are here”, pointed to range 606) |  | `13InstalledFont` |
+| `0x102868a7a` | 51 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::enable_shared_from_this<InstalledFont>` | lies between data placed in this file |  | `NSt3__123enable_shared_from_thisI13InstalledFontEE` |
+| `0x102868aad` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CodePointDetails` | lies between data placed in this file (other evidence, “most functions of `CodePointDetails` are here”, pointed to range 72) |  | `16CodePointDetails` |
+| `0x102868ac0` | 70 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<InstalledFontMac, std::__1::allocator<InstalledFontMac>>` | most functions of `std::__1::__shared_ptr_emplace<InstalledFontMac, std::__1::allocator<InstalledFontMac>>` are here |  | `NSt3__120__shared_ptr_emplaceI16InstalledFontMacNS_9allocato` |
+| `0x102868b2e` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `onlyTIME` | used only by code in this file | 1 function (`MidiFile::SweepForTimeSigs`) |  |
+| `0x102868b30` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `onlyKEY` | used only by code in this file | 1 function (`MidiFile::SweepForKeySigs`) |  |
+| `0x102868b32` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `onlyTEMPO` | used only by code in this file | 1 function (`MidiFile::SweepForTempo`) |  |
+| `0x102868b34` | ≤ 11 | `__TEXT,__const` | file-local static | file-local | `allMETAS` | used only by code in this file | 1 function (`MidiFile::sync_tracks`) |  |
+| `0x102868b3f` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `onlyMARKERS` | used only by code in this file | 1 function (`MidiFile::SweepForBookmarks`) |  |
+| `0x102868b41` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `onlyLYRICS` | used only by code in this file | 1 function (`MidiFile::SweepForLyrics`) |  |
+| `0x102868b43` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ClipMidiFile` | most functions of `ClipMidiFile` are here |  | `12ClipMidiFile` |
+| `0x102868b52` | 10 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MidiFile` | most functions of `MidiFile` are here |  | `8MidiFile` |
+| `0x102868b5c` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MidiTrackChannelSweeper` | lies between data placed in this file (other evidence, “most functions of `MidiTrackChannelSweeper` are here”, pointed to range 72) |  | `23MidiTrackChannelSweeper` |
+| `0x102868b76` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MidiTrackSweeper` | most functions of `MidiTrackSweeper` are here |  | `16MidiTrackSweeper` |
+| `0x102868b89` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for USavedMidiExpressions` | lies between data placed in this file (other evidence, “most functions of `USavedMidiExpressions` are here”, pointed to range 72) |  | `21USavedMidiExpressions` |
+| `0x102868ba1` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for UInitialPatches` | lies between data placed in this file (other evidence, “most functions of `UInitialPatches` are here”, pointed to range 72) |  | `15UInitialPatches` |
+| `0x102868bb3` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MidiTrackAutoSetupSweeper` | lies between data placed in this file (other evidence, “most functions of `MidiTrackAutoSetupSweeper` are here”, pointed to range 72) |  | `25MidiTrackAutoSetupSweeper` |
+| `0x102868bd3` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `onlyTRACKNAME` | used only by code in this file | 1 function (`MidiFile::AutoSetupTracks`) |  |
+| `0x102868bd5` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MidiTrackKeyStrikesSweeper` | lies between data placed in this file (other evidence, “most functions of `MidiTrackKeyStrikesSweeper` are here”, pointed to range 72) |  | `26MidiTrackKeyStrikesSweeper` |
+| `0x102868bf2` | ≤ 24 | `__TEXT,__const` | function-local static | file-local | `infer_key(short, short const*, bool)::tc_strengths` | used only by code in this file | 1 function (`MidiFile::SweepForKeySigs`) |  |
+| `0x102868c0a` | ≤ 24 | `__TEXT,__const` | function-local static | file-local | `infer_key(short, short const*, bool)::tc_keys` | used only by code in this file | 1 function (`MidiFile::SweepForKeySigs`) |  |
+| `0x102868c22` | 60 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>` | most functions of `std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>` are here |  | `NSt3__120__shared_ptr_emplaceI7EKeySigNS_9allocatorIS1_EEEE` |
+| `0x102868c5e` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<LYRICINFO>` | most functions of `FinVector<LYRICINFO>` are here |  | `9FinVectorI9LYRICINFOE` |
+| `0x1028eef20` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for InstalledFontMac` | used by code in this file only | 1 function (`InstalledFontMac::createInstalledFont`) | 1 group, 4 slots; see Classes |
+| `0x1028eef50` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::enable_shared_from_this<InstalledFont>` | lies between data placed in this file |  | no base |
+| `0x1028eef60` | 40 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for InstalledFont` | lies between data placed in this file (other evidence, “most functions of `InstalledFont` are here”, pointed to range 606) |  | multiple or virtual bases (1): `std::__1::enable_shared_from_this<InstalledFont>` (public, offset 8) |
+| `0x1028eef88` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for InstalledFontMac` | most functions of `InstalledFontMac` are here |  | single base: `InstalledFont` (public) |
+| `0x1028eefa0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CodePointDetails` | lies between data placed in this file (other evidence, “most functions of `CodePointDetails` are here”, pointed to range 72) | 2 functions (`RawCharGlyphInfo::RawCharGlyphInfo`, `InstalledFontMac::getCodePointDetails`) | 1 group, 2 slots; see Classes |
+| `0x1028eefc0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CodePointDetails` | lies between data placed in this file (other evidence, “most functions of `CodePointDetails` are here”, pointed to range 72) |  | no base |
+| `0x1028eefd0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for InstalledFont` | lies between data placed in this file (other evidence, “most functions of `InstalledFont` are here”, pointed to range 606) | 2 functions (`InstalledFont::~InstalledFont`, `InstalledFont::InstalledFont`) | 1 group, 4 slots; see Classes |
+| `0x1028ef000` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<InstalledFontMac, std::__1::allocator<InstalledFontMac>>` | used by code in this file only | 3 functions (`InstalledFontMac::createInstalledFont`, `std::__1::__shared_ptr_emplace<InstalledFontMac, std::__1::allocator<InstalledFontMac>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028ef038` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<InstalledFontMac, std::__1::allocator<InstalledFontMac>>` | most functions of `std::__1::__shared_ptr_emplace<InstalledFontMac, std::__1::allocator<InstalledFontMac>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028ef050` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MidiTrackChannelSweeper` | used by code in this file only | 2 functions (`MidiTrackChannelSweeper::MidiTrackChannelSweeper`, `MidiFile::MTrkInfo_IU`) | 1 group, 3 slots; see Classes |
+| `0x1028ef078` | 200 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MidiFile` | used by code in this file only | 3 functions (`MidiFile::MidiFile`, `MidiFile::MidiFile`, …) | 1 group, 23 slots; see Classes |
+| `0x1028ef140` | 200 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ClipMidiFile` | virtual functions of `ClipMidiFile` are in this file | 3 functions (`SYSTEM_CLIP_SERVICE::PasteMIDIFile`, `_FX_ProcessMidiData`, …) | 1 group, 23 slots; see Classes |
+| `0x1028ef208` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MidiFile` | most functions of `MidiFile` are here |  | single base: `ENIGMAFILE` (public) |
+| `0x1028ef220` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ClipMidiFile` | most functions of `ClipMidiFile` are here |  | single base: `MidiFile` (public) |
+| `0x1028ef238` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MidiTrackSweeper` | most functions of `MidiTrackSweeper` are here |  | no base |
+| `0x1028ef248` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MidiTrackChannelSweeper` | lies between data placed in this file (other evidence, “most functions of `MidiTrackChannelSweeper` are here”, pointed to range 72) |  | single base: `MidiTrackSweeper` (public) |
+| `0x1028ef260` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for USavedMidiExpressions` | used by code in this file only | 1 function (`MidiFile::SweepForExpressions`) | 1 group, 4 slots; see Classes |
+| `0x1028ef290` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for USavedMidiExpressions` | lies between data placed in this file (other evidence, “most functions of `USavedMidiExpressions` are here”, pointed to range 72) |  | single base: `UMidiLogger` (public) |
+| `0x1028ef2a8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for UInitialPatches` | used by code in this file only | 1 function (`MidiFile::InitialPatchSweep`) | 1 group, 4 slots; see Classes |
+| `0x1028ef2d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for UInitialPatches` | lies between data placed in this file (other evidence, “most functions of `UInitialPatches` are here”, pointed to range 72) |  | single base: `UMidiLogger` (public) |
+| `0x1028ef2f0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MidiTrackAutoSetupSweeper` | used by code in this file only | 1 function (`MidiFile::AutoSetupTracks`) | 1 group, 3 slots; see Classes |
+| `0x1028ef318` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MidiTrackAutoSetupSweeper` | lies between data placed in this file (other evidence, “most functions of `MidiTrackAutoSetupSweeper` are here”, pointed to range 72) |  | single base: `MidiTrackSweeper` (public) |
+| `0x1028ef330` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MidiTrackKeyStrikesSweeper` | used by code in this file only | 1 function (`MidiFile::amass_kstrikes`) | 1 group, 3 slots; see Classes |
+| `0x1028ef358` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MidiTrackKeyStrikesSweeper` | lies between data placed in this file (other evidence, “most functions of `MidiTrackKeyStrikesSweeper` are here”, pointed to range 72) |  | single base: `MidiTrackSweeper` (public) |
+| `0x1028ef370` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>` | used by code in this file only | 3 functions (`EKeySigPointer::EKeySigPointer`, `std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028ef3a8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>` | most functions of `std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028ef3c0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<LYRICINFO>` | used by code in this file only | 3 functions (`MidiFile::transcribe_file`, `FinVector<LYRICINFO>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028ef3e8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<LYRICINFO>` | most functions of `FinVector<LYRICINFO>` are here |  | no base |
+| `0x102b760d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b760e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b760f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76108` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76118` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76128` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76138` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76148` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76158` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76168` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76178` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76188` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76198` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b761a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b761b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b761c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b761d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b761e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b761f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76208` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b76218` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b76228` | ≤ 688 | `__DATA,__bss` | file-local static | file-local | `_presets` | used only by code in this file | 2 functions (`___cxx_global_array_dtor`, `__GLOBAL__sub_I_READMIDI.CPP`) | zero-filled |
+| `0x102b764d8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_READMIDI.CPP`) | zero-filled |
+| `0x102b764f0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `MidiFile::SweepForKeySigs(EDLG, int, short&, bool, short, EKeySig const&)::prevKey` | static in `MidiFile::SweepForKeySigs(EDLG, int, short&, bool, short, EKeySig const&)` | 1 function (`MidiFile::SweepForKeySigs`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `InstalledFontMac`
+
+Vtable `0x1028eef20`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `InstalledFont` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `InstalledFontMac::~InstalledFontMac()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 1 | function `InstalledFontMac::~InstalledFontMac()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 2 | function `InstalledFontMac::getCodePointDetails(unsigned int) const` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 3 | function `InstalledFontMac::init()` | [301](301-READMIDI.CPP.md) |
+
+</details>
+### `CodePointDetails`
+
+Vtable `0x1028eefa0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `InstalledFont`
+
+Vtable `0x1028eefd0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: multiple or virtual bases (1): `std::__1::enable_shared_from_this<InstalledFont>` (public, offset 8).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `std::__1::__shared_ptr_emplace<InstalledFontMac, std::__1::allocator<InstalledFontMac>>`
+
+Vtable `0x1028ef000`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<InstalledFontMac, std::__1::allocator<InstalledFontMac>>::~__shared_ptr_emplace()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<InstalledFontMac, std::__1::allocator<InstalledFontMac>>::~__shared_ptr_emplace()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `MidiTrackChannelSweeper`
+
+Vtable `0x1028ef050`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `MidiTrackSweeper` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `MidiTrackChannelSweeper::ProcessEvent(unsigned char*)` | [301](301-READMIDI.CPP.md) |
+
+</details>
+### `MidiFile`
+
+Vtable `0x1028ef078`, 200 bytes, 1 group(s), 23 slot(s). Typeinfo: single base: `ENIGMAFILE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MidiFile::~MidiFile()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 1 | function `MidiFile::~MidiFile()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 2 | function `ENIGMAFILE::OpenEnigmaFile(EFILE_MODE)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 3 | function `ENIGMAFILE::CreateEnigmaFile(bool)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 4 | function `ENIGMAFILE::CloseEnigmaFile()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 5 | function `ENIGMAFILE::DeleteEnigmaFile()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 6 | function `ENIGMAFILE::DeleteEnigmaFolder()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 7 | function `ENIGMAFILE::GetEnigmaFilePos(int&)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 8 | function `ENIGMAFILE::GetEnigmaFilePos()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 9 | function `ENIGMAFILE::SetEnigmaFilePos(int)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 10 | function `ENIGMAFILE::WriteEnigmaFileBuf(void const*, int)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 11 | function `ENIGMAFILE::ReadEnigmaFileBuf(void*, int, int*)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 12 | function `ENIGMAFILE::GetEnigmaFileLen(int&)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 13 | function `ENIGMAFILE::SeekEnigmaFileEOF()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 14 | function `ENIGMAFILE::EnigmaFileExists() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 15 | function `MidiFile::SetDist_MTrkInfo()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 16 | function `MidiFile::ReadMidiFile()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 17 | function `MidiFile::SetFileNameInMidiProgressDlg(EDLG)` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 18 | function `MidiFile::GetFinaleStartMeasure() const` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 19 | function `MidiFile::MTrkInfo_IU()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 20 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 21 | function `MidiFile::MeasInRange(short) const` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 22 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+
+</details>
+### `ClipMidiFile`
+
+Vtable `0x1028ef140`, 200 bytes, 1 group(s), 23 slot(s). Typeinfo: single base: `MidiFile` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ClipMidiFile::~ClipMidiFile()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 1 | function `ClipMidiFile::~ClipMidiFile()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 2 | function `ENIGMAFILE::OpenEnigmaFile(EFILE_MODE)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 3 | function `ENIGMAFILE::CreateEnigmaFile(bool)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 4 | function `ENIGMAFILE::CloseEnigmaFile()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 5 | function `ENIGMAFILE::DeleteEnigmaFile()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 6 | function `ENIGMAFILE::DeleteEnigmaFolder()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 7 | function `ENIGMAFILE::GetEnigmaFilePos(int&)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 8 | function `ENIGMAFILE::GetEnigmaFilePos()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 9 | function `ENIGMAFILE::SetEnigmaFilePos(int)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 10 | function `ENIGMAFILE::WriteEnigmaFileBuf(void const*, int)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 11 | function `ENIGMAFILE::ReadEnigmaFileBuf(void*, int, int*)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 12 | function `ENIGMAFILE::GetEnigmaFileLen(int&)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 13 | function `ENIGMAFILE::SeekEnigmaFileEOF()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 14 | function `ENIGMAFILE::EnigmaFileExists() const` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 15 | function `MidiFile::SetDist_MTrkInfo()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 16 | function `ClipMidiFile::ReadMidiFile()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 17 | function `ClipMidiFile::SetFileNameInMidiProgressDlg(EDLG)` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 18 | function `ClipMidiFile::GetFinaleStartMeasure() const` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 19 | function `ClipMidiFile::MTrkInfo_IU()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 20 | function `ClipMidiFile::SlotInRange(short) const` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 21 | function `ClipMidiFile::MeasInRange(short) const` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 22 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+
+</details>
+### `USavedMidiExpressions`
+
+Vtable `0x1028ef260`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `UMidiLogger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `USavedMidiExpressions::ProcessSavedMidiExprs()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 3 | function `USavedMidiExpressions::ProcessFullBankSelectData(FIN_PATCH const&)` | [301](301-READMIDI.CPP.md) |
+
+</details>
+### `UInitialPatches`
+
+Vtable `0x1028ef2a8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `UMidiLogger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `UInitialPatches::ProcessSavedMidiExprs()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 3 | function `UInitialPatches::ProcessFullBankSelectData(FIN_PATCH const&)` | [301](301-READMIDI.CPP.md) |
+
+</details>
+### `MidiTrackAutoSetupSweeper`
+
+Vtable `0x1028ef2f0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `MidiTrackSweeper` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `MidiTrackAutoSetupSweeper::ProcessEvent(unsigned char*)` | [301](301-READMIDI.CPP.md) |
+
+</details>
+### `MidiTrackKeyStrikesSweeper`
+
+Vtable `0x1028ef330`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `MidiTrackSweeper` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `MidiTrackKeyStrikesSweeper::ProcessEvent(unsigned char*)` | [301](301-READMIDI.CPP.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>`
+
+Vtable `0x1028ef370`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>::~__shared_ptr_emplace()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>::~__shared_ptr_emplace()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<EKeySig, std::__1::allocator<EKeySig>>::__on_zero_shared()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `FinVector<LYRICINFO>`
+
+Vtable `0x1028ef3c0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<LYRICINFO>::~FinVector()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 1 | function `FinVector<LYRICINFO>::~FinVector()` | [301](301-READMIDI.CPP.md) |
+| 0 (0) | 2 | function `FinVector<LYRICINFO>::SetSize(int)` | [301](301-READMIDI.CPP.md) |
+
+</details>

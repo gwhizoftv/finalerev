@@ -13,6 +13,9 @@
 | Linkage | hidden 42, file-local 5 |
 | Main owners | `TupletDef` 37, `std::__1` 4, `VolumeMap` 3, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 5 objects: qualified variable 4, static member 1 |
+| Data bytes | 0 exact, plus at most 516 more |
+| Exception tables | 10 (876 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -67,3 +70,15 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100924c70` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletDef&, TupletDef&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletDef&, TupletDef&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x100924cbc` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x100924d3c` | 184 | static initializer | file-local | `__GLOBAL__sub_I_TupletDefMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102959d28` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `TupletDef::loadMask` | used by code in this file only | 1 function (`TupletDef::GetMarkupText`): read 8 at +0x0 | 1 pointer: +0x0 function `TupletDef::LoadMask(TupletDef&, int, short, short)` |
+| `0x102bc6a64` | ≤ 404 | `__DATA,__common` | qualified variable | hidden | `VolumeMap::vmap` | used by code in this file only | 3 functions (`VolumeMap::Init`, `VolumeMap::IntIndexToFloatGain`, …): write 4 at +0x140; write 4 at +0x144 | zero-filled |
+| `0x102bc6bf8` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `VolumeMap::vmapInited` | used by code in this file only | 3 functions (`VolumeMap::Init`, `VolumeMap::IntIndexToFloatGain`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc6c00` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `TupletDef::markupReader` | most functions of `TupletDef` are here | 4 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `TupletDef::CreateTupletDef`, …) | zero-filled |
+| `0x102bc6c48` | ≤ 24 | `__DATA,__common` | static member | hidden | `TupletDef::m_markupMap` | used by code in this file only | 2 functions (`TupletDef::GetTupletDefSetterFromTag`, `__GLOBAL__sub_I_TupletDefMarkup.cpp`) | zero-filled |

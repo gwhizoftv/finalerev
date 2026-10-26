@@ -13,6 +13,9 @@
 | Linkage | hidden 202, file-local 9 |
 | Main owners | `TGRAPHIC` 53, `XGraphic` 49, `FBezier` 22, `ePolyCurve` 18, (unqualified) 14 |
 | Cold parts at the end of the code | 4 (232 bytes) |
+| Data placed here | 33 objects: file-local static 4, function-local static 3, qualified variable 2, typeinfo 8, typeinfo name 8, vtable 8 |
+| Data bytes | 1,216 exact, plus at most 68 more |
+| Exception tables | 30 (1,116 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -236,9 +239,206 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1c2c0` | 52 | cold clone | file-local | `FSlur::DrawSlur() const (.cold.1)`<br>part of `0x1008ef754` |
 | `0x100b1c2f4` | 52 | cold clone | file-local | `FSlur::DrawSlur() const (.cold.2)`<br>part of `0x1008ef754` |
 | `0x100b1c328` | 64 | cold clone | file-local | `XGraphic::IsVisible(short, short) const (.cold.1)`<br>part of `0x1008f5078` |
 | `0x100b1c368` | 64 | cold clone | file-local | `TestRegistry::run(TestResult&) (.cold.1)`<br>part of `0x1008f80a0` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102875ae0` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ePolyCurve` | most functions of `ePolyCurve` are here |  | `10ePolyCurve` |
+| `0x102875aed` | 9 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FBezier` | most functions of `FBezier` are here |  | `7FBezier` |
+| `0x102875af6` | 7 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FSlur` | most functions of `FSlur` are here |  | `5FSlur` |
+| `0x102875afd` | 50 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::wrapexcept<boost::math::evaluation_error>` | most functions of `boost::wrapexcept<boost::math::evaluation_error>` are here |  | `N5boost10wrapexceptINS_4math16evaluation_errorEEE` |
+| `0x102875b2f` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::math::evaluation_error` | lies between data placed in this file (other evidence, “most functions of `boost::math::evaluation_error` are here”, pointed to range 389) |  | `N5boost4math16evaluation_errorE` |
+| `0x102875b4f` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::wrapexcept<std::domain_error>` | most functions of `boost::wrapexcept<std::domain_error>` are here |  | `N5boost10wrapexceptISt12domain_errorEE` |
+| `0x102875b8a` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for NullGraphicID` | lies between data placed in this file (other evidence, “most functions of `NullGraphicID` are here”, pointed to range 84) |  | `13NullGraphicID` |
+| `0x102875b9a` | ≤ 2 | `__TEXT,__const` | qualified variable | hidden | `TGRAPHIC::kOtherPhysInciPerLogInci` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 103) | 2 functions (`TGRAPHIC::LoadPageMask`, `TGRAPHIC::CreatePageGraphic`): read 2 at +0x0 |  |
+| `0x102875b9c` | ≤ 2 | `__TEXT,__const` | qualified variable | hidden | `TGRAPHIC::kDetailPhysInciPerLogInci` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 103) | 2 functions (`TGRAPHIC::LoadMeasMask`, `TGRAPHIC::CreateMeasGraphic`): read 2 at +0x0 |  |
+| `0x102875b9e` | 10 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for XGraphic` | most functions of `XGraphic` are here |  | `8XGraphic` |
+| `0x102906c28` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FBezier` | virtual functions of `FBezier` are in this file | 11 functions (`egraf::DLDATA_SLUR::DLDATA_SLUR`, `EGraphicsPath::StrokePath`, …) | 1 group, 4 slots; see Classes |
+| `0x102906c58` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FSlur` | virtual functions of `FSlur` are in this file | 4 functions (`egraf::DLDATA_SLUR::DLDATA_SLUR`, `egraf::DLDATA_SLUR::DLDATA_SLUR`, …) | 1 group, 4 slots; see Classes |
+| `0x102906c88` | 128 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ePolyCurve` | virtual functions of `ePolyCurve` are in this file | 25 functions (`egraf::EGraphicsContextHardCG::DoRoundedPolygon`, `egraf::EGraphicsContextHard::EGCH_PolyCurve`, …) | 1 group, 14 slots; see Classes |
+| `0x102906d08` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ePolyCurve` | most functions of `ePolyCurve` are here |  | no base |
+| `0x102906d18` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FBezier` | most functions of `FBezier` are here |  | no base |
+| `0x102906d28` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FSlur` | most functions of `FSlur` are here |  | single base: `FBezier` (public) |
+| `0x102906d40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::math::evaluation_error` | lies between data placed in this file (other evidence, “most functions of `boost::math::evaluation_error` are here”, pointed to range 389) |  | single base: `std::runtime_error` (external) (public) |
+| `0x102906d58` | 72 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::wrapexcept<boost::math::evaluation_error>` | used by code in this file only | 2 functions (`boost::throw_exception<boost::math::evaluation_error>`, `boost::wrapexcept<boost::math::evaluation_error>::rethrow`) | multiple or virtual bases (3): `boost::exception_detail::clone_base` (public, offset 0), `boost::math::evaluation_error` (public, offset 8), `boost::exception` (public, offset 24) |
+| `0x102906da0` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::wrapexcept<boost::math::evaluation_error>` | used by code in this file only | 3 functions (`boost::wrapexcept<boost::math::evaluation_error>::wrapexcept`, `boost::wrapexcept<boost::math::evaluation_error>::clone`, …) | 3 groups, 9 slots; see Classes |
+| `0x102906e18` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::math::evaluation_error` | used by code in this file only | 3 functions (`boost::math::policies::detail::raise_error<boost::math::evaluation_error, double>`, `boost::wrapexcept<boost::math::evaluation_error>::clone`, …) | 1 group, 3 slots; see Classes |
+| `0x102906e40` | 72 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::wrapexcept<std::domain_error>` | used by code in this file only | 2 functions (`boost::throw_exception<std::domain_error>`, `boost::wrapexcept<std::domain_error>::rethrow`) | multiple or virtual bases (3): `boost::exception_detail::clone_base` (public, offset 0), `std::domain_error` (external) (public, offset 8), `boost::exception` (public, offset 24) |
+| `0x102906e88` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::wrapexcept<std::domain_error>` | used by code in this file only | 3 functions (`boost::wrapexcept<std::domain_error>::wrapexcept`, `boost::wrapexcept<std::domain_error>::clone`, …) | 3 groups, 9 slots; see Classes |
+| `0x102906f00` | 200 | `__DATA_CONST,__const` | vtable | hidden | `vtable for XGraphic` | used by code in this file only | 3 functions (`XGraphic::XGraphic`, `XGraphic::XGraphic`, …) | 1 group, 23 slots; see Classes |
+| `0x102906fc8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for NullGraphicID` | used by code in this file only | 1 function (`XGraphic::XGraphic`) | single base: `GraphicID` (public) |
+| `0x102906fe0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for XGraphic` | most functions of `XGraphic` are here | 4 functions (`egraf::EGraphicsContextSVG::EmbedGraphic`, `ftool::GR_SelectItemTask`, …) | single base: `edraw::Report_Object` (public) |
+| `0x102906ff8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for NullGraphicID` | used by code in this file only | 2 functions (`XGraphic::XGraphic`, `XGraphic::XGraphic`) | 1 group, 6 slots; see Classes |
+| `0x102959c18` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `std::__1::pair<double, double> boost::math::tools::bracket_and_solve_root<bezier_functor_noderiv<double>, double, boost::math::tools::eps_tolerance<double>, boost::math::policies::policy<boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy>>(bezier_functor_noderiv<double>, double const&, double, bool, boost::math::tools::eps_tolerance<double>, unsigned long&, boost::math::policies::policy<boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy> const&)::function` | static in `std::__1::pair<double, double> boost::math::tools::bracket_and_solve_root<bezier_functor_noderiv<double>, double, boost::math::tools::eps_tolerance<double>, boost::math::policies::policy<boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy>>(bezier_functor_noderiv<double>, double const&, double, bool, boost::math::tools::eps_tolerance<double>, unsigned long&, boost::math::policies::policy<boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy> const&)` | 1 function (`boost::math::tools::bracket_and_solve_root<bezier_functor_noderiv<double>, double, boost::math::tools::eps_tolerance<double>, boost::math::policies::policy<boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy>>`): read 8 at +0x0 | 1 pointer: +0x0 string `boost::math::tools::bracket_and_solve_root<%1%>` |
+| `0x102959c20` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `std::__1::pair<double, double> boost::math::tools::toms748_solve<bezier_functor_noderiv<double>, double, boost::math::tools::eps_tolerance<double>, boost::math::policies::policy<boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy>>(bezier_functor_noderiv<double>, double const&, double const&, double const&, double const&, boost::math::tools::eps_tolerance<double>, unsigned long&, boost::math::policies::policy<boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy> const&)::function` | static in `std::__1::pair<double, double> boost::math::tools::toms748_solve<bezier_functor_noderiv<double>, double, boost::math::tools::eps_tolerance<double>, boost::math::policies::policy<boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy>>(bezier_functor_noderiv<double>, double const&, double const&, double const&, double const&, boost::math::tools::eps_tolerance<double>, unsigned long&, boost::math::policies::policy<boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy> const&)` | 1 function (`boost::math::tools::toms748_solve<bezier_functor_noderiv<double>, double, boost::math::tools::eps_tolerance<double>, boost::math::policies::policy<boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy, boost::math::policies::default_policy>>`): read 8 at +0x0 | 1 pointer: +0x0 string `boost::math::tools::toms748_solve<%1%>` |
+| `0x102b976e0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `recurse` | used only by code in this file | 1 function (`DoBezierPts`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b976e8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `RunningUnitTests` | used only by code in this file | 5 functions (`GetRunningUnitTestsCppUnitLite`, `SetRunningUnitTestsCppUnitLite`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b976f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `UnitTestString` | used only by code in this file | 4 functions (`GetUnitTestStringCppUnitLite`, `SetUnitTestStringCppUnitLite`, …): read 8 at +0x8 | zero-filled |
+| `0x102b97700` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `allTestsPassed` | used only by code in this file | 1 function (`TestRegistry::run`): write 1 at +0x0 | zero-filled |
+| `0x102b97708` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `TestRegistry::instance()::registry` | used only by code in this file | 2 functions (`TestRegistry::addTest`, `TestRegistry::runAllTests`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FBezier`
+
+Vtable `0x102906c28`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `FBezier::GetPointList(FinVector<DPOINT>&) const` | [545](545-TestRegistry.cpp.md) |
+
+</details>
+### `FSlur`
+
+Vtable `0x102906c58`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FBezier` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FSlur::Recalc()` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `FSlur::GetPointList(FinVector<DPOINT>&) const` | [545](545-TestRegistry.cpp.md) |
+
+</details>
+### `ePolyCurve`
+
+Vtable `0x102906c88`, 128 bytes, 1 group(s), 14 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ePolyCurve::~ePolyCurve()` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 1 | function `ePolyCurve::~ePolyCurve()` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 2 | function `ePolyCurve::SetStartPoint(DPOINT const&)` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 3 | function `ePolyCurve::GetEndPoint() const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 4 | function `ePolyCurve::AddMoveTo(DPOINT const&)` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 5 | function `ePolyCurve::AddLineTo(DPOINT const&)` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 6 | function `ePolyCurve::AddCurveTo(DPOINT const&, DPOINT const&, DPOINT const&)` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 7 | function `ePolyCurve::AddCurveTo(FBezier const&)` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 8 | function `ePolyCurve::GetControlPointBoundRect() const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 9 | function `ePolyCurve::CalcBoundRect(double, bool) const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 10 | function `ePolyCurve::UpdateBoundRectForPenWidth(double, bool, EDRECT&) const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 11 | function `ePolyCurve::OffsetCurve(double, double)` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 12 | function `ePolyCurve::Clear()` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 13 | function `ePolyCurve::GetSize() const` | [545](545-TestRegistry.cpp.md) |
+
+</details>
+### `boost::wrapexcept<boost::math::evaluation_error>`
+
+Vtable `0x102906da0`, 120 bytes, 3 group(s), 9 slot(s). Typeinfo: multiple or virtual bases (3): `boost::exception_detail::clone_base` (public, offset 0), `boost::math::evaluation_error` (public, offset 8), `boost::exception` (public, offset 24).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::wrapexcept<boost::math::evaluation_error>::clone() const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 1 | function `boost::wrapexcept<boost::math::evaluation_error>::rethrow() const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 2 | function `boost::wrapexcept<boost::math::evaluation_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 3 | function `boost::wrapexcept<boost::math::evaluation_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 1 (8) | 0 | function `non-virtual thunk to boost::wrapexcept<boost::math::evaluation_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 1 (8) | 1 | function `non-virtual thunk to boost::wrapexcept<boost::math::evaluation_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 1 (8) | 2 | external `__ZNKSt13runtime_error4whatEv` |  |
+| 2 (24) | 0 | function `non-virtual thunk to boost::wrapexcept<boost::math::evaluation_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 2 (24) | 1 | function `non-virtual thunk to boost::wrapexcept<boost::math::evaluation_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+
+</details>
+### `boost::math::evaluation_error`
+
+Vtable `0x102906e18`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `std::runtime_error` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::math::evaluation_error::~evaluation_error()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 1 | function `boost::math::evaluation_error::~evaluation_error()` | [389](389-FDEBUG.CPP.md) |
+| 0 (0) | 2 | external `__ZNKSt13runtime_error4whatEv` |  |
+
+</details>
+### `boost::wrapexcept<std::domain_error>`
+
+Vtable `0x102906e88`, 120 bytes, 3 group(s), 9 slot(s). Typeinfo: multiple or virtual bases (3): `boost::exception_detail::clone_base` (public, offset 0), `std::domain_error` (external) (public, offset 8), `boost::exception` (public, offset 24).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::wrapexcept<std::domain_error>::clone() const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 1 | function `boost::wrapexcept<std::domain_error>::rethrow() const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 2 | function `boost::wrapexcept<std::domain_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 3 | function `boost::wrapexcept<std::domain_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 1 (8) | 0 | function `non-virtual thunk to boost::wrapexcept<std::domain_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 1 (8) | 1 | function `non-virtual thunk to boost::wrapexcept<std::domain_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 1 (8) | 2 | external `__ZNKSt11logic_error4whatEv` |  |
+| 2 (24) | 0 | function `non-virtual thunk to boost::wrapexcept<std::domain_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 2 (24) | 1 | function `non-virtual thunk to boost::wrapexcept<std::domain_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+
+</details>
+### `XGraphic`
+
+Vtable `0x102906f00`, 200 bytes, 1 group(s), 23 slot(s). Typeinfo: single base: `edraw::Report_Object` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `XGraphic::~XGraphic()` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 1 | function `XGraphic::~XGraphic()` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 2 | function `edraw::Report_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `XGraphic::GetBoundRect() const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 4 | function `XGraphic::GetBoundRect(bool) const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `XGraphic::GetBoundRect(Efix32BoundRect&) const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 8 | function `XGraphic::GetBoundRect(Efix32BoundRect&, bool) const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `XGraphic::IsTypeInLineage(ReportObjectType) const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `XGraphic::GetObjectTool() const` | [455](455-XGRAFGRP.CPP.md) |
+| 0 (0) | 14 | function `XGraphic::Clone() const` | [455](455-XGRAFGRP.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 19 | function `XGraphic::DrawGraphic(int, int, int, int) const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 20 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 21 | function `XGraphic::GetType(unsigned short*, short) const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 22 | function `XGraphic::SetDeviceRect(EHRECT const&)` | [545](545-TestRegistry.cpp.md) |
+
+</details>
+### `NullGraphicID`
+
+Vtable `0x102906ff8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `GraphicID` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 3 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 4 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 5 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+
+</details>

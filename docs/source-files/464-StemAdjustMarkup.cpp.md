@@ -13,6 +13,9 @@
 | Linkage | hidden 106, file-local 5 |
 | Main owners | `StemAdjust` 12, `METACHORD` 11, `METASHAPE` 11, `METADYNAM` 9, `METATIMESIG` 9 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 34 objects: qualified variable 1, static member 1, typeinfo 11, typeinfo name 11, vtable 10 |
+| Data bytes | 870 exact, plus at most 32 more |
+| Exception tables | 9 (320 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -131,3 +134,189 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1007b11e8` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
 | `0x1007b1254` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(StemAdjust&, StemAdjust&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x1007b12a0` | 272 | static initializer | file-local | `__GLOBAL__sub_I_StemAdjustMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102870847` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for METACHORD` | most functions of `METACHORD` are here |  | `9METACHORD` |
+| `0x102870852` | 10 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for METATOOL` | lies between data placed in this file |  | `8METATOOL` |
+| `0x10287085c` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for METATUPLET` | most functions of `METATUPLET` are here |  | `10METATUPLET` |
+| `0x102870869` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for METADYNAM` | most functions of `METADYNAM` are here |  | `9METADYNAM` |
+| `0x102870874` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for METAREPEAT` | most functions of `METAREPEAT` are here |  | `10METAREPEAT` |
+| `0x102870881` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for METAARTIC` | most functions of `METAARTIC` are here |  | `9METAARTIC` |
+| `0x10287088c` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for METAKEYSIG` | lies between data placed in this file (other evidence, “most functions of `METAKEYSIG` are here”, pointed to range 170) |  | `10METAKEYSIG` |
+| `0x102870899` | 14 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for METATIMESIG` | lies between data placed in this file (other evidence, “most functions of `METATIMESIG` are here”, pointed to range 172) |  | `11METATIMESIG` |
+| `0x1028708a7` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for METASTAFFSTYLE` | most functions of `METASTAFFSTYLE` are here |  | `14METASTAFFSTYLE` |
+| `0x1028708b8` | 10 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for METACLEF` | most functions of `METACLEF` are here |  | `8METACLEF` |
+| `0x1028708c2` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for METASHAPE` | most functions of `METASHAPE` are here |  | `9METASHAPE` |
+| `0x1028ffe48` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for METADYNAM` | virtual functions of `METADYNAM` are in this file | 6 functions (`FinVector<ShapeExprDupData>::AddItem`, `std::__1::vector<TextExprDupData, std::__1::allocator<TextExprDupData>>::__swap_out_circular_buffer`, …) | 1 group, 4 slots; see Classes |
+| `0x1028ffe78` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for METAREPEAT` | virtual functions of `METAREPEAT` are in this file | 4 functions (`std::__1::vector<TextRepeatDupData, std::__1::allocator<TextRepeatDupData>>::__swap_out_circular_buffer`, `METAREPEAT::METAREPEAT`, …) | 1 group, 4 slots; see Classes |
+| `0x1028ffea8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for METAARTIC` | virtual functions of `METAARTIC` are in this file | 5 functions (`FinVector<ArticDupData>::AddItem`, `std::__1::vector<ArticDupData, std::__1::allocator<ArticDupData>>::__swap_out_circular_buffer`, …) | 1 group, 4 slots; see Classes |
+| `0x1028ffed8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for METACHORD` | virtual functions of `METACHORD` are in this file | 7 functions (`METACHORD::CreateMetaChord`, `METACHORD::METACHORD`, …) | 1 group, 4 slots; see Classes |
+| `0x1028fff08` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for METATUPLET` | virtual functions of `METATUPLET` are in this file | 3 functions (`METATUPLET::CreateMetaTuplet`, `METATUPLET::METATUPLET`, …) | 1 group, 4 slots; see Classes |
+| `0x1028fff38` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for METAKEYSIG` | used by code in this file only | 3 functions (`METAKEYSIG::METAKEYSIG`, `METAKEYSIG::METAKEYSIG`, …) | 1 group, 4 slots; see Classes |
+| `0x1028fff68` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for METATIMESIG` | used by code in this file only | 2 functions (`METATIMESIG::METATIMESIG`, `METATIMESIG::METATIMESIG`) | 1 group, 4 slots; see Classes |
+| `0x1028fff98` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for METASTAFFSTYLE` | used by code in this file only | 2 functions (`METASTAFFSTYLE::METASTAFFSTYLE`, `METASTAFFSTYLE::SearchForMetaTool`) | 1 group, 4 slots; see Classes |
+| `0x1028fffc8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for METACLEF` | used by code in this file only | 2 functions (`METACLEF::METACLEF`, `METACLEF::SearchForMetaTool`) | 1 group, 4 slots; see Classes |
+| `0x1028ffff8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for METASHAPE` | used by code in this file only | 4 functions (`METASHAPE::METASHAPE`, `METASHAPE::SearchForMetaTool`, …) | 1 group, 4 slots; see Classes |
+| `0x102900028` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for METATOOL` | lies between data placed in this file |  | no base |
+| `0x102900038` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for METACHORD` | most functions of `METACHORD` are here |  | single base: `METATOOL` (public) |
+| `0x102900050` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for METATUPLET` | most functions of `METATUPLET` are here |  | single base: `METATOOL` (public) |
+| `0x102900068` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for METADYNAM` | most functions of `METADYNAM` are here |  | single base: `METATOOL` (public) |
+| `0x102900080` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for METAREPEAT` | most functions of `METAREPEAT` are here |  | single base: `METATOOL` (public) |
+| `0x102900098` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for METAARTIC` | most functions of `METAARTIC` are here |  | single base: `METATOOL` (public) |
+| `0x1029000b0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for METAKEYSIG` | lies between data placed in this file (other evidence, “most functions of `METAKEYSIG` are here”, pointed to range 170) |  | single base: `METATOOL` (public) |
+| `0x1029000c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for METATIMESIG` | lies between data placed in this file (other evidence, “most functions of `METATIMESIG` are here”, pointed to range 172) |  | single base: `METATOOL` (public) |
+| `0x1029000e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for METASTAFFSTYLE` | most functions of `METASTAFFSTYLE` are here |  | single base: `METATOOL` (public) |
+| `0x1029000f8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for METACLEF` | most functions of `METACLEF` are here |  | single base: `METATOOL` (public) |
+| `0x102900110` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for METASHAPE` | most functions of `METASHAPE` are here |  | single base: `METATOOL` (public) |
+| `0x102bc4d58` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `StemAdjustTags::instance` | used by code in this file only | 1 function (`StemAdjustTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc4d60` | ≤ 24 | `__DATA,__common` | static member | hidden | `StemAdjust::m_markupMap` | used by code in this file only | 2 functions (`StemAdjust::GetStemAdjustSetterFromTag`, `__GLOBAL__sub_I_StemAdjustMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `METADYNAM`
+
+Vtable `0x1028ffe48`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `METATOOL` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `METADYNAM::~METADYNAM()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 1 | function `METADYNAM::~METADYNAM()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 2 | function `METADYNAM::LoadMetaToolRecord(unsigned short)` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 3 | function `METADYNAM::SaveMetaToolRecord(unsigned short, bool) const` | [464](464-StemAdjustMarkup.cpp.md) |
+
+</details>
+### `METAREPEAT`
+
+Vtable `0x1028ffe78`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `METATOOL` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `METAREPEAT::~METAREPEAT()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 1 | function `METAREPEAT::~METAREPEAT()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 2 | function `METAREPEAT::LoadMetaToolRecord(unsigned short)` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 3 | function `METAREPEAT::SaveMetaToolRecord(unsigned short, bool) const` | [464](464-StemAdjustMarkup.cpp.md) |
+
+</details>
+### `METAARTIC`
+
+Vtable `0x1028ffea8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `METATOOL` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `METAARTIC::~METAARTIC()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 1 | function `METAARTIC::~METAARTIC()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 2 | function `METAARTIC::LoadMetaToolRecord(unsigned short)` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 3 | function `METAARTIC::SaveMetaToolRecord(unsigned short, bool) const` | [464](464-StemAdjustMarkup.cpp.md) |
+
+</details>
+### `METACHORD`
+
+Vtable `0x1028ffed8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `METATOOL` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `METACHORD::~METACHORD()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 1 | function `METACHORD::~METACHORD()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 2 | function `METACHORD::LoadMetaToolRecord(unsigned short)` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 3 | function `METACHORD::SaveMetaToolRecord(unsigned short, bool) const` | [464](464-StemAdjustMarkup.cpp.md) |
+
+</details>
+### `METATUPLET`
+
+Vtable `0x1028fff08`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `METATOOL` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `METATUPLET::~METATUPLET()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 1 | function `METATUPLET::~METATUPLET()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 2 | function `METATUPLET::LoadMetaToolRecord(unsigned short)` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 3 | function `METATUPLET::SaveMetaToolRecord(unsigned short, bool) const` | [464](464-StemAdjustMarkup.cpp.md) |
+
+</details>
+### `METAKEYSIG`
+
+Vtable `0x1028fff38`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `METATOOL` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `METAKEYSIG::~METAKEYSIG()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 1 | function `METAKEYSIG::~METAKEYSIG()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 2 | function `METAKEYSIG::LoadMetaToolRecord(unsigned short)` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 3 | function `METAKEYSIG::SaveMetaToolRecord(unsigned short, bool) const` | [464](464-StemAdjustMarkup.cpp.md) |
+
+</details>
+### `METATIMESIG`
+
+Vtable `0x1028fff68`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `METATOOL` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `METATIMESIG::~METATIMESIG()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 1 | function `METATIMESIG::~METATIMESIG()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 2 | function `METATIMESIG::LoadMetaToolRecord(unsigned short)` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 3 | function `METATIMESIG::SaveMetaToolRecord(unsigned short, bool) const` | [464](464-StemAdjustMarkup.cpp.md) |
+
+</details>
+### `METASTAFFSTYLE`
+
+Vtable `0x1028fff98`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `METATOOL` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `METASTAFFSTYLE::~METASTAFFSTYLE()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 1 | function `METASTAFFSTYLE::~METASTAFFSTYLE()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 2 | function `METASTAFFSTYLE::LoadMetaToolRecord(unsigned short)` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 3 | function `METASTAFFSTYLE::SaveMetaToolRecord(unsigned short, bool) const` | [464](464-StemAdjustMarkup.cpp.md) |
+
+</details>
+### `METACLEF`
+
+Vtable `0x1028fffc8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `METATOOL` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `METACLEF::~METACLEF()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 1 | function `METACLEF::~METACLEF()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 2 | function `METACLEF::LoadMetaToolRecord(unsigned short)` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 3 | function `METACLEF::SaveMetaToolRecord(unsigned short, bool) const` | [464](464-StemAdjustMarkup.cpp.md) |
+
+</details>
+### `METASHAPE`
+
+Vtable `0x1028ffff8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `METATOOL` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `METASHAPE::~METASHAPE()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 1 | function `METASHAPE::~METASHAPE()` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 2 | function `METASHAPE::LoadMetaToolRecord(unsigned short)` | [464](464-StemAdjustMarkup.cpp.md) |
+| 0 (0) | 3 | function `METASHAPE::SaveMetaToolRecord(unsigned short, bool) const` | [464](464-StemAdjustMarkup.cpp.md) |
+
+</details>

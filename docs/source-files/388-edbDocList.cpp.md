@@ -13,6 +13,9 @@
 | Linkage | hidden 351, file-local 10 |
 | Main owners | `edb` 149, `edb::eDocList` 28, `edb::eDocRec` 15, (unqualified) 13, `Attacher` 11 |
 | Cold parts at the end of the code | 11 (440 bytes) |
+| Data placed here | 79 objects: file-local static 21, qualified variable 1, typeinfo 19, typeinfo name 19, vtable 19 |
+| Data bytes | 2,134 exact, plus at most 376 more |
+| Exception tables | 52 (1,576 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -386,7 +389,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b16998` | 52 | cold clone | file-local | `MachineIDServer::GenerateFallbackMachineID() (.cold.1)`<br>part of `0x100687bd0` |
 | `0x100b169cc` | 64 | cold clone | file-local | `MachineIDServer::CreateAndCacheMachineID(unsigned char const*, unsigned long, int) (.cold.1)`<br>part of `0x100687e5c` |
@@ -399,3 +402,385 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b16ae4` | 36 | cold clone | file-local | `edb::eDocList::CopyDatabaseItems(short, short, short) (.cold.7)`<br>part of `0x10068a2c4` |
 | `0x100b16b08` | 36 | cold clone | file-local | `edb::eDocList::CopyDatabaseItems(short, short, short) (.cold.8)`<br>part of `0x10068a2c4` |
 | `0x100b16b2c` | 36 | cold clone | file-local | `edb::eDocList::CopyDatabaseItems(short, short, short) (.cold.9)`<br>part of `0x10068a2c4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286cca9` | 92 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<std::__1::pair<std::__1::shared_ptr<MachineID>, int>, std::__1::allocator<std::__1::pair<std::__1::shared_ptr<MachineID>, int>>>` | most functions of `std::__1::__shared_ptr_emplace<std::__1::pair<std::__1::shared_ptr<MachineID>, int>, std::__1::allocator<std::__1::pair<std::__1::shared_ptr<MachineID>, int>>>` are here |  | `NSt3__120__shared_ptr_emplaceINS_4pairINS_10shared_ptrI9Mach` |
+| `0x10286cd05` | 10 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for Attacher` | most functions of `Attacher` are here |  | `8Attacher` |
+| `0x10286cd0f` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PageAttacher` | most functions of `PageAttacher` are here |  | `12PageAttacher` |
+| `0x10286cd1e` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MeasureAttacher` | most functions of `MeasureAttacher` are here |  | `15MeasureAttacher` |
+| `0x10286cd50` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::eDocRec` | most functions of `edb::eDocRec` are here |  | `N3edb7eDocRecE` |
+| `0x10286cd5f` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::eDocList` | most functions of `edb::eDocList` are here |  | `N3edb8eDocListE` |
+| `0x10286cd6f` | 48 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<FinStrictSmartPtr<edb::eDocRec>>` | most functions of `FinVector<FinStrictSmartPtr<edb::eDocRec>>` are here |  | `9FinVectorI17FinStrictSmartPtrIN3edb7eDocRecEEE` |
+| `0x10286cd9f` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edb::TextNumberRecord>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edb::TextNumberRecord>` are here”, pointed to range 313) |  | `9FinVectorIN3edb16TextNumberRecordEE` |
+| `0x10286cdc4` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edb::OtherTagRecord>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edb::OtherTagRecord>` are here”, pointed to range 147) |  | `9FinVectorIN3edb14OtherTagRecordEE` |
+| `0x10286cde7` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edb::TextTagRecord>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edb::TextTagRecord>` are here”, pointed to range 313) |  | `9FinVectorIN3edb13TextTagRecordEE` |
+| `0x10286ce09` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::GraphicList` | lies between data placed in this file (other evidence, “most functions of `edb::GraphicList` are here”, pointed to range 389) |  | `N3edb11GraphicListE` |
+| `0x10286ce1d` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::PresetList` | lies between data placed in this file (other evidence, “most functions of `edb::PresetList` are here”, pointed to range 77) |  | `N3edb10PresetListE` |
+| `0x10286ce30` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edb::DetailTagRecord>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edb::DetailTagRecord>` are here”, pointed to range 274) |  | `9FinVectorIN3edb15DetailTagRecordEE` |
+| `0x10286ce54` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::DetailTagRecord` | most functions of `edb::DetailTagRecord` are here |  | `N3edb15DetailTagRecordE` |
+| `0x10286ce6c` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinStrictSmartPtr<edb::eDocRec>` | most functions of `FinStrictSmartPtr<edb::eDocRec>` are here |  | `17FinStrictSmartPtrIN3edb7eDocRecEE` |
+| `0x10286ce90` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinSmartPtr<edb::eDocRec>` | most functions of `FinSmartPtr<edb::eDocRec>` are here |  | `11FinSmartPtrIN3edb7eDocRecEE` |
+| `0x10286ceae` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<TGRAPHIC>` | most functions of `FinVector<TGRAPHIC>` are here |  | `9FinVectorI8TGRAPHICE` |
+| `0x10286cec4` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<PageOssiaAssign>` | most functions of `FinVector<PageOssiaAssign>` are here |  | `9FinVectorI15PageOssiaAssignE` |
+| `0x10286cee2` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<PageTextAssign>` | most functions of `FinVector<PageTextAssign>` are here |  | `9FinVectorI14PageTextAssignE` |
+| `0x1028f86d0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<std::__1::pair<std::__1::shared_ptr<MachineID>, int>, std::__1::allocator<std::__1::pair<std::__1::shared_ptr<MachineID>, int>>>` | used by code in this file only | 3 functions (`MachineIDServer::CacheMachineID`, `std::__1::__shared_ptr_emplace<std::__1::pair<std::__1::shared_ptr<MachineID>, int>, std::__1::allocator<std::__1::pair<std::__1::shared_ptr<MachineID>, int>>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028f8708` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<std::__1::pair<std::__1::shared_ptr<MachineID>, int>, std::__1::allocator<std::__1::pair<std::__1::shared_ptr<MachineID>, int>>>` | most functions of `std::__1::__shared_ptr_emplace<std::__1::pair<std::__1::shared_ptr<MachineID>, int>, std::__1::allocator<std::__1::pair<std::__1::shared_ptr<MachineID>, int>>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028f8720` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for Attacher` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 545) | 1 function (`XGraphic::MakeAttacher`) | 1 group, 8 slots; see Classes |
+| `0x1028f8770` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for Attacher` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 545) | 2 functions (`XGraphic::SetDeviceRect`, `XGraphic::IsIndRightPagePos`) | no base |
+| `0x1028f8780` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PageAttacher` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 545) | 1 function (`XGraphic::MakeAttacher`) | 1 group, 8 slots; see Classes |
+| `0x1028f87d0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PageAttacher` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 545) | 2 functions (`XGraphic::SetDeviceRect`, `XGraphic::IsIndRightPagePos`) | single base: `Attacher` (public) |
+| `0x1028f87e8` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MeasureAttacher` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 545) | 1 function (`XGraphic::MakeAttacher`) | 1 group, 9 slots; see Classes |
+| `0x1028f8840` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MeasureAttacher` | most functions of `MeasureAttacher` are here |  | single base: `Attacher` (public) |
+| `0x1028f8858` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::eDocList` | used by code in this file only | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`) | 2 groups, 13 slots; see Classes |
+| `0x1028f88e0` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::eDocRec` | used by code in this file only | 3 functions (`edb::eDocRec::eDocRec`, `edb::eDocRec::eDocRec`, …) | 2 groups, 18 slots; see Classes |
+| `0x1028f8990` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::eDocRec` | most functions of `edb::eDocRec` are here |  | multiple or virtual bases (2): `edb::eDatabaseObject` (public, offset 0), `SharedLockableBase` (public, offset 8) |
+| `0x1028f89c8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<FinStrictSmartPtr<edb::eDocRec>>` | most functions of `FinVector<FinStrictSmartPtr<edb::eDocRec>>` are here |  | no base |
+| `0x1028f89d8` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::eDocList` | most functions of `edb::eDocList` are here |  | multiple or virtual bases (2): `FinVector<FinStrictSmartPtr<edb::eDocRec>>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32) |
+| `0x1028f8a10` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edb::TextNumberRecord>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edb::TextNumberRecord>` are here”, pointed to range 313) | 14 functions (`edb::TextTagList::append_text`, `edb::TextTagList::put_text`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f8a38` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edb::TextNumberRecord>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edb::TextNumberRecord>` are here”, pointed to range 313) |  | no base |
+| `0x1028f8a48` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edb::OtherTagRecord>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edb::OtherTagRecord>` are here”, pointed to range 147) | 7 functions (`FinVector<edb::OtherTagRecord>::~FinVector`, `FinVector<edb::OtherTagRecord>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f8a70` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edb::OtherTagRecord>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edb::OtherTagRecord>` are here”, pointed to range 147) |  | no base |
+| `0x1028f8a80` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edb::TextTagRecord>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edb::TextTagRecord>` are here”, pointed to range 313) | 7 functions (`FinVector<edb::TextTagRecord>::~FinVector`, `FinVector<edb::TextTagRecord>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f8aa8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edb::TextTagRecord>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edb::TextTagRecord>` are here”, pointed to range 313) |  | no base |
+| `0x1028f8ab8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::GraphicList` | virtual functions of `edb::GraphicList` are in this file | 6 functions (`edb::eDocRec::eDocRec`, `edb::GraphicList::~GraphicList`, …) | 1 group, 2 slots; see Classes |
+| `0x1028f8ad8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::GraphicList` | lies between data placed in this file (other evidence, “most functions of `edb::GraphicList` are here”, pointed to range 389) |  | no base |
+| `0x1028f8ae8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::PresetList` | virtual functions of `edb::PresetList` are in this file | 6 functions (`edb::PresetList::PresetList`, `edb::eDocRec::eDocRec`, …) | 1 group, 2 slots; see Classes |
+| `0x1028f8b08` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::PresetList` | lies between data placed in this file (other evidence, “most functions of `edb::PresetList` are here”, pointed to range 77) |  | no base |
+| `0x1028f8b18` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edb::DetailTagRecord>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edb::DetailTagRecord>` are here”, pointed to range 274) | 8 functions (`edb::DetailTagList::DetailTagList`, `FinVector<edb::DetailTagRecord>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f8b40` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edb::DetailTagRecord>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edb::DetailTagRecord>` are here”, pointed to range 274) |  | no base |
+| `0x1028f8b50` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::DetailTagRecord` | most functions of `edb::DetailTagRecord` are here | 4 functions (`edb::DetailTagRecord::DetailTagRecord`, `edb::DetailTagRecord::DetailTagRecord`, …) | 1 group, 8 slots; see Classes |
+| `0x1028f8ba0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::DetailTagRecord` | most functions of `edb::DetailTagRecord` are here |  | single base: `edb::eDatabaseObject` (public) |
+| `0x1028f8bb8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinStrictSmartPtr<edb::eDocRec>` | used by code in this file only | 2 functions (`FinStrictSmartPtr<edb::eDocRec>::FinStrictSmartPtr`, `FinStrictSmartPtr<edb::eDocRec>::FinStrictSmartPtr`) | 1 group, 2 slots; see Classes |
+| `0x1028f8bd8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinSmartPtr<edb::eDocRec>` | most functions of `FinSmartPtr<edb::eDocRec>` are here |  | no base |
+| `0x1028f8be8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinStrictSmartPtr<edb::eDocRec>` | most functions of `FinStrictSmartPtr<edb::eDocRec>` are here |  | single base: `FinSmartPtr<edb::eDocRec>` (public) |
+| `0x1028f8c00` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinSmartPtr<edb::eDocRec>` | used by code in this file only | 5 functions (`FinSmartPtr<edb::eDocRec>::FinSmartPtr`, `FinSmartPtr<edb::eDocRec>::~FinSmartPtr`, …) | 1 group, 2 slots; see Classes |
+| `0x1028f8c20` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<FinStrictSmartPtr<edb::eDocRec>>` | used by code in this file only | 4 functions (`FinVector<FinStrictSmartPtr<edb::eDocRec>>::~FinVector`, `FinVector<FinStrictSmartPtr<edb::eDocRec>>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f8c48` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<TGRAPHIC>` | used by code in this file only | 3 functions (`edb::eDocList::AdjustPageAttachedGraphics`, `FinVector<TGRAPHIC>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f8c70` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<TGRAPHIC>` | most functions of `FinVector<TGRAPHIC>` are here |  | no base |
+| `0x1028f8c80` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<PageOssiaAssign>` | used by code in this file only | 3 functions (`edb::eDocList::AdjustPageAttachedOssias`, `FinVector<PageOssiaAssign>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f8ca8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<PageOssiaAssign>` | most functions of `FinVector<PageOssiaAssign>` are here |  | no base |
+| `0x1028f8cb8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<PageTextAssign>` | used by code in this file only | 3 functions (`edb::eDocList::AdjustPageAttachedText`, `FinVector<PageTextAssign>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f8ce0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<PageTextAssign>` | most functions of `FinVector<PageTextAssign>` are here |  | no base |
+| `0x102b7e258` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e268` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e278` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e288` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e298` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e2a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e2b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e2c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e2d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e2e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e2f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e308` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e318` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e328` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e338` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e348` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e358` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e368` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e378` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e388` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7e398` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_edbDocList.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b7e3a8` | ≤ 40 | `__DATA,__bss` | qualified variable | file-local | `edb::DocumentList` | used only by code in this file | 140 functions (`edb::LoadOther`, `edb::LoadOtherPart`, …): write 16 at +0x0; write 16 at +0x10; write 8 at +0x20 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `std::__1::__shared_ptr_emplace<std::__1::pair<std::__1::shared_ptr<MachineID>, int>, std::__1::allocator<std::__1::pair<std::__1::shared_ptr<MachineID>, int>>>`
+
+Vtable `0x1028f86d0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<std::__1::pair<std::__1::shared_ptr<MachineID>, int>, std::__1::allocator<std::__1::pair<std::__1::shared_ptr<MachineID>, int>>>::~__shared_ptr_emplace()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<std::__1::pair<std::__1::shared_ptr<MachineID>, int>, std::__1::allocator<std::__1::pair<std::__1::shared_ptr<MachineID>, int>>>::~__shared_ptr_emplace()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<std::__1::pair<std::__1::shared_ptr<MachineID>, int>, std::__1::allocator<std::__1::pair<std::__1::shared_ptr<MachineID>, int>>>::__on_zero_shared()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `Attacher`
+
+Vtable `0x1028f8720`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `Attacher::GetPercent_Double(short, short) const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `Attacher::GetDeviceRef(short, short, int&, int&) const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 5 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 6 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 7 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `PageAttacher`
+
+Vtable `0x1028f8780`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `Attacher` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `PageAttacher::GetPercent_Double(short, short) const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `PageAttacher::GetDeviceRef(short, short, int&, int&) const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `PageAttacher::OnPage(short, short) const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 5 | function `PageAttacher::IsRightPage(short, short) const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 6 | function `PageAttacher::Align(short, short, ERECT&) const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 7 | function `PageAttacher::UnAlign(short, short, ERECT&) const` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `MeasureAttacher`
+
+Vtable `0x1028f87e8`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `Attacher` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MeasureAttacher::GetPercent_Double(short, short) const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `MeasureAttacher::GetDeviceRef(short, short, int&, int&) const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 5 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 6 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 7 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 8 | function `MeasureAttacher::GetHorizPercent_Double() const` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `edb::eDocList`
+
+Vtable `0x1028f8858`, 136 bytes, 2 group(s), 13 slot(s). Typeinfo: multiple or virtual bases (2): `FinVector<FinStrictSmartPtr<edb::eDocRec>>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<FinStrictSmartPtr<edb::eDocRec>>::~FinVector()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `FinVector<FinStrictSmartPtr<edb::eDocRec>>::~FinVector()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 2 | function `FinVector<FinStrictSmartPtr<edb::eDocRec>>::SetSize(int)` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 3 | function `edb::eDocList::GetObjectSize() const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 4 | function `edb::eDocList::GetObjectCount() const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 5 | function `edb::eDocList::GetRecordCount() const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 6 | function `edb::eDocList::GetObjectSlack() const` | [388](388-edbDocList.cpp.md) |
+| 1 (32) | 0 | function `non-virtual thunk to edb::eDocList::~eDocList()` | [388](388-edbDocList.cpp.md) |
+| 1 (32) | 1 | function `non-virtual thunk to edb::eDocList::~eDocList()` | [388](388-edbDocList.cpp.md) |
+| 1 (32) | 2 | function `non-virtual thunk to edb::eDocList::GetObjectSize() const` | [388](388-edbDocList.cpp.md) |
+| 1 (32) | 3 | function `non-virtual thunk to edb::eDocList::GetObjectCount() const` | [388](388-edbDocList.cpp.md) |
+| 1 (32) | 4 | function `non-virtual thunk to edb::eDocList::GetRecordCount() const` | [388](388-edbDocList.cpp.md) |
+| 1 (32) | 5 | function `non-virtual thunk to edb::eDocList::GetObjectSlack() const` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `edb::eDocRec`
+
+Vtable `0x1028f88e0`, 176 bytes, 2 group(s), 18 slot(s). Typeinfo: multiple or virtual bases (2): `edb::eDatabaseObject` (public, offset 0), `SharedLockableBase` (public, offset 8).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::eDocRec::~eDocRec()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `edb::eDocRec::~eDocRec()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 2 | function `edb::eDocRec::GetObjectSize() const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 3 | function `edb::eDocRec::GetObjectCount() const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 4 | function `edb::eDocRec::GetRecordCount() const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 5 | function `edb::eDocRec::GetObjectSlack() const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 6 | function `edb::eDocRec::GetOtherRecMgrID(short) const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 7 | function `edb::eDocRec::GetDetailRecMgrID(short) const` | [388](388-edbDocList.cpp.md) |
+| 1 (8) | 0 | function `non-virtual thunk to edb::eDocRec::~eDocRec()` | [388](388-edbDocList.cpp.md) |
+| 1 (8) | 1 | function `non-virtual thunk to edb::eDocRec::~eDocRec()` | [388](388-edbDocList.cpp.md) |
+| 1 (8) | 2 | function `SharedLockableBase::LockExclusive()` | [480](480-SHDESBOX.CPP.md) |
+| 1 (8) | 3 | function `SharedLockableBase::TryLockExclusive()` | [480](480-SHDESBOX.CPP.md) |
+| 1 (8) | 4 | function `SharedLockableBase::TryLockExclusiveFor(unsigned int)` | [480](480-SHDESBOX.CPP.md) |
+| 1 (8) | 5 | function `SharedLockableBase::UnlockExclusive()` | [480](480-SHDESBOX.CPP.md) |
+| 1 (8) | 6 | function `SharedLockableBase::LockShared()` | [480](480-SHDESBOX.CPP.md) |
+| 1 (8) | 7 | function `SharedLockableBase::TryLockShared()` | [480](480-SHDESBOX.CPP.md) |
+| 1 (8) | 8 | function `SharedLockableBase::TryLockSharedFor(unsigned int)` | [480](480-SHDESBOX.CPP.md) |
+| 1 (8) | 9 | function `SharedLockableBase::UnlockShared()` | [480](480-SHDESBOX.CPP.md) |
+
+</details>
+### `FinVector<edb::TextNumberRecord>`
+
+Vtable `0x1028f8a10`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::TextNumberRecord>::~FinVector()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::TextNumberRecord>::~FinVector()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::TextNumberRecord>::SetSize(int)` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `FinVector<edb::OtherTagRecord>`
+
+Vtable `0x1028f8a48`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::OtherTagRecord>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::OtherTagRecord>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::OtherTagRecord>::SetSize(int)` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `FinVector<edb::TextTagRecord>`
+
+Vtable `0x1028f8a80`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::TextTagRecord>::~FinVector()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::TextTagRecord>::~FinVector()` | [313](313-LyricMouse.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::TextTagRecord>::SetSize(int)` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `edb::GraphicList`
+
+Vtable `0x1028f8ab8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::GraphicList::~GraphicList()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `edb::GraphicList::~GraphicList()` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `edb::PresetList`
+
+Vtable `0x1028f8ae8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::PresetList::~PresetList()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `edb::PresetList::~PresetList()` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `FinVector<edb::DetailTagRecord>`
+
+Vtable `0x1028f8b18`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::DetailTagRecord>::~FinVector()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::DetailTagRecord>::~FinVector()` | [274](274-edbDetails.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::DetailTagRecord>::SetSize(int)` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `edb::DetailTagRecord`
+
+Vtable `0x1028f8b50`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `edb::eDatabaseObject` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::DetailTagRecord::~DetailTagRecord()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `edb::DetailTagRecord::~DetailTagRecord()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 2 | function `edb::DetailTagRecord::GetObjectSize() const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 3 | function `edb::DetailTagRecord::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 4 | function `edb::DetailTagRecord::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 5 | function `edb::DetailTagRecord::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 6 | function `edb::DetailTagRecord::GetDataPtr(unsigned short, unsigned short, short) const` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 7 | function `edb::DetailTagRecord::GetEntryDetailDataPtr(int, short) const` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `FinStrictSmartPtr<edb::eDocRec>`
+
+Vtable `0x1028f8bb8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `FinSmartPtr<edb::eDocRec>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinSmartPtr<edb::eDocRec>::~FinSmartPtr()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `FinSmartPtr<edb::eDocRec>::~FinSmartPtr()` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `FinSmartPtr<edb::eDocRec>`
+
+Vtable `0x1028f8c00`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinSmartPtr<edb::eDocRec>::~FinSmartPtr()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `FinSmartPtr<edb::eDocRec>::~FinSmartPtr()` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `FinVector<FinStrictSmartPtr<edb::eDocRec>>`
+
+Vtable `0x1028f8c20`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<FinStrictSmartPtr<edb::eDocRec>>::~FinVector()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `FinVector<FinStrictSmartPtr<edb::eDocRec>>::~FinVector()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 2 | function `FinVector<FinStrictSmartPtr<edb::eDocRec>>::SetSize(int)` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `FinVector<TGRAPHIC>`
+
+Vtable `0x1028f8c48`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<TGRAPHIC>::~FinVector()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `FinVector<TGRAPHIC>::~FinVector()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 2 | function `FinVector<TGRAPHIC>::SetSize(int)` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `FinVector<PageOssiaAssign>`
+
+Vtable `0x1028f8c80`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<PageOssiaAssign>::~FinVector()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `FinVector<PageOssiaAssign>::~FinVector()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 2 | function `FinVector<PageOssiaAssign>::SetSize(int)` | [388](388-edbDocList.cpp.md) |
+
+</details>
+### `FinVector<PageTextAssign>`
+
+Vtable `0x1028f8cb8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<PageTextAssign>::~FinVector()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 1 | function `FinVector<PageTextAssign>::~FinVector()` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 2 | function `FinVector<PageTextAssign>::SetSize(int)` | [388](388-edbDocList.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 44, file-local 3 |
 | Main owners | `MarkupFileReader` 34, `XmlAttribute` 3, `MarkupElement` 2, `MarkupTagMap` 2, `MarkupFileProgressBar` 2 |
 | Cold parts at the end of the code | 1 (20 bytes) |
+| Data placed here | 45 objects: file-local static 36, qualified variable 1, typeinfo 3, typeinfo name 1, vtable 4 |
+| Data bytes | 195 exact, plus at most 872 more |
+| Exception tables | 23 (896 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -72,6 +75,111 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1cbb4` | 20 | cold clone | file-local | `MarkupElement::MarkupElement() (.cold.1)`<br>part of `0x100919d50` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102876309` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MarkupFileReader` | most functions of `MarkupFileReader` are here |  | `16MarkupFileReader` |
+| `0x1029084c8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MarkupFileReader` | used by code in this file only | 2 functions (`MarkupFileReader::MarkupFileReader`, `MarkupFileReader::~MarkupFileReader`) | 1 group, 2 slots; see Classes |
+| `0x1029084e8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MarkupFileReader` | most functions of `MarkupFileReader` are here |  | no base |
+| `0x1029084f8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MarkupFileProgressBar` | virtual functions of `MarkupFileProgressBar` are in this file | 6 functions (`MarkupFileWriter::~MarkupFileWriter`, `MarkupFileWriter::MarkupFileWriter`, …) | 1 group, 2 slots; see Classes |
+| `0x102908518` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MarkupFileProgressBar` | lies between data placed in this file (other evidence, “most functions of `MarkupFileProgressBar` are here”, pointed to range 186) |  | no base |
+| `0x102908528` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MarkupTagMap` | virtual functions of `MarkupTagMap` are in this file | 5 functions (`MarkupTagMap::MarkupTagMap`, `MarkupFileReader::MarkupFileReader`, …) | 1 group, 2 slots; see Classes |
+| `0x102908548` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MarkupTagMap` | lies between data placed in this file (other evidence, “most functions of `MarkupTagMap` are here”, pointed to range 326) |  | no base |
+| `0x102908558` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for XmlAttribute` | virtual functions of `XmlAttribute` are in this file | 7 functions (`XmlAttribute::XmlAttribute`, `XmlAttribute::XmlAttribute`, …) | 1 group, 2 slots; see Classes |
+| `0x102b97e60` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `FinaleTagName` | used only by code in this file | 2 functions (`MarkupFileReader::PopulateFileVersionInfo`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x8; read 1 at +0x17 | zero-filled |
+| `0x102b97e78` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MappingsTagName` | used only by code in this file | 3 functions (`MarkupFileReader::ProcessSegmentTagName`, `MarkupFileReader::ProcessSegmentTag`, …): read 8 at +0x0; read 8 at +0x8; read 1 at +0x17 | zero-filled |
+| `0x102b97e90` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `HeaderTagName` | used only by code in this file | 2 functions (`MarkupFileReader::ProcessSegmentTag`, `__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b97ea8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `OptionsTagName` | used only by code in this file | 2 functions (`MarkupFileReader::ProcessSegmentTag`, `__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b97ec0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `OthersTagName` | used only by code in this file | 2 functions (`MarkupFileReader::ProcessSegmentTag`, `__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b97ed8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `DetailsTagName` | used only by code in this file | 2 functions (`MarkupFileReader::ProcessSegmentTag`, `__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b97ef0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `EntriesTagName` | used only by code in this file | 2 functions (`MarkupFileReader::ProcessSegmentTag`, `__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b97f08` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `TextsTagName` | used only by code in this file | 2 functions (`MarkupFileReader::ProcessSegmentTag`, `__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b97f20` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `ContainerTagName` | used only by code in this file | 2 functions (`MarkupFileReader::ProcessContainerNodes`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b97f38` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `RootfilesTagName` | used only by code in this file | 2 functions (`MarkupFileReader::ProcessContainerNodes`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b97f50` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `RootfileTagName` | used only by code in this file | 2 functions (`MarkupFileReader::ProcessContainerNodes`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b97f68` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MediaTypeAttribute` | used only by code in this file | 2 functions (`MarkupFileReader::ProcessContainerNodes`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b97f80` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MediaTypeValue` | used only by code in this file | 2 functions (`MarkupFileReader::ProcessContainerNodes`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b97f98` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `FullPathAttribute` | used only by code in this file | 2 functions (`MarkupFileReader::ProcessContainerNodes`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b97fb0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MidiMediaTypeValue` | used only by code in this file | 2 functions (`MarkupFileReader::ProcessContainerNodes`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b97fc8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `SmartMusicAudioMediaTypeValue` | used only by code in this file | 2 functions (`MarkupFileReader::ProcessContainerNodes`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b97fe0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `VersionAttribute` | used only by code in this file | 2 functions (`MarkupFileReader::PopulateFileVersionInfo`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x0; read 8 at +0x8; read 1 at +0x17 | zero-filled |
+| `0x102b97ff8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MetaInfFolderName` | used only by code in this file | 2 functions (`MarkupFileReader::ReadMarkupFromZipArchive`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b98010` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `GraphicsFolderName` | used only by code in this file | 2 functions (`MarkupFileReader::AddEmbeddedGraphics`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b98028` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `PresetsFolderName` | used only by code in this file | 2 functions (`MarkupFileReader::AddPresets`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b98040` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `ZipCryptFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b98058` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MidiFileName` | used only by code in this file | 2 functions (`MarkupFileReader::ReadMarkupFromZipArchive`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b98070` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `SmartMusicAudioFileName` | used only by code in this file | 2 functions (`MarkupFileReader::ReadMarkupFromZipArchive`, `__GLOBAL__sub_I_MarkupFileRead.cpp`): read 8 at +0x0; read 1 at +0x17 | zero-filled |
+| `0x102b98088` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `NotationMetadataFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b980a0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MimetypeFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b980b8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlDeclText` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b980d0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `SmpMetadataFileName` | used only by code in this file | 2 functions (`MarkupFileReader::ReadMarkupFromZipArchive`, `__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b980e8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `ZipFileName` | used only by code in this file | 2 functions (`MarkupFileReader::ReadScoreData`, `__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b98100` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlFileName` | used only by code in this file | 2 functions (`MarkupFileReader::ReadScoreData`, `__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b98118` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `RawSMAudioFileName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b98130` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlNamespaceName` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b98148` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlNamespaceContainerValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b98160` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlNamespaceDataValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b98178` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `XmlNamespaceNotationMetadataValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b98190` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `PresetExt` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102b981a8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MimetypeValue` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupFileRead.cpp`) | zero-filled |
+| `0x102bc6a38` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `MarkupFileReader::instance` | used by code in this file only | 8 functions (`MarkupFileReader::ReadCompressedFile`, `MarkupFileReader::ReadMarkupFromZipArchive`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `MarkupFileReader`
+
+Vtable `0x1029084c8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MarkupFileReader::~MarkupFileReader()` | [553](553-MarkupFileRead.cpp.md) |
+| 0 (0) | 1 | function `MarkupFileReader::~MarkupFileReader()` | [553](553-MarkupFileRead.cpp.md) |
+
+</details>
+### `MarkupFileProgressBar`
+
+Vtable `0x1029084f8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MarkupFileProgressBar::~MarkupFileProgressBar()` | [553](553-MarkupFileRead.cpp.md) |
+| 0 (0) | 1 | function `MarkupFileProgressBar::~MarkupFileProgressBar()` | [553](553-MarkupFileRead.cpp.md) |
+
+</details>
+### `MarkupTagMap`
+
+Vtable `0x102908528`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MarkupTagMap::~MarkupTagMap()` | [553](553-MarkupFileRead.cpp.md) |
+| 0 (0) | 1 | function `MarkupTagMap::~MarkupTagMap()` | [553](553-MarkupFileRead.cpp.md) |
+
+</details>
+### `XmlAttribute`
+
+Vtable `0x102908558`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `XmlAttribute::~XmlAttribute()` | [553](553-MarkupFileRead.cpp.md) |
+| 0 (0) | 1 | function `XmlAttribute::~XmlAttribute()` | [553](553-MarkupFileRead.cpp.md) |
+
+</details>

@@ -13,6 +13,10 @@
 | Linkage | hidden 61, file-local 198 |
 | Main owners | `MusView` 183, (unqualified) 9, `ftool::FinaleTool` 7, `DragAndDropOverlayDrawing` 6, `std::__1::__tree<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::__map_value_compare<EPAGERANGE, std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>, std::__1::less<EPAGERANGE>, true>, std::__1::allocator<std::__1::__value_type<EPAGERANGE, std::__1::shared_ptr<edraw::EPageMgr>>>>` 6 |
 | Cold parts at the end of the code | 3 (108 bytes) |
+| Data placed here | 51 objects: file-local static 24, function-local static 1, global 3, guard variable 1, qualified variable 1, typeinfo 9, typeinfo name 4, vtable 8 |
+| Data bytes | 768 exact, plus at most 417 more |
+| Exception tables | 28 (1,688 bytes) |
+| Objective-C metadata | `MusView` 45, `OverlayWindowContentView` 5 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -284,8 +288,190 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b073e8` | 36 | cold clone | file-local | `-[MusView getCachedEPageMgrForPageRange:].cold.1`<br>part of `0x100078b14` |
 | `0x100b0740c` | 36 | cold clone | file-local | `-[MusView drawLayer:inContext:].cold.1`<br>part of `0x100079570` |
 | `0x100b07430` | 36 | cold clone | file-local | `-[MusView useStaffSet:].cold.1`<br>part of `0x10007bb48` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c277b0` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<FONTSUBST>` | most functions of `FinVector<FONTSUBST>` are here |  | `9FinVectorI9FONTSUBSTE` |
+| `0x100c277c7` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for DragAndDropOverlayDrawing` | most functions of `DragAndDropOverlayDrawing` are here |  | `25DragAndDropOverlayDrawing` |
+| `0x100c277e3` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FontSubstList` | most functions of `FontSubstList` are here |  | `13FontSubstList` |
+| `0x100c277f3` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`-[MusView getCachedEPageMgrForPageRange:]`) |  |
+| `0x100c277f4` | 69 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>` | most functions of `std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>` are here |  | `NSt3__120__shared_ptr_emplaceIN5edraw8EPageMgrENS_9allocator` |
+| `0x1028cf4e8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TM_KEYDOWN_DATA` | virtual functions of `TM_KEYDOWN_DATA` are in this file | 16 functions (`-[MusView insertText:replacementRange:]`, `-[MusView keyUp:]`, …) | 1 group, 3 slots; see Classes |
+| `0x1028cf510` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TM_KEYDOWN_DATA` | most functions of `TM_KEYDOWN_DATA` are here |  | single base: `TM_DATA` (public) |
+| `0x1028cf528` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for LIBFILE` | virtual functions of `LIBFILE` are in this file | 3 functions (`LIBFILE::~LIBFILE`, `LIBFILE::LIBFILE`, …) | 1 group, 15 slots; see Classes |
+| `0x1028cf5b0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for LIBFILE` | lies between data placed in this file (other evidence, “most functions of `LIBFILE` are here”, pointed to range 217) |  | single base: `ENIGMAFILE` (public) |
+| `0x1028cf5c8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<FONTSUBST>` | virtual functions of `FinVector<FONTSUBST>` are in this file | 6 functions (`LIBFILE::~LIBFILE`, `FontSubstList::~FontSubstList`, …) | 1 group, 3 slots; see Classes |
+| `0x1028cf5f0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<FONTSUBST>` | most functions of `FinVector<FONTSUBST>` are here |  | no base |
+| `0x1028cf600` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for DragAndDropOverlayDrawing` | used by code in this file only | 2 functions (`-[MusView draggingEntered:]`, `DragAndDropOverlayDrawing::~DragAndDropOverlayDrawing`) | 1 group, 4 slots; see Classes |
+| `0x1028cf630` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for OverlayDrawing` | lies between data placed in this file (other evidence, “most functions of `OverlayDrawing` are here”, pointed to range 32) |  | no base |
+| `0x1028cf640` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for DragAndDropOverlayDrawing` | most functions of `DragAndDropOverlayDrawing` are here |  | single base: `OverlayDrawing` (public) |
+| `0x1028cf658` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FontSubstList` | virtual functions of `FontSubstList` are in this file | 2 functions (`LIBFILE::LIBFILE`, `LIBFILE::LIBFILE`) | 1 group, 3 slots; see Classes |
+| `0x1028cf680` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FontSubstList` | most functions of `FontSubstList` are here |  | single base: `FinVector<FONTSUBST>` (public) |
+| `0x1028cf698` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TM_MOUSECLICK_DATA` | virtual functions of `TM_MOUSECLICK_DATA` are in this file | 10 functions (`-[MusView rightMouseDown:]`, `-[MusView .cxx_construct]`, …) | 1 group, 3 slots; see Classes |
+| `0x1028cf6c0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TM_MOUSECLICK_DATA` | most functions of `TM_MOUSECLICK_DATA` are here |  | single base: `TM_DATA` (public) |
+| `0x1028cf6d8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<EHRECT>` | virtual functions of `FinVector<EHRECT>` are in this file | 61 functions (`-[MusView mouseDragged:]`, `FinVector<EHRECT>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028cf700` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<EHRECT>` | most functions of `FinVector<EHRECT>` are here |  | no base |
+| `0x1028cf710` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>` | used by code in this file only | 3 functions (`-[MusView getCachedEPageMgrForPageRange:]`, `std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028cf748` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>` | most functions of `std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x102953b40` | ≤ 8 | `__DATA,__data` | global | hidden | `_kMagnifyInfoAmountKey` | used by code in this file only | 2 functions (`-[MusView magnifyWithEvent:]`, `-[MusView magnifyTimerProc:]`): read 8 at +0x0 | 1 pointer: +0x0 CFString `MagAmount` |
+| `0x102953b48` | ≤ 8 | `__DATA,__data` | global | hidden | `_kMagnifyInfoEventKey` | used by code in this file only | 2 functions (`-[MusView magnifyWithEvent:]`, `-[MusView magnifyTimerProc:]`): read 8 at +0x0 | 1 pointer: +0x0 CFString `Event` |
+| `0x102953b50` | ≤ 8 | `__DATA,__data` | global | hidden | `_kMagnifyInfoNeedsEndRegionClearedStateKey` | used by code in this file only | 3 functions (`-[MusView magnifyWithEventEnded]`, `-[MusView magnifyWithEvent:]`, …): read 8 at +0x0 | 1 pointer: +0x0 CFString `NeedsEndRegionClearedState` |
+| `0x102953cd8` | ≤ 16 | `__DATA,__data` | function-local static | hidden | `FinVector<EHRECT>::operator[](int)::dummy` | static in `FinVector<EHRECT>::operator[](int)` | 1 function (`FinVector<EHRECT>::operator[]`): write 16 at +0x0 |  |
+| `0x102953ce8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<EHRECT>::operator[](int)::dummy` | static in `FinVector<EHRECT>::operator[](int)` | 1 function (`FinVector<EHRECT>::operator[]`) |  |
+| `0x10295e068` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e078` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e088` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e098` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e0a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e0b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e0c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e0d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e0e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e0f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e108` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e118` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e128` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e138` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e148` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e158` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e168` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e178` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e188` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e198` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295e1a8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`) | zero-filled |
+| `0x10295e1c0` | ≤ 18 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MusView.mm`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x10295e1d2` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `_usesResponsiveScrollingForPageViewStyle` | used only by code in this file | 2 functions (`+[MusView usesResponsiveScrollingForPageViewStyle]`, `+[MusView setUsesResponsiveScrollingForPageViewStyle:]`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x10295e1d3` | ≤ 5 | `__DATA,__bss` | file-local static | file-local | `__ZZ36-[MusView setMainLayerNeedsDisplay:]E6inDraw` | used only by code in this file | 1 function (`-[MusView setMainLayerNeedsDisplay:]`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `TM_KEYDOWN_DATA`
+
+Vtable `0x1028cf4e8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `TM_DATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TM_KEYDOWN_DATA::~TM_KEYDOWN_DATA()` | [27](027-MusView.mm.md) |
+| 0 (0) | 1 | function `TM_KEYDOWN_DATA::~TM_KEYDOWN_DATA()` | [27](027-MusView.mm.md) |
+| 0 (0) | 2 | function `TM_KEYDOWN_DATA::Clone() const` | [27](027-MusView.mm.md) |
+
+</details>
+### `LIBFILE`
+
+Vtable `0x1028cf528`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `ENIGMAFILE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `LIBFILE::~LIBFILE()` | [27](027-MusView.mm.md) |
+| 0 (0) | 1 | function `LIBFILE::~LIBFILE()` | [27](027-MusView.mm.md) |
+| 0 (0) | 2 | function `ENIGMAFILE::OpenEnigmaFile(EFILE_MODE)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 3 | function `ENIGMAFILE::CreateEnigmaFile(bool)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 4 | function `ENIGMAFILE::CloseEnigmaFile()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 5 | function `ENIGMAFILE::DeleteEnigmaFile()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 6 | function `ENIGMAFILE::DeleteEnigmaFolder()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 7 | function `ENIGMAFILE::GetEnigmaFilePos(int&)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 8 | function `ENIGMAFILE::GetEnigmaFilePos()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 9 | function `ENIGMAFILE::SetEnigmaFilePos(int)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 10 | function `ENIGMAFILE::WriteEnigmaFileBuf(void const*, int)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 11 | function `ENIGMAFILE::ReadEnigmaFileBuf(void*, int, int*)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 12 | function `ENIGMAFILE::GetEnigmaFileLen(int&)` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 13 | function `ENIGMAFILE::SeekEnigmaFileEOF()` | [35](035-FCBaselineView.mm.md) |
+| 0 (0) | 14 | function `ENIGMAFILE::EnigmaFileExists() const` | [35](035-FCBaselineView.mm.md) |
+
+</details>
+### `FinVector<FONTSUBST>`
+
+Vtable `0x1028cf5c8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<FONTSUBST>::~FinVector()` | [27](027-MusView.mm.md) |
+| 0 (0) | 1 | function `FinVector<FONTSUBST>::~FinVector()` | [27](027-MusView.mm.md) |
+| 0 (0) | 2 | function `FinVector<FONTSUBST>::SetSize(int)` | [27](027-MusView.mm.md) |
+
+</details>
+### `DragAndDropOverlayDrawing`
+
+Vtable `0x1028cf600`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `OverlayDrawing` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `DragAndDropOverlayDrawing::~DragAndDropOverlayDrawing()` | [27](027-MusView.mm.md) |
+| 0 (0) | 1 | function `DragAndDropOverlayDrawing::~DragAndDropOverlayDrawing()` | [27](027-MusView.mm.md) |
+| 0 (0) | 2 | function `DragAndDropOverlayDrawing::DrawOverlayObject(MusView*)` | [27](027-MusView.mm.md) |
+| 0 (0) | 3 | function `DragAndDropOverlayDrawing::CurrentDocOnly() const` | [27](027-MusView.mm.md) |
+
+</details>
+### `FontSubstList`
+
+Vtable `0x1028cf658`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<FONTSUBST>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FontSubstList::~FontSubstList()` | [27](027-MusView.mm.md) |
+| 0 (0) | 1 | function `FontSubstList::~FontSubstList()` | [27](027-MusView.mm.md) |
+| 0 (0) | 2 | function `FinVector<FONTSUBST>::SetSize(int)` | [27](027-MusView.mm.md) |
+
+</details>
+### `TM_MOUSECLICK_DATA`
+
+Vtable `0x1028cf698`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `TM_DATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TM_MOUSECLICK_DATA::~TM_MOUSECLICK_DATA()` | [27](027-MusView.mm.md) |
+| 0 (0) | 1 | function `TM_MOUSECLICK_DATA::~TM_MOUSECLICK_DATA()` | [27](027-MusView.mm.md) |
+| 0 (0) | 2 | function `TM_MOUSECLICK_DATA::Clone() const` | [27](027-MusView.mm.md) |
+
+</details>
+### `FinVector<EHRECT>`
+
+Vtable `0x1028cf6d8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<EHRECT>::~FinVector()` | [27](027-MusView.mm.md) |
+| 0 (0) | 1 | function `FinVector<EHRECT>::~FinVector()` | [27](027-MusView.mm.md) |
+| 0 (0) | 2 | function `FinVector<EHRECT>::SetSize(int)` | [27](027-MusView.mm.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>`
+
+Vtable `0x1028cf710`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>::~__shared_ptr_emplace()` | [27](027-MusView.mm.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>::~__shared_ptr_emplace()` | [27](027-MusView.mm.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>::__on_zero_shared()` | [27](027-MusView.mm.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `std::__1::__shared_ptr_emplace<edraw::EPageMgr, std::__1::allocator<edraw::EPageMgr>>::__on_zero_shared_weak()` | [27](027-MusView.mm.md) |
+
+</details>

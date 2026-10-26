@@ -13,6 +13,9 @@
 | Linkage | hidden 13, file-local 5 |
 | Main owners | (unqualified) 10, `FinaleCheckUnicodeTest` 2, `std::__1::vector<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>>` 2, `FinaleTestUnicodeStringSplitTest` 2, `std::__1` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 5 objects: global 2, typeinfo 1, vtable 2 |
+| Data bytes | 104 exact, plus at most 48 more |
+| Exception tables | 13 (536 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -38,3 +41,46 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1004646ac` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
 | `0x1004646f4` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
 | `0x100464720` | 100 | static initializer | file-local | `__GLOBAL__sub_I_FinUnicode.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028eab68` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleCheckUnicodeTest` | used by code in this file only | 1 function (`FinaleCheckUnicodeTest::FinaleCheckUnicodeTest`) | 1 group, 3 slots; see Classes |
+| `0x1028eab90` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleCheckUnicodeTest` | lies between data placed in this file (other evidence, “most functions of `FinaleCheckUnicodeTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028eaba8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestUnicodeStringSplitTest` | used by code in this file only | 1 function (`FinaleTestUnicodeStringSplitTest::FinaleTestUnicodeStringSplitTest`) | 1 group, 3 slots; see Classes |
+| `0x102bc0f70` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleCheckUnicodeInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FinUnicode.cpp`) | zero-filled |
+| `0x102bc0f88` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestUnicodeStringSplitInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FinUnicode.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleCheckUnicodeTest`
+
+Vtable `0x1028eab68`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleCheckUnicodeTest::run(TestResult&)` | [261](261-FinUnicode.cpp.md) |
+
+</details>
+### `FinaleTestUnicodeStringSplitTest`
+
+Vtable `0x1028eaba8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestUnicodeStringSplitTest::run(TestResult&)` | [261](261-FinUnicode.cpp.md) |
+
+</details>

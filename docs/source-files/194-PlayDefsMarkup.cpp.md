@@ -13,6 +13,9 @@
 | Linkage | hidden 46, file-local 11 |
 | Main owners | `PLAYDEFS` 21, `std::__1` 4, `std::__1::__tree<std::__1::__value_type<FinString, eplay::ExpressionState>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, eplay::ExpressionState>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, eplay::ExpressionState>>>` 4, `std::__1::__tree<std::__1::__value_type<FinString, PBC_TIME_FORMAT>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, PBC_TIME_FORMAT>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, PBC_TIME_FORMAT>>>` 4, `std::__1::__tree<std::__1::__value_type<FinString, PlaySyncModeEnum>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, PlaySyncModeEnum>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, PlaySyncModeEnum>>>` 4 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Data placed here | 40 objects: file-local static 21, function-local static 10, qualified variable 2, static member 7 |
+| Data bytes | 0 exact, plus at most 976 more |
+| Exception tables | 27 (1,232 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -82,6 +85,53 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0d880` | 64 | cold clone | file-local | `PLAYDEFS::SetSmpteStartTime(PLAYDEFS&, MarkupElement const&) (.cold.1)`<br>part of `0x1003526ec` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1029eee78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029eee88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eee98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eeea8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eeeb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eeec8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eeed8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eeee8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eeef8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eef08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eef18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eef28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eef38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eef48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eef58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eef68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eef78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eef88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eef98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eefa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eefb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlayDefsMarkup.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eefc8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ExpressionStateChase` | used only by code in this file | 3 functions (`ExpressionStateMarkup::CreateMarkupMap`, `ExpressionStateMarkup::GetMarkupTextFromExpressionState`, …) | zero-filled |
+| `0x1029eefe8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ExpressionStateNew` | used only by code in this file | 3 functions (`ExpressionStateMarkup::CreateMarkupMap`, `ExpressionStateMarkup::GetMarkupTextFromExpressionState`, …) | zero-filled |
+| `0x1029ef008` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ExpressionStateUseBuf` | used only by code in this file | 3 functions (`ExpressionStateMarkup::CreateMarkupMap`, `ExpressionStateMarkup::GetMarkupTextFromExpressionState`, …) | zero-filled |
+| `0x1029ef028` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PbcTimeFormatReal` | lies between data placed in this file | 4 functions (`PbcTimeFormatMarkup::CreateMarkupMap`, `PbcTimeFormatMarkup::GetMarkupTextFromPbcTimeFormat`, …): read 4 at +0x12 | zero-filled |
+| `0x1029ef048` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PbcTimeFormatSmpte` | lies between data placed in this file | 4 functions (`PbcTimeFormatMarkup::CreateMarkupMap`, `PbcTimeFormatMarkup::GetMarkupTextFromPbcTimeFormat`, …): write 4 at +0x1a | zero-filled |
+| `0x1029ef068` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PlaySyncModeNone` | used only by code in this file | 3 functions (`PlaySyncModeMarkup::CreateMarkupMap`, `PlaySyncModeMarkup::GetMarkupTextFromPlaySyncMode`, …) | zero-filled |
+| `0x1029ef088` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PlaySyncModeInternal` | used only by code in this file | 3 functions (`PlaySyncModeMarkup::CreateMarkupMap`, `PlaySyncModeMarkup::GetMarkupTextFromPlaySyncMode`, …) | zero-filled |
+| `0x1029ef0a8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PlaySyncModeExternalMidiClock` | lies between data placed in this file | 4 functions (`PlaySyncModeMarkup::CreateMarkupMap`, `PlaySyncModeMarkup::GetMarkupTextFromPlaySyncMode`, …): write 16 at +0x10 | zero-filled |
+| `0x1029ef0c8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PlaySyncModeExternalMtc` | lies between data placed in this file | 4 functions (`PlaySyncModeMarkup::CreateMarkupMap`, `PlaySyncModeMarkup::GetMarkupTextFromPlaySyncMode`, …): write 16 at +0x18 | zero-filled |
+| `0x1029ef0e8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PlaySyncModeExternalTap` | used only by code in this file | 3 functions (`PlaySyncModeMarkup::CreateMarkupMap`, `PlaySyncModeMarkup::GetMarkupTextFromPlaySyncMode`, …) | zero-filled |
+| `0x102bbf750` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `PlayDefsTags::instance` | used by code in this file only | 1 function (`PlayDefsTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbf758` | ≤ 24 | `__DATA,__common` | static member | hidden | `ExpressionStateMarkup::m_markupMap` | used by code in this file only | 2 functions (`PLAYDEFS::SetExprState`, `__GLOBAL__sub_I_PlayDefsMarkup.cpp`) | zero-filled |
+| `0x102bbf770` | ≤ 48 | `__DATA,__common` | static member | hidden | `ExpressionStateMarkup::m_markupEnumReader` | most functions of `ExpressionStateMarkup` are here | 3 functions (`PLAYDEFS::SetExprState`, `__GLOBAL__sub_I_PlayDefsMarkup.cpp`, …) | zero-filled |
+| `0x102bbf7a0` | ≤ 24 | `__DATA,__common` | static member | hidden | `PbcTimeFormatMarkup::m_markupMap` | used by code in this file only | 2 functions (`PLAYDEFS::SetPbcTimeFormat`, `__GLOBAL__sub_I_PlayDefsMarkup.cpp`) | zero-filled |
+| `0x102bbf7b8` | ≤ 48 | `__DATA,__common` | static member | hidden | `PbcTimeFormatMarkup::m_markupEnumReader` | most functions of `PbcTimeFormatMarkup` are here | 3 functions (`PLAYDEFS::SetPbcTimeFormat`, `__GLOBAL__sub_I_PlayDefsMarkup.cpp`, …) | zero-filled |
+| `0x102bbf7e8` | ≤ 24 | `__DATA,__common` | static member | hidden | `PlaySyncModeMarkup::m_markupMap` | used by code in this file only | 2 functions (`PLAYDEFS::SetPlaySyncMode`, `__GLOBAL__sub_I_PlayDefsMarkup.cpp`) | zero-filled |
+| `0x102bbf800` | ≤ 48 | `__DATA,__common` | static member | hidden | `PlaySyncModeMarkup::m_markupEnumReader` | most functions of `PlaySyncModeMarkup` are here | 3 functions (`PLAYDEFS::SetPlaySyncMode`, `__GLOBAL__sub_I_PlayDefsMarkup.cpp`, …) | zero-filled |
+| `0x102bbf830` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `PLAYDEFS::markupReader` | most functions of `PLAYDEFS` are here | 3 functions (`PLAYDEFS::CreatePlayDefs`, `__GLOBAL__sub_I_PlayDefsMarkup.cpp`, …) | zero-filled |
+| `0x102bbf878` | ≤ 24 | `__DATA,__common` | static member | hidden | `PLAYDEFS::m_markupMap` | used by code in this file only | 2 functions (`PLAYDEFS::GetPlayDefsSetterFromTag`, `__GLOBAL__sub_I_PlayDefsMarkup.cpp`) | zero-filled |

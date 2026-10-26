@@ -13,6 +13,10 @@
 | Linkage | hidden 101, file-local 38 |
 | Main owners | `fcdlg::FCFinaleDialog` 50, (unqualified) 30, `MMClefCollectionItem` 17, `Document` 8, `MMClefCollectionItemView` 7 |
 | Cold parts at the end of the code | 3 (232 bytes) |
+| Data placed here | 33 objects: file-local static 22, function-local static 2, global 3, guard variable 2, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 97 exact, plus at most 504 more |
+| Exception tables | 21 (604 bytes) |
+| Objective-C metadata | `MMClefCollectionItem` 7, `MMClefCollectionItemView` 6 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -164,8 +168,67 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0759c` | 64 | cold clone | file-local | `FONTBoxProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x10008ee1c` |
 | `0x100b075dc` | 104 | cold clone | file-local | `Document::OpenDocument(Document*&, ENIGMAFILE&, bool, fileOpenMode, unsigned char, unsigned char, unsigned char, unsigned char, unsigned char) (.cold.1)`<br>part of `0x100091340` |
 | `0x100b07644` | 64 | cold clone | file-local | `Document::OpenDocument(Document*&, ENIGMAFILE&, bool, fileOpenMode, unsigned char, unsigned char, unsigned char, unsigned char, unsigned char) (.cold.2)`<br>part of `0x100091340` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c28174` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for OverlayEntryCursorDraw` | most functions of `OverlayEntryCursorDraw` are here |  | `22OverlayEntryCursorDraw` |
+| `0x1028cfcd0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for OverlayEntryCursorDraw` | used by code in this file only | 1 function (`OverlayEntryCursorDraw::GetInstance`) | 1 group, 4 slots; see Classes |
+| `0x1028cfd00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for OverlayEntryCursorDraw` | most functions of `OverlayEntryCursorDraw` are here |  | single base: `OverlayDrawing` (public) |
+| `0x102953cf8` | ≤ 56 | `__DATA,__data` | function-local static | hidden | `FinVector<MacFontInfo>::operator[](int) const::dummy` | static in `FinVector<MacFontInfo>::operator[](int) const` | 1 function (`FinVector<MacFontInfo>::operator[]`): write 2 at +0x0; write 16 at +0x8; write 16 at +0x18; write 16 at +0x21 |  |
+| `0x102953d30` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<MacFontInfo>::operator[](int) const::dummy` | static in `FinVector<MacFontInfo>::operator[](int) const` | 1 function (`FinVector<MacFontInfo>::operator[]`) |  |
+| `0x102953d38` | ≤ 16 | `__DATA,__data` | function-local static | hidden | `OverlayEntryCursorDraw::GetInstance()::oecd` | static in `OverlayEntryCursorDraw::GetInstance()` | 1 function (`OverlayEntryCursorDraw::GetInstance`): write 16 at +0x0 |  |
+| `0x102953d48` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for OverlayEntryCursorDraw::GetInstance()::oecd` | static in `OverlayEntryCursorDraw::GetInstance()` | 1 function (`OverlayEntryCursorDraw::GetInstance`) |  |
+| `0x10295fb38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fb48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fb58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fb68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fb78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fb88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fb98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fba8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fbb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fbc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fbd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fbe8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fbf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fc08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fc18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fc28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fc38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fc48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fc58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fc68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295fc78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x10295fc88` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`) | zero-filled |
+| `0x10295fca0` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UDOCUMENT.CPP`) | zero-filled |
+| `0x102bbb760` | ≤ 16 | `__DATA,__common` | global | hidden | `_CharSettingsDlgRect` | used by code in this file only | 3 functions (`GetCharSettingsDlgRect`, `SetCharSettingsDlgRect`, …): read 4 at +0x0; read 16 at +0x0; write 16 at +0x0 | zero-filled |
+| `0x102bbb770` | ≤ 16 | `__DATA,__common` | global | hidden | `_FontDlgRect` | used by code in this file only | 3 functions (`GetFontDlgRect`, `SetFontDlgRect`, …): read 16 at +0x0; write 4 at +0x0; write 16 at +0x0 | zero-filled |
+| `0x102bbb780` | ≤ 16 | `__DATA,__common` | global | hidden | `_MultFontDlgRect` | used by code in this file only | 3 functions (`GetMultFontDlgRect`, `SetMultFontDlgRect`, …): read 16 at +0x0; write 16 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `OverlayEntryCursorDraw`
+
+Vtable `0x1028cfcd0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `OverlayDrawing` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `OverlayEntryCursorDraw::~OverlayEntryCursorDraw()` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 1 | function `OverlayEntryCursorDraw::~OverlayEntryCursorDraw()` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 2 | function `OverlayEntryCursorDraw::DrawOverlayObject(MusView*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 3 | function `OverlayDrawing::CurrentDocOnly() const` | [32](032-UDOCUMENT.CPP.md) |
+
+</details>

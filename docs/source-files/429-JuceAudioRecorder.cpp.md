@@ -13,6 +13,9 @@
 | Linkage | hidden 67, file-local 5 |
 | Main owners | `CharGlyphInfo` 13, `JuceAudioRecorder` 9, `TiXmlBase` 8, `TiXmlDocument` 5, `TGroupPartListBox` 5 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 15 objects: qualified variable 3, typeinfo 4, typeinfo name 4, vtable 4 |
+| Data bytes | 517 exact, plus at most 1,107 more |
+| Exception tables | 13 (516 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -92,3 +95,107 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10072a290` | 80 | method | hidden | `JuceAudioRecorder::prepareForAudioSettings()` |
 | `0x10072a2e0` | 104 | method | hidden | `JuceAudioRecorder::writeBuffer(juce::AudioBuffer<float> const&)` |
 | `0x10072a348` | 12 | static initializer | file-local | `__GLOBAL__sub_I_JuceAudioRecorder.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286ed60` | ≤ 1,024 | `__TEXT,__const` | qualified variable | hidden | `TiXmlBase::utf8ByteTable` | used by code in this file only | 2 functions (`TiXmlParsingData::Stamp`, `TiXmlBase::ReadText`) |  |
+| `0x10286f160` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TiXmlAttribute` | most functions of `TiXmlAttribute` are here |  | `14TiXmlAttribute` |
+| `0x10286f174` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TiXmlDocument` | lies between data placed in this file (other evidence, “most functions of `TiXmlDocument` are here”, pointed to range 287) |  | `13TiXmlDocument` |
+| `0x10286f1b0` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CharGlyphInfo` | most functions of `CharGlyphInfo` are here |  | `13CharGlyphInfo` |
+| `0x10286f1c0` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for JuceAudioRecorder` | most functions of `JuceAudioRecorder` are here |  | `17JuceAudioRecorder` |
+| `0x1028fc108` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TiXmlAttribute` | virtual functions of `TiXmlAttribute` are in this file | 8 functions (`TiXmlElement::TiXmlElement`, `TiXmlAttributeSet::FindOrCreate`, …) | 1 group, 4 slots; see Classes |
+| `0x1028fc138` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TiXmlAttribute` | most functions of `TiXmlAttribute` are here |  | single base: `TiXmlBase` (public) |
+| `0x1028fc150` | 168 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TiXmlDocument` | lies between data placed in this file (other evidence, “most functions of `TiXmlDocument` are here”, pointed to range 287) | 3 functions (`TiXmlDocument::~TiXmlDocument`, `TiXmlDocument::TiXmlDocument`, …) | 1 group, 19 slots; see Classes |
+| `0x1028fc1f8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TiXmlDocument` | lies between data placed in this file (other evidence, “most functions of `TiXmlDocument` are here”, pointed to range 287) |  | single base: `TiXmlNode` (public) |
+| `0x1028fc210` | 112 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CharGlyphInfo` | used by code in this file only | 3 functions (`CharGlyphInfo::CharGlyphInfo`, `CharGlyphInfo::~CharGlyphInfo`, …) | 1 group, 12 slots; see Classes |
+| `0x1028fc280` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CharGlyphInfo` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 470) | 1 function (`RestsDocumentFont::createNewCharGlyphInfo`) | single base: `ICharGlyphInfo` (public) |
+| `0x1028fc298` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for JuceAudioRecorder` | used by code in this file only | 2 functions (`JuceAudioRecorder::JuceAudioRecorder`, `JuceAudioRecorder::~JuceAudioRecorder`) | 1 group, 2 slots; see Classes |
+| `0x1028fc2b8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for JuceAudioRecorder` | most functions of `JuceAudioRecorder` are here |  | no base |
+| `0x102959460` | ≤ 80 | `__DATA,__data` | qualified variable | hidden | `TiXmlBase::entity` | most functions of `TiXmlBase` are here | 2 functions (`TiXmlBase::EncodeString`, `TiXmlBase::GetEntity`): read 8 at +0x0; read 4 at +0x8; read 8 at +0x10; read 4 at +0x18; read 8 at +0x20; read 4 at +0x28; … | 5 pointers: +0x0 string `&amp;`; +0x10 string `&lt;`; +0x20 string `&gt;`; … 2 more |
+| `0x102b8c77d` | ≤ 3 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_JuceAudioRecorder.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `TiXmlAttribute`
+
+Vtable `0x1028fc108`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `TiXmlBase` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TiXmlAttribute::~TiXmlAttribute()` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 1 | function `TiXmlAttribute::~TiXmlAttribute()` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 2 | function `TiXmlAttribute::Print(__sFILE*, int) const` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 3 | function `TiXmlAttribute::Parse(char const*, TiXmlParsingData*, TiXmlEncoding)` | [429](429-JuceAudioRecorder.cpp.md) |
+
+</details>
+### `TiXmlDocument`
+
+Vtable `0x1028fc150`, 168 bytes, 1 group(s), 19 slot(s). Typeinfo: single base: `TiXmlNode` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TiXmlDocument::~TiXmlDocument()` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 1 | function `TiXmlDocument::~TiXmlDocument()` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 2 | function `TiXmlDocument::Print(__sFILE*, int) const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 3 | function `TiXmlDocument::Parse(char const*, TiXmlParsingData*, TiXmlEncoding)` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 6 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 11 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 12 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 13 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 14 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 15 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 16 | function `TiXmlDocument::Clone() const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 17 | function `TiXmlDocument::Accept(TiXmlVisitor*) const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 18 | function `TiXmlDocument::StreamIn(std::__1::basic_istream<char, std::__1::char_traits<char>>*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)` | [429](429-JuceAudioRecorder.cpp.md) |
+
+</details>
+### `CharGlyphInfo`
+
+Vtable `0x1028fc210`, 112 bytes, 1 group(s), 12 slot(s). Typeinfo: single base: `ICharGlyphInfo` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CharGlyphInfo::~CharGlyphInfo()` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 1 | function `CharGlyphInfo::~CharGlyphInfo()` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 2 | function `CharGlyphInfo::getSymbolID() const` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 3 | function `CharGlyphInfo::getCodePoint() const` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 4 | function `CharGlyphInfo::isUnicode() const` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 5 | function `CharGlyphInfo::getLegacyASCIICodePoint() const` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 6 | function `CharGlyphInfo::getBaselineAdjustment() const` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 7 | function `CharGlyphInfo::getWidth() const` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 8 | function `CharGlyphInfo::getOwningEnigmaFont() const` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 9 | function `CharGlyphInfo::isOwningEnigmaFontHidden() const` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 10 | function `CharGlyphInfo::setDocBaselineAdjustment(double)` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 11 | function `CharGlyphInfo::setDocWidthAdjustment(double)` | [429](429-JuceAudioRecorder.cpp.md) |
+
+</details>
+### `JuceAudioRecorder`
+
+Vtable `0x1028fc298`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `JuceAudioRecorder::~JuceAudioRecorder()` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 1 | function `JuceAudioRecorder::~JuceAudioRecorder()` | [429](429-JuceAudioRecorder.cpp.md) |
+
+</details>

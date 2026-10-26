@@ -13,6 +13,9 @@
 | Linkage | hidden 34, file-local 9 |
 | Main owners | `WizardTempo` 11, (unqualified) 9, `EPSGraphic` 9, `GeneralPrefsData2008` 5, `WizardTempo::DefaultCategoryFontInfo` 4 |
 | Cold parts at the end of the code | 23 (828 bytes) |
+| Data placed here | 36 objects: file-local static 24, typeinfo 4, typeinfo name 5, vtable 3 |
+| Data bytes | 655 exact, plus at most 386 more |
+| Exception tables | 14 (1,456 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -68,7 +71,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b14644` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.1)`<br>part of `0x1005ec444` |
 | `0x100b14668` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.2)`<br>part of `0x1005ec444` |
@@ -93,3 +96,134 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b14914` | 36 | cold clone | file-local | `WizardTempo::GetDotFirstOffsetTrackingForTextWithFontSize(short) (.cold.1)`<br>part of `0x1005eeca0` |
 | `0x100b14938` | 36 | cold clone | file-local | `WizardTempo::GetDotFirstOffsetTrackingForTextWithFontSize(short) (.cold.2)`<br>part of `0x1005eeca0` |
 | `0x100b1495c` | 36 | cold clone | file-local | `WizardTempo::DefaultCategoryFontInfo::initUsingLegacy(FinUString const&) (.cold.1)`<br>part of `0x1005ef110` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286b473` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for GeneralPrefsData` | most functions of `GeneralPrefsData` are here |  | `16GeneralPrefsData` |
+| `0x10286b486` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PrefsEData` | lies between data placed in this file |  | `10PrefsEData` |
+| `0x10286b493` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for GlobalsBaseEData` | lies between data placed in this file (other evidence, “most functions of `GlobalsBaseEData` are here”, pointed to range 82) |  | `16GlobalsBaseEData` |
+| `0x10286b4a6` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for GeneralPrefsData2008` | most functions of `GeneralPrefsData2008` are here |  | `20GeneralPrefsData2008` |
+| `0x10286b4bd` | ≤ 11 | `__TEXT,__const` | file-local static | file-local | `PS_EPSF` | used only by code in this file | 1 function (`EPSGraphic::IXGraphic`) |  |
+| `0x10286b4c8` | ≤ 15 | `__TEXT,__const` | file-local static | file-local | `PS_BOUNDINGBOX` | used only by code in this file | 1 function (`EPSGraphic::IXGraphic`) |  |
+| `0x10286b4d7` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for EPSGraphic` | most functions of `EPSGraphic` are here |  | `10EPSGraphic` |
+| `0x1028f3918` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for GeneralPrefsData` | used by code in this file only | 1 function (`GeneralPrefsData::GeneralPrefsData`) | 1 group, 15 slots; see Classes |
+| `0x1028f39a0` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for GeneralPrefsData2008` | used by code in this file only | 1 function (`GeneralPrefsData2008::GeneralPrefsData2008`) | 1 group, 15 slots; see Classes |
+| `0x1028f3a28` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for GlobalsBaseEData` | lies between data placed in this file (other evidence, “most functions of `GlobalsBaseEData` are here”, pointed to range 82) |  | single base: `FixedSizeEData` (public) |
+| `0x1028f3a40` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PrefsEData` | lies between data placed in this file |  | single base: `GlobalsBaseEData` (public) |
+| `0x1028f3a58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for GeneralPrefsData` | most functions of `GeneralPrefsData` are here |  | single base: `PrefsEData` (public) |
+| `0x1028f3a70` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for GeneralPrefsData2008` | most functions of `GeneralPrefsData2008` are here |  | single base: `PrefsEData` (public) |
+| `0x1028f3a88` | 200 | `__DATA_CONST,__const` | vtable | hidden | `vtable for EPSGraphic` | used by code in this file only | 2 functions (`EPSGraphic::EPSGraphic`, `EPSGraphic::~EPSGraphic`) | 1 group, 23 slots; see Classes |
+| `0x102b79890` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b798a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b798b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b798c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b798d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b798e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b798f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79900` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79910` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79920` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79930` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79940` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79950` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79960` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79970` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79980` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b79990` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b799a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b799b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b799c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b799d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b799e0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WizardTempo.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `GeneralPrefsData`
+
+Vtable `0x1028f3918`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `PrefsEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FixedSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `FixedSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `FixedSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `GeneralPrefsData::LoadData(EDataSpec const&, EDataBuf&)` | [339](339-WizardTempo.cpp.md) |
+| 0 (0) | 4 | function `GeneralPrefsData::SaveData(EDataSpec const&, EDataBuf const&) const` | [339](339-WizardTempo.cpp.md) |
+| 0 (0) | 5 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 6 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 7 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `FixedSizeEData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `GeneralPrefsData2008::~GeneralPrefsData2008()` | [339](339-WizardTempo.cpp.md) |
+| 0 (0) | 14 | function `GeneralPrefsData2008::~GeneralPrefsData2008()` | [339](339-WizardTempo.cpp.md) |
+
+</details>
+### `GeneralPrefsData2008`
+
+Vtable `0x1028f39a0`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `PrefsEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FixedSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `FixedSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `FixedSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `GeneralPrefsData2008::LoadData(EDataSpec const&, EDataBuf&)` | [339](339-WizardTempo.cpp.md) |
+| 0 (0) | 4 | function `GeneralPrefsData2008::SaveData(EDataSpec const&, EDataBuf const&) const` | [339](339-WizardTempo.cpp.md) |
+| 0 (0) | 5 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 6 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 7 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `FixedSizeEData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `GeneralPrefsData2008::~GeneralPrefsData2008()` | [339](339-WizardTempo.cpp.md) |
+| 0 (0) | 14 | function `GeneralPrefsData2008::~GeneralPrefsData2008()` | [339](339-WizardTempo.cpp.md) |
+
+</details>
+### `EPSGraphic`
+
+Vtable `0x1028f3a88`, 200 bytes, 1 group(s), 23 slot(s). Typeinfo: single base: `XGraphic` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `EPSGraphic::~EPSGraphic()` | [339](339-WizardTempo.cpp.md) |
+| 0 (0) | 1 | function `EPSGraphic::~EPSGraphic()` | [339](339-WizardTempo.cpp.md) |
+| 0 (0) | 2 | function `edraw::Report_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 3 | function `XGraphic::GetBoundRect() const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 4 | function `XGraphic::GetBoundRect(bool) const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 5 | function `edraw::Report_Object::GetDoubleBoundRect() const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 6 | function `edraw::Report_Object::GetDoubleBoundRect(bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 7 | function `XGraphic::GetBoundRect(Efix32BoundRect&) const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 8 | function `XGraphic::GetBoundRect(Efix32BoundRect&, bool) const` | [371](371-StaffGroupMarkup.cpp.md) |
+| 0 (0) | 9 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 10 | function `edraw::Report_Object::GetDoubleBoundRect(eDoubleBoundRect&, bool) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 11 | function `EPSGraphic::IsTypeInLineage(ReportObjectType) const` | [339](339-WizardTempo.cpp.md) |
+| 0 (0) | 12 | function `edraw::Report_Object::Hilite(HILITE_TYPE) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 13 | function `XGraphic::GetObjectTool() const` | [455](455-XGRAFGRP.CPP.md) |
+| 0 (0) | 14 | function `XGraphic::Clone() const` | [455](455-XGRAFGRP.CPP.md) |
+| 0 (0) | 15 | function `edraw::Report_Object::Clear()` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 16 | function `edraw::Report_Object::HitTest(EPOINT const&) const` | [559](559-REPORTS.CPP.md) |
+| 0 (0) | 17 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `EPSGraphic::IXGraphic(EHPOINT const&)` | [339](339-WizardTempo.cpp.md) |
+| 0 (0) | 19 | function `EPSGraphic::DrawGraphic(int, int, int, int) const` | [339](339-WizardTempo.cpp.md) |
+| 0 (0) | 20 | function `EPSGraphic::SyncPreview()` | [339](339-WizardTempo.cpp.md) |
+| 0 (0) | 21 | function `XGraphic::GetType(unsigned short*, short) const` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 22 | function `EPSGraphic::SetDeviceRect(EHRECT const&)` | [339](339-WizardTempo.cpp.md) |
+
+</details>

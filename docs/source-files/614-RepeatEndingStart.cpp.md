@@ -13,6 +13,9 @@
 | Linkage | hidden 35, file-local 1 |
 | Main owners | `RepeatEndingStart` 33, (unqualified) 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 4 objects: file-local static 1, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 84 exact, plus at most 24 more |
+| Exception tables | 0 (0 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -56,3 +59,32 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100a7df98` | 24 | C++ function | hidden | `operator!=(RepeatEndingStart const&, RepeatEndingStart const&)` |
 | `0x100a7dfb0` | 64 | C++ function | hidden | `operator==(RepeatEndingStart const&, RepeatEndingStart const&)` |
 | `0x100a7dff0` | 72 | static initializer | file-local | `__GLOBAL__sub_I_RepeatEndingStart.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10287a43a` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for RepeatEndingStart` | most functions of `RepeatEndingStart` are here |  | `17RepeatEndingStart` |
+| `0x1029107a0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for RepeatEndingStart` | virtual functions of `RepeatEndingStart` are in this file | 13 functions (`eplay::RepeatPlayRecord::RepeatPlayRecord`, `eplay::RepeatPlayRecord::operator=`, …) | 1 group, 3 slots; see Classes |
+| `0x1029107c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for RepeatEndingStart` | most functions of `RepeatEndingStart` are here |  | single base: `SEPARATE_USER` (public) |
+| `0x102b9c938` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RepeatEndingStart.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `RepeatEndingStart`
+
+Vtable `0x1029107a0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `SEPARATE_USER` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `RepeatEndingStart::IsIndividualPositioningLinked(short, short) const` | [614](614-RepeatEndingStart.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 6, file-local 1 |
 | Main owners | (unqualified) 6, `juce::AudioBuffer<float>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 1 object: qualified variable 1 |
+| Data bytes | 0 exact, plus at most 7 more |
+| Exception tables | 0 (0 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -27,3 +30,11 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10076a814` | 100 | C++ function | hidden | `AudioBufferSilence(juce::AudioBuffer<float>&)` |
 | `0x10076a878` | 176 | library | hidden | `juce::AudioBuffer<float>::allocateChannels(float* const*, int)` |
 | `0x10076a928` | 12 | static initializer | file-local | `__GLOBAL__sub_I_AudioBufferUtility.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b8d6b1` | ≤ 7 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioBufferUtility.cpp`) | zero-filled |

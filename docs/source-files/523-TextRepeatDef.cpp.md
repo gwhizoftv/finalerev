@@ -13,6 +13,9 @@
 | Linkage | hidden 40, file-local 1 |
 | Main owners | `TextRepeatDef` 40, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 22 objects: file-local static 22 |
+| Data bytes | 0 exact, plus at most 360 more |
+| Exception tables | 2 (80 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -61,3 +64,32 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100884908` | 204 | method | hidden | `TextRepeatDef::WriteLibRecord(LIBFILE&) const` |
 | `0x1008849d4` | 68 | method | hidden | `TextRepeatDef::ReverseBytes()` |
 | `0x100884a18` | 592 | static initializer | file-local | `__GLOBAL__sub_I_TextRepeatDef.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b94a70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94a80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94a90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94aa0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94ab0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94ac0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94ad0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94ae0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94af0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94b00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94b10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94b20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94b30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94b40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94b50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94b60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94b70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94b80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94b90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94ba0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94bb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b94bc0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatDef.cpp`) | zero-filled |

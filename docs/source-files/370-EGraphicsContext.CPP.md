@@ -13,6 +13,9 @@
 | Linkage | hidden 40, file-local 8 |
 | Main owners | `egraf::EGraphicsContext` 17, `egraf::StDrawEDC` 6, `egraf::StDrawContext` 5, (unqualified) 5, `egraf::EGraphicsContext::UnderlineStateSaver` 4 |
 | Cold parts at the end of the code | 5 (180 bytes) |
+| Data placed here | 31 objects: file-local static 21, qualified variable 1, typeinfo 3, typeinfo name 3, vtable 3 |
+| Data bytes | 638 exact, plus at most 360 more |
+| Exception tables | 13 (384 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -73,10 +76,141 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b16170` | 36 | cold clone | file-local | `egraf::EGraphicsContextHard::EGCH_Flag(unsigned int, double, double, bool, double, double, double, bool) (.cold.1)`<br>part of `0x10064f664` |
 | `0x100b16194` | 36 | cold clone | file-local | `egraf::EGraphicsContextHard::EGCH_Flag(unsigned int, double, double, bool, double, double, double, bool) (.cold.2)`<br>part of `0x10064f664` |
 | `0x100b161b8` | 36 | cold clone | file-local | `egraf::EGraphicsContext::UnderlineTextDouble(DPOINT const&, DPOINT const&, EROTATION const&, bool) (.cold.1)`<br>part of `0x10064ff60` |
 | `0x100b161dc` | 36 | cold clone | file-local | `egraf::EGraphicsContext::UnderlineTextDouble(DPOINT const&, DPOINT const&, EROTATION const&, bool) (.cold.2)`<br>part of `0x10064ff60` |
 | `0x100b16200` | 36 | cold clone | file-local | `egraf::EGraphicsContext::UnderlineTextDouble(DPOINT const&, DPOINT const&, EROTATION const&, bool) (.cold.3)`<br>part of `0x10064ff60` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286c750` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::EGraphicsContext` | most functions of `egraf::EGraphicsContext` are here |  | `N5egraf16EGraphicsContextE` |
+| `0x10286c76b` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::StDrawContext` | most functions of `egraf::StDrawContext` are here |  | `N5egraf13StDrawContextE` |
+| `0x10286c783` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::StDrawEDC` | most functions of `egraf::StDrawEDC` are here |  | `N5egraf9StDrawEDCE` |
+| `0x1028f6b18` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::StDrawContext` | used by code in this file only | 2 functions (`egraf::StDrawContext::StDrawContext`, `egraf::StDrawContext::~StDrawContext`) | 1 group, 2 slots; see Classes |
+| `0x1028f6b38` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::StDrawEDC` | used by code in this file only | 2 functions (`egraf::StDrawEDC::StDrawEDC`, `egraf::StDrawEDC::~StDrawEDC`) | 1 group, 2 slots; see Classes |
+| `0x1028f6b58` | 448 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::EGraphicsContext` | most functions of `egraf::EGraphicsContext` are here | 6 functions (`egraf::EGraphicsContextHardNull::~EGraphicsContextHardNull`, `egraf::EGraphicsContextHardCG::~EGraphicsContextHardCG`, …) | 1 group, 54 slots; see Classes |
+| `0x1028f6d18` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::EGraphicsContext` | most functions of `egraf::EGraphicsContext` are here | 6 functions (`-[MusicWindowController drawPageViewStyleBackground:andPaper:inRect:inPageRange:]`, `escrb::HyperUpdate`, …) | no base |
+| `0x1028f6d28` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::StDrawContext` | most functions of `egraf::StDrawContext` are here |  | no base |
+| `0x1028f6d38` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::StDrawEDC` | most functions of `egraf::StDrawEDC` are here |  | single base: `egraf::StDrawContext` (public) |
+| `0x102b7d1c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d1d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d1e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d1f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d208` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d218` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d228` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d238` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d248` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d258` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d268` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d278` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d288` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d298` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d2a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d2b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d2c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d2d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d2e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d2f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d308` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EGraphicsContext.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102bc3258` | ≤ 24 | `__DATA,__common` | qualified variable | hidden | `egraf::EGraphicsContext::fanList` | most functions of `egraf::EGraphicsContext` are here | 26 functions (`EngineInterface::MissingFontAnnotationFileHandler::SelectAnnotationFile`, `EngineInterface::MissingFontAnnotationFileHandler::AutoGenerateFile`, …): write 16 at +0x0; write 8 at +0x10 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `egraf::StDrawContext`
+
+Vtable `0x1028f6b18`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `egraf::StDrawContext::~StDrawContext()` | [370](370-EGraphicsContext.CPP.md) |
+| 0 (0) | 1 | function `egraf::StDrawContext::~StDrawContext()` | [370](370-EGraphicsContext.CPP.md) |
+
+</details>
+### `egraf::StDrawEDC`
+
+Vtable `0x1028f6b38`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `egraf::StDrawContext` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `egraf::StDrawEDC::~StDrawEDC()` | [370](370-EGraphicsContext.CPP.md) |
+| 0 (0) | 1 | function `egraf::StDrawEDC::~StDrawEDC()` | [370](370-EGraphicsContext.CPP.md) |
+
+</details>
+### `egraf::EGraphicsContext`
+
+Vtable `0x1028f6b58`, 448 bytes, 1 group(s), 54 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 1 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 2 | function `egraf::EGraphicsContext::ResetGraphicsContext()` | [370](370-EGraphicsContext.CPP.md) |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 4 | function `egraf::EGraphicsContext::EGC_PolygonDPOINT(FinVector<DPOINT> const&, bool, short, bool)` | [370](370-EGraphicsContext.CPP.md) |
+| 0 (0) | 5 | function `egraf::EGraphicsContext::EGC_GetCurvePointList(DPOINT const*, FinVector<DPOINT>&)` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 6 | function `egraf::EGraphicsContext::EGC_CurveTo(DPOINT const*)` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 7 | function `egraf::EGraphicsContext::EGC_Bezier(DPOINT const*)` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 8 | function `egraf::EGraphicsContext::EGC_Slur(FSlur const&)` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 9 | function `egraf::EGraphicsContext::EGC_PolyLine(FinVector<DPOINT> const&)` | [370](370-EGraphicsContext.CPP.md) |
+| 0 (0) | 10 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 11 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 12 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 13 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 14 | function `egraf::EGraphicsContext::RealizeFont()` | [2](002-findata.cpp.md) |
+| 0 (0) | 15 | function `egraf::EGraphicsContext::GetActiveFontStats()` | [2](002-findata.cpp.md) |
+| 0 (0) | 16 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 17 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 18 | function `egraf::EGraphicsContext::SetupEnigmaPaint(RenderEngine::Context*, EWND, double)` | [2](002-findata.cpp.md) |
+| 0 (0) | 19 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 20 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 21 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 22 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 23 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 24 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 25 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 26 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 27 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 28 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 29 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 30 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 31 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 32 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 33 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 34 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 35 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 36 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 37 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 38 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 39 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 40 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 41 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 42 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 43 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 44 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 45 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 46 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 47 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 48 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 49 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 50 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 51 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 52 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 53 | external `___cxa_pure_virtual` |  |
+
+</details>

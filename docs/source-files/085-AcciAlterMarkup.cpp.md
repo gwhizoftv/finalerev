@@ -13,6 +13,9 @@
 | Linkage | hidden 22, file-local 5 |
 | Main owners | `AcciAlterBase` 16, `std::__1` 4, (unqualified) 2, `AcciAlterTags` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 5 objects: qualified variable 4, static member 1 |
+| Data bytes | 0 exact, plus at most 114 more |
+| Exception tables | 8 (428 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -47,3 +50,15 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10017c694` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
 | `0x10017c700` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(AcciAlterBase&, AcciAlterBase&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x10017c74c` | 184 | static initializer | file-local | `__GLOBAL__sub_I_AcciAlterMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028595ba` | ≤ 2 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`AcciAlterBase::CreateMarkupMap`) |  |
+| `0x102954730` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `AcciAlterBase::loadMask` | used by code in this file only | 1 function (`AcciAlterBase::GetMarkupText`): read 8 at +0x0 | 1 pointer: +0x0 function `AcciAlterBase::LoadMask(AcciAlterBase&, int, short)` |
+| `0x102bbc618` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `AcciAlterTags::instance` | used by code in this file only | 1 function (`AcciAlterTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbc620` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `AcciAlterBase::markupReader` | most functions of `AcciAlterBase` are here | 3 functions (`AcciAlterBase::CreateAcciAlter`, `__GLOBAL__sub_I_AcciAlterMarkup.cpp`, …) | zero-filled |
+| `0x102bbc668` | ≤ 24 | `__DATA,__common` | static member | hidden | `AcciAlterBase::m_markupMap` | used by code in this file only | 2 functions (`AcciAlterBase::GetAcciAlterSetterFromTag`, `__GLOBAL__sub_I_AcciAlterMarkup.cpp`) | zero-filled |

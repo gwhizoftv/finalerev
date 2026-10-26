@@ -13,6 +13,9 @@
 | Linkage | hidden 320, file-local 149 |
 | Main owners | (unqualified) 144, `icu::UnicodeString` 79, `icu::UCharCharacterIterator` 32, `icu` 28, `std::__1` 24 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 97 objects: file-local static 29, function-local static 10, global 17, qualified variable 8, static member 1, typeinfo 11, typeinfo name 12, vtable 9 |
+| Data bytes | 1,896 exact, plus at most 29,543,613 more |
+| Exception tables | 38 (712 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -489,3 +492,326 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10013abc0` | 24 | library | hidden | `std::__1::__shared_ptr_pointer<UsageTracking::UsageTrackingPref*, std::__1::shared_ptr<UsageTracking::UsageTrackingPref>::__shared_ptr_default_delete<UsageTracking::UsageTrackingPref, UsageTracking::UsageTrackingPref>, std::__1::allocator<UsageTracking::UsageTrackingPref>>::__on_zero_shared()` |
 | `0x10013abd8` | 100 | library | hidden | `std::__1::__shared_ptr_pointer<UsageTracking::UsageTrackingPref*, std::__1::shared_ptr<UsageTracking::UsageTrackingPref>::__shared_ptr_default_delete<UsageTracking::UsageTrackingPref, UsageTracking::UsageTrackingPref>, std::__1::allocator<UsageTracking::UsageTrackingPref>>::__get_deleter(std::type_info const&) const` |
 | `0x10013ac3c` | 28 | static initializer | file-local | `__GLOBAL__sub_I_UsageTrackingPref.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c2a8b0` | ≤ 44 | `__TEXT,__const` | global | hidden | `_$sSo16NSAppearanceNameas35_HasCustomAnyHashableRepresentationSCMc` | used by code in this file only | 1 function (`_$sSo16NSAppearanceNameas20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentationPWb`) |  |
+| `0x100c2a8dc` | ≤ 60 | `__TEXT,__const` | global | hidden | `_$sSo16NSAppearanceNameaSYSCMc` | used by code in this file only | 1 function (`_$sSo16NSAppearanceNameas20_SwiftNewtypeWrapperSCSYWb`) |  |
+| `0x100c2a918` | ≤ 52 | `__TEXT,__const` | global | hidden | `_$sSo16NSAppearanceNameas20_SwiftNewtypeWrapperSCMc` | used by code in this file only | 1 function (`_$sSo16NSAppearanceNameas35_HasCustomAnyHashableRepresentationSCsACP03_todeF0s0eF0VSgyFTW`) |  |
+| `0x100c2a94c` | ≤ 44 | `__TEXT,__const` | global | hidden | `_$sSo16NSAppearanceNameaSQSCMc` | used by code in this file only | 1 function (`_$sSo16NSAppearanceNameaSHSCSQWb`) |  |
+| `0x100c2a978` | ≤ 68 | `__TEXT,__const` | global | hidden | `_$sSo16NSAppearanceNameaSHSCMc` | used by code in this file only | 1 function (`_$sSo16NSAppearanceNameas35_HasCustomAnyHashableRepresentationSCsACP03_todeF0s0eF0VSgyFTW`) |  |
+| `0x100c2a9bc` | ≤ 76 | `__TEXT,__const` | global | hidden | `_$sSo16NSAppearanceNameas21_ObjectiveCBridgeableSCMc` | lies between data placed in this file |  |  |
+| `0x100c2aa08` | ≤ 2 | `__TEXT,__const` | global | hidden | `___swift_reflection_version` | lies between data placed in this file |  |  |
+| `0x100c2aa0a` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for icu::ForwardCharacterIterator` | most functions of `icu::ForwardCharacterIterator` are here |  | `N3icu24ForwardCharacterIteratorE` |
+| `0x100c2aa2b` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for icu::CharacterIterator` | most functions of `icu::CharacterIterator` are here |  | `N3icu17CharacterIteratorE` |
+| `0x100c2aa48` | ≤ 24 | `__TEXT,__const` | file-local static | file-local | `zeroMem` | used only by code in this file | 2 functions (`_uprv_malloc`, `_uprv_free`) |  |
+| `0x100c2aa60` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for icu::StringCharacterIterator` | most functions of `icu::StringCharacterIterator` are here |  | `N3icu23StringCharacterIteratorE` |
+| `0x100c2aa80` | ≤ 256 | `__TEXT,__const` | file-local static | file-local | `flagsOffset` | used only by code in this file | 1 function (`_ucase_toupper`) |  |
+| `0x100c2ab80` | ≤ 64 | `__TEXT,__const` | file-local static | file-local | `ucase_props_indexes` | lies between data placed in this file |  |  |
+| `0x100c2abc0` | ≤ 3,334 | `__TEXT,__const` | file-local static | file-local | `ucase_props_exceptions` | lies between data placed in this file |  |  |
+| `0x100c2b8c6` | ≤ 740 | `__TEXT,__const` | file-local static | file-local | `ucase_props_unfold` | lies between data placed in this file |  |  |
+| `0x100c2bbaa` | ≤ 25,818 | `__TEXT,__const` | file-local static | file-local | `ucase_props_trieIndex` | lies between data placed in this file |  |  |
+| `0x100c32084` | ≤ 45,376 | `__TEXT,__const` | file-local static | file-local | `propsTrie_index` | lies between data placed in this file |  |  |
+| `0x100c3d1c4` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for icu::UCharCharacterIterator` | most functions of `icu::UCharCharacterIterator` are here |  | `N3icu22UCharCharacterIteratorE` |
+| `0x100c3d1e4` | ≤ 116 | `__TEXT,__const` | file-local static | file-local | `PRIMES` | used only by code in this file | 1 function (`_uhash_allocate`) |  |
+| `0x100c3d258` | ≤ 24 | `__TEXT,__const` | file-local static | file-local | `RESIZE_POLICY_RATIO_TABLE` | used only by code in this file | 1 function (`_uhash_internalSetResizePolicy`) |  |
+| `0x100c3d270` | ≤ 4 | `__TEXT,__const` | qualified variable | file-local | `icu::DATA_TYPE` | used only by code in this file | 1 function (`icu::loadCharNames`) |  |
+| `0x100c3d274` | ≤ 7 | `__TEXT,__const` | qualified variable | file-local | `icu::DATA_NAME` | used only by code in this file | 1 function (`icu::loadCharNames`) |  |
+| `0x100c3d27b` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for icu::Replaceable` | most functions of `icu::Replaceable` are here |  | `N3icu11ReplaceableE` |
+| `0x100c3d28f` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for icu::UnicodeString` | most functions of `icu::UnicodeString` are here |  | `N3icu13UnicodeStringE` |
+| `0x100c3d2a5` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for icu::UObject` | most functions of `icu::UObject` are here |  | `N3icu7UObjectE` |
+| `0x100c3d2b4` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for icu::UMemory` | most functions of `icu::UMemory` are here |  | `N3icu7UMemoryE` |
+| `0x100c3d2d8` | ≤ 24 | `__TEXT,__const` | file-local static | file-local | `utf8_errorValue` | used only by code in this file | 1 function (`errorValue`) |  |
+| `0x100c3d2f0` | ≤ 29,466,000 | `__TEXT,__const` | global | hidden | `_icudt70_dat` | used by code in this file only | 1 function (`openCommonData`) |  |
+| `0x102857080` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for UsageTracking::UsageTrackingPref` | most functions of `UsageTracking::UsageTrackingPref` are here |  | `N13UsageTracking17UsageTrackingPrefE` |
+| `0x1028570a5` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for UsageTracking::IUsageTrackingPref` | lies between data placed in this file |  | `N13UsageTracking18IUsageTrackingPrefE` |
+| `0x1028570cb` | 147 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_pointer<UsageTracking::UsageTrackingPref*, std::__1::shared_ptr<UsageTracking::UsageTrackingPref>::__shared_ptr_default_delete<UsageTracking::UsageTrackingPref, UsageTracking::UsageTrackingPref>, std::__1::allocator<UsageTracking::UsageTrackingPref>>` | most functions of `std::__1::__shared_ptr_pointer<UsageTracking::UsageTrackingPref*, std::__1::shared_ptr<UsageTracking::UsageTrackingPref>::__shared_ptr_default_delete<UsageTracking::UsageTrackingPref, UsageTracking::UsageTrackingPref>, std::__1::allocator<UsageTracking::UsageTrackingPref>>` are here |  | `NSt3__120__shared_ptr_pointerIPN13UsageTracking17UsageTracki` |
+| `0x10285715e` | 96 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::shared_ptr<UsageTracking::UsageTrackingPref>::__shared_ptr_default_delete<UsageTracking::UsageTrackingPref, UsageTracking::UsageTrackingPref>` | used by code in this file only | 1 function (`std::__1::__shared_ptr_pointer<UsageTracking::UsageTrackingPref*, std::__1::shared_ptr<UsageTracking::UsageTrackingPref>::__shared_ptr_default_delete<UsageTracking::UsageTrackingPref, UsageTracking::UsageTrackingPref>, std::__1::allocator<UsageTracking::UsageTrackingPref>>::__get_deleter`) | `NSt3__110shared_ptrIN13UsageTracking17UsageTrackingPrefEE27_` |
+| `0x1028d3018` | ≤ 208 | `__DATA_CONST,__const` | global | hidden | `_$sSo16NSAppearanceNameaMf` | used by code in this file only | 1 function (`_$sSo16NSAppearanceNameaMa`) | 24 pointers: +0x0 external `_$sBOWV`; +0x10 global `_$sSo16NSAppearanceNameaMn`; +0x20 external `_$ss35_HasCustomAnyHashableRepresentationMp`; … 21 more |
+| `0x1028d30e8` | 80 | `__DATA_CONST,__const` | vtable | hidden | `vtable for icu::ForwardCharacterIterator` | used by code in this file only | 2 functions (`icu::ForwardCharacterIterator::ForwardCharacterIterator`, `icu::ForwardCharacterIterator::ForwardCharacterIterator`) | 1 group, 8 slots; see Classes |
+| `0x1028d3138` | 232 | `__DATA_CONST,__const` | vtable | hidden | `vtable for icu::CharacterIterator` | used by code in this file only | 2 functions (`icu::CharacterIterator::CharacterIterator`, `icu::CharacterIterator::CharacterIterator`) | 1 group, 27 slots; see Classes |
+| `0x1028d3220` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for icu::ForwardCharacterIterator` | most functions of `icu::ForwardCharacterIterator` are here |  | single base: `icu::UObject` (public) |
+| `0x1028d3238` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for icu::CharacterIterator` | most functions of `icu::CharacterIterator` are here |  | single base: `icu::ForwardCharacterIterator` (public) |
+| `0x1028d3250` | 232 | `__DATA_CONST,__const` | vtable | hidden | `vtable for icu::StringCharacterIterator` | used by code in this file only | 3 functions (`icu::StringCharacterIterator::StringCharacterIterator`, `icu::StringCharacterIterator::StringCharacterIterator`, …) | 1 group, 27 slots; see Classes |
+| `0x1028d3338` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for icu::StringCharacterIterator` | most functions of `icu::StringCharacterIterator` are here |  | single base: `icu::UCharCharacterIterator` (public) |
+| `0x1028d3350` | ≤ 120 | `__DATA_CONST,__const` | file-local static | file-local | `ucase_props_singleton` | used only by code in this file | 1 function (`_ucase_toupper`): read 8 at +0x20 | 5 pointers: +0x8 file-local static `ucase_props_indexes`; +0x10 file-local static `ucase_props_exceptions`; +0x18 file-local static `ucase_props_unfold`; … 2 more |
+| `0x1028d33c8` | ≤ 80 | `__DATA_CONST,__const` | file-local static | file-local | `propsTrie` | used only by code in this file | 7 functions (`_u_charType`, `_u_islower`, …): read 8 at +0x0 | 2 pointers: +0x0 file-local static `propsTrie_index`; +0x8 address `0x100c344e4` in __TEXT,__const |
+| `0x1028d3418` | 232 | `__DATA_CONST,__const` | vtable | hidden | `vtable for icu::UCharCharacterIterator` | used by code in this file only | 2 functions (`icu::UCharCharacterIterator::UCharCharacterIterator`, `icu::UCharCharacterIterator::UCharCharacterIterator`) | 1 group, 27 slots; see Classes |
+| `0x1028d3500` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for icu::UCharCharacterIterator` | most functions of `icu::UCharCharacterIterator` are here |  | single base: `icu::CharacterIterator` (public) |
+| `0x1028d3518` | ≤ 16 | `__DATA_CONST,__const` | file-local static | file-local | `CmnDFuncs` | used only by code in this file | 1 function (`_udata_checkCommonData`) | 2 pointers: +0x0 function `offsetTOCLookupFn(UDataMemory const*, char const*, int*, UErrorCode*)`; +0x8 function `offsetTOCEntryCount(UDataMemory const*)` |
+| `0x1028d3528` | ≤ 16 | `__DATA_CONST,__const` | file-local static | file-local | `ToCPFuncs` | used only by code in this file | 1 function (`_udata_checkCommonData`) | 2 pointers: +0x0 function `pointerTOCLookupFn(UDataMemory const*, char const*, int*, UErrorCode*)`; +0x8 function `pointerTOCEntryCount(UDataMemory const*)` |
+| `0x1028d3538` | ≤ 264 | `__DATA_CONST,__const` | qualified variable | file-local | `icu::charCatNames` | used only by code in this file | 1 function (`icu::getCharCatName`) | 33 pointers: +0x0 string `unassigned`; +0x8 string `uppercase letter`; +0x10 string `lowercase letter`; … 30 more |
+| `0x1028d3640` | 104 | `__DATA_CONST,__const` | vtable | hidden | `vtable for icu::UnicodeString` | virtual functions of `icu::UnicodeString` are in this file | 20 functions (`edlg::GetEDLGItemText`, `icu::UnicodeString::UnicodeString`, …) | 1 group, 11 slots; see Classes |
+| `0x1028d36a8` | 104 | `__DATA_CONST,__const` | vtable | hidden | `vtable for icu::Replaceable` | used by code in this file only | 1 function (`icu::Replaceable::Replaceable`) | 1 group, 11 slots; see Classes |
+| `0x1028d3710` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for icu::Replaceable` | most functions of `icu::Replaceable` are here |  | single base: `icu::UObject` (public) |
+| `0x1028d3728` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for icu::UnicodeString` | most functions of `icu::UnicodeString` are here |  | single base: `icu::Replaceable` (public) |
+| `0x1028d3740` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for icu::UObject` | used by code in this file only | 2 functions (`icu::UObject::UObject`, `icu::UObject::UObject`) | 1 group, 3 slots; see Classes |
+| `0x1028d3768` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for icu::UMemory` | most functions of `icu::UMemory` are here |  | no base |
+| `0x1028d3778` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for icu::UObject` | most functions of `icu::UObject` are here |  | single base: `icu::UMemory` (public) |
+| `0x1028d3790` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for UsageTracking::UsageTrackingPref` | used by code in this file only | 1 function (`UsageTracking::UsageTrackingPref::Instance`) | 1 group, 5 slots; see Classes |
+| `0x1028d37c8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for UsageTracking::IUsageTrackingPref` | lies between data placed in this file |  | no base |
+| `0x1028d37d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for UsageTracking::UsageTrackingPref` | most functions of `UsageTracking::UsageTrackingPref` are here |  | single base: `UsageTracking::IUsageTrackingPref` (public) |
+| `0x1028d37f0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_pointer<UsageTracking::UsageTrackingPref*, std::__1::shared_ptr<UsageTracking::UsageTrackingPref>::__shared_ptr_default_delete<UsageTracking::UsageTrackingPref, UsageTracking::UsageTrackingPref>, std::__1::allocator<UsageTracking::UsageTrackingPref>>` | used by code in this file only | 1 function (`UsageTracking::UsageTrackingPref::Instance`) | 1 group, 5 slots; see Classes |
+| `0x1028d3828` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_pointer<UsageTracking::UsageTrackingPref*, std::__1::shared_ptr<UsageTracking::UsageTrackingPref>::__shared_ptr_default_delete<UsageTracking::UsageTrackingPref, UsageTracking::UsageTrackingPref>, std::__1::allocator<UsageTracking::UsageTrackingPref>>` | most functions of `std::__1::__shared_ptr_pointer<UsageTracking::UsageTrackingPref*, std::__1::shared_ptr<UsageTracking::UsageTrackingPref>::__shared_ptr_default_delete<UsageTracking::UsageTrackingPref, UsageTracking::UsageTrackingPref>, std::__1::allocator<UsageTracking::UsageTrackingPref>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x102954688` | ≤ 8 | `__DATA,__data` | global | hidden | `_$ss23_ContiguousArrayStorageCySo16NSAppearanceNameaGMD` | used by code in this file only | 1 function (`_$sSo12NSAppearanceC6FinaleE10isDarkAquaSbyF`) |  |
+| `0x102954690` | ≤ 8 | `__DATA,__data` | global | hidden | `_$sSo16NSAppearanceNameaML` | used by code in this file only | 1 function (`_$sSo16NSAppearanceNameaMa`): read 8 at +0x0 |  |
+| `0x102954698` | ≤ 8 | `__DATA,__data` | global | hidden | `_$sSo16NSAppearanceNameaABSYSCWL` | used by code in this file only | 1 function (`_$sSo16NSAppearanceNameas20_SwiftNewtypeWrapperSCSYWb`) |  |
+| `0x1029546a0` | ≤ 8 | `__DATA,__data` | global | hidden | `_$sSo16NSAppearanceNameaABs35_HasCustomAnyHashableRepresentationSCWL` | used by code in this file only | 1 function (`_$sSo16NSAppearanceNameas20_SwiftNewtypeWrapperSCs35_HasCustomAnyHashableRepresentationPWb`) |  |
+| `0x1029546a8` | ≤ 8 | `__DATA,__data` | global | hidden | `_$sSo16NSAppearanceNameaABSQSCWL` | used by code in this file only | 1 function (`_$sSo16NSAppearanceNameaSHSCSQWb`) |  |
+| `0x1029546b0` | ≤ 8 | `__DATA,__data` | global | hidden | `_$sSo16NSAppearanceNameaABSHSCWL` | used by code in this file only | 1 function (`_$sSo16NSAppearanceNameas35_HasCustomAnyHashableRepresentationSCsACP03_todeF0s0eF0VSgyFTW`) |  |
+| `0x1029546b8` | ≤ 8 | `__DATA,__data` | global | hidden | `_$sSo16NSAppearanceNameaABs20_SwiftNewtypeWrapperSCWL` | used by code in this file only | 1 function (`_$sSo16NSAppearanceNameas35_HasCustomAnyHashableRepresentationSCsACP03_todeF0s0eF0VSgyFTW`) |  |
+| `0x1029546c0` | ≤ 8 | `__DATA,__data` | function-local static | file-local | `icu::(anonymous namespace)::pInitFlag` | used only by code in this file | 3 functions (`icu::UMutex::getMutex`, `icu::umtx_initImplPreInit`, …): read 8 at +0x0; write 8 at +0x0 | 1 pointer: +0x0 function-local static `icu::(anonymous namespace)::initFlag` |
+| `0x102963a50` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `pAlloc` | used only by code in this file | 1 function (`_uprv_malloc`): read 8 at +0x0 | zero-filled |
+| `0x102963a58` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `pContext` | used only by code in this file | 2 functions (`_uprv_malloc`, `_uprv_free`): read 8 at +0x0 | zero-filled |
+| `0x102963a60` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `pFree` | used only by code in this file | 1 function (`_uprv_free`): read 8 at +0x0 | zero-filled |
+| `0x102963a68` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gDataDirectory` | used only by code in this file | 4 functions (`_u_setDataDirectory`, `putil_cleanup`, …): read 8 at +0x0 | zero-filled |
+| `0x102963a70` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gTimeZoneFilesDirectory` | used only by code in this file | 4 functions (`putil_cleanup`, `_u_getTimeZoneFilesDirectory`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102963a78` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gCorrectedPOSIXLocale` | used only by code in this file | 1 function (`putil_cleanup`) | zero-filled |
+| `0x102963a80` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gCorrectedPOSIXLocaleHeapAllocated` | used only by code in this file | 1 function (`putil_cleanup`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102963a88` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gSearchTZFileResult` | used only by code in this file | 1 function (`putil_cleanup`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102963a90` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gDataDirInitOnce` | used only by code in this file | 2 functions (`putil_cleanup`, `_u_getDataDirectory`) | zero-filled |
+| `0x102963a98` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `icu::StringCharacterIterator::getStaticClassID()::classID` | static in `icu::StringCharacterIterator::getStaticClassID()` | 1 function (`icu::StringCharacterIterator::getStaticClassID`) | zero-filled |
+| `0x102963a99` | ≤ 7 | `__DATA,__bss` | function-local static | file-local | `icu::UCharCharacterIterator::getStaticClassID()::classID` | static in `icu::UCharCharacterIterator::getStaticClassID()` | 1 function (`icu::UCharCharacterIterator::getStaticClassID`) | zero-filled |
+| `0x102963aa0` | ≤ 232 | `__DATA,__bss` | file-local static | file-local | `gCommonCleanupFunctions` | used only by code in this file | 1 function (`_ucln_common_registerCleanup`) | zero-filled |
+| `0x102963b88` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gDataFileAccess` | used only by code in this file | 1 function (`doOpenChoice`) | zero-filled |
+| `0x102963b90` | ≤ 80 | `__DATA,__bss` | file-local static | file-local | `gCommonICUDataArray` | used only by code in this file | 4 functions (`setCommonICUData`, `udata_cleanup`, …) | zero-filled |
+| `0x102963be0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gCommonDataCache` | used only by code in this file | 3 functions (`udata_cleanup`, `udata_getHashTable`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102963be8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gCommonDataCacheInitOnce` | used only by code in this file | 2 functions (`udata_cleanup`, `udata_getHashTable`) | zero-filled |
+| `0x102963bf0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gHaveTriedToLoadCommonData` | used only by code in this file | 2 functions (`udata_cleanup`, `extendICUData`) | zero-filled |
+| `0x102963bf8` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `icu::(anonymous namespace)::initMutex` | used only by code in this file | 5 functions (`icu::UMutex::getMutex`, `icu::umtx_init`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102963c00` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `icu::(anonymous namespace)::initCondition` | used only by code in this file | 4 functions (`icu::umtx_init`, `icu::umtx_initImplPreInit`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102963c08` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `icu::(anonymous namespace)::initFlag` | used only by code in this file | 1 function (`icu::umtx_cleanup`) | zero-filled |
+| `0x102963c10` | ≤ 64 | `__DATA,__bss` | function-local static | file-local | `icu::umtx_init()::$_0::operator()() const::storage` | static in `icu::umtx_init()::$_0::operator()() const` | 1 function (`icu::umtx_init`) | zero-filled |
+| `0x102963c50` | ≤ 48 | `__DATA,__bss` | function-local static | file-local | `icu::umtx_init()::$_1::operator()() const::storage` | static in `icu::umtx_init()::$_1::operator()() const` | 1 function (`icu::umtx_init`) | zero-filled |
+| `0x102963c80` | ≤ 80 | `__DATA,__bss` | function-local static | file-local | `icu::(anonymous namespace)::globalMutex` | used only by code in this file | 2 functions (`_umtx_lock`, `_umtx_unlock`) | zero-filled |
+| `0x102963cd0` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `icu::uCharNames` | used only by code in this file | 3 functions (`_u_charName`, `icu::loadCharNames`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102963cd8` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `icu::gMaxNameLength` | used only by code in this file | 1 function (`icu::unames_cleanup`): write 4 at +0x0 | zero-filled |
+| `0x102963cdc` | ≤ 12 | `__DATA,__bss` | qualified variable | file-local | `icu::gCharNamesInitOnce` | used only by code in this file | 2 functions (`icu::isDataLoaded`, `icu::unames_cleanup`) | zero-filled |
+| `0x102963ce8` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `icu::uCharNamesData` | used only by code in this file | 2 functions (`icu::loadCharNames`, `icu::unames_cleanup`): read 8 at +0x0 | zero-filled |
+| `0x102963cf0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `icu::UnicodeString::getStaticClassID()::classID` | static in `icu::UnicodeString::getStaticClassID()` | 1 function (`icu::UnicodeString::getStaticClassID`) | zero-filled |
+| `0x102bbc358` | ≤ 8 | `__DATA,__common` | global | hidden | `_gTimeZoneFilesInitOnce` | used by code in this file only | 2 functions (`putil_cleanup`, `_u_getTimeZoneFilesDirectory`) | zero-filled |
+| `0x102bbc360` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `icu::UMutex::gListHead` | used by code in this file only | 2 functions (`icu::UMutex::getMutex`, `icu::UMutex::cleanup`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbc368` | ≤ 16 | `__DATA,__common` | static member | hidden | `UsageTracking::UsageTrackingPref::m_instance` | used by code in this file only | 2 functions (`UsageTracking::UsageTrackingPref::Instance`, `__GLOBAL__sub_I_UsageTrackingPref.cpp`): read 8 at +0x0; read 16 at +0x0; write 16 at +0x0; read 8 at +0x8 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `icu::ForwardCharacterIterator`
+
+Vtable `0x1028d30e8`, 80 bytes, 1 group(s), 8 slot(s). Typeinfo: single base: `icu::UObject` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `icu::ForwardCharacterIterator::~ForwardCharacterIterator()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `icu::ForwardCharacterIterator::~ForwardCharacterIterator()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 5 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 6 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 7 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `icu::CharacterIterator`
+
+Vtable `0x1028d3138`, 232 bytes, 1 group(s), 27 slot(s). Typeinfo: single base: `icu::ForwardCharacterIterator` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `icu::CharacterIterator::~CharacterIterator()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `icu::CharacterIterator::~CharacterIterator()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 5 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 6 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 7 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 8 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 9 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 10 | function `icu::CharacterIterator::firstPostInc()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 11 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 12 | function `icu::CharacterIterator::first32PostInc()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 13 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 14 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 15 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 16 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 17 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 18 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 19 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 20 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 21 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 22 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 23 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 24 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 25 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 26 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `icu::StringCharacterIterator`
+
+Vtable `0x1028d3250`, 232 bytes, 1 group(s), 27 slot(s). Typeinfo: single base: `icu::UCharCharacterIterator` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `icu::StringCharacterIterator::~StringCharacterIterator()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `icu::StringCharacterIterator::~StringCharacterIterator()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `icu::StringCharacterIterator::getDynamicClassID() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `icu::StringCharacterIterator::operator==(icu::ForwardCharacterIterator const&) const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `icu::UCharCharacterIterator::hashCode() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `icu::UCharCharacterIterator::nextPostInc()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `icu::UCharCharacterIterator::next32PostInc()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 7 | function `icu::UCharCharacterIterator::hasNext()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 8 | function `icu::StringCharacterIterator::clone() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 9 | function `icu::UCharCharacterIterator::first()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 10 | function `icu::UCharCharacterIterator::firstPostInc()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 11 | function `icu::UCharCharacterIterator::first32()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 12 | function `icu::UCharCharacterIterator::first32PostInc()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 13 | function `icu::UCharCharacterIterator::last()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `icu::UCharCharacterIterator::last32()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 15 | function `icu::UCharCharacterIterator::setIndex(int)` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 16 | function `icu::UCharCharacterIterator::setIndex32(int)` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 17 | function `icu::UCharCharacterIterator::current() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `icu::UCharCharacterIterator::current32() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 19 | function `icu::UCharCharacterIterator::next()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 20 | function `icu::UCharCharacterIterator::next32()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 21 | function `icu::UCharCharacterIterator::previous()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 22 | function `icu::UCharCharacterIterator::previous32()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 23 | function `icu::UCharCharacterIterator::hasPrevious()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 24 | function `icu::UCharCharacterIterator::move(int, icu::CharacterIterator::EOrigin)` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 25 | function `icu::UCharCharacterIterator::move32(int, icu::CharacterIterator::EOrigin)` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 26 | function `icu::StringCharacterIterator::getText(icu::UnicodeString&)` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `icu::UCharCharacterIterator`
+
+Vtable `0x1028d3418`, 232 bytes, 1 group(s), 27 slot(s). Typeinfo: single base: `icu::CharacterIterator` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `icu::UCharCharacterIterator::~UCharCharacterIterator()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `icu::UCharCharacterIterator::~UCharCharacterIterator()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `icu::UCharCharacterIterator::getDynamicClassID() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `icu::UCharCharacterIterator::operator==(icu::ForwardCharacterIterator const&) const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `icu::UCharCharacterIterator::hashCode() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `icu::UCharCharacterIterator::nextPostInc()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `icu::UCharCharacterIterator::next32PostInc()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 7 | function `icu::UCharCharacterIterator::hasNext()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 8 | function `icu::UCharCharacterIterator::clone() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 9 | function `icu::UCharCharacterIterator::first()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 10 | function `icu::UCharCharacterIterator::firstPostInc()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 11 | function `icu::UCharCharacterIterator::first32()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 12 | function `icu::UCharCharacterIterator::first32PostInc()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 13 | function `icu::UCharCharacterIterator::last()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `icu::UCharCharacterIterator::last32()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 15 | function `icu::UCharCharacterIterator::setIndex(int)` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 16 | function `icu::UCharCharacterIterator::setIndex32(int)` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 17 | function `icu::UCharCharacterIterator::current() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 18 | function `icu::UCharCharacterIterator::current32() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 19 | function `icu::UCharCharacterIterator::next()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 20 | function `icu::UCharCharacterIterator::next32()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 21 | function `icu::UCharCharacterIterator::previous()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 22 | function `icu::UCharCharacterIterator::previous32()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 23 | function `icu::UCharCharacterIterator::hasPrevious()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 24 | function `icu::UCharCharacterIterator::move(int, icu::CharacterIterator::EOrigin)` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 25 | function `icu::UCharCharacterIterator::move32(int, icu::CharacterIterator::EOrigin)` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 26 | function `icu::UCharCharacterIterator::getText(icu::UnicodeString&)` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `icu::UnicodeString`
+
+Vtable `0x1028d3640`, 104 bytes, 1 group(s), 11 slot(s). Typeinfo: single base: `icu::Replaceable` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `icu::UnicodeString::~UnicodeString()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `icu::UnicodeString::~UnicodeString()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `icu::UnicodeString::getDynamicClassID() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `icu::UnicodeString::extractBetween(int, int, icu::UnicodeString&) const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `icu::UnicodeString::handleReplaceBetween(int, int, icu::UnicodeString const&)` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `icu::UnicodeString::copy(int, int, int)` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `icu::UnicodeString::hasMetaData() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 7 | function `icu::UnicodeString::clone() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 8 | function `icu::UnicodeString::getLength() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 9 | function `icu::UnicodeString::getCharAt(int) const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 10 | function `icu::UnicodeString::getChar32At(int) const` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `icu::Replaceable`
+
+Vtable `0x1028d36a8`, 104 bytes, 1 group(s), 11 slot(s). Typeinfo: single base: `icu::UObject` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `icu::Replaceable::~Replaceable()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `icu::Replaceable::~Replaceable()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `icu::UObject::getDynamicClassID() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 5 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 6 | function `icu::Replaceable::hasMetaData() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 7 | function `icu::Replaceable::clone() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 8 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 9 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 10 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `icu::UObject`
+
+Vtable `0x1028d3740`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `icu::UMemory` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `icu::UObject::~UObject()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `icu::UObject::~UObject()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `icu::UObject::getDynamicClassID() const` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `UsageTracking::UsageTrackingPref`
+
+Vtable `0x1028d3790`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `UsageTracking::IUsageTrackingPref` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `UsageTracking::UsageTrackingPref::SetStatus(UsageTracking::UsageTrackerStatus)` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `UsageTracking::UsageTrackingPref::GetStatus() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `UsageTracking::UsageTrackingPref::IsEnabled() const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_pointer<UsageTracking::UsageTrackingPref*, std::__1::shared_ptr<UsageTracking::UsageTrackingPref>::__shared_ptr_default_delete<UsageTracking::UsageTrackingPref, UsageTracking::UsageTrackingPref>, std::__1::allocator<UsageTracking::UsageTrackingPref>>`
+
+Vtable `0x1028d37f0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::~__shared_ptr_pointer()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::~__shared_ptr_pointer()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_pointer<UsageTracking::UsageTrackingPref*, std::__1::shared_ptr<UsageTracking::UsageTrackingPref>::__shared_ptr_default_delete<UsageTracking::UsageTrackingPref, UsageTracking::UsageTrackingPref>, std::__1::allocator<UsageTracking::UsageTrackingPref>>::__on_zero_shared()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__shared_ptr_pointer<UsageTracking::UsageTrackingPref*, std::__1::shared_ptr<UsageTracking::UsageTrackingPref>::__shared_ptr_default_delete<UsageTracking::UsageTrackingPref, UsageTracking::UsageTrackingPref>, std::__1::allocator<UsageTracking::UsageTrackingPref>>::__get_deleter(std::type_info const&) const` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 142, file-local 14 |
 | Main owners | `FCInstrumentManager` 46, `TieSpec` 44, `FCInstrumentData` 23, (unqualified) 12, `IInstrumentData` 4 |
 | Cold parts at the end of the code | 4 (172 bytes) |
+| Data placed here | 115 objects: file-local static 22, function-local static 82, guard variable 1, qualified variable 3, typeinfo 2, typeinfo name 2, vtable 3 |
+| Data bytes | 397 exact, plus at most 4,774 more |
+| Exception tables | 38 (1,984 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -181,9 +184,200 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b19d84` | 36 | cold clone | file-local | `EduToEvpu(short, short, int, short, unsigned short, int) (.cold.1)`<br>part of `0x100812a40` |
 | `0x100b19da8` | 36 | cold clone | file-local | `EvpuToEdu(int, int, short, short, unsigned short, int) (.cold.1)`<br>part of `0x100812ea4` |
 | `0x100b19dcc` | 36 | cold clone | file-local | `EvpuToEduExt(int, int, short, unsigned short, MS_POSMODE, int, int, int) (.cold.1)`<br>part of `0x100813054` |
 | `0x100b19df0` | 64 | cold clone | file-local | `TieSpec::SetTiePlacementOptionsToGlobals() (.cold.1)`<br>part of `0x10081b700` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102871765` | ≤ 38 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectInstrumentIds` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x10287178b` | ≤ 331 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectInstrumentById` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x1028718d6` | ≤ 79 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectInstrumentByUUID` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871925` | ≤ 82 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectInstIDFromName` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871977` | ≤ 98 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectInstrumentStaffName` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x1028719d9` | ≤ 77 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectScoreOrders` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871a26` | ≤ 115 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectScoreOrderById` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871a99` | ≤ 119 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectScoreOrderByUUID` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871b10` | ≤ 146 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectScoreOrderInstruments` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871ba2` | ≤ 56 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectLocales` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871bda` | ≤ 75 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectFamilyIdFromUUID` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871c25` | ≤ 75 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectFamilyIdFromName` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871c70` | ≤ 114 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectFamiliesForInstrument` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871ce2` | ≤ 110 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectFamilyInstruments` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871d50` | ≤ 98 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInsertSoundmap` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871db2` | ≤ 76 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInsertSound` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871dfe` | ≤ 73 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInsertSoundmapInstruments` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871e47` | ≤ 101 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInsertSoundInstSounds` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871eac` | ≤ 75 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInsertSoundgroup` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871ef7` | ≤ 78 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInsertSoundgroupSounds` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871f45` | ≤ 83 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInsertSoundmapPriorities` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871f98` | ≤ 68 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectSoundByUuid` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102871fdc` | ≤ 260 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectPreferredSoundForInstrument` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x1028720e0` | ≤ 63 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectSoundmaps` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x10287211f` | ≤ 159 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectSoundsForInstrument` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x1028721be` | ≤ 136 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectRangeForInstExpertise` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x102872246` | ≤ 68 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectFilters` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x10287228a` | ≤ 91 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectFiltersForInstrument` | used only by code in this file | 1 function (`FCInstrumentManager::FCInstrumentManager`) |  |
+| `0x1028722e5` | ≤ 19 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSoundmapSettingsFile` | used only by code in this file | 2 functions (`FCInstrumentManager::LoadSoundmaps`, `FCInstrumentManager::SetSoundmapPriorities`) |  |
+| `0x1028722f8` | ≤ 12 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSoundmapIdCol` | used only by code in this file | 9 functions (`FCInstrumentManager::StoreSoundmap`, `FCInstrumentManager::SetSoundmapPriorities`, …) |  |
+| `0x102872304` | ≤ 14 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSoundmapNameCol` | used only by code in this file | 3 functions (`FCInstrumentManager::StoreSoundmap`, `FCInstrumentManager::SetSoundmapPriorities`, …) |  |
+| `0x102872312` | ≤ 10 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSoundmapPluginIdCol` | used only by code in this file | 3 functions (`FCInstrumentManager::StoreSoundmap`, `FCInstrumentManager::SetSoundmapPriorities`, …) |  |
+| `0x10287231c` | ≤ 11 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSoundmapLibraryIdCol` | used only by code in this file | 3 functions (`FCInstrumentManager::StoreSoundmap`, `FCInstrumentManager::SetSoundmapPriorities`, …) |  |
+| `0x102872327` | ≤ 9 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSoundmapChannelsCol` | used only by code in this file | 1 function (`FCInstrumentManager::StoreSoundmap`) |  |
+| `0x102872330` | ≤ 9 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSoundmapPriorityCol` | used only by code in this file | 2 functions (`FCInstrumentManager::StoreSoundmap`, `FCInstrumentManager::SetSoundmapPriorities`) |  |
+| `0x102872339` | ≤ 14 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentIdCol` | used only by code in this file | 14 functions (`FCInstrumentManager::LoadInstrumentNames`, `FCInstrumentManager::GetFamiliesForInstrument`, …) |  |
+| `0x102872347` | ≤ 9 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSoundIdCol` | used only by code in this file | 6 functions (`FCInstrumentManager::StoreSounds`, `FCInstrumentManager::StoreInstrumentSounds`, …) |  |
+| `0x102872350` | ≤ 11 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSoundUuidCol` | used only by code in this file | 2 functions (`FCInstrumentManager::StoreSounds`, `FCInstrumentManager::GetSoundByUUID`) |  |
+| `0x10287235b` | ≤ 10 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSoundMappingOrderCol` | used only by code in this file | 1 function (`FCInstrumentManager::StoreInstrumentSounds`) |  |
+| `0x102872365` | ≤ 10 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSoundMappingDefaultCol` | used only by code in this file | 1 function (`FCInstrumentManager::StoreInstrumentSounds`) |  |
+| `0x10287236f` | ≤ 9 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSoundGroupIdCol` | used only by code in this file | 1 function (`FCInstrumentManager::StoreSoundGroups`) |  |
+| `0x102872378` | ≤ 10 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSoundGroupOrderCol` | used only by code in this file | 1 function (`FCInstrumentManager::StoreSoundGroups`) |  |
+| `0x102872382` | ≤ 16 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentUuidCol` | used only by code in this file | 2 functions (`FCInstrumentManager::GetInstrumentByID`, `FCInstrumentManager::GetInstrumentByUUID`) |  |
+| `0x102872392` | ≤ 16 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentNameCol` | used only by code in this file | 2 functions (`FCInstrumentManager::GetInstrumentByID`, `FCInstrumentManager::GetInstrumentByName`) |  |
+| `0x1028723a2` | ≤ 12 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentStaffStyleCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x1028723ae` | ≤ 13 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentNumberStyleCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x1028723bb` | ≤ 8 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentBracketStyleCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x1028723c3` | ≤ 15 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentNotationStyleCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x1028723d2` | ≤ 24 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentBaseUuidCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x1028723ea` | ≤ 7 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentClef1Col` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x1028723f1` | ≤ 7 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentClef2Col` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x1028723f8` | ≤ 7 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentClef3Col` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x1028723ff` | ≤ 10 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentTransclefCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x102872409` | ≤ 11 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentUseKeySigsCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x102872414` | ≤ 14 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentTranspositionCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x102872422` | ≤ 16 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentFretInstrumentCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x102872432` | ≤ 16 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentPercNoteCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x102872442` | ≤ 18 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentPercLayoutCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x102872454` | ≤ 17 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstrumentOtherAttrCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetInstrumentByID`) |  |
+| `0x102872465` | ≤ 10 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kStaffNameCol` | used only by code in this file | 1 function (`FCInstrumentManager::LoadInstrumentNames`) |  |
+| `0x10287246f` | ≤ 17 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kStaffAbbrCol` | used only by code in this file | 1 function (`FCInstrumentManager::LoadInstrumentNames`) |  |
+| `0x102872480` | ≤ 15 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kScoreOrderIdCol` | used only by code in this file | 1 function (`FCInstrumentManager::LoadScoreOrder`) |  |
+| `0x10287248f` | ≤ 17 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kScoreOrderUuidCol` | used only by code in this file | 1 function (`FCInstrumentManager::LoadScoreOrder`) |  |
+| `0x1028724a0` | ≤ 17 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kScoreOrderNameCol` | used only by code in this file | 1 function (`FCInstrumentManager::LoadScoreOrder`) |  |
+| `0x1028724b1` | ≤ 119 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectFamilyChildren` | used only by code in this file | 1 function (`FCInstrumentManager::GetFamiliesByParent`) |  |
+| `0x102872528` | ≤ 17 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kFamilyParentCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetFamiliesByParent`) |  |
+| `0x102872539` | ≤ 10 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kFamilyIdCol` | used only by code in this file | 4 functions (`FCInstrumentManager::GetFamiliesForInstrument`, `FCInstrumentManager::GetFamiliesByParent`, …) |  |
+| `0x102872543` | ≤ 188 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectFamilyById` | used only by code in this file | 1 function (`FCInstrumentManager::GetFamilyByID`) |  |
+| `0x1028725ff` | ≤ 12 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kFamilyUuidCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetFamilyByID`) |  |
+| `0x10287260b` | ≤ 12 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kFamilyNameCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetFamilyByID`) |  |
+| `0x102872617` | ≤ 17 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kFamilyOtherAttrCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetFamilyByID`) |  |
+| `0x102872628` | ≤ 12 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kFilterNameCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetFilters`) |  |
+| `0x102872634` | ≤ 10 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kFilterIdCol` | used only by code in this file | 2 functions (`FCInstrumentManager::GetFilters`, `FCInstrumentManager::IsInstrumentInFilter`) |  |
+| `0x10287263e` | ≤ 16 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstRangeExpertiseCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetRangeForInstrument`) |  |
+| `0x10287264e` | ≤ 14 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstRangeLowMidiNoteCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetRangeForInstrument`) |  |
+| `0x10287265c` | ≤ 15 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kInstRangeHighMidiNoteCol` | used only by code in this file | 1 function (`FCInstrumentManager::GetRangeForInstrument`) |  |
+| `0x10287266b` | ≤ 44 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kClearSoundmapPriorities` | used only by code in this file | 2 functions (`FCInstrumentManager::SetSoundmapPriorities`, `SetSoundmapPrioritiesInitialized`) |  |
+| `0x102872697` | ≤ 131 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectSoundmapID` | used only by code in this file | 1 function (`FCInstrumentManager::SetSoundmapPriorities`) |  |
+| `0x10287271a` | ≤ 85 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kUpdateSoundmapPriority` | used only by code in this file | 1 function (`FCInstrumentManager::SetSoundmapPriorities`) |  |
+| `0x10287276f` | ≤ 177 | `__TEXT,__const` | function-local static | file-local | `(anonymous namespace)::kSelectOrderedSoundmaps` | used only by code in this file | 1 function (`FCInstrumentManager::GetSoundmapPriorities`) |  |
+| `0x102872820` | ≤ 11 | `__TEXT,__const` | file-local static | file-local | `kInstrumentFilterPrintMusic` | used only by code in this file | 1 function (`FCInstrumentManager::GetFilters`) |  |
+| `0x10287282b` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FCInstrumentData` | most functions of `FCInstrumentData` are here |  | `16FCInstrumentData` |
+| `0x10287283e` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for IInstrumentData` | most functions of `IInstrumentData` are here |  | `15IInstrumentData` |
+| `0x1029022b0` | 144 | `__DATA_CONST,__const` | vtable | hidden | `vtable for IInstrumentData` | used by code in this file only | 4 functions (`FCInstrumentData::FCInstrumentData`, `FCInstrumentData::~FCInstrumentData`, …) | 1 group, 16 slots; see Classes |
+| `0x102902340` | 144 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FCInstrumentData` | used by code in this file only | 2 functions (`FCInstrumentData::FCInstrumentData`, `FCInstrumentData::~FCInstrumentData`) | 1 group, 16 slots; see Classes |
+| `0x1029023d0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for IInstrumentData` | most functions of `IInstrumentData` are here |  | no base |
+| `0x1029023e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FCInstrumentData` | most functions of `FCInstrumentData` are here |  | single base: `IInstrumentData` (public) |
+| `0x1029023f8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FamilyFilterIDPair` | used by code in this file only | 2 functions (`FCInstrumentManager::GetFamilyByID`, `std::__1::__tree<std::__1::__value_type<FamilyFilterIDPair, FCInstrumentFamily*>, std::__1::__map_value_compare<FamilyFilterIDPair, std::__1::__value_type<FamilyFilterIDPair, FCInstrumentFamily*>, std::__1::less<FamilyFilterIDPair>, true>, std::__1::allocator<std::__1::__value_type<FamilyFilterIDPair, FCInstrumentFamily*>>>::__emplace_unique_key_args<FamilyFilterIDPair, std::__1::pair<FamilyFilterIDPair, FCInstrumentFamily*>>`) | 1 group, 2 slots; see Classes |
+| `0x102b91c20` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `FCInstrumentManager::GetInstance()::manager` | static in `FCInstrumentManager::GetInstance()` | 1 function (`FCInstrumentManager::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b91c28` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for FCInstrumentManager::GetInstance()::manager` | static in `FCInstrumentManager::GetInstance()` | 1 function (`FCInstrumentManager::GetInstance`) | zero-filled |
+| `0x102b91c30` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `FCInstrumentManager::GetInstrumentByUUID(FinString const&, bool)::bGettingUnknownInst` | static in `FCInstrumentManager::GetInstrumentByUUID(FinString const&, bool)` | 1 function (`FCInstrumentManager::GetInstrumentByUUID`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b91c38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91c48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91c58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91c68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91c78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91c88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91c98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91ca8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91cb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91cc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91cd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91ce8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91cf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91d08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91d18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91d28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91d38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91d48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91d58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91d68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91d78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieSpec.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102bc5360` | ≤ 40 | `__DATA,__common` | qualified variable | hidden | `TieSpec::LinkNoOpAllMask` | used by code in this file only | 3 functions (`TieSpec::SetLinkState`, `TieSpec::GetLinkState`, …): read 32 at +0x0; write 16 at +0x0; write 8 at +0x10; write 8 at +0x16; read 8 at +0x20; write 8 at +0x20 | zero-filled |
+| `0x102bc5388` | ≤ 40 | `__DATA,__common` | qualified variable | hidden | `TieSpec::LinkAllMask` | used by code in this file only | 3 functions (`TieSpec::SaveTieSpecByIncidentForPart`, `TieSpec::SetLinkState`, …): read 32 at +0x0; write 16 at +0x0; write 8 at +0x10; write 8 at +0x16; read 8 at +0x20; write 8 at +0x20 | zero-filled |
+| `0x102bc53b0` | ≤ 40 | `__DATA,__common` | qualified variable | hidden | `TieSpec::LinkNoneMask` | most functions of `TieSpec` are here | 37 functions (`TieSpec::SetNoteID`, `TieSpec::SetXStart`, …): read 32 at +0x0; write 2 at +0x0; write 8 at +0x0; write 8 at +0x2; write 4 at +0x8; write 8 at +0xc; … | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `IInstrumentData`
+
+Vtable `0x1029022b0`, 144 bytes, 1 group(s), 16 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `IInstrumentData::~IInstrumentData()` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 1 | function `IInstrumentData::~IInstrumentData()` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 2 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 3 | function `IInstrumentData::GetAbbreviatedName() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 4 | function `IInstrumentData::GetAbbreviatedName() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 5 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 6 | function `IInstrumentData::GetRawTransposition() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 7 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 8 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 9 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 10 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 11 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 12 | function `IInstrumentData::GetAbbreviatedName() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 13 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 14 | function `IInstrumentData::GetAbbreviatedName() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 15 | function `IInstrumentData::GetAbbreviatedName() const` | [491](491-TieSpec.cpp.md) |
+
+</details>
+### `FCInstrumentData`
+
+Vtable `0x102902340`, 144 bytes, 1 group(s), 16 slot(s). Typeinfo: single base: `IInstrumentData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FCInstrumentData::~FCInstrumentData()` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 1 | function `FCInstrumentData::~FCInstrumentData()` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 2 | function `FCInstrumentData::IsMultiStaff() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 3 | function `FCInstrumentData::GetStaffOrGroupName() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 4 | function `FCInstrumentData::GetAbbreviatedName() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 5 | function `FCInstrumentData::GetDefaultClef(int) const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 6 | function `FCInstrumentData::GetRawTransposition() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 7 | function `FCInstrumentData::GetUseKeySigs() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 8 | function `FCInstrumentData::GetTransposedClef() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 9 | function `FCInstrumentData::GetNotationStyle() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 10 | function `FCInstrumentData::GetSingleLineStaff() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 11 | function `FCInstrumentData::GetShowNoteColors() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 12 | function `FCInstrumentData::GetFretInstrument() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 13 | function `FCInstrumentData::GetUseTabLetters() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 14 | function `FCInstrumentData::GetPercNote() const` | [491](491-TieSpec.cpp.md) |
+| 0 (0) | 15 | function `FCInstrumentData::GetPercLayout() const` | [491](491-TieSpec.cpp.md) |
+
+</details>
+### `FamilyFilterIDPair`
+
+Vtable `0x1029023f8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>

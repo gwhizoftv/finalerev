@@ -13,6 +13,9 @@
 | Linkage | hidden 104, file-local 30 |
 | Main owners | `TieOptions` 44, `std::__1` 17, `TieControlStyle` 8, `MarkupReaderForEnum` 5, `TieControlPoint` 5 |
 | Cold parts at the end of the code | 5 (180 bytes) |
+| Data placed here | 45 objects: file-local static 21, qualified variable 5, static member 19 |
+| Data bytes | 0 exact, plus at most 1,272 more |
+| Exception tables | 45 (2,672 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -159,10 +162,62 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b09c90` | 36 | cold clone | file-local | `TieOptions::CreateTieOptions(MarkupElement const&, void*) (.cold.1)`<br>part of `0x1001b4358` |
 | `0x100b09cb4` | 36 | cold clone | file-local | `TieOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.1)`<br>part of `0x1001b4610` |
 | `0x100b09cd8` | 36 | cold clone | file-local | `TieOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) (.cold.2)`<br>part of `0x1001b4610` |
 | `0x100b09cfc` | 36 | cold clone | file-local | `TieOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&) (.cold.1)`<br>part of `0x1001b57a0` |
 | `0x100b09d20` | 36 | cold clone | file-local | `TieOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x1001b5a58` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1029e5988` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5998` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e59a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e59b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e59c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e59d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e59e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e59f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5a08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5a18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5a28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5a38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5a48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5a58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5a68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5a78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5a88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5a98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5aa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5ab8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e5ac8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TieOptions.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102bbc830` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `TieOptionsTags::instance` | used by code in this file only | 1 function (`TieOptionsTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbc838` | ≤ 24 | `__DATA,__common` | static member | hidden | `TieConnectStyleIndexMarkup::m_markupMap` | used by code in this file only | 2 functions (`TieOptions::SetTieConnectStyle`, `__GLOBAL__sub_I_TieOptions.cpp`) | zero-filled |
+| `0x102bbc850` | ≤ 24 | `__DATA,__common` | static member | hidden | `TieControlStyleIndexMarkup::m_markupMap` | used by code in this file only | 2 functions (`TieOptions::SetTieControlStyle`, `__GLOBAL__sub_I_TieOptions.cpp`) | zero-filled |
+| `0x102bbc868` | ≤ 24 | `__DATA,__common` | static member | hidden | `TieSecondsPlacementMarkup::m_markupMap` | used by code in this file only | 2 functions (`TieOptions::SetSecondsPlacement`, `__GLOBAL__sub_I_TieOptions.cpp`) | zero-filled |
+| `0x102bbc880` | ≤ 48 | `__DATA,__common` | static member | hidden | `TieSecondsPlacementMarkup::m_markupEnumReader` | most functions of `TieSecondsPlacementMarkup` are here | 3 functions (`TieOptions::SetSecondsPlacement`, `__GLOBAL__sub_I_TieOptions.cpp`, …) | zero-filled |
+| `0x102bbc8b0` | ≤ 24 | `__DATA,__common` | static member | hidden | `TieDirectionMarkup::m_markupMap` | used by code in this file only | 2 functions (`TieOptions::SetChordTieDirType`, `__GLOBAL__sub_I_TieOptions.cpp`) | zero-filled |
+| `0x102bbc8c8` | ≤ 48 | `__DATA,__common` | static member | hidden | `TieDirectionMarkup::m_markupEnumReader` | most functions of `TieDirectionMarkup` are here | 3 functions (`TieOptions::SetChordTieDirType`, `__GLOBAL__sub_I_TieOptions.cpp`, …) | zero-filled |
+| `0x102bbc8f8` | ≤ 24 | `__DATA,__common` | static member | hidden | `TieMixedStemMarkup::m_markupMap` | used by code in this file only | 2 functions (`TieOptions::SetMixedStemDirection`, `__GLOBAL__sub_I_TieOptions.cpp`) | zero-filled |
+| `0x102bbc910` | ≤ 48 | `__DATA,__common` | static member | hidden | `TieMixedStemMarkup::m_markupEnumReader` | most functions of `TieMixedStemMarkup` are here | 3 functions (`TieOptions::SetMixedStemDirection`, `__GLOBAL__sub_I_TieOptions.cpp`, …) | zero-filled |
+| `0x102bbc940` | ≤ 24 | `__DATA,__common` | static member | hidden | `TieSpecialPosModeMarkup::m_markupMap` | used by code in this file only | 2 functions (`TieOptions::SetSpecialPosMode`, `__GLOBAL__sub_I_TieOptions.cpp`) | zero-filled |
+| `0x102bbc958` | ≤ 48 | `__DATA,__common` | static member | hidden | `TieSpecialPosModeMarkup::m_markupEnumReader` | most functions of `TieSpecialPosModeMarkup` are here | 3 functions (`TieOptions::SetSpecialPosMode`, `__GLOBAL__sub_I_TieOptions.cpp`, …) | zero-filled |
+| `0x102bbc988` | ≤ 24 | `__DATA,__common` | static member | hidden | `TieInsetStyleMarkup::m_markupMap` | used by code in this file only | 2 functions (`TieOptions::SetInsetStyle`, `__GLOBAL__sub_I_TieOptions.cpp`) | zero-filled |
+| `0x102bbc9a0` | ≤ 48 | `__DATA,__common` | static member | hidden | `TieInsetStyleMarkup::m_markupEnumReader` | most functions of `TieInsetStyleMarkup` are here | 3 functions (`TieOptions::SetInsetStyle`, `__GLOBAL__sub_I_TieOptions.cpp`, …) | zero-filled |
+| `0x102bbc9d0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `TieConnectStyle::markupReader` | most functions of `TieConnectStyle` are here | 3 functions (`TieOptions::SetTieConnectStyle`, `__GLOBAL__sub_I_TieOptions.cpp`, …) | zero-filled |
+| `0x102bbca18` | ≤ 24 | `__DATA,__common` | static member | hidden | `TieConnectStyle::m_markupMap` | used by code in this file only | 2 functions (`TieConnectStyle::GetTieConnectStyleSetterFromTag`, `__GLOBAL__sub_I_TieOptions.cpp`) | zero-filled |
+| `0x102bbca30` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `TieOptions::markupReader` | most functions of `TieOptions` are here | 3 functions (`TieOptions::CreateTieOptions`, `__GLOBAL__sub_I_TieOptions.cpp`, …) | zero-filled |
+| `0x102bbca78` | ≤ 24 | `__DATA,__common` | static member | hidden | `TieOptions::m_markupMap` | used by code in this file only | 2 functions (`TieOptions::GetTieOptionsSetterFromTag`, `__GLOBAL__sub_I_TieOptions.cpp`) | zero-filled |
+| `0x102bbca90` | ≤ 64 | `__DATA,__common` | static member | hidden | `TieOptions::s_kDefaultControlStyles` | most functions of `TieOptions` are here | 3 functions (`TieOptions::Reset`, `__GLOBAL__sub_I_TieOptions.cpp`, …): read 32 at +0x0; write 32 at +0x0; read 16 at +0x20; write 16 at +0x20; read 8 at +0x30; write 8 at +0x30 | zero-filled |
+| `0x102bbcad0` | ≤ 48 | `__DATA,__common` | static member | hidden | `TieOptions::s_kDefaultConnectStyles` | most functions of `TieOptions` are here | 3 functions (`TieOptions::Reset`, `__GLOBAL__sub_I_TieOptions.cpp`, …): read 32 at +0x0; write 32 at +0x0; read 16 at +0x20; write 16 at +0x20 | zero-filled |
+| `0x102bbcb00` | ≤ 24 | `__DATA,__common` | static member | hidden | `TieOptions::s_libIOItems` | used by code in this file only | 4 functions (`TieOptions::InitializeLibIOList`, `TieOptions::ReadLibRecord`, …): write 16 at +0x0; read 8 at +0x8; read 8 at +0x10; write 8 at +0x10 | zero-filled |
+| `0x102bbcb18` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `TieControlPoint::markupReader` | most functions of `TieControlPoint` are here | 2 functions (`__GLOBAL__sub_I_TieOptions.cpp`, `MarkupReaderForTagBase::PopulateMoveMapsForAllTags`) | zero-filled |
+| `0x102bbcb60` | ≤ 24 | `__DATA,__common` | static member | hidden | `TieControlPoint::m_markupMap` | used by code in this file only | 2 functions (`TieControlPoint::GetTieControlPointSetterFromTag`, `__GLOBAL__sub_I_TieOptions.cpp`) | zero-filled |
+| `0x102bbcb78` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `TieControlStyle::markupReader` | most functions of `TieControlStyle` are here | 3 functions (`TieOptions::SetTieControlStyle`, `__GLOBAL__sub_I_TieOptions.cpp`, …) | zero-filled |
+| `0x102bbcbc0` | ≤ 24 | `__DATA,__common` | static member | hidden | `TieControlStyle::m_markupMap` | used by code in this file only | 2 functions (`TieControlStyle::GetTieControlStyleSetterFromTag`, `__GLOBAL__sub_I_TieOptions.cpp`) | zero-filled |

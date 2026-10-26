@@ -13,6 +13,9 @@
 | Linkage | hidden 213, file-local 42 |
 | Main owners | (unqualified) 54, `SMART_TOOL_VARS` 49, `LOGSHAPE` 30, `ftool::SmartShapesTool` 28, `TERMTRACK` 7 |
 | Cold parts at the end of the code | 31 (1,116 bytes) |
+| Data placed here | 93 objects: file-local static 34, function-local static 3, guard variable 3, qualified variable 2, typeinfo 16, typeinfo name 19, vtable 16 |
+| Data bytes | 2,782 exact, plus at most 712 more |
+| Exception tables | 75 (5,172 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -280,7 +283,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0b27c` | 36 | cold clone | file-local | `SegmentDragHelper::UpdateTrackMouseCallback(int, int) (.cold.1)`<br>part of `0x1002333f8` |
 | `0x100b0b2a0` | 36 | cold clone | file-local | `LOGSHAPE::UpdateLogShape(LOGSHAPE&, bool, bool, bool, bool) (.cold.1)`<br>part of `0x100234020` |
@@ -313,3 +316,490 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0b66c` | 36 | cold clone | file-local | `BREAKTRACK::UpdateTrackMouseCallback() (.cold.1)`<br>part of `0x100247970` |
 | `0x100b0b690` | 36 | cold clone | file-local | `CTLPTTRACK::UpdateTrackMouseCallback() (.cold.1)`<br>part of `0x100247e18` |
 | `0x100b0b6b4` | 36 | cold clone | file-local | `WHOLESHAPEDRAG::WHOLESHAPEDRAG(ECNTL) (.cold.1)`<br>part of `0x100249d8c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285b642` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for SegmentDragHelper` | most functions of `SegmentDragHelper` are here |  | `17SegmentDragHelper` |
+| `0x10285b656` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::SmartLineStylesSelectDialog` | lies between data placed in this file (other evidence, “most functions of `edlg::SmartLineStylesSelectDialog` are here”, pointed to range 314) |  | `N4edlg27SmartLineStylesSelectDialogE` |
+| `0x10285b67b` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::SmartShapesTool` | most functions of `ftool::SmartShapesTool` are here |  | `N5ftool15SmartShapesToolE` |
+| `0x10285b695` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TERMTRACK` | most functions of `TERMTRACK` are here |  | `9TERMTRACK` |
+| `0x10285b6a0` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for SSTRACKMOUSE` | most functions of `SSTRACKMOUSE` are here |  | `12SSTRACKMOUSE` |
+| `0x10285b6af` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for BREAKTRACK` | most functions of `BREAKTRACK` are here |  | `10BREAKTRACK` |
+| `0x10285b6bc` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CTLPTTRACK` | most functions of `CTLPTTRACK` are here |  | `10CTLPTTRACK` |
+| `0x10285b6c9` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for SegmentDragger` | most functions of `SegmentDragger` are here |  | `14SegmentDragger` |
+| `0x10285b6da` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for AUTO_ATTACH_DATA` | lies between data placed in this file (other evidence, “most functions of `AUTO_ATTACH_DATA` are here”, pointed to range 72) |  | `16AUTO_ATTACH_DATA` |
+| `0x10285b6ee` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for WHOLESHAPEDRAG` | most functions of `WHOLESHAPEDRAG` are here |  | `14WHOLESHAPEDRAG` |
+| `0x10285b701` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for SmartShapeAuxData` | most functions of `SmartShapeAuxData` are here |  | `17SmartShapeAuxData` |
+| `0x10285b716` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for UpdateRectList` | lies between data placed in this file (other evidence, “most functions of `UpdateRectList` are here”, pointed to range 308) |  | `14UpdateRectList` |
+| `0x10285b729` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SegDragInfo>` | most functions of `FinVector<SegDragInfo>` are here |  | `9FinVectorI11SegDragInfoE` |
+| `0x10285b743` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<CENTERINFO>` | most functions of `FinVector<CENTERINFO>` are here |  | `9FinVectorI10CENTERINFOE` |
+| `0x10285b75c` | 42 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::Articulation_Object>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edraw::Articulation_Object>` are here”, pointed to range 371) |  | `9FinVectorIN5edraw19Articulation_ObjectEE` |
+| `0x10285b787` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinUpdater` | most functions of `FinUpdater` are here |  | `10FinUpdater` |
+| `0x10285b794` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TM_MOUSECLICK_DATA` | lies between data placed in this file (other evidence, “most functions of `TM_MOUSECLICK_DATA` are here”, pointed to range 27) |  | `18TM_MOUSECLICK_DATA` |
+| `0x10285b7ac` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SYSDRAW>` | most functions of `FinVector<SYSDRAW>` are here |  | `9FinVectorI7SYSDRAWE` |
+| `0x10285b7c4` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<TabListRec>` | most functions of `FinVector<TabListRec>` are here |  | `9FinVectorI10TabListRecE` |
+| `0x1028da7d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for SegmentDragHelper` | used by code in this file only | 2 functions (`ftool::SmartShapesTool::DoDragItemHandler`, `ftool::SmartShapesTool::DoDragItemDoneHandler`) | single base: `FinDragHelper` (public) |
+| `0x1028da7f0` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TERMTRACK` | used by code in this file only | 3 functions (`SMART_TOOL_VARS::EditTerminator`, `SMART_TOOL_VARS::EditNewShape`, …) | 1 group, 13 slots; see Classes |
+| `0x1028da868` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for BREAKTRACK` | used by code in this file only | 1 function (`SMART_TOOL_VARS::EditBreak`) | 1 group, 13 slots; see Classes |
+| `0x1028da8e0` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CTLPTTRACK` | used by code in this file only | 1 function (`SMART_TOOL_VARS::EditControlPts`) | 1 group, 13 slots; see Classes |
+| `0x1028da958` | 368 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::SmartLineStylesSelectDialog` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 314) | 1 function (`edlg::SmartLineStylesSelectionDialog`) | 1 group, 44 slots; see Classes |
+| `0x1028daac8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::SmartLineStylesSelectDialog` | lies between data placed in this file (other evidence, “most functions of `edlg::SmartLineStylesSelectDialog` are here”, pointed to range 314) |  | single base: `edlg::SelectDialog` (public) |
+| `0x1028daae0` | 600 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::SmartShapesTool` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 2) | 1 function (`ftool::FinaleToolManager::FinaleToolManager`) | 1 group, 73 slots; see Classes |
+| `0x1028dad38` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::SmartShapesTool` | most functions of `ftool::SmartShapesTool` are here |  | single base: `ftool::FinaleTool` (public) |
+| `0x1028dad50` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for SSTRACKMOUSE` | most functions of `SSTRACKMOUSE` are here |  | single base: `FinObjectDragger` (public) |
+| `0x1028dad68` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TERMTRACK` | most functions of `TERMTRACK` are here |  | single base: `SSTRACKMOUSE` (public) |
+| `0x1028dad80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for BREAKTRACK` | most functions of `BREAKTRACK` are here |  | single base: `SSTRACKMOUSE` (public) |
+| `0x1028dad98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CTLPTTRACK` | most functions of `CTLPTTRACK` are here |  | single base: `SSTRACKMOUSE` (public) |
+| `0x1028dadb0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for SegmentDragHelper` | used by code in this file only | 3 functions (`ftool::SmartShapesTool::DoDragItemPrepareHandler`, `SegmentDragger::SegmentDragger`, …) | 1 group, 4 slots; see Classes |
+| `0x1028dade0` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for SegmentDragger` | used by code in this file only | 4 functions (`SMART_TOOL_VARS::EditPosition`, `SegmentDragger::~SegmentDragger`, …) | 1 group, 13 slots; see Classes |
+| `0x1028dae58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for SegmentDragger` | most functions of `SegmentDragger` are here |  | single base: `FinObjectDragger` (public) |
+| `0x1028dae70` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for AUTO_ATTACH_DATA` | used by code in this file only | 1 function (`LOGSHAPE::AutoEntryAttach`) | 1 group, 4 slots; see Classes |
+| `0x1028daea0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for AUTO_ATTACH_DATA` | lies between data placed in this file (other evidence, “most functions of `AUTO_ATTACH_DATA` are here”, pointed to range 72) |  | single base: `IterateEntryRptFunctor` (public) |
+| `0x1028daeb8` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for WHOLESHAPEDRAG` | used by code in this file only | 1 function (`WHOLESHAPEDRAG::WHOLESHAPEDRAG`) | 1 group, 13 slots; see Classes |
+| `0x1028daf30` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for WHOLESHAPEDRAG` | most functions of `WHOLESHAPEDRAG` are here |  | single base: `FinObjectDragger` (public) |
+| `0x1028daf48` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for SmartShapeAuxData` | used by code in this file only | 9 functions (`SegmentDragHelper::UpdateStartDrag`, `SMART_TOOL_VARS::SmartShape_KeyDownTask`, …) | 1 group, 5 slots; see Classes |
+| `0x1028daf80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for SmartShapeAuxData` | used by code in this file only | 1 function (`SmartShapeAuxData::operator=`) | single base: `SelectionHandleAuxData` (public) |
+| `0x1028daf98` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SegDragInfo>` | used by code in this file only | 5 functions (`ftool::SmartShapesTool::DoDragItemPrepareHandler`, `FinVector<SegDragInfo>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028dafc0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SegDragInfo>` | most functions of `FinVector<SegDragInfo>` are here |  | no base |
+| `0x1028dafd0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<CENTERINFO>` | used by code in this file only | 5 functions (`ResyncSmartShape`, `FinVector<CENTERINFO>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028daff8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<CENTERINFO>` | most functions of `FinVector<CENTERINFO>` are here |  | no base |
+| `0x1028db008` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinUpdater` | used by code in this file only | 2 functions (`FinUpdater::FinUpdater`, `FinUpdater::~FinUpdater`) | 1 group, 2 slots; see Classes |
+| `0x1028db028` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinUpdater` | most functions of `FinUpdater` are here |  | single base: `FinEditor` (public) |
+| `0x1028db040` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for SSTRACKMOUSE` | used by code in this file only | 1 function (`SSTRACKMOUSE::SSTRACKMOUSE`) | 1 group, 13 slots; see Classes |
+| `0x1028db0b8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SYSDRAW>` | used by code in this file only | 5 functions (`FinVector<SYSDRAW>::~FinVector`, `ResyncSmartShape`, …) | 1 group, 3 slots; see Classes |
+| `0x1028db0e0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SYSDRAW>` | most functions of `FinVector<SYSDRAW>` are here |  | no base |
+| `0x1028db0f0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<TabListRec>` | used by code in this file only | 3 functions (`SMART_TOOL_VARS::SmartShape_KeyDownTask`, `FinVector<TabListRec>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028db118` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<TabListRec>` | most functions of `FinVector<TabListRec>` are here |  | no base |
+| `0x102954fa0` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `SmartShapeSnapOnBeatAttach` | used only by code in this file | 6 functions (`GetSmartShapeSnapOnBeatAttach`, `SetSmartShapeSnapOnBeatAttach`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102954fa8` | ≤ 104 | `__DATA,__data` | function-local static | hidden | `FinVector<edraw::NOTEREPORT>::operator[](int)::dummy` | static in `FinVector<edraw::NOTEREPORT>::operator[](int)` | 1 function (`FinVector<edraw::NOTEREPORT>::operator[]`): write 8 at +0x0; write 16 at +0x8; write 16 at +0x18; write 4 at +0x28; write 8 at +0x2c; write 8 at +0x34; … |  |
+| `0x102955010` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<edraw::NOTEREPORT>::operator[](int)::dummy` | static in `FinVector<edraw::NOTEREPORT>::operator[](int)` | 1 function (`FinVector<edraw::NOTEREPORT>::operator[]`) |  |
+| `0x102955018` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<EOBJID>::operator[](int)::dummy` | static in `FinVector<EOBJID>::operator[](int)` | 1 function (`FinVector<EOBJID>::operator[]`): write 8 at +0x0; write 4 at +0x4 |  |
+| `0x102955020` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<EOBJID>::operator[](int)::dummy` | static in `FinVector<EOBJID>::operator[](int)` | 1 function (`FinVector<EOBJID>::operator[]`) |  |
+| `0x1029e9a20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `registeredPlaybackEventListener` | used only by code in this file | 4 functions (`SetPlaybackEventListener`, `NotifyPlaybackCalled`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x1029e9a30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029e9a40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9a50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9a60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9a70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9a80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9a90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9aa0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9ab0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9ac0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9ad0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9ae0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9af0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9b00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9b10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9b20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9b30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9b40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9b50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9b60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9b70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9b80` | ≤ 28 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SMRTROTS.CPP`) | zero-filled |
+| `0x1029e9b9c` | ≤ 20 | `__DATA,__bss` | file-local static | file-local | `CurrentMusicRect` | used only by code in this file | 2 functions (`SmartShapeToolInit`, `__GLOBAL__sub_I_SMRTROTS.CPP`): write 16 at +0x0 | zero-filled |
+| `0x1029e9bb0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `SmartShapeAttachMode` | used only by code in this file | 6 functions (`ftool::SmartShapesTool::DoAdjustMenusHandler`, `DoSmartShapeMenuCommand`, …): write 16 at +0x0; read 4 at +0x4; write 8 at +0x10 | zero-filled |
+| `0x1029e9bc8` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `ToolIsHidden` | used only by code in this file | 23 functions (`LOGSHAPE::UpdateLogShape`, `SMART_TOOL_VARS::EndEditPosition`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029e9bc9` | ≤ 7 | `__DATA,__bss` | file-local static | file-local | `DrawWordExtensions` | used only by code in this file | 13 functions (`ftool::SmartShapesTool::DoToolInitHandler`, `SmartShapeToolInit`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029e9bd0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `pSSM` | used only by code in this file | 34 functions (`SmartShapeToolInit`, `ftool::SmartShapesTool::DoToolExitHandler`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x1029e9bd8` | ≤ 2 | `__DATA,__bss` | file-local static | file-local | `LoggedSSysID` | used only by code in this file | 6 functions (`SmartShapeToolInit`, `SMART_TOOL_VARS::SmartShape_MouseClickTask`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x1029e9bda` | ≤ 2 | `__DATA,__bss` | file-local static | file-local | `LoggedShapeNum` | used only by code in this file | 7 functions (`SmartShapeToolInit`, `SMART_TOOL_VARS::SmartShape_MouseClickTask`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x1029e9bdc` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `LoggedCenterShape` | used only by code in this file | 5 functions (`SmartShapeToolInit`, `SMART_TOOL_VARS::SmartShape_MouseClickTask`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x1029e9be0` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `gShowMetaShapeSave` | used only by code in this file | 6 functions (`SMART_TOOL_VARS::SmartShape_KeyDownTask`, `GetShowMetaShapeSaveTriState`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x1029e9be4` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `DocID` | used only by code in this file | 2 functions (`SmartShapeToolInit`, `ftool::SmartShapesTool::DoToolExitHandler`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x1029e9be8` | ≤ 56 | `__DATA,__bss` | function-local static | file-local | `GetSmartShapeAttachmentLine()::al` | static in `GetSmartShapeAttachmentLine()` | 16 functions (`SegmentDragHelper::UpdateStartDrag`, `LOGSHAPE::UpdateLogShape`, …): write 8 at +0x0 | zero-filled |
+| `0x1029e9c20` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for GetSmartShapeAttachmentLine()::al` | static in `GetSmartShapeAttachmentLine()` | 1 function (`GetSmartShapeAttachmentLine`) | zero-filled |
+| `0x102bbdcc0` | ≤ 48 | `__DATA,__common` | qualified variable | hidden | `SMART_TOOL_VARS::mSelTable` | used by code in this file only | 5 functions (`LOGSHAPE::UpdateLogShape`, `LOGSHAPE::UpdateLogPartCode`, …) | zero-filled |
+| `0x102bbdcf0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `SMART_TOOL_VARS::isCreatingShapeWithAttachmentLines` | used by code in this file only | 4 functions (`AdjustBeatAttachedTermPt`, `LOGSHAPE::UpdateLogPartCode`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `TERMTRACK`
+
+Vtable `0x1028da7f0`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `SSTRACKMOUSE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TERMTRACK::~TERMTRACK()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `TERMTRACK::~TERMTRACK()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `TERMTRACK::UpdateStartDrag()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 11 | function `TERMTRACK::UpdateEndDrag()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 12 | function `TERMTRACK::UpdateTrackMouseCallback()` | [129](129-SMRTROTS.CPP.md) |
+
+</details>
+### `BREAKTRACK`
+
+Vtable `0x1028da868`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `SSTRACKMOUSE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BREAKTRACK::~BREAKTRACK()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `BREAKTRACK::~BREAKTRACK()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `BREAKTRACK::UpdateStartDrag()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 11 | function `BREAKTRACK::UpdateEndDrag()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 12 | function `BREAKTRACK::UpdateTrackMouseCallback()` | [129](129-SMRTROTS.CPP.md) |
+
+</details>
+### `CTLPTTRACK`
+
+Vtable `0x1028da8e0`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `SSTRACKMOUSE` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BREAKTRACK::~BREAKTRACK()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `BREAKTRACK::~BREAKTRACK()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `BREAKTRACK::UpdateStartDrag()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 11 | function `BREAKTRACK::UpdateEndDrag()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 12 | function `CTLPTTRACK::UpdateTrackMouseCallback()` | [129](129-SMRTROTS.CPP.md) |
+
+</details>
+### `edlg::SmartLineStylesSelectDialog`
+
+Vtable `0x1028da958`, 368 bytes, 1 group(s), 44 slot(s). Typeinfo: single base: `edlg::SelectDialog` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edlg::ArticSelectDialog::~ArticSelectDialog()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `edlg::ArticSelectDialog::~ArticSelectDialog()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | function `edlg::SelectDialog::InitControlBindings()` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 4 | function `edlg::SmartLineStylesSelectDialog::InitZoomSettings()` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 5 | function `edlg::SelectDialog::SetCurrentZoom(int)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 6 | function `edlg::SmartLineStylesSelectDialog::SetWindowZoom(int)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 7 | function `edlg::SmartLineStylesSelectDialog::GetWindowZoom() const` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 8 | function `edlg::SmartLineStylesSelectDialog::SaveWindowPos()` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 9 | function `edlg::SmartLineStylesSelectDialog::SetWindowPos()` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 10 | function `edlg::SelectDialog::InitShSelDlg(EDLG, bool)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 11 | function `edlg::SelectDialog::DrawItems(short, short) const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 12 | function `edlg::SelectDialog::SelectItem(EHPOINT const&)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 13 | function `edlg::SelectDialog::CmperExists(SelectionDialogItem const&)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 14 | function `edlg::SelectDialog::HiliteItem(int) const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 15 | function `edlg::SelectDialog::CreateCmperListSub()` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 16 | function `edlg::SelectDialog::UpdateCmperListAfterCreate(SelectionDialogItem const&)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 17 | function `edlg::SelectDialog::AddCmperToList(SelectionDialogItem const&, SelectionDialogItem const&)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 18 | function `edlg::SelectDialog::IndexToCMPER(int) const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 19 | function `edlg::SelectDialog::CMPERToIndex(SelectionDialogItem const&) const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 20 | function `edlg::SelectDialog::SelectionChanged() const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 21 | function `edlg::SelectDialog::UpdateCommonControls(int) const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 22 | function `edlg::SelectDialog::HandleMoveItem(bool)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 23 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 24 | function `edlg::SelectDialog::HandleSwapItem(SelectionDialogItem const&, SelectionDialogItem const&)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 25 | function `edlg::SelectDialog::HandleDeleteSub(EWND, SelectionDialogItem const&, bool&, DeleteAction&)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 26 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 27 | function `edlg::SelectDialog::HandleDuplicateSub(SelectionDialogItem const&, SelectionDialogItem&)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 28 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 29 | function `edlg::SmartLineStylesSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 30 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 31 | function `edlg::SelectDialog::HandleCommandMessage(int, int)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 32 | function `edlg::SelectDialog::HandleKeyDown(long, long)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 33 | function `edlg::SelectDialog::GetNumberItemsSelected(bool) const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 34 | function `edlg::SelectDialog::GetDialogID() const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 35 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 36 | function `edlg::SmartLineStylesSelectDialog::GetTag() const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 37 | function `edlg::SelectDialog::InitItemsSub()` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 38 | function `edlg::SelectDialog::GetInitialIndex(SelectionDialogItem const&)` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 39 | function `edlg::SmartLineStylesSelectDialog::DrawObjectInRect(int, SelectionDialogItem const&, EHRECT&) const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 40 | function `edlg::SmartLineStylesSelectDialog::SwapMetaTools(SelectionDialogItem const&, SelectionDialogItem const&) const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 41 | function `edlg::SmartLineStylesSelectDialog::DeleteMetaTool(SelectionDialogItem const&, int) const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 42 | function `edlg::SmartLineStylesSelectDialog::GetGridSize(int&, int&) const` | [314](314-SelectDialog.cpp.md) |
+| 0 (0) | 43 | function `edlg::SelectDialog::CountObjects() const` | [314](314-SelectDialog.cpp.md) |
+
+</details>
+### `ftool::SmartShapesTool`
+
+Vtable `0x1028daae0`, 600 bytes, 1 group(s), 73 slot(s). Typeinfo: single base: `ftool::FinaleTool` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::FinaleTool::SendMessage(FINTOOLMSG, long)` | [475](475-ToolManager.cpp.md) |
+| 0 (0) | 1 | function `ftool::FinaleTool::DoActivateAppHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 2 | function `ftool::FinaleTool::DoDeactivateAppHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 3 | function `ftool::SmartShapesTool::DoAdjustMenusHandler(EMENU const&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 4 | function `ftool::FinaleTool::DoAltToolInitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 5 | function `ftool::FinaleTool::DoAltToolExitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 6 | function `ftool::FinaleTool::DoBaselineTrackPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 7 | function `ftool::FinaleTool::DoBaselineTrackDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 8 | function `ftool::FinaleTool::DoBuildPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 9 | function `ftool::FinaleTool::DoBuildDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 10 | function `ftool::FinaleTool::DoChangeViewStyleHandler(ViewStyle::Style)` | [2](002-findata.cpp.md) |
+| 0 (0) | 11 | function `ftool::FinaleTool::DoClickPlayPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 12 | function `ftool::FinaleTool::DoClickPlayDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 13 | function `ftool::SmartShapesTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 14 | function `ftool::SmartShapesTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 15 | function `ftool::SmartShapesTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 16 | function `ftool::FinaleTool::DoKeyUpHandler(TM_KEYDOWN_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 17 | function `ftool::FinaleTool::DoKeyDownCommandHandler(unsigned int const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 18 | function `ftool::FinaleTool::DoKeyDownSearchHandler(TM_KEYDOWN_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 19 | function `ftool::FinaleTool::DoLayerChangePrepareHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 20 | function `ftool::FinaleTool::DoLayerChangeDoneHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 21 | function `ftool::SmartShapesTool::DoMenuHandler(TM_MENU_DATA const&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 22 | function `ftool::FinaleTool::DoMenuDoneHandler(TM_MENU_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 23 | function `ftool::SmartShapesTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 24 | function `ftool::FinaleTool::DoInitMidiHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 25 | function `ftool::FinaleTool::DoExitMidiHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 26 | function `ftool::SmartShapesTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 27 | function `ftool::FinaleTool::DoOptionClickHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 28 | function `ftool::SmartShapesTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 29 | function `ftool::FinaleTool::DoMouseEnteredWindowHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 30 | function `ftool::FinaleTool::DoMouseExitedWindowHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 31 | function `ftool::SmartShapesTool::DoPaletteClickHandler(unsigned int)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 32 | function `ftool::SmartShapesTool::DoPaletteDoubleClickHandler(unsigned int)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 33 | function `ftool::FinaleTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 34 | function `ftool::FinaleTool::DoRedoDoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 35 | function `ftool::FinaleTool::DoRedoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 36 | function `ftool::FinaleTool::DoRegionChangePrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 37 | function `ftool::FinaleTool::DoRegionChangeDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 38 | function `ftool::FinaleTool::DoSaveFilePrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 39 | function `ftool::FinaleTool::DoScrollHandler(bool)` | [2](002-findata.cpp.md) |
+| 0 (0) | 40 | function `ftool::SmartShapesTool::DoSelectAllHandler()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 41 | function `ftool::SmartShapesTool::DoSelectItemHandler(edraw::HitList_Item const&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 42 | function `ftool::FinaleTool::DoSelectToolSwitchHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 43 | function `ftool::SmartShapesTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 44 | function `ftool::SmartShapesTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 45 | function `ftool::SmartShapesTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 46 | function `ftool::SmartShapesTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 47 | function `ftool::SmartShapesTool::DoDeleteHandler(edraw::HitList_Item const&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 48 | function `ftool::SmartShapesTool::DoClearHandler(edraw::HitList_Item const&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 49 | function `ftool::SmartShapesTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 50 | function `ftool::SmartShapesTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 51 | function `ftool::SmartShapesTool::DoWordExtDisplayInitHandler()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 52 | function `ftool::SmartShapesTool::DoWordExtEditInitHandler()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 53 | function `ftool::SmartShapesTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 54 | function `ftool::SmartShapesTool::DoPostUpdateHandler()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 55 | function `ftool::SmartShapesTool::DoSetCursorHandler(EHPOINT const&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 56 | function `ftool::FinaleTool::DoOptionSetCursorHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 57 | function `ftool::FinaleTool::DoTimerEventHandler(int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 58 | function `ftool::FinaleTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 59 | function `ftool::FinaleTool::DoUndoDoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 60 | function `ftool::FinaleTool::DoUndoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 61 | function `ftool::FinaleTool::DoUnitsChangedHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 62 | function `ftool::SmartShapesTool::DoUpdateBeginHandler()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 63 | function `ftool::SmartShapesTool::DoUpdateDoneHandler()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 64 | function `ftool::FinaleTool::DoPostUpdateInactiveHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 65 | function `ftool::FinaleTool::DoViewPercChangePrepareHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 66 | function `ftool::SmartShapesTool::DoViewPercChangeDoneHandler(short)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 67 | function `ftool::FinaleTool::DoToolGUICallbackHandler(ftool::FinaleTool::GUICallbackParameters const*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 68 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 69 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 70 | function `ftool::FinaleTool::HasOpenEditText() const` | [2](002-findata.cpp.md) |
+| 0 (0) | 71 | function `ftool::FinaleTool::InsertText(__CFAttributedString const*, CFRange&, bool) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 72 | function `ftool::FinaleTool::InsertText(__CFString const*, CFRange&, bool) const` | [2](002-findata.cpp.md) |
+
+</details>
+### `SegmentDragHelper`
+
+Vtable `0x1028dadb0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FinDragHelper` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `SegmentDragHelper::~SegmentDragHelper()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `SegmentDragHelper::~SegmentDragHelper()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 2 | function `SegmentDragHelper::UpdateStartDrag()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 3 | function `SegmentDragHelper::UpdateEndDrag()` | [129](129-SMRTROTS.CPP.md) |
+
+</details>
+### `SegmentDragger`
+
+Vtable `0x1028dade0`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinObjectDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `SegmentDragger::~SegmentDragger()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `SegmentDragger::~SegmentDragger()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `SegmentDragger::UpdateStartDrag()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 11 | function `SegmentDragger::UpdateEndDrag()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 12 | function `SegmentDragger::UpdateTrackMouseCallback()` | [129](129-SMRTROTS.CPP.md) |
+
+</details>
+### `AUTO_ATTACH_DATA`
+
+Vtable `0x1028dae70`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `IterateEntryRptFunctor` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::operator()(edraw::ENTREPORT&, edraw::IMTREPORT&, short, short, bool)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 3 | function `AUTO_ATTACH_DATA::operator()(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)` | [129](129-SMRTROTS.CPP.md) |
+
+</details>
+### `WHOLESHAPEDRAG`
+
+Vtable `0x1028daeb8`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinObjectDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BREAKTRACK::~BREAKTRACK()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `BREAKTRACK::~BREAKTRACK()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `WHOLESHAPEDRAG::UpdateStartDrag()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 11 | function `WHOLESHAPEDRAG::UpdateEndDrag()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 12 | function `WHOLESHAPEDRAG::UpdateTrackMouseCallback()` | [129](129-SMRTROTS.CPP.md) |
+
+</details>
+### `SmartShapeAuxData`
+
+Vtable `0x1028daf48`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `SelectionHandleAuxData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `SmartShapeAuxData::Clone() const` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 3 | function `SmartShapeAuxData::operator=(SelectionHandleAuxData const&)` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 4 | function `SmartShapeAuxData::operator=(SmartShapeAuxData const&)` | [129](129-SMRTROTS.CPP.md) |
+
+</details>
+### `FinVector<SegDragInfo>`
+
+Vtable `0x1028daf98`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SegDragInfo>::~FinVector()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<SegDragInfo>::~FinVector()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<SegDragInfo>::SetSize(int)` | [129](129-SMRTROTS.CPP.md) |
+
+</details>
+### `FinVector<CENTERINFO>`
+
+Vtable `0x1028dafd0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<CENTERINFO>::~FinVector()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<CENTERINFO>::~FinVector()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<CENTERINFO>::SetSize(int)` | [129](129-SMRTROTS.CPP.md) |
+
+</details>
+### `FinUpdater`
+
+Vtable `0x1028db008`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `FinEditor` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinUpdater::~FinUpdater()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `FinUpdater::~FinUpdater()` | [129](129-SMRTROTS.CPP.md) |
+
+</details>
+### `SSTRACKMOUSE`
+
+Vtable `0x1028db040`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinObjectDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BREAKTRACK::~BREAKTRACK()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `BREAKTRACK::~BREAKTRACK()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `SSTRACKMOUSE::UpdateStartDrag()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 11 | function `BREAKTRACK::UpdateEndDrag()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 12 | function `SSTRACKMOUSE::UpdateTrackMouseCallback()` | [129](129-SMRTROTS.CPP.md) |
+
+</details>
+### `FinVector<SYSDRAW>`
+
+Vtable `0x1028db0b8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SYSDRAW>::~FinVector()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<SYSDRAW>::~FinVector()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<CENTERINFO>::SetSize(int)` | [129](129-SMRTROTS.CPP.md) |
+
+</details>
+### `FinVector<TabListRec>`
+
+Vtable `0x1028db0f0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<TabListRec>::~FinVector()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<TabListRec>::~FinVector()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<TabListRec>::SetSize(int)` | [129](129-SMRTROTS.CPP.md) |
+
+</details>

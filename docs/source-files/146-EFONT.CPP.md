@@ -13,6 +13,9 @@
 | Linkage | hidden 77, file-local 8 |
 | Main owners | `EFONTINFO` 45, (unqualified) 21, `ENIGMAFONT` 11, `StFontState` 4, `FinaleTestBuildSymbolListTest` 2 |
 | Cold parts at the end of the code | 5 (180 bytes) |
+| Data placed here | 25 objects: file-local static 21, function-local static 2, global 1, vtable 1 |
+| Data bytes | 40 exact, plus at most 468 more |
+| Exception tables | 29 (6,772 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -110,10 +113,60 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0bdf0` | 36 | cold clone | file-local | `ENIGMAFONT::ENIGMAFONT(EFONTIDX) (.cold.1)`<br>part of `0x10027246c` |
 | `0x100b0be14` | 36 | cold clone | file-local | `ENIGMAFONT::GetEnigmaFontSpec(EFONTIDX) (.cold.1)`<br>part of `0x10027250c` |
 | `0x100b0be38` | 36 | cold clone | file-local | `ENIGMAFONT::SetEnigmaFontSpec(EFONTIDX) const (.cold.1)`<br>part of `0x1002725a4` |
 | `0x100b0be5c` | 36 | cold clone | file-local | `SetEnigmaFont(EFONTIDX, short, short, unsigned short) (.cold.1)`<br>part of `0x1002742cc` |
 | `0x100b0be80` | 36 | cold clone | file-local | `SetupFinaleFonts() (.cold.1)`<br>part of `0x100274ae0` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285bd44` | ≤ 36 | `__TEXT,__const` | function-local static | file-local | `GetEFXName(EFXName, FinUString&)::efxStrIDs` | static in `GetEFXName(EFXName, FinUString&)` | 1 function (`GetEFXName`) |  |
+| `0x1028dc400` | ≤ 72 | `__DATA_CONST,__const` | function-local static | file-local | `GetEFXToken(EFXName, FinUString&)::efxTokens` | static in `GetEFXToken(EFXName, FinUString&)` | 1 function (`GetEFXToken`) | 7 pointers: +0x0 string `plain`; +0x8 string `bold`; +0x10 string `italic`; … 4 more |
+| `0x1028dc448` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestBuildSymbolListTest` | used by code in this file only | 1 function (`FinaleTestBuildSymbolListTest::FinaleTestBuildSymbolListTest`) | 1 group, 3 slots; see Classes |
+| `0x1029ea6c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea6d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea6e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea6f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea700` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea710` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea720` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea730` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea740` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea750` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea760` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea770` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea780` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea790` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea7a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea7b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea7c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea7d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea7e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea7f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ea800` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EFONT.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102bbdf68` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestBuildSymbolListInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EFONT.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleTestBuildSymbolListTest`
+
+Vtable `0x1028dc448`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestBuildSymbolListTest::run(TestResult&)` | [146](146-EFONT.CPP.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 34, file-local 3 |
 | Main owners | `scoremerger::MergerLibraryItem` 12, `CHAR_LIST` 9, `std::__1::vector<DataBlock, std::__1::allocator<DataBlock>>` 7, `FinVector<char>` 3, `std::__1::__split_buffer<DataBlock, std::__1::allocator<DataBlock>&>` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 10 objects: file-local static 1, typeinfo 3, typeinfo name 3, vtable 3 |
+| Data bytes | 228 exact, plus at most 32 more |
+| Exception tables | 5 (112 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -57,3 +60,63 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10060e2e8` | 416 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<DataBlock*>::value && is_constructible<DataBlock, std::__1::iterator_traits<DataBlock*>::reference>::value, void>::type std::__1::vector<DataBlock, std::__1::allocator<DataBlock>>::assign<DataBlock*>(DataBlock*, DataBlock*)` |
 | `0x10060e488` | 108 | library | hidden | `std::__1::vector<DataBlock, std::__1::allocator<DataBlock>>::__vdeallocate()`<br>also `std::__1::vector<scoremerger::MergerLibraryItem, std::__1::allocator<scoremerger::MergerLibraryItem>>::__vdeallocate()` |
 | `0x10060e4f4` | 60 | static initializer | file-local | `__GLOBAL__sub_I_MergerLibraryItem.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286b6b9` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for CHAR_LIST` | most functions of `CHAR_LIST` are here |  | `9CHAR_LIST` |
+| `0x10286b6c4` | 14 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<char>` | lies between data placed in this file (other evidence, “most functions of `FinVector<char>` are here”, pointed to range 90) |  | `9FinVectorIcE` |
+| `0x10286b6d2` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for scoremerger::MergerLibraryItem` | most functions of `scoremerger::MergerLibraryItem` are here |  | `N11scoremerger17MergerLibraryItemE` |
+| `0x1028f3f38` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for CHAR_LIST` | used by code in this file only | 1 function (`CHAR_LIST::CHAR_LIST`) | 1 group, 3 slots; see Classes |
+| `0x1028f3f60` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<char>` | lies between data placed in this file (other evidence, “most functions of `FinVector<char>` are here”, pointed to range 90) |  | no base |
+| `0x1028f3f70` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for CHAR_LIST` | most functions of `CHAR_LIST` are here |  | single base: `FinVector<char>` (public) |
+| `0x1028f3f88` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<char>` | used by code in this file only | 4 functions (`CHAR_LIST::~CHAR_LIST`, `CHAR_LIST::~CHAR_LIST`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f3fb0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for scoremerger::MergerLibraryItem` | used by code in this file only | 3 functions (`scoremerger::MergerLibraryItem::MergerLibraryItem`, `scoremerger::MergerLibraryItem::MergerLibraryItem`, …) | 1 group, 2 slots; see Classes |
+| `0x1028f3fd0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for scoremerger::MergerLibraryItem` | most functions of `scoremerger::MergerLibraryItem` are here |  | no base |
+| `0x102b7a628` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MergerLibraryItem.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `CHAR_LIST`
+
+Vtable `0x1028f3f38`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<char>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CHAR_LIST::~CHAR_LIST()` | [351](351-MergerLibraryItem.cpp.md) |
+| 0 (0) | 1 | function `CHAR_LIST::~CHAR_LIST()` | [351](351-MergerLibraryItem.cpp.md) |
+| 0 (0) | 2 | function `FinVector<char>::SetSize(int)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `FinVector<char>`
+
+Vtable `0x1028f3f88`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<char>::~FinVector()` | [351](351-MergerLibraryItem.cpp.md) |
+| 0 (0) | 1 | function `FinVector<char>::~FinVector()` | [351](351-MergerLibraryItem.cpp.md) |
+| 0 (0) | 2 | function `FinVector<char>::SetSize(int)` | [90](090-STYTEXT.CPP.md) |
+
+</details>
+### `scoremerger::MergerLibraryItem`
+
+Vtable `0x1028f3fb0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `scoremerger::MergerLibraryItem::~MergerLibraryItem()` | [351](351-MergerLibraryItem.cpp.md) |
+| 0 (0) | 1 | function `scoremerger::MergerLibraryItem::~MergerLibraryItem()` | [351](351-MergerLibraryItem.cpp.md) |
+
+</details>

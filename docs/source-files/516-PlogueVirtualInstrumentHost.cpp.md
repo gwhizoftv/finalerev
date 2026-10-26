@@ -13,6 +13,9 @@
 | Linkage | hidden 137, file-local 8 |
 | Main owners | `PlogueVirtualInstrumentHost` 101, `fcdlg::FCFretStyleDlg` 36, (unqualified) 5, `fcdlg` 2, `std::__1::unique_ptr<PlogueVirtualInstrumentHost, std::__1::default_delete<PlogueVirtualInstrumentHost>>` 1 |
 | Cold parts at the end of the code | 5 (180 bytes) |
+| Data placed here | 30 objects: file-local static 23, qualified variable 1, typeinfo 2, typeinfo name 2, vtable 2 |
+| Data bytes | 1,711 exact, plus at most 376 more |
+| Exception tables | 28 (700 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -170,10 +173,269 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1b310` | 36 | cold clone | file-local | `fcdlg::FCFretStyleDlg::OnDelete() (.cold.1)`<br>part of `0x10086ed60` |
 | `0x100b1b334` | 36 | cold clone | file-local | `fcdlg::FCFretStyleDlg::OnDelete() (.cold.2)`<br>part of `0x10086ed60` |
 | `0x100b1b358` | 36 | cold clone | file-local | `fcdlg::FCFretStyleDlg::OnSetAsDefault() (.cold.1)`<br>part of `0x10086f1cc` |
 | `0x100b1b37c` | 36 | cold clone | file-local | `fcdlg::FCFretStyleDlg::OnSetAsDefault() (.cold.2)`<br>part of `0x10086f1cc` |
 | `0x100b1b3a0` | 36 | cold clone | file-local | `fcdlg::FCFretStyleDlg::OnInitDialog() (.cold.1)`<br>part of `0x10086fbe4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028743b8` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::FCFretStyleDlg` | most functions of `fcdlg::FCFretStyleDlg` are here |  | `N5fcdlg14FCFretStyleDlgE` |
+| `0x1028743d1` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PlogueVirtualInstrumentHost` | most functions of `PlogueVirtualInstrumentHost` are here |  | `27PlogueVirtualInstrumentHost` |
+| `0x102903e68` | 616 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::FCFretStyleDlg` | virtual functions of `fcdlg::FCFretStyleDlg` are in this file | 2 functions (`fcdlg::FCFretStyleDlg::~FCFretStyleDlg`, `fcdlg::FCFretStyleDlg::FCFretStyleDlg`) | 1 group, 75 slots; see Classes |
+| `0x1029040d0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::FCFretStyleDlg` | most functions of `fcdlg::FCFretStyleDlg` are here |  | single base: `fcdlg::FCFinaleDialog` (public) |
+| `0x1029040e8` | 992 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PlogueVirtualInstrumentHost` | used by code in this file only | 2 functions (`PlogueVirtualInstrumentHost::PlogueVirtualInstrumentHost`, `PlogueVirtualInstrumentHost::~PlogueVirtualInstrumentHost`) | 1 group, 122 slots; see Classes |
+| `0x1029044c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PlogueVirtualInstrumentHost` | most functions of `PlogueVirtualInstrumentHost` are here |  | single base: `VirtualInstrumentHost` (public) |
+| `0x102b94188` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`) | zero-filled |
+| `0x102b94190` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b941a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b941b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b941c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b941d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b941e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b941f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94200` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94210` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94220` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94230` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94240` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94250` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94260` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94270` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94280` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94290` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b942a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b942b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b942c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b942d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b942e0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlogueVirtualInstrumentHost.cpp`) | zero-filled |
+| `0x102b942f8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `theInstancePtr` | used only by code in this file | 3 functions (`PlogueVirtualInstrumentHost::GetInstance`, `PlogueVirtualInstrumentHost::DestroyInstance`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `fcdlg::FCFretStyleDlg`
+
+Vtable `0x102903e68`, 616 bytes, 1 group(s), 75 slot(s). Typeinfo: single base: `fcdlg::FCFinaleDialog` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::FCFretStyleDlg::~FCFretStyleDlg()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 1 | function `fcdlg::FCFretStyleDlg::~FCFretStyleDlg()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 2 | function `fcdlg::FCMacDialog::DoModal()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::FCMacDialog::DoModeless(EWND)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 4 | function `fcdlg::FCMacDialog::EndModeless()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 5 | function `fcdlg::FCFretStyleDlg::OnCancel()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 6 | function `fcdlg::FCFretStyleDlg::OnOK()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 7 | function `fcdlg::FCFretStyleDlg::OnInitDialog()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 8 | function `fcdlg::FCFretStyleDlg::OnWM_COMMAND(int, int, long, long)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 9 | function `fcdlg::FCMacDialog::OnMacPreDestroy(long)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 10 | function `fcdlg::FCMacDialog::OnMSG(unsigned int, long, long)` | [2](002-findata.cpp.md) |
+| 0 (0) | 11 | function `fcdlg::FCMacDialog::DoDataExchange(void*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 12 | function `fcdlg::FCMacDialog::IsCheckboxChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 13 | function `fcdlg::FCMacDialog::IsRadioButtonChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 14 | function `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 15 | function `fcdlg::FCMacDialog::CheckFCDlgRadioButton(short, short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 16 | function `fcdlg::FCMacDialog::CheckFCDlgButton(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 17 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 18 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 19 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 20 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinUString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 21 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 22 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, icu::UnicodeString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 23 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, __CFString const*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 24 | function `fcdlg::FCFinaleDialog::GetFCDlgItem(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 25 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, char*, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 26 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, unsigned short*, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 27 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 28 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinUString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 29 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 30 | function `fcdlg::FCFinaleDialog::GetFCDlgItemChar(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 31 | function `fcdlg::FCFinaleDialog::GetFCDlgItemCharForFont(short, short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 32 | function `fcdlg::FCFinaleDialog::SetFCDlgItemChar(short, unsigned int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 33 | function `fcdlg::FCFinaleDialog::SetFCDlgItemCharForFont(short, unsigned int, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 34 | function `fcdlg::FCMacDialog::EnableFCDlgItem(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 35 | function `fcdlg::FCFinaleDialog::SetFCDlgItemBlank(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 36 | function `fcdlg::FCFinaleDialog::IsFCDlgItemBlank(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 37 | function `fcdlg::FCFinaleDialog::WhichRadioIsChecked(short, short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 38 | function `fcdlg::FCFinaleDialog::SetFCDlgFocus(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 39 | function `fcdlg::FCFinaleDialog::ResetFCDlgButton(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 40 | function `fcdlg::FCFinaleDialog::SetFCDlgButton(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 41 | function `fcdlg::FCFinaleDialog::GetFCDlgItemTwobyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 42 | function `fcdlg::FCFinaleDialog::SetFCDlgItemTwobyte(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 43 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUtwobyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 44 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUtwobyte(short, unsigned short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 45 | function `fcdlg::FCFinaleDialog::GetFCDlgItemFourbyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 46 | function `fcdlg::FCFinaleDialog::SetFCDlgItemFourbyte(short, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 47 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUfourbyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 48 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUfourbyte(short, unsigned int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 49 | function `fcdlg::FCFinaleDialog::GetFCDlgItemFloat(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 50 | function `fcdlg::FCFinaleDialog::SetFCDlgItemFloat(short, float, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 51 | function `fcdlg::FCFinaleDialog::GetFCDlgItemDouble(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 52 | function `fcdlg::FCFinaleDialog::SetFCDlgItemDouble(short, double, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 53 | function `fcdlg::FCFinaleDialog::GetFCDlgItemTextLength(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 54 | function `fcdlg::FCFinaleDialog::SetFCDlgItemTextLimit(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 55 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUser(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 56 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu32(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 57 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu16(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 58 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix32(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 59 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix16(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 60 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUser(short, double, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 61 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 62 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 63 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix32(short, int, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 64 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix16(short, short, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 65 | function `fcdlg::FCFinaleDialog::GetControlRect(short, EHRECT&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 66 | function `fcdlg::FCFinaleDialog::ShowFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 67 | function `fcdlg::FCFinaleDialog::HideFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 68 | function `fcdlg::FCFinaleDialog::ShowHideFCDlgControl(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 69 | function `fcdlg::FCFinaleDialog::UpdateFCDlgControl(short, bool, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 70 | function `fcdlg::FCFinaleDialog::DisableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 71 | function `fcdlg::FCFinaleDialog::EnableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 72 | function `fcdlg::FCFinaleDialog::SetFCDlgControlState(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 73 | function `fcdlg::FCFinaleDialog::DestroyFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 74 | function `fcdlg::FCFinaleDialog::IsFCDlgItemEnabled(short)` | [32](032-UDOCUMENT.CPP.md) |
+
+</details>
+### `PlogueVirtualInstrumentHost`
+
+Vtable `0x1029040e8`, 992 bytes, 1 group(s), 122 slot(s). Typeinfo: single base: `VirtualInstrumentHost` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `PlogueVirtualInstrumentHost::~PlogueVirtualInstrumentHost()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 1 | function `PlogueVirtualInstrumentHost::~PlogueVirtualInstrumentHost()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 2 | function `VirtualInstrumentHost::PlaybackWillNeedSetupEvent()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 3 | function `VirtualInstrumentHost::PlaybackDoSetupEvent()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 4 | function `VirtualInstrumentHost::PlaybackCalledEvent()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 5 | function `PlogueVirtualInstrumentHost::HumanPlaybackFinishedEvent()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 6 | function `VirtualInstrumentHost::PlaybackFinishedEvent()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 7 | function `PlogueVirtualInstrumentHost::EnumerateAvailablePluginsImplementation()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 8 | function `PlogueVirtualInstrumentHost::IsShowingBankEditWindow(short, bool)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 9 | function `PlogueVirtualInstrumentHost::IsShowingFinalFxEditWindow(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 10 | function `VirtualInstrumentHost::CloseAllVirtualInstrumentEditWindows()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 11 | function `PlogueVirtualInstrumentHost::CloseBankEditWindow(short, bool)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 12 | function `PlogueVirtualInstrumentHost::CloseFxEditWindow(short, int)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 13 | function `PlogueVirtualInstrumentHost::CloseFinalFxEditWindow(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 14 | function `PlogueVirtualInstrumentHost::GetBankInstrumentPresetList(short, std::__1::vector<FinString, std::__1::allocator<FinString>>&)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 15 | function `PlogueVirtualInstrumentHost::GetBankInsertFXPresetList(short, int, std::__1::vector<FinString, std::__1::allocator<FinString>>&)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 16 | function `PlogueVirtualInstrumentHost::GetBankInstrumentPreset(short, FinString const&, int&)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 17 | function `PlogueVirtualInstrumentHost::GetBankInsertFXPreset(short, int, FinString const&, int&)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 18 | function `PlogueVirtualInstrumentHost::SetBankInstrumentPreset(short, FinString const&)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 19 | function `PlogueVirtualInstrumentHost::SetBankInsertFXPreset(short, int, FinString const&)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 20 | function `PlogueVirtualInstrumentHost::EmptyBankEditWindow(short, bool)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 21 | function `PlogueVirtualInstrumentHost::EmptyFinalFxEditWindow(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 22 | function `PlogueVirtualInstrumentHost::TitleBankEditWindow(short, bool)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 23 | function `PlogueVirtualInstrumentHost::TitleFinalFxEditWindow(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 24 | function `VirtualInstrumentHost::LoadSetupPending()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 25 | function `VirtualInstrumentHost::GetBankInstMissing(short)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 26 | function `VirtualInstrumentHost::SetBankInstMissing(short, bool)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 27 | function `VirtualInstrumentHost::GetBankInstMissing_OtherPlatform(short)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 28 | function `VirtualInstrumentHost::SetBankInstMissing_OtherPlatform(short, bool)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 29 | function `VirtualInstrumentHost::GetBankInstDirty(short)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 30 | function `VirtualInstrumentHost::SetBankInstDirty(short, bool)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 31 | function `VirtualInstrumentHost::GetBankFxDirty(short)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 32 | function `VirtualInstrumentHost::SetBankFxDirty(short, bool)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 33 | function `VirtualInstrumentHost::GetFinalFxDirty(int)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 34 | function `VirtualInstrumentHost::SetFinalFxDirty(int, bool)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 35 | function `VirtualInstrumentHost::CreateAudioBufferLevels(int, int)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 36 | function `VirtualInstrumentHost::DestroyAudioBufferLevels()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 37 | function `VirtualInstrumentHost::LoadVirtualInstrumentOnBankByName(short, FinUString const&)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 38 | function `VirtualInstrumentHost::LoadFxOnBankByName(short, FinUString const&)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 39 | function `VirtualInstrumentHost::LoadFxOnFinalMixByName(int, FinUString const&)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 40 | function `PlogueVirtualInstrumentHost::ProcessMIDIData(short, int, int, int, int, int)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 41 | function `PlogueVirtualInstrumentHost::GetCurrentAudioDeviceSampleRate()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 42 | function `PlogueVirtualInstrumentHost::SampleRateChanged(int)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 43 | function `PlogueVirtualInstrumentHost::GetBankInstPlugName(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 44 | function `PlogueVirtualInstrumentHost::GetBankFxPlugName(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 45 | function `PlogueVirtualInstrumentHost::GetFinalFxPlugName(int)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 46 | function `PlogueVirtualInstrumentHost::GetUseVirtualInstrumentState()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 47 | function `PlogueVirtualInstrumentHost::GetBankInstInfo(short, BankInfo&)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 48 | function `PlogueVirtualInstrumentHost::GetBankFxInfo(short, BankInfo&)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 49 | function `PlogueVirtualInstrumentHost::GetFinalFxInfo(int, BankInfo&)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 50 | function `PlogueVirtualInstrumentHost::GetBankInstPresetGlob(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 51 | function `PlogueVirtualInstrumentHost::GetBankFxPresetGlob(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 52 | function `PlogueVirtualInstrumentHost::GetFinalFxPresetGlob(int)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 53 | function `PlogueVirtualInstrumentHost::GetBankVolume(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 54 | function `PlogueVirtualInstrumentHost::GetFinalMixVolume()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 55 | function `PlogueVirtualInstrumentHost::GetBankFxBypass(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 56 | function `PlogueVirtualInstrumentHost::GetFinalFxBypass(int)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 57 | function `PlogueVirtualInstrumentHost::GetBankClip(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 58 | function `PlogueVirtualInstrumentHost::GetFinalMixClip()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 59 | function `PlogueVirtualInstrumentHost::SetUseVirtualInstrumentState(bool, PlaybackSoundsUpdateType)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 60 | function `PlogueVirtualInstrumentHost::SetBankInstPresetGlob(short, VirtualInstrumentPresetGlob*)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 61 | function `PlogueVirtualInstrumentHost::SetBankFxPresetGlob(short, VirtualInstrumentPresetGlob*)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 62 | function `PlogueVirtualInstrumentHost::SetFinalFxPresetGlob(int, VirtualInstrumentPresetGlob*)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 63 | function `PlogueVirtualInstrumentHost::SetBankVolume(short, float)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 64 | function `PlogueVirtualInstrumentHost::SetFinalMixVolume(float)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 65 | function `PlogueVirtualInstrumentHost::SetBankFxBypass(short, bool)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 66 | function `PlogueVirtualInstrumentHost::SetFinalFxBypass(int, bool)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 67 | function `PlogueVirtualInstrumentHost::SetBankInstEmpty(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 68 | function `PlogueVirtualInstrumentHost::SetBankFxEmpty(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 69 | function `PlogueVirtualInstrumentHost::SetFinalFxEmpty(int)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 70 | function `PlogueVirtualInstrumentHost::StartSaveAsAudioFile(ENIGMAFILE&)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 71 | function `PlogueVirtualInstrumentHost::StopSaveAsAudioFile()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 72 | function `PlogueVirtualInstrumentHost::ResetBankClip(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 73 | function `PlogueVirtualInstrumentHost::ResetFinalMixClip()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 74 | function `PlogueVirtualInstrumentHost::SetMIDIAndInternalHostUseVIState(bool)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 75 | function `PlogueVirtualInstrumentHost::QueryK2Slot(short, NIVendorCallK2QuerySlotVer1*)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 76 | function `VirtualInstrumentHost::BankHoldsAriaPlugin(short)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 77 | function `PlogueVirtualInstrumentHost::QueryAriaSlot(short, AriaSlotInfo*)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 78 | function `PlogueVirtualInstrumentHost::QueryAriaProduct(short, AriaProduct*)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 79 | function `PlogueVirtualInstrumentHost::LoadAriaProgramOnSlot(short, char*, int, unsigned int)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 80 | function `PlogueVirtualInstrumentHost::UnloadAriaProgramOnSlot(short, unsigned int)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 81 | function `PlogueVirtualInstrumentHost::LoadAriaPreset(short, char*, int)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 82 | function `PlogueVirtualInstrumentHost::CanShowBankEditWindow(short, bool)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 83 | function `PlogueVirtualInstrumentHost::ShowBankEditWindow(short, bool)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 84 | function `PlogueVirtualInstrumentHost::ShowFxEditWindow(short, int)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 85 | function `PlogueVirtualInstrumentHost::CanShowFinalFxEditWindow(int)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 86 | function `PlogueVirtualInstrumentHost::ShowFinalFxEditWindow(int)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 87 | function `PlogueVirtualInstrumentHost::SyncEditWindowsToPlugins()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 88 | function `PlogueVirtualInstrumentHost::ReleaseAllPlugins()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 89 | function `PlogueVirtualInstrumentHost::SetHostToEmptyState()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 90 | function `PlogueVirtualInstrumentHost::IsVirtInstPluginAvailable(ComplexID)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 91 | function `PlogueVirtualInstrumentHost::IsEffectPluginAvailable(ComplexID)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 92 | function `PlogueVirtualInstrumentHost::LoadVirtualInstrumentOnBank(short, ComplexID)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 93 | function `PlogueVirtualInstrumentHost::LoadFxOnBank(short, ComplexID)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 94 | function `PlogueVirtualInstrumentHost::LoadFxOnFinalMix(int, ComplexID)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 95 | function `PlogueVirtualInstrumentHost::LoadVirtualInstrumentOnBank(short, ComplexID, VirtualInstrumentPresetGlob*)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 96 | function `PlogueVirtualInstrumentHost::LoadFxOnBank(short, ComplexID, VirtualInstrumentPresetGlob*)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 97 | function `PlogueVirtualInstrumentHost::LoadFxOnFinalMix(int, ComplexID, VirtualInstrumentPresetGlob*)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 98 | function `PlogueVirtualInstrumentHost::LoadKontaktInstrument(short, short, short, FinString const&, unsigned int, int)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 99 | function `PlogueVirtualInstrumentHost::GetCurrentAudioSettings(AudioSettings&)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 100 | function `PlogueVirtualInstrumentHost::SetAudioSettings(AudioSettings const&)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 101 | function `PlogueVirtualInstrumentHost::GetAudioOutputSource(FinUString&)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 102 | function `PlogueVirtualInstrumentHost::GetAudioOutputSampleRate()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 103 | function `PlogueVirtualInstrumentHost::SetAudioOutputSampleRate(float)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 104 | function `PlogueVirtualInstrumentHost::GetAudioOutputVolume()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 105 | function `PlogueVirtualInstrumentHost::SetAudioOutputVolume(float)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 106 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 107 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 108 | function `PlogueVirtualInstrumentHost::getInputVolumeGain()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 109 | function `PlogueVirtualInstrumentHost::setInputVolumeGain(double)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 110 | function `PlogueVirtualInstrumentHost::getInputSignalMagnitude()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 111 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 112 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 113 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 114 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 115 | function `PlogueVirtualInstrumentHost::audioSchemaChanged()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 116 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 117 | function `PlogueVirtualInstrumentHost::GetXMLNameDocument(short)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 118 | function `PlogueVirtualInstrumentHost::CopyAUNameAndManufacturerStrings(short, __CFString const**, __CFString const**)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 119 | function `PlogueVirtualInstrumentHost::IsOfflineRender()` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+| 0 (0) | 120 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 121 | function `PlogueVirtualInstrumentHost::SetCurrentAudioSettings(AudioSettings const&)` | [516](516-PlogueVirtualInstrumentHost.cpp.md) |
+
+</details>

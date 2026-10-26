@@ -13,6 +13,9 @@
 | Linkage | hidden 88, file-local 9 |
 | Main owners | `MacFontMenu` 29, (unqualified) 12, `MacFontInfo` 12, `FinVector<MacFontInfo>` 8, `std::__1::vector<MacFontInfo, std::__1::allocator<MacFontInfo>>` 8 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 34 objects: file-local static 21, function-local static 1, global 1, guard variable 1, qualified variable 1, typeinfo 3, typeinfo name 3, vtable 3 |
+| Data bytes | 451 exact, plus at most 536 more |
+| Exception tables | 29 (820 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -117,3 +120,90 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1000f1610` | 116 | library | hidden | `std::__1::__tree_const_iterator<FinUString, std::__1::__tree_node<FinUString, void*>*, long> std::__1::__tree<FinUString, std::__1::less<FinUString>, std::__1::allocator<FinUString>>::find<FinUString>(FinUString const&) const` |
 | `0x1000f1684` | 188 | library | hidden | `std::__1::vector<MacFontInfo, std::__1::allocator<MacFontInfo>>::erase(std::__1::__wrap_iter<MacFontInfo const*>, std::__1::__wrap_iter<MacFontInfo const*>)` |
 | `0x1000f1740` | 628 | static initializer | file-local | `__GLOBAL__sub_I_MacFontMenu.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c299b6` | 142 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_pointer<TemporaryMusicViewForOpenFile*, std::__1::shared_ptr<TemporaryMusicViewForOpenFile>::__shared_ptr_default_delete<TemporaryMusicViewForOpenFile, TemporaryMusicViewForOpenFile>, std::__1::allocator<TemporaryMusicViewForOpenFile>>` | most functions of `std::__1::__shared_ptr_pointer<TemporaryMusicViewForOpenFile*, std::__1::shared_ptr<TemporaryMusicViewForOpenFile>::__shared_ptr_default_delete<TemporaryMusicViewForOpenFile, TemporaryMusicViewForOpenFile>, std::__1::allocator<TemporaryMusicViewForOpenFile>>` are here |  | `NSt3__120__shared_ptr_pointerIP29TemporaryMusicViewForOpenFi` |
+| `0x100c29a44` | 91 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::shared_ptr<TemporaryMusicViewForOpenFile>::__shared_ptr_default_delete<TemporaryMusicViewForOpenFile, TemporaryMusicViewForOpenFile>` | used by code in this file only | 1 function (`std::__1::__shared_ptr_pointer<TemporaryMusicViewForOpenFile*, std::__1::shared_ptr<TemporaryMusicViewForOpenFile>::__shared_ptr_default_delete<TemporaryMusicViewForOpenFile, TemporaryMusicViewForOpenFile>, std::__1::allocator<TemporaryMusicViewForOpenFile>>::__get_deleter`) | `NSt3__110shared_ptrI29TemporaryMusicViewForOpenFileE27__shar` |
+| `0x100c29a9f` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<MacFontInfo>` | most functions of `FinVector<MacFontInfo>` are here |  | `9FinVectorI11MacFontInfoE` |
+| `0x1028d1830` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_pointer<TemporaryMusicViewForOpenFile*, std::__1::shared_ptr<TemporaryMusicViewForOpenFile>::__shared_ptr_default_delete<TemporaryMusicViewForOpenFile, TemporaryMusicViewForOpenFile>, std::__1::allocator<TemporaryMusicViewForOpenFile>>` | used by code in this file only | 1 function (`std::__1::shared_ptr<TemporaryMusicViewForOpenFile>::shared_ptr<TemporaryMusicViewForOpenFile>`) | 1 group, 5 slots; see Classes |
+| `0x1028d1868` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_pointer<TemporaryMusicViewForOpenFile*, std::__1::shared_ptr<TemporaryMusicViewForOpenFile>::__shared_ptr_default_delete<TemporaryMusicViewForOpenFile, TemporaryMusicViewForOpenFile>, std::__1::allocator<TemporaryMusicViewForOpenFile>>` | most functions of `std::__1::__shared_ptr_pointer<TemporaryMusicViewForOpenFile*, std::__1::shared_ptr<TemporaryMusicViewForOpenFile>::__shared_ptr_default_delete<TemporaryMusicViewForOpenFile, TemporaryMusicViewForOpenFile>, std::__1::allocator<TemporaryMusicViewForOpenFile>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028d1880` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<MacFontInfo>` | used by code in this file only | 4 functions (`MacFontMenu::~MacFontMenu`, `FinVector<MacFontInfo>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d18a8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<MacFontInfo>` | most functions of `FinVector<MacFontInfo>` are here |  | no base |
+| `0x1028d18b8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<unsigned short>` | virtual functions of `FinVector<unsigned short>` are in this file | 52 functions (`MacFontMenu::AddAllDocFonts`, `FinVector<unsigned short>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d18e0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<unsigned short>` | most functions of `FinVector<unsigned short>` are here |  | no base |
+| `0x102954480` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `MacFontMenu::doAddAndRemoveFonts` | most functions of `MacFontMenu` are here | 3 functions (`MacFontMenu::RemoveDocFont`, `MacFontMenu::AddFontToDoc`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102954488` | ≤ 56 | `__DATA,__data` | function-local static | hidden | `FinVector<MacFontInfo>::operator[](int)::dummy` | static in `FinVector<MacFontInfo>::operator[](int)` | 1 function (`FinVector<MacFontInfo>::operator[]`): write 2 at +0x0; write 16 at +0x8; write 16 at +0x18; write 16 at +0x21 |  |
+| `0x1029544c0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<MacFontInfo>::operator[](int)::dummy` | static in `FinVector<MacFontInfo>::operator[](int)` | 1 function (`FinVector<MacFontInfo>::operator[]`) |  |
+| `0x102961ff8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962008` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962018` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962028` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962038` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962048` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962058` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962068` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962078` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962088` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962098` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029620a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029620b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029620c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029620d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029620e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029620f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962108` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962118` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962128` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MacFontMenu.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102962138` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `MissingFontCache` | used only by code in this file | 3 functions (`MacFontMenu::Build`, `ResetFontCaches`, …): read 16 at +0x0; write 8 at +0x0; write 8 at +0x8; write 16 at +0x8 | zero-filled |
+| `0x102bbc038` | ≤ 120 | `__DATA,__common` | global | hidden | `_SystemFontMenu` | used by code in this file only | 5 functions (`GetSystemFontMenu`, `BuildActiveSystemFontMenu`, …): write 16 at +0x30; write 16 at +0x40; write 8 at +0x50; write 4 at +0x58; write 8 at +0x60; write 8 at +0x70 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `std::__1::__shared_ptr_pointer<TemporaryMusicViewForOpenFile*, std::__1::shared_ptr<TemporaryMusicViewForOpenFile>::__shared_ptr_default_delete<TemporaryMusicViewForOpenFile, TemporaryMusicViewForOpenFile>, std::__1::allocator<TemporaryMusicViewForOpenFile>>`
+
+Vtable `0x1028d1830`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_pointer<TemporaryMusicViewForOpenFile*, std::__1::shared_ptr<TemporaryMusicViewForOpenFile>::__shared_ptr_default_delete<TemporaryMusicViewForOpenFile, TemporaryMusicViewForOpenFile>, std::__1::allocator<TemporaryMusicViewForOpenFile>>::~__shared_ptr_pointer()` | [57](057-MacFontMenu.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_pointer<TemporaryMusicViewForOpenFile*, std::__1::shared_ptr<TemporaryMusicViewForOpenFile>::__shared_ptr_default_delete<TemporaryMusicViewForOpenFile, TemporaryMusicViewForOpenFile>, std::__1::allocator<TemporaryMusicViewForOpenFile>>::~__shared_ptr_pointer()` | [57](057-MacFontMenu.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_pointer<TemporaryMusicViewForOpenFile*, std::__1::shared_ptr<TemporaryMusicViewForOpenFile>::__shared_ptr_default_delete<TemporaryMusicViewForOpenFile, TemporaryMusicViewForOpenFile>, std::__1::allocator<TemporaryMusicViewForOpenFile>>::__on_zero_shared()` | [57](057-MacFontMenu.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__shared_ptr_pointer<TemporaryMusicViewForOpenFile*, std::__1::shared_ptr<TemporaryMusicViewForOpenFile>::__shared_ptr_default_delete<TemporaryMusicViewForOpenFile, TemporaryMusicViewForOpenFile>, std::__1::allocator<TemporaryMusicViewForOpenFile>>::__get_deleter(std::type_info const&) const` | [57](057-MacFontMenu.cpp.md) |
+| 0 (0) | 4 | function `std::__1::__shared_ptr_pointer<TemporaryMusicViewForOpenFile*, std::__1::shared_ptr<TemporaryMusicViewForOpenFile>::__shared_ptr_default_delete<TemporaryMusicViewForOpenFile, TemporaryMusicViewForOpenFile>, std::__1::allocator<TemporaryMusicViewForOpenFile>>::__on_zero_shared_weak()` | [57](057-MacFontMenu.cpp.md) |
+
+</details>
+### `FinVector<MacFontInfo>`
+
+Vtable `0x1028d1880`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<MacFontInfo>::~FinVector()` | [57](057-MacFontMenu.cpp.md) |
+| 0 (0) | 1 | function `FinVector<MacFontInfo>::~FinVector()` | [57](057-MacFontMenu.cpp.md) |
+| 0 (0) | 2 | function `FinVector<MacFontInfo>::SetSize(int)` | [57](057-MacFontMenu.cpp.md) |
+
+</details>
+### `FinVector<unsigned short>`
+
+Vtable `0x1028d18b8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<unsigned short>::~FinVector()` | [57](057-MacFontMenu.cpp.md) |
+| 0 (0) | 1 | function `FinVector<unsigned short>::~FinVector()` | [57](057-MacFontMenu.cpp.md) |
+| 0 (0) | 2 | function `FinVector<unsigned short>::SetSize(int)` | [57](057-MacFontMenu.cpp.md) |
+
+</details>

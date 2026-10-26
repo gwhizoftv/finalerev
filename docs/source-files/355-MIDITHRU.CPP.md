@@ -13,6 +13,9 @@
 | Linkage | hidden 20, file-local 7 |
 | Main owners | (unqualified) 17, `std::__1::__tree<std::__1::__value_type<unsigned short, unsigned char>, std::__1::__map_value_compare<unsigned short, std::__1::__value_type<unsigned short, unsigned char>, std::__1::less<unsigned short>, true>, std::__1::allocator<std::__1::__value_type<unsigned short, unsigned char>>>` 3, `std::__1::vector<int, std::__1::allocator<int>>` 2, `std::__1::map<int, std::__1::map<unsigned short, unsigned char, std::__1::less<unsigned short>, std::__1::allocator<std::__1::pair<unsigned short const, unsigned char>>>, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, std::__1::map<unsigned short, unsigned char, std::__1::less<unsigned short>, std::__1::allocator<std::__1::pair<unsigned short const, unsigned char>>>>>>` 1, `std::__1::multimap<int, int, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, int>>>` 1 |
 | Cold parts at the end of the code | 2 (104 bytes) |
+| Data placed here | 31 objects: file-local static 31 |
+| Data bytes | 0 exact, plus at most 980 more |
+| Exception tables | 4 (140 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -52,7 +55,45 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b15210` | 52 | cold clone | file-local | `GetSmartEchoTransposeMidiKey(unsigned char&, short) (.cold.1)`<br>part of `0x1006186d8` |
 | `0x100b15244` | 52 | cold clone | file-local | `GetSmartEchoTransposeMidiKey(unsigned char&, short) (.cold.2)`<br>part of `0x1006186d8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102958e78` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `MidiThruType` | used only by code in this file | 4 functions (`GetMidiEchoVirtChannel`, `SetMidiThruType`, …): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102958e7c` | ≤ 256 | `__DATA,__data` | file-local static | file-local | `SmartEchoVirtualChannel` | used only by code in this file | 2 functions (`GetMidiEchoVirtChannel`, `SetupMidiThruChannelsAndTransposition`) |  |
+| `0x102b7ac18` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`) | zero-filled |
+| `0x102b7ac30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ac40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ac50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ac60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ac70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ac80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ac90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7aca0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7acb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7acc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7acd0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ace0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7acf0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ad00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ad10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ad20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ad30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ad40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ad50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ad60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7ad70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b7ad80` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `gInputVirtChanToPercMapIndexMap` | used only by code in this file | 3 functions (`GetMidiEchoMidiKey`, `UpdatePercussionMidiThru`, …): read 8 at +0x0 | zero-filled |
+| `0x102b7ad98` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `gOutputVirtChanToPercMapIndexMap` | used only by code in this file | 3 functions (`GetMidiEchoMidiKey`, `UpdatePercussionMidiThru`, …): read 8 at +0x0 | zero-filled |
+| `0x102b7adb0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `gPMMIndex_PercNoteTypeToMIDIKeyMaps` | used only by code in this file | 3 functions (`GetMidiEchoMidiKey`, `UpdatePercussionMidiThru`, …): write 8 at +0x0; read 8 at +0x8; write 8 at +0x10 | zero-filled |
+| `0x102b7adc8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `gPMMIndexInputToOutputMMap` | used only by code in this file | 2 functions (`UpdatePercussionMidiThru`, `__GLOBAL__sub_I_MIDITHRU.CPP`): write 8 at +0x0; read 8 at +0x8; write 8 at +0x10 | zero-filled |
+| `0x102b7ade0` | ≤ 256 | `__DATA,__bss` | file-local static | file-local | `SmartEchoTranspose` | used only by code in this file | 2 functions (`GetSmartEchoTransposeMidiKey`, `SetupMidiThruChannelsAndTransposition`) | zero-filled |
+| `0x102b7aee0` | ≤ 2 | `__DATA,__bss` | file-local static | file-local | `FixedEchoVirtualChannel` | used only by code in this file | 3 functions (`GetMidiEchoVirtChannel`, `SetFixedEchoVirtChannel`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b7aee2` | ≤ 6 | `__DATA,__bss` | file-local static | file-local | `MidiEchoIsOn` | used only by code in this file | 2 functions (`IsMidiEchoOn`, `SetMidiEchoOn`): read 1 at +0x0; write 1 at +0x0 | zero-filled |

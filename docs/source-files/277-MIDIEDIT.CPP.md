@@ -13,6 +13,9 @@
 | Linkage | hidden 69, file-local 27 |
 | Main owners | (unqualified) 32, `edlg::SlurPlacementData` 14, `TempoDef` 13, `edlg` 11, `fcdlg::RegistrationWizardPhoneAuthPage` 11 |
 | Cold parts at the end of the code | 26 (996 bytes) |
+| Data placed here | 59 objects: file-local static 22, qualified variable 20, typeinfo 6, typeinfo name 6, vtable 5 |
+| Data bytes | 1,288 exact, plus at most 2,415 more |
+| Exception tables | 35 (1,788 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -121,7 +124,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b11ab8` | 64 | cold clone | file-local | `SetMinimumMargins(MeasureMargins&) (.cold.1)`<br>part of `0x1004b844c` |
 | `0x100b11af8` | 36 | cold clone | file-local | `edlg::SlurPlacementDialog(EWND) (.cold.1)`<br>part of `0x1004b8c74` |
@@ -149,3 +152,236 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b11e10` | 36 | cold clone | file-local | `edlg::STYLE_PAIR_BENDCURVE::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const (.cold.2)`<br>part of `0x1004bc5a4` |
 | `0x100b11e34` | 52 | cold clone | file-local | `EditMidi(FINREGION const&, MIDIACTION&, bool, short, int, MIDIEDITSLICE const*, int, PROGRESSDATA*) (.cold.1)`<br>part of `0x1004bdbb0` |
 | `0x100b11e68` | 52 | cold clone | file-local | `CopyMidi(FINREGION const&, FINMUSICPOINT const&, MIDIACTION const&) (.cold.1)`<br>part of `0x1004bfa0c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286675c` | 42 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::RegistrationWizardPhoneAuthPage` | most functions of `fcdlg::RegistrationWizardPhoneAuthPage` are here |  | `N5fcdlg31RegistrationWizardPhoneAuthPageE` |
+| `0x1028667d8` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::STYLE_PAIR_SLUR` | most functions of `edlg::STYLE_PAIR_SLUR` are here |  | `N4edlg15STYLE_PAIR_SLURE` |
+| `0x1028667f1` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::STYLE_PAIR` | lies between data placed in this file |  | `N4edlg10STYLE_PAIRE` |
+| `0x102866805` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::STYLE_PAIR_TABSLIDE` | most functions of `edlg::STYLE_PAIR_TABSLIDE` are here |  | `N4edlg19STYLE_PAIR_TABSLIDEE` |
+| `0x102866822` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::STYLE_PAIR_GLISSANDO` | most functions of `edlg::STYLE_PAIR_GLISSANDO` are here |  | `N4edlg20STYLE_PAIR_GLISSANDOE` |
+| `0x102866840` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edlg::STYLE_PAIR_BENDCURVE` | most functions of `edlg::STYLE_PAIR_BENDCURVE` are here |  | `N4edlg20STYLE_PAIR_BENDCURVEE` |
+| `0x102866860` | ≤ 600 | `__TEXT,__const` | qualified variable | file-local | `edlg::MusicExampleSlur` | used only by code in this file | 1 function (`edlg::SlurPlacementData::PaintSlurEditFrame2`) |  |
+| `0x102866ab8` | ≤ 360 | `__TEXT,__const` | qualified variable | file-local | `edlg::MusicExampleTabSlide` | used only by code in this file | 1 function (`edlg::SlurPlacementData::PaintSlurEditFrame2`) |  |
+| `0x102866c20` | ≤ 40 | `__TEXT,__const` | qualified variable | file-local | `edlg::MusicExampleGlissando` | used only by code in this file | 1 function (`edlg::SlurPlacementData::PaintSlurEditFrame2`) |  |
+| `0x102866c48` | ≤ 271 | `__TEXT,__const` | qualified variable | file-local | `edlg::MusicExampleBendCurve` | used only by code in this file | 3 functions (`edlg::SlurPlacementData::PaintSlurEditFrame2`, `EditMidi`, …): read 4 at +0xf0 |  |
+| `0x1028ec388` | 688 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::RegistrationWizardPhoneAuthPage` | used by code in this file only | 3 functions (`fcdlg::RegistrationWizardPhoneAuthPage::RegistrationWizardPhoneAuthPage`, `fcdlg::RegistrationWizardPhoneAuthPage::~RegistrationWizardPhoneAuthPage`, …) | 1 group, 84 slots; see Classes |
+| `0x1028ec638` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::RegistrationWizardPhoneAuthPage` | most functions of `fcdlg::RegistrationWizardPhoneAuthPage` are here |  | single base: `fcdlg::FCWizardPage` (public) |
+| `0x1028ec650` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::STYLE_PAIR_SLUR` | virtual functions of `edlg::STYLE_PAIR_SLUR` are in this file |  | 1 group, 7 slots; see Classes |
+| `0x1028ec698` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::STYLE_PAIR` | lies between data placed in this file |  | no base |
+| `0x1028ec6a8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::STYLE_PAIR_SLUR` | most functions of `edlg::STYLE_PAIR_SLUR` are here |  | single base: `edlg::STYLE_PAIR` (public) |
+| `0x1028ec6c0` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::STYLE_PAIR_TABSLIDE` | virtual functions of `edlg::STYLE_PAIR_TABSLIDE` are in this file |  | 1 group, 7 slots; see Classes |
+| `0x1028ec708` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::STYLE_PAIR_TABSLIDE` | most functions of `edlg::STYLE_PAIR_TABSLIDE` are here |  | single base: `edlg::STYLE_PAIR` (public) |
+| `0x1028ec720` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::STYLE_PAIR_GLISSANDO` | virtual functions of `edlg::STYLE_PAIR_GLISSANDO` are in this file |  | 1 group, 7 slots; see Classes |
+| `0x1028ec768` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::STYLE_PAIR_GLISSANDO` | most functions of `edlg::STYLE_PAIR_GLISSANDO` are here |  | single base: `edlg::STYLE_PAIR` (public) |
+| `0x1028ec780` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::STYLE_PAIR_BENDCURVE` | virtual functions of `edlg::STYLE_PAIR_BENDCURVE` are in this file |  | 1 group, 7 slots; see Classes |
+| `0x1028ec7c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::STYLE_PAIR_BENDCURVE` | most functions of `edlg::STYLE_PAIR_BENDCURVE` are here |  | single base: `edlg::STYLE_PAIR` (public) |
+| `0x102957f68` | ≤ 360 | `__DATA,__data` | qualified variable | file-local | `edlg::StylePairsSlur` | used only by code in this file | 2 functions (`edlg::GetStylePair`, `edlg::SlurPlacementData::SetCurrentDrawContext`) | 15 pointers: +0x0 address `0x1028ec660` in __DATA_CONST,__const; +0x18 address `0x1028ec660` in __DATA_CONST,__const; +0x30 address `0x1028ec660` in __DATA_CONST,__const; … 12 more |
+| `0x1029580d0` | ≤ 216 | `__DATA,__data` | qualified variable | file-local | `edlg::StylePairsTabSlide` | used only by code in this file | 2 functions (`edlg::GetStylePair`, `edlg::SlurPlacementData::SetCurrentDrawContext`) | 9 pointers: +0x0 address `0x1028ec6d0` in __DATA_CONST,__const; +0x18 address `0x1028ec6d0` in __DATA_CONST,__const; +0x30 address `0x1028ec6d0` in __DATA_CONST,__const; … 6 more |
+| `0x1029581a8` | ≤ 24 | `__DATA,__data` | qualified variable | file-local | `edlg::StylePairsGlissando` | used only by code in this file | 2 functions (`edlg::GetStylePair`, `edlg::SlurPlacementData::SetCurrentDrawContext`) | 1 pointer: +0x0 address `0x1028ec730` in __DATA_CONST,__const |
+| `0x1029581c0` | ≤ 144 | `__DATA,__data` | qualified variable | file-local | `edlg::StylePairsBendCurve` | used only by code in this file | 2 functions (`edlg::GetStylePair`, `edlg::SlurPlacementData::SetCurrentDrawContext`) | 6 pointers: +0x0 address `0x1028ec790` in __DATA_CONST,__const; +0x18 address `0x1028ec790` in __DATA_CONST,__const; +0x30 address `0x1028ec790` in __DATA_CONST,__const; … 3 more |
+| `0x102958250` | ≤ 4 | `__DATA,__data` | qualified variable | file-local | `edlg::LastPictList` | used only by code in this file | 1 function (`edlg::SlurPlacementBoxProc`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102958254` | ≤ 2 | `__DATA,__data` | qualified variable | file-local | `edlg::LastPictListItem` | used only by code in this file | 1 function (`edlg::SlurPlacementBoxProc`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102958256` | ≤ 2 | `__DATA,__data` | qualified variable | file-local | `edlg::LastPictListTopItem` | used only by code in this file | 1 function (`edlg::SlurPlacementBoxProc`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102958258` | ≤ 2 | `__DATA,__data` | qualified variable | file-local | `edlg::currentSlurPictNum` | used only by code in this file | 2 functions (`edlg::SlurPlacementBoxProc`, `edlg::DoSelectionChange`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x10295825a` | ≤ 2 | `__DATA,__data` | qualified variable | file-local | `edlg::currentSlurTopNum` | used only by code in this file | 2 functions (`edlg::SlurPlacementBoxProc`, `edlg::DoSelectionChange`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x10295825c` | ≤ 2 | `__DATA,__data` | qualified variable | file-local | `edlg::currentTabslidePictNum` | used only by code in this file | 2 functions (`edlg::SlurPlacementBoxProc`, `edlg::DoSelectionChange`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x10295825e` | ≤ 2 | `__DATA,__data` | qualified variable | file-local | `edlg::currentTabslideTopNum` | used only by code in this file | 2 functions (`edlg::SlurPlacementBoxProc`, `edlg::DoSelectionChange`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102958260` | ≤ 2 | `__DATA,__data` | qualified variable | file-local | `edlg::currentGlissandoPictNum` | used only by code in this file | 2 functions (`edlg::SlurPlacementBoxProc`, `edlg::DoSelectionChange`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102958262` | ≤ 2 | `__DATA,__data` | qualified variable | file-local | `edlg::currentGlissandoTopNum` | used only by code in this file | 2 functions (`edlg::SlurPlacementBoxProc`, `edlg::DoSelectionChange`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102958264` | ≤ 4 | `__DATA,__data` | qualified variable | file-local | `edlg::currentBendcurvePictNum` | used only by code in this file | 2 functions (`edlg::SlurPlacementBoxProc`, `edlg::DoSelectionChange`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102b74918` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `edlg::DlgDataPtr` | used only by code in this file | 2 functions (`edlg::SlurPlacementDialog`, `edlg::SSPlacementEntReportCallBack`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b74920` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `edlg::UnitsPopupIndex` | used only by code in this file | 4 functions (`edlg::SlurPlacementDialog`, `edlg::SlurPlacementBoxProc`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b74928` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74938` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74948` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74958` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74968` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74978` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74988` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74998` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b749a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b749b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b749c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b749d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b749e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b749f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74a08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74a18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74a28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74a38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74a48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74a58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b74a68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b74a78` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MIDIEDIT.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `fcdlg::RegistrationWizardPhoneAuthPage`
+
+Vtable `0x1028ec388`, 688 bytes, 1 group(s), 84 slot(s). Typeinfo: single base: `fcdlg::FCWizardPage` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::RegistrationWizardPhoneAuthPage::~RegistrationWizardPhoneAuthPage()` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 1 | function `fcdlg::RegistrationWizardPhoneAuthPage::~RegistrationWizardPhoneAuthPage()` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 2 | function `fcdlg::FCMacDialog::DoModal()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::FCMacDialog::DoModeless(EWND)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 4 | function `fcdlg::FCMacDialog::EndModeless()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 5 | function `fcdlg::RegistrationWizardPhoneAuthPage::OnCancel()` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 6 | function `fcdlg::FCMacPropertyPage::OnOK()` | [2](002-findata.cpp.md) |
+| 0 (0) | 7 | function `fcdlg::RegistrationWizardPhoneAuthPage::OnInitDialog()` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 8 | function `fcdlg::RegistrationWizardPhoneAuthPage::OnWM_COMMAND(int, int, long, long)` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 9 | function `fcdlg::FCMacPropertyPage::OnMacPreDestroy(long)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 10 | function `fcdlg::FCMacDialog::OnMSG(unsigned int, long, long)` | [2](002-findata.cpp.md) |
+| 0 (0) | 11 | function `fcdlg::RegistrationWizardPhoneAuthPage::DoDataExchange(void*)` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 12 | function `fcdlg::FCFinPropertyPage::IsCheckboxChecked(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 13 | function `fcdlg::FCFinPropertyPage::IsRadioButtonChecked(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 14 | function `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 15 | function `fcdlg::FCFinPropertyPage::CheckFCDlgRadioButton(short, short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 16 | function `fcdlg::FCFinPropertyPage::CheckFCDlgButton(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 17 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, char const*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 18 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, char const*, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 19 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, FinString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 20 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, FinUString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 21 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 22 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, icu::UnicodeString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 23 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, __CFString const*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 24 | function `fcdlg::FCFinPropertyPage::GetFCDlgItem(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 25 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, char*, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 26 | function `fcdlg::FCMacDialog::GetFCDlgItemText(short, unsigned short*, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 27 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, FinString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 28 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, FinUString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 29 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 30 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemChar(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 31 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemCharForFont(short, short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 32 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemChar(short, unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 33 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemCharForFont(short, unsigned int, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 34 | function `fcdlg::FCFinPropertyPage::EnableFCDlgItem(short, bool)` | [2](002-findata.cpp.md) |
+| 0 (0) | 35 | function `fcdlg::FCMacPropertyPage::OnReset()` | [2](002-findata.cpp.md) |
+| 0 (0) | 36 | function `fcdlg::FCMacPropertyPage::OnApply()` | [2](002-findata.cpp.md) |
+| 0 (0) | 37 | function `fcdlg::FCMacPropertyPage::OnQueryCancel()` | [2](002-findata.cpp.md) |
+| 0 (0) | 38 | function `fcdlg::RegistrationWizardPhoneAuthPage::OnKillActive()` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 39 | function `fcdlg::RegistrationWizardPhoneAuthPage::OnSetActive()` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 40 | function `fcdlg::FCMacPropertyPage::OnWizardBack()` | [2](002-findata.cpp.md) |
+| 0 (0) | 41 | function `fcdlg::FCMacPropertyPage::OnWizardNext()` | [2](002-findata.cpp.md) |
+| 0 (0) | 42 | function `fcdlg::RegistrationWizardPhoneAuthPage::OnWizardFinish()` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 43 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemBlank(short, bool)` | [2](002-findata.cpp.md) |
+| 0 (0) | 44 | function `fcdlg::FCFinPropertyPage::IsFCDlgItemBlank(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 45 | function `fcdlg::FCFinPropertyPage::WhichRadioIsChecked(short, short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 46 | function `fcdlg::FCFinPropertyPage::SetFCDlgFocus(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 47 | function `fcdlg::FCFinPropertyPage::ResetFCDlgButton(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 48 | function `fcdlg::FCFinPropertyPage::SetFCDlgButton(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 49 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemTwobyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 50 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemTwobyte(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 51 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUtwobyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 52 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUtwobyte(short, unsigned short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 53 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemFourbyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 54 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemFourbyte(short, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 55 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUfourbyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 56 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUfourbyte(short, unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 57 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemFloat(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 58 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemFloat(short, float, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 59 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemDouble(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 60 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemDouble(short, double, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 61 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemTextLength(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 62 | function `fcdlg::FCFinPropertyPage::SelectFCDlgText(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 63 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemTextLimit(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 64 | function `fcdlg::FCFinPropertyPage::GetEFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 65 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUser(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 66 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEvpu32(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 67 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEvpu16(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 68 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEfix32(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 69 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEfix16(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 70 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUser(short, double, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 71 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 72 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 73 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEfix32(short, int, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 74 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEfix16(short, short, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 75 | function `fcdlg::FCFinPropertyPage::GetControlRect(short, EHRECT&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 76 | function `fcdlg::FCFinPropertyPage::ShowFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 77 | function `fcdlg::FCFinPropertyPage::HideFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 78 | function `fcdlg::FCFinPropertyPage::ShowHideFCDlgControl(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 79 | function `fcdlg::FCFinPropertyPage::UpdateFCDlgControl(short, bool, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 80 | function `fcdlg::FCFinPropertyPage::DisableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 81 | function `fcdlg::FCFinPropertyPage::EnableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 82 | function `fcdlg::FCFinPropertyPage::DestroyFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 83 | function `fcdlg::FCFinPropertyPage::IsFCDlgItemEnabled(short)` | [2](002-findata.cpp.md) |
+
+</details>
+### `edlg::STYLE_PAIR_SLUR`
+
+Vtable `0x1028ec650`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `edlg::STYLE_PAIR` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edlg::STYLE_PAIR_BENDCURVE::GetConnectStyle(short) const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 3 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 4 | function `edlg::STYLE_PAIR_SLUR::GetDocConnectStyle(int) const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 5 | function `edlg::STYLE_PAIR_SLUR::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 6 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+
+</details>
+### `edlg::STYLE_PAIR_TABSLIDE`
+
+Vtable `0x1028ec6c0`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `edlg::STYLE_PAIR` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edlg::STYLE_PAIR_BENDCURVE::GetConnectStyle(short) const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 3 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 4 | function `edlg::STYLE_PAIR_TABSLIDE::GetDocConnectStyle(int) const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 5 | function `edlg::STYLE_PAIR_TABSLIDE::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 6 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+
+</details>
+### `edlg::STYLE_PAIR_GLISSANDO`
+
+Vtable `0x1028ec720`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `edlg::STYLE_PAIR` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edlg::STYLE_PAIR_BENDCURVE::GetConnectStyle(short) const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 3 | function `ahLibFConv::ahAudioFileFormat_AIFF::GetFormatType() const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 4 | function `edlg::STYLE_PAIR_GLISSANDO::GetDocConnectStyle(int) const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 5 | function `edlg::STYLE_PAIR_GLISSANDO::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 6 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+
+</details>
+### `edlg::STYLE_PAIR_BENDCURVE`
+
+Vtable `0x1028ec780`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `edlg::STYLE_PAIR` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edlg::STYLE_PAIR_BENDCURVE::GetConnectStyle(short) const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 3 | function `edlg::STYLE_PAIR_BENDCURVE::GetType() const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 4 | function `edlg::STYLE_PAIR_BENDCURVE::GetDocConnectStyle(int) const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 5 | function `edlg::STYLE_PAIR_BENDCURVE::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 6 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+
+</details>

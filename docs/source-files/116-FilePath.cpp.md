@@ -13,6 +13,9 @@
 | Linkage | hidden 13, file-local 5 |
 | Main owners | `FilePath` 10, `std::__1` 4, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `FilePathTags` 1, `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 9 objects: function-local static 3, qualified variable 5, static member 1 |
+| Data bytes | 0 exact, plus at most 336 more |
+| Exception tables | 12 (352 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -38,3 +41,19 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1001fb58c` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FilePath&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(FilePath&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x1001fb5d8` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x1001fb658` | 448 | static initializer | file-local | `__GLOBAL__sub_I_FilePath.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1029e79d8` | ≤ 4 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::currentEncoding` | used only by code in this file | 2 functions (`FilePath::SetPath`, `FilePath::CreateFilePath`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x1029e79dc` | ≤ 4 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::currentTPathType` | used only by code in this file | 2 functions (`FilePath::SetPath`, `FilePath::CreateFilePath`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x1029e79e0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundPath` | used only by code in this file | 2 functions (`FilePath::SetPath`, `FilePath::CreateFilePath`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bbd858` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `FilePathTags::instance` | used by code in this file only | 1 function (`FilePathTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbd860` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `FilePath::markupReaderAudio` | most functions of `FilePath` are here | 3 functions (`FilePath::CreateFilePath`, `__GLOBAL__sub_I_FilePath.cpp`, …) | zero-filled |
+| `0x102bbd8a8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `FilePath::markupReaderGraphics` | most functions of `FilePath` are here | 3 functions (`FilePath::CreateFilePath`, `__GLOBAL__sub_I_FilePath.cpp`, …) | zero-filled |
+| `0x102bbd8f0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `FilePath::markupReaderMIDI` | most functions of `FilePath` are here | 3 functions (`FilePath::CreateFilePath`, `__GLOBAL__sub_I_FilePath.cpp`, …) | zero-filled |
+| `0x102bbd938` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `FilePath::markupReaderMovie` | most functions of `FilePath` are here | 3 functions (`FilePath::CreateFilePath`, `__GLOBAL__sub_I_FilePath.cpp`, …) | zero-filled |
+| `0x102bbd980` | ≤ 24 | `__DATA,__common` | static member | hidden | `FilePath::m_markupMap` | used by code in this file only | 2 functions (`FilePath::GetFilePathSetterFromTag`, `__GLOBAL__sub_I_FilePath.cpp`) | zero-filled |

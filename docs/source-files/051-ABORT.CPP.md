@@ -13,6 +13,10 @@
 | Linkage | hidden 2, file-local 57 |
 | Main owners | `FinCocoaPrintAccessoryViewController` 55, (unqualified) 3, `eplay` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 6 objects: block data 1, file-local static 3, function-local static 1, guard variable 1 |
+| Data bytes | 0 exact, plus at most 104 more |
+| Exception tables | 0 (0 bytes) |
+| Objective-C metadata | `FinCocoaPrintAccessoryViewController` 26 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -79,3 +83,16 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1000dccd4` | 196 | C++ function | hidden | `abortEDIT(unsigned short)` |
 | `0x1000dcd98` | 208 | namespace function | hidden | `eplay::stopPLAY(eplay::PLAYMODE, bool)` |
 | `0x1000dce68` | 72 | static initializer | file-local | `__GLOBAL__sub_I_ABORT.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028d15a0` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global` | used only by code in this file | 1 function (`+[FinCocoaPrintAccessoryViewController sharedFinCocoaPrintAccessoryViewController]`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `___82+[FinCocoaPrintAccessoryViewController sharedFinCocoaPrintAccessoryViewController]_block_invoke`; +0x18 block data `___block_descriptor_32_e5_v8?0l` |
+| `0x102961850` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `__ZZ82+[FinCocoaPrintAccessoryViewController sharedFinCocoaPrintAccessoryViewController]E11finCocoaAVC` | used only by code in this file | 2 functions (`+[FinCocoaPrintAccessoryViewController sharedFinCocoaPrintAccessoryViewController]`, `___82+[FinCocoaPrintAccessoryViewController sharedFinCocoaPrintAccessoryViewController]_block_invoke`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102961858` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `__ZZ82+[FinCocoaPrintAccessoryViewController sharedFinCocoaPrintAccessoryViewController]E9onceToken` | used only by code in this file | 1 function (`+[FinCocoaPrintAccessoryViewController sharedFinCocoaPrintAccessoryViewController]`): read 8 at +0x0 | zero-filled |
+| `0x102961860` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ABORT.CPP`) | zero-filled |
+| `0x102961880` | ≤ 16 | `__DATA,__bss` | function-local static | file-local | `abortEDIT(unsigned short)::limiter` | static in `abortEDIT(unsigned short)` | 1 function (`abortEDIT`): write 16 at +0x0 | zero-filled |
+| `0x102961890` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for abortEDIT(unsigned short)::limiter` | static in `abortEDIT(unsigned short)` | 1 function (`abortEDIT`) | zero-filled |

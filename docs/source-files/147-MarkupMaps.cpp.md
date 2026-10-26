@@ -13,6 +13,9 @@
 | Linkage | hidden 520, file-local 40 |
 | Main owners | `edb::OtherCmperMapPartialSharedMgr` 54, `edb::OtherCmperMapSharedMgr` 43, `edb::OtherCmperMapUnsharedMgr` 43, `edb::OtherPartialSharedList` 39, `edb::MeasSpecListMgr` 37 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 177 objects: file-local static 1, function-local static 97, guard variable 3, qualified variable 1, static member 22, typeinfo 19, typeinfo name 19, vtable 15 |
+| Data bytes | 3,704 exact, plus at most 3,841 more |
+| Exception tables | 111 (2,964 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -580,3 +583,599 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10029b578` | 68 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<FinString, RptTrigger>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<FinString, RptTrigger>, void*>>>>::~unique_ptr()` |
 | `0x10029b5bc` | 856 | library | hidden | `std::__1::__tree_const_iterator<std::__1::__value_type<FinString, RptTrigger>, std::__1::__tree_node<std::__1::__value_type<FinString, RptTrigger>, void*>*, long> std::__1::__tree<std::__1::__value_type<FinString, RptTrigger>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, RptTrigger>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, RptTrigger>>>::find<FinString>(FinString const&) const` |
 | `0x10029b914` | 5,456 | static initializer | file-local | `__GLOBAL__sub_I_MarkupMaps.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285bd99` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::OtherRecClassicMgr` | most functions of `edb::OtherRecClassicMgr` are here |  | `N3edb18OtherRecClassicMgrE` |
+| `0x10285bdb4` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::OtherCmperMapSharedMgr` | most functions of `edb::OtherCmperMapSharedMgr` are here |  | `N3edb22OtherCmperMapSharedMgrE` |
+| `0x10285bdd3` | 81 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::map<unsigned short, edb::OtherInciList, std::__1::less<unsigned short>, std::__1::allocator<std::__1::pair<unsigned short const, edb::OtherInciList>>>` | lies between data placed in this file |  | `NSt3__13mapItN3edb13OtherInciListENS_4lessItEENS_9allocatorI` |
+| `0x10285be24` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::OtherCmperMapUnsharedMgr` | most functions of `edb::OtherCmperMapUnsharedMgr` are here |  | `N3edb24OtherCmperMapUnsharedMgrE` |
+| `0x10285be45` | 85 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::map<unsigned short, edb::OtherUnsharedList, std::__1::less<unsigned short>, std::__1::allocator<std::__1::pair<unsigned short const, edb::OtherUnsharedList>>>` | lies between data placed in this file |  | `NSt3__13mapItN3edb17OtherUnsharedListENS_4lessItEENS_9alloca` |
+| `0x10285be9a` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::OtherCmperMapPartialSharedMgr` | most functions of `edb::OtherCmperMapPartialSharedMgr` are here |  | `N3edb29OtherCmperMapPartialSharedMgrE` |
+| `0x10285bec0` | 90 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::map<unsigned short, edb::OtherPartialSharedList, std::__1::less<unsigned short>, std::__1::allocator<std::__1::pair<unsigned short const, edb::OtherPartialSharedList>>>` | lies between data placed in this file |  | `NSt3__13mapItN3edb22OtherPartialSharedListENS_4lessItEENS_9a` |
+| `0x10285bf1a` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::MeasSpecListMgr` | most functions of `edb::MeasSpecListMgr` are here |  | `N3edb15MeasSpecListMgrE` |
+| `0x10285bf32` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::OtherInciList` | most functions of `edb::OtherInciList` are here |  | `N3edb13OtherInciListE` |
+| `0x10285bf48` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::OtherUnsharedList` | most functions of `edb::OtherUnsharedList` are here |  | `N3edb17OtherUnsharedListE` |
+| `0x10285bf62` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edb::OtherInciList>` | most functions of `FinVector<edb::OtherInciList>` are here |  | `9FinVectorIN3edb13OtherInciListEE` |
+| `0x10285bf84` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::OtherPartialSharedPair` | most functions of `edb::OtherPartialSharedPair` are here |  | `N3edb22OtherPartialSharedPairE` |
+| `0x10285bfa3` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::OtherPartialSharedList` | most functions of `edb::OtherPartialSharedList` are here |  | `N3edb22OtherPartialSharedListE` |
+| `0x10285bfc2` | 43 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edb::OtherPartialSharedPair>` | most functions of `FinVector<edb::OtherPartialSharedPair>` are here |  | `9FinVectorIN3edb22OtherPartialSharedPairEE` |
+| `0x10285bfed` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::OtherTagRecord` | most functions of `edb::OtherTagRecord` are here |  | `N3edb14OtherTagRecordE` |
+| `0x10285c004` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edb::OtherTagList` | most functions of `edb::OtherTagList` are here |  | `N3edb12OtherTagListE` |
+| `0x10285c019` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edb::MeasureInfo>` | most functions of `FinVector<edb::MeasureInfo>` are here |  | `9FinVectorIN3edb11MeasureInfoEE` |
+| `0x10285c039` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<MeasSpecPartData>` | most functions of `FinVector<MeasSpecPartData>` are here |  | `9FinVectorI16MeasSpecPartDataE` |
+| `0x10285c058` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<OTHERBLOCK>` | most functions of `FinVector<OTHERBLOCK>` are here |  | `9FinVectorI10OTHERBLOCKE` |
+| `0x10285c0cf` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 11 functions (`BarlineStyleMarkup::CreateMarkupMap`, `JustifyMarkup::CreateMarkupMap`, …) |  |
+| `0x1028dc488` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::OtherTagRecord` | virtual functions of `edb::OtherTagRecord` are in this file | 4 functions (`edb::OtherTagRecord::OtherTagRecord`, `edb::OtherTagRecord::~OtherTagRecord`, …) | 1 group, 9 slots; see Classes |
+| `0x1028dc4e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::OtherRecClassicMgr` | used by code in this file only | 2 functions (`edb::OtherTagRecord::OtherTagRecord`, `edb::OtherRecClassicMgr::ExtractOthersToPart`) | single base: `edb::OtherRecMgr` (public) |
+| `0x1028dc4f8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::map<unsigned short, edb::OtherInciList, std::__1::less<unsigned short>, std::__1::allocator<std::__1::pair<unsigned short const, edb::OtherInciList>>>` | lies between data placed in this file |  | no base |
+| `0x1028dc508` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::OtherCmperMapSharedMgr` | used by code in this file only | 1 function (`edb::OtherTagRecord::OtherTagRecord`) | multiple or virtual bases (2): `std::__1::map<unsigned short, edb::OtherInciList, std::__1::less<unsigned short>, std::__1::allocator<std::__1::pair<unsigned short const, edb::OtherInciList>>>` (public, offset 40), `edb::OtherRecClassicMgr` (public, offset 0) |
+| `0x1028dc540` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::map<unsigned short, edb::OtherUnsharedList, std::__1::less<unsigned short>, std::__1::allocator<std::__1::pair<unsigned short const, edb::OtherUnsharedList>>>` | lies between data placed in this file |  | no base |
+| `0x1028dc550` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::OtherCmperMapUnsharedMgr` | most functions of `edb::OtherCmperMapUnsharedMgr` are here | 2 functions (`edb::OtherTagRecord::OtherTagRecord`, `PageSpec::CountPages`) | multiple or virtual bases (2): `std::__1::map<unsigned short, edb::OtherUnsharedList, std::__1::less<unsigned short>, std::__1::allocator<std::__1::pair<unsigned short const, edb::OtherUnsharedList>>>` (public, offset 40), `edb::OtherRecClassicMgr` (public, offset 0) |
+| `0x1028dc588` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::map<unsigned short, edb::OtherPartialSharedList, std::__1::less<unsigned short>, std::__1::allocator<std::__1::pair<unsigned short const, edb::OtherPartialSharedList>>>` | lies between data placed in this file |  | no base |
+| `0x1028dc598` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::OtherCmperMapPartialSharedMgr` | most functions of `edb::OtherCmperMapPartialSharedMgr` are here | 64 functions (`TGRAPHIC::LoadPageMask`, `TGRAPHIC::CreatePageGraphic`, …) | multiple or virtual bases (2): `std::__1::map<unsigned short, edb::OtherPartialSharedList, std::__1::less<unsigned short>, std::__1::allocator<std::__1::pair<unsigned short const, edb::OtherPartialSharedList>>>` (public, offset 40), `edb::OtherRecClassicMgr` (public, offset 0) |
+| `0x1028dc5d0` | 408 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::OtherCmperMapSharedMgr` | used by code in this file only | 1 function (`edb::OtherTagRecord::AllocMgr`) | 1 group, 49 slots; see Classes |
+| `0x1028dc768` | 408 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::OtherCmperMapUnsharedMgr` | used by code in this file only | 1 function (`edb::OtherTagRecord::AllocMgr`) | 1 group, 49 slots; see Classes |
+| `0x1028dc900` | 408 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::OtherCmperMapPartialSharedMgr` | used by code in this file only | 1 function (`edb::OtherTagRecord::AllocMgr`) | 1 group, 49 slots; see Classes |
+| `0x1028dca98` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::OtherUnsharedList` | used by code in this file only | 8 functions (`edb::OtherCmperMapUnsharedMgr::SaveOther`, `edb::OtherCmperMapUnsharedMgr::SaveOtherMultiple`, …) | 2 groups, 13 slots; see Classes |
+| `0x1028dcb20` | 144 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::OtherPartialSharedList` | used by code in this file only | 14 functions (`edb::OtherCmperMapPartialSharedMgr::SaveOther`, `edb::OtherCmperMapPartialSharedMgr::SaveOtherMask`, …) | 2 groups, 14 slots; see Classes |
+| `0x1028dcbb0` | 224 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::MeasSpecListMgr` | used by code in this file only | 3 functions (`edb::OtherTagRecord::AllocMgr`, `edb::MeasSpecListMgr::~MeasSpecListMgr`, …) | 1 group, 26 slots; see Classes |
+| `0x1028dcc90` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::MeasSpecListMgr` | used by code in this file only | 1 function (`edb::MeasSpecListMgr::ExtractOthersToPart`) | single base: `edb::OtherRecMgr` (public) |
+| `0x1028dcca8` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::OtherInciList` | used by code in this file only | 15 functions (`edb::OtherRecClassicMgr::ExtractOthersToPart`, `edb::OtherCmperMapSharedMgr::SaveOther`, …) | 2 groups, 13 slots; see Classes |
+| `0x1028dcd30` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::OtherInciList` | most functions of `edb::OtherInciList` are here |  | multiple or virtual bases (2): `FinVector<unsigned char>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32) |
+| `0x1028dcd68` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edb::OtherInciList>` | most functions of `FinVector<edb::OtherInciList>` are here |  | no base |
+| `0x1028dcd78` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::OtherUnsharedList` | most functions of `edb::OtherUnsharedList` are here |  | multiple or virtual bases (2): `FinVector<edb::OtherInciList>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32) |
+| `0x1028dcdb0` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::OtherPartialSharedPair` | used by code in this file only | 4 functions (`edb::OtherPartialSharedPair::~OtherPartialSharedPair`, `std::__1::vector<edb::OtherPartialSharedPair, std::__1::allocator<edb::OtherPartialSharedPair>>::__append`, …) | 1 group, 6 slots; see Classes |
+| `0x1028dcdf0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::OtherPartialSharedPair` | most functions of `edb::OtherPartialSharedPair` are here |  | single base: `edb::eDatabaseObject` (public) |
+| `0x1028dce08` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edb::OtherPartialSharedPair>` | most functions of `FinVector<edb::OtherPartialSharedPair>` are here |  | no base |
+| `0x1028dce18` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::OtherPartialSharedList` | most functions of `edb::OtherPartialSharedList` are here |  | multiple or virtual bases (2): `FinVector<edb::OtherPartialSharedPair>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32) |
+| `0x1028dce50` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::OtherTagRecord` | most functions of `edb::OtherTagRecord` are here |  | single base: `edb::eDatabaseObject` (public) |
+| `0x1028dce68` | 144 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edb::OtherTagList` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 388) | 2 functions (`edb::eDocRec::eDocRec`, `edb::eDocRec::eDocRec`) | 2 groups, 14 slots; see Classes |
+| `0x1028dcef8` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::OtherTagList` | most functions of `edb::OtherTagList` are here |  | multiple or virtual bases (2): `FinVector<edb::OtherTagRecord>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32) |
+| `0x1028dcf30` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edb::MeasureInfo>` | used by code in this file only | 5 functions (`edb::OtherTagRecord::AllocMgr`, `edb::MeasSpecListMgr::~MeasSpecListMgr`, …) | 1 group, 3 slots; see Classes |
+| `0x1028dcf58` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edb::MeasureInfo>` | most functions of `FinVector<edb::MeasureInfo>` are here |  | no base |
+| `0x1028dcf68` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<MeasSpecPartData>` | used by code in this file only | 17 functions (`FinVector<edb::MeasureInfo>::operator[]`, `FinVector<edb::MeasureInfo>::InsertItem`, …) | 1 group, 3 slots; see Classes |
+| `0x1028dcf90` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<MeasSpecPartData>` | most functions of `FinVector<MeasSpecPartData>` are here |  | no base |
+| `0x1028dcfa0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edb::OtherInciList>` | used by code in this file only | 15 functions (`edb::OtherCmperMapUnsharedMgr::SaveOther`, `FinVector<edb::OtherInciList>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028dcfc8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edb::OtherPartialSharedPair>` | used by code in this file only | 21 functions (`edb::OtherCmperMapPartialSharedMgr::SaveOther`, `FinVector<edb::OtherPartialSharedPair>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028dcff0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<OTHERBLOCK>` | virtual functions of `FinVector<OTHERBLOCK>` are in this file | 7 functions (`edb::OtherCmperMapSharedMgr::CopyOthersAll`, `FinVector<OTHERBLOCK>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028dd018` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<OTHERBLOCK>` | most functions of `FinVector<OTHERBLOCK>` are here |  | no base |
+| `0x102955050` | ≤ 72 | `__DATA,__data` | function-local static | hidden | `FinVector<edb::MeasureInfo>::operator[](int) const::dummy` | static in `FinVector<edb::MeasureInfo>::operator[](int) const` | 1 function (`FinVector<edb::MeasureInfo>::operator[]`): write 32 at +0x0; write 2 at +0x10; write 16 at +0x20; write 16 at +0x30; write 2 at +0x40 |  |
+| `0x102955098` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<edb::MeasureInfo>::operator[](int) const::dummy` | static in `FinVector<edb::MeasureInfo>::operator[](int) const` | 1 function (`FinVector<edb::MeasureInfo>::operator[]`) |  |
+| `0x1029550a0` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<MeasSpecPartData>::operator[](int) const::dummy` | static in `FinVector<MeasSpecPartData>::operator[](int) const` | 1 function (`FinVector<MeasSpecPartData>::operator[]`): write 8 at +0x0 |  |
+| `0x1029550a8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<MeasSpecPartData>::operator[](int) const::dummy` | static in `FinVector<MeasSpecPartData>::operator[](int) const` | 1 function (`FinVector<MeasSpecPartData>::operator[]`) |  |
+| `0x1029550b0` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<MeasSpecPartData>::operator[](int)::dummy` | static in `FinVector<MeasSpecPartData>::operator[](int)` | 1 function (`FinVector<MeasSpecPartData>::operator[]`): write 8 at +0x0 |  |
+| `0x1029550b8` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<MeasSpecPartData>::operator[](int)::dummy` | static in `FinVector<MeasSpecPartData>::operator[](int)` | 1 function (`FinVector<MeasSpecPartData>::operator[]`) |  |
+| `0x1029ea810` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `edb::OtherRecPre2007::ConvertOtherWordOrder(FinVersion const&, FinVersion const&, short)::lastTag` | static in `edb::OtherRecPre2007::ConvertOtherWordOrder(FinVersion const&, FinVersion const&, short)` | 1 function (`edb::OtherRecPre2007::ConvertOtherWordOrder`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x1029ea812` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `edb::OtherRecPre2007::ConvertOtherWordOrder(FinVersion const&, FinVersion const&, short)::lastCmper` | static in `edb::OtherRecPre2007::ConvertOtherWordOrder(FinVersion const&, FinVersion const&, short)` | 1 function (`edb::OtherRecPre2007::ConvertOtherWordOrder`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x1029ea814` | ≤ 4 | `__DATA,__bss` | function-local static | file-local | `edb::OtherRecPre2007::ConvertOtherWordOrder(FinVersion const&, FinVersion const&, short)::lastInci` | static in `edb::OtherRecPre2007::ConvertOtherWordOrder(FinVersion const&, FinVersion const&, short)` | 1 function (`edb::OtherRecPre2007::ConvertOtherWordOrder`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x1029ea818` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_MarkupMaps.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029ea828` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BarlineNone` | used only by code in this file | 3 functions (`BarlineStyleMarkup::CreateMarkupMap`, `BarlineStyleMarkup::GetMarkupTextFromBarlineStyle`, …) | zero-filled |
+| `0x1029ea848` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BarlineNormal` | used only by code in this file | 3 functions (`BarlineStyleMarkup::CreateMarkupMap`, `BarlineStyleMarkup::GetMarkupTextFromBarlineStyle`, …) | zero-filled |
+| `0x1029ea868` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BarlineDouble` | used only by code in this file | 3 functions (`BarlineStyleMarkup::CreateMarkupMap`, `BarlineStyleMarkup::GetMarkupTextFromBarlineStyle`, …) | zero-filled |
+| `0x1029ea888` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BarlineDash` | used only by code in this file | 3 functions (`BarlineStyleMarkup::CreateMarkupMap`, `BarlineStyleMarkup::GetMarkupTextFromBarlineStyle`, …) | zero-filled |
+| `0x1029ea8a8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BarlineSolid` | used only by code in this file | 3 functions (`BarlineStyleMarkup::CreateMarkupMap`, `BarlineStyleMarkup::GetMarkupTextFromBarlineStyle`, …) | zero-filled |
+| `0x1029ea8c8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BarlineFinal` | used only by code in this file | 3 functions (`BarlineStyleMarkup::CreateMarkupMap`, `BarlineStyleMarkup::GetMarkupTextFromBarlineStyle`, …) | zero-filled |
+| `0x1029ea8e8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BarlinePartial` | used only by code in this file | 3 functions (`BarlineStyleMarkup::CreateMarkupMap`, `BarlineStyleMarkup::GetMarkupTextFromBarlineStyle`, …) | zero-filled |
+| `0x1029ea908` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BarlineForwardRep` | used only by code in this file | 3 functions (`BarlineStyleMarkup::CreateMarkupMap`, `BarlineStyleMarkup::GetMarkupTextFromBarlineStyle`, …) | zero-filled |
+| `0x1029ea928` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BarlineBackRep` | used only by code in this file | 3 functions (`BarlineStyleMarkup::CreateMarkupMap`, `BarlineStyleMarkup::GetMarkupTextFromBarlineStyle`, …) | zero-filled |
+| `0x1029ea948` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BarlineCustom` | used only by code in this file | 3 functions (`BarlineStyleMarkup::CreateMarkupMap`, `BarlineStyleMarkup::GetMarkupTextFromBarlineStyle`, …) | zero-filled |
+| `0x1029ea968` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::BarlineDefault` | used only by code in this file | 3 functions (`BarlineStyleMarkup::CreateMarkupMap`, `BarlineStyleMarkup::GetMarkupTextFromBarlineStyle`, …) | zero-filled |
+| `0x1029ea988` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PosModeManual` | used only by code in this file | 3 functions (`PosModeMarkup::CreateMarkupMap`, `PosModeMarkup::GetMarkupTextFromPosMode`, …) | zero-filled |
+| `0x1029ea9a8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PosModeTimesig` | used only by code in this file | 3 functions (`PosModeMarkup::CreateMarkupMap`, `PosModeMarkup::GetMarkupTextFromPosMode`, …) | zero-filled |
+| `0x1029ea9c8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PosModeBeatChart` | used only by code in this file | 3 functions (`PosModeMarkup::CreateMarkupMap`, `PosModeMarkup::GetMarkupTextFromPosMode`, …) | zero-filled |
+| `0x1029ea9e8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PosModeTimesigPlusPos` | used only by code in this file | 3 functions (`PosModeMarkup::CreateMarkupMap`, `PosModeMarkup::GetMarkupTextFromPosMode`, …) | zero-filled |
+| `0x1029eaa08` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PosModeDefault` | used only by code in this file | 3 functions (`PosModeMarkup::CreateMarkupMap`, `PosModeMarkup::GetMarkupTextFromPosMode`, …) | zero-filled |
+| `0x1029eaa28` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PosModeBeatChartPlusPos` | used only by code in this file | 3 functions (`PosModeMarkup::CreateMarkupMap`, `PosModeMarkup::GetMarkupTextFromPosMode`, …) | zero-filled |
+| `0x1029eaa48` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LeftValue` | used only by code in this file | 5 functions (`JustifyMarkup::CreateMarkupMap`, `JustifyMarkup::GetMarkupTextFromJustify`, …) | zero-filled |
+| `0x1029eaa68` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::RightValue` | used only by code in this file | 5 functions (`JustifyMarkup::CreateMarkupMap`, `JustifyMarkup::GetMarkupTextFromJustify`, …) | zero-filled |
+| `0x1029eaa88` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::CenterValue` | used only by code in this file | 7 functions (`JustifyMarkup::CreateMarkupMap`, `JustifyMarkup::GetMarkupTextFromJustify`, …) | zero-filled |
+| `0x1029eaaa8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::JustifyFull` | used only by code in this file | 3 functions (`JustifyMarkup::CreateMarkupMap`, `JustifyMarkup::GetMarkupTextFromJustify`, …) | zero-filled |
+| `0x1029eaac8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::JustifyForcedFull` | used only by code in this file | 3 functions (`JustifyMarkup::CreateMarkupMap`, `JustifyMarkup::GetMarkupTextFromJustify`, …) | zero-filled |
+| `0x1029eaae8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::VrtAlignTop` | used only by code in this file | 3 functions (`VrtAlignMarkup::CreateMarkupMap`, `VrtAlignMarkup::GetMarkupTextFromVrtAlign`, …) | zero-filled |
+| `0x1029eab08` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::VrtAlignBottom` | used only by code in this file | 3 functions (`VrtAlignMarkup::CreateMarkupMap`, `VrtAlignMarkup::GetMarkupTextFromVrtAlign`, …) | zero-filled |
+| `0x1029eab28` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeNone` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eab48` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeTime` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eab68` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeAmplitude` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eab88` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeTranspose` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eaba8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeDump` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eabc8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeChannel` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eabe8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeRekey` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eac08` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeStartTemp` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eac28` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeStopTemp` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eac48` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeTempo` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eac68` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeMeasMark` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eac88` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeBeatMark` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eaca8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeLyricMark` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eacc8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeSwing` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eace8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeSMSMarker` | used only by code in this file | 2 functions (`PPTypeMarkup::CreateMarkupMap`, `__GLOBAL__sub_I_MarkupMaps.cpp`) | zero-filled |
+| `0x1029ead08` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeHPOn` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029ead28` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeHPOff` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029ead48` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeInternalMarker` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029ead68` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypePercMIDIMap` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029ead88` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeMIDIKeyOn` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eada8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeMIDIKeyOff` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eadc8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeMIDIAfterTouch` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eade8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeMIDICont` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eae08` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeMIDIPatchChange` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eae28` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeMIDIPressure` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eae48` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeMIDIPitchWheel` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eae68` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeMIDISysEx` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eae88` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::PPTypeMIDIMetaEvent` | used only by code in this file | 3 functions (`PPTypeMarkup::CreateMarkupMap`, `PPTypeMarkup::GetMarkupTextFromPPType`, …) | zero-filled |
+| `0x1029eaea8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignLeft` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eaec8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignStartTime` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eaee8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignAfterClef` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eaf08` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignManual` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eaf28` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignCenterBarlines` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eaf48` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignCenterMusic` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eaf68` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignRight` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eaf88` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignStartMusic` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eafa8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignAfterClef2` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eafc8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignLeftAllNotes` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eafe8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignStem` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eb008` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignCenterPrimaryNote` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eb028` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignCenterAllNotes` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eb048` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignLeftPrimaryNote` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eb068` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignRightPrimaryNote` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eb088` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzMeasExprAlignUnknown` | used only by code in this file | 3 functions (`HorzMeasExprAlignMarkup::CreateMarkupMap`, `HorzMeasExprAlignMarkup::GetMarkupTextFromHorzMeasExprAlign`, …) | zero-filled |
+| `0x1029eb0a8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzExprAlignLeft` | used only by code in this file | 3 functions (`HorzExprAlignMarkup::CreateMarkupMap`, `HorzExprAlignMarkup::GetMarkupTextFromHorzExprAlign`, …) | zero-filled |
+| `0x1029eb0c8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzExprAlignCenter` | used only by code in this file | 3 functions (`HorzExprAlignMarkup::CreateMarkupMap`, `HorzExprAlignMarkup::GetMarkupTextFromHorzExprAlign`, …) | zero-filled |
+| `0x1029eb0e8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HorzExprAlignRight` | used only by code in this file | 3 functions (`HorzExprAlignMarkup::CreateMarkupMap`, `HorzExprAlignMarkup::GetMarkupTextFromHorzExprAlign`, …) | zero-filled |
+| `0x1029eb108` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::VertMeasExprAlignAboveStaff` | used only by code in this file | 3 functions (`VertMeasExprAlignMarkup::CreateMarkupMap`, `VertMeasExprAlignMarkup::GetMarkupTextFromVertMeasExprAlign`, …) | zero-filled |
+| `0x1029eb128` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::VertMeasExprAlignBelowStaff` | used only by code in this file | 3 functions (`VertMeasExprAlignMarkup::CreateMarkupMap`, `VertMeasExprAlignMarkup::GetMarkupTextFromVertMeasExprAlign`, …) | zero-filled |
+| `0x1029eb148` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::VertMeasExprAlignManual` | used only by code in this file | 3 functions (`VertMeasExprAlignMarkup::CreateMarkupMap`, `VertMeasExprAlignMarkup::GetMarkupTextFromVertMeasExprAlign`, …) | zero-filled |
+| `0x1029eb168` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::VertMeasExprAlignRefLine` | used only by code in this file | 3 functions (`VertMeasExprAlignMarkup::CreateMarkupMap`, `VertMeasExprAlignMarkup::GetMarkupTextFromVertMeasExprAlign`, …) | zero-filled |
+| `0x1029eb188` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::VertMeasExprAlignTopNote` | used only by code in this file | 3 functions (`VertMeasExprAlignMarkup::CreateMarkupMap`, `VertMeasExprAlignMarkup::GetMarkupTextFromVertMeasExprAlign`, …) | zero-filled |
+| `0x1029eb1a8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::VertMeasExprAlignBottomNote` | used only by code in this file | 3 functions (`VertMeasExprAlignMarkup::CreateMarkupMap`, `VertMeasExprAlignMarkup::GetMarkupTextFromVertMeasExprAlign`, …) | zero-filled |
+| `0x1029eb1c8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::VertMeasExprAlignAboveEnt` | used only by code in this file | 3 functions (`VertMeasExprAlignMarkup::CreateMarkupMap`, `VertMeasExprAlignMarkup::GetMarkupTextFromVertMeasExprAlign`, …) | zero-filled |
+| `0x1029eb1e8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::VertMeasExprAlignBelowEnt` | used only by code in this file | 3 functions (`VertMeasExprAlignMarkup::CreateMarkupMap`, `VertMeasExprAlignMarkup::GetMarkupTextFromVertMeasExprAlign`, …) | zero-filled |
+| `0x1029eb208` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::VertMeasExprAlignAboveStaffOrEnt` | used only by code in this file | 3 functions (`VertMeasExprAlignMarkup::CreateMarkupMap`, `VertMeasExprAlignMarkup::GetMarkupTextFromVertMeasExprAlign`, …) | zero-filled |
+| `0x1029eb228` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::VertMeasExprAlignBelowStaffOrEnt` | used only by code in this file | 3 functions (`VertMeasExprAlignMarkup::CreateMarkupMap`, `VertMeasExprAlignMarkup::GetMarkupTextFromVertMeasExprAlign`, …) | zero-filled |
+| `0x1029eb248` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::VertMeasExprAlignUnknown` | used only by code in this file | 3 functions (`VertMeasExprAlignMarkup::CreateMarkupMap`, `VertMeasExprAlignMarkup::GetMarkupTextFromVertMeasExprAlign`, …) | zero-filled |
+| `0x1029eb268` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::RptActionJumpAuto` | used only by code in this file | 3 functions (`RptActionMarkup::CreateMarkupMap`, `RptActionMarkup::GetMarkupTextFromRptAction`, …) | zero-filled |
+| `0x1029eb288` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::RptActionJumpAbsolute` | used only by code in this file | 3 functions (`RptActionMarkup::CreateMarkupMap`, `RptActionMarkup::GetMarkupTextFromRptAction`, …) | zero-filled |
+| `0x1029eb2a8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::RptActionJumpRelative` | used only by code in this file | 3 functions (`RptActionMarkup::CreateMarkupMap`, `RptActionMarkup::GetMarkupTextFromRptAction`, …) | zero-filled |
+| `0x1029eb2c8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::RptActionJumpToMark` | used only by code in this file | 3 functions (`RptActionMarkup::CreateMarkupMap`, `RptActionMarkup::GetMarkupTextFromRptAction`, …) | zero-filled |
+| `0x1029eb2e8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::RptActionStop` | used only by code in this file | 3 functions (`RptActionMarkup::CreateMarkupMap`, `RptActionMarkup::GetMarkupTextFromRptAction`, …) | zero-filled |
+| `0x1029eb308` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::RptActionNoJump` | used only by code in this file | 3 functions (`RptActionMarkup::CreateMarkupMap`, `RptActionMarkup::GetMarkupTextFromRptAction`, …) | zero-filled |
+| `0x1029eb328` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::RptTriggerAlways` | used only by code in this file | 3 functions (`RptTriggerMarkup::CreateMarkupMap`, `RptTriggerMarkup::GetMarkupTextFromRptTrigger`, …) | zero-filled |
+| `0x1029eb348` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::RptTriggerOnPass` | used only by code in this file | 3 functions (`RptTriggerMarkup::CreateMarkupMap`, `RptTriggerMarkup::GetMarkupTextFromRptTrigger`, …) | zero-filled |
+| `0x1029eb368` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::RptTriggerUntilPass` | used only by code in this file | 3 functions (`RptTriggerMarkup::CreateMarkupMap`, `RptTriggerMarkup::GetMarkupTextFromRptTrigger`, …) | zero-filled |
+| `0x102bbdf80` | ≤ 24 | `__DATA,__common` | static member | hidden | `BarlineStyleMarkup::m_markupMap` | used by code in this file only | 2 functions (`BarlineStyleMarkup::GetBarlineStyleFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`) | zero-filled |
+| `0x102bbdf98` | ≤ 48 | `__DATA,__common` | static member | hidden | `BarlineStyleMarkup::m_markupEnumReader` | most functions of `BarlineStyleMarkup` are here | 3 functions (`BarlineStyleMarkup::GetBarlineStyleFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`, …) | zero-filled |
+| `0x102bbdfc8` | ≤ 24 | `__DATA,__common` | static member | hidden | `JustifyMarkup::m_markupMap` | used by code in this file only | 2 functions (`JustifyMarkup::GetJustifyFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`) | zero-filled |
+| `0x102bbdfe0` | ≤ 48 | `__DATA,__common` | static member | hidden | `JustifyMarkup::m_markupEnumReader` | most functions of `JustifyMarkup` are here | 3 functions (`JustifyMarkup::GetJustifyFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`, …) | zero-filled |
+| `0x102bbe010` | ≤ 24 | `__DATA,__common` | static member | hidden | `HrzAlignMarkup::m_markupMap` | used by code in this file only | 2 functions (`HrzAlignMarkup::GetHrzAlignFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`) | zero-filled |
+| `0x102bbe028` | ≤ 48 | `__DATA,__common` | static member | hidden | `HrzAlignMarkup::m_markupEnumReader` | most functions of `HrzAlignMarkup` are here | 3 functions (`HrzAlignMarkup::GetHrzAlignFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`, …) | zero-filled |
+| `0x102bbe058` | ≤ 24 | `__DATA,__common` | static member | hidden | `VrtAlignMarkup::m_markupMap` | used by code in this file only | 2 functions (`VrtAlignMarkup::GetVrtAlignFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`) | zero-filled |
+| `0x102bbe070` | ≤ 48 | `__DATA,__common` | static member | hidden | `VrtAlignMarkup::m_markupEnumReader` | most functions of `VrtAlignMarkup` are here | 3 functions (`VrtAlignMarkup::GetVrtAlignFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`, …) | zero-filled |
+| `0x102bbe0a0` | ≤ 24 | `__DATA,__common` | static member | hidden | `PosModeMarkup::m_markupMap` | used by code in this file only | 2 functions (`PosModeMarkup::GetPosModeFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`) | zero-filled |
+| `0x102bbe0b8` | ≤ 48 | `__DATA,__common` | static member | hidden | `PosModeMarkup::m_markupEnumReader` | most functions of `PosModeMarkup` are here | 3 functions (`PosModeMarkup::GetPosModeFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`, …) | zero-filled |
+| `0x102bbe0e8` | ≤ 24 | `__DATA,__common` | static member | hidden | `PPTypeMarkup::m_markupMap` | used by code in this file only | 2 functions (`PPTypeMarkup::GetPPTypeFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`) | zero-filled |
+| `0x102bbe100` | ≤ 48 | `__DATA,__common` | static member | hidden | `PPTypeMarkup::m_markupEnumReader` | most functions of `PPTypeMarkup` are here | 3 functions (`PPTypeMarkup::GetPPTypeFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`, …) | zero-filled |
+| `0x102bbe130` | ≤ 24 | `__DATA,__common` | static member | hidden | `HorzMeasExprAlignMarkup::m_markupMap` | used by code in this file only | 2 functions (`HorzMeasExprAlignMarkup::GetHorzMeasExprAlignFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`) | zero-filled |
+| `0x102bbe148` | ≤ 48 | `__DATA,__common` | static member | hidden | `HorzMeasExprAlignMarkup::m_markupEnumReader` | most functions of `HorzMeasExprAlignMarkup` are here | 3 functions (`HorzMeasExprAlignMarkup::GetHorzMeasExprAlignFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`, …) | zero-filled |
+| `0x102bbe178` | ≤ 24 | `__DATA,__common` | static member | hidden | `HorzExprAlignMarkup::m_markupMap` | used by code in this file only | 2 functions (`HorzExprAlignMarkup::GetHorzExprAlignFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`) | zero-filled |
+| `0x102bbe190` | ≤ 48 | `__DATA,__common` | static member | hidden | `HorzExprAlignMarkup::m_markupEnumReader` | most functions of `HorzExprAlignMarkup` are here | 3 functions (`HorzExprAlignMarkup::GetHorzExprAlignFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`, …) | zero-filled |
+| `0x102bbe1c0` | ≤ 24 | `__DATA,__common` | static member | hidden | `VertMeasExprAlignMarkup::m_markupMap` | used by code in this file only | 2 functions (`VertMeasExprAlignMarkup::GetVertMeasExprAlignFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`) | zero-filled |
+| `0x102bbe1d8` | ≤ 48 | `__DATA,__common` | static member | hidden | `VertMeasExprAlignMarkup::m_markupEnumReader` | most functions of `VertMeasExprAlignMarkup` are here | 3 functions (`VertMeasExprAlignMarkup::GetVertMeasExprAlignFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`, …) | zero-filled |
+| `0x102bbe208` | ≤ 24 | `__DATA,__common` | static member | hidden | `RptActionMarkup::m_markupMap` | used by code in this file only | 2 functions (`RptActionMarkup::GetRptActionFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`) | zero-filled |
+| `0x102bbe220` | ≤ 48 | `__DATA,__common` | static member | hidden | `RptActionMarkup::m_markupEnumReader` | most functions of `RptActionMarkup` are here | 3 functions (`RptActionMarkup::GetRptActionFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`, …) | zero-filled |
+| `0x102bbe250` | ≤ 24 | `__DATA,__common` | static member | hidden | `RptTriggerMarkup::m_markupMap` | used by code in this file only | 2 functions (`RptTriggerMarkup::GetRptTriggerFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`) | zero-filled |
+| `0x102bbe268` | ≤ 48 | `__DATA,__common` | static member | hidden | `RptTriggerMarkup::m_markupEnumReader` | most functions of `RptTriggerMarkup` are here | 3 functions (`RptTriggerMarkup::GetRptTriggerFromMarkupText`, `__GLOBAL__sub_I_MarkupMaps.cpp`, …) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `edb::OtherTagRecord`
+
+Vtable `0x1028dc488`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `edb::eDatabaseObject` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::OtherTagRecord::~OtherTagRecord()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `edb::OtherTagRecord::~OtherTagRecord()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `edb::OtherTagRecord::GetObjectSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 3 | function `edb::DetailTagRecord::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 4 | function `edb::DetailTagRecord::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 5 | function `edb::DetailTagRecord::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 6 | function `edb::OtherTagRecord::GetOtherRecMgrName() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 7 | function `edb::OtherTagRecord::GetOtherRecMgrID() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 8 | function `edb::OtherTagRecord::GetDataPtr(unsigned short, short) const` | [147](147-MarkupMaps.cpp.md) |
+
+</details>
+### `edb::OtherCmperMapSharedMgr`
+
+Vtable `0x1028dc5d0`, 408 bytes, 1 group(s), 49 slot(s). Typeinfo: multiple or virtual bases (2): `std::__1::map<unsigned short, edb::OtherInciList, std::__1::less<unsigned short>, std::__1::allocator<std::__1::pair<unsigned short const, edb::OtherInciList>>>` (public, offset 40), `edb::OtherRecClassicMgr` (public, offset 0).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::OtherCmperMapSharedMgr::~OtherCmperMapSharedMgr()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `edb::OtherCmperMapSharedMgr::~OtherCmperMapSharedMgr()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `edb::OtherCmperMapSharedMgr::GetObjectSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 3 | function `edb::OtherCmperMapSharedMgr::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 4 | function `edb::OtherCmperMapSharedMgr::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 5 | function `edb::OtherCmperMapSharedMgr::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 6 | function `edb::DetailRecMgr::operator=(edb::DetailRecMgr const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 7 | function `edb::OtherCmperMapSharedMgr::NextOtherPre2007(edb::OtherRecPre2007&, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 8 | function `edb::OtherCmperMapSharedMgr::NextOther(edb::OtherRec&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 9 | function `edb::OtherCmperMapSharedMgr::PrevOther(edb::OtherRec&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 10 | function `edb::OtherCmperMapSharedMgr::NextOtherKey(edb::eOtherKey&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 11 | function `edb::OtherCmperMapSharedMgr::LoadOtherRec(edb::OtherRec&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 12 | function `edb::OtherCmperMapSharedMgr::HasData() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 13 | function `edb::OtherRecClassicMgr::ConvertOtherWordOrder(edb::OtherRec&, FinVersion const&, FinVersion const&, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 14 | function `edb::OtherCmperMapSharedMgr::SweepOthers(unsigned short, short, edb::eOtherKey&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 15 | function `edb::OtherCmperMapSharedMgr::SweepOthersBack(unsigned short, short, edb::eOtherKey&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 16 | function `edb::OtherCmperMapSharedMgr::UndoSystem_CreateOther(edb::eOtherKey const&, bool, edb::UndoBuffer const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 17 | function `edb::OtherCmperMapSharedMgr::UndoSystem_SaveOther(edb::eOtherKey const&, bool, edb::UndoBuffer const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 18 | function `edb::OtherCmperMapSharedMgr::UndoSystem_DeleteOther(edb::eOtherKey const&, bool)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 19 | function `edb::OtherCmperMapSharedMgr::GetDataPtr(unsigned short, short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 20 | function `edb::OtherRecClassicMgr::finishCmpProc(edb::OtherUndoRecord const&, edb::OtherUndoRecord const&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 21 | function `edb::OtherCmperMapSharedMgr::GetOtherRecMgrName() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 22 | function `edb::OtherCmperMapSharedMgr::GetOtherRecMgrID() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 23 | function `edb::OtherRecClassicMgr::ExtractOthersToPart(short, short, short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 24 | function `edb::OtherCmperMapPartialSharedMgr::GetSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 25 | function `edb::OtherRecClassicMgr::operator=(edb::OtherRecClassicMgr const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 26 | function `edb::OtherCmperMapSharedMgr::LoadOther(unsigned short, short, short, edb::OTHER_RECORD*, short*) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 27 | function `edb::OtherCmperMapSharedMgr::LoadOtherMultiple(unsigned short, short, short, short, edb::OTHER_RECORD*, short*) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 28 | function `edb::OtherCmperMapSharedMgr::LoadOtherList(unsigned short, short, FinVector<OTHERBLOCK>&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 29 | function `edb::OtherCmperMapSharedMgr::LoadOtherList(unsigned short, short, edb::OtherInciList&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 30 | function `edb::OtherCmperMapSharedMgr::CreateOther(edb::eOtherKey const&, edb::OTHER_RECORD const*, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 31 | function `edb::OtherCmperMapSharedMgr::CreateOtherMultiple(edb::eOtherKey const&, short, edb::OTHER_RECORD const*, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 32 | function `edb::OtherCmperMapSharedMgr::SaveOther(edb::eOtherKey const&, edb::OTHER_RECORD const*, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 33 | function `edb::OtherCmperMapSharedMgr::SaveOtherMultiple(edb::eOtherKey const&, short, edb::OTHER_RECORD const*, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 34 | function `edb::OtherCmperMapSharedMgr::SaveOtherList(edb::eOtherKey const&, FinVector<OTHERBLOCK> const&, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 35 | function `edb::OtherCmperMapSharedMgr::SaveOtherList(edb::eOtherKey const&, edb::OtherInciList const&, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 36 | function `edb::OtherCmperMapSharedMgr::DeleteOther(edb::eOtherKey const&, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 37 | function `edb::OtherCmperMapSharedMgr::DeleteOtherMultiple(edb::eOtherKey const&, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 38 | function `edb::OtherCmperMapSharedMgr::ExistOther(unsigned short, short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 39 | function `edb::OtherCmperMapSharedMgr::CountOtherIncis(unsigned short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 40 | function `edb::OtherCmperMapSharedMgr::CountOtherCmpers(unsigned short, bool) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 41 | function `edb::OtherCmperMapSharedMgr::GetMaxCmper(unsigned short&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 42 | function `edb::OtherCmperMapSharedMgr::BuildOtherCmperList(unsigned short, unsigned short, FinVector<unsigned short>&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 43 | function `edb::OtherCmperMapSharedMgr::GetNewOthersCmper(unsigned short, unsigned short, bool, bool) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 44 | function `edb::OtherCmperMapSharedMgr::CopyOthersAll(short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 45 | function `edb::OtherCmperMapSharedMgr::MoveOthersAll(short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 46 | function `edb::OtherCmperMapSharedMgr::CopyOtherInci(short, unsigned short, short, unsigned short, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 47 | function `edb::OtherCmperMapSharedMgr::MoveOtherInci(short, unsigned short, short, unsigned short, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 48 | function `edb::OtherCmperMapSharedMgr::operator=(edb::OtherCmperMapSharedMgr const&)` | [147](147-MarkupMaps.cpp.md) |
+
+</details>
+### `edb::OtherCmperMapUnsharedMgr`
+
+Vtable `0x1028dc768`, 408 bytes, 1 group(s), 49 slot(s). Typeinfo: multiple or virtual bases (2): `std::__1::map<unsigned short, edb::OtherUnsharedList, std::__1::less<unsigned short>, std::__1::allocator<std::__1::pair<unsigned short const, edb::OtherUnsharedList>>>` (public, offset 40), `edb::OtherRecClassicMgr` (public, offset 0).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::OtherCmperMapUnsharedMgr::~OtherCmperMapUnsharedMgr()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `edb::OtherCmperMapUnsharedMgr::~OtherCmperMapUnsharedMgr()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `edb::OtherCmperMapUnsharedMgr::GetObjectSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 3 | function `edb::OtherCmperMapUnsharedMgr::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 4 | function `edb::OtherCmperMapUnsharedMgr::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 5 | function `edb::OtherCmperMapUnsharedMgr::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 6 | function `edb::DetailRecMgr::operator=(edb::DetailRecMgr const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 7 | function `edb::OtherCmperMapUnsharedMgr::NextOtherPre2007(edb::OtherRecPre2007&, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 8 | function `edb::OtherCmperMapUnsharedMgr::NextOther(edb::OtherRec&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 9 | function `edb::OtherCmperMapUnsharedMgr::PrevOther(edb::OtherRec&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 10 | function `edb::OtherCmperMapUnsharedMgr::NextOtherKey(edb::eOtherKey&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 11 | function `edb::OtherCmperMapUnsharedMgr::LoadOtherRec(edb::OtherRec&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 12 | function `edb::OtherCmperMapUnsharedMgr::HasData() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 13 | function `edb::OtherRecClassicMgr::ConvertOtherWordOrder(edb::OtherRec&, FinVersion const&, FinVersion const&, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 14 | function `edb::OtherCmperMapUnsharedMgr::SweepOthers(unsigned short, short, edb::eOtherKey&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 15 | function `edb::OtherCmperMapUnsharedMgr::SweepOthersBack(unsigned short, short, edb::eOtherKey&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 16 | function `edb::OtherCmperMapUnsharedMgr::UndoSystem_CreateOther(edb::eOtherKey const&, bool, edb::UndoBuffer const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 17 | function `edb::OtherCmperMapUnsharedMgr::UndoSystem_SaveOther(edb::eOtherKey const&, bool, edb::UndoBuffer const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 18 | function `edb::OtherCmperMapUnsharedMgr::UndoSystem_DeleteOther(edb::eOtherKey const&, bool)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 19 | function `edb::OtherCmperMapUnsharedMgr::GetDataPtr(unsigned short, short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 20 | function `edb::OtherRecClassicMgr::finishCmpProc(edb::OtherUndoRecord const&, edb::OtherUndoRecord const&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 21 | function `edb::OtherCmperMapUnsharedMgr::GetOtherRecMgrName() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 22 | function `edb::OtherCmperMapUnsharedMgr::GetOtherRecMgrID() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 23 | function `edb::OtherRecClassicMgr::ExtractOthersToPart(short, short, short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 24 | function `edb::OtherCmperMapPartialSharedMgr::GetSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 25 | function `edb::OtherRecClassicMgr::operator=(edb::OtherRecClassicMgr const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 26 | function `edb::OtherCmperMapUnsharedMgr::LoadOther(unsigned short, short, short, edb::OTHER_RECORD*, short*) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 27 | function `edb::OtherCmperMapUnsharedMgr::LoadOtherMultiple(unsigned short, short, short, short, edb::OTHER_RECORD*, short*) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 28 | function `edb::OtherCmperMapUnsharedMgr::LoadOtherList(unsigned short, short, FinVector<OTHERBLOCK>&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 29 | function `edb::OtherCmperMapUnsharedMgr::LoadOtherList(unsigned short, short, edb::OtherInciList&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 30 | function `edb::OtherCmperMapUnsharedMgr::CreateOther(edb::eOtherKey const&, edb::OTHER_RECORD const*, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 31 | function `edb::OtherCmperMapUnsharedMgr::CreateOtherMultiple(edb::eOtherKey const&, short, edb::OTHER_RECORD const*, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 32 | function `edb::OtherCmperMapUnsharedMgr::SaveOther(edb::eOtherKey const&, edb::OTHER_RECORD const*, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 33 | function `edb::OtherCmperMapUnsharedMgr::SaveOtherMultiple(edb::eOtherKey const&, short, edb::OTHER_RECORD const*, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 34 | function `edb::OtherCmperMapUnsharedMgr::SaveOtherList(edb::eOtherKey const&, FinVector<OTHERBLOCK> const&, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 35 | function `edb::OtherCmperMapUnsharedMgr::SaveOtherList(edb::eOtherKey const&, edb::OtherInciList const&, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 36 | function `edb::OtherCmperMapUnsharedMgr::DeleteOther(edb::eOtherKey const&, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 37 | function `edb::OtherCmperMapUnsharedMgr::DeleteOtherMultiple(edb::eOtherKey const&, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 38 | function `edb::OtherCmperMapUnsharedMgr::ExistOther(unsigned short, short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 39 | function `edb::OtherCmperMapUnsharedMgr::CountOtherIncis(unsigned short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 40 | function `edb::OtherCmperMapUnsharedMgr::CountOtherCmpers(unsigned short, bool) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 41 | function `edb::OtherCmperMapUnsharedMgr::GetMaxCmper(unsigned short&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 42 | function `edb::OtherCmperMapUnsharedMgr::BuildOtherCmperList(unsigned short, unsigned short, FinVector<unsigned short>&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 43 | function `edb::OtherCmperMapUnsharedMgr::GetNewOthersCmper(unsigned short, unsigned short, bool, bool) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 44 | function `edb::OtherCmperMapUnsharedMgr::CopyOthersAll(short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 45 | function `edb::OtherCmperMapUnsharedMgr::MoveOthersAll(short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 46 | function `edb::OtherCmperMapUnsharedMgr::CopyOtherInci(short, unsigned short, short, unsigned short, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 47 | function `edb::OtherCmperMapUnsharedMgr::MoveOtherInci(short, unsigned short, short, unsigned short, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 48 | function `edb::OtherCmperMapUnsharedMgr::operator=(edb::OtherCmperMapUnsharedMgr const&)` | [147](147-MarkupMaps.cpp.md) |
+
+</details>
+### `edb::OtherCmperMapPartialSharedMgr`
+
+Vtable `0x1028dc900`, 408 bytes, 1 group(s), 49 slot(s). Typeinfo: multiple or virtual bases (2): `std::__1::map<unsigned short, edb::OtherPartialSharedList, std::__1::less<unsigned short>, std::__1::allocator<std::__1::pair<unsigned short const, edb::OtherPartialSharedList>>>` (public, offset 40), `edb::OtherRecClassicMgr` (public, offset 0).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::OtherCmperMapPartialSharedMgr::~OtherCmperMapPartialSharedMgr()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `edb::OtherCmperMapPartialSharedMgr::~OtherCmperMapPartialSharedMgr()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `edb::OtherCmperMapPartialSharedMgr::GetObjectSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 3 | function `edb::OtherCmperMapPartialSharedMgr::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 4 | function `edb::OtherCmperMapPartialSharedMgr::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 5 | function `edb::OtherCmperMapPartialSharedMgr::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 6 | function `edb::DetailRecMgr::operator=(edb::DetailRecMgr const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 7 | function `edb::OtherCmperMapPartialSharedMgr::NextOtherPre2007(edb::OtherRecPre2007&, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 8 | function `edb::OtherCmperMapPartialSharedMgr::NextOther(edb::OtherRec&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 9 | function `edb::OtherCmperMapPartialSharedMgr::PrevOther(edb::OtherRec&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 10 | function `edb::OtherCmperMapPartialSharedMgr::NextOtherKey(edb::eOtherKey&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 11 | function `edb::OtherCmperMapPartialSharedMgr::LoadOtherRec(edb::OtherRec&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 12 | function `edb::OtherCmperMapPartialSharedMgr::HasData() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 13 | function `edb::OtherRecClassicMgr::ConvertOtherWordOrder(edb::OtherRec&, FinVersion const&, FinVersion const&, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 14 | function `edb::OtherCmperMapPartialSharedMgr::SweepOthers(unsigned short, short, edb::eOtherKey&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 15 | function `edb::OtherCmperMapPartialSharedMgr::SweepOthersBack(unsigned short, short, edb::eOtherKey&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 16 | function `edb::OtherCmperMapPartialSharedMgr::UndoSystem_CreateOther(edb::eOtherKey const&, bool, edb::UndoBuffer const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 17 | function `edb::OtherCmperMapPartialSharedMgr::UndoSystem_SaveOther(edb::eOtherKey const&, bool, edb::UndoBuffer const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 18 | function `edb::OtherCmperMapPartialSharedMgr::UndoSystem_DeleteOther(edb::eOtherKey const&, bool)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 19 | function `edb::OtherCmperMapPartialSharedMgr::GetDataPtr(unsigned short, short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 20 | function `edb::OtherRecClassicMgr::finishCmpProc(edb::OtherUndoRecord const&, edb::OtherUndoRecord const&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 21 | function `edb::OtherCmperMapPartialSharedMgr::GetOtherRecMgrName() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 22 | function `edb::OtherCmperMapPartialSharedMgr::GetOtherRecMgrID() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 23 | function `edb::OtherRecClassicMgr::ExtractOthersToPart(short, short, short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 24 | function `edb::OtherCmperMapPartialSharedMgr::GetSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 25 | function `edb::OtherRecClassicMgr::operator=(edb::OtherRecClassicMgr const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 26 | function `edb::OtherCmperMapPartialSharedMgr::LoadOther(unsigned short, short, short, edb::OTHER_RECORD*, short*) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 27 | function `edb::OtherCmperMapPartialSharedMgr::LoadOtherMultiple(unsigned short, short, short, short, edb::OTHER_RECORD*, short*) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 28 | function `edb::OtherCmperMapPartialSharedMgr::LoadOtherList(unsigned short, short, FinVector<OTHERBLOCK>&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 29 | function `edb::OtherCmperMapPartialSharedMgr::LoadOtherList(unsigned short, short, edb::OtherInciList&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 30 | function `edb::OtherCmperMapPartialSharedMgr::CreateOther(edb::eOtherKey const&, edb::OTHER_RECORD const*, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 31 | function `edb::OtherCmperMapPartialSharedMgr::CreateOtherMultiple(edb::eOtherKey const&, short, edb::OTHER_RECORD const*, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 32 | function `edb::OtherCmperMapPartialSharedMgr::SaveOther(edb::eOtherKey const&, edb::OTHER_RECORD const*, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 33 | function `edb::OtherCmperMapPartialSharedMgr::SaveOtherMultiple(edb::eOtherKey const&, short, edb::OTHER_RECORD const*, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 34 | function `edb::OtherCmperMapPartialSharedMgr::SaveOtherList(edb::eOtherKey const&, FinVector<OTHERBLOCK> const&, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 35 | function `edb::OtherCmperMapPartialSharedMgr::SaveOtherList(edb::eOtherKey const&, edb::OtherInciList const&, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 36 | function `edb::OtherCmperMapPartialSharedMgr::DeleteOther(edb::eOtherKey const&, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 37 | function `edb::OtherCmperMapPartialSharedMgr::DeleteOtherMultiple(edb::eOtherKey const&, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 38 | function `edb::OtherCmperMapPartialSharedMgr::ExistOther(unsigned short, short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 39 | function `edb::OtherCmperMapPartialSharedMgr::CountOtherIncis(unsigned short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 40 | function `edb::OtherCmperMapPartialSharedMgr::CountOtherCmpers(unsigned short, bool) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 41 | function `edb::OtherCmperMapPartialSharedMgr::GetMaxCmper(unsigned short&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 42 | function `edb::OtherCmperMapPartialSharedMgr::BuildOtherCmperList(unsigned short, unsigned short, FinVector<unsigned short>&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 43 | function `edb::OtherCmperMapPartialSharedMgr::GetNewOthersCmper(unsigned short, unsigned short, bool, bool) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 44 | function `edb::OtherCmperMapPartialSharedMgr::CopyOthersAll(short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 45 | function `edb::OtherCmperMapPartialSharedMgr::MoveOthersAll(short, unsigned short, unsigned short, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 46 | function `edb::OtherCmperMapPartialSharedMgr::CopyOtherInci(short, unsigned short, short, unsigned short, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 47 | function `edb::OtherCmperMapPartialSharedMgr::MoveOtherInci(short, unsigned short, short, unsigned short, short, edb::UndoTransactionList*)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 48 | function `edb::OtherCmperMapPartialSharedMgr::operator=(edb::OtherCmperMapPartialSharedMgr const&)` | [147](147-MarkupMaps.cpp.md) |
+
+</details>
+### `edb::OtherUnsharedList`
+
+Vtable `0x1028dca98`, 136 bytes, 2 group(s), 13 slot(s). Typeinfo: multiple or virtual bases (2): `FinVector<edb::OtherInciList>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::OtherInciList>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::OtherInciList>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::OtherInciList>::SetSize(int)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 3 | function `edb::OtherUnsharedList::GetObjectSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 4 | function `edb::OtherUnsharedList::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 5 | function `edb::OtherUnsharedList::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 6 | function `edb::OtherUnsharedList::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 0 | function `non-virtual thunk to edb::OtherUnsharedList::~OtherUnsharedList()` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 1 | function `non-virtual thunk to edb::OtherUnsharedList::~OtherUnsharedList()` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 2 | function `non-virtual thunk to edb::OtherUnsharedList::GetObjectSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 3 | function `non-virtual thunk to edb::OtherUnsharedList::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 4 | function `non-virtual thunk to edb::OtherUnsharedList::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 5 | function `non-virtual thunk to edb::OtherUnsharedList::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+
+</details>
+### `edb::OtherPartialSharedList`
+
+Vtable `0x1028dcb20`, 144 bytes, 2 group(s), 14 slot(s). Typeinfo: multiple or virtual bases (2): `FinVector<edb::OtherPartialSharedPair>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::OtherPartialSharedPair>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::OtherPartialSharedPair>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::OtherPartialSharedPair>::SetSize(int)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 3 | function `edb::OtherPartialSharedList::GetDataPtr(short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 4 | function `edb::OtherPartialSharedList::GetObjectSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 5 | function `edb::OtherPartialSharedList::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 6 | function `edb::OtherPartialSharedList::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 7 | function `edb::OtherPartialSharedList::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 0 | function `non-virtual thunk to edb::OtherPartialSharedList::~OtherPartialSharedList()` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 1 | function `non-virtual thunk to edb::OtherPartialSharedList::~OtherPartialSharedList()` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 2 | function `non-virtual thunk to edb::OtherPartialSharedList::GetObjectSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 3 | function `non-virtual thunk to edb::OtherPartialSharedList::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 4 | function `non-virtual thunk to edb::OtherPartialSharedList::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 5 | function `non-virtual thunk to edb::OtherPartialSharedList::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+
+</details>
+### `edb::MeasSpecListMgr`
+
+Vtable `0x1028dcbb0`, 224 bytes, 1 group(s), 26 slot(s). Typeinfo: single base: `edb::OtherRecMgr` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::MeasSpecListMgr::~MeasSpecListMgr()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `edb::MeasSpecListMgr::~MeasSpecListMgr()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `edb::MeasSpecListMgr::GetObjectSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 3 | function `edb::MeasSpecListMgr::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 4 | function `edb::MeasSpecListMgr::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 5 | function `edb::MeasSpecListMgr::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 6 | function `edb::DetailRecMgr::operator=(edb::DetailRecMgr const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 7 | function `edb::MeasSpecListMgr::NextOtherPre2007(edb::OtherRecPre2007&, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 8 | function `edb::MeasSpecListMgr::NextOther(edb::OtherRec&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 9 | function `edb::MeasSpecListMgr::PrevOther(edb::OtherRec&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 10 | function `edb::MeasSpecListMgr::NextOtherKey(edb::eOtherKey&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 11 | function `edb::MeasSpecListMgr::LoadOtherRec(edb::OtherRec&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 12 | function `edb::MeasSpecListMgr::HasData() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 13 | function `edb::MeasSpecListMgr::ConvertOtherWordOrder(edb::OtherRec&, FinVersion const&, FinVersion const&, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 14 | function `edb::MeasSpecListMgr::SweepOthers(unsigned short, short, edb::eOtherKey&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 15 | function `edb::MeasSpecListMgr::SweepOthersBack(unsigned short, short, edb::eOtherKey&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 16 | function `edb::MeasSpecListMgr::UndoSystem_CreateOther(edb::eOtherKey const&, bool, edb::UndoBuffer const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 17 | function `edb::MeasSpecListMgr::UndoSystem_SaveOther(edb::eOtherKey const&, bool, edb::UndoBuffer const&)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 18 | function `edb::MeasSpecListMgr::UndoSystem_DeleteOther(edb::eOtherKey const&, bool)` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 19 | function `edb::MeasSpecListMgr::GetDataPtr(unsigned short, short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 20 | function `edb::MeasSpecListMgr::finishCmpProc(edb::OtherUndoRecord const&, edb::OtherUndoRecord const&) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 21 | function `edb::MeasSpecListMgr::GetOtherRecMgrName() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 22 | function `edb::MeasSpecListMgr::GetOtherRecMgrID() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 23 | function `edb::MeasSpecListMgr::ExtractOthersToPart(short, short, short, short) const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 24 | function `edb::MeasSpecListMgr::GetSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 25 | function `edb::MeasSpecListMgr::operator=(edb::MeasSpecListMgr const&)` | [147](147-MarkupMaps.cpp.md) |
+
+</details>
+### `edb::OtherInciList`
+
+Vtable `0x1028dcca8`, 136 bytes, 2 group(s), 13 slot(s). Typeinfo: multiple or virtual bases (2): `FinVector<unsigned char>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<unsigned char>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `FinVector<unsigned char>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `FinVector<char>::SetSize(int)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 3 | function `edb::OtherInciList::GetObjectSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 4 | function `edb::OtherInciList::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 5 | function `edb::OtherInciList::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 6 | function `edb::OtherInciList::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 0 | function `non-virtual thunk to edb::DetailInciList::~DetailInciList()` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 1 | function `non-virtual thunk to edb::DetailInciList::~DetailInciList()` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 2 | function `non-virtual thunk to edb::OtherInciList::GetObjectSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 3 | function `non-virtual thunk to edb::OtherInciList::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 4 | function `non-virtual thunk to edb::OtherInciList::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 5 | function `non-virtual thunk to edb::OtherInciList::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+
+</details>
+### `edb::OtherPartialSharedPair`
+
+Vtable `0x1028dcdb0`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `edb::eDatabaseObject` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edb::OtherPartialSharedPair::~OtherPartialSharedPair()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `edb::OtherPartialSharedPair::~OtherPartialSharedPair()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `edb::OtherPartialSharedPair::GetObjectSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 3 | function `edb::OtherPartialSharedPair::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 4 | function `edb::OtherPartialSharedPair::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 5 | function `edb::OtherPartialSharedPair::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+
+</details>
+### `edb::OtherTagList`
+
+Vtable `0x1028dce68`, 144 bytes, 2 group(s), 14 slot(s). Typeinfo: multiple or virtual bases (2): `FinVector<edb::OtherTagRecord>` (public, offset 0), `edb::eDatabaseObject` (public, offset 32).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::OtherTagRecord>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::OtherTagRecord>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::OtherTagRecord>::SetSize(int)` | [388](388-edbDocList.cpp.md) |
+| 0 (0) | 3 | function `edb::OtherTagList::GetObjectSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 4 | function `edb::OtherTagList::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 5 | function `edb::OtherTagList::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 6 | function `edb::OtherTagList::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 7 | function `edb::OtherTagList::GetOtherRecMgrID(short) const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 0 | function `non-virtual thunk to edb::OtherTagList::~OtherTagList()` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 1 | function `non-virtual thunk to edb::OtherTagList::~OtherTagList()` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 2 | function `non-virtual thunk to edb::OtherTagList::GetObjectSize() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 3 | function `non-virtual thunk to edb::OtherTagList::GetObjectCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 4 | function `non-virtual thunk to edb::OtherTagList::GetRecordCount() const` | [147](147-MarkupMaps.cpp.md) |
+| 1 (32) | 5 | function `non-virtual thunk to edb::OtherTagList::GetObjectSlack() const` | [147](147-MarkupMaps.cpp.md) |
+
+</details>
+### `FinVector<edb::MeasureInfo>`
+
+Vtable `0x1028dcf30`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::MeasureInfo>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::MeasureInfo>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::MeasureInfo>::SetSize(int)` | [147](147-MarkupMaps.cpp.md) |
+
+</details>
+### `FinVector<MeasSpecPartData>`
+
+Vtable `0x1028dcf68`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<MeasSpecPartData>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `FinVector<MeasSpecPartData>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `FinVector<MeasSpecPartData>::SetSize(int)` | [147](147-MarkupMaps.cpp.md) |
+
+</details>
+### `FinVector<edb::OtherInciList>`
+
+Vtable `0x1028dcfa0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::OtherInciList>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::OtherInciList>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::OtherInciList>::SetSize(int)` | [147](147-MarkupMaps.cpp.md) |
+
+</details>
+### `FinVector<edb::OtherPartialSharedPair>`
+
+Vtable `0x1028dcfc8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edb::OtherPartialSharedPair>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edb::OtherPartialSharedPair>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edb::OtherPartialSharedPair>::SetSize(int)` | [147](147-MarkupMaps.cpp.md) |
+
+</details>
+### `FinVector<OTHERBLOCK>`
+
+Vtable `0x1028dcff0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<OTHERBLOCK>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 1 | function `FinVector<OTHERBLOCK>::~FinVector()` | [147](147-MarkupMaps.cpp.md) |
+| 0 (0) | 2 | function `FinVector<OTHERBLOCK>::SetSize(int)` | [147](147-MarkupMaps.cpp.md) |
+
+</details>

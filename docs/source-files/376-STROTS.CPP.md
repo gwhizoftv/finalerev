@@ -13,6 +13,9 @@
 | Linkage | hidden 80, file-local 58 |
 | Main owners | `ftool` 51, (unqualified) 37, `ftool::SpecialToolsTool` 17, `ftool::ST_DRAG_STUFF` 9, `SpeedyStaffMeasLayer` 6 |
 | Cold parts at the end of the code | 27 (972 bytes) |
+| Data placed here | 72 objects: file-local static 40, qualified variable 8, typeinfo 10, typeinfo name 7, vtable 7 |
+| Data bytes | 869 exact, plus at most 420 more |
+| Exception tables | 41 (1,804 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -163,7 +166,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b16274` | 36 | cold clone | file-local | `SetDoSelectNotes(SELTABLE*) (.cold.1)`<br>part of `0x10065f36c` |
 | `0x100b16298` | 36 | cold clone | file-local | `SetDoSelectAccidentals(bool) (.cold.1)`<br>part of `0x10065f440` |
@@ -192,3 +195,200 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b165d4` | 36 | cold clone | file-local | `ftool::DoClickSel(DeprecatedSelectionHandle&, bool, bool, EHPOINT const*, int) (.cold.2)`<br>part of `0x100666348` |
 | `0x100b165f8` | 36 | cold clone | file-local | `ftool::ST_DRAG_STUFF::ST_DRAG_STUFF(DeprecatedSelectionHandle*, ECNTL) (.cold.1)`<br>part of `0x1006686bc` |
 | `0x100b1661c` | 36 | cold clone | file-local | `ftool::DoNoteSettingsDialog(DeprecatedSelectionHandle const&) (.cold.1)`<br>part of `0x100668e50` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286c9b0` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::SpecialToolsTool` | most functions of `ftool::SpecialToolsTool` are here |  | `N5ftool16SpecialToolsToolE` |
+| `0x10286c9cc` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for StaffMeasLayer` | lies between data placed in this file (other evidence, “most functions of `StaffMeasLayer` are here”, pointed to range 72) |  | `14StaffMeasLayer` |
+| `0x10286c9dd` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::ST_DRAG_STUFF` | most functions of `ftool::ST_DRAG_STUFF` are here |  | `N5ftool13ST_DRAG_STUFFE` |
+| `0x10286c9f6` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SS_LIST_ELEM>` | most functions of `FinVector<SS_LIST_ELEM>` are here |  | `9FinVectorI12SS_LIST_ELEME` |
+| `0x10286ca14` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TIE_SEL_AUX_INFO` | most functions of `TIE_SEL_AUX_INFO` are here |  | `16TIE_SEL_AUX_INFO` |
+| `0x10286ca27` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for DotSelectStuff` | most functions of `DotSelectStuff` are here |  | `14DotSelectStuff` |
+| `0x10286ca38` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for AcciSelectStuff` | most functions of `AcciSelectStuff` are here |  | `15AcciSelectStuff` |
+| `0x1028f7778` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::SpecialToolsTool` | most functions of `ftool::SpecialToolsTool` are here |  | single base: `ftool::FinaleTool` (public) |
+| `0x1028f7790` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edb::UndoData` | lies between data placed in this file | 3 functions (`ftool::UndoRedoPrepareTask`, `ftool::DoUndoRedoPrepare`, …) | no base |
+| `0x1028f77a0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for StaffMeasLayer` | lies between data placed in this file (other evidence, “most functions of `StaffMeasLayer` are here”, pointed to range 72) |  | no base |
+| `0x1028f77b0` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for SpeedyStaffMeasLayer` | most functions of `SpeedyStaffMeasLayer` are here | 3 functions (`ftool::UndoRedoPrepareTask`, `ftool::DoUndoRedoPrepare`, …) | multiple or virtual bases (2): `StaffMeasLayer` (public, offset 0), `edb::UndoData` (public, offset 16) |
+| `0x1028f77e8` | 104 | `__DATA_CONST,__const` | vtable | hidden | `vtable for SpeedyStaffMeasLayer` | virtual functions of `SpeedyStaffMeasLayer` are in this file | 4 functions (`ftool::STStartEdit`, `SpeedyStaffMeasLayer::Clone`, …) | 2 groups, 9 slots; see Classes |
+| `0x1028f7850` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::ST_DRAG_STUFF` | used by code in this file only | 4 functions (`ftool::DoSelMove`, `ftool::ST_DRAG_STUFF::~ST_DRAG_STUFF`, …) | 1 group, 13 slots; see Classes |
+| `0x1028f78c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::ST_DRAG_STUFF` | most functions of `ftool::ST_DRAG_STUFF` are here |  | single base: `FinDragger` (public) |
+| `0x1028f78e0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for SmartShapeList` | lies between data placed in this file (other evidence, “most functions of `SmartShapeList` are here”, pointed to range 263) | 8 functions (`edraw::EPageMgr::DrawScrollViewStyle`, `IterateSSysSmartShapes`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f7908` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SS_LIST_ELEM>` | most functions of `FinVector<SS_LIST_ELEM>` are here |  | no base |
+| `0x1028f7918` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for SmartShapeList` | lies between data placed in this file (other evidence, “most functions of `SmartShapeList` are here”, pointed to range 263) |  | single base: `FinVector<SS_LIST_ELEM>` (public) |
+| `0x1028f7930` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SS_LIST_ELEM>` | virtual functions of `FinVector<SS_LIST_ELEM>` are in this file | 10 functions (`edraw::EPageMgr::DrawScrollViewStyle`, `IterateSSysSmartShapes`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f7958` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TIE_SEL_AUX_INFO` | virtual functions of `TIE_SEL_AUX_INFO` are in this file | 7 functions (`TIE_CALLBACK_DATA::TieCallBack`, `ftool::ST_DRAG_STUFF::DoDragAdjust`, …) | 1 group, 5 slots; see Classes |
+| `0x1028f7990` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TIE_SEL_AUX_INFO` | used by code in this file only | 1 function (`TIE_SEL_AUX_INFO::operator=`) | single base: `SelectionHandleAuxData` (public) |
+| `0x1028f79a8` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for DotSelectStuff` | virtual functions of `DotSelectStuff` are in this file | 8 functions (`DotCallBack`, `ftool::SpecialToolsTool::DoRightMouseUpHandler`, …) | 1 group, 5 slots; see Classes |
+| `0x1028f79e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for DotSelectStuff` | used by code in this file only | 1 function (`DotSelectStuff::operator=`) | single base: `SelectionHandleAuxData` (public) |
+| `0x1028f79f8` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for AcciSelectStuff` | virtual functions of `AcciSelectStuff` are in this file | 7 functions (`AccidentalCallBack`, `ftool::SpecialToolsTool::DoRightMouseUpHandler`, …) | 1 group, 5 slots; see Classes |
+| `0x1028f7a30` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for AcciSelectStuff` | used by code in this file only | 1 function (`AcciSelectStuff::operator=`) | single base: `SelectionHandleAuxData` (public) |
+| `0x102959174` | ≤ 1 | `__DATA,__data` | file-local static | file-local | `doPostupdate` | used only by code in this file | 2 functions (`SetSpecialToolDoPostupdateHackFlag`, `ftool::SpecialToolsTool::DoPostUpdateHandler`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102959175` | ≤ 1 | `__DATA,__data` | file-local static | file-local | `gTieHandlesShouldBeVisible` | used only by code in this file | 5 functions (`SetDoSelectTies`, `GetTieHandlesShouldBeVisible`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102959176` | ≤ 2 | `__DATA,__data` | file-local static | file-local | `gCurrentSpecialToolsLayer` | used only by code in this file | 17 functions (`SetDoSelectNotes`, `SetCurrentSpecialToolsLayer`, …): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102959178` | ≤ 2 | `__DATA,__data` | qualified variable | file-local | `ftool::gSTInst` | used only by code in this file | 6 functions (`ftool::SpecialToolsTool::DoKeyDownHandler`, `ftool::SpecialToolsTool::DoLayerChangeDoneHandler`, …): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x10295917a` | ≤ 2 | `__DATA,__data` | qualified variable | file-local | `ftool::gSTMeas` | used only by code in this file | 6 functions (`ftool::SpecialToolsTool::DoKeyDownHandler`, `ftool::SpecialToolsTool::DoLayerChangeDoneHandler`, …): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x10295917c` | ≤ 4 | `__DATA,__data` | qualified variable | file-local | `ftool::CurSpTool` | used only by code in this file | 16 functions (`ftool::ST_init`, `ftool::ST_exit`, …): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102959180` | ≤ 8 | `__DATA,__data` | qualified variable | file-local | `ftool::gSTIMT` | used only by code in this file | 3 functions (`ftool::SpecialToolsTool::DoMouseClickHandler`, `ftool::setSpecialToolsMeas`, …): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102b7d758` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d768` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d778` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d788` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d798` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d7a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d7b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d7c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d7d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d7e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d7f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d808` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d818` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d828` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d838` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d848` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d858` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d868` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d878` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d888` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7d898` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b7d8a8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_STROTS.CPP`) | zero-filled |
+| `0x102b7d8c0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gDoSelectNotes` | used only by code in this file | 5 functions (`SetDoSelectNotes`, `GetDoSelectNotes`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b7d8c8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gDoSelectMeasures` | used only by code in this file | 5 functions (`SetDoSelectMeasures`, `GetDoSelectMeasures`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b7d8d0` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `gDoSelectAccidentals` | used only by code in this file | 5 functions (`SetDoSelectAccidentals`, `GetDoSelectAccidentals`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d8d1` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `gDoSelectStems` | used only by code in this file | 5 functions (`SetDoSelectStems`, `GetDoSelectStems`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d8d2` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `gDoSelectCustomStems` | used only by code in this file | 5 functions (`SetDoSelectCustomStems`, `GetDoSelectCustomStems`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d8d3` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `gDoSelectPrimaryBeams` | used only by code in this file | 5 functions (`SetDoSelectPrimaryBeams`, `GetDoSelectPrimaryBeams`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d8d4` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `gDoSelectSecondaryBeams` | used only by code in this file | 5 functions (`SetDoSelectSecondaryBeams`, `GetDoSelectSecondaryBeams`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d8d5` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `gDoSelectBeamExtensions` | used only by code in this file | 5 functions (`SetDoSelectBeamExtensions`, `GetDoSelectBeamExtensions`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d8d6` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `gDoSelectBeamedStems` | used only by code in this file | 5 functions (`SetDoSelectBeamedStems`, `GetDoSelectBeamedStems`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d8d7` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `gDoSelectAugmentDots` | used only by code in this file | 5 functions (`SetDoSelectAugmentDots`, `GetDoSelectAugmentDots`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d8d8` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `gDoSelectTies` | used only by code in this file | 5 functions (`SetDoSelectTies`, `GetDoSelectTies`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d8d9` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `gDoSelReports` | used only by code in this file | 4 functions (`SetDoSelReports`, `GetDoSelReports`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d8da` | ≤ 2 | `__DATA,__bss` | file-local static | file-local | `gDoSelectNoteInstFilter` | used only by code in this file | 2 functions (`SetDoSelectNoteInstFilter`, `GetDoSelectNoteInstFilter`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b7d8dc` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `ftool::gNumMeasures` | used only by code in this file | 3 functions (`ftool::SpecialToolsTool::DoToolInitHandler`, `ftool::SpecialToolsTool::DoToolExitHandler`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b7d8de` | ≤ 2 | `__DATA,__bss` | file-local static | file-local | `gDoingSpecialToolsUpdate` | used only by code in this file | 4 functions (`ftool::SpecialToolsTool::DoPreUpdateHandler`, `ftool::SpecialToolsTool::DoPostUpdateHandler`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b7d8e0` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `ftool::fr_swidth` | used only by code in this file | 3 functions (`ftool::ST_init`, `ftool::ST_DRAG_STUFF::DoDragAdjust`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b7d8e4` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `doselMISCSPECIAL` | used only by code in this file | 4 functions (`ftool::DrawHandles`, `ftool::doUpdateSpecialFrame`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d8e5` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `ftool::STEditStarted` | used only by code in this file | 12 functions (`ftool::ST_exit`, `ftool::SpecialToolsTool::DoKeyDownHandler`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7d8e6` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `ftool::DisableSpecialPaint` | used only by code in this file | 2 functions (`ftool::doUpdateSpecialFrame`, `ftool::DoClickSel`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `SpeedyStaffMeasLayer`
+
+Vtable `0x1028f77e8`, 104 bytes, 2 group(s), 9 slot(s). Typeinfo: multiple or virtual bases (2): `StaffMeasLayer` (public, offset 0), `edb::UndoData` (public, offset 16).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `SpeedyStaffMeasLayer::Clone() const` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 3 | function `SpeedyStaffMeasLayer::operator=(edb::UndoData const&)` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 4 | function `SpeedyStaffMeasLayer::operator=(SpeedyStaffMeasLayer const&)` | [376](376-STROTS.CPP.md) |
+| 1 (16) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 1 (16) | 1 | function `non-virtual thunk to SpeedyStaffMeasLayer::~SpeedyStaffMeasLayer()` | [376](376-STROTS.CPP.md) |
+| 1 (16) | 2 | function `non-virtual thunk to SpeedyStaffMeasLayer::operator=(edb::UndoData const&)` | [376](376-STROTS.CPP.md) |
+| 1 (16) | 3 | function `non-virtual thunk to SpeedyStaffMeasLayer::Clone() const` | [376](376-STROTS.CPP.md) |
+
+</details>
+### `ftool::ST_DRAG_STUFF`
+
+Vtable `0x1028f7850`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::ST_DRAG_STUFF::~ST_DRAG_STUFF()` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 1 | function `ftool::ST_DRAG_STUFF::~ST_DRAG_STUFF()` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `ftool::ST_DRAG_STUFF::DrawInitialBackground(EDC)` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `ftool::ST_DRAG_STUFF::UpdateStartDrag()` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 11 | function `FinDragger::UpdateEndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 12 | function `ftool::ST_DRAG_STUFF::UpdateTrackMouseCallback()` | [376](376-STROTS.CPP.md) |
+
+</details>
+### `SmartShapeList`
+
+Vtable `0x1028f78e0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<SS_LIST_ELEM>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SS_LIST_ELEM>::~FinVector()` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<SS_LIST_ELEM>::~FinVector()` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<SS_LIST_ELEM>::SetSize(int)` | [376](376-STROTS.CPP.md) |
+
+</details>
+### `FinVector<SS_LIST_ELEM>`
+
+Vtable `0x1028f7930`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SS_LIST_ELEM>::~FinVector()` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<SS_LIST_ELEM>::~FinVector()` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<SS_LIST_ELEM>::SetSize(int)` | [376](376-STROTS.CPP.md) |
+
+</details>
+### `TIE_SEL_AUX_INFO`
+
+Vtable `0x1028f7958`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `SelectionHandleAuxData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `TIE_SEL_AUX_INFO::Clone() const` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 3 | function `TIE_SEL_AUX_INFO::operator=(SelectionHandleAuxData const&)` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 4 | function `TIE_SEL_AUX_INFO::operator=(TIE_SEL_AUX_INFO const&)` | [376](376-STROTS.CPP.md) |
+
+</details>
+### `DotSelectStuff`
+
+Vtable `0x1028f79a8`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `SelectionHandleAuxData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `DotSelectStuff::Clone() const` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 3 | function `DotSelectStuff::operator=(SelectionHandleAuxData const&)` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 4 | function `DotSelectStuff::operator=(DotSelectStuff const&)` | [376](376-STROTS.CPP.md) |
+
+</details>
+### `AcciSelectStuff`
+
+Vtable `0x1028f79f8`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `SelectionHandleAuxData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `AcciSelectStuff::Clone() const` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 3 | function `AcciSelectStuff::operator=(SelectionHandleAuxData const&)` | [376](376-STROTS.CPP.md) |
+| 0 (0) | 4 | function `AcciSelectStuff::operator=(AcciSelectStuff const&)` | [376](376-STROTS.CPP.md) |
+
+</details>

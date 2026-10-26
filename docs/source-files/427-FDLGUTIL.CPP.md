@@ -13,6 +13,9 @@
 | Linkage | hidden 98, file-local 2 |
 | Main owners | `edlg` 74, `UMidiPatchGroup` 13, `edlg::FinaleTestFormatTimeTest` 2, `CTimedDlgTextItem` 2, `FinaleTestEvpuDoubleToUserUnitStringTest` 2 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Data placed here | 33 objects: file-local static 22, global 2, qualified variable 1, typeinfo 3, typeinfo name 1, vtable 4 |
+| Data bytes | 266 exact, plus at most 432 more |
+| Exception tables | 32 (3,504 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -125,6 +128,106 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b17e40` | 64 | cold clone | file-local | `edlg::GetEDLGItemSMPTETime(EDLG, short, emidi::MTCFrame&) (.cold.1)`<br>part of `0x10071c844` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286ec61` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for UMidiPatchGroup` | most functions of `UMidiPatchGroup` are here |  | `15UMidiPatchGroup` |
+| `0x1028fbfb8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for UMidiPatchGroup` | virtual functions of `UMidiPatchGroup` are in this file | 10 functions (`UMidiPatchGroup::UMidiPatchGroup`, `fcdlg::FCExpressionPlaybackPage::FCExpressionPlaybackPage`, …) | 1 group, 6 slots; see Classes |
+| `0x1028fbff8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for UMidiPatchGroup` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 18) | 1 function (`UCoreMIDIPatchPopupMenu::UpdateCommandStatus`) | no base |
+| `0x1028fc008` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::FinaleTestFormatTimeTest` | used by code in this file only | 1 function (`edlg::FinaleTestFormatTimeTest::FinaleTestFormatTimeTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fc030` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edlg::FinaleTestFormatTimeTest` | lies between data placed in this file (other evidence, “most functions of `edlg::FinaleTestFormatTimeTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fc048` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestEvpuDoubleToUserUnitStringTest` | used by code in this file only | 1 function (`FinaleTestEvpuDoubleToUserUnitStringTest::FinaleTestEvpuDoubleToUserUnitStringTest`) | 1 group, 3 slots; see Classes |
+| `0x1028fc070` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestEvpuDoubleToUserUnitStringTest` | lies between data placed in this file (other evidence, “most functions of `FinaleTestEvpuDoubleToUserUnitStringTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028fc088` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestUserUnitStringToEvpuDoubleTest` | used by code in this file only | 1 function (`FinaleTestUserUnitStringToEvpuDoubleTest::FinaleTestUserUnitStringToEvpuDoubleTest`) | 1 group, 3 slots; see Classes |
+| `0x102b8c408` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c418` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c428` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c438` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c448` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c458` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c468` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c478` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c488` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c498` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c4a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c4b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c4c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c4d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c4e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c4f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c508` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c518` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c528` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c538` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8c548` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b8c558` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`) | zero-filled |
+| `0x102bc4200` | ≤ 24 | `__DATA,__common` | qualified variable | hidden | `edlg::FinaleTestFormatTimeInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`) | zero-filled |
+| `0x102bc4218` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestEvpuDoubleToUserUnitStringInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`) | zero-filled |
+| `0x102bc4230` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestUserUnitStringToEvpuDoubleInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FDLGUTIL.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `UMidiPatchGroup`
+
+Vtable `0x1028fbfb8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `UMidiPatchGroup::SyncCoreMIDIPatchPopup()` | [427](427-FDLGUTIL.CPP.md) |
+| 0 (0) | 1 | function `UMidiPatchGroup::~UMidiPatchGroup()` | [427](427-FDLGUTIL.CPP.md) |
+| 0 (0) | 2 | function `UMidiPatchGroup::~UMidiPatchGroup()` | [427](427-FDLGUTIL.CPP.md) |
+| 0 (0) | 3 | function `UMidiPatchGroup::Init(EDLG, fcdlg::FCFinaleDialog*, short, short, short, short, short, short, short, short, short, short, short, short, short, short, short, short, bool)` | [427](427-FDLGUTIL.CPP.md) |
+| 0 (0) | 4 | function `UMidiPatchGroup::SetEDLGItemVirtualChannel(short)` | [427](427-FDLGUTIL.CPP.md) |
+| 0 (0) | 5 | function `UMidiPatchGroup::OnWM_COMMAND(int, int, long, long)` | [427](427-FDLGUTIL.CPP.md) |
+
+</details>
+### `edlg::FinaleTestFormatTimeTest`
+
+Vtable `0x1028fc008`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `edlg::FinaleTestFormatTimeTest::run(TestResult&)` | [427](427-FDLGUTIL.CPP.md) |
+
+</details>
+### `FinaleTestEvpuDoubleToUserUnitStringTest`
+
+Vtable `0x1028fc048`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestEvpuDoubleToUserUnitStringTest::run(TestResult&)` | [427](427-FDLGUTIL.CPP.md) |
+
+</details>
+### `FinaleTestUserUnitStringToEvpuDoubleTest`
+
+Vtable `0x1028fc088`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestUserUnitStringToEvpuDoubleTest::run(TestResult&)` | [427](427-FDLGUTIL.CPP.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 31, file-local 20 |
 | Main owners | `edlg` 12, `FETCH_TCD_PARAMS` 10, `std::__1::__function` 9, `ENOTE` 8, `AudioSettings` 6 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Data placed here | 29 objects: file-local static 23, qualified variable 2, typeinfo 3, vtable 1 |
+| Data bytes | 144 exact, plus at most 900 more |
+| Exception tables | 7 (200 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -76,6 +79,66 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0a068` | 64 | cold clone | file-local | `asm_tcd(short, short, bool, unsigned short*) (.cold.1)`<br>part of `0x1001c613c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028d89e0` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>` | used only by code in this file | 3 functions (`edlg::ResizeNoteBoxProc`, `std::__1::__function::__func<edlg::ResizeNoteBoxProc`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d8a38` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<void (std::__1::any const&, std::__1::any const&)>` | lies between data placed in this file |  | no base |
+| `0x1028d8a48` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (std::__1::any const&, std::__1::any const&)>` (public) |
+| `0x1028d8a60` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0` | used only by code in this file | 2 functions (`std::__1::__function::__func<edlg::ResizeNoteBoxProc`, `std::__1::__function::__func<edlg::ResizeNoteBoxProc`) | no base |
+| `0x1029548bc` | ≤ 4 | `__DATA,__data` | qualified variable | file-local | `edlg::nUnitsPopupIndex` | used only by code in this file | 2 functions (`edlg::ResizeStaffSystemBoxProc`, `edlg::SetResultingStaffSize`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x1029548c0` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `bWarnFetchTcd` | used only by code in this file | 3 functions (`ENOTE::fetch_tcd`, `ENOTE::fetch_tcd`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x1029e65a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e65b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e65c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e65d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e65e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e65f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6608` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6618` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6628` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6638` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6648` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6658` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6668` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6678` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6688` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6698` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e66a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e66b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e66c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e66d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e66e8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`) | zero-filled |
+| `0x1029e6700` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FETCHTCD.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102bbcd20` | ≤ 528 | `__DATA,__common` | qualified variable | hidden | `AudioSettings::gAudioSettings` | used by code in this file only | 3 functions (`AudioSettings::UpdateGlobalFromCurrentSystem`, `AudioSettings::SetAudioSettings`, …): read 8 at +0x200 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>`
+
+Vtable `0x1028d89e0`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (std::__1::any const&, std::__1::any const&)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::~__func()` | [100](100-FETCHTCD.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::~__func()` | [100](100-FETCHTCD.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::__clone() const` | [100](100-FETCHTCD.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::__clone(std::__1::__function::__base<void (std::__1::any const&, std::__1::any const&)>*) const` | [100](100-FETCHTCD.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::destroy()` | [100](100-FETCHTCD.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::destroy_deallocate()` | [100](100-FETCHTCD.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::operator()(std::__1::any const&, std::__1::any const&)` | [100](100-FETCHTCD.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::target(std::type_info const&) const` | [100](100-FETCHTCD.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::target_type() const` | [100](100-FETCHTCD.CPP.md) |
+
+</details>

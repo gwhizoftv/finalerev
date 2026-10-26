@@ -13,6 +13,9 @@
 | Linkage | hidden 12, file-local 5 |
 | Main owners | `TempoDef` 10, `std::__1` 4, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 8 objects: qualified variable 7, static member 1 |
+| Data bytes | 0 exact, plus at most 224 more |
+| Exception tables | 5 (100 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -37,3 +40,18 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10048fe04` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TempoDef&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TempoDef&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x10048fe50` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x10048fed0` | 408 | static initializer | file-local | `__GLOBAL__sub_I_TempoDefMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102bc1220` | ≤ 24 | `__DATA,__common` | qualified variable | hidden | `TempoDefTags::eldurTag` | used by code in this file only | 3 functions (`TempoDef::CreateMarkupMap`, `TempoDef::GetMarkupText`, …) | zero-filled |
+| `0x102bc1238` | ≤ 24 | `__DATA,__common` | qualified variable | hidden | `TempoDefTags::relativeRatioTag` | used by code in this file only | 3 functions (`TempoDef::CreateMarkupMap`, `TempoDef::GetMarkupText`, …) | zero-filled |
+| `0x102bc1250` | ≤ 24 | `__DATA,__common` | qualified variable | hidden | `TempoDefTags::absoluteRatioTag` | used by code in this file only | 3 functions (`TempoDef::CreateMarkupMap`, `TempoDef::GetMarkupText`, …) | zero-filled |
+| `0x102bc1268` | ≤ 24 | `__DATA,__common` | qualified variable | hidden | `TempoDefTags::unitTag` | used by code in this file only | 3 functions (`TempoDef::CreateMarkupMap`, `TempoDef::GetMarkupText`, …) | zero-filled |
+| `0x102bc1280` | ≤ 24 | `__DATA,__common` | qualified variable | hidden | `TempoDefTags::reservedForHPTag` | used by code in this file only | 3 functions (`TempoDef::CreateMarkupMap`, `TempoDef::GetMarkupText`, …) | zero-filled |
+| `0x102bc1298` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `TempoDef::markupReader` | lies between data placed in this file (other evidence, “most functions of `TempoDef` are here”, pointed to range 277) | 3 functions (`TempoDef::CreateTempoDef`, `__GLOBAL__sub_I_TempoDefMarkup.cpp`, …) | zero-filled |
+| `0x102bc12e0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `TempoDef::FoundRatio` | used by code in this file only | 3 functions (`TempoDef::SetRelativeRatio`, `TempoDef::SetAbsoluteRatio`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc12e8` | ≤ 24 | `__DATA,__common` | static member | hidden | `TempoDef::m_markupMap` | used by code in this file only | 2 functions (`TempoDef::GetTempoDefSetterFromTag`, `__GLOBAL__sub_I_TempoDefMarkup.cpp`) | zero-filled |

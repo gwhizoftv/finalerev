@@ -13,6 +13,9 @@
 | Linkage | hidden 135, file-local 4 |
 | Main owners | `FC_PlaySpecHandler` 112, `STAFFINFO` 3, `FinVector<AUDIOTRACKINFO>` 3, `FinVector<STAFFINFO>` 3, `FC_PlaySpecDataSaver` 3 |
 | Cold parts at the end of the code | 2 (216 bytes) |
+| Data placed here | 29 objects: file-local static 21, function-local static 1, guard variable 1, typeinfo 2, typeinfo name 2, vtable 2 |
+| Data bytes | 164 exact, plus at most 360 more |
+| Exception tables | 11 (304 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -164,7 +167,74 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0d1b4` | 152 | cold clone | file-local | `FC_PlaySpecHandler::FC_PlaySpecHandler() (.cold.1)`<br>part of `0x1003232e4` |
 | `0x100b0d24c` | 64 | cold clone | file-local | `FC_PlaySpecHandler::DeriveLayerRecordSetting(short, short) const (.cold.1)`<br>part of `0x10032971c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102860e50` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<STAFFINFO>` | most functions of `FinVector<STAFFINFO>` are here |  | `9FinVectorI9STAFFINFOE` |
+| `0x102860e67` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<AUDIOTRACKINFO>` | most functions of `FinVector<AUDIOTRACKINFO>` are here |  | `9FinVectorI14AUDIOTRACKINFOE` |
+| `0x1028e2270` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<STAFFINFO>` | used by code in this file only | 5 functions (`FC_PlaySpecHandler::FC_PlaySpecHandler`, `FinVector<STAFFINFO>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e2298` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<STAFFINFO>` | most functions of `FinVector<STAFFINFO>` are here |  | no base |
+| `0x1028e22a8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<AUDIOTRACKINFO>` | used by code in this file only | 5 functions (`FC_PlaySpecHandler::FC_PlaySpecHandler`, `FinVector<AUDIOTRACKINFO>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e22d0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<AUDIOTRACKINFO>` | most functions of `FinVector<AUDIOTRACKINFO>` are here |  | no base |
+| `0x102956980` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<eplay::PLAY_SPEC_INDEX>::operator[](int)::dummy` | static in `FinVector<eplay::PLAY_SPEC_INDEX>::operator[](int)` | 1 function (`FinVector<eplay::PLAY_SPEC_INDEX>::operator[]`): write 8 at +0x0 |  |
+| `0x102956988` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<eplay::PLAY_SPEC_INDEX>::operator[](int)::dummy` | static in `FinVector<eplay::PLAY_SPEC_INDEX>::operator[](int)` | 1 function (`FinVector<eplay::PLAY_SPEC_INDEX>::operator[]`) |  |
+| `0x1029ed818` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`) | zero-filled |
+| `0x1029ed830` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed840` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed850` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed860` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed870` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed880` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed890` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed8a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed8b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed8c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed8d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed8e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed8f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed900` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed910` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed920` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed930` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed940` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed950` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ed960` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PlaySpecHandler.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<STAFFINFO>`
+
+Vtable `0x1028e2270`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<STAFFINFO>::~FinVector()` | [176](176-PlaySpecHandler.cpp.md) |
+| 0 (0) | 1 | function `FinVector<STAFFINFO>::~FinVector()` | [176](176-PlaySpecHandler.cpp.md) |
+| 0 (0) | 2 | function `FinVector<STAFFINFO>::SetSize(int)` | [176](176-PlaySpecHandler.cpp.md) |
+
+</details>
+### `FinVector<AUDIOTRACKINFO>`
+
+Vtable `0x1028e22a8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<AUDIOTRACKINFO>::~FinVector()` | [176](176-PlaySpecHandler.cpp.md) |
+| 0 (0) | 1 | function `FinVector<AUDIOTRACKINFO>::~FinVector()` | [176](176-PlaySpecHandler.cpp.md) |
+| 0 (0) | 2 | function `FinVector<AUDIOTRACKINFO>::SetSize(int)` | [176](176-PlaySpecHandler.cpp.md) |
+
+</details>

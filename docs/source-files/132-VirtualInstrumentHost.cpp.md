@@ -13,6 +13,9 @@
 | Linkage | hidden 127, file-local 3 |
 | Main owners | `VirtualInstrumentHost` 57, (unqualified) 41, `MachineID` 6, `FinVector<FinUString>` 6, `AudioThreadContextSuspend` 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 48 objects: file-local static 21, function-local static 4, guard variable 3, qualified variable 2, typeinfo 6, typeinfo name 7, vtable 5 |
+| Data bytes | 1,575 exact, plus at most 456 more |
+| Exception tables | 21 (860 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -150,3 +153,248 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10025649c` | 292 | library | hidden | `std::__1::__split_buffer<unsigned int*, std::__1::allocator<unsigned int*>&>::push_back(unsigned int*&&)`<br>also `std::__1::__split_buffer<unsigned int*, std::__1::allocator<unsigned int*>>::push_back(unsigned int*&&)` |
 | `0x1002565c0` | 296 | library | hidden | `std::__1::__split_buffer<unsigned int*, std::__1::allocator<unsigned int*>&>::push_front(unsigned int* const&)`<br>also `std::__1::__split_buffer<unsigned int*, std::__1::allocator<unsigned int*>>::push_front(unsigned int*&&)` |
 | `0x1002566e8` | 560 | static initializer | file-local | `__GLOBAL__sub_I_VirtualInstrumentHost.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285b8f0` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MachineID` | most functions of `MachineID` are here |  | `9MachineID` |
+| `0x10285b8fb` | 121 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_pointer<MachineID*, std::__1::shared_ptr<MachineID>::__shared_ptr_default_delete<MachineID, MachineID>, std::__1::allocator<MachineID>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_pointer<MachineID*, std::__1::shared_ptr<MachineID>::__shared_ptr_default_delete<MachineID, MachineID>, std::__1::allocator<MachineID>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_pointerIP9MachineIDNS_10shared_ptrIS1_` |
+| `0x10285b974` | 70 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::shared_ptr<MachineID>::__shared_ptr_default_delete<MachineID, MachineID>` | used by code in this file only | 1 function (`std::__1::__shared_ptr_pointer<MachineID*, std::__1::shared_ptr<MachineID>::__shared_ptr_default_delete<MachineID, MachineID>, std::__1::allocator<MachineID>>::__get_deleter`) | `NSt3__110shared_ptrI9MachineIDE27__shared_ptr_default_delete` |
+| `0x10285b9d4` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for VirtualInstrumentHost` | most functions of `VirtualInstrumentHost` are here |  | `21VirtualInstrumentHost` |
+| `0x10285b9ec` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PlaybackEventListener` | lies between data placed in this file |  | `21PlaybackEventListener` |
+| `0x10285ba04` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for AudioThreadContextSuspend` | most functions of `AudioThreadContextSuspend` are here |  | `25AudioThreadContextSuspend` |
+| `0x10285ba20` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<FinUString>` | most functions of `FinVector<FinUString>` are here |  | `9FinVectorI10FinUStringE` |
+| `0x1028db1c0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MachineID` | used by code in this file only | 2 functions (`MachineID::Create`, `MachineID::CreateDefault`) | 1 group, 4 slots; see Classes |
+| `0x1028db1f0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MachineID` | most functions of `MachineID` are here |  | no base |
+| `0x1028db200` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_pointer<MachineID*, std::__1::shared_ptr<MachineID>::__shared_ptr_default_delete<MachineID, MachineID>, std::__1::allocator<MachineID>>` | used by code in this file only | 2 functions (`MachineID::Create`, `std::__1::shared_ptr<MachineID>::shared_ptr<MachineID>`) | 1 group, 5 slots; see Classes |
+| `0x1028db238` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_pointer<MachineID*, std::__1::shared_ptr<MachineID>::__shared_ptr_default_delete<MachineID, MachineID>, std::__1::allocator<MachineID>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_pointer<MachineID*, std::__1::shared_ptr<MachineID>::__shared_ptr_default_delete<MachineID, MachineID>, std::__1::allocator<MachineID>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028db250` | 984 | `__DATA_CONST,__const` | vtable | hidden | `vtable for VirtualInstrumentHost` | used by code in this file only | 2 functions (`VirtualInstrumentHost::VirtualInstrumentHost`, `VirtualInstrumentHost::~VirtualInstrumentHost`) | 1 group, 121 slots; see Classes |
+| `0x1028db628` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for AudioThreadContextSuspend` | used by code in this file only | 2 functions (`AudioThreadContextSuspend::AudioThreadContextSuspend`, `AudioThreadContextSuspend::~AudioThreadContextSuspend`) | 1 group, 2 slots; see Classes |
+| `0x1028db648` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PlaybackEventListener` | lies between data placed in this file |  | no base |
+| `0x1028db658` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for VirtualInstrumentHost` | most functions of `VirtualInstrumentHost` are here |  | single base: `PlaybackEventListener` (public) |
+| `0x1028db670` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for AudioThreadContextSuspend` | most functions of `AudioThreadContextSuspend` are here |  | no base |
+| `0x1028db680` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<FinUString>` | used by code in this file only | 3 functions (`VirtualInstrumentHost::VerifyLoadAgainstVIState`, `FinVector<FinUString>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028db6a8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<FinUString>` | most functions of `FinVector<FinUString>` are here |  | no base |
+| `0x102955028` | ≤ 24 | `__DATA,__data` | function-local static | hidden | `FinVector<FinUString>::operator[](int)::dummy` | static in `FinVector<FinUString>::operator[](int)` | 1 function (`FinVector<FinUString>::operator[]`) |  |
+| `0x102955040` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<FinUString>::operator[](int)::dummy` | static in `FinVector<FinUString>::operator[](int)` | 1 function (`FinVector<FinUString>::operator[]`) |  |
+| `0x1029e9db0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9dc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9dd0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9de0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9df0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9e00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9e10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9e20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9e30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9e40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9e50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9e60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9e70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9e80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9e90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9ea0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9eb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9ec0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9ed0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9ee0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9ef0` | ≤ 26 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`) | zero-filled |
+| `0x1029e9f0a` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_VirtualInstrumentHost.cpp`) | zero-filled |
+| `0x1029e9f0b` | ≤ 5 | `__DATA,__bss` | function-local static | file-local | `SetUseVirtualInstruments(bool, PlaybackSoundsUpdateType)::inSetUseVirtualInstruments` | static in `SetUseVirtualInstruments(bool, PlaybackSoundsUpdateType)` | 1 function (`SetUseVirtualInstruments`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029e9f10` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `VirtualInstrumentHost::GetListOfAvailableVirtInstPlugNames()::listInstPlugs` | static in `VirtualInstrumentHost::GetListOfAvailableVirtInstPlugNames()` | 1 function (`VirtualInstrumentHost::GetListOfAvailableVirtInstPlugNames`): write 16 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x1029e9f28` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for VirtualInstrumentHost::GetListOfAvailableVirtInstPlugNames()::listInstPlugs` | static in `VirtualInstrumentHost::GetListOfAvailableVirtInstPlugNames()` | 1 function (`VirtualInstrumentHost::GetListOfAvailableVirtInstPlugNames`) | zero-filled |
+| `0x1029e9f30` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `VirtualInstrumentHost::GetListOfAvailableEffectPlugs()::listFxPlugs` | static in `VirtualInstrumentHost::GetListOfAvailableEffectPlugs()` | 1 function (`VirtualInstrumentHost::GetListOfAvailableEffectPlugs`): write 16 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x1029e9f48` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for VirtualInstrumentHost::GetListOfAvailableEffectPlugs()::listFxPlugs` | static in `VirtualInstrumentHost::GetListOfAvailableEffectPlugs()` | 1 function (`VirtualInstrumentHost::GetListOfAvailableEffectPlugs`) | zero-filled |
+| `0x102bbdcf8` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `VirtualInstrumentHost::lastCreatedInstance` | most functions of `VirtualInstrumentHost` are here | 35 functions (`GetVirtualInstrumentHostInstance`, `SetBankInstDirty`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `MachineID`
+
+Vtable `0x1028db1c0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `MachineID::GetRawData(unsigned char*, unsigned long) const` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 3 | function `MachineID::ConformRawData(unsigned char const*, unsigned long)` | [132](132-VirtualInstrumentHost.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_pointer<MachineID*, std::__1::shared_ptr<MachineID>::__shared_ptr_default_delete<MachineID, MachineID>, std::__1::allocator<MachineID>>`
+
+Vtable `0x1028db200`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::~__shared_ptr_pointer()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::~__shared_ptr_pointer()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::__on_zero_shared()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__shared_ptr_pointer<MachineID*, std::__1::shared_ptr<MachineID>::__shared_ptr_default_delete<MachineID, MachineID>, std::__1::allocator<MachineID>>::__get_deleter(std::type_info const&) const` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `VirtualInstrumentHost`
+
+Vtable `0x1028db250`, 984 bytes, 1 group(s), 121 slot(s). Typeinfo: single base: `PlaybackEventListener` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `VirtualInstrumentHost::~VirtualInstrumentHost()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 1 | function `VirtualInstrumentHost::~VirtualInstrumentHost()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 2 | function `VirtualInstrumentHost::PlaybackWillNeedSetupEvent()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 3 | function `VirtualInstrumentHost::PlaybackDoSetupEvent()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 4 | function `VirtualInstrumentHost::PlaybackCalledEvent()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 5 | function `VirtualInstrumentHost::HumanPlaybackFinishedEvent()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 6 | function `VirtualInstrumentHost::PlaybackFinishedEvent()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 7 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 8 | function `VirtualInstrumentHost::IsShowingBankEditWindow(short, bool)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 9 | function `VirtualInstrumentHost::IsShowingFinalFxEditWindow(short)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 10 | function `VirtualInstrumentHost::CloseAllVirtualInstrumentEditWindows()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 11 | function `VirtualInstrumentHost::CloseBankEditWindow(short, bool)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 12 | function `VirtualInstrumentHost::CloseFxEditWindow(short, int)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 13 | function `VirtualInstrumentHost::CloseFinalFxEditWindow(short)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 14 | function `VirtualInstrumentHost::GetBankInstrumentPresetList(short, std::__1::vector<FinString, std::__1::allocator<FinString>>&)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 15 | function `VirtualInstrumentHost::GetBankInsertFXPresetList(short, int, std::__1::vector<FinString, std::__1::allocator<FinString>>&)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 16 | function `VirtualInstrumentHost::GetBankInstrumentPreset(short, FinString const&, int&)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 17 | function `VirtualInstrumentHost::GetBankInsertFXPreset(short, int, FinString const&, int&)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 18 | function `VirtualInstrumentHost::SetBankInstrumentPreset(short, FinString const&)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 19 | function `VirtualInstrumentHost::SetBankInsertFXPreset(short, int, FinString const&)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 20 | function `VirtualInstrumentHost::EmptyBankEditWindow(short, bool)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 21 | function `VirtualInstrumentHost::EmptyFinalFxEditWindow(short)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 22 | function `VirtualInstrumentHost::TitleBankEditWindow(short, bool)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 23 | function `VirtualInstrumentHost::TitleFinalFxEditWindow(short)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 24 | function `VirtualInstrumentHost::LoadSetupPending()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 25 | function `VirtualInstrumentHost::GetBankInstMissing(short)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 26 | function `VirtualInstrumentHost::SetBankInstMissing(short, bool)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 27 | function `VirtualInstrumentHost::GetBankInstMissing_OtherPlatform(short)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 28 | function `VirtualInstrumentHost::SetBankInstMissing_OtherPlatform(short, bool)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 29 | function `VirtualInstrumentHost::GetBankInstDirty(short)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 30 | function `VirtualInstrumentHost::SetBankInstDirty(short, bool)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 31 | function `VirtualInstrumentHost::GetBankFxDirty(short)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 32 | function `VirtualInstrumentHost::SetBankFxDirty(short, bool)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 33 | function `VirtualInstrumentHost::GetFinalFxDirty(int)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 34 | function `VirtualInstrumentHost::SetFinalFxDirty(int, bool)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 35 | function `VirtualInstrumentHost::CreateAudioBufferLevels(int, int)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 36 | function `VirtualInstrumentHost::DestroyAudioBufferLevels()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 37 | function `VirtualInstrumentHost::LoadVirtualInstrumentOnBankByName(short, FinUString const&)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 38 | function `VirtualInstrumentHost::LoadFxOnBankByName(short, FinUString const&)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 39 | function `VirtualInstrumentHost::LoadFxOnFinalMixByName(int, FinUString const&)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 40 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 41 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 42 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 43 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 44 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 45 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 46 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 47 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 48 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 49 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 50 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 51 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 52 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 53 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 54 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 55 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 56 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 57 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 58 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 59 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 60 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 61 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 62 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 63 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 64 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 65 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 66 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 67 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 68 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 69 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 70 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 71 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 72 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 73 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 74 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 75 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 76 | function `VirtualInstrumentHost::BankHoldsAriaPlugin(short)` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 77 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 78 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 79 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 80 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 81 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 82 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 83 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 84 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 85 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 86 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 87 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 88 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 89 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 90 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 91 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 92 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 93 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 94 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 95 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 96 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 97 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 98 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 99 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 100 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 101 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 102 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 103 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 104 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 105 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 106 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 107 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 108 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 109 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 110 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 111 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 112 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 113 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 114 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 115 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 116 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 117 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 118 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 119 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 120 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `AudioThreadContextSuspend`
+
+Vtable `0x1028db628`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AudioThreadContextSuspend::~AudioThreadContextSuspend()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 1 | function `AudioThreadContextSuspend::~AudioThreadContextSuspend()` | [132](132-VirtualInstrumentHost.cpp.md) |
+
+</details>
+### `FinVector<FinUString>`
+
+Vtable `0x1028db680`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<FinUString>::~FinVector()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 1 | function `FinVector<FinUString>::~FinVector()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 2 | function `FinVector<FinUString>::SetSize(int)` | [132](132-VirtualInstrumentHost.cpp.md) |
+
+</details>

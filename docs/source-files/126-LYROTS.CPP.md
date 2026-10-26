@@ -13,6 +13,9 @@
 | Linkage | hidden 33, file-local 3 |
 | Main owners | `ftool::lyric_tool::LyricTool` 30, `ftool::lyric_tool` 5, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 27 objects: file-local static 21, function-local static 1, guard variable 1, qualified variable 2, typeinfo 1, typeinfo name 1 |
+| Data bytes | 55 exact, plus at most 360 more |
+| Exception tables | 1 (24 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -56,3 +59,37 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10022881c` | 52 | namespace function | file-local | `ftool::lyric_tool::UndoRedoPrepareTask()` |
 | `0x100228850` | 24 | method | hidden | `ftool::lyric_tool::LyricTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` |
 | `0x100228868` | 548 | static initializer | file-local | `__GLOBAL__sub_I_LYROTS.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285b494` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::lyric_tool::LyricTool` | most functions of `ftool::lyric_tool::LyricTool` are here |  | `N5ftool10lyric_tool9LyricToolE` |
+| `0x1028da038` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::lyric_tool::LyricTool` | most functions of `ftool::lyric_tool::LyricTool` are here |  | single base: `ftool::FinaleTool` (public) |
+| `0x1029e9730` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029e9740` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9750` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9760` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9770` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9780` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9790` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e97a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e97b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e97c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e97d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e97e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e97f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9800` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9810` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9820` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9830` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9840` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9850` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9860` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e9870` | ≤ 12 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LYROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e987c` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::g_saveLyricMode` | used only by code in this file | 8 functions (`ftool::lyric_tool::LyricTool::DoDragItemPrepareHandler`, `ftool::lyric_tool::LyricTool::DoDragItemDoneHandler`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x1029e9880` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::g_bSuspendLyricTool` | used only by code in this file | 2 functions (`ftool::lyric_tool::LY_init`, `ftool::lyric_tool::LY_exit`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029e9888` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `ftool::lyric_tool::GetLyricAttachmentLine()::al` | static in `ftool::lyric_tool::GetLyricAttachmentLine()` | 4 functions (`ftool::lyric_tool::LyricTool::DoToolInitHandler`, `ftool::lyric_tool::GetLyricAttachmentLine`, …): write 8 at +0x0 | zero-filled |
+| `0x1029e9890` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for ftool::lyric_tool::GetLyricAttachmentLine()::al` | static in `ftool::lyric_tool::GetLyricAttachmentLine()` | 1 function (`ftool::lyric_tool::GetLyricAttachmentLine`) | zero-filled |

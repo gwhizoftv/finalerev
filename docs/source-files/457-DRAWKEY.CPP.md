@@ -13,6 +13,9 @@
 | Linkage | hidden 69, file-local 9 |
 | Main owners | `ahLibFConv::ahAudioFileFormat` 26, `ahLibFConv::ahAudioFileFormat_MPEG` 16, `ahLibFConv::ahAudioFileFormat_AIFF` 10, (unqualified) 9, `ahLibFConv::ahAudioFileFormat_WAVE` 7 |
 | Cold parts at the end of the code | 20 (720 bytes) |
+| Data placed here | 35 objects: file-local static 21, global 1, typeinfo 4, typeinfo name 4, vtable 5 |
+| Data bytes | 1,079 exact, plus at most 360 more |
+| Exception tables | 24 (1,916 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -103,7 +106,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1881c` | 36 | cold clone | file-local | `TIMESIG::DrawTimeSig(short, short, bool, int, int, bool, short, int, int, Efix32BoundRect*) const (.cold.1)`<br>part of `0x100788994` |
 | `0x100b18840` | 36 | cold clone | file-local | `TIMESIG::DrawTimeSig(short, short, bool, int, int, bool, short, int, int, Efix32BoundRect*) const (.cold.2)`<br>part of `0x100788994` |
@@ -125,3 +128,195 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b18a80` | 36 | cold clone | file-local | `FinaletestShouldCancelOldKeyReturnsExpectedValuesForKeylessTest::run(TestResult&) (.cold.5)`<br>part of `0x10078d34c` |
 | `0x100b18aa4` | 36 | cold clone | file-local | `FinaletestShouldCancelOldKeyReturnsExpectedValuesForKeylessTest::run(TestResult&) (.cold.6)`<br>part of `0x10078d34c` |
 | `0x100b18ac8` | 36 | cold clone | file-local | `EKeySig::DrawKeySignature(short, KeySignature const&, short, short, bool, int, int, bool, bool, short, bool*, int, int, Efix32BoundRect*) const (.cold.1)`<br>part of `0x10078e450` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286fdbc` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ahLibFConv::ahAudioFileFormat_WAVE` | most functions of `ahLibFConv::ahAudioFileFormat_WAVE` are here |  | `N10ahLibFConv22ahAudioFileFormat_WAVEE` |
+| `0x10286fde3` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ahLibFConv::ahAudioFileFormat` | most functions of `ahLibFConv::ahAudioFileFormat` are here |  | `N10ahLibFConv17ahAudioFileFormatE` |
+| `0x10286fe05` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ahLibFConv::ahAudioFileFormat_AIFF` | most functions of `ahLibFConv::ahAudioFileFormat_AIFF` are here |  | `N10ahLibFConv22ahAudioFileFormat_AIFFE` |
+| `0x10286fe2c` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ahLibFConv::ahAudioFileFormat_MPEG` | most functions of `ahLibFConv::ahAudioFileFormat_MPEG` are here |  | `N10ahLibFConv22ahAudioFileFormat_MPEGE` |
+| `0x1028fe2b0` | 200 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ahLibFConv::ahAudioFileFormat_WAVE` | used by code in this file only | 1 function (`ahLibFConv::ahAudioFileFormat_WAVE::ahAudioFileFormat_WAVE`) | 1 group, 23 slots; see Classes |
+| `0x1028fe378` | 200 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ahLibFConv::ahAudioFileFormat_AIFF` | used by code in this file only | 2 functions (`ahLibFConv::ahAudioFileFormat::CreateFormatObjectFromFile`, `ahLibFConv::ahAudioFileFormat::CreateFormatObjectFromType`) | 1 group, 23 slots; see Classes |
+| `0x1028fe440` | 200 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ahLibFConv::ahAudioFileFormat_MPEG` | used by code in this file only | 2 functions (`ahLibFConv::ahAudioFileFormat_MPEG::ahAudioFileFormat_MPEG`, `ahLibFConv::ahAudioFileFormat_MPEG::~ahAudioFileFormat_MPEG`) | 1 group, 23 slots; see Classes |
+| `0x1028fe508` | 200 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ahLibFConv::ahAudioFileFormat` | used by code in this file only | 2 functions (`ahLibFConv::ahAudioFileFormat::ahAudioFileFormat`, `ahLibFConv::ahAudioFileFormat::~ahAudioFileFormat`) | 1 group, 23 slots; see Classes |
+| `0x1028fe5d0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ahLibFConv::ahAudioFileFormat` | most functions of `ahLibFConv::ahAudioFileFormat` are here |  | no base |
+| `0x1028fe5e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ahLibFConv::ahAudioFileFormat_WAVE` | most functions of `ahLibFConv::ahAudioFileFormat_WAVE` are here |  | single base: `ahLibFConv::ahAudioFileFormat` (public) |
+| `0x1028fe5f8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ahLibFConv::ahAudioFileFormat_AIFF` | most functions of `ahLibFConv::ahAudioFileFormat_AIFF` are here |  | single base: `ahLibFConv::ahAudioFileFormat` (public) |
+| `0x1028fe610` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ahLibFConv::ahAudioFileFormat_MPEG` | most functions of `ahLibFConv::ahAudioFileFormat_MPEG` are here |  | single base: `ahLibFConv::ahAudioFileFormat` (public) |
+| `0x1028fe628` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaletestShouldCancelOldKeyReturnsExpectedValuesForKeylessTest` | used by code in this file only | 1 function (`FinaletestShouldCancelOldKeyReturnsExpectedValuesForKeylessTest::FinaletestShouldCancelOldKeyReturnsExpectedValuesForKeylessTest`) | 1 group, 3 slots; see Classes |
+| `0x102b8e410` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e420` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e430` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e440` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e450` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e460` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e470` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e480` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e490` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e4a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e4b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e4c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e4d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e4e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e4f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e500` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e510` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e520` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e530` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e540` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e550` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102bc4968` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaletestShouldCancelOldKeyReturnsExpectedValuesForKeylessInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_DRAWKEY.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ahLibFConv::ahAudioFileFormat_WAVE`
+
+Vtable `0x1028fe2b0`, 200 bytes, 1 group(s), 23 slot(s). Typeinfo: single base: `ahLibFConv::ahAudioFileFormat` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ahLibFConv::ahAudioFileFormat_AIFF::~ahAudioFileFormat_AIFF()` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 1 | function `ahLibFConv::ahAudioFileFormat_AIFF::~ahAudioFileFormat_AIFF()` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 2 | function `ahLibFConv::ahAudioFileFormat::IsOpen() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 3 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 4 | function `ahLibFConv::ahAudioFileFormat::GetNumberOfChannels() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 5 | function `ahLibFConv::ahAudioFileFormat::GetSampleRate() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 6 | function `ahLibFConv::ahAudioFileFormat::GetSampleType() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 7 | function `ahLibFConv::ahAudioFileFormat::GetFrameSize() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 8 | function `ahLibFConv::ahAudioFileFormat::GetNumberOfFrames() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 9 | function `ahLibFConv::ahAudioFileFormat_WAVE::Create(ahLibFConv::ahFile&, int, float, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 10 | function `ahLibFConv::ahAudioFileFormat_WAVE::Open(ahLibFConv::ahFile&)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 11 | function `ahLibFConv::ahAudioFileFormat_WAVE::Close()` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 12 | function `ahLibFConv::ahAudioFileFormat::Read(ahLibFConv::ahAudioBuffer&, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 13 | function `ahLibFConv::ahAudioFileFormat::Write(ahLibFConv::ahAudioBuffer&, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 14 | function `ahLibFConv::ahAudioFileFormat::Skip(int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 15 | function `ahLibFConv::ahAudioFileFormat::Seek(int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 16 | function `ahLibFConv::ahAudioFileFormat::SetEndOfFile(int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 17 | function `ahLibFConv::ahAudioFileFormat::OpenRaw(ahLibFConv::ahFile&, int, float, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 18 | function `ahLibFConv::ahAudioFileFormat::ReadRaw(unsigned char*, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 19 | function `ahLibFConv::ahAudioFileFormat::WriteRaw(unsigned char*, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 20 | function `ahLibFConv::ahAudioFileFormat::SetASyncWrite(bool, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 21 | function `ahLibFConv::ahAudioFileFormat::SetASyncRead(bool, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 22 | function `ahLibFConv::ahAudioFileFormat_WAVE::FormatIsSupported(ahLibFConv::ahFile&, bool)` | [457](457-DRAWKEY.CPP.md) |
+
+</details>
+### `ahLibFConv::ahAudioFileFormat_AIFF`
+
+Vtable `0x1028fe378`, 200 bytes, 1 group(s), 23 slot(s). Typeinfo: single base: `ahLibFConv::ahAudioFileFormat` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ahLibFConv::ahAudioFileFormat_AIFF::~ahAudioFileFormat_AIFF()` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 1 | function `ahLibFConv::ahAudioFileFormat_AIFF::~ahAudioFileFormat_AIFF()` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 2 | function `ahLibFConv::ahAudioFileFormat::IsOpen() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 3 | function `ahLibFConv::ahAudioFileFormat_AIFF::GetFormatType() const` | [277](277-MIDIEDIT.CPP.md) |
+| 0 (0) | 4 | function `ahLibFConv::ahAudioFileFormat::GetNumberOfChannels() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 5 | function `ahLibFConv::ahAudioFileFormat::GetSampleRate() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 6 | function `ahLibFConv::ahAudioFileFormat::GetSampleType() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 7 | function `ahLibFConv::ahAudioFileFormat::GetFrameSize() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 8 | function `ahLibFConv::ahAudioFileFormat::GetNumberOfFrames() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 9 | function `ahLibFConv::ahAudioFileFormat_AIFF::Create(ahLibFConv::ahFile&, int, float, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 10 | function `ahLibFConv::ahAudioFileFormat_AIFF::Open(ahLibFConv::ahFile&)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 11 | function `ahLibFConv::ahAudioFileFormat_AIFF::Close()` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 12 | function `ahLibFConv::ahAudioFileFormat::Read(ahLibFConv::ahAudioBuffer&, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 13 | function `ahLibFConv::ahAudioFileFormat::Write(ahLibFConv::ahAudioBuffer&, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 14 | function `ahLibFConv::ahAudioFileFormat::Skip(int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 15 | function `ahLibFConv::ahAudioFileFormat::Seek(int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 16 | function `ahLibFConv::ahAudioFileFormat::SetEndOfFile(int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 17 | function `ahLibFConv::ahAudioFileFormat::OpenRaw(ahLibFConv::ahFile&, int, float, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 18 | function `ahLibFConv::ahAudioFileFormat::ReadRaw(unsigned char*, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 19 | function `ahLibFConv::ahAudioFileFormat::WriteRaw(unsigned char*, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 20 | function `ahLibFConv::ahAudioFileFormat::SetASyncWrite(bool, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 21 | function `ahLibFConv::ahAudioFileFormat::SetASyncRead(bool, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 22 | function `ahLibFConv::ahAudioFileFormat_AIFF::FormatIsSupported(ahLibFConv::ahFile&, bool)` | [457](457-DRAWKEY.CPP.md) |
+
+</details>
+### `ahLibFConv::ahAudioFileFormat_MPEG`
+
+Vtable `0x1028fe440`, 200 bytes, 1 group(s), 23 slot(s). Typeinfo: single base: `ahLibFConv::ahAudioFileFormat` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ahLibFConv::ahAudioFileFormat_MPEG::~ahAudioFileFormat_MPEG()` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 1 | function `ahLibFConv::ahAudioFileFormat_MPEG::~ahAudioFileFormat_MPEG()` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 2 | function `ahLibFConv::ahAudioFileFormat::IsOpen() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 3 | function `ahLibFConv::ahAudioFileFormat_MPEG::GetFormatType() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 4 | function `ahLibFConv::ahAudioFileFormat::GetNumberOfChannels() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 5 | function `ahLibFConv::ahAudioFileFormat::GetSampleRate() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 6 | function `ahLibFConv::ahAudioFileFormat::GetSampleType() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 7 | function `ahLibFConv::ahAudioFileFormat::GetFrameSize() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 8 | function `ahLibFConv::ahAudioFileFormat::GetNumberOfFrames() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 9 | function `ahLibFConv::ahAudioFileFormat_MPEG::Create(ahLibFConv::ahFile&, int, float, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 10 | function `ahLibFConv::ahAudioFileFormat_MPEG::Open(ahLibFConv::ahFile&)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 11 | function `ahLibFConv::ahAudioFileFormat_MPEG::Close()` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 12 | function `ahLibFConv::ahAudioFileFormat_MPEG::Read(ahLibFConv::ahAudioBuffer&, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 13 | function `ahLibFConv::ahAudioFileFormat_MPEG::Write(ahLibFConv::ahAudioBuffer&, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 14 | function `ahLibFConv::ahAudioFileFormat_MPEG::Skip(int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 15 | function `ahLibFConv::ahAudioFileFormat_MPEG::Seek(int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 16 | function `ahLibFConv::ahAudioFileFormat::SetEndOfFile(int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 17 | function `ahLibFConv::ahAudioFileFormat::OpenRaw(ahLibFConv::ahFile&, int, float, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 18 | function `ahLibFConv::ahAudioFileFormat::ReadRaw(unsigned char*, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 19 | function `ahLibFConv::ahAudioFileFormat::WriteRaw(unsigned char*, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 20 | function `ahLibFConv::ahAudioFileFormat::SetASyncWrite(bool, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 21 | function `ahLibFConv::ahAudioFileFormat::SetASyncRead(bool, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 22 | function `ahLibFConv::ahAudioFileFormat_MPEG::FormatIsSupported(ahLibFConv::ahFile&, bool)` | [457](457-DRAWKEY.CPP.md) |
+
+</details>
+### `ahLibFConv::ahAudioFileFormat`
+
+Vtable `0x1028fe508`, 200 bytes, 1 group(s), 23 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ahLibFConv::ahAudioFileFormat::~ahAudioFileFormat()` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 1 | function `ahLibFConv::ahAudioFileFormat::~ahAudioFileFormat()` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 2 | function `ahLibFConv::ahAudioFileFormat::IsOpen() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 3 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 4 | function `ahLibFConv::ahAudioFileFormat::GetNumberOfChannels() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 5 | function `ahLibFConv::ahAudioFileFormat::GetSampleRate() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 6 | function `ahLibFConv::ahAudioFileFormat::GetSampleType() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 7 | function `ahLibFConv::ahAudioFileFormat::GetFrameSize() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 8 | function `ahLibFConv::ahAudioFileFormat::GetNumberOfFrames() const` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 9 | function `ahLibFConv::ahAudioFileFormat::Create(ahLibFConv::ahFile&, int, float, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 10 | function `ahLibFConv::ahAudioFileFormat::Open(ahLibFConv::ahFile&)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 11 | function `ahLibFConv::ahAudioFileFormat::Close()` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 12 | function `ahLibFConv::ahAudioFileFormat::Read(ahLibFConv::ahAudioBuffer&, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 13 | function `ahLibFConv::ahAudioFileFormat::Write(ahLibFConv::ahAudioBuffer&, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 14 | function `ahLibFConv::ahAudioFileFormat::Skip(int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 15 | function `ahLibFConv::ahAudioFileFormat::Seek(int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 16 | function `ahLibFConv::ahAudioFileFormat::SetEndOfFile(int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 17 | function `ahLibFConv::ahAudioFileFormat::OpenRaw(ahLibFConv::ahFile&, int, float, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 18 | function `ahLibFConv::ahAudioFileFormat::ReadRaw(unsigned char*, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 19 | function `ahLibFConv::ahAudioFileFormat::WriteRaw(unsigned char*, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 20 | function `ahLibFConv::ahAudioFileFormat::SetASyncWrite(bool, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 21 | function `ahLibFConv::ahAudioFileFormat::SetASyncRead(bool, int)` | [457](457-DRAWKEY.CPP.md) |
+| 0 (0) | 22 | function `ahLibFConv::ahAudioFileFormat::FormatIsSupported(ahLibFConv::ahFile&, bool)` | [457](457-DRAWKEY.CPP.md) |
+
+</details>
+### `FinaletestShouldCancelOldKeyReturnsExpectedValuesForKeylessTest`
+
+Vtable `0x1028fe628`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaletestShouldCancelOldKeyReturnsExpectedValuesForKeylessTest::run(TestResult&)` | [457](457-DRAWKEY.CPP.md) |
+
+</details>

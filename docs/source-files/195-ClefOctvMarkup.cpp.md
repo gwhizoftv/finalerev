@@ -13,6 +13,9 @@
 | Linkage | hidden 89, file-local 16 |
 | Main owners | `UPopupMenu` 24, `UPopupValueMenu` 17, `std::__1::__function` 9, `CLEFOCTV` 9, `std::__1` 8 |
 | Cold parts at the end of the code | 1 (32 bytes) |
+| Data placed here | 14 objects: function-local static 1, qualified variable 4, static member 1, typeinfo 3, typeinfo name 3, vtable 2 |
+| Data bytes | 366 exact, plus at most 185 more |
+| Exception tables | 30 (904 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -130,6 +133,64 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0d8c0` | 32 | cold clone | file-local | `UFontNamePopupMenu::AddDocumentFonts() (.cold.1)`<br>part of `0x10035793c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102861563` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<POPSORT>` | most functions of `FinVector<POPSORT>` are here |  | `9FinVectorI7POPSORTE` |
+| `0x102861578` | 113 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts()::$_0, std::__1::allocator<UFontNamePopupMenu::AddDocumentFonts()::$_0>, void (FinUString const&)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZN18UFontNamePopupMenu16AddDocume` |
+| `0x1028615e9` | 48 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for UFontNamePopupMenu::AddDocumentFonts()::$_0` | used only by code in this file | 1 function (`std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts`) | `ZN18UFontNamePopupMenu16AddDocumentFontsEvE3$_0` |
+| `0x102861619` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`CLEFOCTV::CreateMarkupMap`) |  |
+| `0x1028e4408` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<POPSORT>` | used by code in this file only | 3 functions (`UPopupValueMenu::Sort`, `FinVector<POPSORT>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e4430` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<POPSORT>` | most functions of `FinVector<POPSORT>` are here |  | no base |
+| `0x1028e4440` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts()::$_0, std::__1::allocator<UFontNamePopupMenu::AddDocumentFonts()::$_0>, void (FinUString const&)>` | used only by code in this file | 3 functions (`UFontNamePopupMenu::AddDocumentFonts`, `std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts`, …) | 1 group, 9 slots; see Classes |
+| `0x1028e4498` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts()::$_0, std::__1::allocator<UFontNamePopupMenu::AddDocumentFonts()::$_0>, void (FinUString const&)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (FinUString const&)>` (public) |
+| `0x1028e44b0` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for UFontNamePopupMenu::AddDocumentFonts()::$_0` | used only by code in this file | 1 function (`std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts`) | no base |
+| `0x1029ef108` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::numOcAdds` | used only by code in this file | 2 functions (`CLEFOCTV::SetOcAdds`, `CLEFOCTV::CreateClefOctv`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bbf890` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `ClefOctvTags::instance` | used by code in this file only | 1 function (`ClefOctvTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbf898` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `CLEFOCTV::markupReaderFlats` | most functions of `CLEFOCTV` are here | 3 functions (`CLEFOCTV::CreateClefOctv`, `__GLOBAL__sub_I_ClefOctvMarkup.cpp`, …) | zero-filled |
+| `0x102bbf8e0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `CLEFOCTV::markupReaderSharps` | most functions of `CLEFOCTV` are here | 3 functions (`CLEFOCTV::CreateClefOctv`, `__GLOBAL__sub_I_ClefOctvMarkup.cpp`, …) | zero-filled |
+| `0x102bbf928` | ≤ 24 | `__DATA,__common` | static member | hidden | `CLEFOCTV::m_markupMap` | used by code in this file only | 2 functions (`CLEFOCTV::GetClefOctvSetterFromTag`, `__GLOBAL__sub_I_ClefOctvMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<POPSORT>`
+
+Vtable `0x1028e4408`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<POPSORT>::~FinVector()` | [195](195-ClefOctvMarkup.cpp.md) |
+| 0 (0) | 1 | function `FinVector<POPSORT>::~FinVector()` | [195](195-ClefOctvMarkup.cpp.md) |
+| 0 (0) | 2 | function `FinVector<POPSORT>::SetSize(int)` | [195](195-ClefOctvMarkup.cpp.md) |
+
+</details>
+### `std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts()::$_0, std::__1::allocator<UFontNamePopupMenu::AddDocumentFonts()::$_0>, void (FinUString const&)>`
+
+Vtable `0x1028e4440`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (FinUString const&)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts()::$_0, std::__1::allocator<UFontNamePopupMenu::AddDocumentFonts()::$_0>, void (FinUString const&)>::~__func()` | [195](195-ClefOctvMarkup.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts()::$_0, std::__1::allocator<UFontNamePopupMenu::AddDocumentFonts()::$_0>, void (FinUString const&)>::~__func()` | [195](195-ClefOctvMarkup.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts()::$_0, std::__1::allocator<UFontNamePopupMenu::AddDocumentFonts()::$_0>, void (FinUString const&)>::__clone() const` | [195](195-ClefOctvMarkup.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts()::$_0, std::__1::allocator<UFontNamePopupMenu::AddDocumentFonts()::$_0>, void (FinUString const&)>::__clone(std::__1::__function::__base<void (FinUString const&)>*) const` | [195](195-ClefOctvMarkup.cpp.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts()::$_0, std::__1::allocator<UFontNamePopupMenu::AddDocumentFonts()::$_0>, void (FinUString const&)>::destroy()` | [195](195-ClefOctvMarkup.cpp.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts()::$_0, std::__1::allocator<UFontNamePopupMenu::AddDocumentFonts()::$_0>, void (FinUString const&)>::destroy_deallocate()` | [195](195-ClefOctvMarkup.cpp.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts()::$_0, std::__1::allocator<UFontNamePopupMenu::AddDocumentFonts()::$_0>, void (FinUString const&)>::operator()(FinUString const&)` | [195](195-ClefOctvMarkup.cpp.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts()::$_0, std::__1::allocator<UFontNamePopupMenu::AddDocumentFonts()::$_0>, void (FinUString const&)>::target(std::type_info const&) const` | [195](195-ClefOctvMarkup.cpp.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<UFontNamePopupMenu::AddDocumentFonts()::$_0, std::__1::allocator<UFontNamePopupMenu::AddDocumentFonts()::$_0>, void (FinUString const&)>::target_type() const` | [195](195-ClefOctvMarkup.cpp.md) |
+
+</details>

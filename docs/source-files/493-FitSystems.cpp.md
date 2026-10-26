@@ -13,6 +13,9 @@
 | Linkage | hidden 3, file-local 8 |
 | Main owners | (unqualified) 9, `FinaleAutoAdjustStaffSeparTest` 2 |
 | Cold parts at the end of the code | 8 (288 bytes) |
+| Data placed here | 24 objects: file-local static 22, global 1, vtable 1 |
+| Data bytes | 40 exact, plus at most 364 more |
+| Exception tables | 5 (300 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -36,7 +39,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b19e30` | 36 | cold clone | file-local | `FitSystemsToPage() (.cold.1)`<br>part of `0x10081c908` |
 | `0x100b19e54` | 36 | cold clone | file-local | `FitSystemsToPage() (.cold.2)`<br>part of `0x10081c908` |
@@ -46,3 +49,52 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b19ee4` | 36 | cold clone | file-local | `GetNeedAdjustment(short&, bool) (.cold.4)`<br>part of `0x10081cc3c` |
 | `0x100b19f08` | 36 | cold clone | file-local | `AdjustStaffSpace() (.cold.1)`<br>part of `0x10081d0ac` |
 | `0x100b19f2c` | 36 | cold clone | file-local | `FinaleAutoAdjustStaffSeparTest::run(TestResult&) (.cold.1)`<br>part of `0x10081d278` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102902428` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleAutoAdjustStaffSeparTest` | used by code in this file only | 1 function (`FinaleAutoAdjustStaffSeparTest::FinaleAutoAdjustStaffSeparTest`) | 1 group, 3 slots; see Classes |
+| `0x102b91d88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91d98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91da8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91db8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91dc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91dd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91de8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91df8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91e08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91e18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91e28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91e38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91e48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91e58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91e68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91e78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91e88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91e98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91ea8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91eb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91ec8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b91ed8` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `MinSpaceBetweenStaves` | used only by code in this file | 2 functions (`AdjustStaffSpace`, `__GLOBAL__sub_I_FitSystems.cpp`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102bc5440` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleAutoAdjustStaffSeparInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_FitSystems.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleAutoAdjustStaffSeparTest`
+
+Vtable `0x102902428`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleAutoAdjustStaffSeparTest::run(TestResult&)` | [493](493-FitSystems.cpp.md) |
+
+</details>

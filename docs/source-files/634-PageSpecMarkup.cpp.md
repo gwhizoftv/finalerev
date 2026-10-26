@@ -13,6 +13,9 @@
 | Linkage | hidden 19, file-local 9 |
 | Main owners | `PageSpec` 14, (unqualified) 5, `std::__1` 4, `PageSpecTags` 2, `LTGRAF` 1 |
 | Cold parts at the end of the code | 4 (144 bytes) |
+| Data placed here | 6 objects: function-local static 3, qualified variable 2, static member 1 |
+| Data bytes | 0 exact, plus at most 108 more |
+| Exception tables | 8 (536 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -53,9 +56,22 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b2569c` | 36 | cold clone | file-local | `LTGRAF::ScaleEntryPositions(int, int, TIMESIG const&, bool, MS_POSMODE, short, int, int, bool) (.cold.1)`<br>part of `0x100ad7694` |
 | `0x100b256c0` | 36 | cold clone | file-local | `LTGRAF::ScaleEntryPositions(int, int, TIMESIG const&, bool, MS_POSMODE, short, int, int, bool) (.cold.2)`<br>part of `0x100ad7694` |
 | `0x100b256e4` | 36 | cold clone | file-local | `LTGRAF::ScaleEntryPositions(int, int, TIMESIG const&, bool, MS_POSMODE, short, int, int, bool) (.cold.3)`<br>part of `0x100ad7694` |
 | `0x100b25708` | 36 | cold clone | file-local | `LTGRAF::ScaleEntryPositions(int, int, TIMESIG const&, bool, MS_POSMODE, short, int, int, bool) (.cold.4)`<br>part of `0x100ad7694` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b9de00` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::foundHeight` | used only by code in this file | 2 functions (`PageSpec::SetHeight`, `PageSpec::CreatePageSpec`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b9de01` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::foundWidth` | used only by code in this file | 2 functions (`PageSpec::SetWidth`, `PageSpec::CreatePageSpec`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b9de02` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::foundPercent` | used only by code in this file | 2 functions (`PageSpec::SetPercent`, `PageSpec::CreatePageSpec`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc80e8` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `PageSpecTags::instance` | used by code in this file only | 1 function (`PageSpecTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc80f0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `PageSpec::markupReader` | lies between data placed in this file (other evidence, “most functions of `PageSpec` are here”, pointed to range 547) | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `PageSpec::CreatePageSpec`, …) | zero-filled |
+| `0x102bc8138` | ≤ 24 | `__DATA,__common` | static member | hidden | `PageSpec::m_markupMap` | used by code in this file only | 2 functions (`PageSpec::GetPageSpecSetterFromTag`, `__GLOBAL__sub_I_PageSpecMarkup.cpp`) | zero-filled |

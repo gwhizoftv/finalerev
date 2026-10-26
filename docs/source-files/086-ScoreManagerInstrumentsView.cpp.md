@@ -13,6 +13,9 @@
 | Linkage | hidden 25, file-local 1 |
 | Main owners | `ScoreManagerInstrumentsView` 24, `FCInstAttsForView` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 23 objects: file-local static 21, typeinfo name 1, vtable 1 |
+| Data bytes | 270 exact, plus at most 344 more |
+| Exception tables | 8 (608 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -46,3 +49,76 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10017e0bc` | 4 | method | hidden | `ScoreManagerInstrumentsView::SetTopIndex(int)` |
 | `0x10017e0c0` | 132 | constructor | hidden | `FCInstAttsForView::FCInstAttsForView()` |
 | `0x10017e144` | 548 | static initializer | file-local | `__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028595d4` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ScoreManagerInstrumentsView` | most functions of `ScoreManagerInstrumentsView` are here |  | `27ScoreManagerInstrumentsView` |
+| `0x1028d6ce0` | 240 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ScoreManagerInstrumentsView` | used by code in this file only | 2 functions (`ScoreManagerInstrumentsView::ScoreManagerInstrumentsView`, `ScoreManagerInstrumentsView::~ScoreManagerInstrumentsView`) | 1 group, 28 slots; see Classes |
+| `0x1029e4c78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4c88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4c98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4ca8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4cb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4cc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4cd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4ce8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4cf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4d08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4d18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4d28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4d38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4d48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4d58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4d68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4d78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4d88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4d98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4da8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e4db8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerInstrumentsView.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ScoreManagerInstrumentsView`
+
+Vtable `0x1028d6ce0`, 240 bytes, 1 group(s), 28 slot(s). Typeinfo: single base: `MVCViewBase<ScoreManagerInstrumentsView, ScoreManagerInstrumentsController>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ScoreManagerInstrumentsView::~ScoreManagerInstrumentsView()` | [86](086-ScoreManagerInstrumentsView.cpp.md) |
+| 0 (0) | 1 | function `ScoreManagerInstrumentsView::~ScoreManagerInstrumentsView()` | [86](086-ScoreManagerInstrumentsView.cpp.md) |
+| 0 (0) | 2 | function `ScoreManagerInstrumentsView::RebuildInstrumentList(PlaybackSoundsUpdateType, bool)` | [86](086-ScoreManagerInstrumentsView.cpp.md) |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 5 | function `ScoreManagerInstrumentsView::RefreshClefs()` | [86](086-ScoreManagerInstrumentsView.cpp.md) |
+| 0 (0) | 6 | function `ScoreManagerInstrumentsView::RefreshForMIDIOutputDevicesChange()` | [86](086-ScoreManagerInstrumentsView.cpp.md) |
+| 0 (0) | 7 | function `ScoreManagerInstrumentsView::RefreshForSplitTypeChange()` | [86](086-ScoreManagerInstrumentsView.cpp.md) |
+| 0 (0) | 8 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 9 | function `ScoreManagerInstrumentsView::AddScoreOrderToMenu(FinString const&, int)` | [86](086-ScoreManagerInstrumentsView.cpp.md) |
+| 0 (0) | 10 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 11 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 12 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 13 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 14 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 15 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 16 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 17 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 18 | function `ScoreManagerInstrumentsView::CanUpdateUI() const` | [86](086-ScoreManagerInstrumentsView.cpp.md) |
+| 0 (0) | 19 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 20 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 21 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 22 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 23 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 24 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 25 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 26 | function `ScoreManagerInstrumentsView::GetTopIndex(int&)` | [86](086-ScoreManagerInstrumentsView.cpp.md) |
+| 0 (0) | 27 | function `ScoreManagerInstrumentsView::SetTopIndex(int)` | [86](086-ScoreManagerInstrumentsView.cpp.md) |
+
+</details>

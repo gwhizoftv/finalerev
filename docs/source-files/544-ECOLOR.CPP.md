@@ -13,6 +13,9 @@
 | Linkage | hidden 85, file-local 5 |
 | Main owners | `SSLINESTYLE` 48, `ECOLOR` 19, `ExportNativeGraphic` 11, (unqualified) 6, `EColorSaver` 3 |
 | Cold parts at the end of the code | 5 (208 bytes) |
+| Data placed here | 37 objects: file-local static 20, function-local static 7, guard variable 2, qualified variable 5, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 158 exact, plus at most 592 more |
+| Exception tables | 10 (444 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -115,10 +118,81 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1c1f0` | 36 | cold clone | file-local | `SSLINESTYLE::MakeDefaultSmartLineStyles(FinVersion const&) (.cold.1)`<br>part of `0x1008ebc24` |
 | `0x100b1c214` | 36 | cold clone | file-local | `SSLINESTYLE::MakeDefaultSmartLineStyles(FinVersion const&) (.cold.2)`<br>part of `0x1008ebc24` |
 | `0x100b1c238` | 36 | cold clone | file-local | `SSLINESTYLE::MakeDefaultSmartLineStyles(FinVersion const&) (.cold.3)`<br>part of `0x1008ebc24` |
 | `0x100b1c25c` | 36 | cold clone | file-local | `SSLINESTYLE::MakeDefaultBendCurveLineStyle(FinVersion const&) (.cold.1)`<br>part of `0x1008ec054` |
 | `0x100b1c280` | 64 | cold clone | file-local | `ECOLOR::SetTrueEnigmaColorFromItem(ECOLOR_ITEM, bool, bool, short) (.cold.1)`<br>part of `0x1008ed3a0` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102875a6d` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ExportNativeGraphic` | most functions of `ExportNativeGraphic` are here |  | `19ExportNativeGraphic` |
+| `0x102906ba0` | 112 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ExportNativeGraphic` | used by code in this file only | 3 functions (`ExportNativeGraphic::ExportNativeGraphic`, `ExportNativeGraphic::~ExportNativeGraphic`, …) | 1 group, 12 slots; see Classes |
+| `0x102906c10` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ExportNativeGraphic` | most functions of `ExportNativeGraphic` are here |  | single base: `ExportGraphic` (public) |
+| `0x102959c10` | ≤ 1 | `__DATA,__data` | qualified variable | hidden | `ECOLOR::UseEnigmaColoring` | most functions of `ECOLOR` are here | 54 functions (`-[FCPlaybackCursorShapeLayer drawMyShape]`, `-[FinCocoaPrintController reallyDoPrinting:]`, …): read 1 at +0x0; read 4 at +0x0; write 1 at +0x0 |  |
+| `0x102959c11` | ≤ 7 | `__DATA,__data` | qualified variable | hidden | `ECOLOR::UseLinkedColoring` | most functions of `ECOLOR` are here | 16 functions (`+[MCPreferences saveColorPreferencesIntoPlist:]`, `+[MCPreferences loadColorPreferences:]`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102b97580` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b97590` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b975a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b975b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b975c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b975d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b975e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b975f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b97600` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b97610` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b97620` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b97630` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b97640` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b97650` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b97660` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b97670` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b97680` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b97690` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b976a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b976b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ECOLOR.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b976c0` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)::HCOLOR_LIST_SELECTION_BLUE` | static in `ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)` | 1 function (`ECOLOR::GetSelectedTextColor`) | zero-filled |
+| `0x102b976c8` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)::ECOLOR_LIST_SELECTION_BLUE` | static in `ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)` | 1 function (`ECOLOR::GetSelectedTextColor`) | zero-filled |
+| `0x102b976d0` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)::HCOLOR_LIST_SELECTION_BLUE (.1)` | used only by code in this file | 1 function (`ECOLOR::GetSelectedTextColor`): write 1 at +0x0 | zero-filled |
+| `0x102b976d2` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)::HCOLOR_LIST_SELECTION_BLUE (.0.0)` | used only by code in this file | 1 function (`ECOLOR::GetSelectedTextColor`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b976d4` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)::HCOLOR_LIST_SELECTION_BLUE (.0.1)` | used only by code in this file | 1 function (`ECOLOR::GetSelectedTextColor`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b976d6` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)::HCOLOR_LIST_SELECTION_BLUE (.0.2)` | used only by code in this file | 1 function (`ECOLOR::GetSelectedTextColor`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b976d8` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)::ECOLOR_LIST_SELECTION_BLUE (.0.0.0)` | used only by code in this file | 1 function (`ECOLOR::GetSelectedTextColor`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b976da` | ≤ 2 | `__DATA,__bss` | function-local static | file-local | `ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)::ECOLOR_LIST_SELECTION_BLUE (.0.0.1)` | used only by code in this file | 1 function (`ECOLOR::GetSelectedTextColor`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b976dc` | ≤ 4 | `__DATA,__bss` | function-local static | file-local | `ECOLOR::GetSelectedTextColor(ECOLOR const&, ECOLOR&)::ECOLOR_LIST_SELECTION_BLUE (.0.0.2)` | used only by code in this file | 1 function (`ECOLOR::GetSelectedTextColor`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bc67b8` | ≤ 216 | `__DATA,__common` | qualified variable | hidden | `ECOLOR::EnigmaColorItems` | used by code in this file only | 6 functions (`ECOLOR::SetEnigmaItemColor`, `ECOLOR::GetEnigmaItemColor`, …): read 8 at +0x0; write 2 at +0x0; write 8 at +0x0; write 2 at +0x2; write 2 at +0x4; write 2 at +0x6; … | zero-filled |
+| `0x102bc6890` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `ECOLOR::EnigmaColor` | most functions of `ECOLOR` are here | 52 functions (`-[MusicWindowController drawPageViewStyleBackground:andPaper:inRect:inPageRange:]`, `DrawUserPanes`, …): read 2 at +0x0; read 8 at +0x0; write 8 at +0x0; read 2 at +0x2; read 4 at +0x2; read 2 at +0x4; … | zero-filled |
+| `0x102bc6898` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `ECOLOR::UseLayerColor` | used by code in this file only | 4 functions (`ECOLOR::GetEnigmaItemColor`, `ECOLOR::SetTrueEnigmaColorFromItem`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ExportNativeGraphic`
+
+Vtable `0x102906ba0`, 112 bytes, 1 group(s), 12 slot(s). Typeinfo: single base: `ExportGraphic` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ExportNativeGraphic::~ExportNativeGraphic()` | [544](544-ECOLOR.CPP.md) |
+| 0 (0) | 1 | function `ExportNativeGraphic::~ExportNativeGraphic()` | [544](544-ECOLOR.CPP.md) |
+| 0 (0) | 2 | function `ExportNativeGraphic::IsError(bool) const` | [544](544-ECOLOR.CPP.md) |
+| 0 (0) | 3 | function `ExportNativeGraphic::OpenFile(EWND)` | [544](544-ECOLOR.CPP.md) |
+| 0 (0) | 4 | function `ExportNativeGraphic::CloseFile()` | [544](544-ECOLOR.CPP.md) |
+| 0 (0) | 5 | function `ExportNativeGraphic::StartPage()` | [544](544-ECOLOR.CPP.md) |
+| 0 (0) | 6 | function `ExportNativeGraphic::DrawCurrentPage()` | [544](544-ECOLOR.CPP.md) |
+| 0 (0) | 7 | function `ExportNativeGraphic::EndPage()` | [544](544-ECOLOR.CPP.md) |
+| 0 (0) | 8 | function `ExportGraphic::PagesLeft()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 9 | function `ExportNativeGraphic::CopyCFName() const` | [544](544-ECOLOR.CPP.md) |
+| 0 (0) | 10 | function `ExportGraphic::SetupOffscreenBitmap()` | [174](174-EXPGRAF.CPP.md) |
+| 0 (0) | 11 | function `ExportGraphic::SetupScaledBoundRects()` | [174](174-EXPGRAF.CPP.md) |
+
+</details>

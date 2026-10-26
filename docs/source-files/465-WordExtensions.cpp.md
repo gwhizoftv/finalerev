@@ -13,6 +13,9 @@
 | Linkage | hidden 83, file-local 8 |
 | Main owners | `HyphenWextBuilder` 36, `std::__1` 13, (unqualified) 11, `FinVector<LyricSmartShapeRec>` 6, `FinVector<SyllTrack>` 6 |
 | Cold parts at the end of the code | 8 (328 bytes) |
+| Data placed here | 39 objects: file-local static 29, qualified variable 1, typeinfo 3, typeinfo name 3, vtable 3 |
+| Data bytes | 249 exact, plus at most 533 more |
+| Exception tables | 12 (672 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -116,7 +119,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b18d7c` | 36 | cold clone | file-local | `HyphenWextBuilder::UpdateHyphensAndWordExtensions(bool, bool, short, bool) (.cold.1)`<br>part of `0x1007b144c` |
 | `0x100b18da0` | 36 | cold clone | file-local | `HyphenWextBuilder::UpdateLyricShapeAtEntry(short, int, short, bool) (.cold.1)`<br>part of `0x1007b16f8` |
@@ -126,3 +129,93 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b18e30` | 76 | cold clone | file-local | `HyphenWextBuilder::CheckLyricShapeOnEntry(short, short, TENTRY const*, int, bool&) (.cold.1)`<br>part of `0x1007b2b94` |
 | `0x100b18e7c` | 36 | cold clone | file-local | `HyphenWextBuilder::CheckLyricShapeOnEntry(short, short, TENTRY const*, int, bool&) (.cold.2)`<br>part of `0x1007b2b94` |
 | `0x100b18ea0` | 36 | cold clone | file-local | `HyphenWextBuilder::FindLyricsOnEntry(short, int, FinVector<TLyricInfo>&, bool&) (.cold.1)`<br>part of `0x1007b44b8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102870936` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `dt_LYRDATA_Verse_Pre2011` | used only by code in this file | 1 function (`HyphenWextBuilder::InitLyricTagList`) |  |
+| `0x102870938` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `dt_LYRDATA_Chorus_Pre2011` | used only by code in this file | 1 function (`HyphenWextBuilder::InitLyricTagList`) |  |
+| `0x10287093a` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `dt_LYRDATA_Section_Pre2011` | used only by code in this file | 1 function (`HyphenWextBuilder::InitLyricTagList`) |  |
+| `0x10287093c` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `dt_LYRDATA_Verse` | used only by code in this file | 1 function (`HyphenWextBuilder::InitLyricTagList`) |  |
+| `0x10287093e` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `dt_LYRDATA_Chorus` | used only by code in this file | 1 function (`HyphenWextBuilder::InitLyricTagList`) |  |
+| `0x102870940` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `dt_LYRDATA_Section` | used only by code in this file | 1 function (`HyphenWextBuilder::InitLyricTagList`) |  |
+| `0x102870942` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<LyricSmartShapeRec>` | most functions of `FinVector<LyricSmartShapeRec>` are here |  | `9FinVectorI18LyricSmartShapeRecE` |
+| `0x102870963` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SyllTrack>` | most functions of `FinVector<SyllTrack>` are here |  | `9FinVectorI9SyllTrackE` |
+| `0x10287097a` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 2 functions (`HyphenWextBuilder::MakeLyricShapeList`, `HyphenWextBuilder::CreateWordExtensionOnLyric`) |  |
+| `0x10287097b` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<TLyricInfo>` | most functions of `FinVector<TLyricInfo>` are here |  | `9FinVectorI10TLyricInfoE` |
+| `0x102900128` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<LyricSmartShapeRec>` | used by code in this file only | 4 functions (`FinVector<LyricSmartShapeRec>::~FinVector`, `FinVector<LyricSmartShapeRec>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102900150` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<LyricSmartShapeRec>` | most functions of `FinVector<LyricSmartShapeRec>` are here |  | no base |
+| `0x102900160` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SyllTrack>` | used by code in this file only | 4 functions (`FinVector<SyllTrack>::~FinVector`, `FinVector<SyllTrack>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102900188` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SyllTrack>` | most functions of `FinVector<SyllTrack>` are here |  | no base |
+| `0x102900198` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<TLyricInfo>` | used by code in this file only | 4 functions (`HyphenWextBuilder::DoWordExtensionsByTag`, `FinVector<TLyricInfo>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1029001c0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<TLyricInfo>` | most functions of `FinVector<TLyricInfo>` are here |  | no base |
+| `0x102b8f478` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f488` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f498` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f4a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f4b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f4c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f4d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f4e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f4f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f508` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f518` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f528` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f538` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f548` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f558` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f568` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f578` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f588` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f598` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f5a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8f5b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_WordExtensions.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b8f5c8` | ≤ 176 | `__DATA,__bss` | file-local static | file-local | `HWBuilder` | used only by code in this file | 4 functions (`UpdateHyphensAndWordExtensions`, `UpdateLyricShapeAtEntry`, …): write 1 at +0x0; write 2 at +0x2; write 4 at +0x2; write 2 at +0x4; write 8 at +0x8; write 16 at +0x18; … | zero-filled |
+| `0x102b8f678` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `EnteringLyrics` | used only by code in this file | 2 functions (`IsEnteringLyrics`, `HyphenWextBuilder::UpdateLyricShapeBeforeEntry`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<LyricSmartShapeRec>`
+
+Vtable `0x102900128`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<LyricSmartShapeRec>::~FinVector()` | [465](465-WordExtensions.cpp.md) |
+| 0 (0) | 1 | function `FinVector<LyricSmartShapeRec>::~FinVector()` | [465](465-WordExtensions.cpp.md) |
+| 0 (0) | 2 | function `FinVector<LyricSmartShapeRec>::SetSize(int)` | [465](465-WordExtensions.cpp.md) |
+
+</details>
+### `FinVector<SyllTrack>`
+
+Vtable `0x102900160`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SyllTrack>::~FinVector()` | [465](465-WordExtensions.cpp.md) |
+| 0 (0) | 1 | function `FinVector<SyllTrack>::~FinVector()` | [465](465-WordExtensions.cpp.md) |
+| 0 (0) | 2 | function `FinVector<SyllTrack>::SetSize(int)` | [465](465-WordExtensions.cpp.md) |
+
+</details>
+### `FinVector<TLyricInfo>`
+
+Vtable `0x102900198`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<TLyricInfo>::~FinVector()` | [465](465-WordExtensions.cpp.md) |
+| 0 (0) | 1 | function `FinVector<TLyricInfo>::~FinVector()` | [465](465-WordExtensions.cpp.md) |
+| 0 (0) | 2 | function `FinVector<TLyricInfo>::SetSize(int)` | [465](465-WordExtensions.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 114, file-local 5 |
 | Main owners | `ScoreManagerTreeNode` 32, `ScoreManagerInstrumentChangeNode` 18, `ScoreManagerStaffNode` 16, `ScoreManagerInstrumentNode` 15, `ScoreManagerLayerNode` 13 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 17 objects: file-local static 2, typeinfo 5, typeinfo name 5, vtable 5 |
+| Data bytes | 1,287 exact, plus at most 72 more |
+| Exception tables | 25 (912 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -139,3 +142,202 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100450414` | 96 | library | file-local | `std::__1::deque<ScoreManagerTreeNode*, std::__1::allocator<ScoreManagerTreeNode*>>::__maybe_remove_back_spare(bool)` |
 | `0x100450474` | 808 | library | hidden | `std::__1::deque<VirtInstPluginFileInfo, std::__1::allocator<VirtInstPluginFileInfo>>::__add_back_capacity()` |
 | `0x10045079c` | 112 | static initializer | file-local | `__GLOBAL__sub_I_ScoreManagerTree.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102865930` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ScoreManagerTreeNode` | most functions of `ScoreManagerTreeNode` are here |  | `20ScoreManagerTreeNode` |
+| `0x102865947` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ScoreManagerInstrumentNode` | most functions of `ScoreManagerInstrumentNode` are here |  | `26ScoreManagerInstrumentNode` |
+| `0x102865964` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ScoreManagerStaffNode` | most functions of `ScoreManagerStaffNode` are here |  | `21ScoreManagerStaffNode` |
+| `0x10286597c` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ScoreManagerInstrumentChangeNode` | most functions of `ScoreManagerInstrumentChangeNode` are here |  | `32ScoreManagerInstrumentChangeNode` |
+| `0x10286599f` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ScoreManagerLayerNode` | most functions of `ScoreManagerLayerNode` are here |  | `21ScoreManagerLayerNode` |
+| `0x1028ea080` | 208 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ScoreManagerTreeNode` | used by code in this file only | 2 functions (`ScoreManagerTreeNode::ScoreManagerTreeNode`, `ScoreManagerTreeNode::~ScoreManagerTreeNode`) | 1 group, 24 slots; see Classes |
+| `0x1028ea150` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ScoreManagerTreeNode` | most functions of `ScoreManagerTreeNode` are here | 16 functions (`ScoreManagerInstrumentsView::UpdateNodeDisplayName`, `ScoreManagerTreeNode::GetSound`, …) | no base |
+| `0x1028ea160` | 208 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ScoreManagerInstrumentNode` | used by code in this file only | 1 function (`ScoreManagerInstrumentNode::ScoreManagerInstrumentNode`) | 1 group, 24 slots; see Classes |
+| `0x1028ea230` | 208 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ScoreManagerStaffNode` | used by code in this file only | 1 function (`ScoreManagerStaffNode::ScoreManagerStaffNode`) | 1 group, 24 slots; see Classes |
+| `0x1028ea300` | 208 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ScoreManagerInstrumentChangeNode` | used by code in this file only | 1 function (`ScoreManagerInstrumentChangeNode::ScoreManagerInstrumentChangeNode`) | 1 group, 24 slots; see Classes |
+| `0x1028ea3d0` | 208 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ScoreManagerLayerNode` | used by code in this file only | 1 function (`ScoreManagerLayerNode::ScoreManagerLayerNode`) | 1 group, 24 slots; see Classes |
+| `0x1028ea4a0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ScoreManagerInstrumentNode` | most functions of `ScoreManagerInstrumentNode` are here | 4 functions (`ScoreManagerInstrumentsController::EditStaffName`, `ScoreManagerInstrumentsController::ApplyScoreOrder`, …) | single base: `ScoreManagerTreeNode` (public) |
+| `0x1028ea4b8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ScoreManagerStaffNode` | most functions of `ScoreManagerStaffNode` are here | 5 functions (`ScoreManagerInstrumentsView::UpdateNodeDisplayName`, `ScoreManagerInstrumentNode::GetStaves`, …) | single base: `ScoreManagerTreeNode` (public) |
+| `0x1028ea4d0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ScoreManagerInstrumentChangeNode` | most functions of `ScoreManagerInstrumentChangeNode` are here | 4 functions (`ScoreManagerTreeNode::GetSound`, `ScoreManagerInstrumentsController::OnDeleteTreeNode`, …) | single base: `ScoreManagerTreeNode` (public) |
+| `0x1028ea4e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ScoreManagerLayerNode` | most functions of `ScoreManagerLayerNode` are here | 6 functions (`ScoreManagerStaffNode::GetBankFromLayers`, `PlaybackRouteHandler::UpdateNodePercMIDIMap`, …) | single base: `ScoreManagerTreeNode` (public) |
+| `0x102b73410` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerTree.cpp`) | zero-filled |
+| `0x102b73428` | ≤ 48 | `__DATA,__bss` | file-local static | file-local | `PluginBankList` | used only by code in this file | 3 functions (`ScoreManagerTreeNode::UpdatePluginBankList`, `ScoreManagerTreeNode::GetBanksForDevice`, …): write 32 at +0x0; read 16 at +0x8; read 8 at +0x20; write 16 at +0x20; read 8 at +0x28 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ScoreManagerTreeNode`
+
+Vtable `0x1028ea080`, 208 bytes, 1 group(s), 24 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ScoreManagerTreeNode::~ScoreManagerTreeNode()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 1 | function `ScoreManagerTreeNode::~ScoreManagerTreeNode()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 2 | function `ScoreManagerTreeNode::GetStaves() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 3 | function `ScoreManagerTreeNode::GetStaffNumber(bool) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 4 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 5 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 6 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 7 | function `EnigmaCachedFile<LIBFILE>::CreateEnigmaFile(bool)` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 8 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 9 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 10 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 11 | function `ScoreManagerTreeNode::GetHideKeySigsShowAccis() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 12 | function `ScoreManagerTreeNode::GetVolume() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 13 | function `ScoreManagerTreeNode::GetPan() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 14 | function `ScoreManagerTreeNode::GetRecordVirtChannel() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 15 | function `ScoreManagerTreeNode::GetProgramChange() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 16 | function `ScoreManagerTreeNode::GetFinPatch(FIN_PATCH&) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 17 | function `ScoreManagerTreeNode::GetSound()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 18 | function `ScoreManagerTreeNode::GetSoundForRawDevice()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 19 | function `ScoreManagerTreeNode::GetDevice(FinUString&, ComplexID&, bool) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 20 | function `ScoreManagerTreeNode::GetChannel(bool) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 21 | function `ScoreManagerTreeNode::GetBank() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 22 | function `ScoreManagerTreeNode::IsPercussion() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 23 | function `ScoreManagerTreeNode::GetPlaybackRoute() const` | [256](256-ScoreManagerTree.cpp.md) |
+
+</details>
+### `ScoreManagerInstrumentNode`
+
+Vtable `0x1028ea160`, 208 bytes, 1 group(s), 24 slot(s). Typeinfo: single base: `ScoreManagerTreeNode` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ScoreManagerInstrumentChangeNode::~ScoreManagerInstrumentChangeNode()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 1 | function `ScoreManagerInstrumentChangeNode::~ScoreManagerInstrumentChangeNode()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 2 | function `ScoreManagerInstrumentNode::GetStaves() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 3 | function `ScoreManagerInstrumentNode::GetStaffNumber(bool) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 4 | function `ScoreManagerInstrumentNode::GetStyleNumber() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 5 | function `ScoreManagerInstrumentNode::GetGroupNumber() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 6 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 7 | function `EnigmaCachedFile<LIBFILE>::CreateEnigmaFile(bool)` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 8 | function `ScoreManagerInstrumentNode::GetMute() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 9 | function `ScoreManagerInstrumentNode::GetSolo() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 10 | function `ScoreManagerInstrumentNode::GetRecord() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 11 | function `ScoreManagerTreeNode::GetHideKeySigsShowAccis() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 12 | function `ScoreManagerInstrumentNode::GetVolume() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 13 | function `ScoreManagerInstrumentNode::GetPan() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 14 | function `ScoreManagerTreeNode::GetRecordVirtChannel() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 15 | function `ScoreManagerTreeNode::GetProgramChange() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 16 | function `ScoreManagerTreeNode::GetFinPatch(FIN_PATCH&) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 17 | function `ScoreManagerInstrumentNode::GetSound()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 18 | function `ScoreManagerTreeNode::GetSoundForRawDevice()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 19 | function `ScoreManagerInstrumentNode::GetDevice(FinUString&, ComplexID&, bool) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 20 | function `ScoreManagerTreeNode::GetChannel(bool) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 21 | function `ScoreManagerInstrumentNode::GetBank() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 22 | function `ScoreManagerTreeNode::IsPercussion() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 23 | function `ScoreManagerTreeNode::GetPlaybackRoute() const` | [256](256-ScoreManagerTree.cpp.md) |
+
+</details>
+### `ScoreManagerStaffNode`
+
+Vtable `0x1028ea230`, 208 bytes, 1 group(s), 24 slot(s). Typeinfo: single base: `ScoreManagerTreeNode` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ScoreManagerInstrumentChangeNode::~ScoreManagerInstrumentChangeNode()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 1 | function `ScoreManagerInstrumentChangeNode::~ScoreManagerInstrumentChangeNode()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 2 | function `ScoreManagerStaffNode::GetStaves() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 3 | function `ScoreManagerInstrumentNode::GetGroupNumber() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 4 | function `ScoreManagerStaffNode::GetStyleNumber() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 5 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 6 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 7 | function `EnigmaCachedFile<LIBFILE>::CreateEnigmaFile(bool)` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 8 | function `ScoreManagerStaffNode::GetMute() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 9 | function `ScoreManagerStaffNode::GetSolo() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 10 | function `ScoreManagerStaffNode::GetRecord() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 11 | function `ScoreManagerTreeNode::GetHideKeySigsShowAccis() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 12 | function `ScoreManagerTreeNode::GetVolume() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 13 | function `ScoreManagerTreeNode::GetPan() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 14 | function `ScoreManagerStaffNode::GetRecordVirtChannel() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 15 | function `ScoreManagerStaffNode::GetProgramChange() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 16 | function `ScoreManagerStaffNode::GetFinPatch(FIN_PATCH&) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 17 | function `ScoreManagerStaffNode::GetSound()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 18 | function `ScoreManagerTreeNode::GetSoundForRawDevice()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 19 | function `ScoreManagerTreeNode::GetDevice(FinUString&, ComplexID&, bool) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 20 | function `ScoreManagerStaffNode::GetChannel(bool) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 21 | function `ScoreManagerStaffNode::GetBank() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 22 | function `ScoreManagerStaffNode::IsPercussion() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 23 | function `ScoreManagerStaffNode::GetPlaybackRoute() const` | [256](256-ScoreManagerTree.cpp.md) |
+
+</details>
+### `ScoreManagerInstrumentChangeNode`
+
+Vtable `0x1028ea300`, 208 bytes, 1 group(s), 24 slot(s). Typeinfo: single base: `ScoreManagerTreeNode` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ScoreManagerInstrumentChangeNode::~ScoreManagerInstrumentChangeNode()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 1 | function `ScoreManagerInstrumentChangeNode::~ScoreManagerInstrumentChangeNode()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 2 | function `ScoreManagerTreeNode::GetStaves() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 3 | function `ScoreManagerInstrumentChangeNode::GetStaffNumber(bool) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 4 | function `ScoreManagerInstrumentChangeNode::GetStyleNumber() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 5 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 6 | function `ScoreManagerInstrumentChangeNode::GetStartMeasure() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 7 | function `EnigmaCachedFile<LIBFILE>::CreateEnigmaFile(bool)` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 8 | function `ScoreManagerInstrumentChangeNode::GetMute() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 9 | function `ScoreManagerInstrumentChangeNode::GetSolo() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 10 | function `ScoreManagerInstrumentChangeNode::GetRecord() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 11 | function `ScoreManagerInstrumentChangeNode::GetHideKeySigsShowAccis() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 12 | function `ScoreManagerTreeNode::GetVolume() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 13 | function `ScoreManagerTreeNode::GetPan() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 14 | function `ScoreManagerInstrumentChangeNode::GetRecordVirtChannel() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 15 | function `ScoreManagerInstrumentChangeNode::GetProgramChange() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 16 | function `ScoreManagerInstrumentChangeNode::GetFinPatch(FIN_PATCH&) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 17 | function `ScoreManagerInstrumentChangeNode::GetSound()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 18 | function `ScoreManagerTreeNode::GetSoundForRawDevice()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 19 | function `ScoreManagerTreeNode::GetDevice(FinUString&, ComplexID&, bool) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 20 | function `ScoreManagerInstrumentChangeNode::GetChannel(bool) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 21 | function `ScoreManagerInstrumentChangeNode::GetBank() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 22 | function `ScoreManagerInstrumentChangeNode::IsPercussion() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 23 | function `ScoreManagerInstrumentChangeNode::GetPlaybackRoute() const` | [256](256-ScoreManagerTree.cpp.md) |
+
+</details>
+### `ScoreManagerLayerNode`
+
+Vtable `0x1028ea3d0`, 208 bytes, 1 group(s), 24 slot(s). Typeinfo: single base: `ScoreManagerTreeNode` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ScoreManagerInstrumentChangeNode::~ScoreManagerInstrumentChangeNode()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 1 | function `ScoreManagerInstrumentChangeNode::~ScoreManagerInstrumentChangeNode()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 2 | function `ScoreManagerTreeNode::GetStaves() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 3 | function `ScoreManagerTreeNode::GetStaffNumber(bool) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 4 | function `ScoreManagerLayerNode::GetStyleNumber() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 5 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 6 | function `Attacher::OnPage(short, short) const` | [84](084-AudioInputSignalProcessor.cpp.md) |
+| 0 (0) | 7 | function `ScoreManagerInstrumentNode::GetGroupNumber() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 8 | function `ScoreManagerLayerNode::GetMute() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 9 | function `ScoreManagerLayerNode::GetSolo() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 10 | function `ScoreManagerLayerNode::GetRecord() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 11 | function `ScoreManagerTreeNode::GetHideKeySigsShowAccis() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 12 | function `ScoreManagerTreeNode::GetVolume() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 13 | function `ScoreManagerTreeNode::GetPan() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 14 | function `ScoreManagerLayerNode::GetRecordVirtChannel() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 15 | function `ScoreManagerLayerNode::GetProgramChange() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 16 | function `ScoreManagerLayerNode::GetFinPatch(FIN_PATCH&) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 17 | function `ScoreManagerLayerNode::GetSound()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 18 | function `ScoreManagerTreeNode::GetSoundForRawDevice()` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 19 | function `ScoreManagerTreeNode::GetDevice(FinUString&, ComplexID&, bool) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 20 | function `ScoreManagerLayerNode::GetChannel(bool) const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 21 | function `ScoreManagerLayerNode::GetBank() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 22 | function `ScoreManagerLayerNode::IsPercussion() const` | [256](256-ScoreManagerTree.cpp.md) |
+| 0 (0) | 23 | function `ScoreManagerLayerNode::GetPlaybackRoute() const` | [256](256-ScoreManagerTree.cpp.md) |
+
+</details>

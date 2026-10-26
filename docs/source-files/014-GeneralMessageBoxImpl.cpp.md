@@ -13,6 +13,9 @@
 | Linkage | hidden 67, file-local 4 |
 | Main owners | `EngineInterface::GeneralMessageBoxImpl` 25, `MIDI_PREF` 13, `std::__1` 8, `std::__1::vector<MIDI_PREF_DEV_INFO, std::__1::allocator<MIDI_PREF_DEV_INFO>>` 7, `FinVector<MIDI_PREF_DEV_INFO>` 6 |
 | Cold parts at the end of the code | 1 (32 bytes) |
+| Data placed here | 12 objects: static member 1, typeinfo 5, typeinfo name 3, vtable 3 |
+| Data bytes | 455 exact, plus at most 32 more |
+| Exception tables | 7 (160 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -96,6 +99,87 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b06a00` | 32 | cold clone | file-local | `std::__1::vector<MIDI_PREF_DEV_INFO, std::__1::allocator<MIDI_PREF_DEV_INFO>>::__append(unsigned long) (.cold.1)`<br>part of `0x100037948` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c26e18` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MIDI_PREF` | most functions of `MIDI_PREF` are here |  | `9MIDI_PREF` |
+| `0x100c26e23` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<MIDI_PREF_DEV_INFO>` | most functions of `FinVector<MIDI_PREF_DEV_INFO>` are here |  | `9FinVectorI18MIDI_PREF_DEV_INFOE` |
+| `0x100c26e44` | 43 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for EngineInterface::GeneralMessageBoxImpl` | most functions of `EngineInterface::GeneralMessageBoxImpl` are here |  | `N15EngineInterface21GeneralMessageBoxImplE` |
+| `0x1028ce0d8` | 96 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MIDI_PREF` | used by code in this file only | 1 function (`MIDI_PREF::MIDI_PREF`) | 1 group, 10 slots; see Classes |
+| `0x1028ce138` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<MIDI_PREF_DEV_INFO>` | most functions of `FinVector<MIDI_PREF_DEV_INFO>` are here |  | no base |
+| `0x1028ce148` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MIDI_PREF` | most functions of `MIDI_PREF` are here |  | single base: `FinVector<MIDI_PREF_DEV_INFO>` (public) |
+| `0x1028ce160` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<MIDI_PREF_DEV_INFO>` | used by code in this file only | 5 functions (`MIDI_PREF::~MIDI_PREF`, `MIDI_PREF::~MIDI_PREF`, …) | 1 group, 3 slots; see Classes |
+| `0x1028ce188` | 128 | `__DATA_CONST,__const` | vtable | hidden | `vtable for EngineInterface::GeneralMessageBoxImpl` | used by code in this file only | 2 functions (`EngineInterface::GeneralMessageBoxImpl::GeneralMessageBoxImpl`, `EngineInterface::GeneralMessageBoxImpl::~GeneralMessageBoxImpl`) | 1 group, 14 slots; see Classes |
+| `0x1028ce208` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EngineInterface::DialogData` | lies between data placed in this file | 2 functions (`fcdlg::FinMessageBoxWithSuppression::Start`, `fcdlg::FCMissingFontAnnotationFileDialog::Start`) | no base |
+| `0x1028ce218` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EngineInterface::GeneralMessageBox` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 62) | 1 function (`fcdlg::FinMessageBoxWithSuppression::Start`) | single base: `EngineInterface::DialogData` (public) |
+| `0x1028ce230` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EngineInterface::GeneralMessageBoxImpl` | most functions of `EngineInterface::GeneralMessageBoxImpl` are here |  | single base: `EngineInterface::GeneralMessageBox` (public) |
+| `0x102bbb5e0` | ≤ 32 | `__DATA,__common` | static member | hidden | `EngineInterface::GeneralMessageBoxImpl::s_run` | most functions of `EngineInterface::GeneralMessageBoxImpl` are here | 3 functions (`EngineInterface::GeneralMessageBoxImpl::Run`, `__GLOBAL__sub_I_GeneralMessageBoxImpl.cpp`, …): read 8 at +0x18; write 8 at +0x18 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `MIDI_PREF`
+
+Vtable `0x1028ce0d8`, 96 bytes, 1 group(s), 10 slot(s). Typeinfo: single base: `FinVector<MIDI_PREF_DEV_INFO>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MIDI_PREF::~MIDI_PREF()` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 1 | function `MIDI_PREF::~MIDI_PREF()` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 2 | function `FinVector<MIDI_PREF_DEV_INFO>::SetSize(int)` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 3 | function `MIDI_PREF::SetDefaultPref()` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 4 | function `MIDI_PREF::UsePrefResource(MIDI_PREF_RES**)` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 5 | function `MIDI_PREF::GetMIDISystemID() const` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 6 | function `MIDI_PREF::SortDevicePrefs()` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 7 | function `MIDI_PREF::CopyPrefs(MIDI_PREF const&)` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 8 | function `MIDI_PREF::MergeAvailableDevices()` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 9 | function `MIDI_PREF::CanStripDevice(MIDI_PREF_DEV_INFO*)` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+
+</details>
+### `FinVector<MIDI_PREF_DEV_INFO>`
+
+Vtable `0x1028ce160`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<MIDI_PREF_DEV_INFO>::~FinVector()` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 1 | function `FinVector<MIDI_PREF_DEV_INFO>::~FinVector()` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 2 | function `FinVector<MIDI_PREF_DEV_INFO>::SetSize(int)` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+
+</details>
+### `EngineInterface::GeneralMessageBoxImpl`
+
+Vtable `0x1028ce188`, 128 bytes, 1 group(s), 14 slot(s). Typeinfo: single base: `EngineInterface::GeneralMessageBox` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `EngineInterface::GeneralMessageBoxImpl::~GeneralMessageBoxImpl()` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 1 | function `EngineInterface::GeneralMessageBoxImpl::~GeneralMessageBoxImpl()` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 2 | function `EngineInterface::GeneralMessageBoxImpl::Run(EngineInterface::DialogResult)` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 3 | function `EngineInterface::GeneralMessageBoxImpl::GetMessageText() const` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 4 | function `EngineInterface::GeneralMessageBoxImpl::GetTitle() const` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 5 | function `EngineInterface::GeneralMessageBoxImpl::GetSuppressionStr() const` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 6 | function `EngineInterface::GeneralMessageBoxImpl::GetHelpID() const` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 7 | function `EngineInterface::GeneralMessageBoxImpl::GetHelpBaseUrlType() const` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 8 | function `EngineInterface::GeneralMessageBoxImpl::GetSuppressValue() const` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 9 | function `EngineInterface::GeneralMessageBoxImpl::GetButtonList() const` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 10 | function `EngineInterface::GeneralMessageBoxImpl::GetHasButtonRole(EngineInterface::MB_ButtonRole) const` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 11 | function `EngineInterface::GeneralMessageBoxImpl::GetHasSuppression() const` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 12 | function `EngineInterface::GeneralMessageBoxImpl::GetIcon() const` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+| 0 (0) | 13 | function `EngineInterface::GeneralMessageBoxImpl::SetSuppressValue(bool)` | [14](014-GeneralMessageBoxImpl.cpp.md) |
+
+</details>

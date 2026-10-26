@@ -13,6 +13,9 @@
 | Linkage | hidden 25, file-local 9 |
 | Main owners | `NoteShapesList` 10, `std::__1` 9, `NoteShapes` 7, `NoteShapesListTags` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 9 objects: function-local static 2, qualified variable 5, static member 2 |
+| Data bytes | 0 exact, plus at most 283 more |
+| Exception tables | 13 (444 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -54,3 +57,19 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100405780` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(NoteShapes&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(NoteShapes&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(NoteShapes&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(NoteShapes&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(NoteShapes&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
 | `0x1004057ec` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(NoteShapes&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(NoteShapes&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x100405838` | 400 | static initializer | file-local | `__GLOBAL__sub_I_NoteShapesListMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102864631` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 2 functions (`NoteShapesList::CreateMarkupMap`, `NoteShapes::CreateMarkupMap`) |  |
+| `0x102957d0e` | ≤ 2 | `__DATA,__data` | function-local static | file-local | `(anonymous namespace)::MostRecentCmp1Saved` | used only by code in this file | 1 function (`NoteShapesList::GenerateMarkup`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102957d10` | ≤ 8 | `__DATA,__data` | function-local static | file-local | `(anonymous namespace)::MostRecentCmp2Saved` | used only by code in this file | 1 function (`NoteShapesList::GenerateMarkup`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102bc02f0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `NoteShapesListTags::instance` | used by code in this file only | 1 function (`NoteShapesListTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc02f8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `NoteShapesList::markupReaderShapeNote` | lies between data placed in this file (other evidence, “most functions of `NoteShapesList` are here”, pointed to range 260) | 3 functions (`NoteShapesList::CreateNoteShapesList`, `__GLOBAL__sub_I_NoteShapesListMarkup.cpp`, …) | zero-filled |
+| `0x102bc0340` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `NoteShapesList::markupReaderShapeNoteStyle` | lies between data placed in this file (other evidence, “most functions of `NoteShapesList` are here”, pointed to range 260) | 3 functions (`NoteShapesList::CreateNoteShapesList`, `__GLOBAL__sub_I_NoteShapesListMarkup.cpp`, …) | zero-filled |
+| `0x102bc0388` | ≤ 24 | `__DATA,__common` | static member | hidden | `NoteShapesList::m_markupMap` | used by code in this file only | 2 functions (`NoteShapesList::GetNoteShapesListSetterFromTag`, `__GLOBAL__sub_I_NoteShapesListMarkup.cpp`) | zero-filled |
+| `0x102bc03a0` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `NoteShapes::markupReader` | lies between data placed in this file (other evidence, “most functions of `NoteShapes` are here”, pointed to range 148) | 3 functions (`NoteShapesList::SetNoteShapes`, `__GLOBAL__sub_I_NoteShapesListMarkup.cpp`, …) | zero-filled |
+| `0x102bc03e8` | ≤ 24 | `__DATA,__common` | static member | hidden | `NoteShapes::m_markupMap` | used by code in this file only | 2 functions (`NoteShapes::GetNoteShapesSetterFromTag`, `__GLOBAL__sub_I_NoteShapesListMarkup.cpp`) | zero-filled |

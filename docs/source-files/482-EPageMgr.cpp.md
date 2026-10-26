@@ -13,6 +13,9 @@
 | Linkage | hidden 193, file-local 9 |
 | Main owners | `edraw::EPageMgr` 148, (unqualified) 6, `edraw::StPauseDisplayListRecording` 4, `std::__1::list<int, std::__1::allocator<int>>` 4, `FinVector<edraw::StaffSystemInfo>` 3 |
 | Cold parts at the end of the code | 14 (504 bytes) |
+| Data placed here | 44 objects: file-local static 20, function-local static 2, global 1, guard variable 2, qualified variable 2, typeinfo 6, typeinfo name 5, vtable 6 |
+| Data bytes | 576 exact, plus at most 1,656 more |
+| Exception tables | 37 (1,380 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -227,7 +230,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b197f0` | 36 | cold clone | file-local | `edraw::EPageMgr::GetDrawViewStyle() const (.cold.1)`<br>part of `0x1007f1410` |
 | `0x100b19814` | 36 | cold clone | file-local | `edraw::EPageMgr::InitPageIMT(short) (.cold.1)`<br>part of `0x1007f1a20` |
@@ -243,3 +246,142 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b1997c` | 36 | cold clone | file-local | `edraw::EPageMgr::MakeEntryReportsForInstAndMeas(short, short) (.cold.1)`<br>part of `0x1007f4740` |
 | `0x100b199a0` | 36 | cold clone | file-local | `edraw::EPageMgr::MakeEntryReportsForInstAndMeas(short, short) (.cold.2)`<br>part of `0x1007f4740` |
 | `0x100b199c4` | 36 | cold clone | file-local | `edraw::EPageMgr::StartDisplayListRecording(double) (.cold.1)`<br>part of `0x1007f5ed0` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028712f6` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for edraw::EPageMgr` | most functions of `edraw::EPageMgr` are here |  | `N5edraw8EPageMgrE` |
+| `0x102871308` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<ArticDrawData>` | most functions of `FinVector<ArticDrawData>` are here |  | `9FinVectorI13ArticDrawDataE` |
+| `0x102871324` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::IMTREPORT>` | most functions of `FinVector<edraw::IMTREPORT>` are here |  | `9FinVectorIN5edraw9IMTREPORTEE` |
+| `0x102871343` | 38 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::StaffSystemInfo>` | most functions of `FinVector<edraw::StaffSystemInfo>` are here |  | `9FinVectorIN5edraw15StaffSystemInfoEE` |
+| `0x102871369` | 69 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<egraf::DISPLIST, std::__1::allocator<egraf::DISPLIST>>` | most functions of `std::__1::__shared_ptr_emplace<egraf::DISPLIST, std::__1::allocator<egraf::DISPLIST>>` are here |  | `NSt3__120__shared_ptr_emplaceIN5egraf8DISPLISTENS_9allocator` |
+| `0x102901970` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edraw::EPageMgr` | used by code in this file only | 2 functions (`edraw::EPageMgr::EPageMgr`, `edraw::EPageMgr::~EPageMgr`) | 1 group, 6 slots; see Classes |
+| `0x1029019b0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleGetNearestAttachmentPointTest` | used by code in this file only | 1 function (`FinaleGetNearestAttachmentPointTest::FinaleGetNearestAttachmentPointTest`) | 1 group, 3 slots; see Classes |
+| `0x1029019d8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleGetNearestAttachmentPointTest` | lies between data placed in this file (other evidence, “most functions of `FinaleGetNearestAttachmentPointTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1029019f0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for edraw::EPageMgr` | most functions of `edraw::EPageMgr` are here |  | no base |
+| `0x102901a00` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<ArticDrawData>` | virtual functions of `FinVector<ArticDrawData>` are in this file | 5 functions (`edraw::IMTREPORT::IMTREPORT`, `edraw::IMTREPORT::IMTREPORT`, …) | 1 group, 3 slots; see Classes |
+| `0x102901a28` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<ArticDrawData>` | most functions of `FinVector<ArticDrawData>` are here |  | no base |
+| `0x102901a38` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::IMTREPORT>` | used by code in this file only | 4 functions (`edraw::EPageMgr::EPageMgr`, `FinVector<edraw::IMTREPORT>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102901a60` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::IMTREPORT>` | most functions of `FinVector<edraw::IMTREPORT>` are here |  | no base |
+| `0x102901a70` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::StaffSystemInfo>` | used by code in this file only | 4 functions (`edraw::EPageMgr::EPageMgr`, `FinVector<edraw::StaffSystemInfo>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x102901a98` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::StaffSystemInfo>` | most functions of `FinVector<edraw::StaffSystemInfo>` are here |  | no base |
+| `0x102901aa8` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<egraf::DISPLIST, std::__1::allocator<egraf::DISPLIST>>` | used by code in this file only | 3 functions (`edraw::EPageMgr::EPageMgr`, `std::__1::__shared_ptr_emplace<egraf::DISPLIST, std::__1::allocator<egraf::DISPLIST>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x102901ae0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<egraf::DISPLIST, std::__1::allocator<egraf::DISPLIST>>` | most functions of `std::__1::__shared_ptr_emplace<egraf::DISPLIST, std::__1::allocator<egraf::DISPLIST>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x102959850` | ≤ 8 | `__DATA,__data` | qualified variable | file-local | `edraw::pCurEPage` | used only by code in this file | 12 functions (`edraw::EPageMgr::GetEPageMgr`, `edraw::EPageMgr::SetEPageMgr`, …): read 8 at +0x0; write 8 at +0x0 | 1 pointer: +0x0 qualified variable `edraw::CurEPage` |
+| `0x102b90ff0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91000` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91010` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91020` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91030` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91040` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91050` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91060` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91070` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91080` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91090` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b910a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b910b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b910c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b910d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b910e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b910f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91100` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91110` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91120` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b91130` | ≤ 648 | `__DATA,__bss` | qualified variable | file-local | `edraw::CurEPage` | used only by code in this file | 5 functions (`edraw::EPageMgr::SetEPageMgr`, `edraw::EPageMgr::InitPageIMT`, …) | zero-filled |
+| `0x102b913b8` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `edraw::EPageMgr::IMTCursor(EHPOINT const&, bool, SELTABLE*, bool)::lastMouse` | static in `edraw::EPageMgr::IMTCursor(EHPOINT const&, bool, SELTABLE*, bool)` | 1 function (`edraw::EPageMgr::IMTCursor`): write 8 at +0x0 | zero-filled |
+| `0x102b913c0` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for edraw::EPageMgr::IMTCursor(EHPOINT const&, bool, SELTABLE*, bool)::lastMouse` | static in `edraw::EPageMgr::IMTCursor(EHPOINT const&, bool, SELTABLE*, bool)` | 1 function (`edraw::EPageMgr::IMTCursor`) | zero-filled |
+| `0x102b913c8` | ≤ 632 | `__DATA,__bss` | function-local static | file-local | `edraw::ImtReportContainer::iterator::operator*() const::dummyReport` | static in `edraw::ImtReportContainer::iterator::operator*() const` | 1 function (`edraw::ImtReportContainer::iterator::operator*`) | zero-filled |
+| `0x102b91640` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for edraw::ImtReportContainer::iterator::operator*() const::dummyReport` | static in `edraw::ImtReportContainer::iterator::operator*() const` | 1 function (`edraw::ImtReportContainer::iterator::operator*`) | zero-filled |
+| `0x102bc5130` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleGetNearestAttachmentPointInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EPageMgr.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `edraw::EPageMgr`
+
+Vtable `0x102901970`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `edraw::EPageMgr::~EPageMgr()` | [482](482-EPageMgr.cpp.md) |
+| 0 (0) | 1 | function `edraw::EPageMgr::~EPageMgr()` | [482](482-EPageMgr.cpp.md) |
+| 0 (0) | 2 | function `edraw::EPageMgr::DrawPage(short, PartExtractMode, ERECT const*, bool, RECALC_MODE, EPAGERANGE const*, bool)` | [296](296-DRAWPAGE.CPP.md) |
+| 0 (0) | 3 | function `edraw::EPageMgr::DrawPage(short, PartExtractMode, ERECT const*, EHRECT const&, bool, RECALC_MODE, EPAGERANGE const*, bool)` | [296](296-DRAWPAGE.CPP.md) |
+| 0 (0) | 4 | function `edraw::EPageMgr::DrawScrollViewStyle(short, ERECT const*, bool, unsigned short, short)` | [98](098-IGRSMACH.CPP.md) |
+| 0 (0) | 5 | function `edraw::EPageMgr::GetMusicView() const` | [563](563-EESEARCH.CPP.md) |
+
+</details>
+### `FinaleGetNearestAttachmentPointTest`
+
+Vtable `0x1029019b0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleGetNearestAttachmentPointTest::run(TestResult&)` | [482](482-EPageMgr.cpp.md) |
+
+</details>
+### `FinVector<ArticDrawData>`
+
+Vtable `0x102901a00`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<ArticDrawData>::~FinVector()` | [482](482-EPageMgr.cpp.md) |
+| 0 (0) | 1 | function `FinVector<ArticDrawData>::~FinVector()` | [482](482-EPageMgr.cpp.md) |
+| 0 (0) | 2 | function `FinVector<ArticDrawData>::SetSize(int)` | [482](482-EPageMgr.cpp.md) |
+
+</details>
+### `FinVector<edraw::IMTREPORT>`
+
+Vtable `0x102901a38`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::IMTREPORT>::~FinVector()` | [482](482-EPageMgr.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edraw::IMTREPORT>::~FinVector()` | [482](482-EPageMgr.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edraw::IMTREPORT>::SetSize(int)` | [482](482-EPageMgr.cpp.md) |
+
+</details>
+### `FinVector<edraw::StaffSystemInfo>`
+
+Vtable `0x102901a70`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::StaffSystemInfo>::~FinVector()` | [482](482-EPageMgr.cpp.md) |
+| 0 (0) | 1 | function `FinVector<edraw::StaffSystemInfo>::~FinVector()` | [482](482-EPageMgr.cpp.md) |
+| 0 (0) | 2 | function `FinVector<edraw::StaffSystemInfo>::SetSize(int)` | [482](482-EPageMgr.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<egraf::DISPLIST, std::__1::allocator<egraf::DISPLIST>>`
+
+Vtable `0x102901aa8`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<egraf::DISPLIST, std::__1::allocator<egraf::DISPLIST>>::~__shared_ptr_emplace()` | [482](482-EPageMgr.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<egraf::DISPLIST, std::__1::allocator<egraf::DISPLIST>>::~__shared_ptr_emplace()` | [482](482-EPageMgr.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>

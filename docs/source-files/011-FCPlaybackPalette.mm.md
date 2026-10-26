@@ -13,6 +13,10 @@
 | Linkage | hidden 52, file-local 65 |
 | Main owners | (unqualified) 54, `FCTransposeDlgController` 35, `FCPlaybackPaletteController` 15, `PROGRESSDATA` 3, `FileString` 2 |
 | Cold parts at the end of the code | 4 (264 bytes) |
+| Data placed here | 33 objects: block data 3, file-local static 25, function-local static 1, global 1, guard variable 1, typeinfo 1, vtable 1 |
+| Data bytes | 56 exact, plus at most 1,184 more |
+| Exception tables | 19 (588 bytes) |
+| Objective-C metadata | `FCTransposeDlgController` 22, `FCPlaybackPaletteController` 7, `MCPrintAccessoryStaticTextField` 4, `FCPlaybackPalette` 4 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -142,9 +146,66 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0660c` | 80 | cold clone | file-local | `-[FCTransposeDlgController windowDidLoad].cold.1`<br>part of `0x10001f920` |
 | `0x100b0665c` | 52 | cold clone | file-local | `-[FCTransposeDlgController windowDidLoad].cold.2`<br>part of `0x10001f920` |
 | `0x100b06690` | 80 | cold clone | file-local | `-[FCTransposeDlgController onOK:].cold.1`<br>part of `0x1000202dc` |
 | `0x100b066e0` | 52 | cold clone | file-local | `-[FCTransposeDlgController onOK:].cold.2`<br>part of `0x1000202dc` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028cd520` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FileString` | virtual functions of `FileString` are in this file | 52 functions (`FinDebugStringFile`, `CFURLCreateWithXMLMidNamSearch`, …) | 1 group, 2 slots; see Classes |
+| `0x1028cd540` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FileString` | most functions of `FileString` are here |  | single base: `FinUString` (public) |
+| `0x1028cd558` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global` | used only by code in this file | 1 function (`-[FCPlaybackPaletteController windowDidLoad]`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `___44-[FCPlaybackPaletteController windowDidLoad]_block_invoke`; +0x18 block data `___block_descriptor_32_e5_v8?0l` |
+| `0x1028cd578` | ≤ 48 | `__DATA_CONST,__const` | block data | hidden | `___block_descriptor_48_e8_32r40r_e5_v8?0l` | used by code in this file only | 1 function (`___44-[FCPlaybackPaletteController windowDidLoad]_block_invoke`) | 3 pointers: +0x10 function `___copy_helper_block_e8_32r40r`; +0x18 function `___destroy_helper_block_e8_32r40r`; +0x20 string `v8@?0` |
+| `0x1028cd5a8` | ≤ 32 | `__DATA_CONST,__const` | block data | file-local | `___block_literal_global.110` | used only by code in this file | 1 function (`OnRewirePlayPositionChange`) | 3 pointers: +0x0 external `__NSConcreteGlobalBlock`; +0x10 function `invocation function for block in OnRewirePlayPositionChange(double, void*)`; +0x18 block data `___block_descriptor_32_e5_v8?0l` |
+| `0x102953688` | ≤ 648 | `__DATA,__data` | global | hidden | `_g_IntervalArray` | used by code in this file only | 2 functions (`-[FCTransposeDlgController findChromaticIndexWith:andAlt:]`, `-[FCTransposeDlgController findChromaticIntervalWith:]`): read 8 at +0x0; read 8 at +0x8; read 8 at +0x10; read 8 at +0x18 |  |
+| `0x10295c5f8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `HardSortCompareFunc` | used only by code in this file | 2 functions (`HardSort`, `HardSortCompare`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x10295c600` | ≤ 16 | `__DATA,__bss` | function-local static | file-local | `PROGRESSDATA::EditProgress(unsigned short, short, short, short, short)::limiter` | static in `PROGRESSDATA::EditProgress(unsigned short, short, short, short, short)` | 1 function (`PROGRESSDATA::EditProgress`): write 16 at +0x0 | zero-filled |
+| `0x10295c610` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for PROGRESSDATA::EditProgress(unsigned short, short, short, short, short)::limiter` | static in `PROGRESSDATA::EditProgress(unsigned short, short, short, short, short)` | 1 function (`PROGRESSDATA::EditProgress`) | zero-filled |
+| `0x10295c618` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gProgressNestCount` | used only by code in this file | 2 functions (`PROGRESSDATA::StartMassEdit`, `PROGRESSDATA::EndMassEdit`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x10295c620` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c630` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c640` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c650` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c660` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c670` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c680` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c690` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c6a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c6b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c6c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c6d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c6e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c6f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c700` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c710` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c720` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c730` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c740` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c750` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c760` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`) | zero-filled |
+| `0x10295c778` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FCPlaybackPalette.mm`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x10295c790` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `playbackPaletteRect` | used only by code in this file | 5 functions (`GetPlaybackPaletteRect`, `SetPlaybackPaletteRect`, …): read 8 at +0x0; read 16 at +0x0; write 16 at +0x0; read 8 at +0x8 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FileString`
+
+Vtable `0x1028cd520`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `FinUString` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FileString::~FileString()` | [11](011-FCPlaybackPalette.mm.md) |
+| 0 (0) | 1 | function `FileString::~FileString()` | [11](011-FCPlaybackPalette.mm.md) |
+
+</details>

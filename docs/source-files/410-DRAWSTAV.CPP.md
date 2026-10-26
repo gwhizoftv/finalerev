@@ -13,6 +13,9 @@
 | Linkage | hidden 40, file-local 9 |
 | Main owners | (unqualified) 9, `edraw::StaffSystemInfo` 7, `InsertSymbolInfoListLib_Pre_26_2` 6, `FrozenSplit` 6, `LAYOPTLIB_Pre_26_2` 5 |
 | Cold parts at the end of the code | 12 (432 bytes) |
+| Data placed here | 41 objects: file-local static 22, function-local static 1, global 1, guard variable 1, typeinfo 5, typeinfo name 5, vtable 6 |
+| Data bytes | 618 exact, plus at most 448 more |
+| Exception tables | 8 (880 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -74,7 +77,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b17464` | 36 | cold clone | file-local | `InsertSymbolInfoListLib_Pre_26_2::SaveInsertSymbolInfoList() const (.cold.1)`<br>part of `0x1006e75a8` |
 | `0x100b17488` | 36 | cold clone | file-local | `InsertSymbolInfoListLib_Pre_26_2::SaveInsertSymbolInfoList() const (.cold.2)`<br>part of `0x1006e75a8` |
@@ -88,3 +91,149 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b175a8` | 36 | cold clone | file-local | `edraw::StaffSystemInfo::CheckCautionaries(short, short, MSPEC const&, short, short, bool&, bool&) (.cold.1)`<br>part of `0x1006e99a0` |
 | `0x100b175cc` | 36 | cold clone | file-local | `edraw::StaffSystemInfo::CheckCautionaries(short, short, MSPEC const&, short, short, bool&, bool&) (.cold.2)`<br>part of `0x1006e99a0` |
 | `0x100b175f0` | 36 | cold clone | file-local | `edraw::StaffSystemInfo::CheckCautionaries(short, short, MSPEC const&, short, short, bool&, bool&) (.cold.3)`<br>part of `0x1006e99a0` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286e516` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for InsertSymbolInfoListLib_Pre_26_2` | most functions of `InsertSymbolInfoListLib_Pre_26_2` are here |  | `32InsertSymbolInfoListLib_Pre_26_2` |
+| `0x10286e539` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for LAYOPTLIB_Pre_26_2` | most functions of `LAYOPTLIB_Pre_26_2` are here |  | `18LAYOPTLIB_Pre_26_2` |
+| `0x10286e54e` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PAGEFORMATLIB_Pre_26_2` | most functions of `PAGEFORMATLIB_Pre_26_2` are here |  | `22PAGEFORMATLIB_Pre_26_2` |
+| `0x10286e567` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PAGEFORMATLIB2_Pre_26_2` | most functions of `PAGEFORMATLIB2_Pre_26_2` are here |  | `23PAGEFORMATLIB2_Pre_26_2` |
+| `0x10286e581` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for EXTRACTPARTSINFOLIB_Pre_26_2` | most functions of `EXTRACTPARTSINFOLIB_Pre_26_2` are here |  | `28EXTRACTPARTSINFOLIB_Pre_26_2` |
+| `0x1028fad28` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for InsertSymbolInfoListLib_Pre_26_2` | used by code in this file only | 2 functions (`InsertSymbolInfoListLib_Pre_26_2::InsertSymbolInfoListLib_Pre_26_2`, `InsertSymbolInfoListLib_Pre_26_2::CloneLibPacket`) | 1 group, 6 slots; see Classes |
+| `0x1028fad68` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for InsertSymbolInfoListLib_Pre_26_2` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 354) | 1 function (`ReadGlobalLibrary_Pre_26_2`) | single base: `LIBPACKET` (public) |
+| `0x1028fad80` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for LAYOPTLIB_Pre_26_2` | virtual functions of `LAYOPTLIB_Pre_26_2` are in this file | 2 functions (`LAYOPTLIB_Pre_26_2::CloneLibPacket`, `LIBPACKET::GetNextLibPacket`) | 1 group, 6 slots; see Classes |
+| `0x1028fadc0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for LAYOPTLIB_Pre_26_2` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 354) | 2 functions (`ReadGlobalLibrary_Pre_26_2`, `ReadLayoutLibrary_Pre_26_2`) | single base: `LIBPACKET` (public) |
+| `0x1028fadd8` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PAGEFORMATLIB_Pre_26_2` | virtual functions of `PAGEFORMATLIB_Pre_26_2` are in this file | 2 functions (`PAGEFORMATLIB_Pre_26_2::CloneLibPacket`, `LIBPACKET::GetNextLibPacket`) | 1 group, 6 slots; see Classes |
+| `0x1028fae18` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PAGEFORMATLIB_Pre_26_2` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 354) | 1 function (`ReadPageFormatLibrary_Pre_26_2`) | single base: `LIBPACKET` (public) |
+| `0x1028fae30` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PAGEFORMATLIB2_Pre_26_2` | virtual functions of `PAGEFORMATLIB2_Pre_26_2` are in this file | 2 functions (`PAGEFORMATLIB2_Pre_26_2::CloneLibPacket`, `LIBPACKET::GetNextLibPacket`) | 1 group, 6 slots; see Classes |
+| `0x1028fae70` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PAGEFORMATLIB2_Pre_26_2` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 354) | 1 function (`ReadPageFormatLibrary_Pre_26_2`) | single base: `LIBPACKET` (public) |
+| `0x1028fae88` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for EXTRACTPARTSINFOLIB_Pre_26_2` | virtual functions of `EXTRACTPARTSINFOLIB_Pre_26_2` are in this file | 2 functions (`EXTRACTPARTSINFOLIB_Pre_26_2::CloneLibPacket`, `LIBPACKET::GetNextLibPacket`) | 1 group, 6 slots; see Classes |
+| `0x1028faec8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EXTRACTPARTSINFOLIB_Pre_26_2` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 354) | 1 function (`ReadPageFormatLibrary_Pre_26_2`) | single base: `LIBPACKET` (public) |
+| `0x1028faee0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinalethatStaffSystemInfoFirstAndLastValidIMTWorkTest` | used by code in this file only | 1 function (`FinalethatStaffSystemInfoFirstAndLastValidIMTWorkTest::FinalethatStaffSystemInfoFirstAndLastValidIMTWorkTest`) | 1 group, 3 slots; see Classes |
+| `0x102959210` | ≤ 56 | `__DATA,__data` | function-local static | hidden | `FinVector<ArticDrawData>::operator[](int)::dummy` | static in `FinVector<ArticDrawData>::operator[](int)` | 1 function (`FinVector<ArticDrawData>::operator[]`): write 4 at +0x0; write 2 at +0x4; write 8 at +0x6; write 8 at +0x8; write 8 at +0xd; write 16 at +0x15; … |  |
+| `0x102959248` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<ArticDrawData>::operator[](int)::dummy` | static in `FinVector<ArticDrawData>::operator[](int)` | 1 function (`FinVector<ArticDrawData>::operator[]`) |  |
+| `0x102b7f988` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f998` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f9a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f9b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f9c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f9d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f9e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7f9f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fa08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fa18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fa28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fa38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fa48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fa58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fa68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fa78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fa88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fa98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7faa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fab8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7fac8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b7fad8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`) | zero-filled |
+| `0x102bc3cd8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinalethatStaffSystemInfoFirstAndLastValidIMTWorkInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_DRAWSTAV.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `InsertSymbolInfoListLib_Pre_26_2`
+
+Vtable `0x1028fad28`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `LIBPACKET` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `InsertSymbolInfoListLib_Pre_26_2::ReadLibRecord(LIBFILE&)` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 3 | function `InsertSymbolInfoListLib_Pre_26_2::WriteLibRecord(LIBFILE&) const` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 4 | function `InsertSymbolInfoListLib_Pre_26_2::CloneLibPacket() const` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 5 | function `InsertSymbolInfoListLib_Pre_26_2::ReverseBytes()` | [410](410-DRAWSTAV.CPP.md) |
+
+</details>
+### `LAYOPTLIB_Pre_26_2`
+
+Vtable `0x1028fad80`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `LIBPACKET` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `LAYOPTLIB_Pre_26_2::ReadLibRecord(LIBFILE&)` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 3 | function `LAYOPTLIB_Pre_26_2::WriteLibRecord(LIBFILE&) const` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 4 | function `LAYOPTLIB_Pre_26_2::CloneLibPacket() const` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 5 | function `LAYOPTLIB_Pre_26_2::ReverseBytes()` | [410](410-DRAWSTAV.CPP.md) |
+
+</details>
+### `PAGEFORMATLIB_Pre_26_2`
+
+Vtable `0x1028fadd8`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `LIBPACKET` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `PAGEFORMATLIB_Pre_26_2::ReadLibRecord(LIBFILE&)` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 3 | function `PAGEFORMATLIB_Pre_26_2::WriteLibRecord(LIBFILE&) const` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 4 | function `PAGEFORMATLIB_Pre_26_2::CloneLibPacket() const` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 5 | function `PAGEFORMATLIB_Pre_26_2::ReverseBytes()` | [410](410-DRAWSTAV.CPP.md) |
+
+</details>
+### `PAGEFORMATLIB2_Pre_26_2`
+
+Vtable `0x1028fae30`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `LIBPACKET` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `PAGEFORMATLIB2_Pre_26_2::ReadLibRecord(LIBFILE&)` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 3 | function `PAGEFORMATLIB2_Pre_26_2::WriteLibRecord(LIBFILE&) const` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 4 | function `PAGEFORMATLIB2_Pre_26_2::CloneLibPacket() const` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 5 | function `PAGEFORMATLIB2_Pre_26_2::ReverseBytes()` | [410](410-DRAWSTAV.CPP.md) |
+
+</details>
+### `EXTRACTPARTSINFOLIB_Pre_26_2`
+
+Vtable `0x1028fae88`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `LIBPACKET` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `EXTRACTPARTSINFOLIB_Pre_26_2::ReadLibRecord(LIBFILE&)` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 3 | function `EXTRACTPARTSINFOLIB_Pre_26_2::WriteLibRecord(LIBFILE&) const` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 4 | function `EXTRACTPARTSINFOLIB_Pre_26_2::CloneLibPacket() const` | [410](410-DRAWSTAV.CPP.md) |
+| 0 (0) | 5 | function `EXTRACTPARTSINFOLIB_Pre_26_2::ReverseBytes()` | [410](410-DRAWSTAV.CPP.md) |
+
+</details>
+### `FinalethatStaffSystemInfoFirstAndLastValidIMTWorkTest`
+
+Vtable `0x1028faee0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinalethatStaffSystemInfoFirstAndLastValidIMTWorkTest::run(TestResult&)` | [410](410-DRAWSTAV.CPP.md) |
+
+</details>

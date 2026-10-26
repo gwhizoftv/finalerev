@@ -13,6 +13,9 @@
 | Linkage | hidden 344, file-local 20 |
 | Main owners | `StaffSpecBase` 85, `TextRepeatAssign` 49, `StaffSpec` 43, (unqualified) 40, `StaffSpecBase_Pre2010b23` 20 |
 | Cold parts at the end of the code | 20 (788 bytes) |
+| Data placed here | 71 objects: file-local static 25, function-local static 5, guard variable 2, qualified variable 6, static member 1, typeinfo 10, typeinfo name 12, vtable 10 |
+| Data bytes | 1,117 exact, plus at most 1,574 more |
+| Exception tables | 58 (1,940 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -389,7 +392,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b2461c` | 56 | cold clone | file-local | `fcdlg::DeleteDocController::GetNextForNo(std::__1::shared_ptr<MusicSharing>) const (.cold.1)`<br>part of `0x100a5a018` |
 | `0x100b24654` | 56 | cold clone | file-local | `fcdlg::StopShareController::GetNextForNo(std::__1::shared_ptr<MusicSharing>) const (.cold.1)`<br>part of `0x100a5a588` |
@@ -411,3 +414,229 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b248a8` | 36 | cold clone | file-local | `DrawFiveLineStaff(int, int, int) (.cold.1)`<br>part of `0x100a62264` |
 | `0x100b248cc` | 36 | cold clone | file-local | `STAFF_TRANSPOSITION::ForceTranspositionInConcertPitch() const (.cold.1)`<br>part of `0x100a62c1c` |
 | `0x100b248f0` | 64 | cold clone | file-local | `ftool::chord_tool::AnalyzeNotesForChord(short, short const*, short, ChordAssign*, LearnedChordDef*, EKeySig const&, bool, bool*) (.cold.1)`<br>part of `0x100a64154` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102879d78` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::DeleteDocController` | most functions of `fcdlg::DeleteDocController` are here |  | `N5fcdlg19DeleteDocControllerE` |
+| `0x102879d96` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::UpdateControllerBase` | most functions of `fcdlg::UpdateControllerBase` are here |  | `N5fcdlg20UpdateControllerBaseE` |
+| `0x102879db5` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::StopShareController` | most functions of `fcdlg::StopShareController` are here |  | `N5fcdlg19StopShareControllerE` |
+| `0x102879de0` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for GraphicID` | most functions of `GraphicID` are here |  | `9GraphicID` |
+| `0x102879e7c` | ≤ 2 | `__TEXT,__const` | qualified variable | hidden | `StaffSpecBase::DEFAULT_START_IU_TRACK_AUDIO_NUM` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 235) | 1 function (`AddStavesAndUpdate`): read 2 at +0x0 |  |
+| `0x102879e7e` | ≤ 2 | `__TEXT,__const` | qualified variable | hidden | `StaffSpecBase::DEFAULT_START_IU_TRACK_STAFF_NUM` | lies between data placed in this file (other evidence, “most functions of `StaffSpecBase` are here”, pointed to range 345) | 3 functions (`ftool::StaffTool::DoNonSelectionHandleClick`, `AddStavesBase`, …): read 2 at +0x0 |  |
+| `0x102879e80` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for StaffSpecList` | most functions of `StaffSpecList` are here |  | `13StaffSpecList` |
+| `0x102879e90` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<StaffSpec>` | most functions of `FinVector<StaffSpec>` are here |  | `9FinVectorI9StaffSpecE` |
+| `0x102879ea8` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for boost::wrapexcept<std::runtime_error>` | lies between data placed in this file (other evidence, “most functions of `boost::wrapexcept<std::runtime_error>` are here”, pointed to range 545) |  | `N5boost10wrapexceptISt13runtime_errorEE` |
+| `0x102879ed0` | ≤ 23 | `__TEXT,__const` | function-local static | hidden | `boost::uuids::string_generator::get_value(char) const::digits_begin` | static in `boost::uuids::string_generator::get_value(char) const` | 1 function (`boost::uuids::string_generator::get_value`): read 1 at +0x0 |  |
+| `0x102879ee7` | ≤ 35 | `__TEXT,__const` | function-local static | hidden | `boost::uuids::string_generator::get_value(char) const::values` | static in `boost::uuids::string_generator::get_value(char) const` | 3 functions (`boost::uuids::string_generator::get_value`, `std::__1::__sort<FinVector<ENOTE>::SortWithIterators`, …) |  |
+| `0x102879f0a` | ≤ 12 | `__TEXT,__const` | qualified variable | file-local | `ftool::chord_tool::enchanal` | used only by code in this file | 1 function (`ftool::chord_tool::AnalyzeNotesForChord`) |  |
+| `0x102879f16` | 44 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::chord_tool::ChordAnalysisNoteList` | most functions of `ftool::chord_tool::ChordAnalysisNoteList` are here |  | `N5ftool10chord_tool21ChordAnalysisNoteListE` |
+| `0x102879f42` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<ENOTE>` | most functions of `FinVector<ENOTE>` are here |  | `9FinVectorI5ENOTEE` |
+| `0x102879f55` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for InstalledFont::InstalledFontContext` | most functions of `InstalledFont::InstalledFontContext` are here |  | `N13InstalledFont20InstalledFontContextE` |
+| `0x102879f7d` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TextRepeatAssign` | most functions of `TextRepeatAssign` are here |  | `16TextRepeatAssign` |
+| `0x102879f90` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TextRepeatAssignLib` | most functions of `TextRepeatAssignLib` are here |  | `19TextRepeatAssignLib` |
+| `0x10290fe48` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::DeleteDocController` | most functions of `fcdlg::DeleteDocController` are here |  | single base: `fcdlg::UpdateControllerBase` (public) |
+| `0x10290fe60` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::StopShareController` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 312) | 1 function (`fcdlg::MusicSharingDialog::CreateControllerForPage`) | 1 group, 5 slots; see Classes |
+| `0x10290fe98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::StopShareController` | most functions of `fcdlg::StopShareController` are here |  | single base: `fcdlg::UpdateControllerBase` (public) |
+| `0x10290feb0` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for GraphicID` | virtual functions of `GraphicID` are in this file | 13 functions (`egraf::DLDATA_XGRAPHIC::DLDATA_XGRAPHIC`, `XGraphic::XGraphic`, …) | 1 group, 6 slots; see Classes |
+| `0x10290fef0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for GraphicID` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 545) | 1 function (`XGraphic::XGraphic`) | no base |
+| `0x10290ff00` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for StaffSpecList` | most functions of `StaffSpecList` are here | 7 functions (`edraw::StaffSystemInfo::DrawBarlineStack`, `edraw::StaffSystemInfo::StaffSystemInfo`, …) | 1 group, 3 slots; see Classes |
+| `0x10290ff28` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<StaffSpec>` | most functions of `FinVector<StaffSpec>` are here |  | no base |
+| `0x10290ff38` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for StaffSpecList` | most functions of `StaffSpecList` are here |  | single base: `FinVector<StaffSpec>` (public) |
+| `0x10290ff50` | 72 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for boost::wrapexcept<std::runtime_error>` | used by code in this file only | 2 functions (`boost::throw_exception<std::runtime_error>`, `boost::wrapexcept<std::runtime_error>::rethrow`) | multiple or virtual bases (3): `boost::exception_detail::clone_base` (public, offset 0), `std::runtime_error` (external) (public, offset 8), `boost::exception` (public, offset 24) |
+| `0x10290ff98` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for boost::wrapexcept<std::runtime_error>` | used by code in this file only | 3 functions (`boost::wrapexcept<std::runtime_error>::wrapexcept`, `boost::wrapexcept<std::runtime_error>::clone`, …) | 3 groups, 9 slots; see Classes |
+| `0x102910010` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<StaffSpec>` | virtual functions of `FinVector<StaffSpec>` are in this file | 12 functions (`edraw::StaffSystemInfo::DrawBarlineStack`, `edraw::StaffSystemInfo::StaffSystemInfo`, …) | 1 group, 3 slots; see Classes |
+| `0x102910038` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::chord_tool::ChordAnalysisNoteList` | used by code in this file only | 2 functions (`ftool::chord_tool::DoChordAnalysis`, `ftool::chord_tool::DoAnalyzeChord`) | 1 group, 3 slots; see Classes |
+| `0x102910060` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<ENOTE>` | most functions of `FinVector<ENOTE>` are here |  | no base |
+| `0x102910070` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::chord_tool::ChordAnalysisNoteList` | most functions of `ftool::chord_tool::ChordAnalysisNoteList` are here |  | single base: `FinVector<ENOTE>` (public) |
+| `0x102910088` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<ENOTE>` | used by code in this file only | 4 functions (`ftool::chord_tool::DoChordAnalysis`, `FinVector<ENOTE>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1029100b0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for InstalledFont::InstalledFontContext` | used by code in this file only | 2 functions (`InstalledFont::InstalledFontContext::InstalledFontContext`, `InstalledFont::InstalledFontContext::~InstalledFontContext`) | 1 group, 2 slots; see Classes |
+| `0x1029100d0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for InstalledFont::InstalledFontContext` | most functions of `InstalledFont::InstalledFontContext` are here |  | no base |
+| `0x1029100e0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TextRepeatAssign` | virtual functions of `TextRepeatAssign` are in this file | 12 functions (`PasteRepeats`, `eplay::RepeatPlayRecord::RepeatPlayRecord`, …) | 1 group, 3 slots; see Classes |
+| `0x102910108` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TextRepeatAssign` | most functions of `TextRepeatAssign` are here |  | single base: `SEPARATE_USER` (public) |
+| `0x102910120` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TextRepeatAssignLib` | virtual functions of `TextRepeatAssignLib` are in this file | 4 functions (`ClipOthers`, `PasteRepeats`, …) | 1 group, 6 slots; see Classes |
+| `0x10295b218` | ≤ 1,024 | `__DATA,__data` | static member | hidden | `CRCGenerator::s_arrdwCrc32Table` | used by code in this file only | 1 function (`CRCGenerator::AddString`) |  |
+| `0x10295b618` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `g_nScrollViewStyleFirstStaffDrop` | used only by code in this file | 2 functions (`SetScrollViewStyleFirstStaffDrop`, `GetScrollViewStyleFirstStaffDrop`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x10295b620` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `boost::uuids::string_generator::get_value(char) const::digits_len` | static in `boost::uuids::string_generator::get_value(char) const` | 1 function (`boost::uuids::string_generator::get_value`): read 8 at +0x0 |  |
+| `0x10295b628` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `boost::uuids::string_generator::get_value(char) const::digits_end` | static in `boost::uuids::string_generator::get_value(char) const` | 1 function (`boost::uuids::string_generator::get_value`): read 8 at +0x0; write 8 at +0x0 |  |
+| `0x10295b630` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for boost::uuids::string_generator::get_value(char) const::digits_end` | static in `boost::uuids::string_generator::get_value(char) const` | 1 function (`boost::uuids::string_generator::get_value`) |  |
+| `0x10295b638` | ≤ 32 | `__DATA,__data` | function-local static | hidden | `FinVector<StaffStyleAssignRec>::operator[](int) const::dummy` | static in `FinVector<StaffStyleAssignRec>::operator[](int) const` | 1 function (`FinVector<StaffStyleAssignRec>::operator[]`): write 8 at +0x0; write 4 at +0x8; write 2 at +0xc; write 4 at +0xe; write 2 at +0x12; write 4 at +0x14; … |  |
+| `0x10295b658` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<StaffStyleAssignRec>::operator[](int) const::dummy` | static in `FinVector<StaffStyleAssignRec>::operator[](int) const` | 1 function (`FinVector<StaffStyleAssignRec>::operator[]`) |  |
+| `0x102b9c284` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `_crypthead.calls` | used only by code in this file | 1 function (`_zipOpenNewFileInZip3`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b9c288` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `ylineadj` | used only by code in this file | 2 functions (`SetTopStaffLinePos`, `GetTopStaffLinePos`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b9c290` | ≤ 16 | `__DATA,__bss` | qualified variable | file-local | `ftool::chord_tool::hPrevCapture` | used only by code in this file | 2 functions (`ftool::chord_tool::StartMIDIChordAnalysis`, `ftool::chord_tool::FinishMIDIChordAnalysis`): read 16 at +0x0 | zero-filled |
+| `0x102b9c2a0` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `ftool::chord_tool::AnalyzingMIDI` | used only by code in this file | 7 functions (`ftool::chord_tool::StartMIDIChordAnalysis`, `ftool::chord_tool::FinishMIDIChordAnalysis`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b9c2a8` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `ftool::chord_tool::pChordKeySig` | used only by code in this file | 4 functions (`ftool::chord_tool::StartMIDIChordAnalysis`, `ftool::chord_tool::FinishMIDIChordAnalysis`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b9c2b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c2c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c2d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c2e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c2f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c300` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c310` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c320` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c330` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c340` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c350` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c360` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c370` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c380` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c390` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c3a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c3b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c3c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c3d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c3e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c3f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b9c400` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TextRepeatAssign.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `fcdlg::StopShareController`
+
+Vtable `0x10290fe60`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `fcdlg::UpdateControllerBase` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `fcdlg::StopShareController::SetupLayout(fcdlg::MusicSharingPropertyPageLayout&)` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::StopShareController::GetNextForNo(std::__1::shared_ptr<MusicSharing>) const` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 4 | function `fcdlg::StopShareController::DoActionForYes(std::__1::shared_ptr<MusicSharing>, unsigned int) const` | [606](606-TextRepeatAssign.cpp.md) |
+
+</details>
+### `GraphicID`
+
+Vtable `0x10290feb0`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `GraphicID::LoadRecord(TGRAPHIC&) const` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 3 | function `GraphicID::SaveRecord(TGRAPHIC const&, bool, LINK_ITEMS_TYPE)` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 4 | function `GraphicID::CreateRecord(TGRAPHIC const&)` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 5 | function `GraphicID::DeleteRecord() const` | [606](606-TextRepeatAssign.cpp.md) |
+
+</details>
+### `StaffSpecList`
+
+Vtable `0x10290ff00`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<StaffSpec>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<StaffSpec>::~FinVector()` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 1 | function `FinVector<StaffSpec>::~FinVector()` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 2 | function `FinVector<StaffSpec>::SetSize(int)` | [606](606-TextRepeatAssign.cpp.md) |
+
+</details>
+### `boost::wrapexcept<std::runtime_error>`
+
+Vtable `0x10290ff98`, 120 bytes, 3 group(s), 9 slot(s). Typeinfo: multiple or virtual bases (3): `boost::exception_detail::clone_base` (public, offset 0), `std::runtime_error` (external) (public, offset 8), `boost::exception` (public, offset 24).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `boost::wrapexcept<std::runtime_error>::clone() const` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 1 | function `boost::wrapexcept<std::runtime_error>::rethrow() const` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 2 | function `boost::wrapexcept<boost::math::evaluation_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 3 | function `boost::wrapexcept<boost::math::evaluation_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 1 (8) | 0 | function `non-virtual thunk to boost::wrapexcept<boost::math::evaluation_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 1 (8) | 1 | function `non-virtual thunk to boost::wrapexcept<boost::math::evaluation_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 1 (8) | 2 | external `__ZNKSt13runtime_error4whatEv` |  |
+| 2 (24) | 0 | function `non-virtual thunk to boost::wrapexcept<boost::math::evaluation_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+| 2 (24) | 1 | function `non-virtual thunk to boost::wrapexcept<boost::math::evaluation_error>::~wrapexcept()` | [545](545-TestRegistry.cpp.md) |
+
+</details>
+### `FinVector<StaffSpec>`
+
+Vtable `0x102910010`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<StaffSpec>::~FinVector()` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 1 | function `FinVector<StaffSpec>::~FinVector()` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 2 | function `FinVector<StaffSpec>::SetSize(int)` | [606](606-TextRepeatAssign.cpp.md) |
+
+</details>
+### `ftool::chord_tool::ChordAnalysisNoteList`
+
+Vtable `0x102910038`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<ENOTE>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<ENOTE>::~FinVector()` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 1 | function `FinVector<ENOTE>::~FinVector()` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 2 | function `FinVector<ENOTE>::SetSize(int)` | [606](606-TextRepeatAssign.cpp.md) |
+
+</details>
+### `FinVector<ENOTE>`
+
+Vtable `0x102910088`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<ENOTE>::~FinVector()` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 1 | function `FinVector<ENOTE>::~FinVector()` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 2 | function `FinVector<ENOTE>::SetSize(int)` | [606](606-TextRepeatAssign.cpp.md) |
+
+</details>
+### `InstalledFont::InstalledFontContext`
+
+Vtable `0x1029100b0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `InstalledFont::InstalledFontContext::~InstalledFontContext()` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 1 | function `InstalledFont::InstalledFontContext::~InstalledFontContext()` | [606](606-TextRepeatAssign.cpp.md) |
+
+</details>
+### `TextRepeatAssign`
+
+Vtable `0x1029100e0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `SEPARATE_USER` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `TextRepeatAssign::IsIndividualPositioningLinked(short, short) const` | [606](606-TextRepeatAssign.cpp.md) |
+
+</details>
+### `TextRepeatAssignLib`
+
+Vtable `0x102910120`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `LIBPACKET` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `TextRepeatAssignLib::ReadLibRecord(LIBFILE&)` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 3 | function `TextRepeatAssignLib::WriteLibRecord(LIBFILE&) const` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 4 | function `TextRepeatAssignLib::CloneLibPacket() const` | [606](606-TextRepeatAssign.cpp.md) |
+| 0 (0) | 5 | function `TextRepeatAssignLib::ReverseBytes()` | [606](606-TextRepeatAssign.cpp.md) |
+
+</details>

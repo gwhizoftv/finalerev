@@ -13,6 +13,9 @@
 | Linkage | hidden 233, file-local 31 |
 | Main owners | `egraf::EGraphicsContextSVG` 60, (unqualified) 45, `FinPlugIn` 19, `std::__1` 11, `std::__1::__function` 10 |
 | Cold parts at the end of the code | 6 (316 bytes) |
+| Data placed here | 79 objects: file-local static 29, function-local static 5, guard variable 2, qualified variable 1, static member 2, typeinfo 17, typeinfo name 12, vtable 11 |
+| Data bytes | 1,599 exact, plus at most 1,451 more |
+| Exception tables | 74 (3,652 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -289,7 +292,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0a230` | 52 | cold clone | file-local | `egraf::EGraphicsContextSVG::EGCH_Flag(unsigned int, double, double, bool, double, double, double, bool) (.cold.1)`<br>part of `0x1001d94d4` |
 | `0x100b0a264` | 52 | cold clone | file-local | `egraf::EGraphicsContextSVG::EGCH_Flag(unsigned int, double, double, bool, double, double, double, bool) (.cold.2)`<br>part of `0x1001d94d4` |
@@ -297,3 +300,300 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0a300` | 36 | cold clone | file-local | `FinPlugIn::Invoke(short, void*) (.cold.2)`<br>part of `0x1001dbcbc` |
 | `0x100b0a324` | 36 | cold clone | file-local | `FXMI_MakeEntryReports(short, short, unsigned short) (.cold.1)`<br>part of `0x1001df40c` |
 | `0x100b0a348` | 36 | cold clone | file-local | `FXMI_MakeEntryReports(short, short, unsigned short) (.cold.2)`<br>part of `0x1001df40c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285a78b` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::EGraphicsContextSVG` | most functions of `egraf::EGraphicsContextSVG` are here |  | `N5egraf19EGraphicsContextSVGE` |
+| `0x10285a7a9` | ≤ 64 | `__TEXT,__const` | function-local static | file-local | `egraf::(anonymous namespace)::six2pr` | used only by code in this file | 1 function (`egraf::EGraphicsContextSVG::EmbedGraphic`) |  |
+| `0x10285a7e9` | ≤ 51 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | lies between data placed in this file (other evidence, “most functions of `std::__1` are here”, pointed to range 73) | 7 functions (`egraf::EGraphicsContextSVG::GatherCharsWide`, `egraf::EGraphicsContextSVG::RealizeFont`, …): read 16 at +0x7; read 16 at +0x17 |  |
+| `0x10285a81c` | 66 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__func<bool (*)(EWND, char const*, bool, bool), std::__1::allocator<bool (*)(EWND, char const*, bool, bool)>, bool (EWND, char const*, bool, bool)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIPFb4EWNDPKcbbENS_9allocatorIS6_EE` |
+| `0x10285a85e` | 43 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__base<bool (EWND, char const*, bool, bool)>` | lies between data placed in this file |  | `NSt3__110__function6__baseIFb4EWNDPKcbbEEE` |
+| `0x10285a889` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for bool (*)(EWND, char const*, bool, bool)` | lies between data placed in this file |  | `PFb4EWNDPKcbbE` |
+| `0x10285a898` | 14 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for bool (EWND, char const*, bool, bool)` | lies between data placed in this file |  | `Fb4EWNDPKcbbE` |
+| `0x10285a8a6` | 67 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__func<bool (*)(EWND, char const*, short*, short), std::__1::allocator<bool (*)(EWND, char const*, short*, short)>, bool (EWND, char const*, short*, short)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIPFb4EWNDPKcPssENS_9allocatorIS7_E` |
+| `0x10285a8e9` | 44 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__base<bool (EWND, char const*, short*, short)>` | lies between data placed in this file |  | `NSt3__110__function6__baseIFb4EWNDPKcPssEEE` |
+| `0x10285a915` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for bool (*)(EWND, char const*, short*, short)` | lies between data placed in this file |  | `PFb4EWNDPKcPssE` |
+| `0x10285a925` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for bool (EWND, char const*, short*, short)` | lies between data placed in this file |  | `Fb4EWNDPKcPssE` |
+| `0x10285a934` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<EAttachment>` | most functions of `FinVector<EAttachment>` are here |  | `9FinVectorI11EAttachmentE` |
+| `0x10285a94e` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<FinPlugInMenuItem>` | most functions of `FinVector<FinPlugInMenuItem>` are here |  | `9FinVectorI17FinPlugInMenuItemE` |
+| `0x10285a96e` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<FinPlugIn>` | most functions of `FinVector<FinPlugIn>` are here |  | `9FinVectorI9FinPlugInE` |
+| `0x1028d8ba8` | 448 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::EGraphicsContextSVG` | used by code in this file only | 2 functions (`egraf::EGraphicsContextSVG::EGraphicsContextSVG`, `egraf::EGraphicsContextSVG::~EGraphicsContextSVG`) | 1 group, 54 slots; see Classes |
+| `0x1028d8d68` | 56 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::EGraphicsContextSVG` | most functions of `egraf::EGraphicsContextSVG` are here | 2 functions (`EPSGraphic::DrawGraphic`, `NativeGraphic::DrawGraphic`) | multiple or virtual bases (2): `egraf::EGraphicsContext` (public, offset 0), `LineWriterWithIndention` (public, offset 224) |
+| `0x1028d8da0` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__function::__func<bool (*)(EWND, char const*, bool, bool), std::__1::allocator<bool (*)(EWND, char const*, bool, bool)>, bool (EWND, char const*, bool, bool)>` | used by code in this file only | 3 functions (`FinPlugIn::Invoke`, `std::__1::__function::__func<bool`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d8df8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<bool (EWND, char const*, bool, bool)>` | lies between data placed in this file |  | no base |
+| `0x1028d8e08` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__func<bool (*)(EWND, char const*, bool, bool), std::__1::allocator<bool (*)(EWND, char const*, bool, bool)>, bool (EWND, char const*, bool, bool)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<bool (EWND, char const*, bool, bool)>` (public) |
+| `0x1028d8e20` | ≤ 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for bool (EWND, char const*, bool, bool)` | lies between data placed in this file |  | function_type_info |
+| `0x1028d8e30` | ≤ 32 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for bool (*)(EWND, char const*, bool, bool)` | used by code in this file only | 2 functions (`std::__1::__function::__func<bool`, `std::__1::__function::__func<bool`) | pointer |
+| `0x1028d8e50` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__function::__func<bool (*)(EWND, char const*, short*, short), std::__1::allocator<bool (*)(EWND, char const*, short*, short)>, bool (EWND, char const*, short*, short)>` | used by code in this file only | 3 functions (`FinPlugIn::Invoke`, `std::__1::__function::__func<bool`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d8ea8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<bool (EWND, char const*, short*, short)>` | lies between data placed in this file |  | no base |
+| `0x1028d8eb8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__func<bool (*)(EWND, char const*, short*, short), std::__1::allocator<bool (*)(EWND, char const*, short*, short)>, bool (EWND, char const*, short*, short)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<bool (EWND, char const*, short*, short)>` (public) |
+| `0x1028d8ed0` | ≤ 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for bool (EWND, char const*, short*, short)` | lies between data placed in this file |  | function_type_info |
+| `0x1028d8ee0` | ≤ 32 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for bool (*)(EWND, char const*, short*, short)` | used by code in this file only | 2 functions (`std::__1::__function::__func<bool`, `std::__1::__function::__func<bool`) | pointer |
+| `0x1028d8f00` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<Efix32BoundRect>` | virtual functions of `FinVector<Efix32BoundRect>` are in this file | 17 functions (`edraw::ENTREPORT::ENTREPORT`, `FinVector<Efix32BoundRect>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d8f28` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<Efix32BoundRect>` | most functions of `FinVector<Efix32BoundRect>` are here |  | no base |
+| `0x1028d8f38` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::SlurSlice_Object>` | virtual functions of `FinVector<edraw::SlurSlice_Object>` are in this file | 6 functions (`edraw::Entry_Attached_Table::~Entry_Attached_Table`, `FinVector<edraw::SlurSlice_Object>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d8f60` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::SlurSlice_Object>` | most functions of `FinVector<edraw::SlurSlice_Object>` are here |  | no base |
+| `0x1028d8f70` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Lyric_Object>` | virtual functions of `FinVector<edraw::Lyric_Object>` are in this file | 6 functions (`edraw::Entry_Attached_Table::~Entry_Attached_Table`, `FinVector<edraw::Lyric_Object>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d8f98` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Lyric_Object>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edraw::Lyric_Object>` are here”, pointed to range 371) |  | no base |
+| `0x1028d8fa8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::Articulation_Object>` | virtual functions of `FinVector<edraw::Articulation_Object>` are in this file | 6 functions (`edraw::Entry_Attached_Table::~Entry_Attached_Table`, `FinVector<edraw::Articulation_Object>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d8fd0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::Articulation_Object>` | lies between data placed in this file (other evidence, “most functions of `FinVector<edraw::Articulation_Object>` are here”, pointed to range 371) |  | no base |
+| `0x1028d8fe0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::NOTEREPORT>` | virtual functions of `FinVector<edraw::NOTEREPORT>` are in this file | 4 functions (`edraw::Entry_Attached_Table::~Entry_Attached_Table`, `FinVector<edraw::NOTEREPORT>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d9008` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::NOTEREPORT>` | most functions of `FinVector<edraw::NOTEREPORT>` are here |  | no base |
+| `0x1028d9018` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<EAttachment>` | used by code in this file only | 4 functions (`FXMI_GetEntryReport2009a`, `CopyMeasureMetrics2009a`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d9040` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<EAttachment>` | most functions of `FinVector<EAttachment>` are here |  | no base |
+| `0x1028d9050` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<FinPlugInMenuItem>` | used by code in this file only | 6 functions (`FinPlugIn::FinPlugIn`, `FinPlugIn::FinPlugIn`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d9078` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<FinPlugInMenuItem>` | most functions of `FinVector<FinPlugInMenuItem>` are here |  | no base |
+| `0x1028d9088` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<FinPlugIn>` | used by code in this file only | 5 functions (`FinPlugInList::~FinPlugInList`, `FinVector<FinPlugIn>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d90b0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<FinPlugIn>` | most functions of `FinVector<FinPlugIn>` are here |  | no base |
+| `0x1029548d0` | ≤ 16 | `__DATA,__data` | function-local static | hidden | `FinVector<DPOINT>::operator[](int)::dummy` | static in `FinVector<DPOINT>::operator[](int)` | 1 function (`FinVector<DPOINT>::operator[]`): write 16 at +0x0 |  |
+| `0x1029548e0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<DPOINT>::operator[](int)::dummy` | static in `FinVector<DPOINT>::operator[](int)` | 1 function (`FinVector<DPOINT>::operator[]`) |  |
+| `0x1029548e8` | ≤ 8 | `__DATA,__data` | function-local static | file-local | `FinPlugInMenuItem::AddToMenu(EMENU, int)::nextcmdid` | static in `FinPlugInMenuItem::AddToMenu(EMENU, int)` | 1 function (`FinPlugInMenuItem::AddToMenu`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x1029548f0` | ≤ 104 | `__DATA,__data` | function-local static | hidden | `FinVector<edraw::NOTEREPORT>::operator[](int) const::dummy` | static in `FinVector<edraw::NOTEREPORT>::operator[](int) const` | 1 function (`FinVector<edraw::NOTEREPORT>::operator[]`): write 8 at +0x0; write 16 at +0x8; write 16 at +0x18; write 4 at +0x28; write 8 at +0x2c; write 8 at +0x34; … |  |
+| `0x102954958` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<edraw::NOTEREPORT>::operator[](int) const::dummy` | static in `FinVector<edraw::NOTEREPORT>::operator[](int) const` | 1 function (`FinVector<edraw::NOTEREPORT>::operator[]`) |  |
+| `0x1029e6d20` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `egraf::EGraphicsContextSVG::RealizeFont()::sCurrentlyRealizingFont` | static in `egraf::EGraphicsContextSVG::RealizeFont()` | 1 function (`egraf::EGraphicsContextSVG::RealizeFont`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029e6d28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6d38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6d48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6d58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6d68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6d78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6d88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6d98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6da8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6db8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6dc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6dd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6de8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6df8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6e08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6e18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6e28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6e38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6e48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6e58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e6e68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FINEXMAN.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029e6e78` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `gPlugInList` | used only by code in this file | 5 functions (`ProcessPluginDir`, `FXMI_UnloadPlugins`, …): write 16 at +0x0; read 8 at +0x10; write 16 at +0x10 | zero-filled |
+| `0x1029e6e98` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `gLastEditRegion` | used only by code in this file | 3 functions (`FXMI_EnterPlugin`, `FXMI_GetRegions`, …): read 8 at +0x0; write 8 at +0x0; write 16 at +0x0; read 2 at +0x8; write 2 at +0x8; read 8 at +0xa; … | zero-filled |
+| `0x1029e6eb8` | ≤ 648 | `__DATA,__bss` | file-local static | file-local | `gPluginEPage` | lies between data placed in this file | 8 functions (`FXMI_LeaveFinaleTool`, `GetImtOffForInstMeas`, …): write 4 at +0x14a; write 8 at +0x1ca; write 16 at +0x1e0; write 16 at +0x208 | zero-filled |
+| `0x1029e7140` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `curExtDlg` | used only by code in this file | 2 functions (`FXMI_UnloadPlugins`, `FXMI_DialogHandler`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x1029e7148` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `gLeftFinaleTool` | used only by code in this file | 3 functions (`FXMI_GetRegions`, `FXMI_LeaveFinaleTool`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029e7149` | ≤ 3 | `__DATA,__bss` | file-local static | file-local | `gInPluginEdit` | used only by code in this file | 3 functions (`FXMI_LeaveFinaleTool`, `FXMI_EnterFinaleTool`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029e714c` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `saveInitMode` | used only by code in this file | 2 functions (`FXMI_EnterPlugin`, `FXMI_ExitPlugin`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x1029e7150` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `gEditCount` | used only by code in this file | 2 functions (`FXMI_LeaveFinaleTool`, `FXMI_EnterFinaleTool`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bbd5c0` | ≤ 8 | `__DATA,__common` | static member | hidden | `FinPlugIn::s_currentPlugin` | used by code in this file only | 7 functions (`FinPlugIn::~FinPlugIn`, `FXMI_EnterPlugin`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbd5c8` | ≤ 8 | `__DATA,__common` | static member | hidden | `FinPlugIn::s_currentIndex` | used by code in this file only | 6 functions (`FinPlugIn::~FinPlugIn`, `FXMI_EnterPlugin`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `egraf::EGraphicsContextSVG`
+
+Vtable `0x1028d8ba8`, 448 bytes, 1 group(s), 54 slot(s). Typeinfo: multiple or virtual bases (2): `egraf::EGraphicsContext` (public, offset 0), `LineWriterWithIndention` (public, offset 224).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `egraf::EGraphicsContextSVG::~EGraphicsContextSVG()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 1 | function `egraf::EGraphicsContextSVG::~EGraphicsContextSVG()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 2 | function `egraf::EGraphicsContext::ResetGraphicsContext()` | [370](370-EGraphicsContext.CPP.md) |
+| 0 (0) | 3 | function `egraf::EGraphicsContextSVG::GetHardContext()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 4 | function `egraf::EGraphicsContext::EGC_PolygonDPOINT(FinVector<DPOINT> const&, bool, short, bool)` | [370](370-EGraphicsContext.CPP.md) |
+| 0 (0) | 5 | function `egraf::EGraphicsContext::EGC_GetCurvePointList(DPOINT const*, FinVector<DPOINT>&)` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 6 | function `egraf::EGraphicsContext::EGC_CurveTo(DPOINT const*)` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 7 | function `egraf::EGraphicsContext::EGC_Bezier(DPOINT const*)` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 8 | function `egraf::EGraphicsContext::EGC_Slur(FSlur const&)` | [545](545-TestRegistry.cpp.md) |
+| 0 (0) | 9 | function `egraf::EGraphicsContext::EGC_PolyLine(FinVector<DPOINT> const&)` | [370](370-EGraphicsContext.CPP.md) |
+| 0 (0) | 10 | function `egraf::EGraphicsContextSVG::ResetHardPen()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 11 | function `egraf::EGraphicsContextSVG::IsHardPenRealized(EPEN const&)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 12 | function `egraf::EGraphicsContextSVG::RealizeHardPen(EPEN const&)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 13 | function `egraf::EGraphicsContextSVG::ResetHardGray()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 14 | function `egraf::EGraphicsContextSVG::RealizeFont()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 15 | function `egraf::EGraphicsContext::GetActiveFontStats()` | [2](002-findata.cpp.md) |
+| 0 (0) | 16 | function `egraf::EGraphicsContextSVG::SetupEnigmaPaint(double)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 17 | function `egraf::EGraphicsContextSVG::SetupEnigmaPaint(EDC, double)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 18 | function `egraf::EGraphicsContext::SetupEnigmaPaint(RenderEngine::Context*, EWND, double)` | [2](002-findata.cpp.md) |
+| 0 (0) | 19 | function `egraf::EGraphicsContextSVG::FinishEnigmaPaint()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 20 | function `egraf::EGraphicsContextSVG::SetupEnigmaPrint(double, bool)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 21 | function `egraf::EGraphicsContextSVG::SetupEnigmaPrint(EDC, double, bool)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 22 | function `egraf::EGraphicsContextSVG::FinishEnigmaPrint()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 23 | function `egraf::EGraphicsContextSVG::GetDrawContext()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 24 | function `egraf::EGraphicsContextSVG::ReleaseDrawContext(EDC)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 25 | function `egraf::EGraphicsContextSVG::HasValidDrawContext() const` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 26 | function `egraf::EGraphicsContextSVG::EGCH_RegularPolygon(double, double, double, double, int, double, bool, short)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 27 | function `egraf::EGraphicsContextSVG::EGCH_Polygon(FinVector<DPOINT> const&, bool, short, bool, bool)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 28 | function `egraf::EGraphicsContextSVG::EGCH_RoundedPolygon(double, double, double, double, int, double, bool, short, double)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 29 | function `egraf::EGraphicsContextSVG::EGCH_Ellipse(double, double, double, double, double, bool, short)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 30 | function `egraf::EGraphicsContextSVG::EGCH_Rectangle(EDRECT const&, double, bool, short)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 31 | function `egraf::EGraphicsContextSVG::EGCH_PolyCurve(ePolyCurve const&, bool, bool, short, EDRECT&)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 32 | function `egraf::EGraphicsContextSVG::EGCH_CurveTo(DPOINT const*)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 33 | function `egraf::EGraphicsContextSVG::EGCH_Bezier(DPOINT const*)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 34 | function `egraf::EGraphicsContextSVG::EGCH_GetCurvePointList(DPOINT const*, FinVector<DPOINT>&)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 35 | function `egraf::EGraphicsContextSVG::EGCH_PolyLine(FinVector<DPOINT> const&)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 36 | function `egraf::EGraphicsContextSVG::EGCH_Slur(FSlur const&)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 37 | function `egraf::EGraphicsContextSVG::EGCH_Beam(double, double, double, double, double, double, EPEN_VMODE, EPEN_VMODE)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 38 | function `egraf::EGraphicsContextSVG::EGCH_Line(double, double, double, double)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 39 | function `egraf::EGraphicsContextSVG::EGCH_VerticalLine(double, double, double, EPEN_VMODE)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 40 | function `egraf::EGraphicsContextSVG::EGCH_Stem(double, double, double, EPEN_VMODE)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 41 | function `egraf::EGraphicsContextSVG::EGCH_SingleChar(std::__1::shared_ptr<ICharGlyphInfo> const&, double, double, bool, bool)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 42 | function `egraf::EGraphicsContextSVG::EGCH_SingleCharWidth(std::__1::shared_ptr<ICharGlyphInfo> const&)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 43 | function `egraf::EGraphicsContextSVG::EGCH_Char(unsigned int, double, double, bool, EPEN_VMODE, double, bool)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 44 | function `egraf::EGraphicsContextSVG::EGCH_CharWidth(unsigned int)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 45 | function `egraf::EGraphicsContextSVG::EGCH_CharRotated(unsigned int, DPOINT const&, EROTATION const&, bool, bool)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 46 | function `egraf::EGraphicsContextSVG::EGCH_StringWide(FinUString const&, double, double, bool, double*, double, double, bool, double, int*, bool, SystemKerningSetting)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 47 | function `egraf::EGraphicsContextSVG::EGCH_RotatedStringWide(FinUString const&, DPOINT const&, EROTATION const&, bool, double*, double, double, bool, double, int*)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 48 | function `egraf::EGraphicsContextSVG::EGCHHelper_SubStringWide(unsigned short const*, int, double, double, EROTATION const&, bool, double*, double, double, bool, double, int*, bool, SystemKerningSetting)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 49 | function `egraf::EGraphicsContextSVG::EGCH_Flag(unsigned int, double, double, bool, double, double, double, bool)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 50 | function `egraf::EGraphicsContextSVG::EGCH_GetColor() const` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 51 | function `egraf::EGraphicsContextSVG::EGCH_SetColor(ECOLOR const&)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 52 | function `egraf::EGraphicsContextSVG::EGCH_SetClip(ERECT const&)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 53 | function `egraf::EGraphicsContextSVG::EGCH_RestoreClip()` | [107](107-FINEXMAN.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<bool (*)(EWND, char const*, bool, bool), std::__1::allocator<bool (*)(EWND, char const*, bool, bool)>, bool (EWND, char const*, bool, bool)>`
+
+Vtable `0x1028d8da0`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<bool (EWND, char const*, bool, bool)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<bool (*)(EWND, char const*, bool, bool), std::__1::allocator<bool (*)(EWND, char const*, bool, bool)>, bool (EWND, char const*, bool, bool)>::__clone() const` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<bool (*)(EWND, char const*, bool, bool), std::__1::allocator<bool (*)(EWND, char const*, bool, bool)>, bool (EWND, char const*, bool, bool)>::__clone(std::__1::__function::__base<bool (EWND, char const*, bool, bool)>*) const` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<bool (*)(EWND, char const*, bool, bool), std::__1::allocator<bool (*)(EWND, char const*, bool, bool)>, bool (EWND, char const*, bool, bool)>::operator()(EWND&&, char const*&&, bool&&, bool&&)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<bool (*)(EWND, char const*, bool, bool), std::__1::allocator<bool (*)(EWND, char const*, bool, bool)>, bool (EWND, char const*, bool, bool)>::target(std::type_info const&) const` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<bool (*)(EWND, char const*, bool, bool), std::__1::allocator<bool (*)(EWND, char const*, bool, bool)>, bool (EWND, char const*, bool, bool)>::target_type() const` | [107](107-FINEXMAN.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<bool (*)(EWND, char const*, short*, short), std::__1::allocator<bool (*)(EWND, char const*, short*, short)>, bool (EWND, char const*, short*, short)>`
+
+Vtable `0x1028d8e50`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<bool (EWND, char const*, short*, short)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<bool (*)(EWND, char const*, short*, short), std::__1::allocator<bool (*)(EWND, char const*, short*, short)>, bool (EWND, char const*, short*, short)>::__clone() const` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<bool (*)(EWND, char const*, short*, short), std::__1::allocator<bool (*)(EWND, char const*, short*, short)>, bool (EWND, char const*, short*, short)>::__clone(std::__1::__function::__base<bool (EWND, char const*, short*, short)>*) const` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<bool (*)(EWND, char const*, short*, short), std::__1::allocator<bool (*)(EWND, char const*, short*, short)>, bool (EWND, char const*, short*, short)>::operator()(EWND&&, char const*&&, short*&&, short&&)` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<bool (*)(EWND, char const*, short*, short), std::__1::allocator<bool (*)(EWND, char const*, short*, short)>, bool (EWND, char const*, short*, short)>::target(std::type_info const&) const` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<bool (*)(EWND, char const*, short*, short), std::__1::allocator<bool (*)(EWND, char const*, short*, short)>, bool (EWND, char const*, short*, short)>::target_type() const` | [107](107-FINEXMAN.CPP.md) |
+
+</details>
+### `FinVector<Efix32BoundRect>`
+
+Vtable `0x1028d8f00`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<Efix32BoundRect>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 1 | function `FinVector<Efix32BoundRect>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 2 | function `FinVector<Efix32BoundRect>::SetSize(int)` | [107](107-FINEXMAN.CPP.md) |
+
+</details>
+### `FinVector<edraw::SlurSlice_Object>`
+
+Vtable `0x1028d8f38`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::SlurSlice_Object>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::SlurSlice_Object>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::SlurSlice_Object>::SetSize(int)` | [107](107-FINEXMAN.CPP.md) |
+
+</details>
+### `FinVector<edraw::Lyric_Object>`
+
+Vtable `0x1028d8f70`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Lyric_Object>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Lyric_Object>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Lyric_Object>::SetSize(int)` | [107](107-FINEXMAN.CPP.md) |
+
+</details>
+### `FinVector<edraw::Articulation_Object>`
+
+Vtable `0x1028d8fa8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::Articulation_Object>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::Articulation_Object>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::Articulation_Object>::SetSize(int)` | [107](107-FINEXMAN.CPP.md) |
+
+</details>
+### `FinVector<edraw::NOTEREPORT>`
+
+Vtable `0x1028d8fe0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::NOTEREPORT>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::NOTEREPORT>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::NOTEREPORT>::SetSize(int)` | [107](107-FINEXMAN.CPP.md) |
+
+</details>
+### `FinVector<EAttachment>`
+
+Vtable `0x1028d9018`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<EAttachment>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 1 | function `FinVector<EAttachment>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 2 | function `FinVector<EAttachment>::SetSize(int)` | [107](107-FINEXMAN.CPP.md) |
+
+</details>
+### `FinVector<FinPlugInMenuItem>`
+
+Vtable `0x1028d9050`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<FinPlugInMenuItem>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 1 | function `FinVector<FinPlugInMenuItem>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 2 | function `FinVector<FinPlugInMenuItem>::SetSize(int)` | [107](107-FINEXMAN.CPP.md) |
+
+</details>
+### `FinVector<FinPlugIn>`
+
+Vtable `0x1028d9088`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<FinPlugIn>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 1 | function `FinVector<FinPlugIn>::~FinVector()` | [107](107-FINEXMAN.CPP.md) |
+| 0 (0) | 2 | function `FinVector<FinPlugIn>::SetSize(int)` | [107](107-FINEXMAN.CPP.md) |
+
+</details>

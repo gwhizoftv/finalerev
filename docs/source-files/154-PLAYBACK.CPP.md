@@ -13,6 +13,9 @@
 | Linkage | hidden 140, file-local 19 |
 | Main owners | `eplay` 29, `eplay::FinalePlayback` 25, (unqualified) 11, `FinVector<eplay::OUTPUTROUTE_MEAS_STATE>` 8, `std::__1` 8 |
 | Cold parts at the end of the code | 11 (560 bytes) |
+| Data placed here | 82 objects: file-local static 24, function-local static 4, global 1, guard variable 4, qualified variable 24, typeinfo 9, typeinfo name 7, vtable 9 |
+| Data bytes | 753 exact, plus at most 1,408 more |
+| Exception tables | 29 (2,136 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -184,7 +187,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0c5b4` | 104 | cold clone | file-local | `FC_2012ConversionFileHandler::ExportCurrentDocumentToFinale2012() (.cold.1)`<br>part of `0x1002ceb8c` |
 | `0x100b0c61c` | 64 | cold clone | file-local | `FC_2012ConversionFileHandler::ExportCurrentDocumentToFinale2012() (.cold.2)`<br>part of `0x1002ceb8c` |
@@ -197,3 +200,214 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0c778` | 36 | cold clone | file-local | `eplay::InitTimingData(eplay::PLAYMODE, bool, bool, int, int) (.cold.1)`<br>part of `0x1002d7228` |
 | `0x100b0c79c` | 36 | cold clone | file-local | `eplay::AdjustForPickup(MeasPoint&) (.cold.1)`<br>part of `0x1002d73b0` |
 | `0x100b0c7c0` | 36 | cold clone | file-local | `FinaleChaseRTUTestTest::run(TestResult&) (.cold.1)`<br>part of `0x1002d74e8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285e1ba` | 45 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<eplay::OUTPUTROUTE_MEAS_STATE>` | most functions of `FinVector<eplay::OUTPUTROUTE_MEAS_STATE>` are here |  | `9FinVectorIN5eplay22OUTPUTROUTE_MEAS_STATEEE` |
+| `0x10285e1e7` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<eplay::PercMapChange>` | most functions of `FinVector<eplay::PercMapChange>` are here |  | `9FinVectorIN5eplay13PercMapChangeEE` |
+| `0x10285e20b` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<eplay::PLAYDELTA>` | most functions of `FinVector<eplay::PLAYDELTA>` are here |  | `9FinVectorIN5eplay9PLAYDELTAEE` |
+| `0x10285e22a` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<ChordAssign>` | most functions of `FinVector<ChordAssign>` are here |  | `9FinVectorI11ChordAssignE` |
+| `0x10285e244` | 41 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<eplay::FC_DynamicPlayData>` | most functions of `FinVector<eplay::FC_DynamicPlayData>` are here |  | `9FinVectorIN5eplay18FC_DynamicPlayDataEE` |
+| `0x10285e26d` | 31 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<edraw::ENTREPORT>` | most functions of `FinVector<edraw::ENTREPORT>` are here |  | `9FinVectorIN5edraw9ENTREPORTEE` |
+| `0x10285e28e` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<MidiExprs>` | most functions of `FinVector<MidiExprs>` are here |  | `9FinVectorI9MidiExprsE` |
+| `0x1028dfd08` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for eplay::ArticDefPlay` | used by code in this file only | 1 function (`eplay::FinalePlayback::PlayMeasEntryArticulations`) | 1 group, 3 slots; see Classes |
+| `0x1028dfd30` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for eplay::ArticDefPlay` | lies between data placed in this file (other evidence, “most functions of `eplay::ArticDefPlay` are here”, pointed to range 72) |  | single base: `ArticDefBase` (public) |
+| `0x1028dfd48` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleChaseRTUTestTest` | used by code in this file only | 1 function (`FinaleChaseRTUTestTest::FinaleChaseRTUTestTest`) | 1 group, 3 slots; see Classes |
+| `0x1028dfd70` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleChaseRTUTestTest` | lies between data placed in this file (other evidence, “most functions of `FinaleChaseRTUTestTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028dfd88` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<eplay::OUTPUTROUTE_MEAS_STATE>` | used by code in this file only | 3 functions (`eplay::FinalePlayback::PlayMeasure`, `FinVector<eplay::OUTPUTROUTE_MEAS_STATE>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028dfdb0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<eplay::OUTPUTROUTE_MEAS_STATE>` | most functions of `FinVector<eplay::OUTPUTROUTE_MEAS_STATE>` are here |  | no base |
+| `0x1028dfdc0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<eplay::PercMapChange>` | used by code in this file only | 3 functions (`eplay::FinalePlayback::PlayMeasure`, `FinVector<eplay::PercMapChange>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028dfde8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<eplay::PercMapChange>` | most functions of `FinVector<eplay::PercMapChange>` are here |  | no base |
+| `0x1028dfdf8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<eplay::PLAYDELTA>` | used by code in this file only | 3 functions (`eplay::FinalePlayback::PlayMeasEntries`, `FinVector<eplay::PLAYDELTA>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028dfe20` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<eplay::PLAYDELTA>` | most functions of `FinVector<eplay::PLAYDELTA>` are here |  | no base |
+| `0x1028dfe30` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<ChordAssign>` | used by code in this file only | 3 functions (`eplay::FinalePlayback::PlayMeasChords`, `FinVector<ChordAssign>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028dfe58` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<ChordAssign>` | most functions of `FinVector<ChordAssign>` are here |  | no base |
+| `0x1028dfe68` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<eplay::FC_DynamicPlayData>` | used by code in this file only | 3 functions (`eplay::FinalePlayback::PlayMeasExpressions`, `FinVector<eplay::FC_DynamicPlayData>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028dfe90` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<eplay::FC_DynamicPlayData>` | most functions of `FinVector<eplay::FC_DynamicPlayData>` are here |  | no base |
+| `0x1028dfea0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<edraw::ENTREPORT>` | virtual functions of `FinVector<edraw::ENTREPORT>` are in this file | 19 functions (`FinaleCalcXPosFromLeftEdgeTest::run`, `FinaleCalcXPosFromStartOfTimeSigTest::run`, …) | 1 group, 3 slots; see Classes |
+| `0x1028dfec8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<edraw::ENTREPORT>` | most functions of `FinVector<edraw::ENTREPORT>` are here |  | no base |
+| `0x1028dfed8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<MidiExprs>` | used by code in this file only | 3 functions (`eplay::FinalePlayback::PlayMeasEntryMidiExprs`, `FinVector<MidiExprs>::~FinVector`, …) | 1 group, 3 slots; see Classes |
+| `0x1028dff00` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<MidiExprs>` | most functions of `FinVector<MidiExprs>` are here |  | no base |
+| `0x102955108` | ≤ 16 | `__DATA,__data` | function-local static | hidden | `FinVector<eplay::OUTPUTROUTE_MEAS_STATE>::operator[](int)::dummy` | static in `FinVector<eplay::OUTPUTROUTE_MEAS_STATE>::operator[](int)` | 1 function (`FinVector<eplay::OUTPUTROUTE_MEAS_STATE>::operator[]`): write 2 at +0x0; write 8 at +0x4 |  |
+| `0x102955118` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<eplay::OUTPUTROUTE_MEAS_STATE>::operator[](int)::dummy` | static in `FinVector<eplay::OUTPUTROUTE_MEAS_STATE>::operator[](int)` | 1 function (`FinVector<eplay::OUTPUTROUTE_MEAS_STATE>::operator[]`) |  |
+| `0x102955120` | ≤ 16 | `__DATA,__data` | function-local static | hidden | `FinVector<eplay::PercMapChange>::operator[](int)::dummy` | static in `FinVector<eplay::PercMapChange>::operator[](int)` | 1 function (`FinVector<eplay::PercMapChange>::operator[]`): write 8 at +0x0; write 4 at +0x8 |  |
+| `0x102955130` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<eplay::PercMapChange>::operator[](int)::dummy` | static in `FinVector<eplay::PercMapChange>::operator[](int)` | 1 function (`FinVector<eplay::PercMapChange>::operator[]`) |  |
+| `0x102955138` | ≤ 16 | `__DATA,__data` | function-local static | hidden | `FinVector<eplay::PLAYDELTA>::operator[](int)::dummy` | static in `FinVector<eplay::PLAYDELTA>::operator[](int)` | 1 function (`FinVector<eplay::PLAYDELTA>::operator[]`): write 8 at +0x0; write 4 at +0x8; write 2 at +0xc |  |
+| `0x102955148` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<eplay::PLAYDELTA>::operator[](int)::dummy` | static in `FinVector<eplay::PLAYDELTA>::operator[](int)` | 1 function (`FinVector<eplay::PLAYDELTA>::operator[]`) |  |
+| `0x102955150` | ≤ 32 | `__DATA,__data` | function-local static | hidden | `FinVector<ChordAssign>::operator[](int)::dummy` | static in `FinVector<ChordAssign>::operator[](int)` | 1 function (`FinVector<ChordAssign>::operator[]`) |  |
+| `0x102955170` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<ChordAssign>::operator[](int)::dummy` | static in `FinVector<ChordAssign>::operator[](int)` | 1 function (`FinVector<ChordAssign>::operator[]`) |  |
+| `0x1029eb960` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `bReadingConvertedFile` | used only by code in this file | 1 function (`SetReadingConvertedFile`): write 1 at +0x0 | zero-filled |
+| `0x1029eb968` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029eb978` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eb988` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eb998` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eb9a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eb9b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eb9c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eb9d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eb9e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eb9f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eba08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eba18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eba28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eba38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eba48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eba58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eba68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eba78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eba88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029eba98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ebaa8` | ≤ 12 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029ebab4` | ≤ 684 | `__DATA,__bss` | file-local static | file-local | `_presets` | used only by code in this file | 2 functions (`___cxx_global_array_dtor`, `__GLOBAL__sub_I_PLAYBACK.CPP`) | zero-filled |
+| `0x1029ebd60` | ≤ 26 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`) | zero-filled |
+| `0x1029ebd7a` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`) | zero-filled |
+| `0x1029ebd7b` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `eplay::g_bPlaybackON` | used only by code in this file | 5 functions (`eplay::GetPlaybackON`, `eplay::FinalePlayback::SetupPlayback`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ebd7c` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `eplay::PlaybackCountoffBeatCount` | used only by code in this file | 2 functions (`eplay::FinalePlayback::init_PLAYvars`, `eplay::Playback_PlayBeatCallBack`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x1029ebd7e` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `eplay::PlayMetronomeAfterCountoff` | used only by code in this file | 2 functions (`eplay::FinalePlayback::init_PLAYvars`, `eplay::Playback_PlayBeatCallBack`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ebd80` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `eplay::gCountoffTimeEDU` | used only by code in this file | 2 functions (`eplay::FinalePlayback::SetupPlayback`, `eplay::GetCountoffTimeEDU`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x1029ebd84` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `eplay::gCountoffTimeRTU` | used only by code in this file | 2 functions (`eplay::FinalePlayback::SetupPlayback`, `eplay::GetCountoffTimeRTU`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x1029ebd88` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `eplay::remmeas` | used only by code in this file | 3 functions (`eplay::FinalePlayback::SetupPlayback`, `eplay::FinalePlayback::init_PLAYvars`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x1029ebd8a` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `eplay::gCurrentProcessMeasure` | used only by code in this file | 3 functions (`eplay::FinalePlayback::SetupPlayback`, `eplay::FinalePlayback::DoPlayback`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x1029ebd8c` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `eplay::ProcessingPlayback` | used only by code in this file | 4 functions (`eplay::FinalePlayback::FinishPlayback`, `eplay::FinalePlayback::init_PLAYvars`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ebd8d` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `eplay::DelayedTimeChanged` | used only by code in this file | 2 functions (`eplay::FinalePlayback::FinishPlayback`, `eplay::TimeChanged`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ebd8e` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `eplay::DelayedPlaybackRouteChanged` | used only by code in this file | 2 functions (`eplay::FinalePlayback::FinishPlayback`, `eplay::TimeChanged`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ebd8f` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `eplay::DoingChaseRTU` | used only by code in this file | 3 functions (`eplay::ChaseRTU`, `eplay::FinalePlayback::PlayMeasure`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ebd90` | ≤ 32 | `__DATA,__bss` | qualified variable | file-local | `eplay::gPlaceholder` | used only by code in this file | 3 functions (`eplay::FinalePlayback::PlayMeasExpressions`, `eplay::FinalePlayback::PlayMeasEntries`, …): write 2 at +0x0 | zero-filled |
+| `0x1029ebdb0` | ≤ 24 | `__DATA,__bss` | qualified variable | file-local | `eplay::measPointToRTUMap` | used only by code in this file | 5 functions (`eplay::ChaseRTU`, `eplay::TimeChanged`, …): write 8 at +0x0; read 8 at +0x8; write 8 at +0x10 | zero-filled |
+| `0x1029ebdc8` | ≤ 24 | `__DATA,__bss` | qualified variable | file-local | `eplay::endMeasPointToRTUMap` | used only by code in this file | 5 functions (`eplay::ChaseRTU`, `eplay::TimeChanged`, …): write 8 at +0x0; read 8 at +0x8; write 8 at +0x10 | zero-filled |
+| `0x1029ebde0` | ≤ 24 | `__DATA,__bss` | qualified variable | file-local | `eplay::anyMeasPointToRTUMap` | used only by code in this file | 4 functions (`eplay::TimeChanged`, `eplay::FindInChaseRTUCache`, …): write 8 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x1029ebdf8` | ≤ 24 | `__DATA,__bss` | qualified variable | file-local | `eplay::rtuToMeasPointMap` | used only by code in this file | 3 functions (`eplay::ChaseEDU`, `eplay::TimeChanged`, …): write 8 at +0x0; read 8 at +0x8; write 8 at +0x10 | zero-filled |
+| `0x1029ebe10` | ≤ 32 | `__DATA,__bss` | qualified variable | file-local | `eplay::gTempoMap` | used only by code in this file | 6 functions (`eplay::FinalePlayback::SetupPlayback`, `eplay::ChaseRTU`, …): read 8 at +0x0; read 16 at +0x0; write 8 at +0x0; write 8 at +0x8; write 16 at +0x8; write 2 at +0x18; … | zero-filled |
+| `0x1029ebe30` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `eplay::MusicViewNeedsUpdateForTimeChanged` | used only by code in this file | 3 functions (`eplay::TimeChanged`, `eplay::GetMusicViewNeedsUpdateForTimeChanged`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ebe31` | ≤ 1 | `__DATA,__bss` | qualified variable | file-local | `eplay::PlaybackControlsNeedsUpdateForTimeChanged` | used only by code in this file | 2 functions (`eplay::TimeChanged`, `eplay::UpdateForTimeChange`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ebe32` | ≤ 6 | `__DATA,__bss` | qualified variable | file-local | `eplay::RTUMapsFull` | used only by code in this file | 3 functions (`eplay::FinalePlayback::SetupPlayback`, `eplay::ChaseRTU`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x1029ebe38` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `eplay::CurrentRewireMidiPacketQueue` | used only by code in this file | 2 functions (`eplay::GetCurrentRewireMidiPacketQueue`, `eplay::FinalePlayback::GenerateRewireMidiPackets`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x1029ebe40` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `eplay::SavePlayCallBack` | used only by code in this file | 2 functions (`eplay::FinalePlayback::ChaseEDU`, `eplay::ChaseEDU_PlayCallBack`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x1029ebe48` | ≤ 16 | `__DATA,__bss` | qualified variable | file-local | `eplay::gPlayTargetData` | used only by code in this file | 2 functions (`eplay::FinalePlayback::playq_full`, `eplay::FinalePlayback::ChaseEDU`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102bbe658` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleChaseRTUTestInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_PLAYBACK.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `eplay::ArticDefPlay`
+
+Vtable `0x1028dfd08`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `ArticDefBase` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `eplay::ArticDefPlay::PlayArticulation(TENTRY const*, short, short, eplay::PLAYDELTA*) const` | [154](154-PLAYBACK.CPP.md) |
+
+</details>
+### `FinaleChaseRTUTestTest`
+
+Vtable `0x1028dfd48`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleChaseRTUTestTest::run(TestResult&)` | [154](154-PLAYBACK.CPP.md) |
+
+</details>
+### `FinVector<eplay::OUTPUTROUTE_MEAS_STATE>`
+
+Vtable `0x1028dfd88`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<eplay::OUTPUTROUTE_MEAS_STATE>::~FinVector()` | [154](154-PLAYBACK.CPP.md) |
+| 0 (0) | 1 | function `FinVector<eplay::OUTPUTROUTE_MEAS_STATE>::~FinVector()` | [154](154-PLAYBACK.CPP.md) |
+| 0 (0) | 2 | function `FinVector<eplay::OUTPUTROUTE_MEAS_STATE>::SetSize(int)` | [154](154-PLAYBACK.CPP.md) |
+
+</details>
+### `FinVector<eplay::PercMapChange>`
+
+Vtable `0x1028dfdc0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<eplay::PercMapChange>::~FinVector()` | [154](154-PLAYBACK.CPP.md) |
+| 0 (0) | 1 | function `FinVector<eplay::PercMapChange>::~FinVector()` | [154](154-PLAYBACK.CPP.md) |
+| 0 (0) | 2 | function `FinVector<eplay::PercMapChange>::SetSize(int)` | [154](154-PLAYBACK.CPP.md) |
+
+</details>
+### `FinVector<eplay::PLAYDELTA>`
+
+Vtable `0x1028dfdf8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<eplay::PLAYDELTA>::~FinVector()` | [154](154-PLAYBACK.CPP.md) |
+| 0 (0) | 1 | function `FinVector<eplay::PLAYDELTA>::~FinVector()` | [154](154-PLAYBACK.CPP.md) |
+| 0 (0) | 2 | function `FinVector<eplay::PLAYDELTA>::SetSize(int)` | [154](154-PLAYBACK.CPP.md) |
+
+</details>
+### `FinVector<ChordAssign>`
+
+Vtable `0x1028dfe30`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<ChordAssign>::~FinVector()` | [154](154-PLAYBACK.CPP.md) |
+| 0 (0) | 1 | function `FinVector<ChordAssign>::~FinVector()` | [154](154-PLAYBACK.CPP.md) |
+| 0 (0) | 2 | function `FinVector<ChordAssign>::SetSize(int)` | [154](154-PLAYBACK.CPP.md) |
+
+</details>
+### `FinVector<eplay::FC_DynamicPlayData>`
+
+Vtable `0x1028dfe68`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<eplay::FC_DynamicPlayData>::~FinVector()` | [154](154-PLAYBACK.CPP.md) |
+| 0 (0) | 1 | function `FinVector<eplay::FC_DynamicPlayData>::~FinVector()` | [154](154-PLAYBACK.CPP.md) |
+| 0 (0) | 2 | function `FinVector<eplay::FC_DynamicPlayData>::SetSize(int)` | [154](154-PLAYBACK.CPP.md) |
+
+</details>
+### `FinVector<edraw::ENTREPORT>`
+
+Vtable `0x1028dfea0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<edraw::ENTREPORT>::~FinVector()` | [154](154-PLAYBACK.CPP.md) |
+| 0 (0) | 1 | function `FinVector<edraw::ENTREPORT>::~FinVector()` | [154](154-PLAYBACK.CPP.md) |
+| 0 (0) | 2 | function `FinVector<edraw::ENTREPORT>::SetSize(int)` | [154](154-PLAYBACK.CPP.md) |
+
+</details>
+### `FinVector<MidiExprs>`
+
+Vtable `0x1028dfed8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<MidiExprs>::~FinVector()` | [154](154-PLAYBACK.CPP.md) |
+| 0 (0) | 1 | function `FinVector<MidiExprs>::~FinVector()` | [154](154-PLAYBACK.CPP.md) |
+| 0 (0) | 2 | function `FinVector<MidiExprs>::SetSize(int)` | [154](154-PLAYBACK.CPP.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 128, file-local 19 |
 | Main owners | `fcdlg::FCFretEditDlg` 39, (unqualified) 18, `TiXmlElement` 17, `TiXmlDocument` 13, `TiXmlDeclaration` 10 |
 | Cold parts at the end of the code | 9 (372 bytes) |
+| Data placed here | 48 objects: file-local static 22, qualified variable 1, static member 2, typeinfo 8, typeinfo name 8, vtable 7 |
+| Data bytes | 1,937 exact, plus at most 416 more |
+| Exception tables | 30 (788 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -172,7 +175,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b12310` | 52 | cold clone | file-local | `ftool::lyric_tool::LY_BuildHandles() (.cold.1)`<br>part of `0x1004dbfdc` |
 | `0x100b12344` | 52 | cold clone | file-local | `ftool::lyric_tool::LY_BuildHandles() (.cold.2)`<br>part of `0x1004dbfdc` |
@@ -183,3 +186,323 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b12418` | 36 | cold clone | file-local | `fcdlg::FCFretEditDlg::UpdateFretEditWindowControls(unsigned long) (.cold.1)`<br>part of `0x1004e0d88` |
 | `0x100b1243c` | 36 | cold clone | file-local | `fcdlg::FCFretEditDlg::UpdateFretEditWindowControls(unsigned long) (.cold.2)`<br>part of `0x1004e0d88` |
 | `0x100b12460` | 36 | cold clone | file-local | `fcdlg::FCFretEditDlg::OnOK() (.cold.1)`<br>part of `0x1004e0f20` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102866eec` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TiXmlComment` | most functions of `TiXmlComment` are here |  | `12TiXmlComment` |
+| `0x102866efb` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TiXmlNode` | most functions of `TiXmlNode` are here |  | `9TiXmlNode` |
+| `0x102866f06` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TiXmlBase` | lies between data placed in this file (other evidence, “most functions of `TiXmlBase` are here”, pointed to range 429) |  | `9TiXmlBase` |
+| `0x102866f11` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TiXmlText` | most functions of `TiXmlText` are here |  | `9TiXmlText` |
+| `0x102866f1c` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TiXmlDeclaration` | most functions of `TiXmlDeclaration` are here |  | `16TiXmlDeclaration` |
+| `0x102866f2f` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TiXmlUnknown` | most functions of `TiXmlUnknown` are here |  | `12TiXmlUnknown` |
+| `0x102866f3e` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TiXmlElement` | most functions of `TiXmlElement` are here |  | `12TiXmlElement` |
+| `0x1028670f0` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::FCFretEditDlg` | most functions of `fcdlg::FCFretEditDlg` are here |  | `N5fcdlg13FCFretEditDlgE` |
+| `0x1028ed038` | 168 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TiXmlNode` | used by code in this file only | 2 functions (`TiXmlNode::TiXmlNode`, `TiXmlNode::~TiXmlNode`) | 1 group, 19 slots; see Classes |
+| `0x1028ed0e0` | 168 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TiXmlElement` | used by code in this file only | 2 functions (`TiXmlElement::TiXmlElement`, `TiXmlElement::~TiXmlElement`) | 1 group, 19 slots; see Classes |
+| `0x1028ed188` | 168 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TiXmlComment` | most functions of `TiXmlComment` are here | 2 functions (`TiXmlComment::Clone`, `TiXmlNode::Identify`) | 1 group, 19 slots; see Classes |
+| `0x1028ed230` | 176 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TiXmlDeclaration` | most functions of `TiXmlDeclaration` are here | 4 functions (`TiXmlDeclaration::TiXmlDeclaration`, `TiXmlDeclaration::Clone`, …) | 1 group, 20 slots; see Classes |
+| `0x1028ed2e0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TiXmlBase` | lies between data placed in this file (other evidence, “most functions of `TiXmlBase` are here”, pointed to range 429) |  | no base |
+| `0x1028ed2f0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TiXmlNode` | most functions of `TiXmlNode` are here |  | single base: `TiXmlBase` (public) |
+| `0x1028ed308` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TiXmlComment` | most functions of `TiXmlComment` are here |  | single base: `TiXmlNode` (public) |
+| `0x1028ed320` | 168 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TiXmlText` | used by code in this file only | 1 function (`TiXmlText::TiXmlText`) | 1 group, 19 slots; see Classes |
+| `0x1028ed3c8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TiXmlText` | most functions of `TiXmlText` are here |  | single base: `TiXmlNode` (public) |
+| `0x1028ed3e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TiXmlDeclaration` | most functions of `TiXmlDeclaration` are here |  | single base: `TiXmlNode` (public) |
+| `0x1028ed3f8` | 168 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TiXmlUnknown` | most functions of `TiXmlUnknown` are here | 2 functions (`TiXmlUnknown::Clone`, `TiXmlNode::Identify`) | 1 group, 19 slots; see Classes |
+| `0x1028ed4a0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TiXmlUnknown` | most functions of `TiXmlUnknown` are here |  | single base: `TiXmlNode` (public) |
+| `0x1028ed4b8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TiXmlElement` | most functions of `TiXmlElement` are here |  | single base: `TiXmlNode` (public) |
+| `0x1028ed4d0` | 616 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::FCFretEditDlg` | virtual functions of `fcdlg::FCFretEditDlg` are in this file | 2 functions (`fcdlg::FCFretEditDlg::FCFretEditDlg`, `fcdlg::FCFretEditDlg::~FCFretEditDlg`) | 1 group, 75 slots; see Classes |
+| `0x1028ed738` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::FCFretEditDlg` | most functions of `fcdlg::FCFretEditDlg` are here |  | single base: `fcdlg::FCFinaleDialog` (public) |
+| `0x102b75330` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::WordExtHandlesShown` | used only by code in this file | 2 functions (`ftool::lyric_tool::HideWordExtensionHandles`, `ftool::lyric_tool::ShowWordExtensionHandles`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b75338` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b75348` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75358` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75368` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75378` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75388` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75398` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b753a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b753b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b753c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b753d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b753e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b753f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75408` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75418` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75428` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75438` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75448` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75458` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75468` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75478` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b75488` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_FRETEDITDLG.CPP`) | zero-filled |
+| `0x102bc1758` | ≤ 24 | `__DATA,__common` | static member | hidden | `fcdlg::FCFretEditDlg::s_kFretboardIDToLockButtonIDMap` | used by code in this file only | 3 functions (`fcdlg::FCFretEditDlg::SetFretLockBitmap`, `fcdlg::FCFretEditDlg::GetFredboardIndexFromLockButtonID`, …) | zero-filled |
+| `0x102bc1770` | ≤ 24 | `__DATA,__common` | static member | hidden | `fcdlg::FCFretEditDlg::s_kFretboardIDToThumbnailIDMap` | used by code in this file only | 3 functions (`fcdlg::FCFretEditDlg::OnInitDialog`, `fcdlg::FCFretEditDlg::GetFredboardIndexFromThumbnailID`, …) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `TiXmlNode`
+
+Vtable `0x1028ed038`, 168 bytes, 1 group(s), 19 slot(s). Typeinfo: single base: `TiXmlBase` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TiXmlNode::~TiXmlNode()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 1 | function `TiXmlNode::~TiXmlNode()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 2 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 4 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 5 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 6 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 11 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 12 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 13 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 14 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 15 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 16 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 17 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 18 | external `___cxa_pure_virtual` |  |
+
+</details>
+### `TiXmlElement`
+
+Vtable `0x1028ed0e0`, 168 bytes, 1 group(s), 19 slot(s). Typeinfo: single base: `TiXmlNode` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TiXmlElement::~TiXmlElement()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 1 | function `TiXmlElement::~TiXmlElement()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 2 | function `TiXmlElement::Print(__sFILE*, int) const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 3 | function `TiXmlElement::Parse(char const*, TiXmlParsingData*, TiXmlEncoding)` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 4 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 11 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 12 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 13 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 14 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 15 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 16 | function `TiXmlElement::Clone() const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 17 | function `TiXmlElement::Accept(TiXmlVisitor*) const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 18 | function `TiXmlElement::StreamIn(std::__1::basic_istream<char, std::__1::char_traits<char>>*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)` | [429](429-JuceAudioRecorder.cpp.md) |
+
+</details>
+### `TiXmlComment`
+
+Vtable `0x1028ed188`, 168 bytes, 1 group(s), 19 slot(s). Typeinfo: single base: `TiXmlNode` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TiXmlComment::~TiXmlComment()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 1 | function `TiXmlComment::~TiXmlComment()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 2 | function `TiXmlComment::Print(__sFILE*, int) const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 3 | function `TiXmlComment::Parse(char const*, TiXmlParsingData*, TiXmlEncoding)` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 4 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 5 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 6 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 11 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 12 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 13 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 14 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 15 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 16 | function `TiXmlComment::Clone() const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 17 | function `TiXmlComment::Accept(TiXmlVisitor*) const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 18 | function `TiXmlComment::StreamIn(std::__1::basic_istream<char, std::__1::char_traits<char>>*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)` | [429](429-JuceAudioRecorder.cpp.md) |
+
+</details>
+### `TiXmlDeclaration`
+
+Vtable `0x1028ed230`, 176 bytes, 1 group(s), 20 slot(s). Typeinfo: single base: `TiXmlNode` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TiXmlDeclaration::~TiXmlDeclaration()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 1 | function `TiXmlDeclaration::~TiXmlDeclaration()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 2 | function `TiXmlDeclaration::Print(__sFILE*, int) const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 3 | function `TiXmlDeclaration::Parse(char const*, TiXmlParsingData*, TiXmlEncoding)` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 4 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 5 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 6 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 10 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 11 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 12 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 13 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 14 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 15 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 16 | function `TiXmlDeclaration::Clone() const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 17 | function `TiXmlDeclaration::Accept(TiXmlVisitor*) const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 18 | function `TiXmlDeclaration::StreamIn(std::__1::basic_istream<char, std::__1::char_traits<char>>*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 19 | function `TiXmlDeclaration::Print(__sFILE*, int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*) const` | [287](287-FRETEDITDLG.CPP.md) |
+
+</details>
+### `TiXmlText`
+
+Vtable `0x1028ed320`, 168 bytes, 1 group(s), 19 slot(s). Typeinfo: single base: `TiXmlNode` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TiXmlComment::~TiXmlComment()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 1 | function `TiXmlComment::~TiXmlComment()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 2 | function `TiXmlText::Print(__sFILE*, int) const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 3 | function `TiXmlText::Parse(char const*, TiXmlParsingData*, TiXmlEncoding)` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 4 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 5 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 6 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 7 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 11 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 12 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 13 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 15 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 16 | function `TiXmlText::Clone() const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 17 | function `TiXmlText::Accept(TiXmlVisitor*) const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 18 | function `TiXmlText::StreamIn(std::__1::basic_istream<char, std::__1::char_traits<char>>*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)` | [429](429-JuceAudioRecorder.cpp.md) |
+
+</details>
+### `TiXmlUnknown`
+
+Vtable `0x1028ed3f8`, 168 bytes, 1 group(s), 19 slot(s). Typeinfo: single base: `TiXmlNode` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TiXmlComment::~TiXmlComment()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 1 | function `TiXmlComment::~TiXmlComment()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 2 | function `TiXmlUnknown::Print(__sFILE*, int) const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 3 | function `TiXmlUnknown::Parse(char const*, TiXmlParsingData*, TiXmlEncoding)` | [429](429-JuceAudioRecorder.cpp.md) |
+| 0 (0) | 4 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 5 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 6 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 7 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 8 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 10 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 11 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 12 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 15 | function `DialogControllerBase::beginEdit()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 16 | function `TiXmlUnknown::Clone() const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 17 | function `TiXmlUnknown::Accept(TiXmlVisitor*) const` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 18 | function `TiXmlUnknown::StreamIn(std::__1::basic_istream<char, std::__1::char_traits<char>>*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>*)` | [429](429-JuceAudioRecorder.cpp.md) |
+
+</details>
+### `fcdlg::FCFretEditDlg`
+
+Vtable `0x1028ed4d0`, 616 bytes, 1 group(s), 75 slot(s). Typeinfo: single base: `fcdlg::FCFinaleDialog` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::FCFretEditDlg::~FCFretEditDlg()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 1 | function `fcdlg::FCFretEditDlg::~FCFretEditDlg()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 2 | function `fcdlg::FCMacDialog::DoModal()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::FCMacDialog::DoModeless(EWND)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 4 | function `fcdlg::FCMacDialog::EndModeless()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 5 | function `fcdlg::FCFretEditDlg::OnCancel()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 6 | function `fcdlg::FCFretEditDlg::OnOK()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 7 | function `fcdlg::FCFretEditDlg::OnInitDialog()` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 8 | function `fcdlg::FCFretEditDlg::OnWM_COMMAND(int, int, long, long)` | [287](287-FRETEDITDLG.CPP.md) |
+| 0 (0) | 9 | function `fcdlg::FCMacDialog::OnMacPreDestroy(long)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 10 | function `fcdlg::FCMacDialog::OnMSG(unsigned int, long, long)` | [2](002-findata.cpp.md) |
+| 0 (0) | 11 | function `fcdlg::FCMacDialog::DoDataExchange(void*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 12 | function `fcdlg::FCMacDialog::IsCheckboxChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 13 | function `fcdlg::FCMacDialog::IsRadioButtonChecked(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 14 | function `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 15 | function `fcdlg::FCMacDialog::CheckFCDlgRadioButton(short, short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 16 | function `fcdlg::FCMacDialog::CheckFCDlgButton(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 17 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 18 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, char const*, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 19 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 20 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, FinUString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 21 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 22 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, icu::UnicodeString const&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 23 | function `fcdlg::FCFinaleDialog::SetFCDlgItemText(short, __CFString const*)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 24 | function `fcdlg::FCFinaleDialog::GetFCDlgItem(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 25 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, char*, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 26 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, unsigned short*, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 27 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 28 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, FinUString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 29 | function `fcdlg::FCFinaleDialog::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 30 | function `fcdlg::FCFinaleDialog::GetFCDlgItemChar(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 31 | function `fcdlg::FCFinaleDialog::GetFCDlgItemCharForFont(short, short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 32 | function `fcdlg::FCFinaleDialog::SetFCDlgItemChar(short, unsigned int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 33 | function `fcdlg::FCFinaleDialog::SetFCDlgItemCharForFont(short, unsigned int, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 34 | function `fcdlg::FCMacDialog::EnableFCDlgItem(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 35 | function `fcdlg::FCFinaleDialog::SetFCDlgItemBlank(short, bool)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 36 | function `fcdlg::FCFinaleDialog::IsFCDlgItemBlank(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 37 | function `fcdlg::FCFinaleDialog::WhichRadioIsChecked(short, short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 38 | function `fcdlg::FCFinaleDialog::SetFCDlgFocus(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 39 | function `fcdlg::FCFinaleDialog::ResetFCDlgButton(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 40 | function `fcdlg::FCFinaleDialog::SetFCDlgButton(short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 41 | function `fcdlg::FCFinaleDialog::GetFCDlgItemTwobyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 42 | function `fcdlg::FCFinaleDialog::SetFCDlgItemTwobyte(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 43 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUtwobyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 44 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUtwobyte(short, unsigned short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 45 | function `fcdlg::FCFinaleDialog::GetFCDlgItemFourbyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 46 | function `fcdlg::FCFinaleDialog::SetFCDlgItemFourbyte(short, int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 47 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUfourbyte(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 48 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUfourbyte(short, unsigned int)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 49 | function `fcdlg::FCFinaleDialog::GetFCDlgItemFloat(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 50 | function `fcdlg::FCFinaleDialog::SetFCDlgItemFloat(short, float, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 51 | function `fcdlg::FCFinaleDialog::GetFCDlgItemDouble(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 52 | function `fcdlg::FCFinaleDialog::SetFCDlgItemDouble(short, double, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 53 | function `fcdlg::FCFinaleDialog::GetFCDlgItemTextLength(short) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 54 | function `fcdlg::FCFinaleDialog::SetFCDlgItemTextLimit(short, short)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 55 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUser(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 56 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu32(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 57 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEvpu16(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 58 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix32(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 59 | function `fcdlg::FCFinaleDialog::GetFCDlgItemUserEfix16(short, EUNIT) const` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 60 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUser(short, double, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 61 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 62 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 63 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix32(short, int, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 64 | function `fcdlg::FCFinaleDialog::SetFCDlgItemUserEfix16(short, short, EUNIT)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 65 | function `fcdlg::FCFinaleDialog::GetControlRect(short, EHRECT&)` | [32](032-UDOCUMENT.CPP.md) |
+| 0 (0) | 66 | function `fcdlg::FCFinaleDialog::ShowFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 67 | function `fcdlg::FCFinaleDialog::HideFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 68 | function `fcdlg::FCFinaleDialog::ShowHideFCDlgControl(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 69 | function `fcdlg::FCFinaleDialog::UpdateFCDlgControl(short, bool, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 70 | function `fcdlg::FCFinaleDialog::DisableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 71 | function `fcdlg::FCFinaleDialog::EnableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 72 | function `fcdlg::FCFinaleDialog::SetFCDlgControlState(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 73 | function `fcdlg::FCFinaleDialog::DestroyFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 74 | function `fcdlg::FCFinaleDialog::IsFCDlgItemEnabled(short)` | [32](032-UDOCUMENT.CPP.md) |
+
+</details>

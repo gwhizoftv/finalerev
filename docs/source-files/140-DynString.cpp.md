@@ -13,6 +13,9 @@
 | Linkage | hidden 66, file-local 4 |
 | Main owners | `DynString` 47, `fcdlg::LoginPropertyPageLayout` 8, `DynStringArray` 7, (unqualified) 4, `fcdlg::ConfirmPromptPropertyPageLayout` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 10 objects: file-local static 1, qualified variable 1, typeinfo 3, typeinfo name 3, vtable 2 |
+| Data bytes | 182 exact, plus at most 40 more |
+| Exception tables | 22 (660 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -90,3 +93,49 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10026a504` | 20 | destructor | hidden | `DynStringArray::~DynStringArray()` |
 | `0x10026a518` | 140 | destructor | hidden | `DynStringArray::~DynStringArray()` |
 | `0x10026a5a4` | 96 | static initializer | file-local | `__GLOBAL__sub_I_DynString.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285bb68` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::LoginPropertyPageLayout` | most functions of `fcdlg::LoginPropertyPageLayout` are here |  | `N5fcdlg23LoginPropertyPageLayoutE` |
+| `0x10285bbc1` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for DynString` | most functions of `DynString` are here |  | `9DynString` |
+| `0x10285bbcc` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for DynStringArray` | most functions of `DynStringArray` are here |  | `14DynStringArray` |
+| `0x1028dba38` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::LoginPropertyPageLayout` | most functions of `fcdlg::LoginPropertyPageLayout` are here |  | single base: `fcdlg::MusicSharingPropertyPageLayout` (public) |
+| `0x1028dba50` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for DynString` | used by code in this file only | 20 functions (`DynString::DynString`, `DynString::~DynString`, …) | 1 group, 2 slots; see Classes |
+| `0x1028dba70` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for DynStringArray` | virtual functions of `DynStringArray` are in this file | 4 functions (`scoremerger::MergerCore::MergerCore`, `DynStringArray::DynStringArray`, …) | 1 group, 2 slots; see Classes |
+| `0x1028dba90` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for DynString` | most functions of `DynString` are here |  | no base |
+| `0x1028dbaa0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for DynStringArray` | most functions of `DynStringArray` are here |  | no base |
+| `0x102955048` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `DynString::shiftJISThreshold_` | used by code in this file only | 1 function (`DynString::isShiftJIS`): read 4 at +0x0 |  |
+| `0x1029ea3a0` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_DynString.cpp`): write 8 at +0x0; write 4 at +0x8; write 8 at +0x10; write 2 at +0x18 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `DynString`
+
+Vtable `0x1028dba50`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `DynString::~DynString()` | [140](140-DynString.cpp.md) |
+| 0 (0) | 1 | function `DynString::~DynString()` | [140](140-DynString.cpp.md) |
+
+</details>
+### `DynStringArray`
+
+Vtable `0x1028dba70`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `DynStringArray::~DynStringArray()` | [140](140-DynString.cpp.md) |
+| 0 (0) | 1 | function `DynStringArray::~DynStringArray()` | [140](140-DynString.cpp.md) |
+
+</details>

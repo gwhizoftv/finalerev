@@ -13,6 +13,9 @@
 | Linkage | hidden 45, file-local 8 |
 | Main owners | `MeasNumbIndivPos` 14, `humanplayback::HP_DataFetcher_Shape` 6, `BestOctaveCalculator` 6, `FinVector<OctaveVariance>` 6, `std::__1` 5 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 26 objects: file-local static 1, function-local static 5, guard variable 2, qualified variable 4, static member 3, typeinfo 4, typeinfo name 4, vtable 3 |
+| Data bytes | 329 exact, plus at most 321 more |
+| Exception tables | 14 (632 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -73,3 +76,80 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1006878f8` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(MeasNumbIndivPos&, MeasNumbIndivPos&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(MeasNumbIndivPos&, MeasNumbIndivPos&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(MeasNumbIndivPos&, MeasNumbIndivPos&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(MeasNumbIndivPos&, MeasNumbIndivPos&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(MeasNumbIndivPos&, MeasNumbIndivPos&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
 | `0x100687964` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(MeasNumbIndivPos&, MeasNumbIndivPos&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(MeasNumbIndivPos&, MeasNumbIndivPos&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x1006879b0` | 456 | static initializer | file-local | `__GLOBAL__sub_I_MeasNumbIndivPosMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286cc1f` | 40 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for humanplayback::HP_DataFetcher_Shape` | most functions of `humanplayback::HP_DataFetcher_Shape` are here |  | `N13humanplayback20HP_DataFetcher_ShapeE` |
+| `0x10286cc47` | 45 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for humanplayback::HP_DataFetcher_Shape_Base` | lies between data placed in this file |  | `N13humanplayback25HP_DataFetcher_Shape_BaseE` |
+| `0x10286cc74` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for BestOctaveCalculator` | most functions of `BestOctaveCalculator` are here |  | `20BestOctaveCalculator` |
+| `0x10286cc8b` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<OctaveVariance>` | most functions of `FinVector<OctaveVariance>` are here |  | `9FinVectorI14OctaveVarianceE` |
+| `0x10286cca8` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 2 functions (`ForceHideMarkup::CreateMarkupMap`, `MeasNumbIndivPos::CreateMarkupMap`) |  |
+| `0x1028f8610` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for humanplayback::HP_DataFetcher_Shape` | used by code in this file only | 3 functions (`humanplayback::HP_DataFetcher_Shape::HP_DataFetcher_Shape`, `humanplayback::HP_DataFetcher_Shape::~HP_DataFetcher_Shape`, …) | 1 group, 4 slots; see Classes |
+| `0x1028f8640` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for humanplayback::HP_DataFetcher_Shape_Base` | lies between data placed in this file |  | no base |
+| `0x1028f8650` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for humanplayback::HP_DataFetcher_Shape` | most functions of `humanplayback::HP_DataFetcher_Shape` are here |  | single base: `humanplayback::HP_DataFetcher_Shape_Base` (public) |
+| `0x1028f8668` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for BestOctaveCalculator` | used by code in this file only | 4 functions (`FCRangeCheck::TransposeToBestOctave`, `BestOctaveCalculator::~BestOctaveCalculator`, …) | 1 group, 2 slots; see Classes |
+| `0x1028f8688` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for BestOctaveCalculator` | most functions of `BestOctaveCalculator` are here |  | no base |
+| `0x1028f8698` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<OctaveVariance>` | used by code in this file only | 6 functions (`FCRangeCheck::TransposeToBestOctave`, `BestOctaveCalculator::~BestOctaveCalculator`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f86c0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<OctaveVariance>` | most functions of `FinVector<OctaveVariance>` are here |  | no base |
+| `0x102959190` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `gAutoTransposeToRange` | used only by code in this file | 4 functions (`FCRangeCheck::TransposeToBestOctaveWithUUID`, `GetAutoTransposeToRange`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x102959194` | ≤ 12 | `__DATA,__data` | function-local static | hidden | `FinVector<OctaveVariance>::operator[](int)::dummy` | static in `FinVector<OctaveVariance>::operator[](int)` | 1 function (`FinVector<OctaveVariance>::operator[]`): write 8 at +0x0 |  |
+| `0x1029591a0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<OctaveVariance>::operator[](int)::dummy` | static in `FinVector<OctaveVariance>::operator[](int)` | 1 function (`FinVector<OctaveVariance>::operator[]`) |  |
+| `0x1029591a8` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<OctaveVariance>::operator[](int) const::dummy` | static in `FinVector<OctaveVariance>::operator[](int) const` | 1 function (`FinVector<OctaveVariance>::operator[]`): write 8 at +0x0 |  |
+| `0x1029591b0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<OctaveVariance>::operator[](int) const::dummy` | static in `FinVector<OctaveVariance>::operator[](int) const` | 1 function (`FinVector<OctaveVariance>::operator[]`) |  |
+| `0x1029591b8` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `MeasNumbIndivPos::loadMask` | used by code in this file only | 2 functions (`MeasNumbIndivPos::CreateMeasNumbIndivPos`, `MeasNumbIndivPos::GetMarkupText`): read 8 at +0x0 | 1 pointer: +0x0 function `MeasNumbIndivPos::LoadMask(MeasNumbIndivPos&, short, short, short, short)` |
+| `0x102b7e1f8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ForceHideNormal` | used only by code in this file | 3 functions (`ForceHideMarkup::CreateMarkupMap`, `ForceHideMarkup::GetMarkupTextFromForceHide`, …) | zero-filled |
+| `0x102b7e218` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ForceHideHide` | used only by code in this file | 3 functions (`ForceHideMarkup::CreateMarkupMap`, `ForceHideMarkup::GetMarkupTextFromForceHide`, …) | zero-filled |
+| `0x102b7e238` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::ForceHideForce` | used only by code in this file | 3 functions (`ForceHideMarkup::CreateMarkupMap`, `ForceHideMarkup::GetMarkupTextFromForceHide`, …) | zero-filled |
+| `0x102bc37f0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `MeasNumbIndivPosTags::instance` | used by code in this file only | 1 function (`MeasNumbIndivPosTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc37f8` | ≤ 24 | `__DATA,__common` | static member | hidden | `ForceHideMarkup::m_markupMap` | used by code in this file only | 2 functions (`MeasNumbIndivPos::SetForceHide`, `__GLOBAL__sub_I_MeasNumbIndivPosMarkup.cpp`) | zero-filled |
+| `0x102bc3810` | ≤ 48 | `__DATA,__common` | static member | hidden | `ForceHideMarkup::m_markupEnumReader` | most functions of `ForceHideMarkup` are here | 3 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `MeasNumbIndivPos::SetForceHide`, …) | zero-filled |
+| `0x102bc3840` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `MeasNumbIndivPos::markupReader` | lies between data placed in this file (other evidence, “most functions of `MeasNumbIndivPos` are here”, pointed to range 442) | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `MeasNumbIndivPos::CreateMeasNumbIndivPos`, …) | zero-filled |
+| `0x102bc3888` | ≤ 24 | `__DATA,__common` | static member | hidden | `MeasNumbIndivPos::m_markupMap` | used by code in this file only | 2 functions (`MeasNumbIndivPos::GetMeasNumbIndivPosSetterFromTag`, `__GLOBAL__sub_I_MeasNumbIndivPosMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `humanplayback::HP_DataFetcher_Shape`
+
+Vtable `0x1028f8610`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `humanplayback::HP_DataFetcher_Shape_Base` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `humanplayback::HP_DataFetcher_Shape::~HP_DataFetcher_Shape()` | [387](387-MeasNumbIndivPosMarkup.cpp.md) |
+| 0 (0) | 1 | function `humanplayback::HP_DataFetcher_Shape::~HP_DataFetcher_Shape()` | [387](387-MeasNumbIndivPosMarkup.cpp.md) |
+| 0 (0) | 2 | function `humanplayback::HP_DataFetcher_Shape::LoadGraphicsPath(short)` | [387](387-MeasNumbIndivPosMarkup.cpp.md) |
+| 0 (0) | 3 | function `humanplayback::HP_DataFetcher_Shape::ShapeIncludesSymbol(unsigned short, short, bool)` | [387](387-MeasNumbIndivPosMarkup.cpp.md) |
+
+</details>
+### `BestOctaveCalculator`
+
+Vtable `0x1028f8668`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BestOctaveCalculator::~BestOctaveCalculator()` | [387](387-MeasNumbIndivPosMarkup.cpp.md) |
+| 0 (0) | 1 | function `BestOctaveCalculator::~BestOctaveCalculator()` | [387](387-MeasNumbIndivPosMarkup.cpp.md) |
+
+</details>
+### `FinVector<OctaveVariance>`
+
+Vtable `0x1028f8698`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<OctaveVariance>::~FinVector()` | [387](387-MeasNumbIndivPosMarkup.cpp.md) |
+| 0 (0) | 1 | function `FinVector<OctaveVariance>::~FinVector()` | [387](387-MeasNumbIndivPosMarkup.cpp.md) |
+| 0 (0) | 2 | function `FinVector<OctaveVariance>::SetSize(int)` | [387](387-MeasNumbIndivPosMarkup.cpp.md) |
+
+</details>

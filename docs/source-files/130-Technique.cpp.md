@@ -13,6 +13,9 @@
 | Linkage | hidden 58, file-local 2 |
 | Main owners | `humanplayback::TechniqueDefinition` 27, `humanplayback::TechniqueContext` 16, `FC_HPTechnique_Data` 9, `HPTechniqueName` 3, `HPTechniqueFilter` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 7 objects: file-local static 1, typeinfo 2, typeinfo name 2, vtable 2 |
+| Data bytes | 171 exact, plus at most 32 more |
+| Exception tables | 10 (932 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -80,3 +83,46 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10024d7b8` | 4 | constructor | hidden | `HPTechniqueFilter::HPTechniqueFilter(unsigned short, unsigned short)` |
 | `0x10024d7bc` | 16 | method | hidden | `HPTechniqueFilter::SaveHPTechniqueFilter(unsigned short, unsigned short)` |
 | `0x10024d7cc` | 60 | static initializer | file-local | `__GLOBAL__sub_I_Technique.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285b882` | 39 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for humanplayback::TechniqueDefinition` | most functions of `humanplayback::TechniqueDefinition` are here |  | `N13humanplayback19TechniqueDefinitionE` |
+| `0x10285b8a9` | 36 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for humanplayback::TechniqueContext` | most functions of `humanplayback::TechniqueContext` are here |  | `N13humanplayback16TechniqueContextE` |
+| `0x1028db128` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for humanplayback::TechniqueDefinition` | used by code in this file only | 4 functions (`humanplayback::TechniqueDefinition::TechniqueDefinition`, `humanplayback::TechniqueDefinition::TechniqueDefinition`, …) | 1 group, 2 slots; see Classes |
+| `0x1028db148` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for humanplayback::TechniqueContext` | used by code in this file only | 3 functions (`humanplayback::TechniqueContext::TechniqueContext`, `humanplayback::TechniqueContext::~TechniqueContext`, …) | 1 group, 2 slots; see Classes |
+| `0x1028db168` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for humanplayback::TechniqueDefinition` | most functions of `humanplayback::TechniqueDefinition` are here |  | no base |
+| `0x1028db178` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for humanplayback::TechniqueContext` | most functions of `humanplayback::TechniqueContext` are here |  | no base |
+| `0x1029e9c28` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_Technique.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `humanplayback::TechniqueDefinition`
+
+Vtable `0x1028db128`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `humanplayback::TechniqueDefinition::~TechniqueDefinition()` | [130](130-Technique.cpp.md) |
+| 0 (0) | 1 | function `humanplayback::TechniqueDefinition::~TechniqueDefinition()` | [130](130-Technique.cpp.md) |
+
+</details>
+### `humanplayback::TechniqueContext`
+
+Vtable `0x1028db148`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `humanplayback::TechniqueContext::~TechniqueContext()` | [130](130-Technique.cpp.md) |
+| 0 (0) | 1 | function `humanplayback::TechniqueContext::~TechniqueContext()` | [130](130-Technique.cpp.md) |
+
+</details>

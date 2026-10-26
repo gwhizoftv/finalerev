@@ -13,6 +13,9 @@
 | Linkage | hidden 49, file-local 1 |
 | Main owners | `RepeatBack` 35, `FCEditableTable` 11, (unqualified) 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 9 objects: file-local static 1, function-local static 1, guard variable 1, typeinfo 3, typeinfo name 2, vtable 1 |
+| Data bytes | 135 exact, plus at most 72 more |
+| Exception tables | 6 (184 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -70,3 +73,37 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100224040` | 24 | C++ function | hidden | `operator!=(RepeatBack const&, RepeatBack const&)` |
 | `0x100224058` | 64 | C++ function | hidden | `operator==(RepeatBack const&, RepeatBack const&)` |
 | `0x100224098` | 72 | static initializer | file-local | `__GLOBAL__sub_I_RepeatBack.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285b3f9` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FCEditableTable` | most functions of `FCEditableTable` are here |  | `15FCEditableTable` |
+| `0x10285b40b` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for RepeatBack` | most functions of `RepeatBack` are here |  | `10RepeatBack` |
+| `0x1028d9af8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FCEditableTable` | most functions of `FCEditableTable` are here |  | single base: `UDlgTable` (public) |
+| `0x1028d9b10` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for RepeatBack` | virtual functions of `RepeatBack` are in this file | 14 functions (`RepeatBack::RepeatBack`, `RepeatBack::RepeatBack`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d9b38` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for SEPARATE_USER` | lies between data placed in this file |  | no base |
+| `0x1028d9b48` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for RepeatBack` | most functions of `RepeatBack` are here |  | single base: `SEPARATE_USER` (public) |
+| `0x1029e9128` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `FinEditDlgTableItemDataCallback(FCEditableTable*, int, int, unsigned int)::origStr` | static in `FinEditDlgTableItemDataCallback(FCEditableTable*, int, int, unsigned int)` | 1 function (`FinEditDlgTableItemDataCallback`) | zero-filled |
+| `0x1029e9148` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for FinEditDlgTableItemDataCallback(FCEditableTable*, int, int, unsigned int)::origStr` | static in `FinEditDlgTableItemDataCallback(FCEditableTable*, int, int, unsigned int)` | 1 function (`FinEditDlgTableItemDataCallback`) | zero-filled |
+| `0x1029e9150` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RepeatBack.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `RepeatBack`
+
+Vtable `0x1028d9b10`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `SEPARATE_USER` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `RepeatBack::IsIndividualPositioningLinked(short, short) const` | [123](123-RepeatBack.cpp.md) |
+
+</details>

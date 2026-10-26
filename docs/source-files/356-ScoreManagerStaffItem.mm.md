@@ -13,6 +13,10 @@
 | Linkage | file-local 57 |
 | Main owners | `ScoreManagerItem` 25, `ScoreManagerInstrumentItem` 10, `ScoreManagerInstrumentChangeItem` 9, `ScoreManagerStaffItem` 8, `ScoreManagerLayerItem` 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 1 object: file-local static 1 |
+| Data bytes | 0 exact, plus at most 24 more |
+| Exception tables | 0 (0 bytes) |
+| Objective-C metadata | `ScoreManagerItem` 7, `ScoreManagerInstrumentItem` 4, `ScoreManagerStaffItem` 4, `ScoreManagerLayerItem` 4, `ScoreManagerInstrumentChangeItem` 4 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -77,3 +81,11 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100619e64` | 12 | Objective-C method | file-local | `-[ScoreManagerLayerItem layerNode]` |
 | `0x100619e70` | 8 | Objective-C method | file-local | `-[ScoreManagerLayerItem isPlaybackChangeAllowed]` |
 | `0x100619e78` | 72 | static initializer | file-local | `__GLOBAL__sub_I_ScoreManagerStaffItem.mm` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102b7aee8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_ScoreManagerStaffItem.mm`) | zero-filled |

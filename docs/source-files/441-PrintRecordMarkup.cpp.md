@@ -13,6 +13,9 @@
 | Linkage | hidden 91, file-local 22 |
 | Main owners | `FinINIFile` 23, `edlg` 17, `std::__1` 14, `std::__1::deque<std::__1::pair<FinUString, FinUString>, std::__1::allocator<std::__1::pair<FinUString, FinUString>>>` 11, `PrintRecord` 9 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 10 objects: file-local static 1, function-local static 2, qualified variable 3, static member 1, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 69 exact, plus at most 115 more |
+| Exception tables | 39 (1,224 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -133,3 +136,38 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10075a460` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PrintRecord&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PrintRecord&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
 | `0x10075a4ac` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x10075a52c` | 184 | static initializer | file-local | `__GLOBAL__sub_I_PrintRecordMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286f830` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `bomChar` | used only by code in this file | 1 function (`FinINIFile::WriteFileToDisk`) |  |
+| `0x10286f832` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinINIFile` | most functions of `FinINIFile` are here |  | `10FinINIFile` |
+| `0x10286f83f` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`PrintRecord::CreateMarkupMap`) |  |
+| `0x1028fda70` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinINIFile` | used by code in this file only | 2 functions (`FinINIFile::FinINIFile`, `FinINIFile::~FinINIFile`) | 1 group, 3 slots; see Classes |
+| `0x1028fda98` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinINIFile` | most functions of `FinINIFile` are here |  | no base |
+| `0x102b8d540` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundLength` | used only by code in this file | 2 functions (`PrintRecord::SetLength`, `PrintRecord::CreatePrintRecord`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b8d541` | ≤ 7 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundData` | used only by code in this file | 2 functions (`PrintRecord::SetData`, `PrintRecord::CreatePrintRecord`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc4570` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `PrintRecordTags::instance` | used by code in this file only | 1 function (`PrintRecordTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc4578` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `PrintRecord::markupReader` | most functions of `PrintRecord` are here | 3 functions (`MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `PrintRecord::CreatePrintRecord`, …) | zero-filled |
+| `0x102bc45c0` | ≤ 24 | `__DATA,__common` | static member | hidden | `PrintRecord::m_markupMap` | used by code in this file only | 2 functions (`PrintRecord::GetPrintRecordSetterFromTag`, `__GLOBAL__sub_I_PrintRecordMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinINIFile`
+
+Vtable `0x1028fda70`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinINIFile::~FinINIFile()` | [441](441-PrintRecordMarkup.cpp.md) |
+| 0 (0) | 1 | function `FinINIFile::~FinINIFile()` | [441](441-PrintRecordMarkup.cpp.md) |
+| 0 (0) | 2 | function `FinINIFile::WriteFileToDisk()` | [441](441-PrintRecordMarkup.cpp.md) |
+
+</details>

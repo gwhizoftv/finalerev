@@ -13,6 +13,9 @@
 | Linkage | hidden 69, file-local 12 |
 | Main owners | `MusicViewProperties` 61, (unqualified) 16, `ftool::FinaleTool` 3, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 15 (680 bytes) |
+| Data placed here | 29 objects: file-local static 27, function-local static 2 |
+| Data bytes | 0 exact, plus at most 408 more |
+| Exception tables | 25 (1,604 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -106,7 +109,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b08408` | 36 | cold clone | file-local | `MusicViewProperties::ScaleScrollers() (.cold.1)`<br>part of `0x1000d6bb0` |
 | `0x100b0842c` | 64 | cold clone | file-local | `MusicViewProperties::DoBookmark(BOOKMARK const&) (.cold.1)`<br>part of `0x1000d7910` |
@@ -123,3 +126,39 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b08644` | 36 | cold clone | file-local | `MusicViewProperties::GetStackBottom() const (.cold.1)`<br>part of `0x1000d8f64` |
 | `0x100b08668` | 36 | cold clone | file-local | `MusicViewProperties::RefreshForPartIDChange(short, short) (.cold.1)`<br>part of `0x1000da5bc` |
 | `0x100b0868c` | 36 | cold clone | file-local | `MusicViewProperties::ScaleVerticalScrollMax() (.cold.1)`<br>part of `0x1000dab80` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102961688` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961698` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029616a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029616b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029616c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029616d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029616e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029616f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961708` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961718` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961728` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961738` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961748` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961758` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961768` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961778` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961788` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961798` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029617a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029617b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029617c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029617d8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `DefWinBackgroundColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0 | zero-filled |
+| `0x1029617e0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `DefPaperBackgroundColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`): write 8 at +0x0 | zero-filled |
+| `0x1029617e8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_UMUSICVIEW.CPP`) | zero-filled |
+| `0x102961800` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `MusicViewProperties::ConvertToolShortcutKey(unsigned short, bool)::shortcutChars` | static in `MusicViewProperties::ConvertToolShortcutKey(unsigned short, bool)` | 1 function (`MusicViewProperties::ConvertToolShortcutKey`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102961808` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `MusicViewProperties::ConvertToolShortcutKey(unsigned short, bool)::shortcutOptChars` | static in `MusicViewProperties::ConvertToolShortcutKey(unsigned short, bool)` | 1 function (`MusicViewProperties::ConvertToolShortcutKey`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102961810` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `lastKeydownEventTime` | used only by code in this file | 2 functions (`MusicViewProperties::KeyDownForNonEditText`, `GetKeydownMessageTime`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102961818` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `CurrentCharCount` | used only by code in this file | 3 functions (`MusicViewProperties::KeyDownForNonEditText`, `SetCurrentCharCount`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x10296181c` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `CurrentCharIndex` | used only by code in this file | 3 functions (`MusicViewProperties::KeyDownForNonEditText`, `SetCurrentCharIndex`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |

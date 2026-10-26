@@ -13,6 +13,9 @@
 | Linkage | hidden 29, file-local 6 |
 | Main owners | `NoteAlterBase` 17, `TENTRY` 8, `std::__1` 4, (unqualified) 2, `NoteAlterTags` 2 |
 | Cold parts at the end of the code | 2 (104 bytes) |
+| Data placed here | 5 objects: qualified variable 4, static member 1 |
+| Data bytes | 0 exact, plus at most 113 more |
+| Exception tables | 9 (496 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -60,7 +63,19 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b113bc` | 52 | cold clone | file-local | `TENTRY::adjstemhi() const (.cold.1)`<br>part of `0x10047ead8` |
 | `0x100b113f0` | 52 | cold clone | file-local | `TENTRY::adjstemlo() const (.cold.1)`<br>part of `0x10047ec04` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286607d` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`NoteAlterBase::CreateMarkupMap`) |  |
+| `0x102957f38` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `NoteAlterBase::loadMask` | used by code in this file only | 2 functions (`NoteAlterBase::CreateNoteAlter`, `NoteAlterBase::GetMarkupText`): read 8 at +0x0 | 1 pointer: +0x0 function `NoteAlterBase::LoadMask(NoteAlterBase&, int, short, short)` |
+| `0x102bc1018` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `NoteAlterTags::instance` | most functions of `NoteAlterTags` are here | 2 functions (`NoteAlterTags::GetInstance`, `MeasNumbRegion::FX_LoadEData`): read 8 at +0x0; write 8 at +0x0; read 8 at +0x2 | zero-filled |
+| `0x102bc1020` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `NoteAlterBase::markupReader` | lies between data placed in this file (other evidence, “most functions of `NoteAlterBase` are here”, pointed to range 233) | 4 functions (`NoteAlterBase::CreateNoteAlter`, `__GLOBAL__sub_I_NoteAlterMarkup.cpp`, …): read 4 at +0x2 | zero-filled |
+| `0x102bc1068` | ≤ 24 | `__DATA,__common` | static member | hidden | `NoteAlterBase::m_markupMap` | used by code in this file only | 2 functions (`NoteAlterBase::GetNoteAlterSetterFromTag`, `__GLOBAL__sub_I_NoteAlterMarkup.cpp`) | zero-filled |

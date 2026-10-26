@@ -13,6 +13,9 @@
 | Linkage | hidden 60, file-local 22 |
 | Main owners | (unqualified) 47, `ftool::PageLayoutTool` 14, `SpeedyTgraf` 10, `PAGESPEC_AUXDATA` 3, `LayoutDragger` 2 |
 | Cold parts at the end of the code | 32 (1,152 bytes) |
+| Data placed here | 52 objects: file-local static 38, function-local static 3, typeinfo 4, typeinfo name 3, vtable 4 |
+| Data bytes | 994 exact, plus at most 436 more |
+| Exception tables | 25 (2,156 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -107,7 +110,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b15698` | 36 | cold clone | file-local | `SpeedyTgraf::DrawTopLayer(short, short, short, double) (.cold.1)`<br>part of `0x10062d44c` |
 | `0x100b156bc` | 36 | cold clone | file-local | `SpeedyTgraf::DrawTopLayer(short, short, short, double) (.cold.2)`<br>part of `0x10062d44c` |
@@ -141,3 +144,203 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b15aac` | 36 | cold clone | file-local | `InsertSystems() (.cold.1)`<br>part of `0x100632f4c` |
 | `0x100b15ad0` | 36 | cold clone | file-local | `LayoutDragger::LayoutDragger(ECNTL, PAGELAYOUT_ON_SCORE_STUFF*) (.cold.1)`<br>part of `0x100634580` |
 | `0x100b15af4` | 36 | cold clone | file-local | `RemoveManualPositioning() (.cold.1)`<br>part of `0x100634638` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286bfb9` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PAGESPEC_AUXDATA` | most functions of `PAGESPEC_AUXDATA` are here |  | `16PAGESPEC_AUXDATA` |
+| `0x10286bfcc` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for STAFFSYSTEM_AUXDATA` | most functions of `STAFFSYSTEM_AUXDATA` are here |  | `19STAFFSYSTEM_AUXDATA` |
+| `0x10286bfe2` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::PageLayoutTool` | most functions of `ftool::PageLayoutTool` are here |  | `N5ftool14PageLayoutToolE` |
+| `0x1028f4f58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PAGESPEC_AUXDATA` | used by code in this file only | 2 functions (`LayoutDragger::UpdateTrackMouseCallback`, `PAGESPEC_AUXDATA::operator=`) | single base: `SelectionHandleAuxData` (public) |
+| `0x1028f4f70` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for STAFFSYSTEM_AUXDATA` | used by code in this file only | 4 functions (`ftool::PageLayoutTool::DoMouseClickHandler`, `ftool::PageLayoutTool::DoRightMouseUpHandler`, …) | single base: `SelectionHandleAuxData` (public) |
+| `0x1028f4f88` | 600 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::PageLayoutTool` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 2) | 1 function (`ftool::FinaleToolManager::FinaleToolManager`) | 1 group, 73 slots; see Classes |
+| `0x1028f51e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::PageLayoutTool` | most functions of `ftool::PageLayoutTool` are here |  | single base: `ftool::FinaleTool` (public) |
+| `0x1028f51f8` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for LayoutDragger` | used by code in this file only | 1 function (`LayoutDragger::LayoutDragger`) | 1 group, 13 slots; see Classes |
+| `0x1028f5270` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for LayoutDragger` | lies between data placed in this file (other evidence, “most functions of `LayoutDragger` are here”, pointed to range 78) |  | single base: `FinDragger` (public) |
+| `0x1028f5288` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PAGESPEC_AUXDATA` | virtual functions of `PAGESPEC_AUXDATA` are in this file | 4 functions (`edraw::EPageMgr::DoDrawPage`, `edraw::FinaleInitPageLayoutHandleTest::run`, …) | 1 group, 5 slots; see Classes |
+| `0x1028f52c0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for STAFFSYSTEM_AUXDATA` | virtual functions of `STAFFSYSTEM_AUXDATA` are in this file | 3 functions (`edraw::StaffSystemInfo::DrawSystemRectsAndAddStaffHandles`, `LayoutDragger::UpdateTrackMouseCallback`, …) | 1 group, 5 slots; see Classes |
+| `0x1029590a0` | ≤ 2 | `__DATA,__data` | file-local static | file-local | `g_bUpdatePageFormat` | used only by code in this file | 6 functions (`GetUpdatePageFormatForScore`, `SetUpdatePageFormatForScore`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x1029590a2` | ≤ 2 | `__DATA,__data` | file-local static | file-local | `AdjustSysStart` | used only by code in this file | 9 functions (`ftool::PageLayoutTool::DoToolInitHandler`, `SetAdjustSystemStart`, …): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x1029590a4` | ≤ 2 | `__DATA,__data` | file-local static | file-local | `AdjustSysEnd` | used only by code in this file | 9 functions (`ftool::PageLayoutTool::DoToolInitHandler`, `SetAdjustSystemEnd`, …): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x1029590a6` | ≤ 2 | `__DATA,__data` | file-local static | file-local | `AdjustPageStart` | used only by code in this file | 4 functions (`PL_MenuCommand`, `AlterPageLayoutSel`, …): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x1029590a8` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `AdjustPageEnd` | used only by code in this file | 4 functions (`PL_MenuCommand`, `AlterPageLayoutSel`, …): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x1029590ac` | ≤ 4 | `__DATA,__data` | file-local static | file-local | `AdjustPageMode` | used only by code in this file | 4 functions (`PL_MenuCommand`, `AlterPageLayoutSel`, …): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x1029590b0` | ≤ 2 | `__DATA,__data` | file-local static | file-local | `ApplyChangesToDefaultPageFormat` | used only by code in this file | 2 functions (`GetApplyChangesToDefaultPageFormat`, `SetApplyChangesToDefaultPageFormat`): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x1029590b2` | ≤ 2 | `__DATA,__data` | function-local static | file-local | `PL_MenuCommand(TM_MENU_DATA const&)::saveStartPage` | static in `PL_MenuCommand(TM_MENU_DATA const&)` | 1 function (`PL_MenuCommand`): read 2 at +0x0 |  |
+| `0x1029590b4` | ≤ 4 | `__DATA,__data` | function-local static | file-local | `PL_MenuCommand(TM_MENU_DATA const&)::saveEndPage` | static in `PL_MenuCommand(TM_MENU_DATA const&)` | 1 function (`PL_MenuCommand`): read 2 at +0x0 |  |
+| `0x1029590b8` | ≤ 4 | `__DATA,__data` | function-local static | file-local | `PL_MenuCommand(TM_MENU_DATA const&)::saveMode` | static in `PL_MenuCommand(TM_MENU_DATA const&)` | 1 function (`PL_MenuCommand`): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x102b7b778` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b788` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b798` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b7a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b7b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b7c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b7d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b7e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b7f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b808` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b818` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b828` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b838` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b848` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b858` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b868` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b878` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b888` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b898` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b8a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b7b8b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_PageLayoutTool.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b7b8c8` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `bSysEditDlgWasShowing` | used only by code in this file | 4 functions (`GetSysEditDlgShowing`, `SetSysEditDlgShowing`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7b8c9` | ≤ 3 | `__DATA,__bss` | file-local static | file-local | `bPageEditDlgWasShowing` | used only by code in this file | 4 functions (`GetPageEditDlgShowing`, `SetPageEditDlgShowing`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7b8cc` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `g_PageLayoutMode` | used only by code in this file | 4 functions (`GetModeIsPageLayout`, `ftool::PageLayoutTool::DoToolInitHandler`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7b8d0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `g_plStuff` | used only by code in this file | 3 functions (`SetPageLayoutSystems`, `UpdatePageLayoutHandles`, …): read 2 at +0x0; write 2 at +0x0; write 8 at +0x0; read 2 at +0x2; write 2 at +0x2 | zero-filled |
+| `0x102b7b8d8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `PageToOffsetMap` | used only by code in this file | 3 functions (`SetPageLayoutSystems`, `GetNextSysOffset`, …): write 8 at +0x0; read 8 at +0x8; write 8 at +0x10 | zero-filled |
+| `0x102b7b8f0` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `g_bAltTool` | used only by code in this file | 4 functions (`ftool::PageLayoutTool::DoToolInitHandler`, `ftool::PageLayoutTool::DoToolExitHandler`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7b8f1` | ≤ 7 | `__DATA,__bss` | file-local static | file-local | `g_bSuspendPageLayout` | used only by code in this file | 2 functions (`ftool::PageLayoutTool::DoToolInitHandler`, `ftool::PageLayoutTool::DoToolExitHandler`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b7b8f8` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `pSysEditDialog` | used only by code in this file | 9 functions (`ftool::PageLayoutTool::DoToolInitHandler`, `ftool::PageLayoutTool::DoMouseClickHandler`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b7b900` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `pPageEditDialog` | used only by code in this file | 7 functions (`ftool::PageLayoutTool::DoToolInitHandler`, `ftool::PageLayoutTool::DoMouseClickHandler`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b7b908` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `g_nUserClick` | used only by code in this file | 2 functions (`UpdatePageLayoutHandles`, `ftool::PageLayoutTool::DoMouseClickHandler`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ftool::PageLayoutTool`
+
+Vtable `0x1028f4f88`, 600 bytes, 1 group(s), 73 slot(s). Typeinfo: single base: `ftool::FinaleTool` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::FinaleTool::SendMessage(FINTOOLMSG, long)` | [475](475-ToolManager.cpp.md) |
+| 0 (0) | 1 | function `ftool::FinaleTool::DoActivateAppHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 2 | function `ftool::FinaleTool::DoDeactivateAppHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 3 | function `ftool::PageLayoutTool::DoAdjustMenusHandler(EMENU const&)` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 4 | function `ftool::PageLayoutTool::DoAltToolInitHandler()` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 5 | function `ftool::PageLayoutTool::DoAltToolExitHandler()` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 6 | function `ftool::FinaleTool::DoBaselineTrackPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 7 | function `ftool::FinaleTool::DoBaselineTrackDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 8 | function `ftool::FinaleTool::DoBuildPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 9 | function `ftool::FinaleTool::DoBuildDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 10 | function `ftool::FinaleTool::DoChangeViewStyleHandler(ViewStyle::Style)` | [2](002-findata.cpp.md) |
+| 0 (0) | 11 | function `ftool::FinaleTool::DoClickPlayPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 12 | function `ftool::FinaleTool::DoClickPlayDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 13 | function `ftool::PageLayoutTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 14 | function `ftool::PageLayoutTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 15 | function `ftool::PageLayoutTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 16 | function `ftool::FinaleTool::DoKeyUpHandler(TM_KEYDOWN_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 17 | function `ftool::FinaleTool::DoKeyDownCommandHandler(unsigned int const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 18 | function `ftool::FinaleTool::DoKeyDownSearchHandler(TM_KEYDOWN_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 19 | function `ftool::FinaleTool::DoLayerChangePrepareHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 20 | function `ftool::FinaleTool::DoLayerChangeDoneHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 21 | function `ftool::PageLayoutTool::DoMenuHandler(TM_MENU_DATA const&)` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 22 | function `ftool::FinaleTool::DoMenuDoneHandler(TM_MENU_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 23 | function `ftool::PageLayoutTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 24 | function `ftool::FinaleTool::DoInitMidiHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 25 | function `ftool::FinaleTool::DoExitMidiHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 26 | function `ftool::PageLayoutTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 27 | function `ftool::FinaleTool::DoOptionClickHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 28 | function `ftool::PageLayoutTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 29 | function `ftool::FinaleTool::DoMouseEnteredWindowHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 30 | function `ftool::FinaleTool::DoMouseExitedWindowHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 31 | function `ftool::FinaleTool::DoPaletteClickHandler(unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 32 | function `ftool::FinaleTool::DoPaletteDoubleClickHandler(unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 33 | function `ftool::FinaleTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 34 | function `ftool::FinaleTool::DoRedoDoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 35 | function `ftool::FinaleTool::DoRedoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 36 | function `ftool::FinaleTool::DoRegionChangePrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 37 | function `ftool::FinaleTool::DoRegionChangeDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 38 | function `ftool::FinaleTool::DoSaveFilePrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 39 | function `ftool::FinaleTool::DoScrollHandler(bool)` | [2](002-findata.cpp.md) |
+| 0 (0) | 40 | function `ftool::FinaleTool::DoSelectAllHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 41 | function `ftool::FinaleTool::DoSelectItemHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 42 | function `ftool::FinaleTool::DoSelectToolSwitchHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 43 | function `ftool::FinaleTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 44 | function `ftool::FinaleTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 45 | function `ftool::FinaleTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 46 | function `ftool::FinaleTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 47 | function `ftool::FinaleTool::DoDeleteHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 48 | function `ftool::FinaleTool::DoClearHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 49 | function `ftool::FinaleTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 50 | function `ftool::FinaleTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 51 | function `ftool::FinaleTool::DoWordExtDisplayInitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 52 | function `ftool::FinaleTool::DoWordExtEditInitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 53 | function `ftool::FinaleTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | [2](002-findata.cpp.md) |
+| 0 (0) | 54 | function `ftool::FinaleTool::DoPostUpdateHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 55 | function `ftool::FinaleTool::DoSetCursorHandler(EHPOINT const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 56 | function `ftool::FinaleTool::DoOptionSetCursorHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 57 | function `ftool::FinaleTool::DoTimerEventHandler(int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 58 | function `ftool::FinaleTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 59 | function `ftool::PageLayoutTool::DoUndoDoneHandler(edb::DocUndoInfo const&)` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 60 | function `ftool::FinaleTool::DoUndoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 61 | function `ftool::PageLayoutTool::DoUnitsChangedHandler()` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 62 | function `ftool::FinaleTool::DoUpdateBeginHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 63 | function `ftool::PageLayoutTool::DoUpdateDoneHandler()` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 64 | function `ftool::FinaleTool::DoPostUpdateInactiveHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 65 | function `ftool::FinaleTool::DoViewPercChangePrepareHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 66 | function `ftool::PageLayoutTool::DoViewPercChangeDoneHandler(short)` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 67 | function `ftool::FinaleTool::DoToolGUICallbackHandler(ftool::FinaleTool::GUICallbackParameters const*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 68 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 69 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 70 | function `ftool::FinaleTool::HasOpenEditText() const` | [2](002-findata.cpp.md) |
+| 0 (0) | 71 | function `ftool::FinaleTool::InsertText(__CFAttributedString const*, CFRange&, bool) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 72 | function `ftool::FinaleTool::InsertText(__CFString const*, CFRange&, bool) const` | [2](002-findata.cpp.md) |
+
+</details>
+### `LayoutDragger`
+
+Vtable `0x1028f51f8`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `FinDragger::UpdateStartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 11 | function `FinDragger::UpdateEndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 12 | function `LayoutDragger::UpdateTrackMouseCallback()` | [362](362-PageLayoutTool.cpp.md) |
+
+</details>
+### `PAGESPEC_AUXDATA`
+
+Vtable `0x1028f5288`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `SelectionHandleAuxData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `PAGESPEC_AUXDATA::Clone() const` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 3 | function `PAGESPEC_AUXDATA::operator=(SelectionHandleAuxData const&)` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 4 | function `PAGESPEC_AUXDATA::operator=(PAGESPEC_AUXDATA const&)` | [362](362-PageLayoutTool.cpp.md) |
+
+</details>
+### `STAFFSYSTEM_AUXDATA`
+
+Vtable `0x1028f52c0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `SelectionHandleAuxData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `STAFFSYSTEM_AUXDATA::Clone() const` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 3 | function `STAFFSYSTEM_AUXDATA::operator=(SelectionHandleAuxData const&)` | [362](362-PageLayoutTool.cpp.md) |
+| 0 (0) | 4 | function `PAGESPEC_AUXDATA::operator=(PAGESPEC_AUXDATA const&)` | [362](362-PageLayoutTool.cpp.md) |
+
+</details>

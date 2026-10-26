@@ -13,6 +13,9 @@
 | Linkage | hidden 33, file-local 7 |
 | Main owners | `egraf::GState` 14, `egraf::GScaling` 9, (unqualified) 6, `std::__1::vector<egraf::SavedGState, std::__1::allocator<egraf::SavedGState>>` 4, `FinVector<egraf::SavedGState>` 3 |
 | Cold parts at the end of the code | 4 (144 bytes) |
+| Data placed here | 32 objects: file-local static 21, qualified variable 2, typeinfo 3, typeinfo name 3, vtable 3 |
+| Data bytes | 220 exact, plus at most 560 more |
+| Exception tables | 5 (208 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -65,9 +68,90 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0abd0` | 36 | cold clone | file-local | `SetupScrollViewStyleLeftSide() (.cold.1)`<br>part of `0x100201400` |
 | `0x100b0abf4` | 36 | cold clone | file-local | `SetupScrollViewStyleLeftSide() (.cold.2)`<br>part of `0x100201400` |
 | `0x100b0ac18` | 36 | cold clone | file-local | `SetupScrollViewStyleLeftSide() (.cold.3)`<br>part of `0x100201400` |
 | `0x100b0ac3c` | 36 | cold clone | file-local | `SetupScrollViewStyleLeftSide() (.cold.4)`<br>part of `0x100201400` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285b1b0` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::GState` | most functions of `egraf::GState` are here |  | `N5egraf6GStateE` |
+| `0x10285b1c0` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for egraf::GScaling` | lies between data placed in this file (other evidence, “most functions of `egraf::GScaling` are here”, pointed to range 626) |  | `N5egraf8GScalingE` |
+| `0x10285b1d2` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<egraf::SavedGState>` | most functions of `FinVector<egraf::SavedGState>` are here |  | `9FinVectorIN5egraf11SavedGStateEE` |
+| `0x1028d9438` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::GState` | virtual functions of `egraf::GState` are in this file | 5 functions (`egraf::GState::~GState`, `egraf::GState::GState`, …) | 1 group, 2 slots; see Classes |
+| `0x1028d9458` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for egraf::GScaling` | used by code in this file only | 1 function (`__GLOBAL__sub_I_GState.cpp`) | 1 group, 2 slots; see Classes |
+| `0x1028d9478` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::GState` | most functions of `egraf::GState` are here |  | no base |
+| `0x1028d9488` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for egraf::GScaling` | lies between data placed in this file (other evidence, “most functions of `egraf::GScaling` are here”, pointed to range 626) |  | no base |
+| `0x1028d9498` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<egraf::SavedGState>` | used by code in this file only | 5 functions (`egraf::GState::GState`, `egraf::GState::operator=`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d94c0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<egraf::SavedGState>` | most functions of `FinVector<egraf::SavedGState>` are here |  | no base |
+| `0x1029e7c80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7c90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7ca0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7cb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7cc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7cd0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7ce0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7cf0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7d00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7d10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7d20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7d30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7d40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7d50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7d60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7d70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7d80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7d90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7da0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7db0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029e7dc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_GState.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029e7dd0` | ≤ 32 | `__DATA,__bss` | qualified variable | file-local | `egraf::_CurGState` | used only by code in this file | 3 functions (`egraf::GState::GetCurGState`, `egraf::GScaling::SetFontScaling_Double`, …): write 8 at +0x0; write 4 at +0x8; read 1 at +0xc; write 1 at +0xc; write 2 at +0xc; read 8 at +0x10; … | zero-filled |
+| `0x1029e7df0` | ≤ 192 | `__DATA,__bss` | qualified variable | file-local | `egraf::_CurGScaling` | used only by code in this file | 5 functions (`egraf::GState::PushState`, `egraf::GState::PopState`, …): write 16 at +0x0; write 16 at +0x10; write 4 at +0x1c; write 32 at +0x20; read 8 at +0x38; write 8 at +0x38; … | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `egraf::GState`
+
+Vtable `0x1028d9438`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `egraf::GState::~GState()` | [118](118-GState.cpp.md) |
+| 0 (0) | 1 | function `egraf::GState::~GState()` | [118](118-GState.cpp.md) |
+
+</details>
+### `egraf::GScaling`
+
+Vtable `0x1028d9458`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `egraf::GScaling::~GScaling()` | [118](118-GState.cpp.md) |
+| 0 (0) | 1 | function `egraf::GScaling::~GScaling()` | [118](118-GState.cpp.md) |
+
+</details>
+### `FinVector<egraf::SavedGState>`
+
+Vtable `0x1028d9498`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<egraf::SavedGState>::~FinVector()` | [118](118-GState.cpp.md) |
+| 0 (0) | 1 | function `FinVector<egraf::SavedGState>::~FinVector()` | [118](118-GState.cpp.md) |
+| 0 (0) | 2 | function `FinVector<egraf::SavedGState>::SetSize(int)` | [118](118-GState.cpp.md) |
+
+</details>

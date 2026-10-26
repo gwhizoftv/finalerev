@@ -13,6 +13,9 @@
 | Linkage | hidden 90, file-local 3 |
 | Main owners | `NamedPlaybackRoute` 21, `PlaybackRoute` 21, `eplay::PlaybackState` 20, `MIDICHANNELSTATE` 4, `PlaybackRouteName` 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 42 objects: file-local static 23, function-local static 9, guard variable 9, qualified variable 1 |
+| Data bytes | 0 exact, plus at most 1,116 more |
+| Exception tables | 18 (656 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -113,3 +116,52 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100a57828` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
 | `0x100a57870` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
 | `0x100a5789c` | 604 | static initializer | file-local | `__GLOBAL__sub_I_CLRMIDIM.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10295af28` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `InternalSpeakerPlayback` | used only by code in this file | 3 functions (`GetInternalSpeakerPlayback`, `SetInternalSpeakerPlayback`, …): read 1 at +0x0; write 1 at +0x0 |  |
+| `0x10295af30` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<OUTPUTROUTESTATE2>::operator[](int)::dummy` | static in `FinVector<OUTPUTROUTESTATE2>::operator[](int)` | 1 function (`FinVector<OUTPUTROUTESTATE2>::operator[]`): write 2 at +0x0 |  |
+| `0x10295af38` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<OUTPUTROUTESTATE2>::operator[](int)::dummy` | static in `FinVector<OUTPUTROUTESTATE2>::operator[](int)` | 1 function (`FinVector<OUTPUTROUTESTATE2>::operator[]`) |  |
+| `0x10295af40` | ≤ 120 | `__DATA,__data` | function-local static | hidden | `FinVector<STAFFSTATE>::operator[](int)::dummy` | static in `FinVector<STAFFSTATE>::operator[](int)` | 1 function (`FinVector<STAFFSTATE>::operator[]`): write 32 at +0x0; write 32 at +0x20; write 32 at +0x40; write 2 at +0x60; write 16 at +0x60; write 8 at +0x68; … |  |
+| `0x10295afb8` | ≤ 10 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<STAFFSTATE>::operator[](int)::dummy` | static in `FinVector<STAFFSTATE>::operator[](int)` | 1 function (`FinVector<STAFFSTATE>::operator[]`) |  |
+| `0x10295afc2` | ≤ 110 | `__DATA,__data` | function-local static | hidden | `FinVector<OUTPUTROUTESTATE>::operator[](int) const::dummy` | static in `FinVector<OUTPUTROUTESTATE>::operator[](int) const` | 1 function (`FinVector<OUTPUTROUTESTATE>::operator[]`): write 4 at +0x0; write 32 at +0x0; write 2 at +0x4; write 32 at +0x40; write 4 at +0x66; write 2 at +0x6a |  |
+| `0x10295b030` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<OUTPUTROUTESTATE>::operator[](int) const::dummy` | static in `FinVector<OUTPUTROUTESTATE>::operator[](int) const` | 1 function (`FinVector<OUTPUTROUTESTATE>::operator[]`) |  |
+| `0x10295b038` | ≤ 168 | `__DATA,__data` | function-local static | hidden | `FinVector<MIDICHANNELSTATE>::operator[](int) const::dummy` | static in `FinVector<MIDICHANNELSTATE>::operator[](int) const` | 1 function (`FinVector<MIDICHANNELSTATE>::operator[]`): write 32 at +0x0; write 32 at +0x20; write 32 at +0x40; write 32 at +0x60; write 4 at +0x84 |  |
+| `0x10295b0e0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<MIDICHANNELSTATE>::operator[](int) const::dummy` | static in `FinVector<MIDICHANNELSTATE>::operator[](int) const` | 1 function (`FinVector<MIDICHANNELSTATE>::operator[]`) |  |
+| `0x10295b0e8` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<eplay::PLAY_SPEC_INDEX>::operator[](int) const::dummy` | static in `FinVector<eplay::PLAY_SPEC_INDEX>::operator[](int) const` | 1 function (`FinVector<eplay::PLAY_SPEC_INDEX>::operator[]`): write 8 at +0x0 |  |
+| `0x10295b0f0` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<eplay::PLAY_SPEC_INDEX>::operator[](int) const::dummy` | static in `FinVector<eplay::PLAY_SPEC_INDEX>::operator[](int) const` | 1 function (`FinVector<eplay::PLAY_SPEC_INDEX>::operator[]`) |  |
+| `0x10295b0f8` | ≤ 120 | `__DATA,__data` | function-local static | hidden | `FinVector<FC_PlaySpec>::operator[](int)::dummy` | static in `FinVector<FC_PlaySpec>::operator[](int)` | 1 function (`FinVector<FC_PlaySpec>::operator[]`) |  |
+| `0x10295b170` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<FC_PlaySpec>::operator[](int)::dummy` | static in `FinVector<FC_PlaySpec>::operator[](int)` | 1 function (`FinVector<FC_PlaySpec>::operator[]`) |  |
+| `0x10295b178` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<FC_AudioPlaySpec>::operator[](int)::dummy` | static in `FinVector<FC_AudioPlaySpec>::operator[](int)` | 1 function (`FinVector<FC_AudioPlaySpec>::operator[]`): write 2 at +0x0; write 4 at +0x2 |  |
+| `0x10295b180` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<FC_AudioPlaySpec>::operator[](int)::dummy` | static in `FinVector<FC_AudioPlaySpec>::operator[](int)` | 1 function (`FinVector<FC_AudioPlaySpec>::operator[]`) |  |
+| `0x10295b188` | ≤ 120 | `__DATA,__data` | function-local static | hidden | `FinVector<FC_PlaySpec>::operator[](int) const::dummy` | static in `FinVector<FC_PlaySpec>::operator[](int) const` | 1 function (`FinVector<FC_PlaySpec>::operator[]`) |  |
+| `0x10295b200` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<FC_PlaySpec>::operator[](int) const::dummy` | static in `FinVector<FC_PlaySpec>::operator[](int) const` | 1 function (`FinVector<FC_PlaySpec>::operator[]`) |  |
+| `0x10295b208` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<FC_AudioPlaySpec>::operator[](int) const::dummy` | static in `FinVector<FC_AudioPlaySpec>::operator[](int) const` | 1 function (`FinVector<FC_AudioPlaySpec>::operator[]`): write 2 at +0x0; write 4 at +0x2 |  |
+| `0x10295b210` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<FC_AudioPlaySpec>::operator[](int) const::dummy` | static in `FinVector<FC_AudioPlaySpec>::operator[](int) const` | 1 function (`FinVector<FC_AudioPlaySpec>::operator[]`) |  |
+| `0x102b9c118` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c128` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c138` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c148` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c158` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c168` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c178` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c188` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c198` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c1a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c1b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c1c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c1d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c1e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c1f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c208` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c218` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c228` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c238` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c248` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c258` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 2 functions (`PlaybackRoute::IsEnsembleSoundUUID`, `__GLOBAL__sub_I_CLRMIDIM.CPP`) | zero-filled |
+| `0x102b9c270` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b9c280` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_CLRMIDIM.CPP`) | zero-filled |

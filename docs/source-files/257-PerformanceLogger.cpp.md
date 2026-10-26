@@ -13,6 +13,9 @@
 | Linkage | hidden 19, file-local 8 |
 | Main owners | `PerformanceLogger` 9, `std::__1::__tree<std::__1::__value_type<PerformanceLogger::SubCategoryKey, FinUString>, std::__1::__map_value_compare<PerformanceLogger::SubCategoryKey, std::__1::__value_type<PerformanceLogger::SubCategoryKey, FinUString>, std::__1::less<PerformanceLogger::SubCategoryKey>, true>, std::__1::allocator<std::__1::__value_type<PerformanceLogger::SubCategoryKey, FinUString>>>` 4, `escrb` 3, (unqualified) 3, `std::__1::__shared_ptr_emplace<StreamPerformanceLogger, std::__1::allocator<StreamPerformanceLogger>>` 2 |
 | Cold parts at the end of the code | 2 (112 bytes) |
+| Data placed here | 11 objects: qualified variable 2, static member 6, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 157 exact, plus at most 336 more |
+| Exception tables | 5 (112 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -52,7 +55,45 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b10948` | 56 | cold clone | file-local | `PerformanceLogger::Log(PerformanceLoggerCategory, int, PerformanceLoggerEventType) (.cold.1)`<br>part of `0x100451178` |
 | `0x100b10980` | 56 | cold clone | file-local | `PerformanceLogger::Deinitialize() (.cold.1)`<br>part of `0x100451640` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028659b7` | 77 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<StreamPerformanceLogger, std::__1::allocator<StreamPerformanceLogger>>` | most functions of `std::__1::__shared_ptr_emplace<StreamPerformanceLogger, std::__1::allocator<StreamPerformanceLogger>>` are here |  | `NSt3__120__shared_ptr_emplaceI23StreamPerformanceLoggerNS_9a` |
+| `0x1028ea500` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<StreamPerformanceLogger, std::__1::allocator<StreamPerformanceLogger>>` | used by code in this file only | 3 functions (`PerformanceLogger::Initialize`, `std::__1::__shared_ptr_emplace<StreamPerformanceLogger, std::__1::allocator<StreamPerformanceLogger>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028ea538` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<StreamPerformanceLogger, std::__1::allocator<StreamPerformanceLogger>>` | most functions of `std::__1::__shared_ptr_emplace<StreamPerformanceLogger, std::__1::allocator<StreamPerformanceLogger>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x102957db0` | ≤ 64 | `__DATA,__data` | static member | hidden | `PerformanceLogger::s_labelMutex` | used by code in this file only | 5 functions (`PerformanceLogger::GetCategoryLabel`, `PerformanceLogger::GetSubCategoryLabel`, …) |  |
+| `0x102b73458` | ≤ 96 | `__DATA,__bss` | qualified variable | file-local | `escrb::rh` | used only by code in this file | 3 functions (`escrb::nbpnos`, `escrb::curhand`, …): read 4 at +0x0; read 4 at +0x4 | zero-filled |
+| `0x102b734b8` | ≤ 96 | `__DATA,__bss` | qualified variable | file-local | `escrb::lh` | used only by code in this file | 3 functions (`escrb::nbpnos`, `escrb::curhand`, …): read 4 at +0x0; read 4 at +0x4 | zero-filled |
+| `0x102bc0df8` | ≤ 16 | `__DATA,__common` | static member | hidden | `PerformanceLogger::s_helper` | used by code in this file only | 4 functions (`PerformanceLogger::Log`, `PerformanceLogger::Initialize`, …): read 8 at +0x0; read 16 at +0x0; write 16 at +0x0; read 8 at +0x8 | zero-filled |
+| `0x102bc0e08` | ≤ 24 | `__DATA,__common` | static member | hidden | `PerformanceLogger::s_categoryLabelMap` | used by code in this file only | 3 functions (`PerformanceLogger::GetCategoryLabel`, `PerformanceLogger::RegisterCategoryLabel`, …): write 8 at +0x0; read 8 at +0x8; write 8 at +0x10 | zero-filled |
+| `0x102bc0e20` | ≤ 24 | `__DATA,__common` | static member | hidden | `PerformanceLogger::s_subCategoryMap` | used by code in this file only | 3 functions (`PerformanceLogger::GetSubCategoryLabel`, `PerformanceLogger::RegisterSubCategoryLabel`, …): write 8 at +0x0; write 8 at +0x10 | zero-filled |
+| `0x102bc0e38` | ≤ 1 | `__DATA,__common` | static member | hidden | `PerformanceLogger::s_globalEnable` | most functions of `PerformanceLogger` are here | 29 functions (`ToolAccess::SetCurrentTool`, `OpenCocoaDocument`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc0e39` | ≤ 15 | `__DATA,__common` | static member | hidden | `PerformanceLogger::s_categoryEnable` | most functions of `PerformanceLogger` are here | 29 functions (`ToolAccess::SetCurrentTool`, `OpenCocoaDocument`, …): read 1 at +0x1; read 1 at +0x2; read 1 at +0x3; read 1 at +0x4; read 1 at +0x5; read 1 at +0x6; … | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `std::__1::__shared_ptr_emplace<StreamPerformanceLogger, std::__1::allocator<StreamPerformanceLogger>>`
+
+Vtable `0x1028ea500`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<StreamPerformanceLogger, std::__1::allocator<StreamPerformanceLogger>>::~__shared_ptr_emplace()` | [257](257-PerformanceLogger.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<StreamPerformanceLogger, std::__1::allocator<StreamPerformanceLogger>>::~__shared_ptr_emplace()` | [257](257-PerformanceLogger.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>

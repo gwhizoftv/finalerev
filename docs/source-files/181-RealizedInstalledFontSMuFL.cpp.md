@@ -13,6 +13,9 @@
 | Linkage | hidden 10, file-local 2 |
 | Main owners | `RealizedInstalledFontSMuFL` 5, `RealizedInstalledFont` 2, `std::__1::__shared_ptr_emplace<RealizedInstalledFontSMuFL, std::__1::allocator<RealizedInstalledFontSMuFL>>` 2, `std::__1::map<unsigned int, double, std::__1::less<unsigned int>, std::__1::allocator<std::__1::pair<unsigned int const, double>>>` 1, `std::__1::shared_ptr<DocumentFontContext>` 1 |
 | Cold parts at the end of the code | 2 (136 bytes) |
+| Data placed here | 7 objects: static member 1, typeinfo 2, typeinfo name 2, vtable 2 |
+| Data bytes | 285 exact, plus at most 24 more |
+| Exception tables | 2 (44 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -37,7 +40,58 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0d2f4` | 72 | cold clone | file-local | `RealizedInstalledFontSMuFL::createNewRawCharGlyphInfo(unsigned int) const (.cold.1)`<br>part of `0x100330ce8` |
 | `0x100b0d33c` | 64 | cold clone | file-local | `RealizedInstalledFontSMuFL::createNewRawCharGlyphInfo(unsigned int) const (.cold.2)`<br>part of `0x100330ce8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102861060` | 29 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for RealizedInstalledFontSMuFL` | most functions of `RealizedInstalledFontSMuFL` are here |  | `26RealizedInstalledFontSMuFL` |
+| `0x10286107d` | 80 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<RealizedInstalledFontSMuFL, std::__1::allocator<RealizedInstalledFontSMuFL>>` | most functions of `std::__1::__shared_ptr_emplace<RealizedInstalledFontSMuFL, std::__1::allocator<RealizedInstalledFontSMuFL>>` are here |  | `NSt3__120__shared_ptr_emplaceI26RealizedInstalledFontSMuFLNS` |
+| `0x1028e25d8` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for RealizedInstalledFontSMuFL` | used by code in this file only | 1 function (`RealizedInstalledFontSMuFL::createRealizedInstalledFontSMuFL`) | 1 group, 7 slots; see Classes |
+| `0x1028e2620` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for RealizedInstalledFontSMuFL` | most functions of `RealizedInstalledFontSMuFL` are here |  | single base: `RealizedInstalledFont` (public) |
+| `0x1028e2638` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<RealizedInstalledFontSMuFL, std::__1::allocator<RealizedInstalledFontSMuFL>>` | used by code in this file only | 3 functions (`RealizedInstalledFontSMuFL::createRealizedInstalledFontSMuFL`, `std::__1::__shared_ptr_emplace<RealizedInstalledFontSMuFL, std::__1::allocator<RealizedInstalledFontSMuFL>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028e2670` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<RealizedInstalledFontSMuFL, std::__1::allocator<RealizedInstalledFontSMuFL>>` | most functions of `std::__1::__shared_ptr_emplace<RealizedInstalledFontSMuFL, std::__1::allocator<RealizedInstalledFontSMuFL>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x102bbf280` | ≤ 24 | `__DATA,__common` | static member | hidden | `RealizedInstalledFontSMuFL::s_idealBaselineAdjustmentMap` | used by code in this file only | 2 functions (`RealizedInstalledFontSMuFL::getIntialRawCharGlyphInfoIdealBaselineAdjustment`, `__GLOBAL__sub_I_RealizedInstalledFontSMuFL.cpp`): write 8 at +0x0; read 8 at +0x8; write 8 at +0x10 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `RealizedInstalledFontSMuFL`
+
+Vtable `0x1028e25d8`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `RealizedInstalledFont` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `RealizedInstalledFont::~RealizedInstalledFont()` | [181](181-RealizedInstalledFontSMuFL.cpp.md) |
+| 0 (0) | 1 | function `RealizedInstalledFont::~RealizedInstalledFont()` | [181](181-RealizedInstalledFontSMuFL.cpp.md) |
+| 0 (0) | 2 | function `RealizedInstalledFont::getRawCharGlyphInfo(unsigned int)` | [608](608-MusicSymbolOptions.cpp.md) |
+| 0 (0) | 3 | function `RealizedInstalledFontSMuFL::init()` | [181](181-RealizedInstalledFontSMuFL.cpp.md) |
+| 0 (0) | 4 | function `RealizedInstalledFontSMuFL::createNewRawCharGlyphInfo(unsigned int) const` | [181](181-RealizedInstalledFontSMuFL.cpp.md) |
+| 0 (0) | 5 | function `RealizedInstalledFontSMuFL::getIntialRawCharGlyphInfoRawWidth(unsigned int) const` | [181](181-RealizedInstalledFontSMuFL.cpp.md) |
+| 0 (0) | 6 | function `RealizedInstalledFontSMuFL::getIntialRawCharGlyphInfoIdealBaselineAdjustment(unsigned int) const` | [181](181-RealizedInstalledFontSMuFL.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<RealizedInstalledFontSMuFL, std::__1::allocator<RealizedInstalledFontSMuFL>>`
+
+Vtable `0x1028e2638`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<RealizedInstalledFontSMuFL, std::__1::allocator<RealizedInstalledFontSMuFL>>::~__shared_ptr_emplace()` | [181](181-RealizedInstalledFontSMuFL.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<RealizedInstalledFontSMuFL, std::__1::allocator<RealizedInstalledFontSMuFL>>::~__shared_ptr_emplace()` | [181](181-RealizedInstalledFontSMuFL.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>

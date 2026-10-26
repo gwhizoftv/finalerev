@@ -13,6 +13,10 @@
 | Linkage | hidden 81, file-local 66 |
 | Main owners | (unqualified) 36, `ftool::RepeatTool` 19, `ZipArchive` 15, `edlg` 11, `RepeatSelection` 9 |
 | Cold parts at the end of the code | 13 (468 bytes) |
+| Data placed here | 56 objects: file-local static 23, function-local static 2, global 1, guard variable 1, qualified variable 8, typeinfo 7, typeinfo name 6, vtable 8 |
+| Data bytes | 1,448 exact, plus at most 1,496 more |
+| Exception tables | 49 (3,636 bytes) |
+| Objective-C metadata | `ZipArchive` 8 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -172,7 +176,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b24c98` | 36 | cold clone | file-local | `RepeatSelection::doCalcRepeatSelectPos(edraw::IMTRACKER const&, int, int, int, int, int, int&, int&) const (.cold.1)`<br>part of `0x100a91ae8` |
 | `0x100b24cbc` | 36 | cold clone | file-local | `RepeatSelection::doCalcRepeatSelectPos(edraw::IMTRACKER const&, int, int, int, int, int, int&, int&) const (.cold.2)`<br>part of `0x100a91ae8` |
@@ -187,3 +191,251 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b24e00` | 36 | cold clone | file-local | `seq_repeat(edraw::Repeat_Object_Type, short, unsigned short, int, short, int, MSPEC const&, double, bool, int, FrozenSplit const*, short, short, bool, UpdateRectList*) (.cold.1)`<br>part of `0x100a9ce94` |
 | `0x100b24e24` | 36 | cold clone | file-local | `seq_repeat(edraw::Repeat_Object_Type, short, unsigned short, int, short, int, MSPEC const&, double, bool, int, FrozenSplit const*, short, short, bool, UpdateRectList*) (.cold.2)`<br>part of `0x100a9ce94` |
 | `0x100b24e48` | 36 | cold clone | file-local | `edlg::RepeatBoxProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x100a9d924` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10287a5eb` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for Namedostringstream` | most functions of `Namedostringstream` are here |  | `18Namedostringstream` |
+| `0x10287a600` | 131 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_pointer<Namedostringstream*, std::__1::shared_ptr<Namedostringstream>::__shared_ptr_default_delete<Namedostringstream, Namedostringstream>, std::__1::allocator<Namedostringstream>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_pointer<Namedostringstream*, std::__1::shared_ptr<Namedostringstream>::__shared_ptr_default_delete<Namedostringstream, Namedostringstream>, std::__1::allocator<Namedostringstream>>` are here”, pointed to range 72) |  | `NSt3__120__shared_ptr_pointerIP18NamedostringstreamNS_10shar` |
+| `0x10287a683` | 80 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::shared_ptr<Namedostringstream>::__shared_ptr_default_delete<Namedostringstream, Namedostringstream>` | used by code in this file only | 1 function (`std::__1::__shared_ptr_pointer<Namedostringstream*, std::__1::shared_ptr<Namedostringstream>::__shared_ptr_default_delete<Namedostringstream, Namedostringstream>, std::__1::allocator<Namedostringstream>>::__get_deleter`) | `NSt3__110shared_ptrI18NamedostringstreamE27__shared_ptr_defa` |
+| `0x10287a7da` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::RepeatTool` | most functions of `ftool::RepeatTool` are here |  | `N5ftool10RepeatToolE` |
+| `0x10287a7ef` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for RepeatDragHelper` | most functions of `RepeatDragHelper` are here |  | `16RepeatDragHelper` |
+| `0x10287a802` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for RepeatDragger` | most functions of `RepeatDragger` are here |  | `13RepeatDragger` |
+| `0x1029113f8` | ≤ 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for Namedostringstream` | used by code in this file only | 1 function (`Namedostringstream::Namedostringstream`) | 0 groups, 0 slots; see Classes |
+| `0x102911470` | ≤ 104 | `__DATA_CONST,__const` | global | hidden | `VTT for Namedostringstream` | used by code in this file only | 5 functions (`Namedostringstream::Namedostringstream`, `Namedostringstream::~Namedostringstream`, …) | 13 pointers: +0x0 address `0x102911410` in __DATA_CONST,__const; +0x8 address `0x1029114f0` in __DATA_CONST,__const; +0x10 address `0x102911580` in __DATA_CONST,__const; … 10 more |
+| `0x1029114d8` | ≤ 120 | `__DATA_CONST,__const` | qualified variable | hidden | `construction vtable for std::__1::basic_stringstream<char, Namedostringstream::char_traits<char>, Namedostringstream::allocator<char>>-in-Namedostringstream` | used by code in this file only | 1 function (`Namedostringstream::Namedostringstream`) | 9 pointers: +0x10 typeinfo `typeinfo for std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>`; +0x18 function `std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>::~basic_stringstream()`; +0x20 function `std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>::~basic_stringstream()`; … 6 more |
+| `0x102911550` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>` | most functions of `std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>` are here |  | single base: `std::__1::basic_iostream<char, std::__1::char_traits<char>>` (external) (public) |
+| `0x102911568` | ≤ 120 | `__DATA_CONST,__const` | qualified variable | hidden | `construction vtable for std::__1::basic_iostream<char, Namedostringstream::char_traits<char>>-in-Namedostringstream` | lies between data placed in this file |  | 9 pointers: +0x10 external `__ZTINSt3__114basic_iostreamIcNS_11char_traitsIcEEEE`; +0x18 external `__ZNSt3__114basic_iostreamIcNS_11char_traitsIcEEED1Ev`; +0x20 external `__ZNSt3__114basic_iostreamIcNS_11char_traitsIcEEED0Ev`; … 6 more |
+| `0x1029115e0` | ≤ 80 | `__DATA_CONST,__const` | qualified variable | hidden | `construction vtable for std::__1::basic_istream<char, Namedostringstream::char_traits<char>>-in-Namedostringstream` | used by code in this file only | 1 function (`Namedostringstream::Namedostringstream`) | 6 pointers: +0x10 external `__ZTINSt3__113basic_istreamIcNS_11char_traitsIcEEEE`; +0x18 external `__ZNSt3__113basic_istreamIcNS_11char_traitsIcEEED1Ev`; +0x20 external `__ZNSt3__113basic_istreamIcNS_11char_traitsIcEEED0Ev`; … 3 more |
+| `0x102911630` | ≤ 80 | `__DATA_CONST,__const` | qualified variable | hidden | `construction vtable for std::__1::basic_ostream<char, Namedostringstream::char_traits<char>>-in-Namedostringstream` | lies between data placed in this file |  | 6 pointers: +0x10 external `__ZTINSt3__113basic_ostreamIcNS_11char_traitsIcEEEE`; +0x18 external `__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEED1Ev`; +0x20 external `__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEED0Ev`; … 3 more |
+| `0x102911680` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for Namedostringstream` | most functions of `Namedostringstream` are here |  | single base: `std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>` (public) |
+| `0x102911698` | 128 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char>>` | holds a pointer to file-local `std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char>>::seekpos(std::__1::fpos<__mbstate_t>, unsigned int)` | 45 functions (`BuildLegacyToSMuFLMapWithDataFrom_fontInfoStream_json`, `std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_stringstream`, …) | 1 group, 14 slots; see Classes |
+| `0x102911718` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char>>` | most functions of `std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char>>` are here |  | single base: `std::__1::basic_streambuf<char, std::__1::char_traits<char>>` (external) (public) |
+| `0x102911730` | ≤ 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>` | most functions of `std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>` are here | 27 functions (`BuildLegacyToSMuFLMapWithDataFrom_fontInfoStream_json`, `std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_stringstream`, …) | 0 groups, 0 slots; see Classes |
+| `0x1029117a8` | ≤ 80 | `__DATA_CONST,__const` | qualified variable | hidden | `VTT for std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>` | lies between data placed in this file | 27 functions (`BuildLegacyToSMuFLMapWithDataFrom_fontInfoStream_json`, `std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_stringstream`, …) | 10 pointers: +0x0 address `0x102911748` in __DATA_CONST,__const; +0x8 address `0x102911810` in __DATA_CONST,__const; +0x10 address `0x102911888` in __DATA_CONST,__const; … 7 more |
+| `0x1029117f8` | ≤ 120 | `__DATA_CONST,__const` | qualified variable | hidden | `construction vtable for std::__1::basic_iostream<char, std::__1::char_traits<char>>-in-std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>` | lies between data placed in this file |  | 9 pointers: +0x10 external `__ZTINSt3__114basic_iostreamIcNS_11char_traitsIcEEEE`; +0x18 external `__ZNSt3__114basic_iostreamIcNS_11char_traitsIcEEED1Ev`; +0x20 external `__ZNSt3__114basic_iostreamIcNS_11char_traitsIcEEED0Ev`; … 6 more |
+| `0x102911870` | ≤ 80 | `__DATA_CONST,__const` | qualified variable | hidden | `construction vtable for std::__1::basic_istream<char, std::__1::char_traits<char>>-in-std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>` | lies between data placed in this file | 9 functions (`std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_stringstream`, `TiXmlElement::QueryValueAttribute<bool>`, …) | 6 pointers: +0x10 external `__ZTINSt3__113basic_istreamIcNS_11char_traitsIcEEEE`; +0x18 external `__ZNSt3__113basic_istreamIcNS_11char_traitsIcEEED1Ev`; +0x20 external `__ZNSt3__113basic_istreamIcNS_11char_traitsIcEEED0Ev`; … 3 more |
+| `0x1029118c0` | ≤ 80 | `__DATA_CONST,__const` | qualified variable | hidden | `construction vtable for std::__1::basic_ostream<char, std::__1::char_traits<char>>-in-std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>` | lies between data placed in this file |  | 6 pointers: +0x10 external `__ZTINSt3__113basic_ostreamIcNS_11char_traitsIcEEEE`; +0x18 external `__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEED1Ev`; +0x20 external `__ZNSt3__113basic_ostreamIcNS_11char_traitsIcEEED0Ev`; … 3 more |
+| `0x102911910` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_pointer<Namedostringstream*, std::__1::shared_ptr<Namedostringstream>::__shared_ptr_default_delete<Namedostringstream, Namedostringstream>, std::__1::allocator<Namedostringstream>>` | used by code in this file only | 1 function (`-[ZipArchive UnzipFileTo:overWrite:toStreams:filePrefixesToIgnore:]`) | 1 group, 5 slots; see Classes |
+| `0x102911948` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_pointer<Namedostringstream*, std::__1::shared_ptr<Namedostringstream>::__shared_ptr_default_delete<Namedostringstream, Namedostringstream>, std::__1::allocator<Namedostringstream>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_pointer<Namedostringstream*, std::__1::shared_ptr<Namedostringstream>::__shared_ptr_default_delete<Namedostringstream, Namedostringstream>, std::__1::allocator<Namedostringstream>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x102911960` | 600 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::RepeatTool` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 2) | 1 function (`ftool::FinaleToolManager::FinaleToolManager`) | 1 group, 73 slots; see Classes |
+| `0x102911bb8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::RepeatTool` | most functions of `ftool::RepeatTool` are here |  | single base: `ftool::EditSelectTool` (public) |
+| `0x102911bd0` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for RepeatDragHelper` | used by code in this file only | 3 functions (`ftool::RepeatTool::DoDragItemPrepareHandler`, `RepeatDragger::RepeatDragger`, …) | 1 group, 4 slots; see Classes |
+| `0x102911c00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for RepeatDragHelper` | used by code in this file only | 1 function (`ftool::RepeatTool::DoDragItemHandler`) | single base: `FinDragHelper` (public) |
+| `0x102911c18` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for RepeatDragger` | used by code in this file only | 4 functions (`ftool::RepeatTool::DoMouseClickHandler`, `RepeatDragger::~RepeatDragger`, …) | 1 group, 13 slots; see Classes |
+| `0x102911c90` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for RepeatDragger` | most functions of `RepeatDragger` are here |  | single base: `FinObjectDragger` (public) |
+| `0x102911ca8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for edlg::ReptEnclUpdate` | used by code in this file only | 1 function (`edlg::RPDESSTUFF::RepeatDesignerBoxProc`) | 1 group, 3 slots; see Classes |
+| `0x102b9ce18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ce28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ce38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ce48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ce58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ce68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ce78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ce88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ce98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cea8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ceb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cec8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ced8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cee8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cef8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cf08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cf18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cf28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cf38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cf48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cf58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b9cf68` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_RPROTS.CPP`) | zero-filled |
+| `0x102b9cf80` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `ToolIsHidden` | used only by code in this file | 2 functions (`BuildRepeatHandles`, `ftool::RepeatTool::DoToolInitHandler`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b9cf81` | ≤ 7 | `__DATA,__bss` | function-local static | file-local | `edlg::RPFrameProc(ECNTL, unsigned int, long, long, void*)::bCaptured` | static in `edlg::RPFrameProc(ECNTL, unsigned int, long, long, void*)` | 1 function (`edlg::RPFrameProc`): read 1 at +0x0 | zero-filled |
+| `0x102b9cf88` | ≤ 16 | `__DATA,__bss` | function-local static | file-local | `edlg::RPFrameProc(ECNTL, unsigned int, long, long, void*)::hPrevCapture` | static in `edlg::RPFrameProc(ECNTL, unsigned int, long, long, void*)` | 1 function (`edlg::RPFrameProc`): read 16 at +0x0; write 16 at +0x0 | zero-filled |
+| `0x102b9cf98` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for edlg::RPFrameProc(ECNTL, unsigned int, long, long, void*)::hPrevCapture` | static in `edlg::RPFrameProc(ECNTL, unsigned int, long, long, void*)` | 1 function (`edlg::RPFrameProc`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `Namedostringstream`
+
+Vtable `0x1029113f8`, 0 bytes, 0 group(s), 0 slot(s). Typeinfo: typeinfo not decoded.
+
+### `std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char>>`
+
+Vtable `0x102911698`, 128 bytes, 1 group(s), 14 slot(s). Typeinfo: single base: `std::__1::basic_streambuf<char, std::__1::char_traits<char>>` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char>>::~basic_stringbuf()` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char>>::~basic_stringbuf()` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 2 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE5imbueERKNS_6localeE` |  |
+| 0 (0) | 3 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE6setbufEPcl` |  |
+| 0 (0) | 4 | function `std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char>>::seekoff(long long, std::__1::ios_base::seekdir, unsigned int)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 5 | function `std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char>>::seekpos(std::__1::fpos<__mbstate_t>, unsigned int)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 6 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE4syncEv` |  |
+| 0 (0) | 7 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE9showmanycEv` |  |
+| 0 (0) | 8 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE6xsgetnEPcl` |  |
+| 0 (0) | 9 | function `std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char>>::underflow()` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 10 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE5uflowEv` |  |
+| 0 (0) | 11 | function `std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char>>::pbackfail(int)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 12 | external `__ZNSt3__115basic_streambufIcNS_11char_traitsIcEEE6xsputnEPKcl` |  |
+| 0 (0) | 13 | function `std::__1::basic_stringbuf<char, std::__1::char_traits<char>, std::__1::allocator<char>>::overflow(int)` | [618](618-RPROTS.CPP.md) |
+
+</details>
+### `std::__1::basic_stringstream<char, std::__1::char_traits<char>, std::__1::allocator<char>>`
+
+Vtable `0x102911730`, 0 bytes, 0 group(s), 0 slot(s). Typeinfo: typeinfo not decoded.
+
+### `std::__1::__shared_ptr_pointer<Namedostringstream*, std::__1::shared_ptr<Namedostringstream>::__shared_ptr_default_delete<Namedostringstream, Namedostringstream>, std::__1::allocator<Namedostringstream>>`
+
+Vtable `0x102911910`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::~__shared_ptr_pointer()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::~__shared_ptr_pointer()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_pointer<AudioFileSchema::AudioFileClip*, std::__1::shared_ptr<AudioFileSchema::AudioFileClip>::__shared_ptr_default_delete<AudioFileSchema::AudioFileClip, AudioFileSchema::AudioFileClip>, std::__1::allocator<AudioFileSchema::AudioFileClip>>::__on_zero_shared()` | [132](132-VirtualInstrumentHost.cpp.md) |
+| 0 (0) | 3 | function `std::__1::__shared_ptr_pointer<Namedostringstream*, std::__1::shared_ptr<Namedostringstream>::__shared_ptr_default_delete<Namedostringstream, Namedostringstream>, std::__1::allocator<Namedostringstream>>::__get_deleter(std::type_info const&) const` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `ftool::RepeatTool`
+
+Vtable `0x102911960`, 600 bytes, 1 group(s), 73 slot(s). Typeinfo: single base: `ftool::EditSelectTool` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::FinaleTool::SendMessage(FINTOOLMSG, long)` | [475](475-ToolManager.cpp.md) |
+| 0 (0) | 1 | function `ftool::FinaleTool::DoActivateAppHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 2 | function `ftool::FinaleTool::DoDeactivateAppHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 3 | function `ftool::RepeatTool::DoAdjustMenusHandler(EMENU const&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 4 | function `ftool::FinaleTool::DoAltToolInitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 5 | function `ftool::FinaleTool::DoAltToolExitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 6 | function `ftool::FinaleTool::DoBaselineTrackPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 7 | function `ftool::FinaleTool::DoBaselineTrackDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 8 | function `ftool::FinaleTool::DoBuildPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 9 | function `ftool::FinaleTool::DoBuildDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 10 | function `ftool::FinaleTool::DoChangeViewStyleHandler(ViewStyle::Style)` | [2](002-findata.cpp.md) |
+| 0 (0) | 11 | function `ftool::FinaleTool::DoClickPlayPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 12 | function `ftool::FinaleTool::DoClickPlayDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 13 | function `ftool::RepeatTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 14 | function `ftool::RepeatTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 15 | function `ftool::RepeatTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 16 | function `ftool::FinaleTool::DoKeyUpHandler(TM_KEYDOWN_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 17 | function `ftool::FinaleTool::DoKeyDownCommandHandler(unsigned int const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 18 | function `ftool::FinaleTool::DoKeyDownSearchHandler(TM_KEYDOWN_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 19 | function `ftool::FinaleTool::DoLayerChangePrepareHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 20 | function `ftool::FinaleTool::DoLayerChangeDoneHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 21 | function `ftool::RepeatTool::DoMenuHandler(TM_MENU_DATA const&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 22 | function `ftool::FinaleTool::DoMenuDoneHandler(TM_MENU_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 23 | function `ftool::EditSelectTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 24 | function `ftool::FinaleTool::DoInitMidiHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 25 | function `ftool::FinaleTool::DoExitMidiHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 26 | function `ftool::RepeatTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 27 | function `ftool::FinaleTool::DoOptionClickHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 28 | function `ftool::RepeatTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 29 | function `ftool::FinaleTool::DoMouseEnteredWindowHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 30 | function `ftool::FinaleTool::DoMouseExitedWindowHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 31 | function `ftool::FinaleTool::DoPaletteClickHandler(unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 32 | function `ftool::FinaleTool::DoPaletteDoubleClickHandler(unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 33 | function `ftool::FinaleTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 34 | function `ftool::FinaleTool::DoRedoDoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 35 | function `ftool::FinaleTool::DoRedoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 36 | function `ftool::EditSelectTool::DoRegionChangePrepareHandler()` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 37 | function `ftool::EditSelectTool::DoRegionChangeDoneHandler()` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 38 | function `ftool::FinaleTool::DoSaveFilePrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 39 | function `ftool::RepeatTool::DoScrollHandler(bool)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 40 | function `ftool::EditSelectTool::DoSelectAllHandler()` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 41 | function `ftool::RepeatTool::DoSelectItemHandler(edraw::HitList_Item const&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 42 | function `ftool::FinaleTool::DoSelectToolSwitchHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 43 | function `ftool::RepeatTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 44 | function `ftool::RepeatTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 45 | function `ftool::RepeatTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 46 | function `ftool::RepeatTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 47 | function `ftool::RepeatTool::DoDeleteHandler(edraw::HitList_Item const&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 48 | function `ftool::RepeatTool::DoClearHandler(edraw::HitList_Item const&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 49 | function `ftool::RepeatTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 50 | function `ftool::RepeatTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 51 | function `ftool::FinaleTool::DoWordExtDisplayInitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 52 | function `ftool::FinaleTool::DoWordExtEditInitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 53 | function `ftool::EditSelectTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 54 | function `ftool::EditSelectTool::DoPostUpdateHandler()` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 55 | function `ftool::RepeatTool::DoSetCursorHandler(EHPOINT const&)` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 56 | function `ftool::FinaleTool::DoOptionSetCursorHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 57 | function `ftool::FinaleTool::DoTimerEventHandler(int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 58 | function `ftool::FinaleTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 59 | function `ftool::FinaleTool::DoUndoDoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 60 | function `ftool::FinaleTool::DoUndoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 61 | function `ftool::FinaleTool::DoUnitsChangedHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 62 | function `ftool::FinaleTool::DoUpdateBeginHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 63 | function `ftool::RepeatTool::DoUpdateDoneHandler()` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 64 | function `ftool::EditSelectTool::DoPostUpdateInactiveHandler()` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 65 | function `ftool::FinaleTool::DoViewPercChangePrepareHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 66 | function `ftool::FinaleTool::DoViewPercChangeDoneHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 67 | function `ftool::FinaleTool::DoToolGUICallbackHandler(ftool::FinaleTool::GUICallbackParameters const*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 68 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 69 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 70 | function `ftool::FinaleTool::HasOpenEditText() const` | [2](002-findata.cpp.md) |
+| 0 (0) | 71 | function `ftool::FinaleTool::InsertText(__CFAttributedString const*, CFRange&, bool) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 72 | function `ftool::FinaleTool::InsertText(__CFString const*, CFRange&, bool) const` | [2](002-findata.cpp.md) |
+
+</details>
+### `RepeatDragHelper`
+
+Vtable `0x102911bd0`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FinDragHelper` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `RepeatDragHelper::~RepeatDragHelper()` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 1 | function `RepeatDragHelper::~RepeatDragHelper()` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 2 | function `RepeatDragHelper::UpdateStartDrag()` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 3 | function `RepeatDragHelper::UpdateEndDrag()` | [618](618-RPROTS.CPP.md) |
+
+</details>
+### `RepeatDragger`
+
+Vtable `0x102911c18`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinObjectDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `RepeatDragger::~RepeatDragger()` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 1 | function `RepeatDragger::~RepeatDragger()` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `RepeatDragger::UpdateStartDrag()` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 11 | function `RepeatDragger::UpdateEndDrag()` | [618](618-RPROTS.CPP.md) |
+| 0 (0) | 12 | function `RepeatDragger::UpdateTrackMouseCallback()` | [618](618-RPROTS.CPP.md) |
+
+</details>
+### `edlg::ReptEnclUpdate`
+
+Vtable `0x102911ca8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `ENCLCALLBACK` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `edlg::ReptEnclUpdate::CallBack(int, int, ERECT*) const` | [618](618-RPROTS.CPP.md) |
+
+</details>

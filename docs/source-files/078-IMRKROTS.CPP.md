@@ -13,6 +13,9 @@
 | Linkage | hidden 126, file-local 140 |
 | Main owners | `std::__1::__function` 113, `ftool::ArticulationTool` 36, `std::__1` 17, `ftool` 14, `ftool::DeleteSelectedArticulationsHelper` 10 |
 | Cold parts at the end of the code | 9 (424 bytes) |
+| Data placed here | 122 objects: file-local static 22, function-local static 1, global 2, guard variable 1, qualified variable 4, static member 3, typeinfo 40, typeinfo name 25, vtable 24 |
+| Data bytes | 4,765 exact, plus at most 529 more |
+| Exception tables | 47 (3,220 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -291,7 +294,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0935c` | 36 | cold clone | file-local | `ftool::BuildArticSelections() (.cold.1)`<br>part of `0x10015d52c` |
 | `0x100b09380` | 76 | cold clone | file-local | `ftool::DeleteSelectedArticulations() (.cold.1)`<br>part of `0x10015f224` |
@@ -302,3 +305,625 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b094a4` | 36 | cold clone | file-local | `ftool::DeleteSelectedArticulationsHelper::ReApplyCollisionAvoidance() (.cold.1)`<br>part of `0x100162b5c` |
 | `0x100b094c8` | 36 | cold clone | file-local | `FinaleTestArticAvoidsSlurTest::run(TestResult&) (.cold.1)`<br>part of `0x100164150` |
 | `0x100b094ec` | 24 | cold clone | file-local | `ftool::SingleKeyPressHandler::RunCallback() (.cold.1)`<br>part of `0x100166cd4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285878a` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::ArticulationDragHelper` | most functions of `ftool::ArticulationDragHelper` are here |  | `N5ftool22ArticulationDragHelperE` |
+| `0x1028587ab` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::ArticulationTool` | most functions of `ftool::ArticulationTool` are here |  | `N5ftool16ArticulationToolE` |
+| `0x1028587c6` | 80 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::FinaleDeleteSelectedArticulationsHelper_HandleZeroLengthSelectionTest` | most functions of `ftool::FinaleDeleteSelectedArticulationsHelper_HandleZeroLengthSelectionTest` are here |  | `N5ftool69FinaleDeleteSelectedArticulationsHelper_HandleZeroL` |
+| `0x102858816` | 32 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleTestArticAvoidsSlurTest` | most functions of `FinaleTestArticAvoidsSlurTest` are here |  | `29FinaleTestArticAvoidsSlurTest` |
+| `0x102858836` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleTestArticAvoidsStaffTest` | most functions of `FinaleTestArticAvoidsStaffTest` are here |  | `30FinaleTestArticAvoidsStaffTest` |
+| `0x102858857` | 63 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<std::__1::thread, std::__1::allocator<std::__1::thread>>` | most functions of `std::__1::__shared_ptr_emplace<std::__1::thread, std::__1::allocator<std::__1::thread>>` are here |  | `NSt3__120__shared_ptr_emplaceINS_6threadENS_9allocatorIS1_EE` |
+| `0x102858896` | 108 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__func<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*), std::__1::allocator<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*)>, void (void*)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZN5ftool21SingleKeyPressHandler11` |
+| `0x102858902` | 35 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__base<void (void*)>` | lies between data placed in this file |  | `NSt3__110__function6__baseIFvPvEEE` |
+| `0x102858925` | ≤ 1 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 1 function (`ftool::ArticulationTool::GetKeyToMenuIdMap`) |  |
+| `0x102858926` | 54 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*)` | lies between data placed in this file |  | `ZN5ftool21SingleKeyPressHandler11RunCallbackEvEUlPvE_` |
+| `0x10285895c` | 28 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::ArticDragSelector` | most functions of `ftool::ArticDragSelector` are here |  | `N5ftool17ArticDragSelectorE` |
+| `0x102858978` | 30 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::ArticulationDragger` | most functions of `ftool::ArticulationDragger` are here |  | `N5ftool19ArticulationDraggerE` |
+| `0x102858996` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::ArticSelectStuff` | most functions of `ftool::ArticSelectStuff` are here |  | `N5ftool16ArticSelectStuffE` |
+| `0x1028589b1` | 37 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<ftool::ArtSysMeasPair>` | most functions of `FinVector<ftool::ArtSysMeasPair>` are here |  | `9FinVectorIN5ftool14ArtSysMeasPairEE` |
+| `0x1028589d6` | 121 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_1, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_1>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZN5ftool16ArticulationTool12Handl` |
+| `0x102858a4f` | 58 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__function::__base<void (ftool::ArticSelection*)>` | lies between data placed in this file |  | `NSt3__110__function6__baseIFvPN5ftool14ArticSelectionEEEE` |
+| `0x102858a89` | 48 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for ftool::ArticulationTool::HandleMenuId(int)::$_1` | lies between data placed in this file |  | `ZN5ftool16ArticulationTool12HandleMenuIdEiE3$_1` |
+| `0x102858ab9` | 121 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_2, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_2>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZN5ftool16ArticulationTool12Handl` |
+| `0x102858b32` | 48 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for ftool::ArticulationTool::HandleMenuId(int)::$_2` | lies between data placed in this file |  | `ZN5ftool16ArticulationTool12HandleMenuIdEiE3$_2` |
+| `0x102858b62` | 121 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_3, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_3>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZN5ftool16ArticulationTool12Handl` |
+| `0x102858bdb` | 48 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for ftool::ArticulationTool::HandleMenuId(int)::$_3` | lies between data placed in this file |  | `ZN5ftool16ArticulationTool12HandleMenuIdEiE3$_3` |
+| `0x102858c0b` | 121 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_4, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_4>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZN5ftool16ArticulationTool12Handl` |
+| `0x102858c84` | 48 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for ftool::ArticulationTool::HandleMenuId(int)::$_4` | lies between data placed in this file |  | `ZN5ftool16ArticulationTool12HandleMenuIdEiE3$_4` |
+| `0x102858cb4` | 121 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_5, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_5>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | `NSt3__110__function6__funcIZN5ftool16ArticulationTool12Handl` |
+| `0x102858d2d` | 48 | `__TEXT,__const` | typeinfo name | file-local | `typeinfo name for ftool::ArticulationTool::HandleMenuId(int)::$_5` | lies between data placed in this file |  | `ZN5ftool16ArticulationTool12HandleMenuIdEiE3$_5` |
+| `0x102858d5d` | 83 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<ftool::SingleKeyPressHandler, std::__1::allocator<ftool::SingleKeyPressHandler>>` | most functions of `std::__1::__shared_ptr_emplace<ftool::SingleKeyPressHandler, std::__1::allocator<ftool::SingleKeyPressHandler>>` are here |  | `NSt3__120__shared_ptr_emplaceIN5ftool21SingleKeyPressHandler` |
+| `0x1028d5138` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::ArticulationDragHelper` | used by code in this file only | 2 functions (`ftool::ArticulationTool::DoDragItemHandler`, `ftool::ArticulationTool::DoDragItemDoneHandler`) | single base: `FinDragHelper` (public) |
+| `0x1028d5150` | 608 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::ArticulationTool` | virtual functions of `ftool::ArticulationTool` are in this file | 4 functions (`ftool::FinaleToolManager::~FinaleToolManager`, `ftool::FinaleToolManager::FinaleToolManager`, …) | 1 group, 74 slots; see Classes |
+| `0x1028d53b0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::ArticulationTool` | most functions of `ftool::ArticulationTool` are here |  | single base: `ftool::FinaleTool` (public) |
+| `0x1028d53c8` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::ArticulationDragHelper` | used by code in this file only | 3 functions (`ftool::ArticulationTool::DoDragItemPrepareHandler`, `ftool::ArticulationDragger::ArticulationDragger`, …) | 1 group, 4 slots; see Classes |
+| `0x1028d53f8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::FinaleDeleteSelectedArticulationsHelper_HandleZeroLengthSelectionTest` | used by code in this file only | 1 function (`ftool::FinaleDeleteSelectedArticulationsHelper_HandleZeroLengthSelectionTest::FinaleDeleteSelectedArticulationsHelper_HandleZeroLengthSelectionTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d5420` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::FinaleDeleteSelectedArticulationsHelper_HandleZeroLengthSelectionTest` | most functions of `ftool::FinaleDeleteSelectedArticulationsHelper_HandleZeroLengthSelectionTest` are here |  | single base: `Test` (public) |
+| `0x1028d5438` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestArticAvoidsSlurTest` | used by code in this file only | 1 function (`FinaleTestArticAvoidsSlurTest::FinaleTestArticAvoidsSlurTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d5460` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestArticAvoidsSlurTest` | most functions of `FinaleTestArticAvoidsSlurTest` are here |  | single base: `Test` (public) |
+| `0x1028d5478` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleTestArticAvoidsStaffTest` | used by code in this file only | 1 function (`FinaleTestArticAvoidsStaffTest::FinaleTestArticAvoidsStaffTest`) | 1 group, 3 slots; see Classes |
+| `0x1028d54a0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleTestArticAvoidsStaffTest` | most functions of `FinaleTestArticAvoidsStaffTest` are here |  | single base: `Test` (public) |
+| `0x1028d54b8` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<std::__1::thread, std::__1::allocator<std::__1::thread>>` | used by code in this file only | 3 functions (`ftool::SingleKeyPressHandler::ScheduleCheckForKey`, `std::__1::__shared_ptr_emplace<std::__1::thread, std::__1::allocator<std::__1::thread>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028d54f0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<std::__1::thread, std::__1::allocator<std::__1::thread>>` | most functions of `std::__1::__shared_ptr_emplace<std::__1::thread, std::__1::allocator<std::__1::thread>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028d5508` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__function::__func<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*), std::__1::allocator<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*)>, void (void*)>` | used by code in this file only | 3 functions (`ftool::SingleKeyPressHandler::RunCallback`, `std::__1::__function::__func<ftool::SingleKeyPressHandler::RunCallback`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d5560` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<void (void*)>` | lies between data placed in this file |  | no base |
+| `0x1028d5570` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__func<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*), std::__1::allocator<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*)>, void (void*)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (void*)>` (public) |
+| `0x1028d5588` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*)` | used by code in this file only | 2 functions (`std::__1::__function::__func<ftool::SingleKeyPressHandler::RunCallback`, `std::__1::__function::__func<ftool::SingleKeyPressHandler::RunCallback`) | no base |
+| `0x1028d5598` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::ArticDragSelector` | used by code in this file only | 1 function (`ftool::ArticulationTool::DoMouseClickHandler`) | 1 group, 13 slots; see Classes |
+| `0x1028d5610` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::ArticDragSelector` | most functions of `ftool::ArticDragSelector` are here |  | single base: `FinDragRect` (public) |
+| `0x1028d5628` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::ArticulationDragger` | used by code in this file only | 4 functions (`ftool::ArticulationTool::DoMouseClickHandler`, `ftool::ArticulationDragger::~ArticulationDragger`, …) | 1 group, 13 slots; see Classes |
+| `0x1028d56a0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::ArticulationDragger` | most functions of `ftool::ArticulationDragger` are here |  | single base: `FinObjectDragger` (public) |
+| `0x1028d56b8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::ArticSelectStuff` | used by code in this file only | 2 functions (`ftool::UpdateArticulationStackForEntry`, `ftool::ArticSelectStuff::operator=`) | single base: `SelectionHandleAuxData` (public) |
+| `0x1028d56d0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::ArticSelectStuff` | used by code in this file only | 4 functions (`ftool::AlterSelectedArticulations`, `ftool::ArticulationDragHelper::UpdateEndDrag`, …) | 1 group, 5 slots; see Classes |
+| `0x1028d5708` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<ftool::ArtSysMeasPair>` | used by code in this file only | 5 functions (`ftool::DeleteSelectedArticulations`, `ftool::FinaleDeleteSelectedArticulationsHelper_HandleZeroLengthSelectionTest::run`, …) | 1 group, 3 slots; see Classes |
+| `0x1028d5730` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<ftool::ArtSysMeasPair>` | most functions of `FinVector<ftool::ArtSysMeasPair>` are here |  | no base |
+| `0x1028d5740` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_1, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_1>, void (ftool::ArticSelection*)>` | used only by code in this file | 3 functions (`ftool::ArticulationTool::HandleMenuId`, `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d5798` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<void (ftool::ArticSelection*)>` | lies between data placed in this file |  | no base |
+| `0x1028d57a8` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_1, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_1>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public) |
+| `0x1028d57c0` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for ftool::ArticulationTool::HandleMenuId(int)::$_1` | used only by code in this file | 2 functions (`std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`, `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`) | no base |
+| `0x1028d57d0` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_2, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_2>, void (ftool::ArticSelection*)>` | used only by code in this file | 3 functions (`ftool::ArticulationTool::HandleMenuId`, `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d5828` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_2, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_2>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public) |
+| `0x1028d5840` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for ftool::ArticulationTool::HandleMenuId(int)::$_2` | used only by code in this file | 2 functions (`std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`, `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`) | no base |
+| `0x1028d5850` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_3, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_3>, void (ftool::ArticSelection*)>` | used only by code in this file | 3 functions (`ftool::ArticulationTool::HandleMenuId`, `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d58a8` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_3, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_3>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public) |
+| `0x1028d58c0` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for ftool::ArticulationTool::HandleMenuId(int)::$_3` | used only by code in this file | 2 functions (`std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`, `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`) | no base |
+| `0x1028d58d0` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_4, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_4>, void (ftool::ArticSelection*)>` | used only by code in this file | 3 functions (`ftool::ArticulationTool::HandleMenuId`, `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d5928` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_4, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_4>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public) |
+| `0x1028d5940` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for ftool::ArticulationTool::HandleMenuId(int)::$_4` | used only by code in this file | 2 functions (`std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`, `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`) | no base |
+| `0x1028d5950` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_5, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_5>, void (ftool::ArticSelection*)>` | used only by code in this file | 3 functions (`ftool::ArticulationTool::HandleMenuId`, `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d59a8` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_5, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_5>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public) |
+| `0x1028d59c0` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for ftool::ArticulationTool::HandleMenuId(int)::$_5` | used only by code in this file | 2 functions (`std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`, `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId`) | no base |
+| `0x1028d59d0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<ftool::SingleKeyPressHandler, std::__1::allocator<ftool::SingleKeyPressHandler>>` | used by code in this file only | 3 functions (`ftool::ArticulationTool::ScheduleSingleKeyPressCheck`, `std::__1::__shared_ptr_emplace<ftool::SingleKeyPressHandler, std::__1::allocator<ftool::SingleKeyPressHandler>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028d5a08` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<ftool::SingleKeyPressHandler, std::__1::allocator<ftool::SingleKeyPressHandler>>` | most functions of `std::__1::__shared_ptr_emplace<ftool::SingleKeyPressHandler, std::__1::allocator<ftool::SingleKeyPressHandler>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028d5a20` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6>, void (TM_KEYDOWN_DATA&)>` | used only by code in this file | 3 functions (`ftool::ArticulationTool::ScheduleSingleKeyPressCheck`, `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d5a78` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<void (TM_KEYDOWN_DATA&)>` | lies between data placed in this file |  | no base |
+| `0x1028d5a88` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6>, void (TM_KEYDOWN_DATA&)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (TM_KEYDOWN_DATA&)>` (public) |
+| `0x1028d5aa0` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6` | used only by code in this file | 2 functions (`std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck`, `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck`) | no base |
+| `0x1028d5ab0` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7>, void ()>` | used only by code in this file | 3 functions (`ftool::ArticulationTool::ScheduleSingleKeyPressCheck`, `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d5b08` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7>, void ()>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void ()>` (public) |
+| `0x1028d5b20` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7` | used only by code in this file | 2 functions (`std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck`, `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck`) | no base |
+| `0x1028d5b30` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8>, void (ftool::ArticSelection*)>` | used only by code in this file | 3 functions (`ftool::ArticulationTool::DoArticContextMenuCommand`, `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d5b88` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public) |
+| `0x1028d5ba0` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8` | used only by code in this file | 2 functions (`std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`, `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`) | no base |
+| `0x1028d5bb0` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9>, void (ftool::ArticSelection*)>` | used only by code in this file | 3 functions (`ftool::ArticulationTool::DoArticContextMenuCommand`, `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d5c08` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public) |
+| `0x1028d5c20` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9` | used only by code in this file | 2 functions (`std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`, `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`) | no base |
+| `0x1028d5c30` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10>, void (ftool::ArticSelection*)>` | used only by code in this file | 3 functions (`ftool::ArticulationTool::DoArticContextMenuCommand`, `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d5c88` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public) |
+| `0x1028d5ca0` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10` | used only by code in this file | 2 functions (`std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`, `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`) | no base |
+| `0x1028d5cb0` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11>, void (ftool::ArticSelection*)>` | used only by code in this file | 3 functions (`ftool::ArticulationTool::DoArticContextMenuCommand`, `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d5d08` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public) |
+| `0x1028d5d20` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11` | used only by code in this file | 2 functions (`std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`, `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`) | no base |
+| `0x1028d5d30` | 88 | `__DATA_CONST,__const` | vtable | file-local | `vtable for std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12>, void (ftool::ArticSelection*)>` | used only by code in this file | 3 functions (`ftool::ArticulationTool::DoArticContextMenuCommand`, `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d5d88` | 24 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12>, void (ftool::ArticSelection*)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public) |
+| `0x1028d5da0` | 16 | `__DATA_CONST,__const` | typeinfo | file-local | `typeinfo for ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12` | used only by code in this file | 2 functions (`std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`, `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand`) | no base |
+| `0x102954720` | ≤ 8 | `__DATA,__data` | function-local static | hidden | `FinVector<EPOINT>::operator[](int) const::dummy` | static in `FinVector<EPOINT>::operator[](int) const` | 1 function (`FinVector<EPOINT>::operator[]`): write 8 at +0x0 |  |
+| `0x102954728` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<EPOINT>::operator[](int) const::dummy` | static in `FinVector<EPOINT>::operator[](int) const` | 1 function (`FinVector<EPOINT>::operator[]`) |  |
+| `0x102964258` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102964268` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102964278` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102964288` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102964298` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029642a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029642b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029642c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029642d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029642e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x1029642f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102964308` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102964318` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102964328` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102964338` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102964348` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102964358` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102964368` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102964378` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102964388` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102964398` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x1029643a8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`) | zero-filled |
+| `0x1029643c0` | ≤ 48 | `__DATA,__bss` | qualified variable | file-local | `ftool::ArticSelTable` | used only by code in this file | 41 functions (`ftool::ArticSelection::PositionSelHandle`, `ftool::ArticSelection::EditSelectedArticulationDefinition`, …) | zero-filled |
+| `0x1029643f0` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `ftool::ToolIsHidden` | used only by code in this file | 2 functions (`ftool::ArticulationTool::DoToolInitHandler`, `ftool::ArticulationTool::AddArticulationHandle`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bbc550` | ≤ 8 | `__DATA,__common` | static member | hidden | `ftool::ArticulationTool::m_lastMetaKey` | used by code in this file only | 2 functions (`ftool::ArticulationTool::DoKeyUpHandler`, `ftool::ArticulationTool::DoKeyDownHandler`): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102bbc558` | ≤ 8 | `__DATA,__common` | static member | hidden | `ftool::ArticulationTool::m_metaKeyUpTicks` | used by code in this file only | 2 functions (`ftool::ArticulationTool::DoKeyUpHandler`, `ftool::ArticulationTool::DoKeyDownHandler`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbc560` | ≤ 8 | `__DATA,__common` | static member | hidden | `ftool::ArticulationTool::m_lastMetaKeyTickCount` | used by code in this file only | 1 function (`ftool::ArticulationTool::DoKeyDownHandler`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbc568` | ≤ 24 | `__DATA,__common` | qualified variable | hidden | `ftool::FinaleDeleteSelectedArticulationsHelper_HandleZeroLengthSelectionInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`) | zero-filled |
+| `0x102bbc580` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestArticAvoidsSlurInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`) | zero-filled |
+| `0x102bbc598` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleTestArticAvoidsStaffInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_IMRKROTS.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `ftool::ArticulationTool`
+
+Vtable `0x1028d5150`, 608 bytes, 1 group(s), 74 slot(s). Typeinfo: single base: `ftool::FinaleTool` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::FinaleTool::SendMessage(FINTOOLMSG, long)` | [475](475-ToolManager.cpp.md) |
+| 0 (0) | 1 | function `ftool::FinaleTool::DoActivateAppHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 2 | function `ftool::FinaleTool::DoDeactivateAppHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 3 | function `ftool::ArticulationTool::DoAdjustMenusHandler(EMENU const&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `ftool::FinaleTool::DoAltToolInitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 5 | function `ftool::FinaleTool::DoAltToolExitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 6 | function `ftool::FinaleTool::DoBaselineTrackPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 7 | function `ftool::FinaleTool::DoBaselineTrackDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 8 | function `ftool::FinaleTool::DoBuildPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 9 | function `ftool::FinaleTool::DoBuildDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 10 | function `ftool::FinaleTool::DoChangeViewStyleHandler(ViewStyle::Style)` | [2](002-findata.cpp.md) |
+| 0 (0) | 11 | function `ftool::FinaleTool::DoClickPlayPrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 12 | function `ftool::FinaleTool::DoClickPlayDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 13 | function `ftool::ArticulationTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 14 | function `ftool::ArticulationTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 15 | function `ftool::ArticulationTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 16 | function `ftool::ArticulationTool::DoKeyUpHandler(TM_KEYDOWN_DATA const&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 17 | function `ftool::FinaleTool::DoKeyDownCommandHandler(unsigned int const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 18 | function `ftool::FinaleTool::DoKeyDownSearchHandler(TM_KEYDOWN_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 19 | function `ftool::FinaleTool::DoLayerChangePrepareHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 20 | function `ftool::ArticulationTool::DoLayerChangeDoneHandler(short)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 21 | function `ftool::ArticulationTool::DoMenuHandler(TM_MENU_DATA const&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 22 | function `ftool::FinaleTool::DoMenuDoneHandler(TM_MENU_DATA const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 23 | function `ftool::ArticulationTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 24 | function `ftool::FinaleTool::DoInitMidiHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 25 | function `ftool::FinaleTool::DoExitMidiHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 26 | function `ftool::ArticulationTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 27 | function `ftool::FinaleTool::DoOptionClickHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 28 | function `ftool::ArticulationTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 29 | function `ftool::FinaleTool::DoMouseEnteredWindowHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 30 | function `ftool::FinaleTool::DoMouseExitedWindowHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 31 | function `ftool::FinaleTool::DoPaletteClickHandler(unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 32 | function `ftool::FinaleTool::DoPaletteDoubleClickHandler(unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 33 | function `ftool::FinaleTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 34 | function `ftool::FinaleTool::DoRedoDoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 35 | function `ftool::FinaleTool::DoRedoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 36 | function `ftool::FinaleTool::DoRegionChangePrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 37 | function `ftool::FinaleTool::DoRegionChangeDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 38 | function `ftool::FinaleTool::DoSaveFilePrepareHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 39 | function `ftool::ArticulationTool::DoScrollHandler(bool)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 40 | function `ftool::FinaleTool::DoSelectAllHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 41 | function `ftool::ArticulationTool::DoSelectItemHandler(edraw::HitList_Item const&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 42 | function `ftool::FinaleTool::DoSelectToolSwitchHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 43 | function `ftool::ArticulationTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 44 | function `ftool::ArticulationTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 45 | function `ftool::ArticulationTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 46 | function `ftool::ArticulationTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 47 | function `ftool::ArticulationTool::DoDeleteHandler(edraw::HitList_Item const&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 48 | function `ftool::ArticulationTool::DoClearHandler(edraw::HitList_Item const&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 49 | function `ftool::ArticulationTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 50 | function `ftool::ArticulationTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 51 | function `ftool::FinaleTool::DoWordExtDisplayInitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 52 | function `ftool::FinaleTool::DoWordExtEditInitHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 53 | function `ftool::ArticulationTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 54 | function `ftool::ArticulationTool::DoPostUpdateHandler()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 55 | function `ftool::ArticulationTool::DoSetCursorHandler(EHPOINT const&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 56 | function `ftool::FinaleTool::DoOptionSetCursorHandler(edraw::HitList_Item const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 57 | function `ftool::FinaleTool::DoTimerEventHandler(int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 58 | function `ftool::FinaleTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 59 | function `ftool::FinaleTool::DoUndoDoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 60 | function `ftool::FinaleTool::DoUndoneHandler(edb::DocUndoInfo const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 61 | function `ftool::FinaleTool::DoUnitsChangedHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 62 | function `ftool::FinaleTool::DoUpdateBeginHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 63 | function `ftool::FinaleTool::DoUpdateDoneHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 64 | function `ftool::FinaleTool::DoPostUpdateInactiveHandler()` | [2](002-findata.cpp.md) |
+| 0 (0) | 65 | function `ftool::FinaleTool::DoViewPercChangePrepareHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 66 | function `ftool::FinaleTool::DoViewPercChangeDoneHandler(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 67 | function `ftool::ArticulationTool::DoToolGUICallbackHandler(ftool::FinaleTool::GUICallbackParameters const*)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 68 | function `ftool::ArticulationTool::~ArticulationTool()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 69 | function `ftool::ArticulationTool::~ArticulationTool()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 70 | function `ftool::FinaleTool::HasOpenEditText() const` | [2](002-findata.cpp.md) |
+| 0 (0) | 71 | function `ftool::FinaleTool::InsertText(__CFAttributedString const*, CFRange&, bool) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 72 | function `ftool::FinaleTool::InsertText(__CFString const*, CFRange&, bool) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 73 | function `ftool::ArticulationTool::HandleMenuId(int)` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `ftool::ArticulationDragHelper`
+
+Vtable `0x1028d53c8`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FinDragHelper` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::ArticulationDragHelper::~ArticulationDragHelper()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `ftool::ArticulationDragHelper::~ArticulationDragHelper()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `ftool::ArticulationDragHelper::UpdateStartDrag()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `ftool::ArticulationDragHelper::UpdateEndDrag()` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `ftool::FinaleDeleteSelectedArticulationsHelper_HandleZeroLengthSelectionTest`
+
+Vtable `0x1028d53f8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `ftool::FinaleDeleteSelectedArticulationsHelper_HandleZeroLengthSelectionTest::run(TestResult&)` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `FinaleTestArticAvoidsSlurTest`
+
+Vtable `0x1028d5438`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestArticAvoidsSlurTest::run(TestResult&)` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `FinaleTestArticAvoidsStaffTest`
+
+Vtable `0x1028d5478`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleTestArticAvoidsStaffTest::run(TestResult&)` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<std::__1::thread, std::__1::allocator<std::__1::thread>>`
+
+Vtable `0x1028d54b8`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<std::__1::thread, std::__1::allocator<std::__1::thread>>::~__shared_ptr_emplace()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<std::__1::thread, std::__1::allocator<std::__1::thread>>::~__shared_ptr_emplace()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<std::__1::thread, std::__1::allocator<std::__1::thread>>::__on_zero_shared()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__function::__func<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*), std::__1::allocator<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*)>, void (void*)>`
+
+Vtable `0x1028d5508`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (void*)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*), std::__1::allocator<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*)>, void (void*)>::__clone() const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*), std::__1::allocator<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*)>, void (void*)>::__clone(std::__1::__function::__base<void (void*)>*) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 5 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*), std::__1::allocator<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*)>, void (void*)>::operator()(void*&&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*), std::__1::allocator<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*)>, void (void*)>::target(std::type_info const&) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*), std::__1::allocator<ftool::SingleKeyPressHandler::RunCallback()::'lambda'(void*)>, void (void*)>::target_type() const` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `ftool::ArticDragSelector`
+
+Vtable `0x1028d5598`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinDragRect` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `BarlineDragger::~BarlineDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragRect::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragRect::NeedsInitialBackgroundDrawn()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 7 | function `FinDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `ftool::ArticDragSelector::DrawInitialBackground(EDC)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `FinDragRect::UpdateStartDrag()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 11 | function `FinDragRect::UpdateEndDrag()` | [254](254-PanBehavior.cpp.md) |
+| 0 (0) | 12 | function `ftool::ArticDragSelector::UpdateTrackMouseCallback()` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `ftool::ArticulationDragger`
+
+Vtable `0x1028d5628`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinObjectDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `ftool::ArticulationDragger::~ArticulationDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `ftool::ArticulationDragger::~ArticulationDragger()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `ftool::ArticulationDragger::UpdateStartDrag()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 11 | function `ftool::ArticulationDragger::UpdateEndDrag()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 12 | function `ftool::ArticulationDragger::UpdateTrackMouseCallback()` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `ftool::ArticSelectStuff`
+
+Vtable `0x1028d56d0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `SelectionHandleAuxData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `ftool::ArticSelectStuff::Clone() const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `ftool::ArticSelectStuff::operator=(SelectionHandleAuxData const&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `ftool::ArticSelectStuff::operator=(ftool::ArticSelectStuff const&)` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `FinVector<ftool::ArtSysMeasPair>`
+
+Vtable `0x1028d5708`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<ftool::ArtSysMeasPair>::~FinVector()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<ftool::ArtSysMeasPair>::~FinVector()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<ftool::ArtSysMeasPair>::SetSize(int)` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_1, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_1>, void (ftool::ArticSelection*)>`
+
+Vtable `0x1028d5740`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_1, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_1>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_1, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_1>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_1, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_1>, void (ftool::ArticSelection*)>::__clone() const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_1, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_1>, void (ftool::ArticSelection*)>::__clone(std::__1::__function::__base<void (ftool::ArticSelection*)>*) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_1, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_1>, void (ftool::ArticSelection*)>::destroy()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_1, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_1>, void (ftool::ArticSelection*)>::destroy_deallocate()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_1, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_1>, void (ftool::ArticSelection*)>::operator()(ftool::ArticSelection*&&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_1, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_1>, void (ftool::ArticSelection*)>::target(std::type_info const&) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_1, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_1>, void (ftool::ArticSelection*)>::target_type() const` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_2, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_2>, void (ftool::ArticSelection*)>`
+
+Vtable `0x1028d57d0`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_2, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_2>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_2, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_2>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_2, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_2>, void (ftool::ArticSelection*)>::__clone() const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_2, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_2>, void (ftool::ArticSelection*)>::__clone(std::__1::__function::__base<void (ftool::ArticSelection*)>*) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_2, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_2>, void (ftool::ArticSelection*)>::destroy()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_2, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_2>, void (ftool::ArticSelection*)>::destroy_deallocate()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_2, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_2>, void (ftool::ArticSelection*)>::operator()(ftool::ArticSelection*&&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_2, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_2>, void (ftool::ArticSelection*)>::target(std::type_info const&) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_2, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_2>, void (ftool::ArticSelection*)>::target_type() const` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_3, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_3>, void (ftool::ArticSelection*)>`
+
+Vtable `0x1028d5850`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_3, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_3>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_3, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_3>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_3, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_3>, void (ftool::ArticSelection*)>::__clone() const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_3, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_3>, void (ftool::ArticSelection*)>::__clone(std::__1::__function::__base<void (ftool::ArticSelection*)>*) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_3, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_3>, void (ftool::ArticSelection*)>::destroy()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_3, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_3>, void (ftool::ArticSelection*)>::destroy_deallocate()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_3, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_3>, void (ftool::ArticSelection*)>::operator()(ftool::ArticSelection*&&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_3, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_3>, void (ftool::ArticSelection*)>::target(std::type_info const&) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_3, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_3>, void (ftool::ArticSelection*)>::target_type() const` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_4, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_4>, void (ftool::ArticSelection*)>`
+
+Vtable `0x1028d58d0`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_4, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_4>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_4, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_4>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_4, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_4>, void (ftool::ArticSelection*)>::__clone() const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_4, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_4>, void (ftool::ArticSelection*)>::__clone(std::__1::__function::__base<void (ftool::ArticSelection*)>*) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_4, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_4>, void (ftool::ArticSelection*)>::destroy()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_4, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_4>, void (ftool::ArticSelection*)>::destroy_deallocate()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_4, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_4>, void (ftool::ArticSelection*)>::operator()(ftool::ArticSelection*&&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_4, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_4>, void (ftool::ArticSelection*)>::target(std::type_info const&) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_4, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_4>, void (ftool::ArticSelection*)>::target_type() const` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_5, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_5>, void (ftool::ArticSelection*)>`
+
+Vtable `0x1028d5950`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_5, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_5>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_5, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_5>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_5, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_5>, void (ftool::ArticSelection*)>::__clone() const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_5, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_5>, void (ftool::ArticSelection*)>::__clone(std::__1::__function::__base<void (ftool::ArticSelection*)>*) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_5, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_5>, void (ftool::ArticSelection*)>::destroy()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_5, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_5>, void (ftool::ArticSelection*)>::destroy_deallocate()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_5, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_5>, void (ftool::ArticSelection*)>::operator()(ftool::ArticSelection*&&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_5, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_5>, void (ftool::ArticSelection*)>::target(std::type_info const&) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<ftool::ArticulationTool::HandleMenuId(int)::$_5, std::__1::allocator<ftool::ArticulationTool::HandleMenuId(int)::$_5>, void (ftool::ArticSelection*)>::target_type() const` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<ftool::SingleKeyPressHandler, std::__1::allocator<ftool::SingleKeyPressHandler>>`
+
+Vtable `0x1028d59d0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<ftool::SingleKeyPressHandler, std::__1::allocator<ftool::SingleKeyPressHandler>>::~__shared_ptr_emplace()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<ftool::SingleKeyPressHandler, std::__1::allocator<ftool::SingleKeyPressHandler>>::~__shared_ptr_emplace()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<ftool::SingleKeyPressHandler, std::__1::allocator<ftool::SingleKeyPressHandler>>::__on_zero_shared()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6>, void (TM_KEYDOWN_DATA&)>`
+
+Vtable `0x1028d5a20`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (TM_KEYDOWN_DATA&)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6>, void (TM_KEYDOWN_DATA&)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6>, void (TM_KEYDOWN_DATA&)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6>, void (TM_KEYDOWN_DATA&)>::__clone() const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6>, void (TM_KEYDOWN_DATA&)>::__clone(std::__1::__function::__base<void (TM_KEYDOWN_DATA&)>*) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6>, void (TM_KEYDOWN_DATA&)>::destroy()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6>, void (TM_KEYDOWN_DATA&)>::destroy_deallocate()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6>, void (TM_KEYDOWN_DATA&)>::operator()(TM_KEYDOWN_DATA&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6>, void (TM_KEYDOWN_DATA&)>::target(std::type_info const&) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_6>, void (TM_KEYDOWN_DATA&)>::target_type() const` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7>, void ()>`
+
+Vtable `0x1028d5ab0`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void ()>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7>, void ()>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7>, void ()>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7>, void ()>::__clone() const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7>, void ()>::__clone(std::__1::__function::__base<void ()>*) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7>, void ()>::destroy()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7>, void ()>::destroy_deallocate()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7>, void ()>::operator()()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7>, void ()>::target(std::type_info const&) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7, std::__1::allocator<ftool::ArticulationTool::ScheduleSingleKeyPressCheck(TM_KEYDOWN_DATA const&)::$_7>, void ()>::target_type() const` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8>, void (ftool::ArticSelection*)>`
+
+Vtable `0x1028d5b30`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8>, void (ftool::ArticSelection*)>::__clone() const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8>, void (ftool::ArticSelection*)>::__clone(std::__1::__function::__base<void (ftool::ArticSelection*)>*) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8>, void (ftool::ArticSelection*)>::destroy()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8>, void (ftool::ArticSelection*)>::destroy_deallocate()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8>, void (ftool::ArticSelection*)>::operator()(ftool::ArticSelection*&&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8>, void (ftool::ArticSelection*)>::target(std::type_info const&) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_8>, void (ftool::ArticSelection*)>::target_type() const` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9>, void (ftool::ArticSelection*)>`
+
+Vtable `0x1028d5bb0`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9>, void (ftool::ArticSelection*)>::__clone() const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9>, void (ftool::ArticSelection*)>::__clone(std::__1::__function::__base<void (ftool::ArticSelection*)>*) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9>, void (ftool::ArticSelection*)>::destroy()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9>, void (ftool::ArticSelection*)>::destroy_deallocate()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9>, void (ftool::ArticSelection*)>::operator()(ftool::ArticSelection*&&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9>, void (ftool::ArticSelection*)>::target(std::type_info const&) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_9>, void (ftool::ArticSelection*)>::target_type() const` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10>, void (ftool::ArticSelection*)>`
+
+Vtable `0x1028d5c30`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10>, void (ftool::ArticSelection*)>::__clone() const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10>, void (ftool::ArticSelection*)>::__clone(std::__1::__function::__base<void (ftool::ArticSelection*)>*) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10>, void (ftool::ArticSelection*)>::destroy()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10>, void (ftool::ArticSelection*)>::destroy_deallocate()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10>, void (ftool::ArticSelection*)>::operator()(ftool::ArticSelection*&&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10>, void (ftool::ArticSelection*)>::target(std::type_info const&) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_10>, void (ftool::ArticSelection*)>::target_type() const` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11>, void (ftool::ArticSelection*)>`
+
+Vtable `0x1028d5cb0`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11>, void (ftool::ArticSelection*)>::__clone() const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11>, void (ftool::ArticSelection*)>::__clone(std::__1::__function::__base<void (ftool::ArticSelection*)>*) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11>, void (ftool::ArticSelection*)>::destroy()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11>, void (ftool::ArticSelection*)>::destroy_deallocate()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11>, void (ftool::ArticSelection*)>::operator()(ftool::ArticSelection*&&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11>, void (ftool::ArticSelection*)>::target(std::type_info const&) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_11>, void (ftool::ArticSelection*)>::target_type() const` | [78](078-IMRKROTS.CPP.md) |
+
+</details>
+### `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12>, void (ftool::ArticSelection*)>`
+
+Vtable `0x1028d5d30`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (ftool::ArticSelection*)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12>, void (ftool::ArticSelection*)>::~__func()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12>, void (ftool::ArticSelection*)>::__clone() const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12>, void (ftool::ArticSelection*)>::__clone(std::__1::__function::__base<void (ftool::ArticSelection*)>*) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12>, void (ftool::ArticSelection*)>::destroy()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12>, void (ftool::ArticSelection*)>::destroy_deallocate()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12>, void (ftool::ArticSelection*)>::operator()(ftool::ArticSelection*&&)` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12>, void (ftool::ArticSelection*)>::target(std::type_info const&) const` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12, std::__1::allocator<ftool::ArticulationTool::DoArticContextMenuCommand(int, ftool::ArticSelection&)::$_12>, void (ftool::ArticSelection*)>::target_type() const` | [78](078-IMRKROTS.CPP.md) |
+
+</details>

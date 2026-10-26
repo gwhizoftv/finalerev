@@ -13,6 +13,9 @@
 | Linkage | hidden 86, file-local 10 |
 | Main owners | `FloatKeyTime` 23, `ftool::SelectionTool` 18, (unqualified) 9, `ftool::FinaleTool` 9, `SelectionList` 6 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 46 objects: file-local static 25, function-local static 1, global 1, guard variable 1, qualified variable 1, typeinfo 6, typeinfo name 6, vtable 5 |
+| Data bytes | 557 exact, plus at most 440 more |
+| Exception tables | 23 (920 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -116,3 +119,136 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100a8c98c` | 52 | destructor | hidden | `TM_ITEM_DRAG_END_DATA::~TM_ITEM_DRAG_END_DATA()` |
 | `0x100a8c9c0` | 112 | method | hidden | `TM_ITEM_DRAG_END_DATA::Clone() const` |
 | `0x100a8ca30` | 624 | static initializer | file-local | `__GLOBAL__sub_I_USTROTS.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10287a519` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::SelectionTool` | most functions of `ftool::SelectionTool` are here |  | `N5ftool13SelectionToolE` |
+| `0x10287a531` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for USTMouseTracker` | most functions of `USTMouseTracker` are here |  | `15USTMouseTracker` |
+| `0x10287a543` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TM_ITEM_DRAG_BEGIN_DATA` | most functions of `TM_ITEM_DRAG_BEGIN_DATA` are here |  | `23TM_ITEM_DRAG_BEGIN_DATA` |
+| `0x10287a55d` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TM_ITEM_DRAG_DATA` | most functions of `TM_ITEM_DRAG_DATA` are here |  | `17TM_ITEM_DRAG_DATA` |
+| `0x10287a571` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TM_ITEM_NUDGE_DATA` | most functions of `TM_ITEM_NUDGE_DATA` are here |  | `18TM_ITEM_NUDGE_DATA` |
+| `0x10287a586` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TM_ITEM_DRAG_END_DATA` | most functions of `TM_ITEM_DRAG_END_DATA` are here |  | `21TM_ITEM_DRAG_END_DATA` |
+| `0x102910f00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::SelectionTool` | most functions of `ftool::SelectionTool` are here |  | single base: `ftool::EditSelectTool` (public) |
+| `0x102910f18` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for USTMouseTracker` | used by code in this file only | 1 function (`ftool::SelectionTool::DoMouseClickHandler`) | 1 group, 13 slots; see Classes |
+| `0x102910f90` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for USTMouseTracker` | most functions of `USTMouseTracker` are here |  | single base: `FinObjectDragger` (public) |
+| `0x102910fa8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TM_ITEM_DRAG_BEGIN_DATA` | used by code in this file only | 3 functions (`ftool::SelectionTool::DoMouseClickHandler`, `TM_ITEM_DRAG_BEGIN_DATA::TM_ITEM_DRAG_BEGIN_DATA`, …) | 1 group, 3 slots; see Classes |
+| `0x102910fd0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TM_ITEM_DRAG_BEGIN_DATA` | most functions of `TM_ITEM_DRAG_BEGIN_DATA` are here |  | single base: `TM_DATA` (public) |
+| `0x102910fe8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TM_ITEM_DRAG_DATA` | used by code in this file only | 4 functions (`USTMouseTracker::UpdateTrackMouseCallback`, `TM_ITEM_DRAG_DATA::~TM_ITEM_DRAG_DATA`, …) | 1 group, 3 slots; see Classes |
+| `0x102911010` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TM_ITEM_DRAG_DATA` | most functions of `TM_ITEM_DRAG_DATA` are here |  | single base: `TM_DATA` (public) |
+| `0x102911028` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TM_ITEM_NUDGE_DATA` | used by code in this file only | 4 functions (`ftool::SelectionTool::DoKeyDownHandler`, `TM_ITEM_NUDGE_DATA::~TM_ITEM_NUDGE_DATA`, …) | 1 group, 3 slots; see Classes |
+| `0x102911050` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TM_ITEM_NUDGE_DATA` | most functions of `TM_ITEM_NUDGE_DATA` are here |  | single base: `TM_DATA` (public) |
+| `0x102911068` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TM_ITEM_DRAG_END_DATA` | used by code in this file only | 4 functions (`USTMouseTracker::EndDrag`, `TM_ITEM_DRAG_END_DATA::~TM_ITEM_DRAG_END_DATA`, …) | 1 group, 3 slots; see Classes |
+| `0x102911090` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TM_ITEM_DRAG_END_DATA` | most functions of `TM_ITEM_DRAG_END_DATA` are here |  | single base: `TM_DATA` (public) |
+| `0x10295b758` | ≤ 8 | `__DATA,__data` | global | hidden | `_selectCurrentObject` | holds a pointer to file-local `SelectCurrentObjectProd(bool)` | 14 functions (`ftool::SelectionTool::DoToolExitHandler`, `ftool::SelectionTool::DoKeyDownHandler`, …): read 8 at +0x0 | 1 pointer: +0x0 function `SelectCurrentObjectProd(bool)` |
+| `0x10295b760` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `extToolPending` | used only by code in this file | 13 functions (`ftool::SelectionTool::DoToolExitHandler`, `ftool::SelectionTool::DoKeyDownHandler`, …): read 4 at +0x0; write 4 at +0x0 |  |
+| `0x10295b768` | ≤ 24 | `__DATA,__data` | function-local static | hidden | `FinVector<edraw::HitList_Item>::operator[](int) const::dummy` | static in `FinVector<edraw::HitList_Item>::operator[](int) const` | 1 function (`FinVector<edraw::HitList_Item>::operator[]`): write 8 at +0x0; write 4 at +0x8; write 8 at +0x10 |  |
+| `0x10295b780` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<edraw::HitList_Item>::operator[](int) const::dummy` | static in `FinVector<edraw::HitList_Item>::operator[](int) const` | 1 function (`FinVector<edraw::HitList_Item>::operator[]`) |  |
+| `0x102b9cb30` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`) | zero-filled |
+| `0x102b9cb48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cb58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cb68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cb78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cb88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cb98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cba8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cbb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cbc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cbd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cbe8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cbf8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cc08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cc18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cc28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cc38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cc48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cc58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cc68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cc78` | ≤ 14 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9cc86` | ≤ 2 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_USTROTS.CPP`) | zero-filled |
+| `0x102b9cc88` | ≤ 40 | `__DATA,__bss` | file-local static | file-local | `gHitList` | used only by code in this file | 14 functions (`SelectCurrentObjectProd`, `ftool::SelectionTool::DoToolExitHandler`, …): read 8 at +0x0; write 16 at +0x0; write 16 at +0x10; read 4 at +0x20; write 4 at +0x20; read 2 at +0x24; … | zero-filled |
+| `0x102b9ccb0` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `IsOptionClickCursorActive` | used only by code in this file | 1 function (`ftool::SelectionTool::DoSetCursorHandler`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b9ccb1` | ≤ 7 | `__DATA,__bss` | file-local static | file-local | `weAreChangingTheLayer` | used only by code in this file | 3 functions (`SelectCurrentObjectProd`, `SelectionList::SelectCurrentObjectGuts`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `USTMouseTracker`
+
+Vtable `0x102910f18`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinObjectDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `BREAKTRACK::~BREAKTRACK()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 1 | function `BREAKTRACK::~BREAKTRACK()` | [129](129-SMRTROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `USTMouseTracker::StartDrag()` | [616](616-USTROTS.CPP.md) |
+| 0 (0) | 4 | function `USTMouseTracker::EndDrag()` | [616](616-USTROTS.CPP.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `USTMouseTracker::UpdateStartDrag()` | [616](616-USTROTS.CPP.md) |
+| 0 (0) | 11 | function `USTMouseTracker::UpdateEndDrag()` | [616](616-USTROTS.CPP.md) |
+| 0 (0) | 12 | function `USTMouseTracker::UpdateTrackMouseCallback()` | [616](616-USTROTS.CPP.md) |
+
+</details>
+### `TM_ITEM_DRAG_BEGIN_DATA`
+
+Vtable `0x102910fa8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `TM_DATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TM_ITEM_DRAG_BEGIN_DATA::~TM_ITEM_DRAG_BEGIN_DATA()` | [616](616-USTROTS.CPP.md) |
+| 0 (0) | 1 | function `TM_ITEM_DRAG_BEGIN_DATA::~TM_ITEM_DRAG_BEGIN_DATA()` | [616](616-USTROTS.CPP.md) |
+| 0 (0) | 2 | function `TM_ITEM_DRAG_BEGIN_DATA::Clone() const` | [616](616-USTROTS.CPP.md) |
+
+</details>
+### `TM_ITEM_DRAG_DATA`
+
+Vtable `0x102910fe8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `TM_DATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TM_ITEM_DRAG_DATA::~TM_ITEM_DRAG_DATA()` | [616](616-USTROTS.CPP.md) |
+| 0 (0) | 1 | function `TM_ITEM_DRAG_DATA::~TM_ITEM_DRAG_DATA()` | [616](616-USTROTS.CPP.md) |
+| 0 (0) | 2 | function `TM_ITEM_DRAG_DATA::Clone() const` | [616](616-USTROTS.CPP.md) |
+
+</details>
+### `TM_ITEM_NUDGE_DATA`
+
+Vtable `0x102911028`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `TM_DATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TM_ITEM_NUDGE_DATA::~TM_ITEM_NUDGE_DATA()` | [616](616-USTROTS.CPP.md) |
+| 0 (0) | 1 | function `TM_ITEM_NUDGE_DATA::~TM_ITEM_NUDGE_DATA()` | [616](616-USTROTS.CPP.md) |
+| 0 (0) | 2 | function `TM_ITEM_NUDGE_DATA::Clone() const` | [616](616-USTROTS.CPP.md) |
+
+</details>
+### `TM_ITEM_DRAG_END_DATA`
+
+Vtable `0x102911068`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `TM_DATA` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TM_ITEM_DRAG_END_DATA::~TM_ITEM_DRAG_END_DATA()` | [616](616-USTROTS.CPP.md) |
+| 0 (0) | 1 | function `TM_ITEM_DRAG_END_DATA::~TM_ITEM_DRAG_END_DATA()` | [616](616-USTROTS.CPP.md) |
+| 0 (0) | 2 | function `TM_ITEM_DRAG_END_DATA::Clone() const` | [616](616-USTROTS.CPP.md) |
+
+</details>

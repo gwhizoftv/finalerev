@@ -13,6 +13,9 @@
 | Linkage | hidden 24, file-local 1 |
 | Main owners | `juce::FloatVectorOperations` 5, `juce::MidiBuffer` 5, `juce::MidiBuffer::Iterator` 3, `juce::MidiMessage` 3, `juce::AudioBuffer<float>` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 3 objects: function-local static 2, qualified variable 1 |
+| Data bytes | 0 exact, plus at most 148 more |
+| Exception tables | 3 (68 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -45,3 +48,13 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100829170` | 80 | library | hidden | `juce::HeapBlock<char, true>::allocate(unsigned long, bool)` |
 | `0x1008291c0` | 64 | library | hidden | `juce::HeapBlock<char, true>::malloc(unsigned long, unsigned long)` |
 | `0x100829200` | 44 | static initializer | file-local | `__GLOBAL__sub_I_juce_audio_basics.mm` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102872b00` | ≤ 132 | `__TEXT,__const` | function-local static | file-local | `juce::MidiMessage::getMessageLengthFromFirstByte(unsigned char)::messageLengths` | used only by code in this file | 1 function (`juce::MidiBuffer::addEvent`) |  |
+| `0x102b92398` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_juce_audio_basics.mm`) | zero-filled |
+| `0x102b923a0` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `juce::(anonymous namespace)::allChannels` | used only by code in this file | 1 function (`__GLOBAL__sub_I_juce_audio_basics.mm`): write 8 at +0x0 | zero-filled |

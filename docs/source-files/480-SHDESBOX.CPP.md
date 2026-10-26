@@ -13,6 +13,9 @@
 | Linkage | hidden 20, file-local 12 |
 | Main owners | `edlg` 17, `SharedLockableBase` 10, `std::__1::__tree<std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::__map_value_compare<std::__1::__thread_id, std::__1::__value_type<std::__1::__thread_id, unsigned int>, std::__1::less<std::__1::__thread_id>, true>, std::__1::allocator<std::__1::__value_type<std::__1::__thread_id, unsigned int>>>` 4, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 27 objects: file-local static 22, qualified variable 2, typeinfo 1, typeinfo name 2 |
+| Data bytes | 63 exact, plus at most 417 more |
+| Exception tables | 9 (316 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -52,3 +55,37 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1007ecc80` | 248 | namespace function | file-local | `edlg::CheckDependencies(EDLG, LINECAP const&)` |
 | `0x1007ecd78` | 864 | namespace function | file-local | `edlg::FillFrameProc(ECNTL, unsigned int, long, long, void*)` |
 | `0x1007ed0d8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_SHDESBOX.CPP` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1028711b8` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for SharedLockableBase` | most functions of `SharedLockableBase` are here |  | `18SharedLockableBase` |
+| `0x1028711cd` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ISharedLockable` | lies between data placed in this file |  | `15ISharedLockable` |
+| `0x1028711df` | ≤ 49 | `__TEXT,__const` | qualified variable | file-local | `std::__1::piecewise_construct` | used only by code in this file | 9 functions (`SharedLockableBase::LockShared`, `SharedLockableBase::TryLockShared`, …) |  |
+| `0x102901680` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for SharedLockableBase` | most functions of `SharedLockableBase` are here |  | single base: `ISharedLockable` (public) |
+| `0x102b90d18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90d28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90d38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90d48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90d58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90d68` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90d78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90d88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90d98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90da8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90db8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90dc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90dd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90de8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90df8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90e08` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90e18` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90e28` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90e38` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90e48` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b90e58` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b90e68` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SHDESBOX.CPP`) | zero-filled |
+| `0x102b90e80` | ≤ 8 | `__DATA,__bss` | qualified variable | file-local | `edlg::UserUnits` | used only by code in this file | 6 functions (`edlg::ShapeDashDialog`, `edlg::ShapeDashBoxProc`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |

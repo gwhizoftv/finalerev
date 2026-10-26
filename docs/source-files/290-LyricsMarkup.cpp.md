@@ -13,6 +13,9 @@
 | Linkage | hidden 93, file-local 24 |
 | Main owners | `GuideList` 22, `std::__1` 14, `LYRDATA` 13, `ActiveLyric` 8, `LyricEntryInfo` 7 |
 | Cold parts at the end of the code | 7 (252 bytes) |
+| Data placed here | 38 objects: function-local static 14, qualified variable 7, static member 10, typeinfo 3, typeinfo name 2, vtable 2 |
+| Data bytes | 868 exact, plus at most 1,024 more |
+| Exception tables | 46 (1,856 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -142,7 +145,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b12484` | 36 | cold clone | file-local | `ftool::chord_tool::ChordMenu::Command(TM_MENU_DATA const&) (.cold.1)`<br>part of `0x1004e5b34` |
 | `0x100b124a8` | 36 | cold clone | file-local | `ftool::chord_tool::ChordMenu::Command(TM_MENU_DATA const&) (.cold.2)`<br>part of `0x1004e5b34` |
@@ -151,3 +154,164 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b12514` | 36 | cold clone | file-local | `ftool::chord_tool::ChordMenu::Command(TM_MENU_DATA const&) (.cold.5)`<br>part of `0x1004e5b34` |
 | `0x100b12538` | 36 | cold clone | file-local | `ftool::chord_tool::ChordMenu::Command(TM_MENU_DATA const&) (.cold.6)`<br>part of `0x1004e5b34` |
 | `0x100b1255c` | 36 | cold clone | file-local | `ftool::chord_tool::AdjustChordMenu(EMENU) (.cold.1)`<br>part of `0x1004e6510` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102867151` | 33 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for fcdlg::PublicShareDocInfoPage` | most functions of `fcdlg::PublicShareDocInfoPage` are here |  | `N5fcdlg22PublicShareDocInfoPageE` |
+| `0x102867172` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for GuideList` | most functions of `GuideList` are here |  | `9GuideList` |
+| `0x1028ed750` | 688 | `__DATA_CONST,__const` | vtable | hidden | `vtable for fcdlg::PublicShareDocInfoPage` | used by code in this file only | 1 function (`fcdlg::PublicShareDocInfoPage::PublicShareDocInfoPage`) | 1 group, 84 slots; see Classes |
+| `0x1028eda00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for fcdlg::PublicShareDocInfoPage` | most functions of `fcdlg::PublicShareDocInfoPage` are here |  | single base: `fcdlg::MusicSharingCopyLinkPage` (public) |
+| `0x1028eda18` | 72 | `__DATA_CONST,__const` | vtable | hidden | `vtable for GuideList` | virtual functions of `GuideList` are in this file | 5 functions (`GuideList::~GuideList`, `GuideList::~GuideList`, …) | 1 group, 7 slots; see Classes |
+| `0x1028eda60` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for GenericBinaryContainer` | lies between data placed in this file |  | no base |
+| `0x1028eda70` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for GuideList` | most functions of `GuideList` are here |  | single base: `GenericBinaryContainer` (public) |
+| `0x102958410` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `LYRDATA::loadMask` | used by code in this file only | 2 functions (`LYRDATA::CreateLyrData`, `LYRDATA::GetMarkupText`): read 8 at +0x0 | 1 pointer: +0x0 function `LYRDATA::LoadMask(LYRDATA&, short, int, short, short)` |
+| `0x102b75608` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyricDefault` | used only by code in this file | 5 functions (`LyricAlignMarkup::CreateMarkupMap`, `LyricAlignMarkup::GetMarkupTextFromLyricAlign`, …) | zero-filled |
+| `0x102b75628` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyricCenter` | used only by code in this file | 5 functions (`LyricAlignMarkup::CreateMarkupMap`, `LyricAlignMarkup::GetMarkupTextFromLyricAlign`, …) | zero-filled |
+| `0x102b75648` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyricLeft` | used only by code in this file | 5 functions (`LyricAlignMarkup::CreateMarkupMap`, `LyricAlignMarkup::GetMarkupTextFromLyricAlign`, …) | zero-filled |
+| `0x102b75668` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyricRight` | used only by code in this file | 5 functions (`LyricAlignMarkup::CreateMarkupMap`, `LyricAlignMarkup::GetMarkupTextFromLyricAlign`, …) | zero-filled |
+| `0x102b75688` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyricNone` | used only by code in this file | 3 functions (`LyricTypeMarkup::CreateMarkupMap`, `LyricTypeMarkup::GetMarkupTextFromLyricType`, …) | zero-filled |
+| `0x102b756a8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyricVerse` | used only by code in this file | 3 functions (`LyricTypeMarkup::CreateMarkupMap`, `LyricTypeMarkup::GetMarkupTextFromLyricType`, …) | zero-filled |
+| `0x102b756c8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyricChorus` | used only by code in this file | 3 functions (`LyricTypeMarkup::CreateMarkupMap`, `LyricTypeMarkup::GetMarkupTextFromLyricType`, …) | zero-filled |
+| `0x102b756e8` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyricSection` | used only by code in this file | 3 functions (`LyricTypeMarkup::CreateMarkupMap`, `LyricTypeMarkup::GetMarkupTextFromLyricType`, …) | zero-filled |
+| `0x102b75708` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyrDataVerse` | used only by code in this file | 3 functions (`LyricTypeMarkup::CreateMarkupTagMap`, `LyricTypeMarkup::GetMarkupTextFromLyricTag`, …) | zero-filled |
+| `0x102b75720` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyrDataChorus` | used only by code in this file | 3 functions (`LyricTypeMarkup::CreateMarkupTagMap`, `LyricTypeMarkup::GetMarkupTextFromLyricTag`, …) | zero-filled |
+| `0x102b75738` | ≤ 24 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::LyrDataSection` | used only by code in this file | 3 functions (`LyricTypeMarkup::CreateMarkupTagMap`, `LyricTypeMarkup::GetMarkupTextFromLyricTag`, …) | zero-filled |
+| `0x102b75750` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundActiveAssignmentTag` | used only by code in this file | 2 functions (`ActiveLyric::SetAssignmentTag`, `ActiveLyric::CreateActiveLyric`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b75751` | ≤ 1 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundActiveLyricNumber` | used only by code in this file | 2 functions (`ActiveLyric::SetLyricNumber`, `ActiveLyric::CreateActiveLyric`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b75752` | ≤ 6 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundActiveSyll` | used only by code in this file | 2 functions (`ActiveLyric::SetSyll`, `ActiveLyric::CreateActiveLyric`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc17f0` | ≤ 24 | `__DATA,__common` | static member | hidden | `LyricAlignMarkup::m_markupMap` | used by code in this file only | 3 functions (`LyricAlignMarkup::GetLyricAlignFromMarkupText`, `LyricEntryInfo::SetAlign`, …) | zero-filled |
+| `0x102bc1808` | ≤ 48 | `__DATA,__common` | static member | hidden | `LyricAlignMarkup::m_markupEnumReader` | most functions of `LyricAlignMarkup` are here | 4 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `LyricAlignMarkup::GetLyricAlignFromMarkupText`, …) | zero-filled |
+| `0x102bc1838` | ≤ 24 | `__DATA,__common` | static member | hidden | `LyricJustifyMarkup::m_markupMap` | used by code in this file only | 3 functions (`LyricJustifyMarkup::GetLyricJustifyFromMarkupText`, `LyricEntryInfo::SetJustify`, …) | zero-filled |
+| `0x102bc1850` | ≤ 48 | `__DATA,__common` | static member | hidden | `LyricJustifyMarkup::m_markupEnumReader` | most functions of `LyricJustifyMarkup` are here | 4 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `LyricJustifyMarkup::GetLyricJustifyFromMarkupText`, …) | zero-filled |
+| `0x102bc1880` | ≤ 24 | `__DATA,__common` | static member | hidden | `LyricTypeMarkup::m_markupMap` | used by code in this file only | 3 functions (`LyricTypeMarkup::GetLyricTypeFromMarkupText`, `ActiveLyric::SetAssignmentTag`, …) | zero-filled |
+| `0x102bc1898` | ≤ 48 | `__DATA,__common` | static member | hidden | `LyricTypeMarkup::m_markupEnumReader` | most functions of `LyricTypeMarkup` are here | 4 functions (`MarkupReaderForEnum::PopulateMapsForAllEnumerations`, `LyricTypeMarkup::GetLyricTypeFromMarkupText`, …) | zero-filled |
+| `0x102bc18c8` | ≤ 24 | `__DATA,__common` | static member | hidden | `LyricTypeMarkup::m_markupTagMap` | used by code in this file only | 2 functions (`LYRDATA::CreateLyrData`, `__GLOBAL__sub_I_LyricsMarkup.cpp`) | zero-filled |
+| `0x102bc18e0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `LyricTags::instance` | used by code in this file only | 1 function (`LyricTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bc18e8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `LYRDATA::markupReaderChorus` | most functions of `LYRDATA` are here | 3 functions (`LYRDATA::CreateLyrData`, `__GLOBAL__sub_I_LyricsMarkup.cpp`, …) | zero-filled |
+| `0x102bc1930` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `LYRDATA::markupReaderSection` | most functions of `LYRDATA` are here | 3 functions (`LYRDATA::CreateLyrData`, `__GLOBAL__sub_I_LyricsMarkup.cpp`, …) | zero-filled |
+| `0x102bc1978` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `LYRDATA::markupReaderVerse` | most functions of `LYRDATA` are here | 3 functions (`LYRDATA::CreateLyrData`, `__GLOBAL__sub_I_LyricsMarkup.cpp`, …) | zero-filled |
+| `0x102bc19c0` | ≤ 24 | `__DATA,__common` | static member | hidden | `LYRDATA::m_markupMap` | used by code in this file only | 2 functions (`LYRDATA::GetLyrDataSetterFromTag`, `__GLOBAL__sub_I_LyricsMarkup.cpp`) | zero-filled |
+| `0x102bc19d8` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `LyricEntryInfo::markupReader` | lies between data placed in this file (other evidence, “most functions of `LyricEntryInfo` are here”, pointed to range 613) | 3 functions (`LyricEntryInfo::CreateLyricEntryInfo`, `__GLOBAL__sub_I_LyricsMarkup.cpp`, …) | zero-filled |
+| `0x102bc1a20` | ≤ 24 | `__DATA,__common` | static member | hidden | `LyricEntryInfo::m_markupMap` | used by code in this file only | 2 functions (`LyricEntryInfo::GetLyricEntryInfoSetterFromTag`, `__GLOBAL__sub_I_LyricsMarkup.cpp`) | zero-filled |
+| `0x102bc1a38` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `ActiveLyric::markupReader` | most functions of `ActiveLyric` are here | 3 functions (`ActiveLyric::CreateActiveLyric`, `__GLOBAL__sub_I_LyricsMarkup.cpp`, …) | zero-filled |
+| `0x102bc1a80` | ≤ 24 | `__DATA,__common` | static member | hidden | `ActiveLyric::m_markupMap` | used by code in this file only | 2 functions (`ActiveLyric::GetActiveLyricSetterFromTag`, `__GLOBAL__sub_I_LyricsMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `fcdlg::PublicShareDocInfoPage`
+
+Vtable `0x1028ed750`, 688 bytes, 1 group(s), 84 slot(s). Typeinfo: single base: `fcdlg::MusicSharingCopyLinkPage` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `fcdlg::ConfirmPromptPropertyPageLayout::~ConfirmPromptPropertyPageLayout()` | [140](140-DynString.cpp.md) |
+| 0 (0) | 1 | function `fcdlg::ConfirmPromptPropertyPageLayout::~ConfirmPromptPropertyPageLayout()` | [140](140-DynString.cpp.md) |
+| 0 (0) | 2 | function `fcdlg::FCMacDialog::DoModal()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 3 | function `fcdlg::FCMacDialog::DoModeless(EWND)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 4 | function `fcdlg::FCMacDialog::EndModeless()` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 5 | function `fcdlg::FCMacPropertyPage::OnCancel()` | [2](002-findata.cpp.md) |
+| 0 (0) | 6 | function `fcdlg::FCMacPropertyPage::OnOK()` | [2](002-findata.cpp.md) |
+| 0 (0) | 7 | function `fcdlg::FCMacDialog::OnInitDialog()` | [2](002-findata.cpp.md) |
+| 0 (0) | 8 | function `fcdlg::PublicShareDocInfoPage::OnWM_COMMAND(int, int, long, long)` | [290](290-LyricsMarkup.cpp.md) |
+| 0 (0) | 9 | function `fcdlg::FCMacPropertyPage::OnMacPreDestroy(long)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 10 | function `fcdlg::MusicSharingCopyLinkPage::OnMSG(unsigned int, long, long)` | [241](241-LAYERS.CPP.md) |
+| 0 (0) | 11 | function `fcdlg::FCMacDialog::DoDataExchange(void*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 12 | function `fcdlg::FCFinPropertyPage::IsCheckboxChecked(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 13 | function `fcdlg::FCFinPropertyPage::IsRadioButtonChecked(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 14 | function `fcdlg::FCMacDialog::GetFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 15 | function `fcdlg::FCFinPropertyPage::CheckFCDlgRadioButton(short, short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 16 | function `fcdlg::FCFinPropertyPage::CheckFCDlgButton(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 17 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, char const*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 18 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, char const*, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 19 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, FinString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 20 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, FinUString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 21 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 22 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, icu::UnicodeString const&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 23 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemText(short, __CFString const*)` | [2](002-findata.cpp.md) |
+| 0 (0) | 24 | function `fcdlg::FCFinPropertyPage::GetFCDlgItem(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 25 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, char*, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 26 | function `fcdlg::FCMacDialog::GetFCDlgItemText(short, unsigned short*, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 27 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, FinString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 28 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, FinUString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 29 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemText(short, icu::UnicodeString&, int) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 30 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemChar(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 31 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemCharForFont(short, short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 32 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemChar(short, unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 33 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemCharForFont(short, unsigned int, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 34 | function `fcdlg::FCFinPropertyPage::EnableFCDlgItem(short, bool)` | [2](002-findata.cpp.md) |
+| 0 (0) | 35 | function `fcdlg::FCMacPropertyPage::OnReset()` | [2](002-findata.cpp.md) |
+| 0 (0) | 36 | function `fcdlg::FCMacPropertyPage::OnApply()` | [2](002-findata.cpp.md) |
+| 0 (0) | 37 | function `fcdlg::FCMacPropertyPage::OnQueryCancel()` | [2](002-findata.cpp.md) |
+| 0 (0) | 38 | function `fcdlg::FCMacPropertyPage::OnKillActive()` | [2](002-findata.cpp.md) |
+| 0 (0) | 39 | function `fcdlg::PublicShareDocInfoPage::OnSetActive()` | [290](290-LyricsMarkup.cpp.md) |
+| 0 (0) | 40 | function `fcdlg::FCMacPropertyPage::OnWizardBack()` | [2](002-findata.cpp.md) |
+| 0 (0) | 41 | function `fcdlg::FCMacPropertyPage::OnWizardNext()` | [2](002-findata.cpp.md) |
+| 0 (0) | 42 | function `fcdlg::FCMacPropertyPage::OnWizardFinish()` | [2](002-findata.cpp.md) |
+| 0 (0) | 43 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemBlank(short, bool)` | [2](002-findata.cpp.md) |
+| 0 (0) | 44 | function `fcdlg::FCFinPropertyPage::IsFCDlgItemBlank(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 45 | function `fcdlg::FCFinPropertyPage::WhichRadioIsChecked(short, short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 46 | function `fcdlg::FCFinPropertyPage::SetFCDlgFocus(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 47 | function `fcdlg::FCFinPropertyPage::ResetFCDlgButton(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 48 | function `fcdlg::FCFinPropertyPage::SetFCDlgButton(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 49 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemTwobyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 50 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemTwobyte(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 51 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUtwobyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 52 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUtwobyte(short, unsigned short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 53 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemFourbyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 54 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemFourbyte(short, int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 55 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUfourbyte(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 56 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUfourbyte(short, unsigned int)` | [2](002-findata.cpp.md) |
+| 0 (0) | 57 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemFloat(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 58 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemFloat(short, float, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 59 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemDouble(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 60 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemDouble(short, double, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 61 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemTextLength(short) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 62 | function `fcdlg::FCFinPropertyPage::SelectFCDlgText(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 63 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemTextLimit(short, short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 64 | function `fcdlg::FCFinPropertyPage::GetEFCDlgButton3State(short)` | [2](002-findata.cpp.md) |
+| 0 (0) | 65 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUser(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 66 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEvpu32(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 67 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEvpu16(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 68 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEfix32(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 69 | function `fcdlg::FCFinPropertyPage::GetFCDlgItemUserEfix16(short, EUNIT) const` | [2](002-findata.cpp.md) |
+| 0 (0) | 70 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUser(short, double, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 71 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEvpu32(short, int, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 72 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEvpu16(short, short, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 73 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEfix32(short, int, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 74 | function `fcdlg::FCFinPropertyPage::SetFCDlgItemUserEfix16(short, short, EUNIT)` | [2](002-findata.cpp.md) |
+| 0 (0) | 75 | function `fcdlg::FCFinPropertyPage::GetControlRect(short, EHRECT&)` | [2](002-findata.cpp.md) |
+| 0 (0) | 76 | function `fcdlg::FCFinPropertyPage::ShowFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 77 | function `fcdlg::FCFinPropertyPage::HideFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 78 | function `fcdlg::FCFinPropertyPage::ShowHideFCDlgControl(short, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 79 | function `fcdlg::FCFinPropertyPage::UpdateFCDlgControl(short, bool, bool)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 80 | function `fcdlg::FCFinPropertyPage::DisableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 81 | function `fcdlg::FCFinPropertyPage::EnableFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 82 | function `fcdlg::FCFinPropertyPage::DestroyFCDlgControl(short)` | [188](188-ExprAssignMarkup.cpp.md) |
+| 0 (0) | 83 | function `fcdlg::FCFinPropertyPage::IsFCDlgItemEnabled(short)` | [2](002-findata.cpp.md) |
+
+</details>
+### `GuideList`
+
+Vtable `0x1028eda18`, 72 bytes, 1 group(s), 7 slot(s). Typeinfo: single base: `GenericBinaryContainer` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `GuideList::~GuideList()` | [290](290-LyricsMarkup.cpp.md) |
+| 0 (0) | 1 | function `GuideList::~GuideList()` | [290](290-LyricsMarkup.cpp.md) |
+| 0 (0) | 2 | function `GuideList::AllocateItems(int)` | [290](290-LyricsMarkup.cpp.md) |
+| 0 (0) | 3 | function `GuideList::GetItemCount() const` | [290](290-LyricsMarkup.cpp.md) |
+| 0 (0) | 4 | function `GuideList::GetItemConstPtr(int) const` | [290](290-LyricsMarkup.cpp.md) |
+| 0 (0) | 5 | function `GuideList::GetItemPtr(int)` | [290](290-LyricsMarkup.cpp.md) |
+| 0 (0) | 6 | function `GuideList::GetItemSize() const` | [290](290-LyricsMarkup.cpp.md) |
+
+</details>

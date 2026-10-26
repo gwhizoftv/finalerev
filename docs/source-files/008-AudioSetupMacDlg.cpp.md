@@ -13,6 +13,10 @@
 | Linkage | hidden 8, file-local 24 |
 | Main owners | (unqualified) 12, `FCFinaleUndoManager` 10, `NSFont(FCExtensions)` 3, `NSScreen(FCExtensions)` 3, `NSView(FCExtensions)` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 23 objects: file-local static 21, global 1, qualified variable 1 |
+| Data bytes | 0 exact, plus at most 852 more |
+| Exception tables | 10 (552 bytes) |
+| Objective-C metadata | `FCFinaleUndoManager` 4 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -52,3 +56,33 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x10001c98c` | 272 | C++ function | file-local | `UpdateSampleRateLabel(EDLG)` |
 | `0x10001ca9c` | 104 | library | hidden | `std::__1::__vector_base<FinUString, std::__1::allocator<FinUString>>::~__vector_base()` |
 | `0x10001cb04` | 512 | static initializer | file-local | `__GLOBAL__sub_I_AudioSetupMacDlg.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10295c0b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c0c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c0d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c0e8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c0f8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c108` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c118` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c128` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c138` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c148` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c158` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c168` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c178` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c188` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c198` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c1a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c1b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c1c8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c1d8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c1e8` | ≤ 12 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x10295c1f4` | ≤ 4 | `__DATA,__bss` | qualified variable | file-local | `juce::compileUnitMismatchSentinel` | used only by code in this file | 1 function (`__GLOBAL__sub_I_AudioSetupMacDlg.cpp`) | zero-filled |
+| `0x10295c1f8` | ≤ 528 | `__DATA,__bss` | file-local static | file-local | `restoreSettings` | used only by code in this file | 2 functions (`AudioSetupDlgSetupProc`, `__GLOBAL__sub_I_AudioSetupMacDlg.cpp`): read 8 at +0x200 | zero-filled |
+| `0x102bbb5c0` | ≤ 4 | `__DATA,__common` | global | hidden | `_Audio_Setup_Num_Devices` | used by code in this file only | 2 functions (`AudioSetupDlgSetup`, `AudioSetupDlgSetupProc`): read 4 at +0x0; write 4 at +0x0 | zero-filled |

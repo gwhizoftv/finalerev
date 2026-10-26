@@ -13,6 +13,9 @@
 | Linkage | hidden 107, file-local 22 |
 | Main owners | `FC_HPPref_Data` 39, `CLEFDEF` 18, (unqualified) 10, `std::__1` 5, `MarkupReaderForEnum` 5 |
 | Cold parts at the end of the code | 14 (504 bytes) |
+| Data placed here | 42 objects: file-local static 1, function-local static 22, qualified variable 2, static member 14, typeinfo 1, typeinfo name 1, vtable 1 |
+| Data bytes | 78 exact, plus at most 2,476 more |
+| Exception tables | 54 (2,620 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -154,7 +157,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b0cf50` | 36 | cold clone | file-local | `edraw::StaffSystemInfo::DrawClefStack(short, int, int, bool, bool) (.cold.1)`<br>part of `0x100302404` |
 | `0x100b0cf74` | 36 | cold clone | file-local | `GetCurrentClef(short, short, int, StaffSpec const*, short, MIDCLEFDATA*, CLEFMODE*, short*, bool*, GFHOLD const*) (.cold.1)`<br>part of `0x100302ac8` |
@@ -170,3 +173,70 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b0d0dc` | 36 | cold clone | file-local | `CLEFDEF::DeleteShapes(short) (.cold.2)`<br>part of `0x100303ed8` |
 | `0x100b0d100` | 36 | cold clone | file-local | `CLEFDEF::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&) (.cold.1)`<br>part of `0x100304158` |
 | `0x100b0d124` | 36 | cold clone | file-local | `CLEFDEF::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x1003044c8` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10285ec66` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<CLEFENUM>` | most functions of `FinVector<CLEFENUM>` are here |  | `9FinVectorI8CLEFENUME` |
+| `0x1028e1588` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<CLEFENUM>` | virtual functions of `FinVector<CLEFENUM>` are in this file | 5 functions (`SortClefList`, `CLEFLIST::~CLEFLIST`, …) | 1 group, 3 slots; see Classes |
+| `0x1028e15b0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<CLEFENUM>` | most functions of `FinVector<CLEFENUM>` are here |  | no base |
+| `0x10295518c` | ≤ 432 | `__DATA,__data` | static member | hidden | `CLEFDEF::s_kStdClefChart` | most functions of `CLEFDEF` are here | 2 functions (`DEFAULT_FONT_DATA::SetDefaultMusicFont`, `CLEFDEF::SetToLegacyDefault`) |  |
+| `0x10295533c` | ≤ 432 | `__DATA,__data` | static member | hidden | `CLEFDEF::s_kSonataStdClefChart` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 139) | 1 function (`DEFAULT_FONT_DATA::SetDefaultMusicFont`) |  |
+| `0x1029554ec` | ≤ 436 | `__DATA,__data` | static member | hidden | `CLEFDEF::s_kSMuFLStdClefChart` | used by code in this file only | 1 function (`CLEFDEF::SetToSMuFLDefault`) |  |
+| `0x1029ed240` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `NULLDynString` | used only by code in this file | 1 function (`__GLOBAL__sub_I_HPPreferencesMarkup.cpp`) | zero-filled |
+| `0x1029ed260` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_IgnoreUser` | used only by code in this file | 3 functions (`HP_IgnoreIncorpTypeMarkup::CreateMarkupMap`, `HP_IgnoreIncorpTypeMarkup::GetMarkupTextFromHP_IgnoreIncorpType`, …) | zero-filled |
+| `0x1029ed280` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_IncorporateUser` | used only by code in this file | 3 functions (`HP_IgnoreIncorpTypeMarkup::CreateMarkupMap`, `HP_IgnoreIncorpTypeMarkup::GetMarkupTextFromHP_IgnoreIncorpType`, …) | zero-filled |
+| `0x1029ed2a0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_NoHP` | used only by code in this file | 3 functions (`HP_IgnoreIncorpTypeMarkup::CreateMarkupMap`, `HP_IgnoreIncorpTypeMarkup::GetMarkupTextFromHP_IgnoreIncorpType`, …) | zero-filled |
+| `0x1029ed2c0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_DynApproachUndefined` | used only by code in this file | 3 functions (`HP_DynamApproachTypeMarkup::CreateMarkupMap`, `HP_DynamApproachTypeMarkup::GetMarkupTextFromHP_DynamApproachType`, …) | zero-filled |
+| `0x1029ed2e0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_DynApproachAuto` | used only by code in this file | 3 functions (`HP_DynamApproachTypeMarkup::CreateMarkupMap`, `HP_DynamApproachTypeMarkup::GetMarkupTextFromHP_DynamApproachType`, …) | zero-filled |
+| `0x1029ed300` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_DynApproachVolVel` | used only by code in this file | 3 functions (`HP_DynamApproachTypeMarkup::CreateMarkupMap`, `HP_DynamApproachTypeMarkup::GetMarkupTextFromHP_DynamApproachType`, …) | zero-filled |
+| `0x1029ed320` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_DynApproachMod` | used only by code in this file | 3 functions (`HP_DynamApproachTypeMarkup::CreateMarkupMap`, `HP_DynamApproachTypeMarkup::GetMarkupTextFromHP_DynamApproachType`, …) | zero-filled |
+| `0x1029ed340` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_DynApproachExpVel` | used only by code in this file | 3 functions (`HP_DynamApproachTypeMarkup::CreateMarkupMap`, `HP_DynamApproachTypeMarkup::GetMarkupTextFromHP_DynamApproachType`, …) | zero-filled |
+| `0x1029ed360` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_DynApproachVel` | used only by code in this file | 3 functions (`HP_DynamApproachTypeMarkup::CreateMarkupMap`, `HP_DynamApproachTypeMarkup::GetMarkupTextFromHP_DynamApproachType`, …) | zero-filled |
+| `0x1029ed380` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_DynApproachExp` | used only by code in this file | 3 functions (`HP_DynamApproachTypeMarkup::CreateMarkupMap`, `HP_DynamApproachTypeMarkup::GetMarkupTextFromHP_DynamApproachType`, …) | zero-filled |
+| `0x1029ed3a0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_HairpinAuto` | used only by code in this file | 3 functions (`HP_HairpinTypeMarkup::CreateMarkupMap`, `HP_HairpinTypeMarkup::GetMarkupTextFromHP_HairpinType`, …) | zero-filled |
+| `0x1029ed3c0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_HairpinVelocity` | used only by code in this file | 3 functions (`HP_HairpinTypeMarkup::CreateMarkupMap`, `HP_HairpinTypeMarkup::GetMarkupTextFromHP_HairpinType`, …) | zero-filled |
+| `0x1029ed3e0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_HairpinContDynam` | used only by code in this file | 3 functions (`HP_HairpinTypeMarkup::CreateMarkupMap`, `HP_HairpinTypeMarkup::GetMarkupTextFromHP_HairpinType`, …) | zero-filled |
+| `0x1029ed400` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_CurveAuto` | used only by code in this file | 3 functions (`HP_CurveTypeMarkup::CreateMarkupMap`, `HP_CurveTypeMarkup::GetMarkupTextFromHP_CurveType`, …) | zero-filled |
+| `0x1029ed420` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_CurveCubic` | used only by code in this file | 3 functions (`HP_CurveTypeMarkup::CreateMarkupMap`, `HP_CurveTypeMarkup::GetMarkupTextFromHP_CurveType`, …) | zero-filled |
+| `0x1029ed440` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_CurveQuadratic` | used only by code in this file | 3 functions (`HP_CurveTypeMarkup::CreateMarkupMap`, `HP_CurveTypeMarkup::GetMarkupTextFromHP_CurveType`, …) | zero-filled |
+| `0x1029ed460` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_CurveLinear` | used only by code in this file | 3 functions (`HP_CurveTypeMarkup::CreateMarkupMap`, `HP_CurveTypeMarkup::GetMarkupTextFromHP_CurveType`, …) | zero-filled |
+| `0x1029ed480` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_GlissAuto` | used only by code in this file | 3 functions (`HP_GlissTypeMarkup::CreateMarkupMap`, `HP_GlissTypeMarkup::GetMarkupTextFromHP_GlissType`, …) | zero-filled |
+| `0x1029ed4a0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_GlissPitchBend` | used only by code in this file | 3 functions (`HP_GlissTypeMarkup::CreateMarkupMap`, `HP_GlissTypeMarkup::GetMarkupTextFromHP_GlissType`, …) | zero-filled |
+| `0x1029ed4c0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_GlissChromatic` | used only by code in this file | 3 functions (`HP_GlissTypeMarkup::CreateMarkupMap`, `HP_GlissTypeMarkup::GetMarkupTextFromHP_GlissType`, …) | zero-filled |
+| `0x1029ed4e0` | ≤ 32 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::HP_GlissDiatonic` | used only by code in this file | 3 functions (`HP_GlissTypeMarkup::CreateMarkupMap`, `HP_GlissTypeMarkup::GetMarkupTextFromHP_GlissType`, …) | zero-filled |
+| `0x1029ed500` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `(anonymous namespace)::FoundHpVersion` | used only by code in this file | 2 functions (`FC_HPPref_Data::SetHpVersion`, `FC_HPPref_Data::CreateHPPreferences`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bbeaf0` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `HPPreferencesTags::instance` | used by code in this file only | 1 function (`HPPreferencesTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbeaf8` | ≤ 24 | `__DATA,__common` | static member | hidden | `HP_IgnoreIncorpTypeMarkup::m_markupMap` | used by code in this file only | 5 functions (`FC_HPPref_Data::SetVolumeType`, `FC_HPPref_Data::SetVelocityType`, …) | zero-filled |
+| `0x102bbeb10` | ≤ 48 | `__DATA,__common` | static member | hidden | `HP_IgnoreIncorpTypeMarkup::m_markupEnumReader` | most functions of `HP_IgnoreIncorpTypeMarkup` are here | 6 functions (`FC_HPPref_Data::SetVolumeType`, `FC_HPPref_Data::SetVelocityType`, …) | zero-filled |
+| `0x102bbeb40` | ≤ 24 | `__DATA,__common` | static member | hidden | `HP_DynamApproachTypeMarkup::m_markupMap` | used by code in this file only | 2 functions (`FC_HPPref_Data::SetContinuousDynamicApproach`, `__GLOBAL__sub_I_HPPreferencesMarkup.cpp`) | zero-filled |
+| `0x102bbeb58` | ≤ 48 | `__DATA,__common` | static member | hidden | `HP_DynamApproachTypeMarkup::m_markupEnumReader` | most functions of `HP_DynamApproachTypeMarkup` are here | 3 functions (`FC_HPPref_Data::SetContinuousDynamicApproach`, `__GLOBAL__sub_I_HPPreferencesMarkup.cpp`, …) | zero-filled |
+| `0x102bbeb88` | ≤ 24 | `__DATA,__common` | static member | hidden | `HP_HairpinTypeMarkup::m_markupMap` | used by code in this file only | 2 functions (`FC_HPPref_Data::SetHairpinType`, `__GLOBAL__sub_I_HPPreferencesMarkup.cpp`) | zero-filled |
+| `0x102bbeba0` | ≤ 48 | `__DATA,__common` | static member | hidden | `HP_HairpinTypeMarkup::m_markupEnumReader` | most functions of `HP_HairpinTypeMarkup` are here | 3 functions (`FC_HPPref_Data::SetHairpinType`, `__GLOBAL__sub_I_HPPreferencesMarkup.cpp`, …) | zero-filled |
+| `0x102bbebd0` | ≤ 24 | `__DATA,__common` | static member | hidden | `HP_CurveTypeMarkup::m_markupMap` | used by code in this file only | 3 functions (`FC_HPPref_Data::SetHairpinCurve`, `FC_HPPref_Data::SetGlissCurve`, …) | zero-filled |
+| `0x102bbebe8` | ≤ 48 | `__DATA,__common` | static member | hidden | `HP_CurveTypeMarkup::m_markupEnumReader` | most functions of `HP_CurveTypeMarkup` are here | 4 functions (`FC_HPPref_Data::SetHairpinCurve`, `FC_HPPref_Data::SetGlissCurve`, …) | zero-filled |
+| `0x102bbec18` | ≤ 24 | `__DATA,__common` | static member | hidden | `HP_GlissTypeMarkup::m_markupMap` | used by code in this file only | 2 functions (`FC_HPPref_Data::SetGlissType`, `__GLOBAL__sub_I_HPPreferencesMarkup.cpp`) | zero-filled |
+| `0x102bbec30` | ≤ 48 | `__DATA,__common` | static member | hidden | `HP_GlissTypeMarkup::m_markupEnumReader` | most functions of `HP_GlissTypeMarkup` are here | 3 functions (`FC_HPPref_Data::SetGlissType`, `__GLOBAL__sub_I_HPPreferencesMarkup.cpp`, …) | zero-filled |
+| `0x102bbec60` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `FC_HPPref_Data::markupReader` | most functions of `FC_HPPref_Data` are here | 3 functions (`FC_HPPref_Data::CreateHPPreferences`, `__GLOBAL__sub_I_HPPreferencesMarkup.cpp`, …) | zero-filled |
+| `0x102bbeca8` | ≤ 24 | `__DATA,__common` | static member | hidden | `FC_HPPref_Data::m_markupMap` | used by code in this file only | 2 functions (`FC_HPPref_Data::GetHPPreferencesSetterFromTag`, `__GLOBAL__sub_I_HPPreferencesMarkup.cpp`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<CLEFENUM>`
+
+Vtable `0x1028e1588`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `CLEFLIST::~CLEFLIST()` | [171](171-HPPreferencesMarkup.cpp.md) |
+| 0 (0) | 1 | function `CLEFLIST::~CLEFLIST()` | [171](171-HPPreferencesMarkup.cpp.md) |
+| 0 (0) | 2 | function `FinVector<CLEFENUM>::SetSize(int)` | [171](171-HPPreferencesMarkup.cpp.md) |
+
+</details>

@@ -13,6 +13,9 @@
 | Linkage | hidden 105, file-local 20 |
 | Main owners | `ftool::lyric_tool` 27, (unqualified) 19, `FCGrid` 19, `ftool::lyric_tool::EDIT_LYRIC_INFO` 17, `StreamPerformanceLogger` 7 |
 | Cold parts at the end of the code | 9 (324 bytes) |
+| Data placed here | 46 objects: file-local static 22, function-local static 2, guard variable 2, qualified variable 4, static member 4, typeinfo 4, typeinfo name 3, vtable 5 |
+| Data bytes | 523 exact, plus at most 908 more |
+| Exception tables | 36 (2,412 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -150,7 +153,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b186d8` | 36 | cold clone | file-local | `FCGrid::SnapTest(SNAP_ITEM) (.cold.1)`<br>part of `0x10077f280` |
 | `0x100b186fc` | 36 | cold clone | file-local | `FCGrid::RulerLeftButton(ECNTL, EHPOINT, GUIDE_ORIENT, bool) (.cold.1)`<br>part of `0x100780690` |
@@ -161,3 +164,141 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b187b0` | 36 | cold clone | file-local | `ftool::lyric_tool::EDIT_LYRIC_INFO::SetupInitialLyricText(int) (.cold.1)`<br>part of `0x100785b48` |
 | `0x100b187d4` | 36 | cold clone | file-local | `ftool::lyric_tool::EDIT_LYRIC_INFO::SetupInitialLyricText(int) (.cold.2)`<br>part of `0x100785b48` |
 | `0x100b187f8` | 36 | cold clone | file-local | `ftool::lyric_tool::EDIT_LYRIC_INFO::SetupInitialLyricText(int) (.cold.3)`<br>part of `0x100785b48` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286fbc4` | ≤ 78 | `__TEXT,__const` | qualified variable | file-local | `edlg::std_INSTTRANS_key` | used only by code in this file | 4 functions (`GetInstTransOffset`, `edlg::ISTRNSTUFF::LoadTransValues`, …): read 2 at +0x0; read 2 at +0x2 |  |
+| `0x10286fc12` | ≤ 214 | `__TEXT,__const` | qualified variable | file-local | `edlg::std_INSTTRANS_chrom` | lies between data placed in this file (other evidence, “most functions of `edlg` are here”, pointed to range 53) | 13 functions (`GetInstTransOffset`, `edlg::ISTRNSTUFF::InitInstTransDlg`, …): read 2 at +0x0; read 2 at +0x2; read 16 at +0x4e; read 16 at +0x5e; read 16 at +0x6e; read 16 at +0x7e; … |  |
+| `0x10286fce8` | 26 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for StreamPerformanceLogger` | most functions of `StreamPerformanceLogger` are here |  | `23StreamPerformanceLogger` |
+| `0x10286fd02` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MacOSXFileHelper` | most functions of `MacOSXFileHelper` are here |  | `16MacOSXFileHelper` |
+| `0x10286fd15` | 70 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<MacOSXFileHelper, std::__1::allocator<MacOSXFileHelper>>` | most functions of `std::__1::__shared_ptr_emplace<MacOSXFileHelper, std::__1::allocator<MacOSXFileHelper>>` are here |  | `NSt3__120__shared_ptr_emplaceI16MacOSXFileHelperNS_9allocato` |
+| `0x1028fe100` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<EOBJID>` | virtual functions of `FinVector<EOBJID>` are in this file | 27 functions (`ftool::ArticulationTool::DoMouseClickHandler`, `ftool::DeleteSelectedArticulationsHelper::DeleteSelectedPlaylistObjectsAndUpdate`, …) | 1 group, 3 slots; see Classes |
+| `0x1028fe128` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<EOBJID>` | lies between data placed in this file (other evidence, “used by code in this file only”, pointed to range 618) | 1 function (`ftool::RepeatTool::DoMouseClickHandler`): read 1 at +0x9 | no base |
+| `0x1028fe138` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for StreamPerformanceLogger` | used by code in this file only | 2 functions (`StreamPerformanceLogger::StreamPerformanceLogger`, `StreamPerformanceLogger::~StreamPerformanceLogger`) | 1 group, 9 slots; see Classes |
+| `0x1028fe190` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MacOSXFileHelper` | used by code in this file only | 2 functions (`MacOSXFileHelper::MacOSXFileHelper`, `MacOSXFileHelper::~MacOSXFileHelper`) | 1 group, 9 slots; see Classes |
+| `0x1028fe1e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for StreamPerformanceLogger` | most functions of `StreamPerformanceLogger` are here |  | single base: `MemoryBufferHelperBase` (public) |
+| `0x1028fe200` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MacOSXFileHelper` | most functions of `MacOSXFileHelper` are here |  | single base: `MemoryBufferHelperBase` (public) |
+| `0x1028fe218` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<MacOSXFileHelper, std::__1::allocator<MacOSXFileHelper>>` | used by code in this file only | 3 functions (`PlatformSpecificFileHelperFactory`, `std::__1::__shared_ptr_emplace<MacOSXFileHelper, std::__1::allocator<MacOSXFileHelper>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028fe250` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<MacOSXFileHelper, std::__1::allocator<MacOSXFileHelper>>` | most functions of `std::__1::__shared_ptr_emplace<MacOSXFileHelper, std::__1::allocator<MacOSXFileHelper>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1028fe268` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ftool::lyric_tool::OverlayLyricEditTextDraw` | used by code in this file only | 1 function (`ftool::lyric_tool::OverlayLyricEditTextDraw::GetInstance`) | 1 group, 4 slots; see Classes |
+| `0x102959638` | ≤ 8 | `__DATA,__data` | static member | hidden | `FCGrid::s_viewPercent` | used by code in this file only | 10 functions (`FCGrid::SnapHWPoint`, `FCGrid::MoveSelGuides`, …): read 8 at +0x0; write 8 at +0x0 |  |
+| `0x102959640` | ≤ 16 | `__DATA,__data` | function-local static | hidden | `ftool::lyric_tool::OverlayLyricEditTextDraw::GetInstance()::oletd` | static in `ftool::lyric_tool::OverlayLyricEditTextDraw::GetInstance()` | 1 function (`ftool::lyric_tool::OverlayLyricEditTextDraw::GetInstance`): write 16 at +0x0 |  |
+| `0x102959650` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for ftool::lyric_tool::OverlayLyricEditTextDraw::GetInstance()::oletd` | static in `ftool::lyric_tool::OverlayLyricEditTextDraw::GetInstance()` | 1 function (`ftool::lyric_tool::OverlayLyricEditTextDraw::GetInstance`) |  |
+| `0x102959658` | ≤ 168 | `__DATA,__data` | function-local static | hidden | `FinVector<edraw::Lyric_Object>::operator[](int) const::dummy` | static in `FinVector<edraw::Lyric_Object>::operator[](int) const` | 1 function (`FinVector<edraw::Lyric_Object>::operator[]`): write 8 at +0x0; write 16 at +0x8; write 16 at +0x18; write 4 at +0x28; write 8 at +0x2c; write 16 at +0x34; … |  |
+| `0x102959700` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<edraw::Lyric_Object>::operator[](int) const::dummy` | static in `FinVector<edraw::Lyric_Object>::operator[](int) const` | 1 function (`FinVector<edraw::Lyric_Object>::operator[]`) |  |
+| `0x102b8e280` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e290` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e2a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e2b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e2c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e2d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e2e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e2f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e300` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e310` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e320` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e330` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e340` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e350` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e360` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e370` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e380` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e390` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e3a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e3b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b8e3c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 2 functions (`ftool::lyric_tool::EDIT_LYRIC_INFO::SetupInitialLyricText`, `__GLOBAL__sub_I_LyricOnPageEdit.cpp`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b8e3d0` | ≤ 26 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_LyricOnPageEdit.cpp`) | zero-filled |
+| `0x102b8e3ea` | ≤ 22 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::LyOnPageData` | used only by code in this file | 4 functions (`ftool::lyric_tool::EDIT_LYRIC_INFO::SaveEditText`, `ftool::lyric_tool::GetOldOnPageEditLyricData`, …): read 2 at +0x0; read 16 at +0x0; write 2 at +0x0; write 16 at +0x0; read 2 at +0x2; write 2 at +0x2; … | zero-filled |
+| `0x102b8e400` | ≤ 16 | `__DATA,__bss` | qualified variable | file-local | `ftool::lyric_tool::LyricEditText` | used only by code in this file | 23 functions (`ftool::lyric_tool::GetLyricOnPageEdit`, `ftool::lyric_tool::IsEditLyricTextOpen`, …): read 8 at +0x0; write 8 at +0x0; write 8 at +0x8 | zero-filled |
+| `0x102bc4960` | ≤ 1 | `__DATA,__common` | static member | hidden | `FCGrid::s_rulersActiveForMessageProcessing` | used by code in this file only | 5 functions (`FCGrid::ProcKeyDown`, `FCGrid::ActivateRulersForMessageProcessing`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc4961` | ≤ 1 | `__DATA,__common` | static member | hidden | `FCGrid::s_movedVertGuide` | used by code in this file only | 2 functions (`FCGrid::MoveSelGuides`, `FCGrid::RulerLeftButton`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102bc4962` | ≤ 6 | `__DATA,__common` | static member | hidden | `FCGrid::s_movedHorzGuide` | used by code in this file only | 2 functions (`FCGrid::MoveSelGuides`, `FCGrid::RulerLeftButton`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinVector<EOBJID>`
+
+Vtable `0x1028fe100`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<EOBJID>::~FinVector()` | [456](456-LyricOnPageEdit.cpp.md) |
+| 0 (0) | 1 | function `FinVector<EOBJID>::~FinVector()` | [456](456-LyricOnPageEdit.cpp.md) |
+| 0 (0) | 2 | function `FinVector<EOBJID>::SetSize(int)` | [456](456-LyricOnPageEdit.cpp.md) |
+
+</details>
+### `StreamPerformanceLogger`
+
+Vtable `0x1028fe138`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `MemoryBufferHelperBase` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `StreamPerformanceLogger::~StreamPerformanceLogger()` | [456](456-LyricOnPageEdit.cpp.md) |
+| 0 (0) | 1 | function `StreamPerformanceLogger::~StreamPerformanceLogger()` | [456](456-LyricOnPageEdit.cpp.md) |
+| 0 (0) | 2 | function `MemoryBufferHelperBase::LogInternal(PerformanceLoggerCategory, int, PerformanceLoggerEventType)` | [407](407-RepeatEndingTextMarkup.cpp.md) |
+| 0 (0) | 3 | function `MemoryBufferHelperBase::Startup()` | [407](407-RepeatEndingTextMarkup.cpp.md) |
+| 0 (0) | 4 | function `MemoryBufferHelperBase::Shutdown()` | [407](407-RepeatEndingTextMarkup.cpp.md) |
+| 0 (0) | 5 | function `StreamPerformanceLogger::Commit(MemoryBufferHelperBase::LogData&)` | [456](456-LyricOnPageEdit.cpp.md) |
+| 0 (0) | 6 | function `StreamPerformanceLogger::Flush()` | [456](456-LyricOnPageEdit.cpp.md) |
+| 0 (0) | 7 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 8 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `MacOSXFileHelper`
+
+Vtable `0x1028fe190`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `MemoryBufferHelperBase` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `MacOSXFileHelper::~MacOSXFileHelper()` | [456](456-LyricOnPageEdit.cpp.md) |
+| 0 (0) | 1 | function `MacOSXFileHelper::~MacOSXFileHelper()` | [456](456-LyricOnPageEdit.cpp.md) |
+| 0 (0) | 2 | function `MemoryBufferHelperBase::LogInternal(PerformanceLoggerCategory, int, PerformanceLoggerEventType)` | [407](407-RepeatEndingTextMarkup.cpp.md) |
+| 0 (0) | 3 | function `MemoryBufferHelperBase::Startup()` | [407](407-RepeatEndingTextMarkup.cpp.md) |
+| 0 (0) | 4 | function `MemoryBufferHelperBase::Shutdown()` | [407](407-RepeatEndingTextMarkup.cpp.md) |
+| 0 (0) | 5 | function `MacOSXFileHelper::Commit(MemoryBufferHelperBase::LogData&)` | [456](456-LyricOnPageEdit.cpp.md) |
+| 0 (0) | 6 | function `MacOSXFileHelper::Flush()` | [456](456-LyricOnPageEdit.cpp.md) |
+| 0 (0) | 7 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 8 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<MacOSXFileHelper, std::__1::allocator<MacOSXFileHelper>>`
+
+Vtable `0x1028fe218`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<MacOSXFileHelper, std::__1::allocator<MacOSXFileHelper>>::~__shared_ptr_emplace()` | [456](456-LyricOnPageEdit.cpp.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<MacOSXFileHelper, std::__1::allocator<MacOSXFileHelper>>::~__shared_ptr_emplace()` | [456](456-LyricOnPageEdit.cpp.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<CharGlyphInfo, std::__1::allocator<CharGlyphInfo>>::__on_zero_shared()` | [89](089-ArticulationChar.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `ftool::lyric_tool::OverlayLyricEditTextDraw`
+
+Vtable `0x1028fe268`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `OverlayDrawing` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `ftool::lyric_tool::OverlayLyricEditTextDraw::DrawOverlayObject(MusView*)` | [456](456-LyricOnPageEdit.cpp.md) |
+| 0 (0) | 3 | function `OverlayDrawing::CurrentDocOnly() const` | [32](032-UDOCUMENT.CPP.md) |
+
+</details>

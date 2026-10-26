@@ -13,6 +13,9 @@
 | Linkage | hidden 12, file-local 4 |
 | Main owners | `FC_AudioPlayData` 9, `AudioPlayDataTags` 2, `ScoreManagerFileInfoView` 1, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 3 objects: qualified variable 2, static member 1 |
+| Data bytes | 0 exact, plus at most 104 more |
+| Exception tables | 7 (344 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -36,3 +39,13 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x100257234` | 424 | method | hidden | `FC_AudioPlayData::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` |
 | `0x1002573dc` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
 | `0x10025745c` | 184 | static initializer | file-local | `__GLOBAL__sub_I_AudioPlayDataMarkup.cpp` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102bbdd00` | ≤ 8 | `__DATA,__common` | qualified variable | hidden | `AudioPlayDataTags::instance` | used by code in this file only | 1 function (`AudioPlayDataTags::GetInstance`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102bbdd08` | ≤ 72 | `__DATA,__common` | qualified variable | hidden | `FC_AudioPlayData::markupReader` | most functions of `FC_AudioPlayData` are here | 3 functions (`FC_AudioPlayData::CreateAudioPlayData`, `__GLOBAL__sub_I_AudioPlayDataMarkup.cpp`, …) | zero-filled |
+| `0x102bbdd50` | ≤ 24 | `__DATA,__common` | static member | hidden | `FC_AudioPlayData::m_markupMap` | used by code in this file only | 2 functions (`FC_AudioPlayData::GetAudioPlayDataSetterFromTag`, `__GLOBAL__sub_I_AudioPlayDataMarkup.cpp`) | zero-filled |

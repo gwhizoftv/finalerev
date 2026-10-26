@@ -13,6 +13,9 @@
 | Linkage | hidden 40, file-local 7 |
 | Main owners | `ShowStaffList` 28, (unqualified) 9, `FinVector<ILIST>` 3, `FinaleStaffListCreateDeleteTest` 2, `std::__1::vector<ILIST, std::__1::allocator<ILIST>>` 2 |
 | Cold parts at the end of the code | 3 (216 bytes) |
+| Data placed here | 30 objects: file-local static 22, global 1, qualified variable 1, typeinfo 2, typeinfo name 2, vtable 2 |
+| Data bytes | 173 exact, plus at most 392 more |
+| Exception tables | 10 (376 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -72,8 +75,76 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b135a8` | 144 | cold clone | file-local | `ShowStaffList::ShowStaffList(STAFFLIST_TYPE, short, bool) (.cold.1)`<br>part of `0x100592378` |
 | `0x100b13638` | 36 | cold clone | file-local | `ShowStaffList::SearchScorePartsStaffLists(short, short, short, unsigned short, short) const (.cold.1)`<br>part of `0x100593850` |
 | `0x100b1365c` | 36 | cold clone | file-local | `ShowStaffList::SearchScorePartsStaffLists(short, short, short, unsigned short, short) const (.cold.2)`<br>part of `0x100593850` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10286aa98` | ≤ 30 | `__TEXT,__const` | qualified variable | hidden | `ShowStaffList::StaffListTags` | most functions of `ShowStaffList` are here | 10 functions (`ShowStaffList::LoadShowStaffList`, `ShowStaffList::SaveShowStaffList`, …) |  |
+| `0x10286aab6` | 34 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleStaffListCreateDeleteTest` | lies between data placed in this file (other evidence, “most functions of `FinaleStaffListCreateDeleteTest` are here”, pointed to range 78) |  | `31FinaleStaffListCreateDeleteTest` |
+| `0x10286aad8` | ≤ 2 | `__TEXT,__const` | file-local static | file-local | `ALWAYS_SHOW_ON_TOP_INST` | used only by code in this file | 1 function (`InitDefaultCategoryStaffLists`) |  |
+| `0x10286aada` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<ILIST>` | most functions of `FinVector<ILIST>` are here |  | `9FinVectorI5ILISTE` |
+| `0x1028f2570` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleStaffListCreateDeleteTest` | used by code in this file only | 1 function (`FinaleStaffListCreateDeleteTest::FinaleStaffListCreateDeleteTest`) | 1 group, 3 slots; see Classes |
+| `0x1028f2598` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleStaffListCreateDeleteTest` | lies between data placed in this file (other evidence, “most functions of `FinaleStaffListCreateDeleteTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x1028f25b0` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<ILIST>` | virtual functions of `FinVector<ILIST>` are in this file | 4 functions (`ILIST::GenerateMarkup`, `ShowStaffList::LoadListForTag`, …) | 1 group, 3 slots; see Classes |
+| `0x1028f25d8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<ILIST>` | most functions of `FinVector<ILIST>` are here |  | no base |
+| `0x102b781d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b781e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b781f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78200` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78210` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78220` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78230` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78240` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78250` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78260` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78270` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78280` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78290` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b782a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b782b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b782c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b782d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b782e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b782f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78300` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b78310` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102bc24f8` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleStaffListCreateDeleteInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_SERCHIL.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `FinaleStaffListCreateDeleteTest`
+
+Vtable `0x1028f2570`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleStaffListCreateDeleteTest::run(TestResult&)` | [320](320-SERCHIL.CPP.md) |
+
+</details>
+### `FinVector<ILIST>`
+
+Vtable `0x1028f25b0`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<ILIST>::~FinVector()` | [320](320-SERCHIL.CPP.md) |
+| 0 (0) | 1 | function `FinVector<ILIST>::~FinVector()` | [320](320-SERCHIL.CPP.md) |
+| 0 (0) | 2 | function `FinVector<ILIST>::SetSize(int)` | [320](320-SERCHIL.CPP.md) |
+
+</details>

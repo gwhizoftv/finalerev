@@ -13,6 +13,9 @@
 | Linkage | exported 6, hidden 317, file-local 10 |
 | Main owners | (unqualified) 21, `StaffSpec` 14, `EData` 11, `VirtualInstrumentSetupState` 9, `GroupSpecData` 9 |
 | Cold parts at the end of the code | 4 (144 bytes) |
+| Data placed here | 108 objects: file-local static 22, function-local static 8, global 1, guard variable 8, typeinfo 25, typeinfo name 21, vtable 23 |
+| Data bytes | 3,475 exact, plus at most 766 more |
+| Exception tables | 70 (2,828 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -358,9 +361,632 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1ba14` | 36 | cold clone | file-local | `StaffSpec::FX_CreateEData(EDataID&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x10089c2b8` |
 | `0x100b1ba38` | 36 | cold clone | file-local | `StaffSpec::FX_CreateEData(EDataID&, void const*, int, FinVersion const&) (.cold.2)`<br>part of `0x10089c2b8` |
 | `0x100b1ba5c` | 36 | cold clone | file-local | `PageSpecData::SetDataToDefault() (.cold.1)`<br>part of `0x1008a60d4` |
 | `0x100b1ba80` | 36 | cold clone | file-local | `GroupSpecData::CreateData(EDataSpec&, EDataBuf&, bool) (.cold.1)`<br>part of `0x1008a630c` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x102874895` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FixedSizeEData` | most functions of `FixedSizeEData` are here |  | `14FixedSizeEData` |
+| `0x1028748a6` | 7 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for EData` | most functions of `EData` are here |  | `5EData` |
+| `0x1028748ad` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for DynamicBufEData` | most functions of `DynamicBufEData` are here |  | `15DynamicBufEData` |
+| `0x1028748bf` | 20 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for VariableSizeEData` | most functions of `VariableSizeEData` are here |  | `17VariableSizeEData` |
+| `0x1028748d3` | 10 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for EDataBuf` | most functions of `EDataBuf` are here |  | `8EDataBuf` |
+| `0x1028748dd` | 24 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinaleCreateEDataTest` | lies between data placed in this file (other evidence, “most functions of `FinaleCreateEDataTest` are here”, pointed to range 78) |  | `21FinaleCreateEDataTest` |
+| `0x1028748f5` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for OtherData` | most functions of `OtherData` are here |  | `9OtherData` |
+| `0x102874900` | 13 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for DetailData` | most functions of `DetailData` are here |  | `10DetailData` |
+| `0x10287490d` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for EntryData` | most functions of `EntryData` are here |  | `9EntryData` |
+| `0x102874918` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for EntryDetailData` | most functions of `EntryDetailData` are here |  | `15EntryDetailData` |
+| `0x10287492a` | 10 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TextData` | most functions of `TextData` are here |  | `8TextData` |
+| `0x102874934` | 11 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ShapeData` | most functions of `ShapeData` are here |  | `9ShapeData` |
+| `0x10287493f` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TextRepeatStyleData` | most functions of `TextRepeatStyleData` are here |  | `19TextRepeatStyleData` |
+| `0x102874955` | 15 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for PageSpecData` | most functions of `PageSpecData` are here |  | `12PageSpecData` |
+| `0x102874964` | 16 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for GroupSpecData` | most functions of `GroupSpecData` are here |  | `13GroupSpecData` |
+| `0x102874974` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for OtherStringData` | most functions of `OtherStringData` are here |  | `15OtherStringData` |
+| `0x102874994` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for OtherNullTermArrayData` | most functions of `OtherNullTermArrayData` are here |  | `22OtherNullTermArrayData` |
+| `0x1028749ad` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for DetailStringData` | most functions of `DetailStringData` are here |  | `16DetailStringData` |
+| `0x1028749c0` | 21 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MultiInciOtherData` | most functions of `MultiInciOtherData` are here |  | `18MultiInciOtherData` |
+| `0x1028749d5` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MultiInciDetailData` | most functions of `MultiInciDetailData` are here |  | `19MultiInciDetailData` |
+| `0x1028749eb` | 27 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for MultiInciEntryDetailData` | most functions of `MultiInciEntryDetailData` are here |  | `24MultiInciEntryDetailData` |
+| `0x102905158` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<FxInfoSet, std::__1::allocator<FxInfoSet>>` | used by code in this file only | 3 functions (`VirtualInstrumentSetupState::VirtualInstrumentSetupState`, `std::__1::__shared_ptr_emplace<FxInfoSet, std::__1::allocator<FxInfoSet>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x102905190` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<FxInfoSet, std::__1::allocator<FxInfoSet>>` | lies between data placed in this file (other evidence, “most functions of `std::__1::__shared_ptr_emplace<FxInfoSet, std::__1::allocator<FxInfoSet>>` are here”, pointed to range 72) |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x1029051a8` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for EDataBuf` | used by code in this file only | 11 functions (`EDataBuf::~EDataBuf`, `EData::Sweep`, …) | 1 group, 2 slots; see Classes |
+| `0x1029051c8` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for EData` | used by code in this file only | 1 function (`FixedSizeEData::FixedSizeEData`) | 1 group, 15 slots; see Classes |
+| `0x102905250` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FixedSizeEData` | used by code in this file only | 1 function (`FixedSizeEData::FixedSizeEData`) | 1 group, 15 slots; see Classes |
+| `0x1029052d8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EData` | most functions of `EData` are here |  | no base |
+| `0x1029052e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FixedSizeEData` | most functions of `FixedSizeEData` are here |  | single base: `EData` (public) |
+| `0x102905300` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for DynamicBufEData` | most functions of `DynamicBufEData` are here |  | single base: `FixedSizeEData` (public) |
+| `0x102905318` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for VariableSizeEData` | most functions of `VariableSizeEData` are here |  | single base: `EData` (public) |
+| `0x102905330` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EDataBuf` | most functions of `EDataBuf` are here |  | no base |
+| `0x102905340` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinaleCreateEDataTest` | used by code in this file only | 1 function (`FinaleCreateEDataTest::FinaleCreateEDataTest`) | 1 group, 3 slots; see Classes |
+| `0x102905368` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinaleCreateEDataTest` | lies between data placed in this file (other evidence, “most functions of `FinaleCreateEDataTest` are here”, pointed to range 78) |  | single base: `Test` (public) |
+| `0x102905380` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for OtherData` | used by code in this file only | 1 function (`EData::CreateEData`) | 1 group, 15 slots; see Classes |
+| `0x102905408` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for OtherData` | most functions of `OtherData` are here |  | single base: `FixedSizeEData` (public) |
+| `0x102905420` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for DetailData` | used by code in this file only | 1 function (`EData::CreateEData`) | 1 group, 15 slots; see Classes |
+| `0x1029054a8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for DetailData` | most functions of `DetailData` are here |  | single base: `FixedSizeEData` (public) |
+| `0x1029054c0` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for EntryData` | used by code in this file only | 1 function (`EData::CreateEData`) | 1 group, 15 slots; see Classes |
+| `0x102905548` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EntryData` | most functions of `EntryData` are here |  | single base: `FixedSizeEData` (public) |
+| `0x102905560` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for EntryDetailData` | used by code in this file only | 1 function (`EData::CreateEData`) | 1 group, 15 slots; see Classes |
+| `0x1029055e8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for EntryDetailData` | most functions of `EntryDetailData` are here |  | single base: `FixedSizeEData` (public) |
+| `0x102905600` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TextData` | used by code in this file only | 1 function (`EData::CreateEData`) | 1 group, 15 slots; see Classes |
+| `0x102905688` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TextData` | most functions of `TextData` are here |  | single base: `VariableSizeEData` (public) |
+| `0x1029056a0` | 32 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TEXT_STYLE_MASK` | lies between data placed in this file (other evidence, “most functions of `TEXT_STYLE_MASK` are here”, pointed to range 292) | 7 functions (`fcdlg::FontUtilitiesDlg::OnSearchFontButtonPressed`, `fcdlg::FontUtilitiesDlg::OnReplaceFontButtonPressed`, …) | 1 group, 2 slots; see Classes |
+| `0x1029056c0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TEXT_STYLE_MASK` | lies between data placed in this file (other evidence, “most functions of `TEXT_STYLE_MASK` are here”, pointed to range 292) |  | single base: `BitVector` (public) |
+| `0x1029056d8` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for ShapeData` | used by code in this file only | 1 function (`EData::CreateEData`) | 1 group, 15 slots; see Classes |
+| `0x102905760` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ShapeData` | most functions of `ShapeData` are here |  | single base: `VariableSizeEData` (public) |
+| `0x102905778` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TextRepeatStyleData` | used by code in this file only | 1 function (`EData::CreateEData`) | 1 group, 15 slots; see Classes |
+| `0x102905800` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TextRepeatStyleData` | most functions of `TextRepeatStyleData` are here |  | single base: `VariableSizeEData` (public) |
+| `0x102905818` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for PageSpecData` | used by code in this file only | 1 function (`EData::CreateEData`) | 1 group, 15 slots; see Classes |
+| `0x1029058a0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for PageSpecData` | most functions of `PageSpecData` are here |  | single base: `FixedSizeEData` (public) |
+| `0x1029058b8` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for GroupSpecData` | used by code in this file only | 3 functions (`EData::CreateEData`, `GroupSpecData::~GroupSpecData`, …) | 1 group, 15 slots; see Classes |
+| `0x102905940` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for GroupSpecData` | most functions of `GroupSpecData` are here |  | single base: `FixedSizeEData` (public) |
+| `0x102905958` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for OtherStringData` | used by code in this file only | 1 function (`EData::CreateEData`) | 1 group, 15 slots; see Classes |
+| `0x1029059e0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for OtherStringData` | most functions of `OtherStringData` are here |  | single base: `VariableSizeEData` (public) |
+| `0x1029059f8` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for OtherNullTermArrayData` | used by code in this file only | 1 function (`EData::CreateEData`) | 1 group, 15 slots; see Classes |
+| `0x102905a80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for OtherNullTermArrayData` | most functions of `OtherNullTermArrayData` are here |  | single base: `VariableSizeEData` (public) |
+| `0x102905a98` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for DetailStringData` | used by code in this file only | 1 function (`EData::CreateEData`) | 1 group, 15 slots; see Classes |
+| `0x102905b20` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for DetailStringData` | most functions of `DetailStringData` are here |  | single base: `VariableSizeEData` (public) |
+| `0x102905b38` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MultiInciOtherData` | used by code in this file only | 1 function (`EData::CreateEData`) | 1 group, 15 slots; see Classes |
+| `0x102905bc0` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MultiInciOtherData` | most functions of `MultiInciOtherData` are here |  | single base: `DynamicBufEData` (public) |
+| `0x102905bd8` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<StaffStyleAssignRec>` | lies between data placed in this file (other evidence, “most functions of `FinVector<StaffStyleAssignRec>` are here”, pointed to range 224) | 50 functions (`ScoreManagerInstrumentsView::AddStaffToInstrumentNode`, `ENCODETEXT_SMUFL::EncodePercussionLayouts`, …) | 1 group, 3 slots; see Classes |
+| `0x102905c00` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<StaffStyleAssignRec>` | lies between data placed in this file (other evidence, “most functions of `FinVector<StaffStyleAssignRec>` are here”, pointed to range 224) |  | no base |
+| `0x102905c10` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MultiInciDetailData` | used by code in this file only | 1 function (`EData::CreateEData`) | 1 group, 15 slots; see Classes |
+| `0x102905c98` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MultiInciDetailData` | most functions of `MultiInciDetailData` are here |  | single base: `DynamicBufEData` (public) |
+| `0x102905cb0` | 136 | `__DATA_CONST,__const` | vtable | hidden | `vtable for MultiInciEntryDetailData` | used by code in this file only | 1 function (`EData::CreateEData`) | 1 group, 15 slots; see Classes |
+| `0x102905d38` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for MultiInciEntryDetailData` | most functions of `MultiInciEntryDetailData` are here |  | single base: `MultiInciDetailData` (public) |
+| `0x102905d50` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<FCStringData>` | virtual functions of `FinVector<FCStringData>` are in this file | 58 functions (`FCMidiHandler::MIDIToEntry`, `LTGRAF::SetupTablature`, …) | 1 group, 3 slots; see Classes |
+| `0x102905d78` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<FCStringData>` | most functions of `FinVector<FCStringData>` are here |  | no base |
+| `0x102959a3a` | ≤ 14 | `__DATA,__data` | function-local static | hidden | `FinVector<PATHINST>::operator[](int) const::dummy` | static in `FinVector<PATHINST>::operator[](int) const` | 1 function (`FinVector<PATHINST>::operator[]`): write 8 at +0x0 |  |
+| `0x102959a48` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<PATHINST>::operator[](int) const::dummy` | static in `FinVector<PATHINST>::operator[](int) const` | 1 function (`FinVector<PATHINST>::operator[]`) |  |
+| `0x102959a50` | ≤ 16 | `__DATA,__data` | function-local static | hidden | `FinVector<PATHDATA>::operator[](int) const::dummy` | static in `FinVector<PATHDATA>::operator[](int) const` | 1 function (`FinVector<PATHDATA>::operator[]`): write 8 at +0x0; write 4 at +0x8; write 1 at +0xc |  |
+| `0x102959a60` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for FinVector<PATHDATA>::operator[](int) const::dummy` | static in `FinVector<PATHDATA>::operator[](int) const` | 1 function (`FinVector<PATHDATA>::operator[]`) |  |
+| `0x102b955b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b955c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b955d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b955e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b955f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95600` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95610` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95620` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95630` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95640` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95650` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95660` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95670` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95680` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b95690` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b956a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b956b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b956c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b956d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b956e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b956f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b95700` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`) | zero-filled |
+| `0x102b95718` | ≤ 48 | `__DATA,__bss` | function-local static | file-local | `EnigmaFileHeader::ConvertFromEDTFileHeader25_3(EDTFileHeader25_3 const&)::dstExtDummy` | static in `EnigmaFileHeader::ConvertFromEDTFileHeader25_3(EDTFileHeader25_3 const&)` | 1 function (`EnigmaFileHeader::ConvertFromEDTFileHeader25_3`) | zero-filled |
+| `0x102b95748` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for EnigmaFileHeader::ConvertFromEDTFileHeader25_3(EDTFileHeader25_3 const&)::dstExtDummy` | static in `EnigmaFileHeader::ConvertFromEDTFileHeader25_3(EDTFileHeader25_3 const&)` | 1 function (`EnigmaFileHeader::ConvertFromEDTFileHeader25_3`) | zero-filled |
+| `0x102b95750` | ≤ 48 | `__DATA,__bss` | function-local static | file-local | `EnigmaFileHeader::ConvertToEDTFileHeader25_3(EDTFileHeader25_3&)::srcExtDummy` | static in `EnigmaFileHeader::ConvertToEDTFileHeader25_3(EDTFileHeader25_3&)` | 1 function (`EnigmaFileHeader::ConvertToEDTFileHeader25_3`) | zero-filled |
+| `0x102b95780` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for EnigmaFileHeader::ConvertToEDTFileHeader25_3(EDTFileHeader25_3&)::srcExtDummy` | static in `EnigmaFileHeader::ConvertToEDTFileHeader25_3(EDTFileHeader25_3&)` | 1 function (`EnigmaFileHeader::ConvertToEDTFileHeader25_3`) | zero-filled |
+| `0x102b95788` | ≤ 48 | `__DATA,__bss` | function-local static | file-local | `EnigmaFileHeader::ConvertFromEDTFileHeader2014(EDTFileHeader2014 const&)::dstExtDummy` | static in `EnigmaFileHeader::ConvertFromEDTFileHeader2014(EDTFileHeader2014 const&)` | 1 function (`EnigmaFileHeader::ConvertFromEDTFileHeader2014`) | zero-filled |
+| `0x102b957b8` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for EnigmaFileHeader::ConvertFromEDTFileHeader2014(EDTFileHeader2014 const&)::dstExtDummy` | static in `EnigmaFileHeader::ConvertFromEDTFileHeader2014(EDTFileHeader2014 const&)` | 1 function (`EnigmaFileHeader::ConvertFromEDTFileHeader2014`) | zero-filled |
+| `0x102b957c0` | ≤ 48 | `__DATA,__bss` | function-local static | file-local | `EnigmaFileHeader::ConvertToEDTFileHeader2014(EDTFileHeader2014&)::srcExtDummy` | static in `EnigmaFileHeader::ConvertToEDTFileHeader2014(EDTFileHeader2014&)` | 1 function (`EnigmaFileHeader::ConvertToEDTFileHeader2014`) | zero-filled |
+| `0x102b957f0` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for EnigmaFileHeader::ConvertToEDTFileHeader2014(EDTFileHeader2014&)::srcExtDummy` | static in `EnigmaFileHeader::ConvertToEDTFileHeader2014(EDTFileHeader2014&)` | 1 function (`EnigmaFileHeader::ConvertToEDTFileHeader2014`) | zero-filled |
+| `0x102b957f8` | ≤ 48 | `__DATA,__bss` | function-local static | file-local | `EnigmaFileHeader::ConvertFromEDTFileHeader2001(EDTFileHeader2001 const&)::dstExtDummy` | static in `EnigmaFileHeader::ConvertFromEDTFileHeader2001(EDTFileHeader2001 const&)` | 1 function (`EnigmaFileHeader::ConvertFromEDTFileHeader2001`) | zero-filled |
+| `0x102b95828` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for EnigmaFileHeader::ConvertFromEDTFileHeader2001(EDTFileHeader2001 const&)::dstExtDummy` | static in `EnigmaFileHeader::ConvertFromEDTFileHeader2001(EDTFileHeader2001 const&)` | 1 function (`EnigmaFileHeader::ConvertFromEDTFileHeader2001`) | zero-filled |
+| `0x102b95830` | ≤ 48 | `__DATA,__bss` | function-local static | file-local | `EnigmaFileHeader::ConvertToEDTFileHeader2001(EDTFileHeader2001&)::srcExtDummy` | static in `EnigmaFileHeader::ConvertToEDTFileHeader2001(EDTFileHeader2001&)` | 1 function (`EnigmaFileHeader::ConvertToEDTFileHeader2001`) | zero-filled |
+| `0x102b95860` | ≤ 8 | `__DATA,__bss` | guard variable | file-local | `guard variable for EnigmaFileHeader::ConvertToEDTFileHeader2001(EDTFileHeader2001&)::srcExtDummy` | static in `EnigmaFileHeader::ConvertToEDTFileHeader2001(EDTFileHeader2001&)` | 1 function (`EnigmaFileHeader::ConvertToEDTFileHeader2001`) | zero-filled |
+| `0x102bc5c70` | ≤ 24 | `__DATA,__common` | global | hidden | `_FinaleCreateEDataInstance` | used by code in this file only | 1 function (`__GLOBAL__sub_I_EXDATA.CPP`) | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `std::__1::__shared_ptr_emplace<FxInfoSet, std::__1::allocator<FxInfoSet>>`
+
+Vtable `0x102905158`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<FxInfoSet, std::__1::allocator<FxInfoSet>>::~__shared_ptr_emplace()` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<FxInfoSet, std::__1::allocator<FxInfoSet>>::~__shared_ptr_emplace()` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `EDataBuf`
+
+Vtable `0x1029051a8`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `EDataBuf::~EDataBuf()` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `EDataBuf::~EDataBuf()` | [530](530-EXDATA.CPP.md) |
+
+</details>
+### `EData`
+
+Vtable `0x1029051c8`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 1 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 2 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 5 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 6 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 7 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 11 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `EData::~EData()` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 14 | function `EData::~EData()` | [530](530-EXDATA.CPP.md) |
+
+</details>
+### `FixedSizeEData`
+
+Vtable `0x102905250`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `EData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FixedSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `FixedSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `FixedSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 4 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 5 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 6 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 7 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `FixedSizeEData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | external `___cxa_pure_virtual` |  |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+| 0 (0) | 14 | function `CommandOptionInterface<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::~CommandOptionInterface()` | [635](635-after-last-initializer.md) |
+
+</details>
+### `FinaleCreateEDataTest`
+
+Vtable `0x102905340`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `Test` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 1 | function `FinaleAddStavesToIUListTest::~FinaleAddStavesToIUListTest()` | [78](078-IMRKROTS.CPP.md) |
+| 0 (0) | 2 | function `FinaleCreateEDataTest::run(TestResult&)` | [530](530-EXDATA.CPP.md) |
+
+</details>
+### `OtherData`
+
+Vtable `0x102905380`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `FixedSizeEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FixedSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `FixedSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `FixedSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `OtherData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `OtherData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `OtherData::DeleteData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 6 | function `OtherData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `OtherData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `FixedSizeEData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `OtherData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `DetailData`
+
+Vtable `0x102905420`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `FixedSizeEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FixedSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `FixedSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `FixedSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `DetailData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `DetailData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `DetailData::DeleteData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 6 | function `DetailData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `DetailData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `FixedSizeEData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `DetailData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `EntryData`
+
+Vtable `0x1029054c0`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `FixedSizeEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FixedSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `FixedSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `FixedSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `EntryData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `EntryData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `EntryData::DeleteData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 6 | function `EntryData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `EntryData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `FixedSizeEData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `EntryData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `EntryDetailData`
+
+Vtable `0x102905560`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `FixedSizeEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FixedSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `FixedSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `FixedSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `EntryDetailData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `EntryDetailData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `EntryDetailData::DeleteData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 6 | function `EntryDetailData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `EntryDetailData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `FixedSizeEData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `EntryDetailData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `TextData`
+
+Vtable `0x102905600`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `VariableSizeEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `VariableSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `VariableSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `VariableSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `TextData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `TextData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `TextData::DeleteData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 6 | function `TextData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `TextData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `TextData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `VariableSizeEData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `TEXT_STYLE_MASK`
+
+Vtable `0x1029056a0`, 32 bytes, 1 group(s), 2 slot(s). Typeinfo: single base: `BitVector` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `NOTATIONSTYLE_FLAGS::~NOTATIONSTYLE_FLAGS()` | [275](275-MMROTS.CPP.md) |
+| 0 (0) | 1 | function `NOTATIONSTYLE_FLAGS::~NOTATIONSTYLE_FLAGS()` | [275](275-MMROTS.CPP.md) |
+
+</details>
+### `ShapeData`
+
+Vtable `0x1029056d8`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `VariableSizeEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `VariableSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `VariableSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `VariableSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `ShapeData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `ShapeData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `Attacher::IsRightPage(short, short) const` | [82](082-PartFormatting.cpp.md) |
+| 0 (0) | 6 | function `ShapeData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `DetailStringData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `ShapeData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `ShapeData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `TextRepeatStyleData`
+
+Vtable `0x102905778`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `VariableSizeEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `VariableSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `VariableSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `VariableSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `TextRepeatStyleData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `TextRepeatStyleData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `OtherNullTermArrayData::DeleteData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 6 | function `TextRepeatStyleData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `DetailStringData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `TextRepeatStyleData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `VariableSizeEData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `PageSpecData`
+
+Vtable `0x102905818`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `FixedSizeEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FixedSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `FixedSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `FixedSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `PageSpecData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `PageSpecData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `PageSpecData::DeleteData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 6 | function `PageSpecData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `PageSpecData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `FixedSizeEData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `PageSpecData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `GroupSpecData`
+
+Vtable `0x1029058b8`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `FixedSizeEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FixedSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `FixedSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `FixedSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `GroupSpecData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `GroupSpecData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `GroupSpecData::DeleteData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 6 | function `GroupSpecData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `DetailStringData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `GroupSpecData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `GroupSpecData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `FixedSizeEData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `GroupSpecData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `GroupSpecData::~GroupSpecData()` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 14 | function `GroupSpecData::~GroupSpecData()` | [530](530-EXDATA.CPP.md) |
+
+</details>
+### `OtherStringData`
+
+Vtable `0x102905958`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `VariableSizeEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `VariableSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `VariableSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `VariableSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `OtherStringData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `OtherStringData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `OtherNullTermArrayData::DeleteData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 6 | function `OtherStringData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `DetailStringData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `OtherStringData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `OtherData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `OtherNullTermArrayData`
+
+Vtable `0x1029059f8`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `VariableSizeEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `VariableSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `VariableSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `VariableSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `OtherNullTermArrayData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `OtherNullTermArrayData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `OtherNullTermArrayData::DeleteData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 6 | function `OtherNullTermArrayData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `DetailStringData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `OtherNullTermArrayData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `VariableSizeEData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `DetailStringData`
+
+Vtable `0x102905a98`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `VariableSizeEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `VariableSizeEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `VariableSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `VariableSizeEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `DetailStringData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `DetailStringData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `DetailStringData::DeleteData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 6 | function `DetailStringData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `DetailStringData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `DetailStringData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `DetailStringData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `MultiInciOtherData`
+
+Vtable `0x102905b38`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `DynamicBufEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `DynamicBufEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `FixedSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `DynamicBufEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `MultiInciOtherData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `MultiInciOtherData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `MultiInciOtherData::DeleteData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 6 | function `MultiInciOtherData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `MultiInciOtherData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `FixedSizeEData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `MultiInciOtherData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `FinVector<StaffStyleAssignRec>`
+
+Vtable `0x102905bd8`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<StaffStyleAssignRec>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<StaffStyleAssignRec>::~FinVector()` | [224](224-CCPIROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<StaffStyleAssignRec>::SetSize(int)` | [530](530-EXDATA.CPP.md) |
+
+</details>
+### `MultiInciDetailData`
+
+Vtable `0x102905c10`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `DynamicBufEData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `DynamicBufEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `FixedSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `DynamicBufEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `MultiInciDetailData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `MultiInciDetailData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `MultiInciDetailData::DeleteData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 6 | function `MultiInciDetailData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `MultiInciDetailData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `EData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `EData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `FixedSizeEData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `MultiInciDetailData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `MultiInciEntryDetailData`
+
+Vtable `0x102905cb0`, 136 bytes, 1 group(s), 15 slot(s). Typeinfo: single base: `MultiInciDetailData` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `DynamicBufEData::GetLoadDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `FixedSizeEData::GetSaveDataBuf(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `DynamicBufEData::ReleaseDataBuf(EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 3 | function `MultiInciEntryDetailData::LoadData(EDataSpec const&, EDataBuf&)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 4 | function `MultiInciEntryDetailData::SaveData(EDataSpec const&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 5 | function `MultiInciEntryDetailData::DeleteData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 6 | function `MultiInciEntryDetailData::CreateData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 7 | function `MultiInciEntryDetailData::SweepData(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 8 | function `MultiInciEntryDetailData::CopyToFinApp(EDataBuf&, EDataBuf const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 9 | function `MultiInciEntryDetailData::CopyToFinExt(EDataBuf const&, EDataBuf&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 10 | function `FixedSizeEData::SizeData(EDataSpec const&, int&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 11 | function `MultiInciEntryDetailData::ExistsData(EDataSpec const&) const` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 12 | function `EData::SweepMultiple(EDataSpec&, EDataBuf&, bool)` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 13 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 14 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+
+</details>
+### `FinVector<FCStringData>`
+
+Vtable `0x102905d50`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<FCStringData>::~FinVector()` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 1 | function `FinVector<FCStringData>::~FinVector()` | [530](530-EXDATA.CPP.md) |
+| 0 (0) | 2 | function `FinVector<FCStringData>::SetSize(int)` | [530](530-EXDATA.CPP.md) |
+
+</details>

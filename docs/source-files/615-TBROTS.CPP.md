@@ -13,6 +13,9 @@
 | Linkage | hidden 102, file-local 32 |
 | Main owners | (unqualified) 42, `ftool::TextTool` 29, `EDIT_TEXT_BLOCK_SESSION` 12, `WizardKeySig` 10, `TextBlockDragHelper` 6 |
 | Cold parts at the end of the code | 5 (180 bytes) |
+| Data placed here | 53 objects: file-local static 33, function-local static 2, guard variable 1, qualified variable 2, typeinfo 5, typeinfo name 5, vtable 5 |
+| Data bytes | 730 exact, plus at most 544 more |
+| Exception tables | 42 (2,636 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -159,10 +162,177 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b24be4` | 36 | cold clone | file-local | `DrawSelectedMeasureTextBlocks(UpdateRectList*) (.cold.1)`<br>part of `0x100a81e00` |
 | `0x100b24c08` | 36 | cold clone | file-local | `initTBPagePerc_Double(short) (.cold.1)`<br>part of `0x100a854f8` |
 | `0x100b24c2c` | 36 | cold clone | file-local | `NewPageTextBlock(TM_MOUSECLICK_DATA const&) (.cold.1)`<br>part of `0x100a85e0c` |
 | `0x100b24c50` | 36 | cold clone | file-local | `edlg::FrameAttributesBoxProc(EDLG, unsigned int, long, long, void*) (.cold.1)`<br>part of `0x100a867b4` |
 | `0x100b24c74` | 36 | cold clone | file-local | `edlg::FrameAttributesBoxProc(EDLG, unsigned int, long, long, void*) (.cold.2)`<br>part of `0x100a867b4` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10287a49b` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for ftool::TextTool` | most functions of `ftool::TextTool` are here |  | `N5ftool8TextToolE` |
+| `0x10287a4ad` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for OverlayEditTextDraw` | lies between data placed in this file (other evidence, “most functions of `OverlayEditTextDraw` are here”, pointed to range 72) |  | `19OverlayEditTextDraw` |
+| `0x10287a4c4` | 22 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TextBlockDragHelper` | most functions of `TextBlockDragHelper` are here |  | `19TextBlockDragHelper` |
+| `0x10287a4da` | 19 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for TextBlockDragger` | most functions of `TextBlockDragger` are here |  | `16TextBlockDragger` |
+| `0x10287a4ed` | 25 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<EDUNDOINFO>` | most functions of `FinVector<EDUNDOINFO>` are here |  | `9FinVectorI10EDUNDOINFOE` |
+| `0x102910a38` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for ftool::TextTool` | most functions of `ftool::TextTool` are here |  | single base: `ftool::FinaleTool` (public) |
+| `0x102910a50` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for OverlayEditTextDraw` | used by code in this file only | 1 function (`OverlayEditTextDraw::GetInstance`) | 1 group, 4 slots; see Classes |
+| `0x102910a80` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for OverlayEditTextDraw` | lies between data placed in this file (other evidence, “most functions of `OverlayEditTextDraw` are here”, pointed to range 72) |  | single base: `OverlayDrawing` (public) |
+| `0x102910a98` | 48 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TextBlockDragHelper` | used by code in this file only | 3 functions (`ftool::TextTool::DoDragItemPrepareHandler`, `TextBlockDragger::TextBlockDragger`, …) | 1 group, 4 slots; see Classes |
+| `0x102910ac8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TextBlockDragHelper` | used by code in this file only | 1 function (`ftool::TextTool::DoDragItemHandler`) | single base: `FinDragHelper` (public) |
+| `0x102910ae0` | 120 | `__DATA_CONST,__const` | vtable | hidden | `vtable for TextBlockDragger` | used by code in this file only | 4 functions (`EditTextHandler::MouseEditTask`, `TextBlockDragger::~TextBlockDragger`, …) | 1 group, 13 slots; see Classes |
+| `0x102910b58` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TextBlockDragger` | most functions of `TextBlockDragger` are here |  | single base: `FinObjectDragger` (public) |
+| `0x102910b70` | 256 | `__DATA_CONST,__const` | vtable | hidden | `vtable for EDIT_TEXT_BLOCK_SESSION` | virtual functions of `EDIT_TEXT_BLOCK_SESSION` are in this file | 12 functions (`EDIT_TEXT_SCROLLER::LoadScrollerTextBlock`, `EDIT_TEXT_SCROLLER::LoadScrollerTextBlock`, …) | 2 groups, 28 slots; see Classes |
+| `0x102910c70` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<EDUNDOINFO>` | virtual functions of `FinVector<EDUNDOINFO>` are in this file | 10 functions (`EDIT_TEXT_SCROLLER::LoadScrollerTextBlock`, `EDIT_TEXT_SCROLLER::LoadScrollerTextBlock`, …) | 1 group, 3 slots; see Classes |
+| `0x102910c98` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<EDUNDOINFO>` | most functions of `FinVector<EDUNDOINFO>` are here |  | no base |
+| `0x10295b718` | ≤ 8 | `__DATA,__data` | file-local static | file-local | `InsertStringAttributedLocation` | used only by code in this file | 2 functions (`AddMarkedAttributesAtIndex`, `SetInsertString`): read 8 at +0x0; write 8 at +0x0 |  |
+| `0x10295b720` | ≤ 16 | `__DATA,__data` | file-local static | file-local | `MarkedRange` | used only by code in this file | 2 functions (`AddMarkedAttributesAtIndex`, `SetMarkedRange`): read 8 at +0x0; write 16 at +0x0; read 8 at +0x8 |  |
+| `0x10295b730` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `EditTextHandler::openEditText` | used by code in this file only | 6 functions (`ftool::TextTool::DoKeyDownHandler`, `ftool::TextTool::DoMouseClickHandler`, …): read 8 at +0x0 | 1 pointer: +0x0 function `EditTextHandler::OpenEditText(DeprecatedSelectionHandle const&, bool, bool)` |
+| `0x10295b738` | ≤ 8 | `__DATA,__data` | qualified variable | hidden | `EditTextHandler::doFrameAttributes` | used by code in this file only | 1 function (`EditTextHandler::MouseEditTask`): read 8 at +0x0 | 1 pointer: +0x0 function `DoFrameAttributes(DeprecatedSelectionHandle const&)` |
+| `0x10295b740` | ≤ 16 | `__DATA,__data` | function-local static | hidden | `OverlayEditTextDraw::GetInstance()::oeid` | static in `OverlayEditTextDraw::GetInstance()` | 1 function (`OverlayEditTextDraw::GetInstance`): write 16 at +0x0 |  |
+| `0x10295b750` | ≤ 8 | `__DATA,__data` | guard variable | hidden | `guard variable for OverlayEditTextDraw::GetInstance()::oeid` | static in `OverlayEditTextDraw::GetInstance()` | 1 function (`OverlayEditTextDraw::GetInstance`) |  |
+| `0x102b9c950` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c960` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c970` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c980` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c990` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c9a0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c9b0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c9c0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c9d0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c9e0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9c9f0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ca00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ca10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ca20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ca30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ca40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ca50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ca60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ca70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ca80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b9ca90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b9caa0` | ≤ 26 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_TBROTS.CPP`) | zero-filled |
+| `0x102b9caba` | ≤ 1 | `__DATA,__bss` | file-local static | file-local | `ToolIsHidden` | used only by code in this file | 3 functions (`ftool::TextTool::DoToolInitHandler`, `BuildTextBlockHandles`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b9cabb` | ≤ 5 | `__DATA,__bss` | file-local static | file-local | `HaveHyperlinkCursor` | used only by code in this file | 4 functions (`ftool::TextTool::DoToolInitHandler`, `ftool::TextTool::DoSetCursorHandler`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b9cac0` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `TD` | used only by code in this file | 22 functions (`ftool::TextTool::DoToolInitHandler`, `ftool::TextTool::DoSaveFilePrepareHandler`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b9cac8` | ≤ 40 | `__DATA,__bss` | file-local static | file-local | `TextRestoreStyle` | used only by code in this file | 3 functions (`EDIT_TEXT_BLOCK_SESSION::InsertText`, `EDIT_TEXT_BLOCK_SESSION::InsertText`, …): write 4 at +0x0; write 2 at +0x4; write 8 at +0x6; write 16 at +0x10; write 4 at +0x20; write 2 at +0x24 | zero-filled |
+| `0x102b9caf0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `TextRestoreStyleMask` | used only by code in this file | 3 functions (`EDIT_TEXT_BLOCK_SESSION::InsertText`, `EDIT_TEXT_BLOCK_SESSION::InsertText`, …) | zero-filled |
+| `0x102b9cb08` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `FontAttributesForMarkedText` | used only by code in this file | 2 functions (`GetMarkedAttributes`, `AddMarkedAttributes`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b9cb10` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `CurrentMarkedAttributesIndex` | used only by code in this file | 2 functions (`SetCurrentMarkedAttributesIndex`, `GetCurrentMarkedAttributesIndex`): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b9cb18` | ≤ 8 | `__DATA,__bss` | function-local static | file-local | `AddMarkedAttributes()::attrs` | static in `AddMarkedAttributes()` | 1 function (`AddMarkedAttributes`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b9cb20` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `InsertStringAttributed` | used only by code in this file | 2 functions (`AddMarkedAttributesAtIndex`, `SetInsertString`): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b9cb28` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `DidSetRestoreStyle` | used only by code in this file | 2 functions (`EDIT_TEXT_BLOCK_SESSION::InsertText`, `EDIT_TEXT_BLOCK_SESSION::InsertText`): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `OverlayEditTextDraw`
+
+Vtable `0x102910a50`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `OverlayDrawing` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](072-UsageTrackingPref.cpp.md) |
+| 0 (0) | 2 | function `OverlayEditTextDraw::DrawOverlayObject(MusView*)` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 3 | function `OverlayDrawing::CurrentDocOnly() const` | [32](032-UDOCUMENT.CPP.md) |
+
+</details>
+### `TextBlockDragHelper`
+
+Vtable `0x102910a98`, 48 bytes, 1 group(s), 4 slot(s). Typeinfo: single base: `FinDragHelper` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TextBlockDragHelper::~TextBlockDragHelper()` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 1 | function `TextBlockDragHelper::~TextBlockDragHelper()` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 2 | function `TextBlockDragHelper::UpdateStartDrag()` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 3 | function `TextBlockDragHelper::UpdateEndDrag()` | [615](615-TBROTS.CPP.md) |
+
+</details>
+### `TextBlockDragger`
+
+Vtable `0x102910ae0`, 120 bytes, 1 group(s), 13 slot(s). Typeinfo: single base: `FinObjectDragger` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `TextBlockDragger::~TextBlockDragger()` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 1 | function `TextBlockDragger::~TextBlockDragger()` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](235-StaffToolUtil.cpp.md) |
+| 0 (0) | 3 | function `FinDragger::StartDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 4 | function `FinDragger::EndDrag()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 5 | function `FinDragger::TrackCallBack()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 7 | function `FinObjectDragger::InitDragger()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 8 | function `FinObjectDragger::DrawInitialBackground(EDC)` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 9 | function `FinDragger::DrawFinalBackground()` | [468](468-FontManagementModuleAccess.cpp.md) |
+| 0 (0) | 10 | function `TextBlockDragger::UpdateStartDrag()` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 11 | function `TextBlockDragger::UpdateEndDrag()` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 12 | function `TextBlockDragger::UpdateTrackMouseCallback()` | [615](615-TBROTS.CPP.md) |
+
+</details>
+### `EDIT_TEXT_BLOCK_SESSION`
+
+Vtable `0x102910b70`, 256 bytes, 2 group(s), 28 slot(s). Typeinfo: single base: `EDIT_TEXT_BLOCK` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `EDIT_TEXT_BLOCK_SESSION::~EDIT_TEXT_BLOCK_SESSION()` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 1 | function `EDIT_TEXT_BLOCK_SESSION::~EDIT_TEXT_BLOCK_SESSION()` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<unsigned short>::SetSize(int)` | [57](057-MacFontMenu.cpp.md) |
+| 0 (0) | 3 | function `STYLED_TEXT_STREAM::GetText(int, int, char*, int, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 4 | function `STYLED_TEXT_STREAM::GetText(int, int, unsigned short*, int, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 5 | function `STYLED_TEXT_STREAM::GetText(int, int, FinString&, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 6 | function `STYLED_TEXT_STREAM::GetText(char*, int) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 7 | function `STYLED_TEXT_STREAM::GetText(unsigned short*, int) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 8 | function `STYLED_TEXT_STREAM::GetText(FinString&) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 9 | function `STYLED_TEXT_STREAM::LoadText(char const*)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 10 | function `STYLED_TEXT_STREAM::LoadText(unsigned short const*)` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 11 | function `ALIGNED_TEXT_BLOCK::ReplaceTextSection(int, int, TEXTSTYLE_LISTELEM const*, char const*, unsigned short const*, EGC_TEXT_ENCODING, bool, bool)` | [554](554-saveasaudio.cpp.md) |
+| 0 (0) | 12 | function `STYLED_TEXT_STREAM::GetTextList(int, int, CHAR_LIST&, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 13 | function `STYLED_TEXT_STREAM::GetText(int, int, FinUString&, bool) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 14 | function `STYLED_TEXT_STREAM::GetText(FinUString&) const` | [90](090-STYTEXT.CPP.md) |
+| 0 (0) | 15 | function `EDIT_TEXT_BLOCK::UseEditInsertCaret() const` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 16 | function `EDIT_TEXT_BLOCK::ForceStandardCursorMode()` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 17 | function `EDIT_TEXT_BLOCK::ReloadTextBlock(short)` | [418](418-EDTEXT.CPP.md) |
+| 0 (0) | 18 | function `EDIT_TEXT_BLOCK::ReloadTextBlock(short, FinVersion const&)` | [418](418-EDTEXT.CPP.md) |
+| 0 (0) | 19 | function `EDIT_TEXT_BLOCK::GetSelRectXRange(int&, int&) const` | [418](418-EDTEXT.CPP.md) |
+| 0 (0) | 20 | function `EDIT_TEXT_BLOCK::ReloadTextBlock(unsigned short const*)` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 21 | function `EDIT_TEXT_BLOCK::ReloadTextBlock(int, int, HRZALIGN, VRTALIGN)` | [418](418-EDTEXT.CPP.md) |
+| 0 (0) | 22 | function `EDIT_TEXT_BLOCK::PoseCaretOn()` | [418](418-EDTEXT.CPP.md) |
+| 0 (0) | 23 | function `EDIT_TEXT_BLOCK::PoseCaretOff()` | [418](418-EDTEXT.CPP.md) |
+| 1 (392) | 0 | function `non-virtual thunk to EDIT_TEXT_BLOCK_SESSION::~EDIT_TEXT_BLOCK_SESSION()` | [615](615-TBROTS.CPP.md) |
+| 1 (392) | 1 | function `non-virtual thunk to EDIT_TEXT_BLOCK_SESSION::~EDIT_TEXT_BLOCK_SESSION()` | [615](615-TBROTS.CPP.md) |
+| 1 (392) | 2 | function `non-virtual thunk to EDIT_TEXT_BLOCK::PoseCaretOn()` | [418](418-EDTEXT.CPP.md) |
+| 1 (392) | 3 | function `non-virtual thunk to EDIT_TEXT_BLOCK::PoseCaretOff()` | [418](418-EDTEXT.CPP.md) |
+
+</details>
+### `FinVector<EDUNDOINFO>`
+
+Vtable `0x102910c70`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<EDUNDOINFO>::~FinVector()` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 1 | function `FinVector<EDUNDOINFO>::~FinVector()` | [615](615-TBROTS.CPP.md) |
+| 0 (0) | 2 | function `FinVector<EDUNDOINFO>::SetSize(int)` | [615](615-TBROTS.CPP.md) |
+
+</details>

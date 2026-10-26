@@ -13,6 +13,10 @@
 | Linkage | hidden 37, file-local 54 |
 | Main owners | `FinCocoaPrintView` 29, `std::__1::__function` 18, `FCLengthFormatter` 9, `SnappyPalette` 8, `std::__1::__tree<std::__1::__value_type<short, std::__1::pair<double, double>>, std::__1::__map_value_compare<short, std::__1::__value_type<short, std::__1::pair<double, double>>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, std::__1::pair<double, double>>>>` 5 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Data placed here | 33 objects: file-local static 22, typeinfo 7, typeinfo name 1, vtable 3 |
+| Data bytes | 446 exact, plus at most 360 more |
+| Exception tables | 10 (292 bytes) |
+| Objective-C metadata | `FinCocoaPrintView` 11, `FCLengthFormatter` 6, `SnappyPalette` 6 |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -111,3 +115,101 @@ This range ends with the static initializer of the named file. Its earlier funct
 | `0x1000ed554` | 20 | Objective-C method | file-local | `-[SnappyPalette setDistanceWindowShouldBeFromTopOfScreen:]` |
 | `0x1000ed568` | 48 | Objective-C method | file-local | `-[SnappyPalette .cxx_construct]` |
 | `0x1000ed598` | 592 | static initializer | file-local | `__GLOBAL__sub_I_SnappyPalette.mm` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100c29968` | 78 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for std::__1::__shared_ptr_emplace<PageDetailsListContainer, std::__1::allocator<PageDetailsListContainer>>` | most functions of `std::__1::__shared_ptr_emplace<PageDetailsListContainer, std::__1::allocator<PageDetailsListContainer>>` are here |  | `NSt3__120__shared_ptr_emplaceI24PageDetailsListContainerNS_9` |
+| `0x1028d16c0` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'(), std::__1::allocator<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'()>, short ()>` | used by code in this file only | 3 functions (`std::__1::function<short`, `std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d1718` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<short ()>` | lies between data placed in this file |  | no base |
+| `0x1028d1728` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'(), std::__1::allocator<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'()>, short ()>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<short ()>` (public) |
+| `0x1028d1740` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TPrintSettingsTest::setMockPagesForPart(short)::'lambda'()` | used by code in this file only | 2 functions (`std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart`, `std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart`) | no base |
+| `0x1028d1750` | 88 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&), std::__1::allocator<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&)>, void (short, double&, double&)>` | used by code in this file only | 5 functions (`std::__1::function<void`, `std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes`, …) | 1 group, 9 slots; see Classes |
+| `0x1028d17a8` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__base<void (short, double&, double&)>` | lies between data placed in this file |  | no base |
+| `0x1028d17b8` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&), std::__1::allocator<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&)>, void (short, double&, double&)>` | lies between data placed in this file |  | single base: `std::__1::__function::__base<void (short, double&, double&)>` (public) |
+| `0x1028d17d0` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&)` | used by code in this file only | 2 functions (`std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes`, `std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes`) | no base |
+| `0x1028d17e0` | 56 | `__DATA_CONST,__const` | vtable | hidden | `vtable for std::__1::__shared_ptr_emplace<PageDetailsListContainer, std::__1::allocator<PageDetailsListContainer>>` | used by code in this file only | 3 functions (`-[FinCocoaPrintView setPageDetailsList:]`, `std::__1::__shared_ptr_emplace<PageDetailsListContainer, std::__1::allocator<PageDetailsListContainer>>::~__shared_ptr_emplace`, …) | 1 group, 5 slots; see Classes |
+| `0x1028d1818` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for std::__1::__shared_ptr_emplace<PageDetailsListContainer, std::__1::allocator<PageDetailsListContainer>>` | most functions of `std::__1::__shared_ptr_emplace<PageDetailsListContainer, std::__1::allocator<PageDetailsListContainer>>` are here |  | single base: `std::__1::__shared_weak_count` (external) (public) |
+| `0x102961e90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961ea0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961eb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961ec0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961ed0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961ee0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961ef0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961f00` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961f10` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961f20` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961f30` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961f40` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961f50` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961f60` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961f70` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961f80` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961f90` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961fa0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961fb0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961fc0` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102961fd0` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`) | zero-filled |
+| `0x102961fe8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SnappyPalette.mm`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'(), std::__1::allocator<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'()>, short ()>`
+
+Vtable `0x1028d16c0`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<short ()>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'(), std::__1::allocator<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'()>, short ()>::~__func()` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'(), std::__1::allocator<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'()>, short ()>::~__func()` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'(), std::__1::allocator<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'()>, short ()>::__clone() const` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'(), std::__1::allocator<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'()>, short ()>::__clone(std::__1::__function::__base<short ()>*) const` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'(), std::__1::allocator<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'()>, short ()>::destroy()` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'(), std::__1::allocator<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'()>, short ()>::destroy_deallocate()` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'(), std::__1::allocator<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'()>, short ()>::operator()()` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'(), std::__1::allocator<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'()>, short ()>::target(std::type_info const&) const` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'(), std::__1::allocator<TPrintSettingsTest::setMockPagesForPart(short)::'lambda'()>, short ()>::target_type() const` | [56](056-SnappyPalette.mm.md) |
+
+</details>
+### `std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&), std::__1::allocator<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&)>, void (short, double&, double&)>`
+
+Vtable `0x1028d1750`, 88 bytes, 1 group(s), 9 slot(s). Typeinfo: single base: `std::__1::__function::__base<void (short, double&, double&)>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&), std::__1::allocator<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&)>, void (short, double&, double&)>::~__func()` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 1 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&), std::__1::allocator<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&)>, void (short, double&, double&)>::~__func()` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 2 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&), std::__1::allocator<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&)>, void (short, double&, double&)>::__clone() const` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 3 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&), std::__1::allocator<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&)>, void (short, double&, double&)>::__clone(std::__1::__function::__base<void (short, double&, double&)>*) const` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 4 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&), std::__1::allocator<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&)>, void (short, double&, double&)>::destroy()` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 5 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&), std::__1::allocator<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&)>, void (short, double&, double&)>::destroy_deallocate()` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 6 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&), std::__1::allocator<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&)>, void (short, double&, double&)>::operator()(short&&, double&, double&)` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 7 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&), std::__1::allocator<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&)>, void (short, double&, double&)>::target(std::type_info const&) const` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 8 | function `std::__1::__function::__func<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&), std::__1::allocator<TPrintSettingsTest::setMockPageSizes(std::__1::map<short, std::__1::pair<double, double>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::pair<double, double>>>>)::'lambda'(short, double&, double&)>, void (short, double&, double&)>::target_type() const` | [56](056-SnappyPalette.mm.md) |
+
+</details>
+### `std::__1::__shared_ptr_emplace<PageDetailsListContainer, std::__1::allocator<PageDetailsListContainer>>`
+
+Vtable `0x1028d17e0`, 56 bytes, 1 group(s), 5 slot(s). Typeinfo: single base: `std::__1::__shared_weak_count` (external) (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `std::__1::__shared_ptr_emplace<PageDetailsListContainer, std::__1::allocator<PageDetailsListContainer>>::~__shared_ptr_emplace()` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 1 | function `std::__1::__shared_ptr_emplace<PageDetailsListContainer, std::__1::allocator<PageDetailsListContainer>>::~__shared_ptr_emplace()` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 2 | function `std::__1::__shared_ptr_emplace<PageDetailsListContainer, std::__1::allocator<PageDetailsListContainer>>::__on_zero_shared()` | [56](056-SnappyPalette.mm.md) |
+| 0 (0) | 3 | external `__ZNKSt3__119__shared_weak_count13__get_deleterERKSt9type_info` |  |
+| 0 (0) | 4 | function `std::__1::__shared_ptr_emplace<PageDetailsListContainer, std::__1::allocator<PageDetailsListContainer>>::__on_zero_shared_weak()` | [56](056-SnappyPalette.mm.md) |
+
+</details>

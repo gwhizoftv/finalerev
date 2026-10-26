@@ -13,6 +13,9 @@
 | Linkage | hidden 110, file-local 10 |
 | Main owners | `SPEEDYFRAME` 81, (unqualified) 13, `SPEEDYMIDIKEYTABLE` 10, `SPEEDYDRAGSTUFF` 4, `FinVector<SPEEDYKEY>` 3 |
 | Cold parts at the end of the code | 87 (3,132 bytes) |
+| Data placed here | 47 objects: file-local static 36, function-local static 2, typeinfo 3, typeinfo name 3, vtable 3 |
+| Data bytes | 266 exact, plus at most 591 more |
+| Exception tables | 58 (3,556 bytes) |
 
 This range ends with the static initializer of the named file. Its earlier functions may belong to other source files that have no static initializer; see the [limits](../SOURCE-FILES.md#limits).
 
@@ -145,7 +148,7 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol |
+| Address | Size | Type | Linkage | Symbol and parent function |
 | --- | ---: | --- | --- | --- |
 | `0x100b1a6d4` | 36 | cold clone | file-local | `FRAMEDEF::FillFrameDef(short, short) (.cold.1)`<br>part of `0x100860084` |
 | `0x100b1a6f8` | 36 | cold clone | file-local | `SPEEDYFRAME::FindSpeedyNote(short, short, short, short, bool, bool&, bool&, bool&) (.cold.1)`<br>part of `0x100860914` |
@@ -234,3 +237,104 @@ The compiler moved these rarely run parts of this range's functions to the end o
 | `0x100b1b2a4` | 36 | cold clone | file-local | `SPEEDYFRAME::DoUpdateSpeedyFrame(bool) (.cold.2)`<br>part of `0x10086b97c` |
 | `0x100b1b2c8` | 36 | cold clone | file-local | `SPEEDYFRAME::DoDrawSpeedyCursor() (.cold.1)`<br>part of `0x10086c550` |
 | `0x100b1b2ec` | 36 | cold clone | file-local | `SPEEDYFRAME::GetSpeedyCursorClef() const (.cold.1)`<br>part of `0x10086d460` |
+
+## Data in binary order
+
+Named data placed in this range; see the [data method](../SOURCE-FILES.md#data-method). A size marked ≤ is an upper bound.
+
+| Address | Size | Section | Kind | Linkage | Symbol | Placed by | Code use | Contents |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10287428c` | ≤ 10 | `__TEXT,__const` | function-local static | file-local | `SPEEDYFRAME::CreateSpeedyTuplet()::trefeqiv` | static in `SPEEDYFRAME::CreateSpeedyTuplet()` | 1 function (`SPEEDYFRAME::CreateSpeedyTuplet`) |  |
+| `0x102874296` | ≤ 14 | `__TEXT,__const` | file-local static | file-local | `kTableNameFormat` | used only by code in this file | 2 functions (`SPEEDYMIDIKEYTABLE::LoadSpeedyMIDIKeyTable`, `SPEEDYMIDIKEYTABLE::SaveSpeedyMIDIKeyTable`) |  |
+| `0x1028742a4` | ≤ 15 | `__TEXT,__const` | file-local static | file-local | `kSectionSpeedyMIDIKeys` | used only by code in this file | 3 functions (`SPEEDYMIDIKEYTABLE::LoadSpeedyMIDIKeyTable`, `SPEEDYMIDIKEYTABLE::SaveSpeedyMIDIKeyTable`, …) |  |
+| `0x1028742b3` | ≤ 20 | `__TEXT,__const` | file-local static | file-local | `kCommandFormat` | used only by code in this file | 2 functions (`SPEEDYMIDIKEYTABLE::LoadSpeedyMIDIKeyTable`, `SPEEDYMIDIKEYTABLE::SaveSpeedyMIDIKeyTable`) |  |
+| `0x1028742c7` | 18 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for SPEEDYDRAGSTUFF` | most functions of `SPEEDYDRAGSTUFF` are here |  | `15SPEEDYDRAGSTUFF` |
+| `0x1028742d9` | 17 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for SPEEDYKEYTABLE` | most functions of `SPEEDYKEYTABLE` are here |  | `14SPEEDYKEYTABLE` |
+| `0x1028742ea` | 23 | `__TEXT,__const` | typeinfo name | hidden | `typeinfo name for FinVector<SPEEDYKEY>` | most functions of `FinVector<SPEEDYKEY>` are here |  | `9FinVectorI9SPEEDYKEYE` |
+| `0x102903d98` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for SPEEDYKEYTABLE` | used by code in this file only | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`) | 1 group, 3 slots; see Classes |
+| `0x102903dc0` | 64 | `__DATA_CONST,__const` | vtable | hidden | `vtable for SPEEDYDRAGSTUFF` | used by code in this file only | 4 functions (`SPEEDYFRAME::SpeedyMouse`, `SPEEDYDRAGSTUFF::~SPEEDYDRAGSTUFF`, …) | 1 group, 6 slots; see Classes |
+| `0x102903e00` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for SPEEDYDRAGSTUFF` | most functions of `SPEEDYDRAGSTUFF` are here |  | single base: `FinTrackMouse` (public) |
+| `0x102903e18` | 16 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for FinVector<SPEEDYKEY>` | most functions of `FinVector<SPEEDYKEY>` are here |  | no base |
+| `0x102903e28` | 24 | `__DATA_CONST,__const` | typeinfo | hidden | `typeinfo for SPEEDYKEYTABLE` | most functions of `SPEEDYKEYTABLE` are here |  | single base: `FinVector<SPEEDYKEY>` (public) |
+| `0x102903e40` | 40 | `__DATA_CONST,__const` | vtable | hidden | `vtable for FinVector<SPEEDYKEY>` | used by code in this file only | 2 functions (`FinVector<SPEEDYKEY>::~FinVector`, `FinVector<SPEEDYKEY>::~FinVector`) | 1 group, 3 slots; see Classes |
+| `0x102959a1c` | ≤ 2 | `__DATA,__data` | function-local static | file-local | `SPEEDYFRAME::SpeedyKeys(SPEEDY_COMMAND_ID, bool, short&, short&)::ascii_octave` | static in `SPEEDYFRAME::SpeedyKeys(SPEEDY_COMMAND_ID, bool, short&, short&)` | 1 function (`SPEEDYFRAME::SpeedyKeys`): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102959a1e` | ≤ 2 | `__DATA,__data` | file-local static | file-local | `LockedDuration` | used only by code in this file | 5 functions (`SPEEDYFRAME::DoingLockSpeedyDurations`, `SPEEDYFRAME::TestForLockSpeedyDurations`, …): read 2 at +0x0; write 2 at +0x0 |  |
+| `0x102b93f78` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `DefaultTextColor` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 2 at +0x8; write 1 at +0xa; write 4 at +0xc | zero-filled |
+| `0x102b93f88` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_0` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93f98` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_1` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93fa8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_2` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93fb8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_3` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93fc8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_4` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93fd8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_5` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93fe8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_6` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b93ff8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_7` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94008` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_8` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94018` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_9` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94028` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_10` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94038` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94048` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94058` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94068` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94078` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_10_15` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94088` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_11` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b94098` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_12` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b940a8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_13` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b940b8` | ≤ 16 | `__DATA,__bss` | file-local static | file-local | `MAC_OS_VERSION_14` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`): write 8 at +0x0; write 4 at +0x8 | zero-filled |
+| `0x102b940c8` | ≤ 24 | `__DATA,__bss` | file-local static | file-local | `kEnsembleUUIDToken` | used only by code in this file | 1 function (`__GLOBAL__sub_I_SPWIND.CPP`) | zero-filled |
+| `0x102b940e0` | ≤ 32 | `__DATA,__bss` | file-local static | file-local | `spMidiNoteChannels` | used only by code in this file | 7 functions (`SPEEDYFRAME::PackNotes`, `SPEEDYFRAME::Midi_KeyBuffer`, …): write 16 at +0x0; read 16 at +0x8; write 16 at +0x10 | zero-filled |
+| `0x102b94100` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `tuplCOMING` | used only by code in this file | 8 functions (`SPEEDYFRAME::SpeedyMouse`, `SPEEDYFRAME::SpeedyKeys`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b94108` | ≤ 40 | `__DATA,__bss` | file-local static | file-local | `SpeedyKeyTable` | used only by code in this file | 4 functions (`SPEEDYFRAME::SpeedyKeys`, `SPEEDYFRAME::SpeedyMidiBuffer`, …): write 16 at +0x0; write 16 at +0x10; write 4 at +0x20; write 1 at +0x24 | zero-filled |
+| `0x102b94130` | ≤ 4 | `__DATA,__bss` | file-local static | file-local | `ElapsedTupletSymbolicDuration` | used only by code in this file | 5 functions (`SPEEDYFRAME::SpeedyMouse`, `SPEEDYFRAME::SpeedyKeys`, …): read 4 at +0x0; write 4 at +0x0 | zero-filled |
+| `0x102b94134` | ≤ 2 | `__DATA,__bss` | file-local static | file-local | `DoingTupletForLockSpeedyDurations` | used only by code in this file | 5 functions (`SPEEDYFRAME::SpeedyMouse`, `SPEEDYFRAME::SpeedyKeys`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b94136` | ≤ 2 | `__DATA,__bss` | file-local static | file-local | `TupletComingFromLockSpeedyDurations` | used only by code in this file | 5 functions (`SPEEDYFRAME::SpeedyMouse`, `SPEEDYFRAME::SpeedyKeys`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b94138` | ≤ 8 | `__DATA,__bss` | file-local static | file-local | `KeyBuffer` | used only by code in this file | 7 functions (`SPEEDYFRAME::pack_nb`, `FinSpeedyWndProc`, …): read 8 at +0x0; write 8 at +0x0 | zero-filled |
+| `0x102b94140` | ≤ 2 | `__DATA,__bss` | file-local static | file-local | `enHstage` | used only by code in this file | 4 functions (`SPEEDYFRAME::SpeedyMouse`, `SPEEDYFRAME::SpeedyEnharmonicReset`, …): read 2 at +0x0; write 2 at +0x0 | zero-filled |
+| `0x102b94142` | ≤ 2 | `__DATA,__bss` | file-local static | file-local | `SpeedyEditStarted` | used only by code in this file | 7 functions (`SPEEDYFRAME::SpeedyMouse`, `StartSpeedyEdit`, …): read 1 at +0x0; write 1 at +0x0 | zero-filled |
+| `0x102b94144` | ≤ 68 | `__DATA,__bss` | file-local static | file-local | `ascii_note` | used only by code in this file | 1 function (`SPEEDYFRAME::InitASCIINoteMap`): read 2 at +0x0 | zero-filled |
+
+## Classes
+
+Vtables placed in this range, with their typeinfo and virtual function slots.
+
+### `SPEEDYKEYTABLE`
+
+Vtable `0x102903d98`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: single base: `FinVector<SPEEDYKEY>` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SPEEDYKEY>::~FinVector()` | [515](515-SPWIND.CPP.md) |
+| 0 (0) | 1 | function `FinVector<SPEEDYKEY>::~FinVector()` | [515](515-SPWIND.CPP.md) |
+| 0 (0) | 2 | function `FinVector<SPEEDYKEY>::SetSize(int)` | [515](515-SPWIND.CPP.md) |
+
+</details>
+### `SPEEDYDRAGSTUFF`
+
+Vtable `0x102903dc0`, 64 bytes, 1 group(s), 6 slot(s). Typeinfo: single base: `FinTrackMouse` (public).
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `SPEEDYDRAGSTUFF::~SPEEDYDRAGSTUFF()` | [515](515-SPWIND.CPP.md) |
+| 0 (0) | 1 | function `SPEEDYDRAGSTUFF::~SPEEDYDRAGSTUFF()` | [515](515-SPWIND.CPP.md) |
+| 0 (0) | 2 | function `FinTrackMouse::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [15](015-FCMixerWindowController.mm.md) |
+| 0 (0) | 3 | function `FinTrackMouse::StartDrag()` | [15](015-FCMixerWindowController.mm.md) |
+| 0 (0) | 4 | function `FinTrackMouse::EndDrag()` | [15](015-FCMixerWindowController.mm.md) |
+| 0 (0) | 5 | function `SPEEDYDRAGSTUFF::TrackCallBack()` | [515](515-SPWIND.CPP.md) |
+
+</details>
+### `FinVector<SPEEDYKEY>`
+
+Vtable `0x102903e40`, 40 bytes, 1 group(s), 3 slot(s). Typeinfo: no base.
+
+<details><summary>Virtual function slots</summary>
+
+| Group (offset to top) | Slot | Target | File range |
+| --- | ---: | --- | --- |
+| 0 (0) | 0 | function `FinVector<SPEEDYKEY>::~FinVector()` | [515](515-SPWIND.CPP.md) |
+| 0 (0) | 1 | function `FinVector<SPEEDYKEY>::~FinVector()` | [515](515-SPWIND.CPP.md) |
+| 0 (0) | 2 | function `FinVector<SPEEDYKEY>::SetSize(int)` | [515](515-SPWIND.CPP.md) |
+
+</details>
