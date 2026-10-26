@@ -10,6 +10,9 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCUMENT = ROOT / "docs/SCORE-STRUCTURE.md"
+GLOSSARY = ROOT / "docs/GLOSSARY.md"
+GLOSSARY_HEADER = "| Term | Meaning | Evidence | Level |"
+LEVELS = {"confirmed", "observed", "reference", "guess"}
 SLICE_SHA = "ae22f1b3604de365256a2e932a3309a06216421ac7975906facc48da952aec8c"
 UNIVERSAL_SHA = "49a550b033deb1d7d32920db66264a96c12ce65f873aea2ac8ec90eec9df4dc9"
 
@@ -249,6 +252,61 @@ def check_dialog_regressions(text, readme):
             raise ValueError(f"Dialog regression was accepted: {expected}")
 
 
+def glossary_rows(text):
+    """Rows of every term table, as (term, level); other tables are prose."""
+    rows = []
+    in_table = False
+    for line in text.splitlines():
+        if line == GLOSSARY_HEADER:
+            in_table = True
+        elif in_table and line.startswith("| ---"):
+            continue
+        elif in_table and line.startswith("|"):
+            cells = [c.strip() for c in re.split(r"(?<!\\)\|", line)[1:-1]]
+            require(len(cells) == 4, f"Glossary row does not have four cells: {line}")
+            rows.append((cells[0], cells[3]))
+        else:
+            in_table = False
+    return rows
+
+
+def check_glossary(text, readme):
+    require("](docs/GLOSSARY.md)" in readme, "README link to GLOSSARY.md missing")
+    rows = glossary_rows(text)
+    require(bool(rows), "Glossary has no term tables")
+    for term, level in rows:
+        require(level in LEVELS, f"Glossary level for {term} is not one of {sorted(LEVELS)}: {level}")
+    terms = Counter(term for term, _ in rows)
+    duplicates = sorted(term for term, count in terms.items() if count > 1)
+    require(not duplicates, f"Duplicate glossary terms: {duplicates}")
+
+
+def check_glossary_regressions(text, readme):
+    """Keep the hermetic check sensitive to unlabelled guesses and repeated terms."""
+    lines = text.splitlines()
+    first = lines[lines.index(GLOSSARY_HEADER) + 2]
+    cells = first.split("|")
+    unlabelled = "|".join(cells[:-2] + [" probably "] + cells[-1:])
+    cases = (
+        (text.replace(first, unlabelled, 1), "Glossary level for"),
+        (text.replace(first, first + "\n" + first, 1), "Duplicate glossary terms"),
+    )
+    for mutated, expected in cases:
+        try:
+            check_glossary(mutated, readme)
+        except ValueError as error:
+            require(str(error).startswith(expected), f"Glossary regression failed for another reason: {error}")
+        else:
+            raise ValueError(f"Glossary regression was accepted: {expected}")
+
+
+def check_glossary_binary(text, names):
+    # Glossary citations may keep a parameter list to name one overload.
+    for name in citations(text):
+        if "::" in name or name.startswith(("-[", "+[")):
+            require(exists(short_name(name), names), f"Glossary citation absent from defined symbols: {name}")
+
+
 def check_binary(text, parsed, rows, names):
     cited = citations(text)
     for name in cited:
@@ -292,9 +350,14 @@ def main():
     readme = (ROOT / "README.md").read_text()
     parsed = check_structure(text, readme)
     check_dialog_regressions(text, readme)
+    require(GLOSSARY.is_file(), "docs/GLOSSARY.md is missing")
+    glossary = GLOSSARY.read_text()
+    check_glossary(glossary, readme)
+    check_glossary_regressions(glossary, readme)
     if not args.structure_only:
         rows, names = read_symbols()
         check_binary(text, parsed, rows, names)
+        check_glossary_binary(glossary, names)
     print("score structure: " + ("hermetic document checks passed" if args.structure_only else
                                 "document, pinned-symbol membership and coverage checks passed"))
 

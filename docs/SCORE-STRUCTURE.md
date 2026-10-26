@@ -59,8 +59,9 @@ not silently remove the additional coverage:
 
 - `GFHOLD` and `FRAMESPEC` connect staff/measure slots to frames and entries;
   `HENTRY` methods are grouped with notes, stems and beams rather than left
-  unplaced. The meaning of its H prefix and its storage relationship to
-  `TENTRY` remain unresolved. `TieSpec`, the `edb` entry families, and the other
+  unplaced. The [glossary](GLOSSARY.md#records-and-types) now records
+  `HENTRY` as the stored entry record and `TENTRY` as the working entry built
+  from it; what the H prefix stands for remains unresolved. `TieSpec`, the `edb` entry families, and the other
   named owners in the chapter tables are also explicit additions.
 - Page text/graphics/ossia drawing methods and the flag renderer supplement
   the plan's examples. Handler coverage extends to every listed primary tool,
@@ -1206,7 +1207,7 @@ behavioral understanding of the executable.
 | Other fcdlg property-sheet pages | They are UI pages. Only the specifically identified page-margin dialogs and controller selectors are used in the Page chapter. |
 | Markup, library IO, version migration and font accessors | Included in their assigned owner's exported family; most are suppressed in the operational lists to keep responsibilities readable. |
 | Other EPageMgr members and NoteRestOptions rest-drop constants | Included in the exported Page or Note group, respectively; only relevant examples are printed in the narrative. |
-| HENTRY storage representation | Its note/stem/beam operations are grouped above; what the H prefix denotes and its storage/ownership relationship to TENTRY remain unresolved. |
+| HENTRY storage representation | Its note/stem/beam operations are grouped above. The [glossary](GLOSSARY.md#records-and-types) records its relationship to TENTRY: HENTRY is the stored record, and TENTRY is the working entry built from it. What the H prefix denotes remains unresolved. |
 | Tool infrastructure, drag/selection helpers and embedded tests | All remain in the exported Tools group. They are not counted as additional primary user-facing tools. NullTool is explicitly identified as internal. |
 
 A source symbol's presence does not settle inclusive range boundaries, coordinate
