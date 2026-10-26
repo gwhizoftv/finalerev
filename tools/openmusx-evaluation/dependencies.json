@@ -1,0 +1,41 @@
+{
+  "formatVersion": 1,
+  "issue": 46,
+  "baselineSha": "bc2e33d36e63b0af85702bf5eecf5397184266cc",
+  "patches": [],
+  "buildOptions": {
+    "CMAKE_BUILD_TYPE": "Debug",
+    "CMAKE_CXX_STANDARD": "23",
+    "denigma_BUILD_CLI": "ON",
+    "denigma_BUILD_TESTING": "OFF",
+    "denigma_BUILD_WASM": "OFF",
+    "denigma_BUILD_DOCS": "OFF",
+    "denigma_BUILD_GAP_REPORT": "ON",
+    "musx_BUILD_TESTING": "OFF",
+    "mnxdom_BUILD_TESTING": "OFF",
+    "smufl_mapping_BUILD_TESTING": "OFF",
+    "MUSX_USE_PUGIXML": "probe-local-define-only (global ON breaks denigma PCH at this pin)",
+    "FETCHCONTENT_FULLY_DISCONNECTED": "ON"
+  },
+  "sources": [
+    {"id": "denigma", "kind": "git", "fetchContentName": "denigma", "url": "https://github.com/openmusx/denigma.git", "commit": "d76250e70c67a70a356182837f7e22b81b4f8deb", "localDir": "src/denigma", "license": "MIT", "licenseFile": "LICENSE", "role": "direct", "status": "required"},
+    {"id": "musxdom", "kind": "git", "fetchContentName": "musx", "url": "https://github.com/openmusx/musxdom.git", "commit": "cfbc896e3375dda487266a43001b9a0a2c370bde", "localDir": "src/musxdom", "license": "MIT", "licenseFile": "LICENSE", "role": "direct", "status": "required"},
+    {"id": "finale-mus-reader", "kind": "git", "fetchContentName": "finale_mus_reader", "url": "https://github.com/openmusx/finale-mus-reader.git", "commit": "f4b1a33c668ca76cb9b3bd58cbbf9f5ff3eba167", "localDir": "src/finale-mus-reader", "license": "MIT", "licenseFile": "LICENSE", "role": "direct", "status": "required"},
+    {"id": "mnxdom", "kind": "git", "fetchContentName": "mnxdom", "url": "https://github.com/rpatters1/mnxdom.git", "commit": "e21521f6802d4f801bac75e5a7c2daef714bf846", "localDir": "src/mnxdom", "license": "MIT", "licenseFile": "LICENSE", "role": "transitive", "status": "required"},
+    {"id": "smufl-mapping", "kind": "git", "fetchContentName": "smufl_mapping", "url": "https://github.com/openmusx/smufl-mapping.git", "commit": "0d40955ab3d7acf7b171026d7fc15befd6d5b830", "localDir": "src/smufl-mapping", "license": "MIT", "licenseFile": "LICENSE", "role": "transitive", "status": "required"},
+    {"id": "mx", "kind": "git", "fetchContentName": "mx", "url": "https://github.com/webern/mx", "commit": "0d3dba28a188c3273c24d52f1b15f7b63bcca765", "localDir": "src/mx", "license": "MIT", "licenseFile": "LICENSE", "role": "transitive", "status": "required"},
+    {"id": "json-schema-validator", "kind": "git", "fetchContentName": "json_schema_validator", "url": "https://github.com/pboettch/json-schema-validator", "commit": "c780404a84dd9ba978ba26bc58d17cb43fa7bc80", "localDir": "src/json-schema-validator", "license": "MIT", "licenseFile": "LICENSE", "role": "transitive", "status": "required"},
+    {"id": "pugixml", "kind": "archive", "fetchContentName": "pugixml", "url": "https://github.com/zeux/pugixml/releases/download/v1.15/pugixml-1.15.tar.gz", "version": "1.15", "sha256": "655ade57fa703fb421c2eb9a0113b5064bddb145d415dd1f88c79353d90d511a", "localDir": "src-archives/pugixml", "license": "MIT", "licenseFile": "LICENSE.md", "role": "transitive", "status": "required", "note": "denigma declares no URL_HASH; hash is the reader/upstream release hash verified at provision"},
+    {"id": "nlohmann_json", "kind": "archive", "fetchContentName": "nlohmann_json", "url": "https://github.com/nlohmann/json/releases/download/v3.12.0/json.tar.xz", "version": "3.12.0", "sha256": "42f6e95cad6ec532fd372391373363b62a14af6d771056dbfc86160e6dfff7aa", "localDir": "src-archives/nlohmann_json", "license": "MIT", "licenseFile": "LICENSE.MIT", "role": "transitive", "status": "required"},
+    {"id": "zlib", "kind": "archive", "fetchContentName": "zlib", "url": "https://github.com/madler/zlib/releases/download/v1.3.1/zlib-1.3.1.tar.gz", "version": "1.3.1", "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23", "localDir": "src-archives/zlib", "license": "zlib", "licenseFile": "README", "role": "transitive", "status": "required", "note": "includes contrib/minizip used by denigma_minizip"},
+    {"id": "freetype", "kind": "archive", "fetchContentName": "freetype", "url": "https://download.savannah.gnu.org/releases/freetype/freetype-2.14.1.tar.xz", "version": "2.14.1", "sha256": "32427e8c471ac095853212a37aef816c60b42052d4d9e48230bab3bdf2936ccc", "localDir": "src-archives/freetype", "license": "FTL/GPLv2", "licenseFile": "LICENSE.TXT", "role": "transitive", "status": "required"},
+    {"id": "smufl-w3c", "kind": "git", "fetchContentName": "smufl_w3c", "url": "https://github.com/w3c/smufl.git", "commit": "753f551ca6f96bf24ba38aa2d8a317e706238c51", "localDir": null, "license": "SIL OFL/W3C", "licenseFile": null, "role": "transitive", "status": "conditional-not-provisioned", "note": "only fetched by smufl-mapping when SMUFL_MAPPING_USE_PREGENERATED_HEADERS=OFF; default is ON, configure trace must show it is not declared"}
+  ],
+  "legacyFixture": {
+    "pathInReaderCheckout": "tests/evidence/F2000/F2000-empty.mus",
+    "sha256": "1b80f1797e36762e76d981e8aa6f1103bb23db82726a7ac20b3743867ab2215a",
+    "license": "MIT (reader tests/evidence/README.md: author-created release-prefixed fixtures)",
+    "provenance": "tests/evidence/F2000/provenance.txt in finale-mus-reader at f4b1a33c668ca76cb9b3bd58cbbf9f5ff3eba167",
+    "committedToGit": false
+  }
+}

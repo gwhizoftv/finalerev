@@ -67,3 +67,26 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Evaluated external components (issue #46, not adopted)
+
+The following components were built **outside Git** at the pins in
+`tools/openmusx-evaluation/dependencies.json` solely to evaluate them for
+issue #46. They are not application dependencies, are not vendored or
+distributed by this repository, and no adoption is claimed here. The
+historical denigma 3.1.0 and musxdom `1064ccc5…` notices above are unchanged.
+
+- openmusx/denigma `d76250e70c67a70a356182837f7e22b81b4f8deb` — MIT, `LICENSE` in the pinned checkout.
+- openmusx/musxdom `cfbc896e3375dda487266a43001b9a0a2c370bde` — MIT, `LICENSE`.
+- openmusx/finale-mus-reader `f4b1a33c668ca76cb9b3bd58cbbf9f5ff3eba167` — MIT, `LICENSE`; its author-created `tests/evidence/` fixtures are MIT per that checkout's `tests/evidence/README.md`. The evaluation used `tests/evidence/F2000/F2000-empty.mus` (SHA-256 `1b80f1797e36762e76d981e8aa6f1103bb23db82726a7ac20b3743867ab2215a`) in place; it is not copied into this repository.
+- rpatters1/mnxdom `e21521f6802d4f801bac75e5a7c2daef714bf846` — MIT, `LICENSE`.
+- openmusx/smufl-mapping `0d40955ab3d7acf7b171026d7fc15befd6d5b830` — MIT, `LICENSE`.
+- webern/mx `0d3dba28a188c3273c24d52f1b15f7b63bcca765` — MIT, `LICENSE`.
+- pboettch/json-schema-validator `c780404a84dd9ba978ba26bc58d17cb43fa7bc80` — MIT, `LICENSE`.
+- pugixml 1.15 — MIT, `LICENSE.md` in the release archive (SHA-256 in the dependency lock).
+- nlohmann/json 3.12.0 — MIT, `LICENSE.MIT`.
+- zlib 1.3.1 (including `contrib/minizip`) — zlib licence, `README`.
+- FreeType 2.14.1 — FreeType Licence / GPLv2, `LICENSE.TXT` (`docs/FTL.TXT`).
+
+`docs/THIRD-PARTY.md` remains the inventory of the analyzed Finale binary;
+it is not this application's dependency inventory.
