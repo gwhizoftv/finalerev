@@ -13,6 +13,7 @@
 | Linkage | hidden 49, file-local 1 |
 | Main owners | `RepeatBack` 35, `FCEditableTable` 11, (unqualified) 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 50, return types for 4; see [record layouts](record-layouts.md) |
 | Data placed here | 9 objects: file-local static 1, function-local static 1, guard variable 1, typeinfo 3, typeinfo name 2, vtable 1 |
 | Data bytes | 135 exact, plus at most 72 more |
 | Exception tables | 6 (184 bytes) |
@@ -21,58 +22,58 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100222b48` | 128 | method | hidden | `FCEditableTable::SetCellText(UTableCell const&, FinString const&, bool, bool, int, bool)` |
-| `0x100222bc8` | 152 | method | hidden | `FCEditableTable::SetCellText(UTableCell const&, FinUString const&, bool, bool, int)` |
-| `0x100222c60` | 152 | method | hidden | `FCEditableTable::SetCellText(UTableCell const&, char const*, bool, bool, int)` |
-| `0x100222cf8` | 156 | method | hidden | `FCEditableTable::SetCellText(UTableCell const&, __CFString const*, bool, bool, int)` |
-| `0x100222d94` | 176 | method | hidden | `FCEditableTable::ExitEdit()` |
-| `0x100222e44` | 4 | method | hidden | `FCEditableTable::OnOKDialog()` |
-| `0x100222e48` | 4 | method | hidden | `FCEditableTable::BeginEditSubItem(int, int)` |
-| `0x100222e4c` | 4 | method | hidden | `FCEditableTable::EndEditSubItem(int, int, FinString const&)` |
-| `0x100222e50` | 116 | method | hidden | `FCEditableTable::OnInitDialog(EDLG, short, bool)` |
-| `0x100222ec4` | 452 | C++ function | hidden | `FinEditDlgTableItemDataCallback(FCEditableTable*, int, int, unsigned int)` |
-| `0x100223088` | 292 | method | hidden | `FCEditableTable::EnforceEditRange(int, int, FinString)` |
-| `0x1002231ac` | 172 | method | hidden | `FCEditableTable::NotifyParentEndEdit(int, int, FinString const&)` |
-| `0x100223258` | 20 | constructor | hidden | `RepeatBack::RepeatBack()` |
-| `0x10022326c` | 124 | constructor | hidden | `RepeatBack::RepeatBack(short, short)` |
-| `0x1002232e8` | 80 | method | hidden | `RepeatBack::LoadRepeatBack(short, short)` |
-| `0x100223338` | 4 | constructor | hidden | `RepeatBack::RepeatBack(short, short)` |
-| `0x10022333c` | 92 | method | hidden | `RepeatBack::LoadRepeatBack(short)` |
-| `0x100223398` | 616 | method | hidden | `RepeatBack::SaveRepeatBack(short, bool, LINK_ITEMS_TYPE) const` |
-| `0x100223600` | 16 | method | hidden | `RepeatBack::Exist(short)` |
-| `0x100223610` | 476 | method | hidden | `RepeatBack::SetLinkState(SET_LINK_STATE, short, LINK_ITEMS_TYPE) const` |
-| `0x1002237ec` | 12 | method | hidden | `RepeatBack::GetHiddenBit() const` |
-| `0x1002237f8` | 32 | method | hidden | `RepeatBack::SetHiddenBit(bool)` |
-| `0x100223818` | 12 | method | hidden | `RepeatBack::IndividualPositioning() const` |
-| `0x100223824` | 20 | method | hidden | `RepeatBack::SetIndividualPositioningBit(bool)` |
-| `0x100223838` | 60 | method | hidden | `RepeatBack::SetActuate(short)` |
-| `0x100223874` | 64 | method | hidden | `RepeatBack::SetTarget(short, bool)` |
-| `0x1002238b4` | 12 | method | hidden | `RepeatBack::GetRepeatTrigger() const` |
-| `0x1002238c0` | 76 | method | hidden | `RepeatBack::SetRepeatTrigger(RptTrigger)` |
-| `0x10022390c` | 20 | method | hidden | `RepeatBack::SetRepeatTriggerBits(RptTrigger)` |
-| `0x100223920` | 12 | method | hidden | `RepeatBack::GetRepeatAction() const` |
-| `0x10022392c` | 76 | method | hidden | `RepeatBack::SetRepeatAction(RptAction)` |
-| `0x100223978` | 20 | method | hidden | `RepeatBack::SetRepeatActionBits(RptAction)` |
-| `0x10022398c` | 12 | method | hidden | `RepeatBack::GetJumpIfIgnoringRepeats() const` |
-| `0x100223998` | 32 | method | hidden | `RepeatBack::SetJumpIfIgnoringRepeats(bool)` |
-| `0x1002239b8` | 12 | method | hidden | `RepeatBack::GetResetOnAction() const` |
-| `0x1002239c4` | 88 | method | hidden | `RepeatBack::SetResetOnAction(bool)` |
-| `0x100223a1c` | 176 | method | hidden | `RepeatBack::IsIndividualPositioningLinked(short, short) const` |
-| `0x100223acc` | 332 | method | hidden | `RepeatBack::SetIndividualPositioning(bool, short, bool)` |
-| `0x100223c18` | 100 | method | hidden | `RepeatBack::GetHidden(short, short) const` |
-| `0x100223c7c` | 176 | method | hidden | `RepeatBack::SetHidden(bool, short, short, bool)` |
-| `0x100223d2c` | 12 | method | hidden | `RepeatBack::GetTopStaffOnly() const` |
-| `0x100223d38` | 32 | method | hidden | `RepeatBack::SetTopStaffOnly(bool)` |
-| `0x100223d58` | 68 | method | hidden | `RepeatBack::Delete(short)` |
-| `0x100223d9c` | 68 | method | hidden | `RepeatBack::Copy(short, short)` |
-| `0x100223de0` | 92 | method | hidden | `RepeatBack::Sweep(short&)` |
-| `0x100223e3c` | 92 | method | hidden | `RepeatBack::SweepBack(short&)` |
-| `0x100223e98` | 424 | method | hidden | `RepeatBack::GetLinkState(short) const` |
-| `0x100224040` | 24 | C++ function | hidden | `operator!=(RepeatBack const&, RepeatBack const&)` |
-| `0x100224058` | 64 | C++ function | hidden | `operator==(RepeatBack const&, RepeatBack const&)` |
-| `0x100224098` | 72 | static initializer | file-local | `__GLOBAL__sub_I_RepeatBack.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100222b48` | 128 | method | hidden | `FCEditableTable::SetCellText(UTableCell const&, FinString const&, bool, bool, int, bool)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>3. `bool`<br>4. `bool`<br>5. `int`<br>6. `bool` |
+| `0x100222bc8` | 152 | method | hidden | `FCEditableTable::SetCellText(UTableCell const&, FinUString const&, bool, bool, int)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>3. `bool`<br>4. `bool`<br>5. `int` |
+| `0x100222c60` | 152 | method | hidden | `FCEditableTable::SetCellText(UTableCell const&, char const*, bool, bool, int)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `char const*`<br>3. `bool`<br>4. `bool`<br>5. `int` |
+| `0x100222cf8` | 156 | method | hidden | `FCEditableTable::SetCellText(UTableCell const&, __CFString const*, bool, bool, int)` | — | 1. `UTableCell const&` (layout: [UTableCell](record-layouts.md#layout-UTableCell))<br>2. `__CFString const*`<br>3. `bool`<br>4. `bool`<br>5. `int` |
+| `0x100222d94` | 176 | method | hidden | `FCEditableTable::ExitEdit()` | — | none |
+| `0x100222e44` | 4 | method | hidden | `FCEditableTable::OnOKDialog()` | — | none |
+| `0x100222e48` | 4 | method | hidden | `FCEditableTable::BeginEditSubItem(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x100222e4c` | 4 | method | hidden | `FCEditableTable::EndEditSubItem(int, int, FinString const&)` | — | 1. `int`<br>2. `int`<br>3. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x100222e50` | 116 | method | hidden | `FCEditableTable::OnInitDialog(EDLG, short, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `bool` |
+| `0x100222ec4` | 452 | C++ function | hidden | `FinEditDlgTableItemDataCallback(FCEditableTable*, int, int, unsigned int)` | — | 1. `FCEditableTable*`<br>2. `int`<br>3. `int`<br>4. `unsigned int` |
+| `0x100223088` | 292 | method | hidden | `FCEditableTable::EnforceEditRange(int, int, FinString)` | — | 1. `int`<br>2. `int`<br>3. `FinString` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x1002231ac` | 172 | method | hidden | `FCEditableTable::NotifyParentEndEdit(int, int, FinString const&)` | — | 1. `int`<br>2. `int`<br>3. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x100223258` | 20 | constructor | hidden | `RepeatBack::RepeatBack()` | none (constructor) | none |
+| `0x10022326c` | 124 | constructor | hidden | `RepeatBack::RepeatBack(short, short)` | none (constructor) | 1. `short`<br>2. `short` |
+| `0x1002232e8` | 80 | method | hidden | `RepeatBack::LoadRepeatBack(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x100223338` | 4 | constructor | hidden | `RepeatBack::RepeatBack(short, short)` | none (constructor) | 1. `short`<br>2. `short` |
+| `0x10022333c` | 92 | method | hidden | `RepeatBack::LoadRepeatBack(short)` | — | 1. `short` |
+| `0x100223398` | 616 | method | hidden | `RepeatBack::SaveRepeatBack(short, bool, LINK_ITEMS_TYPE) const` | — | 1. `short`<br>2. `bool`<br>3. `LINK_ITEMS_TYPE`<br>qualifier `const` |
+| `0x100223600` | 16 | method | hidden | `RepeatBack::Exist(short)` | — | 1. `short` |
+| `0x100223610` | 476 | method | hidden | `RepeatBack::SetLinkState(SET_LINK_STATE, short, LINK_ITEMS_TYPE) const` | — | 1. `SET_LINK_STATE`<br>2. `short`<br>3. `LINK_ITEMS_TYPE`<br>qualifier `const` |
+| `0x1002237ec` | 12 | method | hidden | `RepeatBack::GetHiddenBit() const` | — | none<br>qualifier `const` |
+| `0x1002237f8` | 32 | method | hidden | `RepeatBack::SetHiddenBit(bool)` | — | 1. `bool` |
+| `0x100223818` | 12 | method | hidden | `RepeatBack::IndividualPositioning() const` | — | none<br>qualifier `const` |
+| `0x100223824` | 20 | method | hidden | `RepeatBack::SetIndividualPositioningBit(bool)` | — | 1. `bool` |
+| `0x100223838` | 60 | method | hidden | `RepeatBack::SetActuate(short)` | — | 1. `short` |
+| `0x100223874` | 64 | method | hidden | `RepeatBack::SetTarget(short, bool)` | — | 1. `short`<br>2. `bool` |
+| `0x1002238b4` | 12 | method | hidden | `RepeatBack::GetRepeatTrigger() const` | — | none<br>qualifier `const` |
+| `0x1002238c0` | 76 | method | hidden | `RepeatBack::SetRepeatTrigger(RptTrigger)` | — | 1. `RptTrigger` |
+| `0x10022390c` | 20 | method | hidden | `RepeatBack::SetRepeatTriggerBits(RptTrigger)` | — | 1. `RptTrigger` |
+| `0x100223920` | 12 | method | hidden | `RepeatBack::GetRepeatAction() const` | — | none<br>qualifier `const` |
+| `0x10022392c` | 76 | method | hidden | `RepeatBack::SetRepeatAction(RptAction)` | — | 1. `RptAction` |
+| `0x100223978` | 20 | method | hidden | `RepeatBack::SetRepeatActionBits(RptAction)` | — | 1. `RptAction` |
+| `0x10022398c` | 12 | method | hidden | `RepeatBack::GetJumpIfIgnoringRepeats() const` | — | none<br>qualifier `const` |
+| `0x100223998` | 32 | method | hidden | `RepeatBack::SetJumpIfIgnoringRepeats(bool)` | — | 1. `bool` |
+| `0x1002239b8` | 12 | method | hidden | `RepeatBack::GetResetOnAction() const` | — | none<br>qualifier `const` |
+| `0x1002239c4` | 88 | method | hidden | `RepeatBack::SetResetOnAction(bool)` | — | 1. `bool` |
+| `0x100223a1c` | 176 | method | hidden | `RepeatBack::IsIndividualPositioningLinked(short, short) const` | — | 1. `short`<br>2. `short`<br>qualifier `const` |
+| `0x100223acc` | 332 | method | hidden | `RepeatBack::SetIndividualPositioning(bool, short, bool)` | — | 1. `bool`<br>2. `short`<br>3. `bool` |
+| `0x100223c18` | 100 | method | hidden | `RepeatBack::GetHidden(short, short) const` | — | 1. `short`<br>2. `short`<br>qualifier `const` |
+| `0x100223c7c` | 176 | method | hidden | `RepeatBack::SetHidden(bool, short, short, bool)` | — | 1. `bool`<br>2. `short`<br>3. `short`<br>4. `bool` |
+| `0x100223d2c` | 12 | method | hidden | `RepeatBack::GetTopStaffOnly() const` | — | none<br>qualifier `const` |
+| `0x100223d38` | 32 | method | hidden | `RepeatBack::SetTopStaffOnly(bool)` | — | 1. `bool` |
+| `0x100223d58` | 68 | method | hidden | `RepeatBack::Delete(short)` | — | 1. `short` |
+| `0x100223d9c` | 68 | method | hidden | `RepeatBack::Copy(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x100223de0` | 92 | method | hidden | `RepeatBack::Sweep(short&)` | — | 1. `short&` |
+| `0x100223e3c` | 92 | method | hidden | `RepeatBack::SweepBack(short&)` | — | 1. `short&` |
+| `0x100223e98` | 424 | method | hidden | `RepeatBack::GetLinkState(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100224040` | 24 | C++ function | hidden | `operator!=(RepeatBack const&, RepeatBack const&)` | — | 1. `RepeatBack const&`<br>2. `RepeatBack const&` |
+| `0x100224058` | 64 | C++ function | hidden | `operator==(RepeatBack const&, RepeatBack const&)` | — | 1. `RepeatBack const&`<br>2. `RepeatBack const&` |
+| `0x100224098` | 72 | static initializer | file-local | `__GLOBAL__sub_I_RepeatBack.cpp` | `void` | none |
 
 ## Data in binary order
 

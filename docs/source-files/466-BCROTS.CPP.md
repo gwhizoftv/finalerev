@@ -13,6 +13,7 @@
 | Linkage | hidden 17, file-local 9 |
 | Main owners | (unqualified) 20, `BeatChartDragger` 2, `SplitPointDragger` 2, `BCDRAGSTUFF` 1, `edlg` 1 |
 | Cold parts at the end of the code | 4 (144 bytes) |
+| Signatures | parameter types for 22, return types for 3; see [record layouts](record-layouts.md) |
 | Data placed here | 31 objects: file-local static 26, global 2, typeinfo 1, vtable 2 |
 | Data bytes | 264 exact, plus at most 408 more |
 | Exception tables | 6 (480 bytes) |
@@ -21,34 +22,34 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1007b8754` | 120 | method | hidden | `BeatChartDragger::UpdateTrackMouseCallback()` |
-| `0x1007b87cc` | 536 | method | hidden | `BCDRAGSTUFF::MoveBC(EWND, EHPOINT const&) const` |
-| `0x1007b89e4` | 2,092 | C++ function | hidden | `BeatChartDlgCallBack(EWND, unsigned int, long, long, void*)` |
-| `0x1007b9210` | 1,032 | C++ function | file-local | `BuildBeatChartSelections(EWND, short, int, int, int, double, bool)` |
-| `0x1007b9618` | 220 | C++ function | hidden | `DeleteBC()` |
-| `0x1007b96f4` | 1,212 | C++ function | hidden | `EditBeatChart(short)` |
-| `0x1007b9bb0` | 204 | C++ function | file-local | `BCFindIMT(short, edraw::IMTRACKER&)` |
-| `0x1007b9c7c` | 148 | C++ function | hidden | `DestroyBeatChartWindow()` |
-| `0x1007b9d10` | 40 | C++ function | hidden | `IsBeatChartWindowShowing()` |
-| `0x1007b9d38` | 56 | C++ function | hidden | `GetBeatChartWindowMeas()` |
-| `0x1007b9d70` | 420 | method | hidden | `SplitPointDragger::UpdateTrackMouseCallback()` |
-| `0x1007b9f14` | 188 | C++ function | file-local | `SMCrossHairs(EHPOINT)` |
-| `0x1007b9fd0` | 1,364 | C++ function | hidden | `SplitPointWindowDlgCallBack(EWND, unsigned int, long, long, void*)` |
-| `0x1007ba524` | 48 | C++ function | hidden | `DeleteSM()` |
-| `0x1007ba554` | 1,112 | C++ function | hidden | `EditMeasureSplitPoints(short)` |
-| `0x1007ba9ac` | 56 | C++ function | hidden | `GetSplitPointWindowMeas()` |
-| `0x1007ba9e4` | 344 | C++ function | hidden | `DestroySplitPointWindow()` |
-| `0x1007bab3c` | 40 | C++ function | hidden | `IsSplitPointWindowShowing()` |
-| `0x1007bab64` | 1,224 | namespace function | file-local | `edlg::BeatChartBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1007bb02c` | 204 | constructor | hidden | `BeatChartDragger::BeatChartDragger(BCDRAGSTUFF const&)` |
-| `0x1007bb0f8` | 188 | constructor | hidden | `SplitPointDragger::SplitPointDragger(DeprecatedSelectionHandle*)` |
-| `0x1007bb1b4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1007bb1c4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1007bb1d4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1007bb1dc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1007bb1e4` | 572 | static initializer | file-local | `__GLOBAL__sub_I_BCROTS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1007b8754` | 120 | method | hidden | `BeatChartDragger::UpdateTrackMouseCallback()` | — | none |
+| `0x1007b87cc` | 536 | method | hidden | `BCDRAGSTUFF::MoveBC(EWND, EHPOINT const&) const` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>qualifier `const` |
+| `0x1007b89e4` | 2,092 | C++ function | hidden | `BeatChartDlgCallBack(EWND, unsigned int, long, long, void*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007b9210` | 1,032 | C++ function | file-local | `BuildBeatChartSelections(EWND, short, int, int, int, double, bool)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `double`<br>7. `bool` |
+| `0x1007b9618` | 220 | C++ function | hidden | `DeleteBC()` | — | none |
+| `0x1007b96f4` | 1,212 | C++ function | hidden | `EditBeatChart(short)` | — | 1. `short` |
+| `0x1007b9bb0` | 204 | C++ function | file-local | `BCFindIMT(short, edraw::IMTRACKER&)` | — | 1. `short`<br>2. `edraw::IMTRACKER&` |
+| `0x1007b9c7c` | 148 | C++ function | hidden | `DestroyBeatChartWindow()` | — | none |
+| `0x1007b9d10` | 40 | C++ function | hidden | `IsBeatChartWindowShowing()` | — | none |
+| `0x1007b9d38` | 56 | C++ function | hidden | `GetBeatChartWindowMeas()` | — | none |
+| `0x1007b9d70` | 420 | method | hidden | `SplitPointDragger::UpdateTrackMouseCallback()` | — | none |
+| `0x1007b9f14` | 188 | C++ function | file-local | `SMCrossHairs(EHPOINT)` | — | 1. `EHPOINT` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x1007b9fd0` | 1,364 | C++ function | hidden | `SplitPointWindowDlgCallBack(EWND, unsigned int, long, long, void*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007ba524` | 48 | C++ function | hidden | `DeleteSM()` | — | none |
+| `0x1007ba554` | 1,112 | C++ function | hidden | `EditMeasureSplitPoints(short)` | — | 1. `short` |
+| `0x1007ba9ac` | 56 | C++ function | hidden | `GetSplitPointWindowMeas()` | — | none |
+| `0x1007ba9e4` | 344 | C++ function | hidden | `DestroySplitPointWindow()` | — | none |
+| `0x1007bab3c` | 40 | C++ function | hidden | `IsSplitPointWindowShowing()` | — | none |
+| `0x1007bab64` | 1,224 | namespace function | file-local | `edlg::BeatChartBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1007bb02c` | 204 | constructor | hidden | `BeatChartDragger::BeatChartDragger(BCDRAGSTUFF const&)` | none (constructor) | 1. `BCDRAGSTUFF const&` |
+| `0x1007bb0f8` | 188 | constructor | hidden | `SplitPointDragger::SplitPointDragger(DeprecatedSelectionHandle*)` | none (constructor) | 1. `DeprecatedSelectionHandle*` |
+| `0x1007bb1b4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1007bb1c4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1007bb1d4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1007bb1dc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1007bb1e4` | 572 | static initializer | file-local | `__GLOBAL__sub_I_BCROTS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

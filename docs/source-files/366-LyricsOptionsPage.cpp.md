@@ -13,6 +13,7 @@
 | Linkage | hidden 43, file-local 5 |
 | Main owners | `fcdlg::FCLyricOptionsPage` 27, `fcdlg::FCWordExtensionDlg` 12, (unqualified) 5, `fcdlg::WordExtensionData` 3, `fcdlg` 1 |
 | Cold parts at the end of the code | 10 (360 bytes) |
+| Signatures | parameter types for 44, return types for 6; see [record layouts](record-layouts.md) |
 | Data placed here | 28 objects: file-local static 22, typeinfo 2, typeinfo name 2, vtable 2 |
 | Data bytes | 1,458 exact, plus at most 360 more |
 | Exception tables | 7 (236 bytes) |
@@ -21,56 +22,56 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100642ab4` | 148 | constructor | hidden | `fcdlg::FCLyricOptionsPage::FCLyricOptionsPage()` |
-| `0x100642b48` | 476 | method | hidden | `fcdlg::FCLyricOptionsPage::LoadLyricSettings()` |
-| `0x100642d24` | 4 | constructor | hidden | `fcdlg::FCLyricOptionsPage::FCLyricOptionsPage()` |
-| `0x100642d28` | 68 | destructor | hidden | `fcdlg::FCLyricOptionsPage::~FCLyricOptionsPage()` |
-| `0x100642d6c` | 4 | destructor | hidden | `fcdlg::FCLyricOptionsPage::~FCLyricOptionsPage()` |
-| `0x100642d70` | 20 | destructor | hidden | `fcdlg::FCLyricOptionsPage::~FCLyricOptionsPage()` |
-| `0x100642d84` | 4 | method | hidden | `fcdlg::FCLyricOptionsPage::DoDataExchange(void*)` |
-| `0x100642d88` | 220 | method | hidden | `fcdlg::FCLyricOptionsPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x100642e64` | 176 | method | hidden | `fcdlg::FCLyricOptionsPage::OnClickSelectHyphenChar()` |
-| `0x100642f14` | 180 | method | hidden | `fcdlg::FCLyricOptionsPage::OnClickSelectHyphenFont()` |
-| `0x100642fc8` | 128 | method | hidden | `fcdlg::FCLyricOptionsPage::OnChangeHyphenStart()` |
-| `0x100643048` | 352 | method | hidden | `fcdlg::FCLyricOptionsPage::OnClickWordExtensionsButton()` |
-| `0x1006431a8` | 4 | method | hidden | `fcdlg::FCLyricOptionsPage::OnOK()` |
-| `0x1006431ac` | 764 | method | hidden | `fcdlg::FCLyricOptionsPage::SaveSettings()` |
-| `0x1006434a8` | 36 | method | hidden | `fcdlg::FCLyricOptionsPage::OnSetActive()` |
-| `0x1006434cc` | 1,100 | method | hidden | `fcdlg::FCLyricOptionsPage::InstallSettings()` |
-| `0x100643918` | 24 | method | hidden | `fcdlg::FCLyricOptionsPage::OnKillActive()` |
-| `0x100643930` | 536 | method | hidden | `fcdlg::FCLyricOptionsPage::ExtractSettings()` |
-| `0x100643b48` | 84 | method | hidden | `fcdlg::FCLyricOptionsPage::OnInitDialog()` |
-| `0x100643b9c` | 4 | method | hidden | `fcdlg::FCLyricOptionsPage::LoadSettings()` |
-| `0x100643ba0` | 220 | method | hidden | `fcdlg::WordExtensionData::LoadFromLyricOptions(std::__1::shared_ptr<LyricOptions const>)` |
-| `0x100643c7c` | 200 | method | hidden | `fcdlg::WordExtensionData::SetToLyricOptions(std::__1::shared_ptr<LyricOptions>)` |
-| `0x100643d44` | 128 | method | hidden | `fcdlg::FCLyricOptionsPage::LyricAlignToPopupIndex(int, LY_ALIGN)` |
-| `0x100643dc4` | 128 | method | hidden | `fcdlg::FCLyricOptionsPage::LyricJustifyToPopupIndex(int, LY_JUSTIFY)` |
-| `0x100643e44` | 164 | method | hidden | `fcdlg::FCLyricOptionsPage::EnableSmartHyphenControls()` |
-| `0x100643ee8` | 520 | method | hidden | `fcdlg::FCLyricOptionsPage::UpdateHyphenFontControls()` |
-| `0x1006440f0` | 112 | method | hidden | `fcdlg::FCLyricOptionsPage::PopupIndexToLyricAlign(int)` |
-| `0x100644160` | 112 | method | hidden | `fcdlg::FCLyricOptionsPage::PopupIndexToLyricJustify(int)` |
-| `0x1006441d0` | 44 | method | hidden | `fcdlg::FCLyricOptionsPage::OnClickSmartHyphenCB()` |
-| `0x1006441fc` | 136 | method | hidden | `fcdlg::WordExtensionData::SetWordExtConnectStyles(std::__1::shared_ptr<LyricOptions>) const` |
-| `0x100644284` | 220 | operator | hidden | `fcdlg::operator==(fcdlg::WordExtensionData const&, fcdlg::WordExtensionData const&)` |
-| `0x100644360` | 4 | method | hidden | `fcdlg::FCWordExtensionDlg::DoDataExchange(void*)` |
-| `0x100644364` | 156 | method | hidden | `fcdlg::FCWordExtensionDlg::OnWM_COMMAND(int, int, long, long)` |
-| `0x100644400` | 44 | method | hidden | `fcdlg::FCWordExtensionDlg::OnInitDialog()` |
-| `0x10064442c` | 240 | method | hidden | `fcdlg::FCWordExtensionDlg::SaveGlobalConnectStyles()` |
-| `0x10064451c` | 444 | method | hidden | `fcdlg::FCWordExtensionDlg::InstallSettings()` |
-| `0x1006446d8` | 104 | method | hidden | `fcdlg::FCWordExtensionDlg::OnOK()` |
-| `0x100644740` | 348 | method | hidden | `fcdlg::FCWordExtensionDlg::ExtractSettings()` |
-| `0x10064489c` | 104 | method | hidden | `fcdlg::FCWordExtensionDlg::OnCancel()` |
-| `0x100644904` | 236 | method | hidden | `fcdlg::FCWordExtensionDlg::RestoreGlobalConnectStyles()` |
-| `0x1006449f0` | 476 | method | hidden | `fcdlg::FCWordExtensionDlg::OnClickSmartWextCB()` |
-| `0x100644bcc` | 168 | method | hidden | `fcdlg::FCWordExtensionDlg::OnClickWextNoteheadRB()` |
-| `0x100644c74` | 168 | method | hidden | `fcdlg::FCWordExtensionDlg::OnClickWextDurationRB()` |
-| `0x100644d1c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100644d2c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100644d3c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100644d44` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100644d4c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_LyricsOptionsPage.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100642ab4` | 148 | constructor | hidden | `fcdlg::FCLyricOptionsPage::FCLyricOptionsPage()` | none (constructor) | none |
+| `0x100642b48` | 476 | method | hidden | `fcdlg::FCLyricOptionsPage::LoadLyricSettings()` | — | none |
+| `0x100642d24` | 4 | constructor | hidden | `fcdlg::FCLyricOptionsPage::FCLyricOptionsPage()` | none (constructor) | none |
+| `0x100642d28` | 68 | destructor | hidden | `fcdlg::FCLyricOptionsPage::~FCLyricOptionsPage()` | none (destructor) | none |
+| `0x100642d6c` | 4 | destructor | hidden | `fcdlg::FCLyricOptionsPage::~FCLyricOptionsPage()` | none (destructor) | none |
+| `0x100642d70` | 20 | destructor | hidden | `fcdlg::FCLyricOptionsPage::~FCLyricOptionsPage()` | none (destructor) | none |
+| `0x100642d84` | 4 | method | hidden | `fcdlg::FCLyricOptionsPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x100642d88` | 220 | method | hidden | `fcdlg::FCLyricOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100642e64` | 176 | method | hidden | `fcdlg::FCLyricOptionsPage::OnClickSelectHyphenChar()` | — | none |
+| `0x100642f14` | 180 | method | hidden | `fcdlg::FCLyricOptionsPage::OnClickSelectHyphenFont()` | — | none |
+| `0x100642fc8` | 128 | method | hidden | `fcdlg::FCLyricOptionsPage::OnChangeHyphenStart()` | — | none |
+| `0x100643048` | 352 | method | hidden | `fcdlg::FCLyricOptionsPage::OnClickWordExtensionsButton()` | — | none |
+| `0x1006431a8` | 4 | method | hidden | `fcdlg::FCLyricOptionsPage::OnOK()` | — | none |
+| `0x1006431ac` | 764 | method | hidden | `fcdlg::FCLyricOptionsPage::SaveSettings()` | — | none |
+| `0x1006434a8` | 36 | method | hidden | `fcdlg::FCLyricOptionsPage::OnSetActive()` | — | none |
+| `0x1006434cc` | 1,100 | method | hidden | `fcdlg::FCLyricOptionsPage::InstallSettings()` | — | none |
+| `0x100643918` | 24 | method | hidden | `fcdlg::FCLyricOptionsPage::OnKillActive()` | — | none |
+| `0x100643930` | 536 | method | hidden | `fcdlg::FCLyricOptionsPage::ExtractSettings()` | — | none |
+| `0x100643b48` | 84 | method | hidden | `fcdlg::FCLyricOptionsPage::OnInitDialog()` | — | none |
+| `0x100643b9c` | 4 | method | hidden | `fcdlg::FCLyricOptionsPage::LoadSettings()` | — | none |
+| `0x100643ba0` | 220 | method | hidden | `fcdlg::WordExtensionData::LoadFromLyricOptions(std::__1::shared_ptr<LyricOptions const>)` | — | 1. `std::__1::shared_ptr<LyricOptions const>` |
+| `0x100643c7c` | 200 | method | hidden | `fcdlg::WordExtensionData::SetToLyricOptions(std::__1::shared_ptr<LyricOptions>)` | — | 1. `std::__1::shared_ptr<LyricOptions>` |
+| `0x100643d44` | 128 | method | hidden | `fcdlg::FCLyricOptionsPage::LyricAlignToPopupIndex(int, LY_ALIGN)` | — | 1. `int`<br>2. `LY_ALIGN` |
+| `0x100643dc4` | 128 | method | hidden | `fcdlg::FCLyricOptionsPage::LyricJustifyToPopupIndex(int, LY_JUSTIFY)` | — | 1. `int`<br>2. `LY_JUSTIFY` |
+| `0x100643e44` | 164 | method | hidden | `fcdlg::FCLyricOptionsPage::EnableSmartHyphenControls()` | — | none |
+| `0x100643ee8` | 520 | method | hidden | `fcdlg::FCLyricOptionsPage::UpdateHyphenFontControls()` | — | none |
+| `0x1006440f0` | 112 | method | hidden | `fcdlg::FCLyricOptionsPage::PopupIndexToLyricAlign(int)` | — | 1. `int` |
+| `0x100644160` | 112 | method | hidden | `fcdlg::FCLyricOptionsPage::PopupIndexToLyricJustify(int)` | — | 1. `int` |
+| `0x1006441d0` | 44 | method | hidden | `fcdlg::FCLyricOptionsPage::OnClickSmartHyphenCB()` | — | none |
+| `0x1006441fc` | 136 | method | hidden | `fcdlg::WordExtensionData::SetWordExtConnectStyles(std::__1::shared_ptr<LyricOptions>) const` | — | 1. `std::__1::shared_ptr<LyricOptions>`<br>qualifier `const` |
+| `0x100644284` | 220 | operator | hidden | `fcdlg::operator==(fcdlg::WordExtensionData const&, fcdlg::WordExtensionData const&)` | — | 1. `fcdlg::WordExtensionData const&`<br>2. `fcdlg::WordExtensionData const&` |
+| `0x100644360` | 4 | method | hidden | `fcdlg::FCWordExtensionDlg::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x100644364` | 156 | method | hidden | `fcdlg::FCWordExtensionDlg::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100644400` | 44 | method | hidden | `fcdlg::FCWordExtensionDlg::OnInitDialog()` | — | none |
+| `0x10064442c` | 240 | method | hidden | `fcdlg::FCWordExtensionDlg::SaveGlobalConnectStyles()` | — | none |
+| `0x10064451c` | 444 | method | hidden | `fcdlg::FCWordExtensionDlg::InstallSettings()` | — | none |
+| `0x1006446d8` | 104 | method | hidden | `fcdlg::FCWordExtensionDlg::OnOK()` | — | none |
+| `0x100644740` | 348 | method | hidden | `fcdlg::FCWordExtensionDlg::ExtractSettings()` | — | none |
+| `0x10064489c` | 104 | method | hidden | `fcdlg::FCWordExtensionDlg::OnCancel()` | — | none |
+| `0x100644904` | 236 | method | hidden | `fcdlg::FCWordExtensionDlg::RestoreGlobalConnectStyles()` | — | none |
+| `0x1006449f0` | 476 | method | hidden | `fcdlg::FCWordExtensionDlg::OnClickSmartWextCB()` | — | none |
+| `0x100644bcc` | 168 | method | hidden | `fcdlg::FCWordExtensionDlg::OnClickWextNoteheadRB()` | — | none |
+| `0x100644c74` | 168 | method | hidden | `fcdlg::FCWordExtensionDlg::OnClickWextDurationRB()` | — | none |
+| `0x100644d1c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100644d2c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100644d3c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100644d44` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100644d4c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_LyricsOptionsPage.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

@@ -13,6 +13,8 @@
 | Linkage | hidden 15, file-local 4 |
 | Main owners | `COREMIDI_IN_DEV` 9, (unqualified) 7, `NSWindow(FCExtensions)` 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 19, return types for 8; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`NSWindow`](objective-c-classes.md#class-NSWindow) |
 | Data placed here | 25 objects: file-local static 22, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 106 exact, plus at most 360 more |
 | Exception tables | 2 (80 bytes) |
@@ -21,27 +23,27 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1001262ac` | 36 | constructor | hidden | `COREMIDI_IN_DEV::COREMIDI_IN_DEV()` |
-| `0x1001262d0` | 68 | destructor | hidden | `COREMIDI_IN_DEV::~COREMIDI_IN_DEV()` |
-| `0x100126314` | 4 | destructor | hidden | `COREMIDI_IN_DEV::~COREMIDI_IN_DEV()` |
-| `0x100126318` | 20 | destructor | hidden | `COREMIDI_IN_DEV::~COREMIDI_IN_DEV()` |
-| `0x10012632c` | 100 | method | hidden | `COREMIDI_IN_DEV::ICOREMIDI_IN_DEV(COREMIDI_IN_INIT_INFO*)` |
-| `0x100126390` | 172 | method | hidden | `COREMIDI_IN_DEV::Connect()` |
-| `0x10012643c` | 72 | method | hidden | `COREMIDI_IN_DEV::Disconnect()` |
-| `0x100126484` | 160 | method | hidden | `COREMIDI_IN_DEV::CheckConnection()` |
-| `0x100126524` | 204 | method | hidden | `COREMIDI_IN_DEV::GetPacketParts(void*, char, unsigned char*, char*, unsigned char*, int*)` |
-| `0x1001265f0` | 12 | Objective-C method | file-local | `-[NSWindow(FCExtensions) convertPointToScreenFCE:]` |
-| `0x1001265fc` | 12 | Objective-C method | file-local | `-[NSWindow(FCExtensions) convertPointFromScreenFCE:]` |
-| `0x100126608` | 36 | Objective-C method | file-local | `-[NSWindow(FCExtensions) showHideWindow:]` |
-| `0x10012662c` | 292 | C++ function | hidden | `AdjustUndoMenuItem(EMENU, bool, bool, bool)` |
-| `0x100126750` | 24 | C++ function | hidden | `ScrollViewStyleEnabled()` |
-| `0x100126768` | 4 | C++ function | hidden | `SetCutCopyPasteMenuEnabled(bool)` |
-| `0x10012676c` | 168 | C++ function | hidden | `AdjustItemsForMoveableModalDialog(EMENU, bool, unsigned int, EDLG*)` |
-| `0x100126814` | 88 | C++ function | hidden | `ShowToolsMenu(bool)` |
-| `0x10012686c` | 416 | C++ function | hidden | `AdjustEditPartMenu(EMENU)` |
-| `0x100126a0c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_MENUHANDLER.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1001262ac` | 36 | constructor | hidden | `COREMIDI_IN_DEV::COREMIDI_IN_DEV()` | none (constructor) | none |
+| `0x1001262d0` | 68 | destructor | hidden | `COREMIDI_IN_DEV::~COREMIDI_IN_DEV()` | none (destructor) | none |
+| `0x100126314` | 4 | destructor | hidden | `COREMIDI_IN_DEV::~COREMIDI_IN_DEV()` | none (destructor) | none |
+| `0x100126318` | 20 | destructor | hidden | `COREMIDI_IN_DEV::~COREMIDI_IN_DEV()` | none (destructor) | none |
+| `0x10012632c` | 100 | method | hidden | `COREMIDI_IN_DEV::ICOREMIDI_IN_DEV(COREMIDI_IN_INIT_INFO*)` | — | 1. `COREMIDI_IN_INIT_INFO*` |
+| `0x100126390` | 172 | method | hidden | `COREMIDI_IN_DEV::Connect()` | — | none |
+| `0x10012643c` | 72 | method | hidden | `COREMIDI_IN_DEV::Disconnect()` | — | none |
+| `0x100126484` | 160 | method | hidden | `COREMIDI_IN_DEV::CheckConnection()` | — | none |
+| `0x100126524` | 204 | method | hidden | `COREMIDI_IN_DEV::GetPacketParts(void*, char, unsigned char*, char*, unsigned char*, int*)` | — | 1. `void*`<br>2. `char`<br>3. `unsigned char*`<br>4. `char*`<br>5. `unsigned char*`<br>6. `int*` |
+| `0x1001265f0` | 12 | Objective-C method | file-local | `-[NSWindow(FCExtensions) convertPointToScreenFCE:]` | `struct CGPoint` (layout: [CGPoint](record-layouts.md#layout-CGPoint)) | convertPointToScreenFCE: `struct CGPoint` (layout: [CGPoint](record-layouts.md#layout-CGPoint)) |
+| `0x1001265fc` | 12 | Objective-C method | file-local | `-[NSWindow(FCExtensions) convertPointFromScreenFCE:]` | `struct CGPoint` (layout: [CGPoint](record-layouts.md#layout-CGPoint)) | convertPointFromScreenFCE: `struct CGPoint` (layout: [CGPoint](record-layouts.md#layout-CGPoint)) |
+| `0x100126608` | 36 | Objective-C method | file-local | `-[NSWindow(FCExtensions) showHideWindow:]` | `void` | showHideWindow: `bool` |
+| `0x10012662c` | 292 | C++ function | hidden | `AdjustUndoMenuItem(EMENU, bool, bool, bool)` | — | 1. `EMENU` (layout: [EMENU](record-layouts.md#layout-EMENU))<br>2. `bool`<br>3. `bool`<br>4. `bool` |
+| `0x100126750` | 24 | C++ function | hidden | `ScrollViewStyleEnabled()` | — | none |
+| `0x100126768` | 4 | C++ function | hidden | `SetCutCopyPasteMenuEnabled(bool)` | — | 1. `bool` |
+| `0x10012676c` | 168 | C++ function | hidden | `AdjustItemsForMoveableModalDialog(EMENU, bool, unsigned int, EDLG*)` | — | 1. `EMENU` (layout: [EMENU](record-layouts.md#layout-EMENU))<br>2. `bool`<br>3. `unsigned int`<br>4. `EDLG*` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x100126814` | 88 | C++ function | hidden | `ShowToolsMenu(bool)` | — | 1. `bool` |
+| `0x10012686c` | 416 | C++ function | hidden | `AdjustEditPartMenu(EMENU)` | — | 1. `EMENU` (layout: [EMENU](record-layouts.md#layout-EMENU)) |
+| `0x100126a0c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_MENUHANDLER.CPP` | `void` | none |
 
 ## Data in binary order
 

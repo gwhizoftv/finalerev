@@ -13,6 +13,7 @@
 | Linkage | hidden 23, file-local 7 |
 | Main owners | (unqualified) 10, `LAYERATTS` 5, `CombineRestsOptionInactivater` 4, `eutil` 3, `eutil::Stopwatch` 3 |
 | Cold parts at the end of the code | 5 (180 bytes) |
+| Signatures | parameter types for 26, return types for 8; see [record layouts](record-layouts.md) |
 | Data placed here | 26 objects: file-local static 24, typeinfo 1, typeinfo name 1 |
 | Data bytes | 59 exact, plus at most 372 more |
 | Exception tables | 6 (184 bytes) |
@@ -21,38 +22,38 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10042b6f4` | 304 | method | hidden | `fcdlg::MusicSharingCopyLinkPage::OnMSG(unsigned int, long, long)` |
-| `0x10042b824` | 400 | method | hidden | `fcdlg::MusicSharingCopyLinkPage::OnCopyPublicLinkClicked()` |
-| `0x10042b9b4` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` |
-| `0x10042b9e8` | 184 | global variable initializer | file-local | `___cxx_global_var_init.20` |
-| `0x10042baa0` | 32 | qualified function | hidden | `eutil::GetUpTimeInMilliseconds()` |
-| `0x10042bac0` | 36 | qualified function | hidden | `eutil::GetUpTimeInTicks()` |
-| `0x10042bae4` | 4 | qualified function | hidden | `eutil::GetUpTimeInSeconds()` |
-| `0x10042bae8` | 8 | constructor | hidden | `eutil::Stopwatch::Stopwatch()` |
-| `0x10042baf0` | 36 | method | hidden | `eutil::Stopwatch::Start()` |
-| `0x10042bb14` | 84 | method | hidden | `eutil::Stopwatch::StopSeconds(bool) const` |
-| `0x10042bb68` | 352 | C++ function | hidden | `GetShowLayer(short, LAYERATTS const*)` |
-| `0x10042bcc8` | 24 | method | hidden | `LAYERATTS::LoadLayerAttributes(short)` |
-| `0x10042bce0` | 12 | C++ function | hidden | `GetCurrentLayer()` |
-| `0x10042bcec` | 24 | C++ function | hidden | `SetCurrentLayer(short)` |
-| `0x10042bd04` | 592 | C++ function | hidden | `LayerSwitch(short, unsigned short)` |
-| `0x10042bf54` | 84 | method | hidden | `ftool::FinaleTool::DoLayerChangePrepare(short)` |
-| `0x10042bfa8` | 64 | constructor | hidden | `LAYERATTS::LAYERATTS(short)` |
-| `0x10042bfe8` | 20 | method | hidden | `LAYERATTS::SaveLayerAttributes(short) const` |
-| `0x10042bffc` | 160 | method | hidden | `LAYERATTS::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` |
-| `0x10042c09c` | 144 | method | hidden | `LAYERATTS::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` |
-| `0x10042c12c` | 72 | qualified function | hidden | `LayerAttributesList::LoadLayerAttributesList()` |
-| `0x10042c174` | 204 | constructor | hidden | `CombineRestsOptionInactivater::CombineRestsOptionInactivater()` |
-| `0x10042c240` | 4 | constructor | hidden | `CombineRestsOptionInactivater::CombineRestsOptionInactivater()` |
-| `0x10042c244` | 200 | destructor | hidden | `CombineRestsOptionInactivater::~CombineRestsOptionInactivater()` |
-| `0x10042c30c` | 4 | destructor | hidden | `CombineRestsOptionInactivater::~CombineRestsOptionInactivater()` |
-| `0x10042c310` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10042c320` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10042c330` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10042c338` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x10042c340` | 596 | static initializer | file-local | `__GLOBAL__sub_I_LAYERS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10042b6f4` | 304 | method | hidden | `fcdlg::MusicSharingCopyLinkPage::OnMSG(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` |
+| `0x10042b824` | 400 | method | hidden | `fcdlg::MusicSharingCopyLinkPage::OnCopyPublicLinkClicked()` | — | none |
+| `0x10042b9b4` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` | — | none |
+| `0x10042b9e8` | 184 | global variable initializer | file-local | `___cxx_global_var_init.20` | `void` | none |
+| `0x10042baa0` | 32 | qualified function | hidden | `eutil::GetUpTimeInMilliseconds()` | — | none |
+| `0x10042bac0` | 36 | qualified function | hidden | `eutil::GetUpTimeInTicks()` | — | none |
+| `0x10042bae4` | 4 | qualified function | hidden | `eutil::GetUpTimeInSeconds()` | — | none |
+| `0x10042bae8` | 8 | constructor | hidden | `eutil::Stopwatch::Stopwatch()` | none (constructor) | none |
+| `0x10042baf0` | 36 | method | hidden | `eutil::Stopwatch::Start()` | — | none |
+| `0x10042bb14` | 84 | method | hidden | `eutil::Stopwatch::StopSeconds(bool) const` | — | 1. `bool`<br>qualifier `const` |
+| `0x10042bb68` | 352 | C++ function | hidden | `GetShowLayer(short, LAYERATTS const*)` | — | 1. `short`<br>2. `LAYERATTS const*` |
+| `0x10042bcc8` | 24 | method | hidden | `LAYERATTS::LoadLayerAttributes(short)` | — | 1. `short` |
+| `0x10042bce0` | 12 | C++ function | hidden | `GetCurrentLayer()` | — | none |
+| `0x10042bcec` | 24 | C++ function | hidden | `SetCurrentLayer(short)` | — | 1. `short` |
+| `0x10042bd04` | 592 | C++ function | hidden | `LayerSwitch(short, unsigned short)` | — | 1. `short`<br>2. `unsigned short` |
+| `0x10042bf54` | 84 | method | hidden | `ftool::FinaleTool::DoLayerChangePrepare(short)` | — | 1. `short` |
+| `0x10042bfa8` | 64 | constructor | hidden | `LAYERATTS::LAYERATTS(short)` | none (constructor) | 1. `short` |
+| `0x10042bfe8` | 20 | method | hidden | `LAYERATTS::SaveLayerAttributes(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x10042bffc` | 160 | method | hidden | `LAYERATTS::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void*`<br>3. `int&`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x10042c09c` | 144 | method | hidden | `LAYERATTS::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void const*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x10042c12c` | 72 | qualified function | hidden | `LayerAttributesList::LoadLayerAttributesList()` | — | none |
+| `0x10042c174` | 204 | constructor | hidden | `CombineRestsOptionInactivater::CombineRestsOptionInactivater()` | none (constructor) | none |
+| `0x10042c240` | 4 | constructor | hidden | `CombineRestsOptionInactivater::CombineRestsOptionInactivater()` | none (constructor) | none |
+| `0x10042c244` | 200 | destructor | hidden | `CombineRestsOptionInactivater::~CombineRestsOptionInactivater()` | none (destructor) | none |
+| `0x10042c30c` | 4 | destructor | hidden | `CombineRestsOptionInactivater::~CombineRestsOptionInactivater()` | none (destructor) | none |
+| `0x10042c310` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10042c320` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10042c330` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10042c338` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x10042c340` | 596 | static initializer | file-local | `__GLOBAL__sub_I_LAYERS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

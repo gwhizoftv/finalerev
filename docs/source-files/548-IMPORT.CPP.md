@@ -13,6 +13,7 @@
 | Linkage | hidden 9, file-local 12 |
 | Main owners | (unqualified) 20, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 18 (900 bytes) |
+| Signatures | parameter types for 11, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 22 |
 | Data bytes | 0 exact, plus at most 360 more |
 | Exception tables | 8 (332 bytes) |
@@ -21,29 +22,29 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1008fc760` | 56 | C++ function | hidden | `DoImportDocument(ENIGMAFILE&)` |
-| `0x1008fc798` | 1,236 | C++ function | hidden | `DoImportMusicXMLPlugin(void*)` |
-| `0x1008fcc6c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1008fcd08` | 372 | C++ function | hidden | `DoImportFolderMusicXMLPlugin()` |
-| `0x1008fce7c` | 372 | C++ function | hidden | `DoExportMusicXMLPlugin()` |
-| `0x1008fcff0` | 372 | C++ function | hidden | `DoExportLinkedPartsMusicXMLPlugin()` |
-| `0x1008fd164` | 372 | C++ function | hidden | `DoExportFolderMusicXMLPlugin()` |
-| `0x1008fd2d8` | 364 | C++ function | hidden | `DoPreferencesMusicXMLPlugin()` |
-| `0x1008fd444` | 364 | C++ function | hidden | `DoConvertSmartMusicFileMusicXMLPlugin()` |
-| `0x1008fd5b0` | 364 | C++ function | hidden | `DoConvertSmartMusicFolderMusicXMLPlugin()` |
-| `0x1008fd71c` | 24 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1008fd734` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1008fd744` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1008fd750` | 16 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1008fd760` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` |
-| `0x1008fd768` | 8 | C function | file-local | `_OUTLINED_FUNCTION_5` |
-| `0x1008fd770` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` |
-| `0x1008fd778` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` |
-| `0x1008fd780` | 8 | C function | file-local | `_OUTLINED_FUNCTION_8` |
-| `0x1008fd788` | 12 | C function | file-local | `_OUTLINED_FUNCTION_9` |
-| `0x1008fd794` | 596 | static initializer | file-local | `__GLOBAL__sub_I_IMPORT.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1008fc760` | 56 | C++ function | hidden | `DoImportDocument(ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x1008fc798` | 1,236 | C++ function | hidden | `DoImportMusicXMLPlugin(void*)` | — | 1. `void*` |
+| `0x1008fcc6c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1008fcd08` | 372 | C++ function | hidden | `DoImportFolderMusicXMLPlugin()` | — | none |
+| `0x1008fce7c` | 372 | C++ function | hidden | `DoExportMusicXMLPlugin()` | — | none |
+| `0x1008fcff0` | 372 | C++ function | hidden | `DoExportLinkedPartsMusicXMLPlugin()` | — | none |
+| `0x1008fd164` | 372 | C++ function | hidden | `DoExportFolderMusicXMLPlugin()` | — | none |
+| `0x1008fd2d8` | 364 | C++ function | hidden | `DoPreferencesMusicXMLPlugin()` | — | none |
+| `0x1008fd444` | 364 | C++ function | hidden | `DoConvertSmartMusicFileMusicXMLPlugin()` | — | none |
+| `0x1008fd5b0` | 364 | C++ function | hidden | `DoConvertSmartMusicFolderMusicXMLPlugin()` | — | none |
+| `0x1008fd71c` | 24 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1008fd734` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1008fd744` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1008fd750` | 16 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1008fd760` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — |
+| `0x1008fd768` | 8 | C function | file-local | `_OUTLINED_FUNCTION_5` | — | — |
+| `0x1008fd770` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` | — | — |
+| `0x1008fd778` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` | — | — |
+| `0x1008fd780` | 8 | C function | file-local | `_OUTLINED_FUNCTION_8` | — | — |
+| `0x1008fd788` | 12 | C function | file-local | `_OUTLINED_FUNCTION_9` | — | — |
+| `0x1008fd794` | 596 | static initializer | file-local | `__GLOBAL__sub_I_IMPORT.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

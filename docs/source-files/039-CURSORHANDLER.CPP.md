@@ -13,6 +13,8 @@
 | Linkage | hidden 4, file-local 12 |
 | Main owners | `FCRunPutFilePanel` 10, (unqualified) 6 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 15, return types for 11; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`FCRunPutFilePanel`](objective-c-classes.md#class-FCRunPutFilePanel) |
 | Data placed here | 23 objects: block data 1, file-local static 22 |
 | Data bytes | 0 exact, plus at most 408 more |
 | Exception tables | 2 (40 bytes) |
@@ -22,24 +24,24 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1000b6bd4` | 304 | C++ function | hidden | `FCDoGenericPutFileDialog(ENIGMAFILE&, FCFileDialogTypeInfoObject*, ENIGMAFILE const*, EFOLDER, FinUString const*)` |
-| `0x1000b6d04` | 248 | C++ function | hidden | `PrepareNSSavePanel(NSSavePanel*, ENIGMAFILE&, FCFileDialogTypeInfoObject*, ENIGMAFILE const*, EFOLDER, FinUString const*)` |
-| `0x1000b6dfc` | 80 | Objective-C method | file-local | `-[FCRunPutFilePanel dealloc]` |
-| `0x1000b6e4c` | 420 | Objective-C method | file-local | `-[FCRunPutFilePanel prepareForRunningPanel:fileTypes:defaultLoc:prompt:useThisPanelInstead:]` |
-| `0x1000b6ff0` | 12 | Objective-C method | file-local | `-[FCRunPutFilePanel nibName]` |
-| `0x1000b6ffc` | 212 | Objective-C method | file-local | `-[FCRunPutFilePanel run:fileTypes:]` |
-| `0x1000b70d0` | 184 | Objective-C method | file-local | `-[FCRunPutFilePanel onFileTypePopupChosen:]` |
-| `0x1000b7188` | 512 | Objective-C method | file-local | `-[FCRunPutFilePanel buildExtensionsAndPopup:]` |
-| `0x1000b7388` | 200 | block | file-local | `___45-[FCRunPutFilePanel buildExtensionsAndPopup:]_block_invoke` |
-| `0x1000b7450` | 16 | Objective-C method | file-local | `-[FCRunPutFilePanel savePanel]` |
-| `0x1000b7460` | 12 | Objective-C method | file-local | `-[FCRunPutFilePanel setSavePanel:]` |
-| `0x1000b746c` | 16 | Objective-C method | file-local | `-[FCRunPutFilePanel fileTypePopup]` |
-| `0x1000b747c` | 16 | Objective-C method | file-local | `-[FCRunPutFilePanel setFileTypePopup:]` |
-| `0x1000b748c` | 40 | C++ function | hidden | `EnterApp()` |
-| `0x1000b74b4` | 60 | C++ function | hidden | `AdjustCursor(EHPOINT const*)` |
-| `0x1000b74f0` | 592 | static initializer | file-local | `__GLOBAL__sub_I_CURSORHANDLER.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1000b6bd4` | 304 | C++ function | hidden | `FCDoGenericPutFileDialog(ENIGMAFILE&, FCFileDialogTypeInfoObject*, ENIGMAFILE const*, EFOLDER, FinUString const*)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `FCFileDialogTypeInfoObject*`<br>3. `ENIGMAFILE const*` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>4. `EFOLDER`<br>5. `FinUString const*` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1000b6d04` | 248 | C++ function | hidden | `PrepareNSSavePanel(NSSavePanel*, ENIGMAFILE&, FCFileDialogTypeInfoObject*, ENIGMAFILE const*, EFOLDER, FinUString const*)` | — | 1. `NSSavePanel*`<br>2. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>3. `FCFileDialogTypeInfoObject*`<br>4. `ENIGMAFILE const*` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>5. `EFOLDER`<br>6. `FinUString const*` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1000b6dfc` | 80 | Objective-C method | file-local | `-[FCRunPutFilePanel dealloc]` | `void` | none |
+| `0x1000b6e4c` | 420 | Objective-C method | file-local | `-[FCRunPutFilePanel prepareForRunningPanel:fileTypes:defaultLoc:prompt:useThisPanelInstead:]` | `void` | prepareForRunningPanel: `struct ENIGMAFILE *` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>fileTypes: `id`<br>defaultLoc: `id`<br>prompt: `const struct FinUString *` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>useThisPanelInstead: `id` |
+| `0x1000b6ff0` | 12 | Objective-C method | file-local | `-[FCRunPutFilePanel nibName]` | `id` | none |
+| `0x1000b6ffc` | 212 | Objective-C method | file-local | `-[FCRunPutFilePanel run:fileTypes:]` | `bool` | run: `struct ENIGMAFILE *` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>fileTypes: `id` |
+| `0x1000b70d0` | 184 | Objective-C method | file-local | `-[FCRunPutFilePanel onFileTypePopupChosen:]` | `void` | onFileTypePopupChosen: `id` |
+| `0x1000b7188` | 512 | Objective-C method | file-local | `-[FCRunPutFilePanel buildExtensionsAndPopup:]` | `void` | buildExtensionsAndPopup: `id` |
+| `0x1000b7388` | 200 | block | file-local | `___45-[FCRunPutFilePanel buildExtensionsAndPopup:]_block_invoke` | — | — |
+| `0x1000b7450` | 16 | Objective-C method | file-local | `-[FCRunPutFilePanel savePanel]` | `id` | none |
+| `0x1000b7460` | 12 | Objective-C method | file-local | `-[FCRunPutFilePanel setSavePanel:]` | `void` | setSavePanel: `id` |
+| `0x1000b746c` | 16 | Objective-C method | file-local | `-[FCRunPutFilePanel fileTypePopup]` | `id` | none |
+| `0x1000b747c` | 16 | Objective-C method | file-local | `-[FCRunPutFilePanel setFileTypePopup:]` | `void` | setFileTypePopup: `id` |
+| `0x1000b748c` | 40 | C++ function | hidden | `EnterApp()` | — | none |
+| `0x1000b74b4` | 60 | C++ function | hidden | `AdjustCursor(EHPOINT const*)` | — | 1. `EHPOINT const*` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x1000b74f0` | 592 | static initializer | file-local | `__GLOBAL__sub_I_CURSORHANDLER.CPP` | `void` | none |
 
 ## Data in binary order
 

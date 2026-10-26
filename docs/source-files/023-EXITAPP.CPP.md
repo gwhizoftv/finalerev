@@ -13,6 +13,7 @@
 | Linkage | hidden 2, file-local 3 |
 | Main owners | (unqualified) 4, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 2 (104 bytes) |
+| Signatures | parameter types for 4, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 61 objects: file-local static 60, qualified variable 1 |
 | Data bytes | 0 exact, plus at most 1,248 more |
 | Exception tables | 2 (40 bytes) |
@@ -21,13 +22,13 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100058bac` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x100058c48` | 476 | C++ function | hidden | `ExitApp()` |
-| `0x100058e24` | 220 | C++ function | hidden | `SaveCopyProtData()` |
-| `0x100058f00` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100058f10` | 2,112 | static initializer | file-local | `__GLOBAL__sub_I_EXITAPP.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100058bac` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x100058c48` | 476 | C++ function | hidden | `ExitApp()` | — | none |
+| `0x100058e24` | 220 | C++ function | hidden | `SaveCopyProtData()` | — | none |
+| `0x100058f00` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100058f10` | 2,112 | static initializer | file-local | `__GLOBAL__sub_I_EXITAPP.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 40, file-local 9 |
 | Main owners | (unqualified) 9, `edraw::StaffSystemInfo` 7, `InsertSymbolInfoListLib_Pre_26_2` 6, `FrozenSplit` 6, `LAYOPTLIB_Pre_26_2` 5 |
 | Cold parts at the end of the code | 12 (432 bytes) |
+| Signatures | parameter types for 41, return types for 4; see [record layouts](record-layouts.md) |
 | Data placed here | 41 objects: file-local static 22, function-local static 1, global 1, guard variable 1, typeinfo 5, typeinfo name 5, vtable 6 |
 | Data bytes | 618 exact, plus at most 448 more |
 | Exception tables | 8 (880 bytes) |
@@ -21,57 +22,57 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1006e7574` | 52 | constructor | hidden | `InsertSymbolInfoListLib_Pre_26_2::InsertSymbolInfoListLib_Pre_26_2()` |
-| `0x1006e75a8` | 212 | method | hidden | `InsertSymbolInfoListLib_Pre_26_2::SaveInsertSymbolInfoList() const` |
-| `0x1006e767c` | 528 | method | hidden | `InsertSymbolInfoListLib_Pre_26_2::ReadLibRecord(LIBFILE&)` |
-| `0x1006e788c` | 8 | method | hidden | `InsertSymbolInfoListLib_Pre_26_2::WriteLibRecord(LIBFILE&) const` |
-| `0x1006e7894` | 112 | method | hidden | `InsertSymbolInfoListLib_Pre_26_2::CloneLibPacket() const` |
-| `0x1006e7904` | 52 | method | hidden | `InsertSymbolInfoListLib_Pre_26_2::ReverseBytes()` |
-| `0x1006e7938` | 660 | method | hidden | `LAYOPTLIB_Pre_26_2::ReadLibRecord(LIBFILE&)` |
-| `0x1006e7bcc` | 8 | method | hidden | `LAYOPTLIB_Pre_26_2::WriteLibRecord(LIBFILE&) const` |
-| `0x1006e7bd4` | 68 | method | hidden | `LAYOPTLIB_Pre_26_2::CloneLibPacket() const` |
-| `0x1006e7c18` | 128 | method | hidden | `LAYOPTLIB_Pre_26_2::ReverseBytes()` |
-| `0x1006e7c98` | 328 | method | hidden | `LAYOPTLIB_Pre_26_2::SaveLayoutOptions() const` |
-| `0x1006e7de0` | 104 | method | hidden | `PAGEFORMATLIB_Pre_26_2::ReadLibRecord(LIBFILE&)` |
-| `0x1006e7e48` | 8 | method | hidden | `PAGEFORMATLIB_Pre_26_2::WriteLibRecord(LIBFILE&) const` |
-| `0x1006e7e50` | 76 | method | hidden | `PAGEFORMATLIB_Pre_26_2::CloneLibPacket() const` |
-| `0x1006e7e9c` | 8 | method | hidden | `PAGEFORMATLIB_Pre_26_2::ReverseBytes()` |
-| `0x1006e7ea4` | 204 | qualified function | hidden | `OLDPAGEFORMAT_1_Pre_26_2::ReverseBytes()` |
-| `0x1006e7f70` | 160 | method | hidden | `PAGEFORMATLIB2_Pre_26_2::ReadLibRecord(LIBFILE&)` |
-| `0x1006e8010` | 8 | method | hidden | `PAGEFORMATLIB2_Pre_26_2::WriteLibRecord(LIBFILE&) const` |
-| `0x1006e8018` | 76 | method | hidden | `PAGEFORMATLIB2_Pre_26_2::CloneLibPacket() const` |
-| `0x1006e8064` | 48 | method | hidden | `PAGEFORMATLIB2_Pre_26_2::ReverseBytes()` |
-| `0x1006e8094` | 104 | method | hidden | `EXTRACTPARTSINFOLIB_Pre_26_2::ReadLibRecord(LIBFILE&)` |
-| `0x1006e80fc` | 8 | method | hidden | `EXTRACTPARTSINFOLIB_Pre_26_2::WriteLibRecord(LIBFILE&) const` |
-| `0x1006e8104` | 88 | method | hidden | `EXTRACTPARTSINFOLIB_Pre_26_2::CloneLibPacket() const` |
-| `0x1006e815c` | 8 | method | hidden | `EXTRACTPARTSINFOLIB_Pre_26_2::ReverseBytes()` |
-| `0x1006e8164` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1006e8174` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1006e8184` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1006e818c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1006e8194` | 5,676 | method | hidden | `edraw::StaffSystemInfo::DrawStaffSystem(bool, bool)` |
-| `0x1006e97c0` | 480 | method | hidden | `edraw::StaffSystemInfo::DrawStaffSystemScreenOnlyItems(short, MSPEC const&)` |
-| `0x1006e99a0` | 1,104 | method | hidden | `edraw::StaffSystemInfo::CheckCautionaries(short, short, MSPEC const&, short, short, bool&, bool&)` |
-| `0x1006e9df0` | 172 | method | hidden | `edraw::StaffSystemInfo::DrawSlurAvoidingArticulations(short, short, bool)` |
-| `0x1006e9e9c` | 176 | method | hidden | `edraw::StaffSystemInfo::FirstValidIMT(short, short) const` |
-| `0x1006e9f4c` | 196 | method | hidden | `edraw::StaffSystemInfo::LastValidIMT(short, short) const` |
-| `0x1006ea010` | 1,068 | method | hidden | `edraw::StaffSystemInfo::DrawSlurAvoidingArticulationsForIMT(edraw::IMTREPORT&, bool)` |
-| `0x1006ea43c` | 312 | operator | hidden | `FinVector<ArticDrawData>::operator[](int)` |
-| `0x1006ea574` | 24 | method | hidden | `FrozenSplit::LoadFrozenSplit(short, short)` |
-| `0x1006ea58c` | 88 | constructor | hidden | `FrozenSplit::FrozenSplit(short, short)` |
-| `0x1006ea5e4` | 36 | method | hidden | `FrozenSplit::LoadFrozenSplit(short)` |
-| `0x1006ea608` | 32 | method | hidden | `FrozenSplit::SaveFrozenSplit(short) const` |
-| `0x1006ea628` | 20 | method | hidden | `FrozenSplit::SaveFrozenSplit(short, short) const` |
-| `0x1006ea63c` | 20 | method | hidden | `FrozenSplit::DeleteFrozenSplit(short)` |
-| `0x1006ea650` | 1,636 | method | hidden | `FinalethatStaffSystemInfoFirstAndLastValidIMTWorkTest::run(TestResult&)` |
-| `0x1006eacb4` | 108 | constructor | hidden | `FinalethatStaffSystemInfoFirstAndLastValidIMTWorkTest::FinalethatStaffSystemInfoFirstAndLastValidIMTWorkTest()` |
-| `0x1006ead20` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1006ead30` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1006ead40` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1006ead48` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1006ead50` | 632 | static initializer | file-local | `__GLOBAL__sub_I_DRAWSTAV.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1006e7574` | 52 | constructor | hidden | `InsertSymbolInfoListLib_Pre_26_2::InsertSymbolInfoListLib_Pre_26_2()` | none (constructor) | none |
+| `0x1006e75a8` | 212 | method | hidden | `InsertSymbolInfoListLib_Pre_26_2::SaveInsertSymbolInfoList() const` | — | none<br>qualifier `const` |
+| `0x1006e767c` | 528 | method | hidden | `InsertSymbolInfoListLib_Pre_26_2::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1006e788c` | 8 | method | hidden | `InsertSymbolInfoListLib_Pre_26_2::WriteLibRecord(LIBFILE&) const` | — | 1. `LIBFILE&`<br>qualifier `const` |
+| `0x1006e7894` | 112 | method | hidden | `InsertSymbolInfoListLib_Pre_26_2::CloneLibPacket() const` | — | none<br>qualifier `const` |
+| `0x1006e7904` | 52 | method | hidden | `InsertSymbolInfoListLib_Pre_26_2::ReverseBytes()` | — | none |
+| `0x1006e7938` | 660 | method | hidden | `LAYOPTLIB_Pre_26_2::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1006e7bcc` | 8 | method | hidden | `LAYOPTLIB_Pre_26_2::WriteLibRecord(LIBFILE&) const` | — | 1. `LIBFILE&`<br>qualifier `const` |
+| `0x1006e7bd4` | 68 | method | hidden | `LAYOPTLIB_Pre_26_2::CloneLibPacket() const` | — | none<br>qualifier `const` |
+| `0x1006e7c18` | 128 | method | hidden | `LAYOPTLIB_Pre_26_2::ReverseBytes()` | — | none |
+| `0x1006e7c98` | 328 | method | hidden | `LAYOPTLIB_Pre_26_2::SaveLayoutOptions() const` | — | none<br>qualifier `const` |
+| `0x1006e7de0` | 104 | method | hidden | `PAGEFORMATLIB_Pre_26_2::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1006e7e48` | 8 | method | hidden | `PAGEFORMATLIB_Pre_26_2::WriteLibRecord(LIBFILE&) const` | — | 1. `LIBFILE&`<br>qualifier `const` |
+| `0x1006e7e50` | 76 | method | hidden | `PAGEFORMATLIB_Pre_26_2::CloneLibPacket() const` | — | none<br>qualifier `const` |
+| `0x1006e7e9c` | 8 | method | hidden | `PAGEFORMATLIB_Pre_26_2::ReverseBytes()` | — | none |
+| `0x1006e7ea4` | 204 | qualified function | hidden | `OLDPAGEFORMAT_1_Pre_26_2::ReverseBytes()` | — | none |
+| `0x1006e7f70` | 160 | method | hidden | `PAGEFORMATLIB2_Pre_26_2::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1006e8010` | 8 | method | hidden | `PAGEFORMATLIB2_Pre_26_2::WriteLibRecord(LIBFILE&) const` | — | 1. `LIBFILE&`<br>qualifier `const` |
+| `0x1006e8018` | 76 | method | hidden | `PAGEFORMATLIB2_Pre_26_2::CloneLibPacket() const` | — | none<br>qualifier `const` |
+| `0x1006e8064` | 48 | method | hidden | `PAGEFORMATLIB2_Pre_26_2::ReverseBytes()` | — | none |
+| `0x1006e8094` | 104 | method | hidden | `EXTRACTPARTSINFOLIB_Pre_26_2::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1006e80fc` | 8 | method | hidden | `EXTRACTPARTSINFOLIB_Pre_26_2::WriteLibRecord(LIBFILE&) const` | — | 1. `LIBFILE&`<br>qualifier `const` |
+| `0x1006e8104` | 88 | method | hidden | `EXTRACTPARTSINFOLIB_Pre_26_2::CloneLibPacket() const` | — | none<br>qualifier `const` |
+| `0x1006e815c` | 8 | method | hidden | `EXTRACTPARTSINFOLIB_Pre_26_2::ReverseBytes()` | — | none |
+| `0x1006e8164` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1006e8174` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1006e8184` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1006e818c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1006e8194` | 5,676 | method | hidden | `edraw::StaffSystemInfo::DrawStaffSystem(bool, bool)` | — | 1. `bool`<br>2. `bool` |
+| `0x1006e97c0` | 480 | method | hidden | `edraw::StaffSystemInfo::DrawStaffSystemScreenOnlyItems(short, MSPEC const&)` | — | 1. `short`<br>2. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC)) |
+| `0x1006e99a0` | 1,104 | method | hidden | `edraw::StaffSystemInfo::CheckCautionaries(short, short, MSPEC const&, short, short, bool&, bool&)` | — | 1. `short`<br>2. `short`<br>3. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>4. `short`<br>5. `short`<br>6. `bool&`<br>7. `bool&` |
+| `0x1006e9df0` | 172 | method | hidden | `edraw::StaffSystemInfo::DrawSlurAvoidingArticulations(short, short, bool)` | — | 1. `short`<br>2. `short`<br>3. `bool` |
+| `0x1006e9e9c` | 176 | method | hidden | `edraw::StaffSystemInfo::FirstValidIMT(short, short) const` | — | 1. `short`<br>2. `short`<br>qualifier `const` |
+| `0x1006e9f4c` | 196 | method | hidden | `edraw::StaffSystemInfo::LastValidIMT(short, short) const` | — | 1. `short`<br>2. `short`<br>qualifier `const` |
+| `0x1006ea010` | 1,068 | method | hidden | `edraw::StaffSystemInfo::DrawSlurAvoidingArticulationsForIMT(edraw::IMTREPORT&, bool)` | — | 1. `edraw::IMTREPORT&`<br>2. `bool` |
+| `0x1006ea43c` | 312 | operator | hidden | `FinVector<ArticDrawData>::operator[](int)` | — | 1. `int` |
+| `0x1006ea574` | 24 | method | hidden | `FrozenSplit::LoadFrozenSplit(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1006ea58c` | 88 | constructor | hidden | `FrozenSplit::FrozenSplit(short, short)` | none (constructor) | 1. `short`<br>2. `short` |
+| `0x1006ea5e4` | 36 | method | hidden | `FrozenSplit::LoadFrozenSplit(short)` | — | 1. `short` |
+| `0x1006ea608` | 32 | method | hidden | `FrozenSplit::SaveFrozenSplit(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x1006ea628` | 20 | method | hidden | `FrozenSplit::SaveFrozenSplit(short, short) const` | — | 1. `short`<br>2. `short`<br>qualifier `const` |
+| `0x1006ea63c` | 20 | method | hidden | `FrozenSplit::DeleteFrozenSplit(short)` | — | 1. `short` |
+| `0x1006ea650` | 1,636 | method | hidden | `FinalethatStaffSystemInfoFirstAndLastValidIMTWorkTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1006eacb4` | 108 | constructor | hidden | `FinalethatStaffSystemInfoFirstAndLastValidIMTWorkTest::FinalethatStaffSystemInfoFirstAndLastValidIMTWorkTest()` | none (constructor) | none |
+| `0x1006ead20` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1006ead30` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1006ead40` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1006ead48` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1006ead50` | 632 | static initializer | file-local | `__GLOBAL__sub_I_DRAWSTAV.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

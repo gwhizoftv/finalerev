@@ -13,6 +13,7 @@
 | Linkage | hidden 6, file-local 2 |
 | Main owners | (unqualified) 7, `std::__1::set<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::less<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>, std::__1::allocator<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 8, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 23 objects: file-local static 23 |
 | Data bytes | 0 exact, plus at most 352 more |
 | Exception tables | 0 (0 bytes) |
@@ -21,16 +22,16 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10070ed28` | 40 | library | file-local | `std::__1::set<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::less<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>, std::__1::allocator<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::~set()` |
-| `0x10070ed50` | 12 | C++ function | hidden | `GetLogAsserts()` |
-| `0x10070ed5c` | 12 | C++ function | hidden | `SetLogAsserts(bool)` |
-| `0x10070ed68` | 12 | C++ function | hidden | `GetAssertLevel()` |
-| `0x10070ed74` | 20 | C++ function | hidden | `SetAssertLevel(ASSERT_LEVEL)` |
-| `0x10070ed88` | 60 | C++ function | hidden | `RestoreDisabledAsserts()` |
-| `0x10070edc4` | 92 | C++ function | hidden | `CallFinDebugger(char const*, int)` |
-| `0x10070ee20` | 520 | static initializer | file-local | `__GLOBAL__sub_I_FinAssert.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10070ed28` | 40 | library | file-local | `std::__1::set<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::less<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>, std::__1::allocator<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::~set()` | — | none |
+| `0x10070ed50` | 12 | C++ function | hidden | `GetLogAsserts()` | — | none |
+| `0x10070ed5c` | 12 | C++ function | hidden | `SetLogAsserts(bool)` | — | 1. `bool` |
+| `0x10070ed68` | 12 | C++ function | hidden | `GetAssertLevel()` | — | none |
+| `0x10070ed74` | 20 | C++ function | hidden | `SetAssertLevel(ASSERT_LEVEL)` | — | 1. `ASSERT_LEVEL` |
+| `0x10070ed88` | 60 | C++ function | hidden | `RestoreDisabledAsserts()` | — | none |
+| `0x10070edc4` | 92 | C++ function | hidden | `CallFinDebugger(char const*, int)` | — | 1. `char const*`<br>2. `int` |
+| `0x10070ee20` | 520 | static initializer | file-local | `__GLOBAL__sub_I_FinAssert.cpp` | `void` | none |
 
 ## Data in binary order
 

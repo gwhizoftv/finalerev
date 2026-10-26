@@ -13,6 +13,7 @@
 | Linkage | hidden 10, file-local 2 |
 | Main owners | `fcdlg::HPProgressDlg` 8, (unqualified) 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 11, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 29 objects: file-local static 21, function-local static 2, guard variable 2, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 664 exact, plus at most 1,072 more |
 | Exception tables | 4 (260 bytes) |
@@ -21,20 +22,20 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1002240e0` | 160 | C++ function | hidden | `HPProgressCallBack(humanplayback::ProgressStage, double)` |
-| `0x100224180` | 148 | method | hidden | `fcdlg::HPProgressDlg::GetInstance()` |
-| `0x100224214` | 252 | method | hidden | `fcdlg::HPProgressDlg::ShowWindow(bool)` |
-| `0x100224310` | 972 | method | hidden | `fcdlg::HPProgressDlg::SetProgress(humanplayback::ProgressStage, double)` |
-| `0x1002246dc` | 216 | method | hidden | `fcdlg::HPProgressDlg::OnInitDialog()` |
-| `0x1002247b4` | 36 | method | hidden | `fcdlg::HPProgressDlg::OnWM_COMMAND(int, int, long, long)` |
-| `0x1002247d8` | 556 | method | hidden | `fcdlg::HPProgressDlg::SetTextAndPosition(FinUString const&, double)` |
-| `0x100224a04` | 188 | method | hidden | `fcdlg::HPProgressDlg::AddToPosition(double)` |
-| `0x100224ac0` | 104 | method | hidden | `fcdlg::HPProgressDlg::UpdateUIElements(bool)` |
-| `0x100224b28` | 12 | C++ function | hidden | `GetHPProgCallback()` |
-| `0x100224b34` | 56 | C function | file-local | `___cxx_global_array_dtor` |
-| `0x100224b6c` | 1,692 | static initializer | file-local | `__GLOBAL__sub_I_HPProgressBar.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1002240e0` | 160 | C++ function | hidden | `HPProgressCallBack(humanplayback::ProgressStage, double)` | — | 1. `humanplayback::ProgressStage`<br>2. `double` |
+| `0x100224180` | 148 | method | hidden | `fcdlg::HPProgressDlg::GetInstance()` | — | none |
+| `0x100224214` | 252 | method | hidden | `fcdlg::HPProgressDlg::ShowWindow(bool)` | — | 1. `bool` |
+| `0x100224310` | 972 | method | hidden | `fcdlg::HPProgressDlg::SetProgress(humanplayback::ProgressStage, double)` | — | 1. `humanplayback::ProgressStage`<br>2. `double` |
+| `0x1002246dc` | 216 | method | hidden | `fcdlg::HPProgressDlg::OnInitDialog()` | — | none |
+| `0x1002247b4` | 36 | method | hidden | `fcdlg::HPProgressDlg::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1002247d8` | 556 | method | hidden | `fcdlg::HPProgressDlg::SetTextAndPosition(FinUString const&, double)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `double` |
+| `0x100224a04` | 188 | method | hidden | `fcdlg::HPProgressDlg::AddToPosition(double)` | — | 1. `double` |
+| `0x100224ac0` | 104 | method | hidden | `fcdlg::HPProgressDlg::UpdateUIElements(bool)` | — | 1. `bool` |
+| `0x100224b28` | 12 | C++ function | hidden | `GetHPProgCallback()` | — | none |
+| `0x100224b34` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — |
+| `0x100224b6c` | 1,692 | static initializer | file-local | `__GLOBAL__sub_I_HPProgressBar.cpp` | `void` | none |
 
 ## Data in binary order
 

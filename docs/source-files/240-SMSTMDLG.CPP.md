@@ -13,6 +13,7 @@
 | Linkage | hidden 14, file-local 12 |
 | Main owners | `edlg::StemConnectionEditStuff` 9, `edlg` 8, (unqualified) 5, `edlg::StemConnectionSelectDialog` 3, `StemConnectionList` 1 |
 | Cold parts at the end of the code | 12 (432 bytes) |
+| Signatures | parameter types for 22, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 23 objects: file-local static 22, qualified variable 1 |
 | Data bytes | 0 exact, plus at most 368 more |
 | Exception tables | 8 (632 bytes) |
@@ -21,34 +22,34 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100428b4c` | 112 | namespace function | hidden | `edlg::StemConnectionDialog(EWND)` |
-| `0x100428bbc` | 424 | method | hidden | `edlg::StemConnectionSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` |
-| `0x100428d64` | 456 | namespace function | file-local | `edlg::DoBetterStemConnectionsDialog(EWND, short, bool)` |
-| `0x100428f2c` | 88 | method | hidden | `StemConnectionList::DuplicateStemConnection(int)` |
-| `0x100428f84` | 372 | method | hidden | `edlg::StemConnectionEditStuff::SetStemConnectionDlgItems(int)` |
-| `0x1004290f8` | 340 | method | hidden | `edlg::StemConnectionEditStuff::GetStemConnectionDlgItems(int)` |
-| `0x10042924c` | 832 | method | hidden | `edlg::StemConnectionEditStuff::InitBetterStemConnectionsDialog()` |
-| `0x10042958c` | 372 | namespace function | file-local | `edlg::EditFrameProc(ECNTL, unsigned int, long, long, void*)` |
-| `0x100429700` | 200 | method | hidden | `edlg::StemConnectionEditStuff::PaintEditFrame(ECNTL)` |
-| `0x1004297c8` | 1,936 | method | hidden | `edlg::StemConnectionEditStuff::PaintEditFrameGuts(ECNTL, EDC)` |
-| `0x100429f58` | 1,820 | method | hidden | `edlg::StemConnectionEditStuff::DrawDashedGuidesAndBuildHitTestRects(EHRECT const&, int, int, short)` |
-| `0x10042a674` | 280 | namespace function | file-local | `edlg::NoteheadEntryCallBack(int, Efix32BoundRect const&, Efix32BoundRect const&, bool, Efix32BoundRect const*)` |
-| `0x10042a78c` | 68 | method | hidden | `edlg::StemConnectionEditStuff::CommitEditText()` |
-| `0x10042a7d0` | 152 | method | hidden | `edlg::StemConnectionEditStuff::NewViewPercent(short)` |
-| `0x10042a868` | 16 | method | hidden | `edlg::StemConnectionSelectDialog::SetWindowZoom(int)` |
-| `0x10042a878` | 16 | method | hidden | `edlg::StemConnectionSelectDialog::GetWindowZoom() const` |
-| `0x10042a888` | 2,020 | namespace function | file-local | `edlg::StemConnectionBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x10042b06c` | 192 | constructor | hidden | `edlg::StemConnectionEditStuff::StemConnectionEditStuff()` |
-| `0x10042b12c` | 96 | namespace function | file-local | `edlg::StemOriginDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` |
-| `0x10042b18c` | 368 | namespace function | file-local | `edlg::StemUpDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` |
-| `0x10042b2fc` | 376 | namespace function | file-local | `edlg::StemDownDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` |
-| `0x10042b474` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10042b484` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10042b494` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10042b49c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x10042b4a4` | 592 | static initializer | file-local | `__GLOBAL__sub_I_SMSTMDLG.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100428b4c` | 112 | namespace function | hidden | `edlg::StemConnectionDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x100428bbc` | 424 | method | hidden | `edlg::StemConnectionSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` | — | 1. `SelectionDialogItem&`<br>2. `bool` |
+| `0x100428d64` | 456 | namespace function | file-local | `edlg::DoBetterStemConnectionsDialog(EWND, short, bool)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `bool` |
+| `0x100428f2c` | 88 | method | hidden | `StemConnectionList::DuplicateStemConnection(int)` | — | 1. `int` |
+| `0x100428f84` | 372 | method | hidden | `edlg::StemConnectionEditStuff::SetStemConnectionDlgItems(int)` | — | 1. `int` |
+| `0x1004290f8` | 340 | method | hidden | `edlg::StemConnectionEditStuff::GetStemConnectionDlgItems(int)` | — | 1. `int` |
+| `0x10042924c` | 832 | method | hidden | `edlg::StemConnectionEditStuff::InitBetterStemConnectionsDialog()` | — | none |
+| `0x10042958c` | 372 | namespace function | file-local | `edlg::EditFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100429700` | 200 | method | hidden | `edlg::StemConnectionEditStuff::PaintEditFrame(ECNTL)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL)) |
+| `0x1004297c8` | 1,936 | method | hidden | `edlg::StemConnectionEditStuff::PaintEditFrameGuts(ECNTL, EDC)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EDC` (layout: [EDC](record-layouts.md#layout-EDC)) |
+| `0x100429f58` | 1,820 | method | hidden | `edlg::StemConnectionEditStuff::DrawDashedGuidesAndBuildHitTestRects(EHRECT const&, int, int, short)` | — | 1. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>2. `int`<br>3. `int`<br>4. `short` |
+| `0x10042a674` | 280 | namespace function | file-local | `edlg::NoteheadEntryCallBack(int, Efix32BoundRect const&, Efix32BoundRect const&, bool, Efix32BoundRect const*)` | — | 1. `int`<br>2. `Efix32BoundRect const&`<br>3. `Efix32BoundRect const&`<br>4. `bool`<br>5. `Efix32BoundRect const*` |
+| `0x10042a78c` | 68 | method | hidden | `edlg::StemConnectionEditStuff::CommitEditText()` | — | none |
+| `0x10042a7d0` | 152 | method | hidden | `edlg::StemConnectionEditStuff::NewViewPercent(short)` | — | 1. `short` |
+| `0x10042a868` | 16 | method | hidden | `edlg::StemConnectionSelectDialog::SetWindowZoom(int)` | — | 1. `int` |
+| `0x10042a878` | 16 | method | hidden | `edlg::StemConnectionSelectDialog::GetWindowZoom() const` | — | none<br>qualifier `const` |
+| `0x10042a888` | 2,020 | namespace function | file-local | `edlg::StemConnectionBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x10042b06c` | 192 | constructor | hidden | `edlg::StemConnectionEditStuff::StemConnectionEditStuff()` | none (constructor) | none |
+| `0x10042b12c` | 96 | namespace function | file-local | `edlg::StemOriginDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>11. `void*`<br>12. `short` |
+| `0x10042b18c` | 368 | namespace function | file-local | `edlg::StemUpDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>11. `void*`<br>12. `short` |
+| `0x10042b2fc` | 376 | namespace function | file-local | `edlg::StemDownDragProc(ECNTL, EHPOINT const&, EHPOINT const&, int, int, int, int, int, int, EHRECT const&, void*, short)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>11. `void*`<br>12. `short` |
+| `0x10042b474` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10042b484` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10042b494` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10042b49c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x10042b4a4` | 592 | static initializer | file-local | `__GLOBAL__sub_I_SMSTMDLG.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

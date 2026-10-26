@@ -13,6 +13,7 @@
 | Linkage | hidden 3, file-local 1 |
 | Main owners | (unqualified) 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 4, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 1 object: file-local static 1 |
 | Data bytes | 0 exact, plus at most 24 more |
 | Exception tables | 0 (0 bytes) |
@@ -21,12 +22,12 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1001d4560` | 52 | C++ function | hidden | `DecimalToLocal(FinUString&)` |
-| `0x1001d4594` | 76 | C++ function | hidden | `DecimalToLocal(char*)` |
-| `0x1001d45e0` | 80 | C++ function | hidden | `LocalToDecimal(char*)` |
-| `0x1001d4630` | 68 | static initializer | file-local | `__GLOBAL__sub_I_INTERNTL.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1001d4560` | 52 | C++ function | hidden | `DecimalToLocal(FinUString&)` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1001d4594` | 76 | C++ function | hidden | `DecimalToLocal(char*)` | — | 1. `char*` |
+| `0x1001d45e0` | 80 | C++ function | hidden | `LocalToDecimal(char*)` | — | 1. `char*` |
+| `0x1001d4630` | 68 | static initializer | file-local | `__GLOBAL__sub_I_INTERNTL.CPP` | `void` | none |
 
 ## Data in binary order
 

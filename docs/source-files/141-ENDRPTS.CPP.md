@@ -13,6 +13,7 @@
 | Linkage | hidden 1, file-local 7 |
 | Main owners | (unqualified) 5, `edlg` 3 |
 | Cold parts at the end of the code | 3 (108 bytes) |
+| Signatures | parameter types for 4, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 22 |
 | Data bytes | 0 exact, plus at most 360 more |
 | Exception tables | 2 (80 bytes) |
@@ -21,16 +22,16 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10026a604` | 128 | namespace function | hidden | `edlg::RepeatEndingDialog(EWND)` |
-| `0x10026a684` | 968 | namespace function | file-local | `edlg::RepeatEndingBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x10026aa4c` | 928 | namespace function | file-local | `edlg::InitRepeatEndingDialog(EDLG, bool)` |
-| `0x10026adec` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10026adfc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10026ae0c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10026ae14` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x10026ae1c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_ENDRPTS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10026a604` | 128 | namespace function | hidden | `edlg::RepeatEndingDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x10026a684` | 968 | namespace function | file-local | `edlg::RepeatEndingBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x10026aa4c` | 928 | namespace function | file-local | `edlg::InitRepeatEndingDialog(EDLG, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `bool` |
+| `0x10026adec` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10026adfc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10026ae0c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10026ae14` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x10026ae1c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_ENDRPTS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

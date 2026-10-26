@@ -13,6 +13,7 @@
 | Linkage | hidden 13, file-local 2 |
 | Main owners | `fcdlg::FCMusicSpacingPartsDlg` 8, `std::__1::__tree<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::__map_value_compare<short, std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>>>` 3, `DocumentFontContextMap` 2, `std::__1::map<short, std::__1::shared_ptr<IDocumentFontContext>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::shared_ptr<IDocumentFontContext>>>>` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 2 (128 bytes) |
+| Signatures | parameter types for 15, return types for 7; see [record layouts](record-layouts.md) |
 | Data placed here | 5 objects: qualified variable 1, static member 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 673 exact, plus at most 32 more |
 | Exception tables | 3 (144 bytes) |
@@ -21,23 +22,23 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100a732b4` | 176 | constructor | hidden | `fcdlg::FCMusicSpacingPartsDlg::FCMusicSpacingPartsDlg(EWND)` |
-| `0x100a73364` | 4 | constructor | hidden | `fcdlg::FCMusicSpacingPartsDlg::FCMusicSpacingPartsDlg(EWND)` |
-| `0x100a73368` | 48 | destructor | hidden | `fcdlg::FCMusicSpacingPartsDlg::~FCMusicSpacingPartsDlg()` |
-| `0x100a73398` | 52 | destructor | hidden | `fcdlg::FCMusicSpacingPartsDlg::~FCMusicSpacingPartsDlg()` |
-| `0x100a733cc` | 80 | method | hidden | `fcdlg::FCMusicSpacingPartsDlg::OnWM_COMMAND(int, int, long, long)` |
-| `0x100a7341c` | 216 | method | hidden | `fcdlg::FCMusicSpacingPartsDlg::OnInitDialog()` |
-| `0x100a734f4` | 888 | method | hidden | `fcdlg::FCMusicSpacingPartsDlg::OnOK()` |
-| `0x100a7386c` | 4 | method | hidden | `fcdlg::FCMusicSpacingPartsDlg::DoDataExchange(void*)` |
-| `0x100a73870` | 40 | library | file-local | `std::__1::map<short, std::__1::shared_ptr<IDocumentFontContext>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::shared_ptr<IDocumentFontContext>>>>::~map()` |
-| `0x100a73898` | 236 | method | hidden | `DocumentFontContextMap::createContext(short)` |
-| `0x100a73984` | 44 | method | hidden | `DocumentFontContextMap::deleteContext(short)` |
-| `0x100a739b0` | 208 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::__tree_node<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::__map_value_compare<short, std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>>>::__emplace_unique_key_args<short, std::__1::piecewise_construct_t const&, std::__1::tuple<short const&>, std::__1::tuple<>>(short const&, std::__1::piecewise_construct_t const&, std::__1::tuple<short const&>&&, std::__1::tuple<>&&)` |
-| `0x100a73a80` | 96 | library | hidden | `unsigned long std::__1::__tree<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::__map_value_compare<short, std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>>>::__erase_unique<short>(short const&)` |
-| `0x100a73ae0` | 156 | library | hidden | `std::__1::__tree<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::__map_value_compare<short, std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>>>::erase(std::__1::__tree_const_iterator<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::__tree_node<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, void*>*, long>)` |
-| `0x100a73b7c` | 44 | static initializer | file-local | `__GLOBAL__sub_I_DocumentFontContextMap.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100a732b4` | 176 | constructor | hidden | `fcdlg::FCMusicSpacingPartsDlg::FCMusicSpacingPartsDlg(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x100a73364` | 4 | constructor | hidden | `fcdlg::FCMusicSpacingPartsDlg::FCMusicSpacingPartsDlg(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x100a73368` | 48 | destructor | hidden | `fcdlg::FCMusicSpacingPartsDlg::~FCMusicSpacingPartsDlg()` | none (destructor) | none |
+| `0x100a73398` | 52 | destructor | hidden | `fcdlg::FCMusicSpacingPartsDlg::~FCMusicSpacingPartsDlg()` | none (destructor) | none |
+| `0x100a733cc` | 80 | method | hidden | `fcdlg::FCMusicSpacingPartsDlg::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100a7341c` | 216 | method | hidden | `fcdlg::FCMusicSpacingPartsDlg::OnInitDialog()` | — | none |
+| `0x100a734f4` | 888 | method | hidden | `fcdlg::FCMusicSpacingPartsDlg::OnOK()` | — | none |
+| `0x100a7386c` | 4 | method | hidden | `fcdlg::FCMusicSpacingPartsDlg::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x100a73870` | 40 | library | file-local | `std::__1::map<short, std::__1::shared_ptr<IDocumentFontContext>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::shared_ptr<IDocumentFontContext>>>>::~map()` | — | none |
+| `0x100a73898` | 236 | method | hidden | `DocumentFontContextMap::createContext(short)` | — | 1. `short` |
+| `0x100a73984` | 44 | method | hidden | `DocumentFontContextMap::deleteContext(short)` | — | 1. `short` |
+| `0x100a739b0` | 208 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::__tree_node<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::__map_value_compare<short, std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>>>::__emplace_unique_key_args<short, std::__1::piecewise_construct_t const&, std::__1::tuple<short const&>, std::__1::tuple<>>(short const&, std::__1::piecewise_construct_t const&, std::__1::tuple<short const&>&&, std::__1::tuple<>&&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::__tree_node<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, void*>*, long>, bool>` | 1. `short const&`<br>2. `std::__1::piecewise_construct_t const&`<br>3. `std::__1::tuple<short const&>&&`<br>4. `std::__1::tuple<>&&` |
+| `0x100a73a80` | 96 | library | hidden | `unsigned long std::__1::__tree<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::__map_value_compare<short, std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>>>::__erase_unique<short>(short const&)` | `unsigned long` | 1. `short const&` |
+| `0x100a73ae0` | 156 | library | hidden | `std::__1::__tree<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::__map_value_compare<short, std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::less<short>, true>, std::__1::allocator<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>>>::erase(std::__1::__tree_const_iterator<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::__tree_node<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, void*>*, long>)` | — | 1. `std::__1::__tree_const_iterator<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, std::__1::__tree_node<std::__1::__value_type<short, std::__1::shared_ptr<IDocumentFontContext>>, void*>*, long>` |
+| `0x100a73b7c` | 44 | static initializer | file-local | `__GLOBAL__sub_I_DocumentFontContextMap.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

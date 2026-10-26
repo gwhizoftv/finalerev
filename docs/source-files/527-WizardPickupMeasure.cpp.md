@@ -13,6 +13,7 @@
 | Linkage | hidden 6, file-local 1 |
 | Main owners | (unqualified) 3, `WizardPickupMeasure` 2, `FinaleSetupPickupMeasInDocTest` 2 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Signatures | parameter types for 7, return types for 3; see [record layouts](record-layouts.md) |
 | Data placed here | 23 objects: file-local static 21, global 1, vtable 1 |
 | Data bytes | 40 exact, plus at most 360 more |
 | Exception tables | 2 (64 bytes) |
@@ -21,15 +22,15 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100889e88` | 24 | C++ function | hidden | `CreateEnigmaDatabases()` |
-| `0x100889ea0` | 44 | C++ function | hidden | `DestroyEnigmaDatabases()` |
-| `0x100889ecc` | 16 | constructor | hidden | `WizardPickupMeasure::WizardPickupMeasure()` |
-| `0x100889edc` | 64 | method | hidden | `WizardPickupMeasure::SetupPickupMeasInDoc() const` |
-| `0x100889f1c` | 484 | method | hidden | `FinaleSetupPickupMeasInDocTest::run(TestResult&)` |
-| `0x10088a100` | 108 | constructor | hidden | `FinaleSetupPickupMeasInDocTest::FinaleSetupPickupMeasInDocTest()` |
-| `0x10088a16c` | 580 | static initializer | file-local | `__GLOBAL__sub_I_WizardPickupMeasure.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100889e88` | 24 | C++ function | hidden | `CreateEnigmaDatabases()` | — | none |
+| `0x100889ea0` | 44 | C++ function | hidden | `DestroyEnigmaDatabases()` | — | none |
+| `0x100889ecc` | 16 | constructor | hidden | `WizardPickupMeasure::WizardPickupMeasure()` | none (constructor) | none |
+| `0x100889edc` | 64 | method | hidden | `WizardPickupMeasure::SetupPickupMeasInDoc() const` | — | none<br>qualifier `const` |
+| `0x100889f1c` | 484 | method | hidden | `FinaleSetupPickupMeasInDocTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10088a100` | 108 | constructor | hidden | `FinaleSetupPickupMeasInDocTest::FinaleSetupPickupMeasInDocTest()` | none (constructor) | none |
+| `0x10088a16c` | 580 | static initializer | file-local | `__GLOBAL__sub_I_WizardPickupMeasure.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

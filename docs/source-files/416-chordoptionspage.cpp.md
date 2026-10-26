@@ -13,6 +13,7 @@
 | Linkage | hidden 25, file-local 9 |
 | Main owners | (unqualified) 14, `fcdlg::FCChordOptionsPage` 14, `edlg` 2, `std::__1::map<int, ChordAccidentalType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, ChordAccidentalType>>>` 2, `std::__1` 1 |
 | Cold parts at the end of the code | 6 (216 bytes) |
+| Signatures | parameter types for 30, return types for 6; see [record layouts](record-layouts.md) |
 | Data placed here | 31 objects: file-local static 27, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 757 exact, plus at most 404 more |
 | Exception tables | 5 (252 bytes) |
@@ -21,42 +22,42 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1006f7064` | 12 | C++ function | hidden | `GetDoBookmarksToMarkers()` |
-| `0x1006f7070` | 12 | C++ function | hidden | `SetDoBookmarksToMarkers(bool)` |
-| `0x1006f707c` | 12 | C++ function | hidden | `GetMIDIExportFormat()` |
-| `0x1006f7088` | 12 | C++ function | hidden | `SetMIDIExportFormat(MidiFileType)` |
-| `0x1006f7094` | 12 | C++ function | hidden | `GetShowMIDIExportDlgOnSave()` |
-| `0x1006f70a0` | 12 | C++ function | hidden | `SetShowMIDIExportDlgOnSave(bool)` |
-| `0x1006f70ac` | 12 | C++ function | hidden | `GetUseMeasRangeForMIDIExport()` |
-| `0x1006f70b8` | 12 | C++ function | hidden | `SetUseMeasRangeForMIDIExport(bool)` |
-| `0x1006f70c4` | 160 | C++ function | hidden | `GetWriteMidiFileOptions(EWND, WRITE_MIDI_FILE_OPTS&, bool)` |
-| `0x1006f7164` | 116 | namespace function | hidden | `edlg::MidiFileTypeDialog(EWND)` |
-| `0x1006f71d8` | 524 | namespace function | file-local | `edlg::MidiFileTypeBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1006f73e4` | 40 | library | file-local | `std::__1::map<int, ChordAccidentalType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, ChordAccidentalType>>>::~map()` |
-| `0x1006f740c` | 128 | constructor | hidden | `fcdlg::FCChordOptionsPage::FCChordOptionsPage()` |
-| `0x1006f748c` | 796 | method | hidden | `fcdlg::FCChordOptionsPage::LoadChordSettings()` |
-| `0x1006f77a8` | 4 | constructor | hidden | `fcdlg::FCChordOptionsPage::FCChordOptionsPage()` |
-| `0x1006f77ac` | 72 | destructor | hidden | `fcdlg::FCChordOptionsPage::~FCChordOptionsPage()` |
-| `0x1006f77f4` | 4 | destructor | hidden | `fcdlg::FCChordOptionsPage::~FCChordOptionsPage()` |
-| `0x1006f77f8` | 20 | destructor | hidden | `fcdlg::FCChordOptionsPage::~FCChordOptionsPage()` |
-| `0x1006f780c` | 4 | method | hidden | `fcdlg::FCChordOptionsPage::DoDataExchange(void*)` |
-| `0x1006f7810` | 188 | method | hidden | `fcdlg::FCChordOptionsPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x1006f78cc` | 288 | method | hidden | `fcdlg::FCChordOptionsPage::OnSelectClicked()` |
-| `0x1006f79ec` | 252 | method | hidden | `fcdlg::FCChordOptionsPage::OnKillActive()` |
-| `0x1006f7ae8` | 1,032 | method | hidden | `fcdlg::FCChordOptionsPage::OnOK()` |
-| `0x1006f7ef0` | 276 | method | hidden | `fcdlg::FCChordOptionsPage::OnSetActive()` |
-| `0x1006f8004` | 8 | method | hidden | `fcdlg::FCChordOptionsPage::OnInitDialog()` |
-| `0x1006f800c` | 4 | method | hidden | `fcdlg::FCChordOptionsPage::LoadSettings()` |
-| `0x1006f8010` | 84 | library | hidden | `std::__1::map<int, ChordAccidentalType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, ChordAccidentalType>>>::at(int const&) const` |
-| `0x1006f8064` | 72 | library | file-local | `std::__1::__throw_out_of_range(char const*)` |
-| `0x1006f80ac` | 44 | library | file-local | `std::out_of_range::out_of_range(char const*)` |
-| `0x1006f80d8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1006f80e8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1006f80f8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1006f8100` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1006f8108` | 796 | static initializer | file-local | `__GLOBAL__sub_I_chordoptionspage.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1006f7064` | 12 | C++ function | hidden | `GetDoBookmarksToMarkers()` | — | none |
+| `0x1006f7070` | 12 | C++ function | hidden | `SetDoBookmarksToMarkers(bool)` | — | 1. `bool` |
+| `0x1006f707c` | 12 | C++ function | hidden | `GetMIDIExportFormat()` | — | none |
+| `0x1006f7088` | 12 | C++ function | hidden | `SetMIDIExportFormat(MidiFileType)` | — | 1. `MidiFileType` |
+| `0x1006f7094` | 12 | C++ function | hidden | `GetShowMIDIExportDlgOnSave()` | — | none |
+| `0x1006f70a0` | 12 | C++ function | hidden | `SetShowMIDIExportDlgOnSave(bool)` | — | 1. `bool` |
+| `0x1006f70ac` | 12 | C++ function | hidden | `GetUseMeasRangeForMIDIExport()` | — | none |
+| `0x1006f70b8` | 12 | C++ function | hidden | `SetUseMeasRangeForMIDIExport(bool)` | — | 1. `bool` |
+| `0x1006f70c4` | 160 | C++ function | hidden | `GetWriteMidiFileOptions(EWND, WRITE_MIDI_FILE_OPTS&, bool)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `WRITE_MIDI_FILE_OPTS&`<br>3. `bool` |
+| `0x1006f7164` | 116 | namespace function | hidden | `edlg::MidiFileTypeDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1006f71d8` | 524 | namespace function | file-local | `edlg::MidiFileTypeBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1006f73e4` | 40 | library | file-local | `std::__1::map<int, ChordAccidentalType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, ChordAccidentalType>>>::~map()` | — | none |
+| `0x1006f740c` | 128 | constructor | hidden | `fcdlg::FCChordOptionsPage::FCChordOptionsPage()` | none (constructor) | none |
+| `0x1006f748c` | 796 | method | hidden | `fcdlg::FCChordOptionsPage::LoadChordSettings()` | — | none |
+| `0x1006f77a8` | 4 | constructor | hidden | `fcdlg::FCChordOptionsPage::FCChordOptionsPage()` | none (constructor) | none |
+| `0x1006f77ac` | 72 | destructor | hidden | `fcdlg::FCChordOptionsPage::~FCChordOptionsPage()` | none (destructor) | none |
+| `0x1006f77f4` | 4 | destructor | hidden | `fcdlg::FCChordOptionsPage::~FCChordOptionsPage()` | none (destructor) | none |
+| `0x1006f77f8` | 20 | destructor | hidden | `fcdlg::FCChordOptionsPage::~FCChordOptionsPage()` | none (destructor) | none |
+| `0x1006f780c` | 4 | method | hidden | `fcdlg::FCChordOptionsPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x1006f7810` | 188 | method | hidden | `fcdlg::FCChordOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1006f78cc` | 288 | method | hidden | `fcdlg::FCChordOptionsPage::OnSelectClicked()` | — | none |
+| `0x1006f79ec` | 252 | method | hidden | `fcdlg::FCChordOptionsPage::OnKillActive()` | — | none |
+| `0x1006f7ae8` | 1,032 | method | hidden | `fcdlg::FCChordOptionsPage::OnOK()` | — | none |
+| `0x1006f7ef0` | 276 | method | hidden | `fcdlg::FCChordOptionsPage::OnSetActive()` | — | none |
+| `0x1006f8004` | 8 | method | hidden | `fcdlg::FCChordOptionsPage::OnInitDialog()` | — | none |
+| `0x1006f800c` | 4 | method | hidden | `fcdlg::FCChordOptionsPage::LoadSettings()` | — | none |
+| `0x1006f8010` | 84 | library | hidden | `std::__1::map<int, ChordAccidentalType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, ChordAccidentalType>>>::at(int const&) const` | — | 1. `int const&`<br>qualifier `const` |
+| `0x1006f8064` | 72 | library | file-local | `std::__1::__throw_out_of_range(char const*)` | — | 1. `char const*` |
+| `0x1006f80ac` | 44 | library | file-local | `std::out_of_range::out_of_range(char const*)` | — | 1. `char const*` |
+| `0x1006f80d8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1006f80e8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1006f80f8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1006f8100` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1006f8108` | 796 | static initializer | file-local | `__GLOBAL__sub_I_chordoptionspage.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

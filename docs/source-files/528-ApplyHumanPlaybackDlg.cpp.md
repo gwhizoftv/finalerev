@@ -13,6 +13,7 @@
 | Linkage | hidden 22, file-local 12 |
 | Main owners | `fcdlg::ApplyHPDlg` 22, (unqualified) 11, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 6 (312 bytes) |
+| Signatures | parameter types for 24, return types for 4; see [record layouts](record-layouts.md) |
 | Data placed here | 31 objects: file-local static 24, qualified variable 4, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 677 exact, plus at most 1,112 more |
 | Exception tables | 7 (224 bytes) |
@@ -21,42 +22,42 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10088a3b0` | 56 | constructor | hidden | `fcdlg::ApplyHPDlg::ApplyHPDlg(EWND)` |
-| `0x10088a3e8` | 4 | destructor | hidden | `fcdlg::ApplyHPDlg::~ApplyHPDlg()` |
-| `0x10088a3ec` | 20 | destructor | hidden | `fcdlg::ApplyHPDlg::~ApplyHPDlg()` |
-| `0x10088a400` | 280 | method | hidden | `fcdlg::ApplyHPDlg::ShowWindow(bool)` |
-| `0x10088a518` | 144 | method | hidden | `fcdlg::ApplyHPDlg::SetWindowPos()` |
-| `0x10088a5a8` | 88 | method | hidden | `fcdlg::ApplyHPDlg::SaveWindowPos()` |
-| `0x10088a600` | 244 | method | hidden | `fcdlg::ApplyHPDlg::SaveState()` |
-| `0x10088a6f4` | 184 | method | hidden | `fcdlg::ApplyHPDlg::UpdateCustomOptionsForClear()` |
-| `0x10088a7ac` | 140 | method | hidden | `fcdlg::ApplyHPDlg::SetupDialogState()` |
-| `0x10088a838` | 168 | method | hidden | `fcdlg::ApplyHPDlg::SetToSavedState()` |
-| `0x10088a8e0` | 12 | method | hidden | `fcdlg::ApplyHPDlg::SetSavedStateOptionsFromCustomStyle(HP_OPTIONS const&)` |
-| `0x10088a8ec` | 148 | method | hidden | `fcdlg::ApplyHPDlg::OnWM_COMMAND(int, int, long, long)` |
-| `0x10088a980` | 196 | method | hidden | `fcdlg::ApplyHPDlg::SetupAHPTypeRadios()` |
-| `0x10088aa44` | 108 | method | hidden | `fcdlg::ApplyHPDlg::OnPrefs()` |
-| `0x10088aab0` | 156 | method | hidden | `fcdlg::ApplyHPDlg::OnInitDialog()` |
-| `0x10088ab4c` | 4 | method | hidden | `fcdlg::ApplyHPDlg::OnOK()` |
-| `0x10088ab50` | 1,012 | method | hidden | `fcdlg::ApplyHPDlg::OnApply()` |
-| `0x10088af44` | 44 | method | hidden | `fcdlg::ApplyHPDlg::OnCancel()` |
-| `0x10088af70` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x10088b00c` | 184 | method | hidden | `fcdlg::ApplyHPDlg::SetupDialog()` |
-| `0x10088b0c4` | 188 | method | hidden | `fcdlg::ApplyHPDlg::SetClearItemsFromOptions()` |
-| `0x10088b180` | 208 | method | hidden | `fcdlg::ApplyHPDlg::SetupSpecificElementsState(bool)` |
-| `0x10088b250` | 248 | method | hidden | `fcdlg::ApplyHPDlg::SetupClearItemsState(bool)` |
-| `0x10088b348` | 24 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10088b360` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10088b370` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10088b37c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x10088b38c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` |
-| `0x10088b394` | 8 | C function | file-local | `_OUTLINED_FUNCTION_5` |
-| `0x10088b39c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` |
-| `0x10088b3a4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` |
-| `0x10088b3ac` | 8 | C function | file-local | `_OUTLINED_FUNCTION_8` |
-| `0x10088b3b4` | 56 | C function | file-local | `___cxx_global_array_dtor` |
-| `0x10088b3ec` | 1,812 | static initializer | file-local | `__GLOBAL__sub_I_ApplyHumanPlaybackDlg.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10088a3b0` | 56 | constructor | hidden | `fcdlg::ApplyHPDlg::ApplyHPDlg(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x10088a3e8` | 4 | destructor | hidden | `fcdlg::ApplyHPDlg::~ApplyHPDlg()` | none (destructor) | none |
+| `0x10088a3ec` | 20 | destructor | hidden | `fcdlg::ApplyHPDlg::~ApplyHPDlg()` | none (destructor) | none |
+| `0x10088a400` | 280 | method | hidden | `fcdlg::ApplyHPDlg::ShowWindow(bool)` | — | 1. `bool` |
+| `0x10088a518` | 144 | method | hidden | `fcdlg::ApplyHPDlg::SetWindowPos()` | — | none |
+| `0x10088a5a8` | 88 | method | hidden | `fcdlg::ApplyHPDlg::SaveWindowPos()` | — | none |
+| `0x10088a600` | 244 | method | hidden | `fcdlg::ApplyHPDlg::SaveState()` | — | none |
+| `0x10088a6f4` | 184 | method | hidden | `fcdlg::ApplyHPDlg::UpdateCustomOptionsForClear()` | — | none |
+| `0x10088a7ac` | 140 | method | hidden | `fcdlg::ApplyHPDlg::SetupDialogState()` | — | none |
+| `0x10088a838` | 168 | method | hidden | `fcdlg::ApplyHPDlg::SetToSavedState()` | — | none |
+| `0x10088a8e0` | 12 | method | hidden | `fcdlg::ApplyHPDlg::SetSavedStateOptionsFromCustomStyle(HP_OPTIONS const&)` | — | 1. `HP_OPTIONS const&` |
+| `0x10088a8ec` | 148 | method | hidden | `fcdlg::ApplyHPDlg::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x10088a980` | 196 | method | hidden | `fcdlg::ApplyHPDlg::SetupAHPTypeRadios()` | — | none |
+| `0x10088aa44` | 108 | method | hidden | `fcdlg::ApplyHPDlg::OnPrefs()` | — | none |
+| `0x10088aab0` | 156 | method | hidden | `fcdlg::ApplyHPDlg::OnInitDialog()` | — | none |
+| `0x10088ab4c` | 4 | method | hidden | `fcdlg::ApplyHPDlg::OnOK()` | — | none |
+| `0x10088ab50` | 1,012 | method | hidden | `fcdlg::ApplyHPDlg::OnApply()` | — | none |
+| `0x10088af44` | 44 | method | hidden | `fcdlg::ApplyHPDlg::OnCancel()` | — | none |
+| `0x10088af70` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x10088b00c` | 184 | method | hidden | `fcdlg::ApplyHPDlg::SetupDialog()` | — | none |
+| `0x10088b0c4` | 188 | method | hidden | `fcdlg::ApplyHPDlg::SetClearItemsFromOptions()` | — | none |
+| `0x10088b180` | 208 | method | hidden | `fcdlg::ApplyHPDlg::SetupSpecificElementsState(bool)` | — | 1. `bool` |
+| `0x10088b250` | 248 | method | hidden | `fcdlg::ApplyHPDlg::SetupClearItemsState(bool)` | — | 1. `bool` |
+| `0x10088b348` | 24 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10088b360` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10088b370` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10088b37c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x10088b38c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — |
+| `0x10088b394` | 8 | C function | file-local | `_OUTLINED_FUNCTION_5` | — | — |
+| `0x10088b39c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` | — | — |
+| `0x10088b3a4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` | — | — |
+| `0x10088b3ac` | 8 | C function | file-local | `_OUTLINED_FUNCTION_8` | — | — |
+| `0x10088b3b4` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — |
+| `0x10088b3ec` | 1,812 | static initializer | file-local | `__GLOBAL__sub_I_ApplyHumanPlaybackDlg.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

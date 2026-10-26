@@ -13,6 +13,7 @@
 | Linkage | hidden 14, file-local 6 |
 | Main owners | `SPEEDYFRAME` 10, (unqualified) 5, `SpeedyStaffSpec` 4, `edlg` 1 |
 | Cold parts at the end of the code | 30 (1,080 bytes) |
+| Signatures | parameter types for 16, return types for 3; see [record layouts](record-layouts.md) |
 | Data placed here | 24 objects: file-local static 23, function-local static 1 |
 | Data bytes | 0 exact, plus at most 370 more |
 | Exception tables | 8 (860 bytes) |
@@ -21,28 +22,28 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1003c0fb0` | 276 | method | hidden | `SPEEDYFRAME::LoadFrame(short, short, bool, short&, short&)` |
-| `0x1003c10c4` | 152 | method | hidden | `SPEEDYFRAME::CheckSpacing()` |
-| `0x1003c115c` | 1,836 | method | hidden | `SPEEDYFRAME::OpenFrame(bool, short&, short&)` |
-| `0x1003c1888` | 732 | method | hidden | `SPEEDYFRAME::InitGlobals(short, short)` |
-| `0x1003c1b64` | 1,736 | method | hidden | `SPEEDYFRAME::SaveFrame(bool)` |
-| `0x1003c222c` | 248 | namespace function | file-local | `edlg::SaveFrameBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1003c2324` | 428 | method | hidden | `SPEEDYFRAME::TransposeIntervalAdjust(bool)` |
-| `0x1003c24d0` | 544 | method | hidden | `SPEEDYFRAME::StoreFrame(short, short, bool) const` |
-| `0x1003c26f0` | 2,656 | method | hidden | `SPEEDYFRAME::fr_chunk(short, short, short)` |
-| `0x1003c3150` | 244 | method | hidden | `SPEEDYFRAME::CloseFrameAndUpdateSpacing(bool, bool)` |
-| `0x1003c3244` | 500 | method | hidden | `SPEEDYFRAME::ActivateFrame(bool)` |
-| `0x1003c3438` | 160 | method | hidden | `SpeedyStaffSpec::LocateStaffLine(int, short, int) const` |
-| `0x1003c34d8` | 916 | method | hidden | `SpeedyStaffSpec::FindLineOrSpace(int, int, short) const` |
-| `0x1003c386c` | 196 | constructor | hidden | `SpeedyStaffSpec::SpeedyStaffSpec(short, short, int)` |
-| `0x1003c3930` | 4 | constructor | hidden | `SpeedyStaffSpec::SpeedyStaffSpec(short, short, int)` |
-| `0x1003c3934` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1003c3944` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1003c3954` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1003c395c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1003c3964` | 592 | static initializer | file-local | `__GLOBAL__sub_I_SPFRAME.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1003c0fb0` | 276 | method | hidden | `SPEEDYFRAME::LoadFrame(short, short, bool, short&, short&)` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `short&`<br>5. `short&` |
+| `0x1003c10c4` | 152 | method | hidden | `SPEEDYFRAME::CheckSpacing()` | — | none |
+| `0x1003c115c` | 1,836 | method | hidden | `SPEEDYFRAME::OpenFrame(bool, short&, short&)` | — | 1. `bool`<br>2. `short&`<br>3. `short&` |
+| `0x1003c1888` | 732 | method | hidden | `SPEEDYFRAME::InitGlobals(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1003c1b64` | 1,736 | method | hidden | `SPEEDYFRAME::SaveFrame(bool)` | — | 1. `bool` |
+| `0x1003c222c` | 248 | namespace function | file-local | `edlg::SaveFrameBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1003c2324` | 428 | method | hidden | `SPEEDYFRAME::TransposeIntervalAdjust(bool)` | — | 1. `bool` |
+| `0x1003c24d0` | 544 | method | hidden | `SPEEDYFRAME::StoreFrame(short, short, bool) const` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>qualifier `const` |
+| `0x1003c26f0` | 2,656 | method | hidden | `SPEEDYFRAME::fr_chunk(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` |
+| `0x1003c3150` | 244 | method | hidden | `SPEEDYFRAME::CloseFrameAndUpdateSpacing(bool, bool)` | — | 1. `bool`<br>2. `bool` |
+| `0x1003c3244` | 500 | method | hidden | `SPEEDYFRAME::ActivateFrame(bool)` | — | 1. `bool` |
+| `0x1003c3438` | 160 | method | hidden | `SpeedyStaffSpec::LocateStaffLine(int, short, int) const` | — | 1. `int`<br>2. `short`<br>3. `int`<br>qualifier `const` |
+| `0x1003c34d8` | 916 | method | hidden | `SpeedyStaffSpec::FindLineOrSpace(int, int, short) const` | — | 1. `int`<br>2. `int`<br>3. `short`<br>qualifier `const` |
+| `0x1003c386c` | 196 | constructor | hidden | `SpeedyStaffSpec::SpeedyStaffSpec(short, short, int)` | none (constructor) | 1. `short`<br>2. `short`<br>3. `int` |
+| `0x1003c3930` | 4 | constructor | hidden | `SpeedyStaffSpec::SpeedyStaffSpec(short, short, int)` | none (constructor) | 1. `short`<br>2. `short`<br>3. `int` |
+| `0x1003c3934` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1003c3944` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1003c3954` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1003c395c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1003c3964` | 592 | static initializer | file-local | `__GLOBAL__sub_I_SPFRAME.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

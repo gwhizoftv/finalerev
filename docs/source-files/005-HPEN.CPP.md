@@ -13,6 +13,7 @@
 | Linkage | hidden 19, file-local 1 |
 | Main owners | `egraf::MacHpen` 5, `egraf::FinaleMACHPENIsRealizedTest` 4, `egraf::FinaleMACHPENRealizationScalingTest` 4, `egraf::FinaleRealizeHardPenWithDashOnTest` 4, `EPEN` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 20, return types for 10; see [record layouts](record-layouts.md) |
 | Data placed here | 12 objects: qualified variable 3, typeinfo 3, typeinfo name 3, vtable 3 |
 | Data bytes | 321 exact, plus at most 72 more |
 | Exception tables | 7 (480 bytes) |
@@ -21,28 +22,28 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100013bd4` | 8 | qualified function | hidden | `egraf::MacHpen::ResetHardPen()` |
-| `0x100013bdc` | 48 | destructor | hidden | `egraf::FinaleMACHPENIsRealizedTest::~FinaleMACHPENIsRealizedTest()` |
-| `0x100013c0c` | 1,960 | method | hidden | `egraf::FinaleMACHPENIsRealizedTest::run(TestResult&)` |
-| `0x1000143b4` | 68 | operator | hidden | `EPEN::operator=(EPEN const&)` |
-| `0x1000143f8` | 48 | destructor | hidden | `egraf::FinaleMACHPENRealizationScalingTest::~FinaleMACHPENRealizationScalingTest()` |
-| `0x100014428` | 1,084 | method | hidden | `egraf::FinaleMACHPENRealizationScalingTest::run(TestResult&)` |
-| `0x100014864` | 160 | qualified function | hidden | `egraf::MacHpen::IsHardPenRealized(EPEN const&)` |
-| `0x100014904` | 116 | qualified function | hidden | `egraf::MacHpen::NeedToRescalePen(EPEN const&)` |
-| `0x100014978` | 48 | destructor | hidden | `egraf::FinaleRealizeHardPenWithDashOnTest::~FinaleRealizeHardPenWithDashOnTest()` |
-| `0x1000149a8` | 436 | method | hidden | `egraf::FinaleRealizeHardPenWithDashOnTest::run(TestResult&)` |
-| `0x100014b5c` | 340 | qualified function | hidden | `egraf::MacHpen::RealizeHardPen(EPEN const&)` |
-| `0x100014cb0` | 76 | qualified function | hidden | `egraf::MacHpen::GetHardPenAttributes(int*, double*, double*, double*)` |
-| `0x100014cfc` | 48 | destructor | hidden | `egraf::FinaleMACHPENIsRealizedTest::~FinaleMACHPENIsRealizedTest()` |
-| `0x100014d2c` | 48 | destructor | hidden | `egraf::FinaleMACHPENRealizationScalingTest::~FinaleMACHPENRealizationScalingTest()` |
-| `0x100014d5c` | 48 | destructor | hidden | `egraf::FinaleRealizeHardPenWithDashOnTest::~FinaleRealizeHardPenWithDashOnTest()` |
-| `0x100014d8c` | 108 | constructor | hidden | `egraf::FinaleMACHPENIsRealizedTest::FinaleMACHPENIsRealizedTest()` |
-| `0x100014df8` | 108 | constructor | hidden | `egraf::FinaleMACHPENRealizationScalingTest::FinaleMACHPENRealizationScalingTest()` |
-| `0x100014e64` | 124 | operator | hidden | `LINECAP::operator==(LINECAP const&) const` |
-| `0x100014ee0` | 108 | constructor | hidden | `egraf::FinaleRealizeHardPenWithDashOnTest::FinaleRealizeHardPenWithDashOnTest()` |
-| `0x100014f4c` | 136 | static initializer | file-local | `__GLOBAL__sub_I_HPEN.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100013bd4` | 8 | qualified function | hidden | `egraf::MacHpen::ResetHardPen()` | — | none |
+| `0x100013bdc` | 48 | destructor | hidden | `egraf::FinaleMACHPENIsRealizedTest::~FinaleMACHPENIsRealizedTest()` | none (destructor) | none |
+| `0x100013c0c` | 1,960 | method | hidden | `egraf::FinaleMACHPENIsRealizedTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1000143b4` | 68 | operator | hidden | `EPEN::operator=(EPEN const&)` | — | 1. `EPEN const&` |
+| `0x1000143f8` | 48 | destructor | hidden | `egraf::FinaleMACHPENRealizationScalingTest::~FinaleMACHPENRealizationScalingTest()` | none (destructor) | none |
+| `0x100014428` | 1,084 | method | hidden | `egraf::FinaleMACHPENRealizationScalingTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100014864` | 160 | qualified function | hidden | `egraf::MacHpen::IsHardPenRealized(EPEN const&)` | — | 1. `EPEN const&` |
+| `0x100014904` | 116 | qualified function | hidden | `egraf::MacHpen::NeedToRescalePen(EPEN const&)` | — | 1. `EPEN const&` |
+| `0x100014978` | 48 | destructor | hidden | `egraf::FinaleRealizeHardPenWithDashOnTest::~FinaleRealizeHardPenWithDashOnTest()` | none (destructor) | none |
+| `0x1000149a8` | 436 | method | hidden | `egraf::FinaleRealizeHardPenWithDashOnTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100014b5c` | 340 | qualified function | hidden | `egraf::MacHpen::RealizeHardPen(EPEN const&)` | — | 1. `EPEN const&` |
+| `0x100014cb0` | 76 | qualified function | hidden | `egraf::MacHpen::GetHardPenAttributes(int*, double*, double*, double*)` | — | 1. `int*`<br>2. `double*`<br>3. `double*`<br>4. `double*` |
+| `0x100014cfc` | 48 | destructor | hidden | `egraf::FinaleMACHPENIsRealizedTest::~FinaleMACHPENIsRealizedTest()` | none (destructor) | none |
+| `0x100014d2c` | 48 | destructor | hidden | `egraf::FinaleMACHPENRealizationScalingTest::~FinaleMACHPENRealizationScalingTest()` | none (destructor) | none |
+| `0x100014d5c` | 48 | destructor | hidden | `egraf::FinaleRealizeHardPenWithDashOnTest::~FinaleRealizeHardPenWithDashOnTest()` | none (destructor) | none |
+| `0x100014d8c` | 108 | constructor | hidden | `egraf::FinaleMACHPENIsRealizedTest::FinaleMACHPENIsRealizedTest()` | none (constructor) | none |
+| `0x100014df8` | 108 | constructor | hidden | `egraf::FinaleMACHPENRealizationScalingTest::FinaleMACHPENRealizationScalingTest()` | none (constructor) | none |
+| `0x100014e64` | 124 | operator | hidden | `LINECAP::operator==(LINECAP const&) const` | — | 1. `LINECAP const&`<br>qualifier `const` |
+| `0x100014ee0` | 108 | constructor | hidden | `egraf::FinaleRealizeHardPenWithDashOnTest::FinaleRealizeHardPenWithDashOnTest()` | none (constructor) | none |
+| `0x100014f4c` | 136 | static initializer | file-local | `__GLOBAL__sub_I_HPEN.CPP` | `void` | none |
 
 ## Data in binary order
 

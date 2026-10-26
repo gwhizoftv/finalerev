@@ -13,6 +13,7 @@
 | Linkage | hidden 42, file-local 1 |
 | Main owners | `MSPEC` 21, `MeasSpecData` 21, (unqualified) 1 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Signatures | parameter types for 43, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 22 |
 | Data bytes | 0 exact, plus at most 360 more |
 | Exception tables | 1 (20 bytes) |
@@ -21,51 +22,51 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100842afc` | 64 | method | hidden | `MSPEC::LoadMSPEC(short)` |
-| `0x100842b3c` | 52 | method | hidden | `MSPEC::LoadMSPEC(short, short)` |
-| `0x100842b70` | 156 | method | hidden | `MeasSpecData::LoadMSPEC(short, short)` |
-| `0x100842c0c` | 52 | method | hidden | `MSPEC::LoadMSPEC(short, edb::MeasSpecListMgr const&)` |
-| `0x100842c40` | 120 | method | hidden | `MeasSpecData::LoadMSPEC(short, edb::MeasSpecListMgr const&)` |
-| `0x100842cb8` | 20 | method | hidden | `MSPEC::SaveMSPEC() const` |
-| `0x100842ccc` | 136 | method | hidden | `MeasSpecData::SaveMSPEC(short, short) const` |
-| `0x100842d54` | 12 | method | hidden | `MSPEC::SaveMSPEC(short) const` |
-| `0x100842d60` | 52 | method | hidden | `MSPEC::CreateMSPEC() const` |
-| `0x100842d94` | 40 | method | hidden | `MSPEC::CreateMSPEC(short) const` |
-| `0x100842dbc` | 84 | method | hidden | `MeasSpecData::CreateMSPEC(short) const` |
-| `0x100842e10` | 8 | method | hidden | `MSPEC::InsertMSPEC(short) const` |
-| `0x100842e18` | 84 | method | hidden | `MeasSpecData::InsertMSPEC(short) const` |
-| `0x100842e6c` | 12 | method | hidden | `MSPEC::DeepCopy(MSPEC const&)` |
-| `0x100842e78` | 300 | method | hidden | `MeasSpecData::DeepCopy(MeasSpecData const&)` |
-| `0x100842fa4` | 32 | method | hidden | `MSPEC::CountMeasures()` |
-| `0x100842fc4` | 4 | method | hidden | `MSPEC::GetMgrConst()` |
-| `0x100842fc8` | 72 | method | hidden | `MSPEC::Exist(short)` |
-| `0x100843010` | 148 | method | hidden | `MSPEC::ExistPart(short, short)` |
-| `0x1008430a4` | 192 | method | hidden | `MSPEC::Delete(short)` |
-| `0x100843164` | 104 | method | hidden | `MSPEC::Copy(short, short)` |
-| `0x1008431cc` | 64 | method | hidden | `MSPEC::MeasureHasBackRepeatAndEnding(short)` |
-| `0x10084320c` | 76 | method | hidden | `MSPEC::GetDataPtrConst(short, edb::MeasSpecListMgr const*)` |
-| `0x100843258` | 268 | method | hidden | `MSPEC::ReplaceShapes(short, short)` |
-| `0x100843364` | 156 | method | hidden | `MSPEC::SearchShapes(short)` |
-| `0x100843400` | 272 | method | hidden | `MSPEC::ModifyShapes(short, short)` |
-| `0x100843510` | 252 | method | hidden | `MSPEC::DeleteShapes(short)` |
-| `0x10084360c` | 116 | method | hidden | `MeasSpecData::ReverseBytes()` |
-| `0x100843680` | 68 | method | hidden | `MeasSpecData::GetTimeSig(TIMESIG&) const` |
-| `0x1008436c4` | 68 | method | hidden | `MeasSpecData::GetTimeSig() const` |
-| `0x100843708` | 68 | method | hidden | `MeasSpecData::GetDispTimeSig() const` |
-| `0x10084374c` | 180 | method | hidden | `MeasSpecData::SetTimeSig(TIMESIG const&)` |
-| `0x100843800` | 112 | method | hidden | `MeasSpecData::SetTimeSig(MeasSpecData const&)` |
-| `0x100843870` | 72 | method | hidden | `MeasSpecData::DeleteTimeSig()` |
-| `0x1008438b8` | 80 | method | hidden | `MeasSpecData::GetDispTimeSig(TIMESIG&) const` |
-| `0x100843908` | 88 | method | hidden | `MeasSpecData::SetDispTimeSig(TIMESIG const&)` |
-| `0x100843960` | 184 | method | hidden | `MeasSpecData::SetDispTimeSig(MeasSpecData const&)` |
-| `0x100843a18` | 144 | method | hidden | `MeasSpecData::DeleteDispTimeSig()` |
-| `0x100843aa8` | 268 | method | hidden | `MeasSpecData::GetMeasureDuration(short, bool) const` |
-| `0x100843bb4` | 372 | method | hidden | `MeasSpecData::ResetToDefault()` |
-| `0x100843d28` | 108 | method | hidden | `MeasSpecData::SetHasBackwardRepeatBar(bool)` |
-| `0x100843d94` | 88 | method | hidden | `MeasSpecData::SetHasForwardRepeatBar(bool)` |
-| `0x100843dec` | 592 | static initializer | file-local | `__GLOBAL__sub_I_MSPEC.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100842afc` | 64 | method | hidden | `MSPEC::LoadMSPEC(short)` | — | 1. `short` |
+| `0x100842b3c` | 52 | method | hidden | `MSPEC::LoadMSPEC(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x100842b70` | 156 | method | hidden | `MeasSpecData::LoadMSPEC(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x100842c0c` | 52 | method | hidden | `MSPEC::LoadMSPEC(short, edb::MeasSpecListMgr const&)` | — | 1. `short`<br>2. `edb::MeasSpecListMgr const&` |
+| `0x100842c40` | 120 | method | hidden | `MeasSpecData::LoadMSPEC(short, edb::MeasSpecListMgr const&)` | — | 1. `short`<br>2. `edb::MeasSpecListMgr const&` |
+| `0x100842cb8` | 20 | method | hidden | `MSPEC::SaveMSPEC() const` | — | none<br>qualifier `const` |
+| `0x100842ccc` | 136 | method | hidden | `MeasSpecData::SaveMSPEC(short, short) const` | — | 1. `short`<br>2. `short`<br>qualifier `const` |
+| `0x100842d54` | 12 | method | hidden | `MSPEC::SaveMSPEC(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100842d60` | 52 | method | hidden | `MSPEC::CreateMSPEC() const` | — | none<br>qualifier `const` |
+| `0x100842d94` | 40 | method | hidden | `MSPEC::CreateMSPEC(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100842dbc` | 84 | method | hidden | `MeasSpecData::CreateMSPEC(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100842e10` | 8 | method | hidden | `MSPEC::InsertMSPEC(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100842e18` | 84 | method | hidden | `MeasSpecData::InsertMSPEC(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100842e6c` | 12 | method | hidden | `MSPEC::DeepCopy(MSPEC const&)` | — | 1. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC)) |
+| `0x100842e78` | 300 | method | hidden | `MeasSpecData::DeepCopy(MeasSpecData const&)` | — | 1. `MeasSpecData const&` (layout: [MeasSpecData](record-layouts.md#layout-MeasSpecData)) |
+| `0x100842fa4` | 32 | method | hidden | `MSPEC::CountMeasures()` | — | none |
+| `0x100842fc4` | 4 | method | hidden | `MSPEC::GetMgrConst()` | — | none |
+| `0x100842fc8` | 72 | method | hidden | `MSPEC::Exist(short)` | — | 1. `short` |
+| `0x100843010` | 148 | method | hidden | `MSPEC::ExistPart(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1008430a4` | 192 | method | hidden | `MSPEC::Delete(short)` | — | 1. `short` |
+| `0x100843164` | 104 | method | hidden | `MSPEC::Copy(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1008431cc` | 64 | method | hidden | `MSPEC::MeasureHasBackRepeatAndEnding(short)` | — | 1. `short` |
+| `0x10084320c` | 76 | method | hidden | `MSPEC::GetDataPtrConst(short, edb::MeasSpecListMgr const*)` | — | 1. `short`<br>2. `edb::MeasSpecListMgr const*` |
+| `0x100843258` | 268 | method | hidden | `MSPEC::ReplaceShapes(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x100843364` | 156 | method | hidden | `MSPEC::SearchShapes(short)` | — | 1. `short` |
+| `0x100843400` | 272 | method | hidden | `MSPEC::ModifyShapes(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x100843510` | 252 | method | hidden | `MSPEC::DeleteShapes(short)` | — | 1. `short` |
+| `0x10084360c` | 116 | method | hidden | `MeasSpecData::ReverseBytes()` | — | none |
+| `0x100843680` | 68 | method | hidden | `MeasSpecData::GetTimeSig(TIMESIG&) const` | — | 1. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>qualifier `const` |
+| `0x1008436c4` | 68 | method | hidden | `MeasSpecData::GetTimeSig() const` | — | none<br>qualifier `const` |
+| `0x100843708` | 68 | method | hidden | `MeasSpecData::GetDispTimeSig() const` | — | none<br>qualifier `const` |
+| `0x10084374c` | 180 | method | hidden | `MeasSpecData::SetTimeSig(TIMESIG const&)` | — | 1. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x100843800` | 112 | method | hidden | `MeasSpecData::SetTimeSig(MeasSpecData const&)` | — | 1. `MeasSpecData const&` (layout: [MeasSpecData](record-layouts.md#layout-MeasSpecData)) |
+| `0x100843870` | 72 | method | hidden | `MeasSpecData::DeleteTimeSig()` | — | none |
+| `0x1008438b8` | 80 | method | hidden | `MeasSpecData::GetDispTimeSig(TIMESIG&) const` | — | 1. `TIMESIG&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>qualifier `const` |
+| `0x100843908` | 88 | method | hidden | `MeasSpecData::SetDispTimeSig(TIMESIG const&)` | — | 1. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x100843960` | 184 | method | hidden | `MeasSpecData::SetDispTimeSig(MeasSpecData const&)` | — | 1. `MeasSpecData const&` (layout: [MeasSpecData](record-layouts.md#layout-MeasSpecData)) |
+| `0x100843a18` | 144 | method | hidden | `MeasSpecData::DeleteDispTimeSig()` | — | none |
+| `0x100843aa8` | 268 | method | hidden | `MeasSpecData::GetMeasureDuration(short, bool) const` | — | 1. `short`<br>2. `bool`<br>qualifier `const` |
+| `0x100843bb4` | 372 | method | hidden | `MeasSpecData::ResetToDefault()` | — | none |
+| `0x100843d28` | 108 | method | hidden | `MeasSpecData::SetHasBackwardRepeatBar(bool)` | — | 1. `bool` |
+| `0x100843d94` | 88 | method | hidden | `MeasSpecData::SetHasForwardRepeatBar(bool)` | — | 1. `bool` |
+| `0x100843dec` | 592 | static initializer | file-local | `__GLOBAL__sub_I_MSPEC.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

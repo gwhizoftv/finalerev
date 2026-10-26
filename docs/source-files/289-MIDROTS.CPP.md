@@ -13,6 +13,7 @@
 | Linkage | hidden 15, file-local 2 |
 | Main owners | (unqualified) 15, `MIDIACTION` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 17, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 22 |
 | Data bytes | 0 exact, plus at most 360 more |
 | Exception tables | 4 (396 bytes) |
@@ -21,25 +22,25 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1004e2d28` | 92 | C++ function | hidden | `IsMidiModeFullScreen()` |
-| `0x1004e2d84` | 92 | C++ function | hidden | `IsMidiModeSplitScreen()` |
-| `0x1004e2de0` | 20 | constructor | hidden | `MIDIACTION::MIDIACTION()` |
-| `0x1004e2df4` | 72 | method | hidden | `MIDIACTION::AllowEdit(short, IU_TRACK_TYPE) const` |
-| `0x1004e2e3c` | 180 | C++ function | hidden | `NewMidiAction(int, MIDIACTION&, short, short)` |
-| `0x1004e2ef0` | 240 | C++ function | hidden | `StartFinaleMidiEdit(int, MIDIACTION*)` |
-| `0x1004e2fe0` | 136 | C++ function | hidden | `StartFinaleMidiClear(int)` |
-| `0x1004e3068` | 136 | C++ function | hidden | `StartFinaleMidiMove(int)` |
-| `0x1004e30f0` | 364 | C++ function | hidden | `MatchSelPerfValues(short, short&, short&)` |
-| `0x1004e325c` | 336 | C++ function | hidden | `GetSelectedElapsedDuration(int&, short)` |
-| `0x1004e33ac` | 720 | C++ function | hidden | `GetSliceElapsedDuration(MIDIEDITSLICE const*, int, int&, short)` |
-| `0x1004e367c` | 1,176 | C++ function | hidden | `EditMidiNote(int, FINREGION const&, DeprecatedSelectionHandle const&)` |
-| `0x1004e3b14` | 216 | C++ function | hidden | `SyncSelMeasMidi(short, short&)` |
-| `0x1004e3bec` | 964 | C++ function | hidden | `MidiClear(FINREGION const&, bool)` |
-| `0x1004e3fb0` | 1,276 | C++ function | hidden | `DrawTextRepresentation(int, int, short, short, MidiExprs*, TempoDef*)` |
-| `0x1004e44ac` | 428 | C++ function | file-local | `MidiStatusString(short, unsigned char)` |
-| `0x1004e4658` | 592 | static initializer | file-local | `__GLOBAL__sub_I_MIDROTS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1004e2d28` | 92 | C++ function | hidden | `IsMidiModeFullScreen()` | — | none |
+| `0x1004e2d84` | 92 | C++ function | hidden | `IsMidiModeSplitScreen()` | — | none |
+| `0x1004e2de0` | 20 | constructor | hidden | `MIDIACTION::MIDIACTION()` | none (constructor) | none |
+| `0x1004e2df4` | 72 | method | hidden | `MIDIACTION::AllowEdit(short, IU_TRACK_TYPE) const` | — | 1. `short`<br>2. `IU_TRACK_TYPE`<br>qualifier `const` |
+| `0x1004e2e3c` | 180 | C++ function | hidden | `NewMidiAction(int, MIDIACTION&, short, short)` | — | 1. `int`<br>2. `MIDIACTION&`<br>3. `short`<br>4. `short` |
+| `0x1004e2ef0` | 240 | C++ function | hidden | `StartFinaleMidiEdit(int, MIDIACTION*)` | — | 1. `int`<br>2. `MIDIACTION*` |
+| `0x1004e2fe0` | 136 | C++ function | hidden | `StartFinaleMidiClear(int)` | — | 1. `int` |
+| `0x1004e3068` | 136 | C++ function | hidden | `StartFinaleMidiMove(int)` | — | 1. `int` |
+| `0x1004e30f0` | 364 | C++ function | hidden | `MatchSelPerfValues(short, short&, short&)` | — | 1. `short`<br>2. `short&`<br>3. `short&` |
+| `0x1004e325c` | 336 | C++ function | hidden | `GetSelectedElapsedDuration(int&, short)` | — | 1. `int&`<br>2. `short` |
+| `0x1004e33ac` | 720 | C++ function | hidden | `GetSliceElapsedDuration(MIDIEDITSLICE const*, int, int&, short)` | — | 1. `MIDIEDITSLICE const*`<br>2. `int`<br>3. `int&`<br>4. `short` |
+| `0x1004e367c` | 1,176 | C++ function | hidden | `EditMidiNote(int, FINREGION const&, DeprecatedSelectionHandle const&)` | — | 1. `int`<br>2. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>3. `DeprecatedSelectionHandle const&` |
+| `0x1004e3b14` | 216 | C++ function | hidden | `SyncSelMeasMidi(short, short&)` | — | 1. `short`<br>2. `short&` |
+| `0x1004e3bec` | 964 | C++ function | hidden | `MidiClear(FINREGION const&, bool)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `bool` |
+| `0x1004e3fb0` | 1,276 | C++ function | hidden | `DrawTextRepresentation(int, int, short, short, MidiExprs*, TempoDef*)` | — | 1. `int`<br>2. `int`<br>3. `short`<br>4. `short`<br>5. `MidiExprs*`<br>6. `TempoDef*` |
+| `0x1004e44ac` | 428 | C++ function | file-local | `MidiStatusString(short, unsigned char)` | — | 1. `short`<br>2. `unsigned char` |
+| `0x1004e4658` | 592 | static initializer | file-local | `__GLOBAL__sub_I_MIDROTS.CPP` | `void` | none |
 
 ## Data in binary order
 

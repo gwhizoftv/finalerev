@@ -13,6 +13,7 @@
 | Linkage | hidden 36, file-local 16 |
 | Main owners | (unqualified) 14, `TEXT_SEGMENT_LIST` 13, `CHSUFFIXPLAY` 7, `ChordAssign` 5, `std::__1` 4 |
 | Cold parts at the end of the code | 14 (504 bytes) |
+| Signatures | parameter types for 40, return types for 4; see [record layouts](record-layouts.md) |
 | Data placed here | 13 objects: function-local static 4, guard variable 3, qualified variable 2, static member 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 84 exact, plus at most 208 more |
 | Exception tables | 13 (1,112 bytes) |
@@ -21,60 +22,60 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1009a77b8` | 24 | method | hidden | `ChordAssign::DrawChordRootLetter(int, int, bool, EKeySig const&) const` |
-| `0x1009a77d0` | 5,328 | method | hidden | `ChordAssign::DrawChordLetter(bool, int, int, bool, EKeySig const&) const` |
-| `0x1009a8ca0` | 24 | method | hidden | `ChordAssign::DrawChordAltBassLetter(int, int, bool, EKeySig const&) const` |
-| `0x1009a8cb8` | 580 | method | hidden | `ChordAssign::SimplifyChordSpelling(short, short, EKeySig const&, short&, short&) const` |
-| `0x1009a8efc` | 1,056 | C++ function | file-local | `DrawUSAChordRoot(unsigned short, short, int, int, bool, bool, bool)` |
-| `0x1009a931c` | 500 | method | hidden | `ENOTE::enharmonic(EKeySig const&, bool)` |
-| `0x1009a9510` | 580 | method | hidden | `ChordAssign::ChordLetterToChordLetterString(bool, unsigned short*, short, bool, EKeySig const&) const` |
-| `0x1009a9754` | 104 | C++ function | file-local | `ffin_cacci(EKeySig const&, short, short, short&)` |
-| `0x1009a97bc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1009a97cc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1009a97dc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1009a97e4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1009a97ec` | 20 | constructor | hidden | `TEXT_SEGMENT_LIST::TEXT_SEGMENT_LIST()` |
-| `0x1009a9800` | 64 | destructor | hidden | `TEXT_SEGMENT_LIST::~TEXT_SEGMENT_LIST()` |
-| `0x1009a9840` | 64 | destructor | hidden | `TEXT_SEGMENT_LIST::~TEXT_SEGMENT_LIST()` |
-| `0x1009a9880` | 56 | method | hidden | `TEXT_SEGMENT_LIST::AddSegment(int, int, int, int, int, int)` |
-| `0x1009a98b8` | 436 | template instantiation | hidden | `FinVector<TEXTSEGMENT>::AddItem(TEXTSEGMENT const&)` |
-| `0x1009a9a6c` | 212 | method | hidden | `TEXT_SEGMENT_LIST::AdjustTextIndexes(int, int)` |
-| `0x1009a9b40` | 96 | method | hidden | `TEXT_SEGMENT_LIST::FindSegmentPtr(int)` |
-| `0x1009a9ba0` | 364 | method | hidden | `TEXT_SEGMENT_LIST::SyncBoundsBottoms(int, int, bool, int)` |
-| `0x1009a9d0c` | 136 | method | hidden | `TEXT_SEGMENT_LIST::GetSegmentTextEnd(int) const` |
-| `0x1009a9d94` | 400 | method | hidden | `TEXT_SEGMENT_LIST::FindSegment(int, bool) const` |
-| `0x1009a9f24` | 604 | method | hidden | `TEXT_SEGMENT_LIST::BuildSegmentRegion(int, int, int, int, RECTLIST&, ERECT const*) const` |
-| `0x1009aa180` | 92 | method | hidden | `TEXT_SEGMENT_LIST::GetExtentHorz(int&, int&) const` |
-| `0x1009aa1dc` | 152 | template instantiation | hidden | `FinVector<TEXTSEGMENT>::Iterate(bool (*)(FinVector<TEXTSEGMENT> const&, int, TEXTSEGMENT const&, void*), void*) const` |
-| `0x1009aa274` | 324 | C++ function | file-local | `EachSegmentGetMaxExtent(FinVector<TEXTSEGMENT> const&, int, TEXTSEGMENT const&, void*)` |
-| `0x1009aa3b8` | 196 | method | hidden | `TEXT_SEGMENT_LIST::GetTop() const` |
-| `0x1009aa47c` | 220 | method | hidden | `TEXT_SEGMENT_LIST::GetBottom() const` |
-| `0x1009aa558` | 1,556 | C++ function | hidden | `DoLedgerLines(short, int, int, bool, short, int, short, double, short, int)` |
-| `0x1009aab6c` | 56 | C++ function | hidden | `DoLedgerLines(short, int, int, bool, int, int)` |
-| `0x1009aaba4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1009aabb4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1009aabc4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1009aabcc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1009aabd4` | 92 | namespace function | hidden | `eedit::ClipEntry(int)` |
-| `0x1009aac30` | 268 | method | hidden | `HENTRY::ClipEntry()` |
-| `0x1009aad3c` | 356 | namespace function | hidden | `eedit::ClipEntryChain(int, int)` |
-| `0x1009aaea0` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1009aaf3c` | 88 | qualified function | hidden | `ChordSuffixPlayTags::GetInstance()` |
-| `0x1009aaf94` | 68 | method | hidden | `CHSUFFIXPLAY::GetChordSuffixPlaySetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x1009aafd8` | 72 | method | hidden | `CHSUFFIXPLAY::SetPlayData(short*, MarkupElement const&)` |
-| `0x1009ab020` | 180 | method | hidden | `CHSUFFIXPLAY::CreateMarkupMap()` |
-| `0x1009ab0d4` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(short*, MarkupElement const&)>>>::~map()` |
-| `0x1009ab0fc` | 320 | method | hidden | `CHSUFFIXPLAY::CreateChordSuffixPlay(MarkupElement const&, void*)` |
-| `0x1009ab23c` | 64 | method | hidden | `CHSUFFIXPLAY::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` |
-| `0x1009ab27c` | 296 | method | hidden | `CHSUFFIXPLAY::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, bool) const` |
-| `0x1009ab3a4` | 144 | method | hidden | `CHSUFFIXPLAY::GetMarkupTextForInci(MarkupElement&) const` |
-| `0x1009ab434` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
-| `0x1009ab4d8` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
-| `0x1009ab544` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
-| `0x1009ab590` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
-| `0x1009ab610` | 184 | static initializer | file-local | `__GLOBAL__sub_I_ChordSuffixPlayMarkup.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1009a77b8` | 24 | method | hidden | `ChordAssign::DrawChordRootLetter(int, int, bool, EKeySig const&) const` | — | 1. `int`<br>2. `int`<br>3. `bool`<br>4. `EKeySig const&`<br>qualifier `const` |
+| `0x1009a77d0` | 5,328 | method | hidden | `ChordAssign::DrawChordLetter(bool, int, int, bool, EKeySig const&) const` | — | 1. `bool`<br>2. `int`<br>3. `int`<br>4. `bool`<br>5. `EKeySig const&`<br>qualifier `const` |
+| `0x1009a8ca0` | 24 | method | hidden | `ChordAssign::DrawChordAltBassLetter(int, int, bool, EKeySig const&) const` | — | 1. `int`<br>2. `int`<br>3. `bool`<br>4. `EKeySig const&`<br>qualifier `const` |
+| `0x1009a8cb8` | 580 | method | hidden | `ChordAssign::SimplifyChordSpelling(short, short, EKeySig const&, short&, short&) const` | — | 1. `short`<br>2. `short`<br>3. `EKeySig const&`<br>4. `short&`<br>5. `short&`<br>qualifier `const` |
+| `0x1009a8efc` | 1,056 | C++ function | file-local | `DrawUSAChordRoot(unsigned short, short, int, int, bool, bool, bool)` | — | 1. `unsigned short`<br>2. `short`<br>3. `int`<br>4. `int`<br>5. `bool`<br>6. `bool`<br>7. `bool` |
+| `0x1009a931c` | 500 | method | hidden | `ENOTE::enharmonic(EKeySig const&, bool)` | — | 1. `EKeySig const&`<br>2. `bool` |
+| `0x1009a9510` | 580 | method | hidden | `ChordAssign::ChordLetterToChordLetterString(bool, unsigned short*, short, bool, EKeySig const&) const` | — | 1. `bool`<br>2. `unsigned short*`<br>3. `short`<br>4. `bool`<br>5. `EKeySig const&`<br>qualifier `const` |
+| `0x1009a9754` | 104 | C++ function | file-local | `ffin_cacci(EKeySig const&, short, short, short&)` | — | 1. `EKeySig const&`<br>2. `short`<br>3. `short`<br>4. `short&` |
+| `0x1009a97bc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1009a97cc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1009a97dc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1009a97e4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1009a97ec` | 20 | constructor | hidden | `TEXT_SEGMENT_LIST::TEXT_SEGMENT_LIST()` | none (constructor) | none |
+| `0x1009a9800` | 64 | destructor | hidden | `TEXT_SEGMENT_LIST::~TEXT_SEGMENT_LIST()` | none (destructor) | none |
+| `0x1009a9840` | 64 | destructor | hidden | `TEXT_SEGMENT_LIST::~TEXT_SEGMENT_LIST()` | none (destructor) | none |
+| `0x1009a9880` | 56 | method | hidden | `TEXT_SEGMENT_LIST::AddSegment(int, int, int, int, int, int)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `int` |
+| `0x1009a98b8` | 436 | template instantiation | hidden | `FinVector<TEXTSEGMENT>::AddItem(TEXTSEGMENT const&)` | — | 1. `TEXTSEGMENT const&` |
+| `0x1009a9a6c` | 212 | method | hidden | `TEXT_SEGMENT_LIST::AdjustTextIndexes(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x1009a9b40` | 96 | method | hidden | `TEXT_SEGMENT_LIST::FindSegmentPtr(int)` | — | 1. `int` |
+| `0x1009a9ba0` | 364 | method | hidden | `TEXT_SEGMENT_LIST::SyncBoundsBottoms(int, int, bool, int)` | — | 1. `int`<br>2. `int`<br>3. `bool`<br>4. `int` |
+| `0x1009a9d0c` | 136 | method | hidden | `TEXT_SEGMENT_LIST::GetSegmentTextEnd(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x1009a9d94` | 400 | method | hidden | `TEXT_SEGMENT_LIST::FindSegment(int, bool) const` | — | 1. `int`<br>2. `bool`<br>qualifier `const` |
+| `0x1009a9f24` | 604 | method | hidden | `TEXT_SEGMENT_LIST::BuildSegmentRegion(int, int, int, int, RECTLIST&, ERECT const*) const` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `int`<br>5. `RECTLIST&`<br>6. `ERECT const*`<br>qualifier `const` |
+| `0x1009aa180` | 92 | method | hidden | `TEXT_SEGMENT_LIST::GetExtentHorz(int&, int&) const` | — | 1. `int&`<br>2. `int&`<br>qualifier `const` |
+| `0x1009aa1dc` | 152 | template instantiation | hidden | `FinVector<TEXTSEGMENT>::Iterate(bool (*)(FinVector<TEXTSEGMENT> const&, int, TEXTSEGMENT const&, void*), void*) const` | — | 1. `bool (*)(FinVector<TEXTSEGMENT> const&, int, TEXTSEGMENT const&, void*)`<br>2. `void*`<br>qualifier `const` |
+| `0x1009aa274` | 324 | C++ function | file-local | `EachSegmentGetMaxExtent(FinVector<TEXTSEGMENT> const&, int, TEXTSEGMENT const&, void*)` | — | 1. `FinVector<TEXTSEGMENT> const&`<br>2. `int`<br>3. `TEXTSEGMENT const&`<br>4. `void*` |
+| `0x1009aa3b8` | 196 | method | hidden | `TEXT_SEGMENT_LIST::GetTop() const` | — | none<br>qualifier `const` |
+| `0x1009aa47c` | 220 | method | hidden | `TEXT_SEGMENT_LIST::GetBottom() const` | — | none<br>qualifier `const` |
+| `0x1009aa558` | 1,556 | C++ function | hidden | `DoLedgerLines(short, int, int, bool, short, int, short, double, short, int)` | — | 1. `short`<br>2. `int`<br>3. `int`<br>4. `bool`<br>5. `short`<br>6. `int`<br>7. `short`<br>8. `double`<br>9. `short`<br>10. `int` |
+| `0x1009aab6c` | 56 | C++ function | hidden | `DoLedgerLines(short, int, int, bool, int, int)` | — | 1. `short`<br>2. `int`<br>3. `int`<br>4. `bool`<br>5. `int`<br>6. `int` |
+| `0x1009aaba4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1009aabb4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1009aabc4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1009aabcc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1009aabd4` | 92 | namespace function | hidden | `eedit::ClipEntry(int)` | — | 1. `int` |
+| `0x1009aac30` | 268 | method | hidden | `HENTRY::ClipEntry()` | — | none |
+| `0x1009aad3c` | 356 | namespace function | hidden | `eedit::ClipEntryChain(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x1009aaea0` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1009aaf3c` | 88 | qualified function | hidden | `ChordSuffixPlayTags::GetInstance()` | — | none |
+| `0x1009aaf94` | 68 | method | hidden | `CHSUFFIXPLAY::GetChordSuffixPlaySetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x1009aafd8` | 72 | method | hidden | `CHSUFFIXPLAY::SetPlayData(short*, MarkupElement const&)` | — | 1. `short*`<br>2. `MarkupElement const&` |
+| `0x1009ab020` | 180 | method | hidden | `CHSUFFIXPLAY::CreateMarkupMap()` | — | none |
+| `0x1009ab0d4` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(short*, MarkupElement const&)>>>::~map()` | — | — |
+| `0x1009ab0fc` | 320 | method | hidden | `CHSUFFIXPLAY::CreateChordSuffixPlay(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
+| `0x1009ab23c` | 64 | method | hidden | `CHSUFFIXPLAY::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eOtherKey const&` |
+| `0x1009ab27c` | 296 | method | hidden | `CHSUFFIXPLAY::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, bool) const` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `unsigned short`<br>3. `bool`<br>qualifier `const` |
+| `0x1009ab3a4` | 144 | method | hidden | `CHSUFFIXPLAY::GetMarkupTextForInci(MarkupElement&) const` | — | 1. `MarkupElement&`<br>qualifier `const` |
+| `0x1009ab434` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — |
+| `0x1009ab4d8` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — |
+| `0x1009ab544` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&)>, void*>>>>::~unique_ptr()` | — | — |
+| `0x1009ab590` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x1009ab610` | 184 | static initializer | file-local | `__GLOBAL__sub_I_ChordSuffixPlayMarkup.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

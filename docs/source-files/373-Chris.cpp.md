@@ -13,6 +13,7 @@
 | Linkage | hidden 17, file-local 2 |
 | Main owners | `fcdlg::FCPercussionInputMapsDialog` 7, (unqualified) 2, `FinaleTestPackingAndAlignment_EF_SEGMENTTest` 2, `FinaleTestPackingAndAlignment_EF_SEGMENT2Test` 2, `FinaleTestPackingAndAlignment_EF_SEGMENT3Test` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 19, return types for 9; see [record layouts](record-layouts.md) |
 | Data placed here | 35 objects: file-local static 21, global 4, typeinfo 4, typeinfo name 1, vtable 5 |
 | Data bytes | 910 exact, plus at most 440 more |
 | Exception tables | 6 (100 bytes) |
@@ -21,27 +22,27 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10065be24` | 40 | library | file-local | `std::__1::multiset<FinString, std::__1::less<FinString>, std::__1::allocator<FinString>>::~multiset()` |
-| `0x10065be4c` | 172 | constructor | hidden | `fcdlg::FCPercussionInputMapsDialog::FCPercussionInputMapsDialog(EWND)` |
-| `0x10065bef8` | 4 | method | hidden | `fcdlg::FCPercussionInputMapsDialog::DoDataExchange(void*)` |
-| `0x10065befc` | 192 | method | hidden | `fcdlg::FCPercussionInputMapsDialog::OnInitDialog()` |
-| `0x10065bfbc` | 152 | method | hidden | `fcdlg::FCPercussionInputMapsDialog::OnOK()` |
-| `0x10065c054` | 100 | C++ function | hidden | `PercussionInputMapsDialog(EWND)` |
-| `0x10065c0b8` | 4 | destructor | hidden | `fcdlg::FCPercussionInputMapsDialog::~FCPercussionInputMapsDialog()` |
-| `0x10065c0bc` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENTTest::run(TestResult&)` |
-| `0x10065c0c0` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT2Test::run(TestResult&)` |
-| `0x10065c0c4` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT3Test::run(TestResult&)` |
-| `0x10065c0c8` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT4Test::run(TestResult&)` |
-| `0x10065c0cc` | 20 | destructor | hidden | `fcdlg::FCPercussionInputMapsDialog::~FCPercussionInputMapsDialog()` |
-| `0x10065c0e0` | 68 | destructor | hidden | `fcdlg::FCPercussionInputMapsDialog::~FCPercussionInputMapsDialog()` |
-| `0x10065c124` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENTTest::FinaleTestPackingAndAlignment_EF_SEGMENTTest()` |
-| `0x10065c190` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT2Test::FinaleTestPackingAndAlignment_EF_SEGMENT2Test()` |
-| `0x10065c1fc` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT3Test::FinaleTestPackingAndAlignment_EF_SEGMENT3Test()` |
-| `0x10065c268` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT4Test::FinaleTestPackingAndAlignment_EF_SEGMENT4Test()` |
-| `0x10065c2d4` | 80 | library | hidden | `std::__1::__tree<FinString, std::__1::less<FinString>, std::__1::allocator<FinString>>::destroy(std::__1::__tree_node<FinString, void*>*)` |
-| `0x10065c324` | 688 | static initializer | file-local | `__GLOBAL__sub_I_Chris.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10065be24` | 40 | library | file-local | `std::__1::multiset<FinString, std::__1::less<FinString>, std::__1::allocator<FinString>>::~multiset()` | — | none |
+| `0x10065be4c` | 172 | constructor | hidden | `fcdlg::FCPercussionInputMapsDialog::FCPercussionInputMapsDialog(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x10065bef8` | 4 | method | hidden | `fcdlg::FCPercussionInputMapsDialog::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x10065befc` | 192 | method | hidden | `fcdlg::FCPercussionInputMapsDialog::OnInitDialog()` | — | none |
+| `0x10065bfbc` | 152 | method | hidden | `fcdlg::FCPercussionInputMapsDialog::OnOK()` | — | none |
+| `0x10065c054` | 100 | C++ function | hidden | `PercussionInputMapsDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x10065c0b8` | 4 | destructor | hidden | `fcdlg::FCPercussionInputMapsDialog::~FCPercussionInputMapsDialog()` | none (destructor) | none |
+| `0x10065c0bc` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENTTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10065c0c0` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT2Test::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10065c0c4` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT3Test::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10065c0c8` | 4 | method | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT4Test::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10065c0cc` | 20 | destructor | hidden | `fcdlg::FCPercussionInputMapsDialog::~FCPercussionInputMapsDialog()` | none (destructor) | none |
+| `0x10065c0e0` | 68 | destructor | hidden | `fcdlg::FCPercussionInputMapsDialog::~FCPercussionInputMapsDialog()` | none (destructor) | none |
+| `0x10065c124` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENTTest::FinaleTestPackingAndAlignment_EF_SEGMENTTest()` | none (constructor) | none |
+| `0x10065c190` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT2Test::FinaleTestPackingAndAlignment_EF_SEGMENT2Test()` | none (constructor) | none |
+| `0x10065c1fc` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT3Test::FinaleTestPackingAndAlignment_EF_SEGMENT3Test()` | none (constructor) | none |
+| `0x10065c268` | 108 | constructor | hidden | `FinaleTestPackingAndAlignment_EF_SEGMENT4Test::FinaleTestPackingAndAlignment_EF_SEGMENT4Test()` | none (constructor) | none |
+| `0x10065c2d4` | 80 | library | hidden | `std::__1::__tree<FinString, std::__1::less<FinString>, std::__1::allocator<FinString>>::destroy(std::__1::__tree_node<FinString, void*>*)` | — | 1. `std::__1::__tree_node<FinString, void*>*` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x10065c324` | 688 | static initializer | file-local | `__GLOBAL__sub_I_Chris.cpp` | `void` | none |
 
 ## Data in binary order
 

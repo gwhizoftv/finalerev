@@ -13,6 +13,7 @@
 | Linkage | hidden 19, file-local 6 |
 | Main owners | `fcdlg::FontUtilitiesDlg` 17, (unqualified) 6, `fcdlg::FontSwapData` 1, `edraw::EPageMgr` 1 |
 | Cold parts at the end of the code | 6 (216 bytes) |
+| Signatures | parameter types for 21, return types for 7; see [record layouts](record-layouts.md) |
 | Data placed here | 25 objects: file-local static 22, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 667 exact, plus at most 360 more |
 | Exception tables | 6 (492 bytes) |
@@ -21,33 +22,33 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1001c0bdc` | 208 | constructor | hidden | `fcdlg::FontUtilitiesDlg::FontUtilitiesDlg(EWND)` |
-| `0x1001c0cac` | 4 | constructor | hidden | `fcdlg::FontUtilitiesDlg::FontUtilitiesDlg(EWND)` |
-| `0x1001c0cb0` | 56 | destructor | hidden | `fcdlg::FontUtilitiesDlg::~FontUtilitiesDlg()` |
-| `0x1001c0ce8` | 4 | destructor | hidden | `fcdlg::FontUtilitiesDlg::~FontUtilitiesDlg()` |
-| `0x1001c0cec` | 20 | destructor | hidden | `fcdlg::FontUtilitiesDlg::~FontUtilitiesDlg()` |
-| `0x1001c0d00` | 272 | method | hidden | `fcdlg::FontUtilitiesDlg::OnWM_COMMAND(int, int, long, long)` |
-| `0x1001c0e10` | 176 | method | hidden | `fcdlg::FontUtilitiesDlg::UpdateControls()` |
-| `0x1001c0ec0` | 412 | method | hidden | `fcdlg::FontUtilitiesDlg::OnSearchFontButtonPressed()` |
-| `0x1001c105c` | 412 | method | hidden | `fcdlg::FontUtilitiesDlg::OnReplaceFontButtonPressed()` |
-| `0x1001c11f8` | 1,056 | method | hidden | `fcdlg::FontUtilitiesDlg::DoApply()` |
-| `0x1001c1618` | 192 | method | hidden | `fcdlg::FontUtilitiesDlg::UpdateApplyButton()` |
-| `0x1001c16d8` | 620 | method | hidden | `fcdlg::FontUtilitiesDlg::CheckDependencies()` |
-| `0x1001c1944` | 316 | method | hidden | `fcdlg::FontUtilitiesDlg::OnInitDialog()` |
-| `0x1001c1a80` | 116 | method | hidden | `fcdlg::FontUtilitiesDlg::OnOK()` |
-| `0x1001c1af4` | 104 | method | hidden | `fcdlg::FontUtilitiesDlg::OnCancel()` |
-| `0x1001c1b5c` | 4 | method | hidden | `fcdlg::FontUtilitiesDlg::DoDataExchange(void*)` |
-| `0x1001c1b60` | 148 | method | hidden | `fcdlg::FontUtilitiesDlg::RefreshFontTabControls()` |
-| `0x1001c1bf4` | 80 | C++ function | file-local | `TextStyleMaskToEnigmaFontMask(TEXT_STYLE_MASK const&)` |
-| `0x1001c1c44` | 88 | constructor | hidden | `fcdlg::FontSwapData::FontSwapData()` |
-| `0x1001c1c9c` | 4,632 | method | hidden | `edraw::EPageMgr::DrawScrollViewStyle(short, ERECT const*, bool, unsigned short, short)` |
-| `0x1001c2eb4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1001c2ec4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1001c2ed4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1001c2edc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1001c2ee4` | 592 | static initializer | file-local | `__GLOBAL__sub_I_IGRSMACH.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1001c0bdc` | 208 | constructor | hidden | `fcdlg::FontUtilitiesDlg::FontUtilitiesDlg(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1001c0cac` | 4 | constructor | hidden | `fcdlg::FontUtilitiesDlg::FontUtilitiesDlg(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1001c0cb0` | 56 | destructor | hidden | `fcdlg::FontUtilitiesDlg::~FontUtilitiesDlg()` | none (destructor) | none |
+| `0x1001c0ce8` | 4 | destructor | hidden | `fcdlg::FontUtilitiesDlg::~FontUtilitiesDlg()` | none (destructor) | none |
+| `0x1001c0cec` | 20 | destructor | hidden | `fcdlg::FontUtilitiesDlg::~FontUtilitiesDlg()` | none (destructor) | none |
+| `0x1001c0d00` | 272 | method | hidden | `fcdlg::FontUtilitiesDlg::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1001c0e10` | 176 | method | hidden | `fcdlg::FontUtilitiesDlg::UpdateControls()` | — | none |
+| `0x1001c0ec0` | 412 | method | hidden | `fcdlg::FontUtilitiesDlg::OnSearchFontButtonPressed()` | — | none |
+| `0x1001c105c` | 412 | method | hidden | `fcdlg::FontUtilitiesDlg::OnReplaceFontButtonPressed()` | — | none |
+| `0x1001c11f8` | 1,056 | method | hidden | `fcdlg::FontUtilitiesDlg::DoApply()` | — | none |
+| `0x1001c1618` | 192 | method | hidden | `fcdlg::FontUtilitiesDlg::UpdateApplyButton()` | — | none |
+| `0x1001c16d8` | 620 | method | hidden | `fcdlg::FontUtilitiesDlg::CheckDependencies()` | — | none |
+| `0x1001c1944` | 316 | method | hidden | `fcdlg::FontUtilitiesDlg::OnInitDialog()` | — | none |
+| `0x1001c1a80` | 116 | method | hidden | `fcdlg::FontUtilitiesDlg::OnOK()` | — | none |
+| `0x1001c1af4` | 104 | method | hidden | `fcdlg::FontUtilitiesDlg::OnCancel()` | — | none |
+| `0x1001c1b5c` | 4 | method | hidden | `fcdlg::FontUtilitiesDlg::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x1001c1b60` | 148 | method | hidden | `fcdlg::FontUtilitiesDlg::RefreshFontTabControls()` | — | none |
+| `0x1001c1bf4` | 80 | C++ function | file-local | `TextStyleMaskToEnigmaFontMask(TEXT_STYLE_MASK const&)` | — | 1. `TEXT_STYLE_MASK const&` |
+| `0x1001c1c44` | 88 | constructor | hidden | `fcdlg::FontSwapData::FontSwapData()` | none (constructor) | none |
+| `0x1001c1c9c` | 4,632 | method | hidden | `edraw::EPageMgr::DrawScrollViewStyle(short, ERECT const*, bool, unsigned short, short)` | — | 1. `short`<br>2. `ERECT const*`<br>3. `bool`<br>4. `unsigned short`<br>5. `short` |
+| `0x1001c2eb4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1001c2ec4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1001c2ed4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1001c2edc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1001c2ee4` | 592 | static initializer | file-local | `__GLOBAL__sub_I_IGRSMACH.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

@@ -13,6 +13,8 @@
 | Linkage | hidden 1, file-local 8 |
 | Main owners | `AUEditWindowCocoaController` 7, `std::__1::__vector_base<FinString, std::__1::allocator<FinString>>` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 9, return types for 8; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`AUEditWindowCocoaController`](objective-c-classes.md#class-AUEditWindowCocoaController) |
 | Data placed here | 1 object: qualified variable 1 |
 | Data bytes | 0 exact, plus at most 4 more |
 | Exception tables | 2 (108 bytes) |
@@ -22,17 +24,17 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1000234ac` | 140 | Objective-C method | file-local | `-[AUEditWindowCocoaController initWithWindowNibName:]` |
-| `0x100023538` | 156 | Objective-C method | file-local | `-[AUEditWindowCocoaController dealloc]` |
-| `0x1000235d4` | 24 | Objective-C method | file-local | `-[AUEditWindowCocoaController Close]` |
-| `0x1000235ec` | 80 | Objective-C method | file-local | `-[AUEditWindowCocoaController windowWillClose:]` |
-| `0x10002363c` | 760 | Objective-C method | file-local | `-[AUEditWindowCocoaController getWindow]` |
-| `0x100023934` | 52 | Objective-C method | file-local | `-[AUEditWindowCocoaController setIsInstrument:IsMaster:Bank:Insert:]` |
-| `0x100023968` | 596 | Objective-C method | file-local | `-[AUEditWindowCocoaController menuDidClose:]` |
-| `0x100023bbc` | 104 | library | hidden | `std::__1::__vector_base<FinString, std::__1::allocator<FinString>>::~__vector_base()` |
-| `0x100023c24` | 12 | static initializer | file-local | `__GLOBAL__sub_I_AUEditWindowCocoaController.mm` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1000234ac` | 140 | Objective-C method | file-local | `-[AUEditWindowCocoaController initWithWindowNibName:]` | `id` | initWithWindowNibName: `id` |
+| `0x100023538` | 156 | Objective-C method | file-local | `-[AUEditWindowCocoaController dealloc]` | `void` | none |
+| `0x1000235d4` | 24 | Objective-C method | file-local | `-[AUEditWindowCocoaController Close]` | `void` | none |
+| `0x1000235ec` | 80 | Objective-C method | file-local | `-[AUEditWindowCocoaController windowWillClose:]` | `void` | windowWillClose: `id` |
+| `0x10002363c` | 760 | Objective-C method | file-local | `-[AUEditWindowCocoaController getWindow]` | `id` | none |
+| `0x100023934` | 52 | Objective-C method | file-local | `-[AUEditWindowCocoaController setIsInstrument:IsMaster:Bank:Insert:]` | `void` | setIsInstrument: `bool`<br>IsMaster: `bool`<br>Bank: `int`<br>Insert: `int` |
+| `0x100023968` | 596 | Objective-C method | file-local | `-[AUEditWindowCocoaController menuDidClose:]` | `void` | menuDidClose: `id` |
+| `0x100023bbc` | 104 | library | hidden | `std::__1::__vector_base<FinString, std::__1::allocator<FinString>>::~__vector_base()` | — | none |
+| `0x100023c24` | 12 | static initializer | file-local | `__GLOBAL__sub_I_AUEditWindowCocoaController.mm` | `void` | none |
 
 ## Data in binary order
 

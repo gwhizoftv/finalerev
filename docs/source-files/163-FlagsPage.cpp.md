@@ -13,6 +13,7 @@
 | Linkage | hidden 20, file-local 5 |
 | Main owners | `fcdlg::FCFlagsPage` 20, (unqualified) 5 |
 | Cold parts at the end of the code | 3 (108 bytes) |
+| Signatures | parameter types for 21, return types for 6; see [record layouts](record-layouts.md) |
 | Data placed here | 27 objects: file-local static 22, static member 2, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 750 exact, plus at most 368 more |
 | Exception tables | 3 (64 bytes) |
@@ -21,33 +22,33 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1002ee990` | 120 | constructor | hidden | `fcdlg::FCFlagsPage::FCFlagsPage()` |
-| `0x1002eea08` | 4 | constructor | hidden | `fcdlg::FCFlagsPage::FCFlagsPage()` |
-| `0x1002eea0c` | 56 | destructor | hidden | `fcdlg::FCFlagsPage::~FCFlagsPage()` |
-| `0x1002eea44` | 4 | destructor | hidden | `fcdlg::FCFlagsPage::~FCFlagsPage()` |
-| `0x1002eea48` | 20 | destructor | hidden | `fcdlg::FCFlagsPage::~FCFlagsPage()` |
-| `0x1002eea5c` | 4 | method | hidden | `fcdlg::FCFlagsPage::DoDataExchange(void*)` |
-| `0x1002eea60` | 248 | method | hidden | `fcdlg::FCFlagsPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x1002eeb58` | 188 | method | hidden | `fcdlg::FCFlagsPage::OnChangeFlagsPosCombo()` |
-| `0x1002eec14` | 360 | method | hidden | `fcdlg::FCFlagsPage::OnFlagsCharsSelect()` |
-| `0x1002eed7c` | 4 | method | hidden | `fcdlg::FCFlagsPage::OnOK()` |
-| `0x1002eed80` | 100 | method | hidden | `fcdlg::FCFlagsPage::SaveSettings()` |
-| `0x1002eede4` | 36 | method | hidden | `fcdlg::FCFlagsPage::OnSetActive()` |
-| `0x1002eee08` | 292 | method | hidden | `fcdlg::FCFlagsPage::InstallSettings()` |
-| `0x1002eef2c` | 24 | method | hidden | `fcdlg::FCFlagsPage::OnKillActive()` |
-| `0x1002eef44` | 124 | method | hidden | `fcdlg::FCFlagsPage::ExtractSettings()` |
-| `0x1002eefc0` | 252 | method | hidden | `fcdlg::FCFlagsPage::savePositionData()` |
-| `0x1002ef0bc` | 284 | method | hidden | `fcdlg::FCFlagsPage::displayPositionData()` |
-| `0x1002ef1d8` | 40 | method | hidden | `fcdlg::FCFlagsPage::LoadSettings()` |
-| `0x1002ef200` | 196 | method | hidden | `fcdlg::FCFlagsPage::LoadMusicSymbols()` |
-| `0x1002ef2c4` | 224 | method | hidden | `fcdlg::FCFlagsPage::SaveMusicSymbols()` |
-| `0x1002ef3a4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1002ef3b4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1002ef3c4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1002ef3cc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1002ef3d4` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FlagsPage.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1002ee990` | 120 | constructor | hidden | `fcdlg::FCFlagsPage::FCFlagsPage()` | none (constructor) | none |
+| `0x1002eea08` | 4 | constructor | hidden | `fcdlg::FCFlagsPage::FCFlagsPage()` | none (constructor) | none |
+| `0x1002eea0c` | 56 | destructor | hidden | `fcdlg::FCFlagsPage::~FCFlagsPage()` | none (destructor) | none |
+| `0x1002eea44` | 4 | destructor | hidden | `fcdlg::FCFlagsPage::~FCFlagsPage()` | none (destructor) | none |
+| `0x1002eea48` | 20 | destructor | hidden | `fcdlg::FCFlagsPage::~FCFlagsPage()` | none (destructor) | none |
+| `0x1002eea5c` | 4 | method | hidden | `fcdlg::FCFlagsPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x1002eea60` | 248 | method | hidden | `fcdlg::FCFlagsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1002eeb58` | 188 | method | hidden | `fcdlg::FCFlagsPage::OnChangeFlagsPosCombo()` | — | none |
+| `0x1002eec14` | 360 | method | hidden | `fcdlg::FCFlagsPage::OnFlagsCharsSelect()` | — | none |
+| `0x1002eed7c` | 4 | method | hidden | `fcdlg::FCFlagsPage::OnOK()` | — | none |
+| `0x1002eed80` | 100 | method | hidden | `fcdlg::FCFlagsPage::SaveSettings()` | — | none |
+| `0x1002eede4` | 36 | method | hidden | `fcdlg::FCFlagsPage::OnSetActive()` | — | none |
+| `0x1002eee08` | 292 | method | hidden | `fcdlg::FCFlagsPage::InstallSettings()` | — | none |
+| `0x1002eef2c` | 24 | method | hidden | `fcdlg::FCFlagsPage::OnKillActive()` | — | none |
+| `0x1002eef44` | 124 | method | hidden | `fcdlg::FCFlagsPage::ExtractSettings()` | — | none |
+| `0x1002eefc0` | 252 | method | hidden | `fcdlg::FCFlagsPage::savePositionData()` | — | none |
+| `0x1002ef0bc` | 284 | method | hidden | `fcdlg::FCFlagsPage::displayPositionData()` | — | none |
+| `0x1002ef1d8` | 40 | method | hidden | `fcdlg::FCFlagsPage::LoadSettings()` | — | none |
+| `0x1002ef200` | 196 | method | hidden | `fcdlg::FCFlagsPage::LoadMusicSymbols()` | — | none |
+| `0x1002ef2c4` | 224 | method | hidden | `fcdlg::FCFlagsPage::SaveMusicSymbols()` | — | none |
+| `0x1002ef3a4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1002ef3b4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1002ef3c4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1002ef3cc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1002ef3d4` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FlagsPage.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

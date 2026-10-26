@@ -13,6 +13,7 @@
 | Linkage | hidden 28, file-local 9 |
 | Main owners | `TupletOptions` 17, `fcdlg::FCMidiTabChannelsDlg` 9, `std::__1` 5, (unqualified) 5, `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 1 |
 | Cold parts at the end of the code | 5 (180 bytes) |
+| Signatures | parameter types for 29, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 28 objects: file-local static 21, qualified variable 1, static member 3, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 671 exact, plus at most 464 more |
 | Exception tables | 10 (380 bytes) |
@@ -21,45 +22,45 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1004f76c8` | 68 | constructor | hidden | `fcdlg::FCMidiTabChannelsDlg::FCMidiTabChannelsDlg(EWND)` |
-| `0x1004f770c` | 172 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::OnWM_COMMAND(int, int, long, long)` |
-| `0x1004f77b8` | 96 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::OnListen()` |
-| `0x1004f7818` | 108 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::OnChannelKillFocus(unsigned int)` |
-| `0x1004f7884` | 160 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::OnInitDialog()` |
-| `0x1004f7924` | 132 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::UpdateDependencies()` |
-| `0x1004f79a8` | 308 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::SetStringFocus(short)` |
-| `0x1004f7adc` | 212 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::OnOK()` |
-| `0x1004f7bb0` | 100 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::OnCancel()` |
-| `0x1004f7c14` | 68 | method | hidden | `TupletOptions::GetTupletOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x1004f7c58` | 44 | method | hidden | `TupletOptions::SetTupMaxSlope(TupletOptions&, MarkupElement const&)` |
-| `0x1004f7c84` | 44 | method | hidden | `TupletOptions::SetTupLineWidth(TupletOptions&, MarkupElement const&)` |
-| `0x1004f7cb0` | 44 | method | hidden | `TupletOptions::SetTupNUpstemOffset(TupletOptions&, MarkupElement const&)` |
-| `0x1004f7cdc` | 44 | method | hidden | `TupletOptions::SetTupNDownstemOffset(TupletOptions&, MarkupElement const&)` |
-| `0x1004f7d08` | 444 | method | hidden | `TupletOptions::CreateMarkupMap()` |
-| `0x1004f7ec4` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(TupletOptions&, MarkupElement const&)>>>::~map()` |
-| `0x1004f7eec` | 444 | method | hidden | `TupletOptions::CreateTupletOptions(MarkupElement const&, void*)` |
-| `0x1004f80a8` | 116 | method | hidden | `TupletOptions::Load()` |
-| `0x1004f811c` | 208 | method | hidden | `TupletOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` |
-| `0x1004f81ec` | 440 | method | hidden | `TupletOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` |
-| `0x1004f83a4` | 56 | method | hidden | `TupletOptions::Reset()` |
-| `0x1004f83dc` | 80 | method | hidden | `TupletOptions::Save() const` |
-| `0x1004f842c` | 652 | method | hidden | `TupletOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` |
-| `0x1004f86b8` | 704 | method | hidden | `TupletOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` |
-| `0x1004f8978` | 636 | method | hidden | `TupletOptions::InitializeLibIOList() const` |
-| `0x1004f8bf4` | 140 | method | hidden | `TupletOptions::ReadLibRecord(LIBFILE&)` |
-| `0x1004f8c80` | 140 | method | hidden | `TupletOptions::WriteLibRecord(LIBFILE&) const` |
-| `0x1004f8d0c` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` |
-| `0x1004f8d40` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
-| `0x1004f8de4` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
-| `0x1004f8e50` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
-| `0x1004f8e9c` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
-| `0x1004f8f1c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1004f8f2c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1004f8f3c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1004f8f44` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1004f8f4c` | 776 | static initializer | file-local | `__GLOBAL__sub_I_TupletOptions.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1004f76c8` | 68 | constructor | hidden | `fcdlg::FCMidiTabChannelsDlg::FCMidiTabChannelsDlg(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1004f770c` | 172 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1004f77b8` | 96 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::OnListen()` | — | none |
+| `0x1004f7818` | 108 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::OnChannelKillFocus(unsigned int)` | — | 1. `unsigned int` |
+| `0x1004f7884` | 160 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::OnInitDialog()` | — | none |
+| `0x1004f7924` | 132 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::UpdateDependencies()` | — | none |
+| `0x1004f79a8` | 308 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::SetStringFocus(short)` | — | 1. `short` |
+| `0x1004f7adc` | 212 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::OnOK()` | — | none |
+| `0x1004f7bb0` | 100 | method | hidden | `fcdlg::FCMidiTabChannelsDlg::OnCancel()` | — | none |
+| `0x1004f7c14` | 68 | method | hidden | `TupletOptions::GetTupletOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x1004f7c58` | 44 | method | hidden | `TupletOptions::SetTupMaxSlope(TupletOptions&, MarkupElement const&)` | — | 1. `TupletOptions&`<br>2. `MarkupElement const&` |
+| `0x1004f7c84` | 44 | method | hidden | `TupletOptions::SetTupLineWidth(TupletOptions&, MarkupElement const&)` | — | 1. `TupletOptions&`<br>2. `MarkupElement const&` |
+| `0x1004f7cb0` | 44 | method | hidden | `TupletOptions::SetTupNUpstemOffset(TupletOptions&, MarkupElement const&)` | — | 1. `TupletOptions&`<br>2. `MarkupElement const&` |
+| `0x1004f7cdc` | 44 | method | hidden | `TupletOptions::SetTupNDownstemOffset(TupletOptions&, MarkupElement const&)` | — | 1. `TupletOptions&`<br>2. `MarkupElement const&` |
+| `0x1004f7d08` | 444 | method | hidden | `TupletOptions::CreateMarkupMap()` | — | none |
+| `0x1004f7ec4` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(TupletOptions&, MarkupElement const&)>>>::~map()` | — | — |
+| `0x1004f7eec` | 444 | method | hidden | `TupletOptions::CreateTupletOptions(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
+| `0x1004f80a8` | 116 | method | hidden | `TupletOptions::Load()` | — | none |
+| `0x1004f811c` | 208 | method | hidden | `TupletOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&` |
+| `0x1004f81ec` | 440 | method | hidden | `TupletOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>qualifier `const` |
+| `0x1004f83a4` | 56 | method | hidden | `TupletOptions::Reset()` | — | none |
+| `0x1004f83dc` | 80 | method | hidden | `TupletOptions::Save() const` | — | none<br>qualifier `const` |
+| `0x1004f842c` | 652 | method | hidden | `TupletOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void*`<br>3. `int&`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x1004f86b8` | 704 | method | hidden | `TupletOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void const*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x1004f8978` | 636 | method | hidden | `TupletOptions::InitializeLibIOList() const` | — | none<br>qualifier `const` |
+| `0x1004f8bf4` | 140 | method | hidden | `TupletOptions::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1004f8c80` | 140 | method | hidden | `TupletOptions::WriteLibRecord(LIBFILE&) const` | — | 1. `LIBFILE&`<br>qualifier `const` |
+| `0x1004f8d0c` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` | — | none |
+| `0x1004f8d40` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — |
+| `0x1004f8de4` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — |
+| `0x1004f8e50` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(TupletOptions&, MarkupElement const&)>, void*>>>>::~unique_ptr()` | — | — |
+| `0x1004f8e9c` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x1004f8f1c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1004f8f2c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1004f8f3c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1004f8f44` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1004f8f4c` | 776 | static initializer | file-local | `__GLOBAL__sub_I_TupletOptions.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

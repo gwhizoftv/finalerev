@@ -13,6 +13,7 @@
 | Linkage | hidden 23, file-local 1 |
 | Main owners | `SYSTEM_CLIP_SERVICE` 15, (unqualified) 3, `FinaleCheckCopyAndPasteTextTest` 2, `FinaleCheckCopyAndPasteUTF8TextTest` 2, `FinaleCheckCopyAndPasteMIDITest` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 24, return types for 4; see [record layouts](record-layouts.md) |
 | Data placed here | 32 objects: file-local static 24, global 3, typeinfo 2, vtable 3 |
 | Data bytes | 168 exact, plus at most 424 more |
 | Exception tables | 10 (732 bytes) |
@@ -21,32 +22,32 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1007bb420` | 144 | C++ function | hidden | `SetupSystemClipService()` |
-| `0x1007bb4b0` | 48 | C++ function | hidden | `DisposeSystemClipService()` |
-| `0x1007bb4e0` | 12 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::HasDataType(ID_FSL_CLIP_TYPE, NSPasteboard*)` |
-| `0x1007bb4ec` | 100 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PasteboardContainsDataType(NSString*, NSPasteboard*)` |
-| `0x1007bb550` | 88 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::EmptyClipboard(NSPasteboard**)` |
-| `0x1007bb5a8` | 8 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::OpenClipboard()` |
-| `0x1007bb5b0` | 4 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::CloseClipboard()` |
-| `0x1007bb5b4` | 12 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PutClipboardData(ID_FSL_CLIP_TYPE, void const*, int, bool, NSPasteboard*)` |
-| `0x1007bb5c0` | 120 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PutClipboardData(NSString*, void const*, int, bool, NSPasteboard*)` |
-| `0x1007bb638` | 132 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::GetClipboardData(ID_FSL_CLIP_TYPE, SystemClipData&, NSPasteboard*)` |
-| `0x1007bb6bc` | 360 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::GetClipboardData(NSString*, NSMutableData*, NSPasteboard*)` |
-| `0x1007bb824` | 16 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PutClipboardData(ID_FSL_CLIP_TYPE, SystemClipData&, bool, NSPasteboard*)` |
-| `0x1007bb834` | 364 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PutClipboardData(NSString*, NSData*, bool, NSPasteboard*)` |
-| `0x1007bb9a0` | 452 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PasteMIDIFile(FINREGION const&, bool)` |
-| `0x1007bbb64` | 516 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::CopyMIDIFile(FINREGION const&, bool)` |
-| `0x1007bbd68` | 112 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::SetClipboardText(CHAR_LIST*, ID_FSL_CLIP_TYPE, NSPasteboard*)` |
-| `0x1007bbdd8` | 552 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::GetClipboardText(SystemClipData&, ID_FSL_CLIP_TYPE&, NSPasteboard*)` |
-| `0x1007bc000` | 1,036 | method | hidden | `FinaleCheckCopyAndPasteTextTest::run(TestResult&)` |
-| `0x1007bc40c` | 1,116 | method | hidden | `FinaleCheckCopyAndPasteUTF8TextTest::run(TestResult&)` |
-| `0x1007bc868` | 1,212 | method | hidden | `FinaleCheckCopyAndPasteMIDITest::run(TestResult&)` |
-| `0x1007bcd24` | 108 | constructor | hidden | `FinaleCheckCopyAndPasteTextTest::FinaleCheckCopyAndPasteTextTest()` |
-| `0x1007bcd90` | 108 | constructor | hidden | `FinaleCheckCopyAndPasteUTF8TextTest::FinaleCheckCopyAndPasteUTF8TextTest()` |
-| `0x1007bcdfc` | 108 | constructor | hidden | `FinaleCheckCopyAndPasteMIDITest::FinaleCheckCopyAndPasteMIDITest()` |
-| `0x1007bce68` | 692 | static initializer | file-local | `__GLOBAL__sub_I_SYSCLIP.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1007bb420` | 144 | C++ function | hidden | `SetupSystemClipService()` | — | none |
+| `0x1007bb4b0` | 48 | C++ function | hidden | `DisposeSystemClipService()` | — | none |
+| `0x1007bb4e0` | 12 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::HasDataType(ID_FSL_CLIP_TYPE, NSPasteboard*)` | — | 1. `ID_FSL_CLIP_TYPE`<br>2. `NSPasteboard*` |
+| `0x1007bb4ec` | 100 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PasteboardContainsDataType(NSString*, NSPasteboard*)` | — | 1. `NSString*`<br>2. `NSPasteboard*` |
+| `0x1007bb550` | 88 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::EmptyClipboard(NSPasteboard**)` | — | 1. `NSPasteboard**` |
+| `0x1007bb5a8` | 8 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::OpenClipboard()` | — | none |
+| `0x1007bb5b0` | 4 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::CloseClipboard()` | — | none |
+| `0x1007bb5b4` | 12 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PutClipboardData(ID_FSL_CLIP_TYPE, void const*, int, bool, NSPasteboard*)` | — | 1. `ID_FSL_CLIP_TYPE`<br>2. `void const*`<br>3. `int`<br>4. `bool`<br>5. `NSPasteboard*` |
+| `0x1007bb5c0` | 120 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PutClipboardData(NSString*, void const*, int, bool, NSPasteboard*)` | — | 1. `NSString*`<br>2. `void const*`<br>3. `int`<br>4. `bool`<br>5. `NSPasteboard*` |
+| `0x1007bb638` | 132 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::GetClipboardData(ID_FSL_CLIP_TYPE, SystemClipData&, NSPasteboard*)` | — | 1. `ID_FSL_CLIP_TYPE`<br>2. `SystemClipData&`<br>3. `NSPasteboard*` |
+| `0x1007bb6bc` | 360 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::GetClipboardData(NSString*, NSMutableData*, NSPasteboard*)` | — | 1. `NSString*`<br>2. `NSMutableData*`<br>3. `NSPasteboard*` |
+| `0x1007bb824` | 16 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PutClipboardData(ID_FSL_CLIP_TYPE, SystemClipData&, bool, NSPasteboard*)` | — | 1. `ID_FSL_CLIP_TYPE`<br>2. `SystemClipData&`<br>3. `bool`<br>4. `NSPasteboard*` |
+| `0x1007bb834` | 364 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PutClipboardData(NSString*, NSData*, bool, NSPasteboard*)` | — | 1. `NSString*`<br>2. `NSData*`<br>3. `bool`<br>4. `NSPasteboard*` |
+| `0x1007bb9a0` | 452 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::PasteMIDIFile(FINREGION const&, bool)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `bool` |
+| `0x1007bbb64` | 516 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::CopyMIDIFile(FINREGION const&, bool)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `bool` |
+| `0x1007bbd68` | 112 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::SetClipboardText(CHAR_LIST*, ID_FSL_CLIP_TYPE, NSPasteboard*)` | — | 1. `CHAR_LIST*`<br>2. `ID_FSL_CLIP_TYPE`<br>3. `NSPasteboard*` |
+| `0x1007bbdd8` | 552 | qualified function | hidden | `SYSTEM_CLIP_SERVICE::GetClipboardText(SystemClipData&, ID_FSL_CLIP_TYPE&, NSPasteboard*)` | — | 1. `SystemClipData&`<br>2. `ID_FSL_CLIP_TYPE&`<br>3. `NSPasteboard*` |
+| `0x1007bc000` | 1,036 | method | hidden | `FinaleCheckCopyAndPasteTextTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1007bc40c` | 1,116 | method | hidden | `FinaleCheckCopyAndPasteUTF8TextTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1007bc868` | 1,212 | method | hidden | `FinaleCheckCopyAndPasteMIDITest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1007bcd24` | 108 | constructor | hidden | `FinaleCheckCopyAndPasteTextTest::FinaleCheckCopyAndPasteTextTest()` | none (constructor) | none |
+| `0x1007bcd90` | 108 | constructor | hidden | `FinaleCheckCopyAndPasteUTF8TextTest::FinaleCheckCopyAndPasteUTF8TextTest()` | none (constructor) | none |
+| `0x1007bcdfc` | 108 | constructor | hidden | `FinaleCheckCopyAndPasteMIDITest::FinaleCheckCopyAndPasteMIDITest()` | none (constructor) | none |
+| `0x1007bce68` | 692 | static initializer | file-local | `__GLOBAL__sub_I_SYSCLIP.CPP` | `void` | none |
 
 ## Data in binary order
 

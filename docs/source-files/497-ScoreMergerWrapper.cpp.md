@@ -13,6 +13,7 @@
 | Linkage | hidden 61, file-local 2 |
 | Main owners | `scoremerger::ScoreMergerWrapper` 61, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 63, return types for 5; see [record layouts](record-layouts.md) |
 | Data placed here | 26 objects: file-local static 22, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 84 exact, plus at most 384 more |
 | Exception tables | 7 (280 bytes) |
@@ -21,71 +22,71 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10082ca8c` | 240 | constructor | hidden | `scoremerger::ScoreMergerWrapper::ScoreMergerWrapper()` |
-| `0x10082cb7c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x10082cc18` | 92 | destructor | hidden | `scoremerger::ScoreMergerWrapper::~ScoreMergerWrapper()` |
-| `0x10082cc74` | 4 | destructor | hidden | `scoremerger::ScoreMergerWrapper::~ScoreMergerWrapper()` |
-| `0x10082cc78` | 20 | destructor | hidden | `scoremerger::ScoreMergerWrapper::~ScoreMergerWrapper()` |
-| `0x10082cc8c` | 80 | method | hidden | `scoremerger::ScoreMergerWrapper::GetInstance()` |
-| `0x10082ccdc` | 52 | method | hidden | `scoremerger::ScoreMergerWrapper::DestroyInstance()` |
-| `0x10082cd10` | 424 | method | hidden | `scoremerger::ScoreMergerWrapper::Invoke()` |
-| `0x10082ceb8` | 176 | method | hidden | `scoremerger::ScoreMergerWrapper::AddPredefinedStringToReport(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x10082cf68` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::ReinitFileStack()` |
-| `0x10082cf70` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::AppendLineBreakToReport()` |
-| `0x10082cf78` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::MovementsToFileIsSet() const` |
-| `0x10082cf84` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::IncludeCurrentDocIsSet() const` |
-| `0x10082cf90` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::SaveMergerDoc() const` |
-| `0x10082cf98` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::GetLastReport() const` |
-| `0x10082cfa0` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::HasReport() const` |
-| `0x10082cfc0` | 300 | method | hidden | `scoremerger::ScoreMergerWrapper::AppendLineToReport(UniversalString const*, short)` |
-| `0x10082d0ec` | 120 | method | hidden | `scoremerger::ScoreMergerWrapper::UpdateProgress(float)` |
-| `0x10082d164` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetProgressTextPart(UniversalString const&, bool) const` |
-| `0x10082d184` | 72 | method | hidden | `scoremerger::ScoreMergerWrapper::OpenInstrumentJunctionDialog()` |
-| `0x10082d1cc` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::SetCurrentFileIndex(short)` |
-| `0x10082d1d4` | 324 | method | hidden | `scoremerger::ScoreMergerWrapper::SetCurrentEnigmaDocument(short) const` |
-| `0x10082d318` | 116 | method | hidden | `scoremerger::ScoreMergerWrapper::SaveCurrentEnigmaDocumentAsMergedFile()` |
-| `0x10082d38c` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::CloseEnigmaDocument(short) const` |
-| `0x10082d394` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::SetMergerDocID(short)` |
-| `0x10082d39c` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::SetFileEnigmaID(short, short)` |
-| `0x10082d3a4` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::GetFileEnigmaID(short) const` |
-| `0x10082d3ac` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::FileList()` |
-| `0x10082d3b4` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::Library() const` |
-| `0x10082d3bc` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::SetLibrary(scoremerger::MergerLibrary const&)` |
-| `0x10082d3c4` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::GetFileCount() const` |
-| `0x10082d3cc` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::GetFileInfo(short)` |
-| `0x10082d3d4` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::GetCurrentFileInfo()` |
-| `0x10082d3dc` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::RemoveFile(short)` |
-| `0x10082d3e4` | 20 | method | hidden | `scoremerger::ScoreMergerWrapper::SetMovementsToFile(bool)` |
-| `0x10082d3f8` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetPartsToScore(bool)` |
-| `0x10082d418` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetIncludeCurrentDoc(bool)` |
-| `0x10082d438` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetInsertAtSelection(bool)` |
-| `0x10082d458` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetIndependentMovements(bool)` |
-| `0x10082d478` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetAdjustWithBlankPages(bool)` |
-| `0x10082d498` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetKeepMeasureNumbering(bool)` |
-| `0x10082d4b8` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetAdjustSystemsToFitPage(bool)` |
-| `0x10082d4d8` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetOptimizeMidiChannels(bool)` |
-| `0x10082d4f8` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetEditInstrumentLinkage(bool)` |
-| `0x10082d518` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetGenerateReport(bool)` |
-| `0x10082d538` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetInsertMiddleSystem(bool)` |
-| `0x10082d558` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetCopyIsUsedForFirstFile(bool)` |
-| `0x10082d578` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::PartsToScoreIsSet() const` |
-| `0x10082d584` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::InsertAtSelectionIsSet() const` |
-| `0x10082d590` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::TreatAsIndependentMovementsIsSet() const` |
-| `0x10082d59c` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::AdjustWithBlankPagesIsSet() const` |
-| `0x10082d5a8` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::KeepMeasureNumberingIsSet() const` |
-| `0x10082d5b4` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::AdjustSystemsToFitPageIsSet() const` |
-| `0x10082d5c0` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::OptimizeMidiChannelsIsSet() const` |
-| `0x10082d5cc` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::EditInstrumentLinkageIsSet() const` |
-| `0x10082d5d8` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::GenerateReportIsSet() const` |
-| `0x10082d5e4` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::InsertMiddleSystemIsSet() const` |
-| `0x10082d5f0` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::GetMergerDocName() const` |
-| `0x10082d5f8` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::SetMergerFile(ENIGMAFILE const&)` |
-| `0x10082d600` | 156 | method | hidden | `scoremerger::ScoreMergerWrapper::CheckFullMeasureSelection() const` |
-| `0x10082d69c` | 184 | method | hidden | `scoremerger::ScoreMergerWrapper::CheckTopMeasureSelection() const` |
-| `0x10082d754` | 36 | method | hidden | `scoremerger::ScoreMergerWrapper::GetUniqueID(long long, long long) const` |
-| `0x10082d778` | 592 | static initializer | file-local | `__GLOBAL__sub_I_ScoreMergerWrapper.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10082ca8c` | 240 | constructor | hidden | `scoremerger::ScoreMergerWrapper::ScoreMergerWrapper()` | none (constructor) | none |
+| `0x10082cb7c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x10082cc18` | 92 | destructor | hidden | `scoremerger::ScoreMergerWrapper::~ScoreMergerWrapper()` | none (destructor) | none |
+| `0x10082cc74` | 4 | destructor | hidden | `scoremerger::ScoreMergerWrapper::~ScoreMergerWrapper()` | none (destructor) | none |
+| `0x10082cc78` | 20 | destructor | hidden | `scoremerger::ScoreMergerWrapper::~ScoreMergerWrapper()` | none (destructor) | none |
+| `0x10082cc8c` | 80 | method | hidden | `scoremerger::ScoreMergerWrapper::GetInstance()` | — | none |
+| `0x10082ccdc` | 52 | method | hidden | `scoremerger::ScoreMergerWrapper::DestroyInstance()` | — | none |
+| `0x10082cd10` | 424 | method | hidden | `scoremerger::ScoreMergerWrapper::Invoke()` | — | none |
+| `0x10082ceb8` | 176 | method | hidden | `scoremerger::ScoreMergerWrapper::AddPredefinedStringToReport(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x10082cf68` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::ReinitFileStack()` | — | none |
+| `0x10082cf70` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::AppendLineBreakToReport()` | — | none |
+| `0x10082cf78` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::MovementsToFileIsSet() const` | — | none<br>qualifier `const` |
+| `0x10082cf84` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::IncludeCurrentDocIsSet() const` | — | none<br>qualifier `const` |
+| `0x10082cf90` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::SaveMergerDoc() const` | — | none<br>qualifier `const` |
+| `0x10082cf98` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::GetLastReport() const` | — | none<br>qualifier `const` |
+| `0x10082cfa0` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::HasReport() const` | — | none<br>qualifier `const` |
+| `0x10082cfc0` | 300 | method | hidden | `scoremerger::ScoreMergerWrapper::AppendLineToReport(UniversalString const*, short)` | — | 1. `UniversalString const*`<br>2. `short` |
+| `0x10082d0ec` | 120 | method | hidden | `scoremerger::ScoreMergerWrapper::UpdateProgress(float)` | — | 1. `float` |
+| `0x10082d164` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetProgressTextPart(UniversalString const&, bool) const` | — | 1. `UniversalString const&`<br>2. `bool`<br>qualifier `const` |
+| `0x10082d184` | 72 | method | hidden | `scoremerger::ScoreMergerWrapper::OpenInstrumentJunctionDialog()` | — | none |
+| `0x10082d1cc` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::SetCurrentFileIndex(short)` | — | 1. `short` |
+| `0x10082d1d4` | 324 | method | hidden | `scoremerger::ScoreMergerWrapper::SetCurrentEnigmaDocument(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x10082d318` | 116 | method | hidden | `scoremerger::ScoreMergerWrapper::SaveCurrentEnigmaDocumentAsMergedFile()` | — | none |
+| `0x10082d38c` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::CloseEnigmaDocument(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x10082d394` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::SetMergerDocID(short)` | — | 1. `short` |
+| `0x10082d39c` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::SetFileEnigmaID(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x10082d3a4` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::GetFileEnigmaID(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x10082d3ac` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::FileList()` | — | none |
+| `0x10082d3b4` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::Library() const` | — | none<br>qualifier `const` |
+| `0x10082d3bc` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::SetLibrary(scoremerger::MergerLibrary const&)` | — | 1. `scoremerger::MergerLibrary const&` |
+| `0x10082d3c4` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::GetFileCount() const` | — | none<br>qualifier `const` |
+| `0x10082d3cc` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::GetFileInfo(short)` | — | 1. `short` |
+| `0x10082d3d4` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::GetCurrentFileInfo()` | — | none |
+| `0x10082d3dc` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::RemoveFile(short)` | — | 1. `short` |
+| `0x10082d3e4` | 20 | method | hidden | `scoremerger::ScoreMergerWrapper::SetMovementsToFile(bool)` | — | 1. `bool` |
+| `0x10082d3f8` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetPartsToScore(bool)` | — | 1. `bool` |
+| `0x10082d418` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetIncludeCurrentDoc(bool)` | — | 1. `bool` |
+| `0x10082d438` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetInsertAtSelection(bool)` | — | 1. `bool` |
+| `0x10082d458` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetIndependentMovements(bool)` | — | 1. `bool` |
+| `0x10082d478` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetAdjustWithBlankPages(bool)` | — | 1. `bool` |
+| `0x10082d498` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetKeepMeasureNumbering(bool)` | — | 1. `bool` |
+| `0x10082d4b8` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetAdjustSystemsToFitPage(bool)` | — | 1. `bool` |
+| `0x10082d4d8` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetOptimizeMidiChannels(bool)` | — | 1. `bool` |
+| `0x10082d4f8` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetEditInstrumentLinkage(bool)` | — | 1. `bool` |
+| `0x10082d518` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetGenerateReport(bool)` | — | 1. `bool` |
+| `0x10082d538` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetInsertMiddleSystem(bool)` | — | 1. `bool` |
+| `0x10082d558` | 32 | method | hidden | `scoremerger::ScoreMergerWrapper::SetCopyIsUsedForFirstFile(bool)` | — | 1. `bool` |
+| `0x10082d578` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::PartsToScoreIsSet() const` | — | none<br>qualifier `const` |
+| `0x10082d584` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::InsertAtSelectionIsSet() const` | — | none<br>qualifier `const` |
+| `0x10082d590` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::TreatAsIndependentMovementsIsSet() const` | — | none<br>qualifier `const` |
+| `0x10082d59c` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::AdjustWithBlankPagesIsSet() const` | — | none<br>qualifier `const` |
+| `0x10082d5a8` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::KeepMeasureNumberingIsSet() const` | — | none<br>qualifier `const` |
+| `0x10082d5b4` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::AdjustSystemsToFitPageIsSet() const` | — | none<br>qualifier `const` |
+| `0x10082d5c0` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::OptimizeMidiChannelsIsSet() const` | — | none<br>qualifier `const` |
+| `0x10082d5cc` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::EditInstrumentLinkageIsSet() const` | — | none<br>qualifier `const` |
+| `0x10082d5d8` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::GenerateReportIsSet() const` | — | none<br>qualifier `const` |
+| `0x10082d5e4` | 12 | method | hidden | `scoremerger::ScoreMergerWrapper::InsertMiddleSystemIsSet() const` | — | none<br>qualifier `const` |
+| `0x10082d5f0` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::GetMergerDocName() const` | — | none<br>qualifier `const` |
+| `0x10082d5f8` | 8 | method | hidden | `scoremerger::ScoreMergerWrapper::SetMergerFile(ENIGMAFILE const&)` | — | 1. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x10082d600` | 156 | method | hidden | `scoremerger::ScoreMergerWrapper::CheckFullMeasureSelection() const` | — | none<br>qualifier `const` |
+| `0x10082d69c` | 184 | method | hidden | `scoremerger::ScoreMergerWrapper::CheckTopMeasureSelection() const` | — | none<br>qualifier `const` |
+| `0x10082d754` | 36 | method | hidden | `scoremerger::ScoreMergerWrapper::GetUniqueID(long long, long long) const` | — | 1. `long long`<br>2. `long long`<br>qualifier `const` |
+| `0x10082d778` | 592 | static initializer | file-local | `__GLOBAL__sub_I_ScoreMergerWrapper.cpp` | `void` | none |
 
 ## Data in binary order
 

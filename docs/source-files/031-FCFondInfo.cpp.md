@@ -13,6 +13,7 @@
 | Linkage | hidden 22, file-local 7 |
 | Main owners | (unqualified) 8, `FCFondInfo` 8, `egraf::EGraphicsContextHardCG` 4, `FinaleTestFCFondInfoTest` 4, `std::__1::vector<DPOINT, std::__1::allocator<DPOINT>>` 2 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Signatures | parameter types for 27, return types for 8; see [record layouts](record-layouts.md) |
 | Data placed here | 40 objects: file-local static 33, function-local static 2, global 1, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 91 exact, plus at most 6,024 more |
 | Exception tables | 13 (480 bytes) |
@@ -21,37 +22,37 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10008a900` | 620 | C++ function | hidden | `SelectFolderDialog(EWND, int, FolderSpec*)` |
-| `0x10008ab6c` | 752 | method | hidden | `egraf::EGraphicsContextHard::EGCH_GetCurvePointList(DPOINT const*, FinVector<DPOINT>&)` |
-| `0x10008ae5c` | 232 | method | hidden | `egraf::EGraphicsContextHardCG::EGCH_Bezier(DPOINT const*)` |
-| `0x10008af44` | 164 | method | hidden | `egraf::EGraphicsContextHardCG::DoBezier(DPOINT const*)` |
-| `0x10008afe8` | 232 | method | hidden | `egraf::EGraphicsContextHardCG::EGCH_CurveTo(DPOINT const*)` |
-| `0x10008b0d0` | 164 | method | hidden | `egraf::EGraphicsContextHardCG::DoCurveTo(DPOINT const*)` |
-| `0x10008b174` | 44 | library | hidden | `std::__1::vector<DPOINT, std::__1::allocator<DPOINT>>::resize(unsigned long)` |
-| `0x10008b1a0` | 292 | library | hidden | `std::__1::vector<DPOINT, std::__1::allocator<DPOINT>>::__append(unsigned long)` |
-| `0x10008b2c4` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x10008b30c` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x10008b338` | 604 | C++ function | hidden | `DoAbout()` |
-| `0x10008b594` | 608 | C++ function | file-local | `AboutBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x10008b7f4` | 276 | constructor | hidden | `FCFondInfo::FCFondInfo(FinUString const&, bool)` |
-| `0x10008b908` | 656 | method | hidden | `FCFondInfo::LoadOsXFond(FinUString const&)` |
-| `0x10008bb98` | 4 | constructor | hidden | `FCFondInfo::FCFondInfo(FinUString const&, bool)` |
-| `0x10008bb9c` | 52 | destructor | hidden | `FCFondInfo::~FCFondInfo()` |
-| `0x10008bbd0` | 4 | destructor | hidden | `FCFondInfo::~FCFondInfo()` |
-| `0x10008bbd4` | 460 | method | hidden | `FCFondInfo::GetFondKernTable(short, bool) const` |
-| `0x10008bda0` | 40 | C++ function | file-local | `KernCmpHard(void const*, void const*)` |
-| `0x10008bdc8` | 332 | method | hidden | `FCFondInfo::GetFondPSFontName(FinUString&, bool&, unsigned short) const` |
-| `0x10008bf14` | 712 | method | hidden | `FCFondInfo::GetFondPSFontFileName(FinUString const&, FinUString&) const` |
-| `0x10008c1dc` | 44 | C++ function | hidden | `IsATSAvailable()` |
-| `0x10008c208` | 48 | destructor | hidden | `FinaleTestFCFondInfoTest::~FinaleTestFCFondInfoTest()` |
-| `0x10008c238` | 820 | method | hidden | `FinaleTestFCFondInfoTest::run(TestResult&)` |
-| `0x10008c56c` | 48 | destructor | hidden | `FinaleTestFCFondInfoTest::~FinaleTestFCFondInfoTest()` |
-| `0x10008c59c` | 108 | constructor | hidden | `FinaleTestFCFondInfoTest::FinaleTestFCFondInfoTest()` |
-| `0x10008c608` | 56 | C function | file-local | `___cxx_global_array_dtor` |
-| `0x10008c640` | 56 | C function | file-local | `___cxx_global_array_dtor.33` |
-| `0x10008c678` | 1,344 | static initializer | file-local | `__GLOBAL__sub_I_FCFondInfo.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10008a900` | 620 | C++ function | hidden | `SelectFolderDialog(EWND, int, FolderSpec*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `int`<br>3. `FolderSpec*` |
+| `0x10008ab6c` | 752 | method | hidden | `egraf::EGraphicsContextHard::EGCH_GetCurvePointList(DPOINT const*, FinVector<DPOINT>&)` | — | 1. `DPOINT const*`<br>2. `FinVector<DPOINT>&` |
+| `0x10008ae5c` | 232 | method | hidden | `egraf::EGraphicsContextHardCG::EGCH_Bezier(DPOINT const*)` | — | 1. `DPOINT const*` |
+| `0x10008af44` | 164 | method | hidden | `egraf::EGraphicsContextHardCG::DoBezier(DPOINT const*)` | — | 1. `DPOINT const*` |
+| `0x10008afe8` | 232 | method | hidden | `egraf::EGraphicsContextHardCG::EGCH_CurveTo(DPOINT const*)` | — | 1. `DPOINT const*` |
+| `0x10008b0d0` | 164 | method | hidden | `egraf::EGraphicsContextHardCG::DoCurveTo(DPOINT const*)` | — | 1. `DPOINT const*` |
+| `0x10008b174` | 44 | library | hidden | `std::__1::vector<DPOINT, std::__1::allocator<DPOINT>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x10008b1a0` | 292 | library | hidden | `std::__1::vector<DPOINT, std::__1::allocator<DPOINT>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x10008b2c4` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x10008b30c` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x10008b338` | 604 | C++ function | hidden | `DoAbout()` | — | none |
+| `0x10008b594` | 608 | C++ function | file-local | `AboutBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x10008b7f4` | 276 | constructor | hidden | `FCFondInfo::FCFondInfo(FinUString const&, bool)` | none (constructor) | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `bool` |
+| `0x10008b908` | 656 | method | hidden | `FCFondInfo::LoadOsXFond(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x10008bb98` | 4 | constructor | hidden | `FCFondInfo::FCFondInfo(FinUString const&, bool)` | none (constructor) | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `bool` |
+| `0x10008bb9c` | 52 | destructor | hidden | `FCFondInfo::~FCFondInfo()` | none (destructor) | none |
+| `0x10008bbd0` | 4 | destructor | hidden | `FCFondInfo::~FCFondInfo()` | none (destructor) | none |
+| `0x10008bbd4` | 460 | method | hidden | `FCFondInfo::GetFondKernTable(short, bool) const` | — | 1. `short`<br>2. `bool`<br>qualifier `const` |
+| `0x10008bda0` | 40 | C++ function | file-local | `KernCmpHard(void const*, void const*)` | — | 1. `void const*`<br>2. `void const*` |
+| `0x10008bdc8` | 332 | method | hidden | `FCFondInfo::GetFondPSFontName(FinUString&, bool&, unsigned short) const` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `bool&`<br>3. `unsigned short`<br>qualifier `const` |
+| `0x10008bf14` | 712 | method | hidden | `FCFondInfo::GetFondPSFontFileName(FinUString const&, FinUString&) const` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>qualifier `const` |
+| `0x10008c1dc` | 44 | C++ function | hidden | `IsATSAvailable()` | — | none |
+| `0x10008c208` | 48 | destructor | hidden | `FinaleTestFCFondInfoTest::~FinaleTestFCFondInfoTest()` | none (destructor) | none |
+| `0x10008c238` | 820 | method | hidden | `FinaleTestFCFondInfoTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10008c56c` | 48 | destructor | hidden | `FinaleTestFCFondInfoTest::~FinaleTestFCFondInfoTest()` | none (destructor) | none |
+| `0x10008c59c` | 108 | constructor | hidden | `FinaleTestFCFondInfoTest::FinaleTestFCFondInfoTest()` | none (constructor) | none |
+| `0x10008c608` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — |
+| `0x10008c640` | 56 | C function | file-local | `___cxx_global_array_dtor.33` | — | — |
+| `0x10008c678` | 1,344 | static initializer | file-local | `__GLOBAL__sub_I_FCFondInfo.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

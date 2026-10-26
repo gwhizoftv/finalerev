@@ -13,6 +13,7 @@
 | Linkage | hidden 12, file-local 7 |
 | Main owners | `fcdlg::InstrumentJunctionDialog` 12, (unqualified) 6, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 19, return types for 5; see [record layouts](record-layouts.md) |
 | Data placed here | 26 objects: file-local static 21, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 2 |
 | Data bytes | 859 exact, plus at most 360 more |
 | Exception tables | 4 (456 bytes) |
@@ -21,27 +22,27 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100a8cca0` | 212 | constructor | hidden | `fcdlg::InstrumentJunctionDialog::InstrumentJunctionDialog(EWND)` |
-| `0x100a8cd74` | 4 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::~ScoreMergerJunctionList()` |
-| `0x100a8cd78` | 72 | destructor | hidden | `fcdlg::InstrumentJunctionDialog::~InstrumentJunctionDialog()` |
-| `0x100a8cdc0` | 4 | destructor | hidden | `fcdlg::InstrumentJunctionDialog::~InstrumentJunctionDialog()` |
-| `0x100a8cdc4` | 20 | destructor | hidden | `fcdlg::InstrumentJunctionDialog::~InstrumentJunctionDialog()` |
-| `0x100a8cdd8` | 100 | method | hidden | `fcdlg::InstrumentJunctionDialog::Open(EWND)` |
-| `0x100a8ce3c` | 112 | method | hidden | `fcdlg::InstrumentJunctionDialog::GetInstance(EWND)` |
-| `0x100a8ceac` | 156 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnInitDialog()` |
-| `0x100a8cf48` | 40 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::SetInitialOptions()` |
-| `0x100a8cf70` | 1,868 | method | hidden | `fcdlg::InstrumentJunctionDialog::UpdateJunctionList()` |
-| `0x100a8d6bc` | 148 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnOK()` |
-| `0x100a8d750` | 100 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnCancel()` |
-| `0x100a8d7b4` | 116 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnWM_COMMAND(int, int, long, long)` |
-| `0x100a8d828` | 240 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnCurrentLineEdit()` |
-| `0x100a8d918` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x100a8d9b4` | 20 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::~ScoreMergerJunctionList()` |
-| `0x100a8d9c8` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::CalcInitialSize(short&, short&) const` |
-| `0x100a8d9d8` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::SetInitialTitles()` |
-| `0x100a8d9e8` | 536 | static initializer | file-local | `__GLOBAL__sub_I_InstrumentJunctionDialog.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100a8cca0` | 212 | constructor | hidden | `fcdlg::InstrumentJunctionDialog::InstrumentJunctionDialog(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x100a8cd74` | 4 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::~ScoreMergerJunctionList()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::~ScoreMergerJunctionList()` |
+| `0x100a8cd78` | 72 | destructor | hidden | `fcdlg::InstrumentJunctionDialog::~InstrumentJunctionDialog()` | none (destructor) | none |
+| `0x100a8cdc0` | 4 | destructor | hidden | `fcdlg::InstrumentJunctionDialog::~InstrumentJunctionDialog()` | none (destructor) | none |
+| `0x100a8cdc4` | 20 | destructor | hidden | `fcdlg::InstrumentJunctionDialog::~InstrumentJunctionDialog()` | none (destructor) | none |
+| `0x100a8cdd8` | 100 | method | hidden | `fcdlg::InstrumentJunctionDialog::Open(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x100a8ce3c` | 112 | method | hidden | `fcdlg::InstrumentJunctionDialog::GetInstance(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x100a8ceac` | 156 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnInitDialog()` | — | none |
+| `0x100a8cf48` | 40 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::SetInitialOptions()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::SetInitialOptions()` |
+| `0x100a8cf70` | 1,868 | method | hidden | `fcdlg::InstrumentJunctionDialog::UpdateJunctionList()` | — | none |
+| `0x100a8d6bc` | 148 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnOK()` | — | none |
+| `0x100a8d750` | 100 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnCancel()` | — | none |
+| `0x100a8d7b4` | 116 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100a8d828` | 240 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnCurrentLineEdit()` | — | none |
+| `0x100a8d918` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x100a8d9b4` | 20 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::~ScoreMergerJunctionList()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::~ScoreMergerJunctionList()` |
+| `0x100a8d9c8` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::CalcInitialSize(short&, short&) const` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::CalcInitialSize(short&, short&) const` |
+| `0x100a8d9d8` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::SetInitialTitles()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::SetInitialTitles()` |
+| `0x100a8d9e8` | 536 | static initializer | file-local | `__GLOBAL__sub_I_InstrumentJunctionDialog.cpp` | `void` | none |
 
 ## Data in binary order
 

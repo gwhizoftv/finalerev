@@ -13,6 +13,7 @@
 | Linkage | hidden 10, file-local 3 |
 | Main owners | `ACCIORDER` 9, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `AcciOrderTags` 1, `std::__1` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 12, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 6 objects: function-local static 1, qualified variable 4, static member 1 |
 | Data bytes | 0 exact, plus at most 181 more |
 | Exception tables | 7 (164 bytes) |
@@ -21,21 +22,21 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1004c3afc` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1004c3b98` | 88 | qualified function | hidden | `AcciOrderTags::GetInstance()` |
-| `0x1004c3bf0` | 68 | method | hidden | `ACCIORDER::GetAcciOrderSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x1004c3c34` | 72 | method | hidden | `ACCIORDER::SetAcci(short*, MarkupElement const&)` |
-| `0x1004c3c7c` | 180 | method | hidden | `ACCIORDER::CreateMarkupMap()` |
-| `0x1004c3d30` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(short*, MarkupElement const&)>>>::~map()` |
-| `0x1004c3d58` | 160 | method | hidden | `ACCIORDER::CreateFlatsAcciOrder(MarkupElement const&, void*)` |
-| `0x1004c3df8` | 252 | method | hidden | `ACCIORDER::CreateAcciOrder(short, MarkupElement const&, void*)` |
-| `0x1004c3ef4` | 160 | method | hidden | `ACCIORDER::CreateSharpsAcciOrder(MarkupElement const&, void*)` |
-| `0x1004c3f94` | 60 | method | hidden | `ACCIORDER::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` |
-| `0x1004c3fd0` | 400 | method | hidden | `ACCIORDER::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short, bool) const` |
-| `0x1004c4160` | 144 | method | hidden | `ACCIORDER::GetMarkupTextForInci(MarkupElement&) const` |
-| `0x1004c41f0` | 272 | static initializer | file-local | `__GLOBAL__sub_I_AcciOrderMarkup.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1004c3afc` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1004c3b98` | 88 | qualified function | hidden | `AcciOrderTags::GetInstance()` | — | none |
+| `0x1004c3bf0` | 68 | method | hidden | `ACCIORDER::GetAcciOrderSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x1004c3c34` | 72 | method | hidden | `ACCIORDER::SetAcci(short*, MarkupElement const&)` | — | 1. `short*`<br>2. `MarkupElement const&` |
+| `0x1004c3c7c` | 180 | method | hidden | `ACCIORDER::CreateMarkupMap()` | — | none |
+| `0x1004c3d30` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(short*, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(short*, MarkupElement const&)>>>::~map()` | — | — |
+| `0x1004c3d58` | 160 | method | hidden | `ACCIORDER::CreateFlatsAcciOrder(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
+| `0x1004c3df8` | 252 | method | hidden | `ACCIORDER::CreateAcciOrder(short, MarkupElement const&, void*)` | — | 1. `short`<br>2. `MarkupElement const&`<br>3. `void*` |
+| `0x1004c3ef4` | 160 | method | hidden | `ACCIORDER::CreateSharpsAcciOrder(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
+| `0x1004c3f94` | 60 | method | hidden | `ACCIORDER::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eOtherKey const&` |
+| `0x1004c3fd0` | 400 | method | hidden | `ACCIORDER::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short, bool) const` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `short`<br>3. `unsigned short`<br>4. `bool`<br>qualifier `const` |
+| `0x1004c4160` | 144 | method | hidden | `ACCIORDER::GetMarkupTextForInci(MarkupElement&) const` | — | 1. `MarkupElement&`<br>qualifier `const` |
+| `0x1004c41f0` | 272 | static initializer | file-local | `__GLOBAL__sub_I_AcciOrderMarkup.cpp` | `void` | none |
 
 ## Data in binary order
 

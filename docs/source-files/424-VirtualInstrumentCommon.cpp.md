@@ -13,6 +13,7 @@
 | Linkage | hidden 70, file-local 10 |
 | Main owners | `TIMESIG` 36, (unqualified) 15, `StemConnectionList` 11, `STEMCONNECT` 6, `StemConnectListLib` 6 |
 | Cold parts at the end of the code | 12 (432 bytes) |
+| Signatures | parameter types for 72, return types for 11; see [record layouts](record-layouts.md) |
 | Data placed here | 10 objects: function-local static 1, global 2, guard variable 1, typeinfo 2, typeinfo name 1, vtable 3 |
 | Data bytes | 213 exact, plus at most 64 more |
 | Exception tables | 16 (628 bytes) |
@@ -21,88 +22,88 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10070f028` | 264 | C++ function | hidden | `ShowLegacyToSMuFLWarningDialog()` |
-| `0x10070f130` | 228 | method | hidden | `STEMCONNECT::ReadLibRecord(LIBFILE&)` |
-| `0x10070f214` | 204 | method | hidden | `STEMCONNECT::WriteLibRecord(LIBFILE&) const` |
-| `0x10070f2e0` | 68 | method | hidden | `STEMCONNECT::ReverseBytes()` |
-| `0x10070f324` | 28 | constructor | hidden | `STEMCONNECT::STEMCONNECT(STEMCONNECT const&)` |
-| `0x10070f340` | 28 | operator | hidden | `STEMCONNECT::operator=(STEMCONNECT const&)` |
-| `0x10070f35c` | 28 | operator | hidden | `STEMCONNECT::operator=(EDTStemConnect const&)` |
-| `0x10070f378` | 12 | method | hidden | `StemConnectionList::GetStemConnection(int) const` |
-| `0x10070f384` | 52 | method | hidden | `StemConnectionList::CountDefinedStemConnections() const` |
-| `0x10070f3b8` | 84 | method | hidden | `StemConnectionList::DeleteStemConnection(int)` |
-| `0x10070f40c` | 24 | method | hidden | `StemConnectionList::DeleteAllStemConnections()` |
-| `0x10070f424` | 96 | method | hidden | `StemConnectionList::SwapStemConnections(int, int)` |
-| `0x10070f484` | 80 | method | hidden | `StemConnectionList::CopyStemConnection(int, int)` |
-| `0x10070f4d4` | 56 | method | hidden | `StemConnectionList::ResetStemConnections()` |
-| `0x10070f50c` | 32 | method | hidden | `StemConnectionList::ResetStemConnection(int)` |
-| `0x10070f52c` | 52 | method | hidden | `StemConnectionList::SetStemConnection(int, short, unsigned int, short, short, short, short)` |
-| `0x10070f560` | 52 | method | hidden | `StemConnectionList::GetStemConnection(int, STEMCONNECT&) const` |
-| `0x10070f594` | 52 | method | hidden | `StemConnectionList::SetStemConnection(int, STEMCONNECT const&)` |
-| `0x10070f5c8` | 228 | qualified function | hidden | `STEMCONNECT_PreFin2012b32::ReadLibRecord(LIBFILE&)` |
-| `0x10070f6ac` | 288 | method | hidden | `StemConnectListLib::LoadStemConnectList()` |
-| `0x10070f7cc` | 252 | method | hidden | `StemConnectListLib::SaveStemConnectList() const` |
-| `0x10070f8c8` | 620 | method | hidden | `StemConnectListLib::ReadLibRecord(LIBFILE&)` |
-| `0x10070fb34` | 364 | method | hidden | `StemConnectListLib::WriteLibRecord(LIBFILE&) const` |
-| `0x10070fca0` | 100 | method | hidden | `StemConnectListLib::CloneLibPacket() const` |
-| `0x10070fd04` | 128 | method | hidden | `StemConnectListLib::ReverseBytes()` |
-| `0x10070fd84` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10070fd94` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10070fda4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10070fdac` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x10070fdb4` | 140 | C++ function | hidden | `GetDefaultTimeSig()` |
-| `0x10070fe40` | 100 | method | hidden | `TIMESIG::SetTimeSig(short)` |
-| `0x10070fea4` | 44 | constructor | hidden | `TIMESIG::TIMESIG(short)` |
-| `0x10070fed0` | 52 | constructor | hidden | `TIMESIG::TIMESIG(MSPEC const&)` |
-| `0x10070ff04` | 188 | method | hidden | `TIMESIG::SetTimeSig(short, short)` |
-| `0x10070ffc0` | 44 | constructor | hidden | `TIMESIG::TIMESIG(short, short)` |
-| `0x10070ffec` | 156 | method | hidden | `TIMESIG::SetTimeSig(short, short, MSPEC const&)` |
-| `0x100710088` | 44 | constructor | hidden | `TIMESIG::TIMESIG(short, short, MSPEC const&)` |
-| `0x1007100b4` | 112 | method | hidden | `TIMESIG::SetTimeSig(short, short, StaffSpec const&)` |
-| `0x100710124` | 44 | constructor | hidden | `TIMESIG::TIMESIG(short, short, StaffSpec const&)` |
-| `0x100710150` | 104 | method | hidden | `TIMESIG::SetTimeSig(short, short, MSPEC const&, StaffSpec const&)` |
-| `0x1007101b8` | 44 | constructor | hidden | `TIMESIG::TIMESIG(short, short, MSPEC const&, StaffSpec const&)` |
-| `0x1007101e4` | 1,308 | method | hidden | `TIMESIG::SetTimeSig(StdTimeSigType)` |
-| `0x100710700` | 44 | constructor | hidden | `TIMESIG::TIMESIG(StdTimeSigType)` |
-| `0x10071072c` | 236 | C++ function | hidden | `operator==(TIMESIG const&, TIMESIG const&)` |
-| `0x100710818` | 24 | C++ function | hidden | `operator!=(TIMESIG const&, TIMESIG const&)` |
-| `0x100710830` | 100 | method | hidden | `TIMESIG::GetBeatStart(short) const` |
-| `0x100710894` | 552 | method | hidden | `TIMESIG::GetBeatDuration(short) const` |
-| `0x100710abc` | 288 | method | hidden | `TIMESIG::CountBeats() const` |
-| `0x100710bdc` | 416 | method | hidden | `TIMESIG::CountBeatDivisions(short) const` |
-| `0x100710d7c` | 1,032 | method | hidden | `TIMESIG::GetBeatDivisionStart(short, short, short) const` |
-| `0x100711184` | 508 | method | hidden | `TIMESIG::CalcTotalDuration() const` |
-| `0x100711380` | 216 | method | hidden | `TIMESIG::FindBeat(int) const` |
-| `0x100711458` | 148 | method | hidden | `TIMESIG::FindBeatDivision(short, int) const` |
-| `0x1007114ec` | 40 | method | hidden | `TIMESIG::SetTimeSig(short, short, bool, bool)` |
-| `0x100711514` | 56 | method | hidden | `TIMESIG::SetDispTimeSig(short, short, bool, bool, bool, TIMESIG_STYLE)` |
-| `0x10071154c` | 180 | method | hidden | `TIMESIG::SetDispTimeSig(StdTimeSigType)` |
-| `0x100711600` | 740 | method | hidden | `TIMESIG::SetAbbrv()` |
-| `0x1007118e4` | 288 | method | hidden | `TIMESIG::DeepCopyTimeSig(TIMESIG const&)` |
-| `0x100711a04` | 96 | method | hidden | `TIMESIG::DeleteTimeSig()` |
-| `0x100711a64` | 52 | method | hidden | `TIMESIG::SetDispTimeSig(MSPEC const&)` |
-| `0x100711a98` | 124 | method | hidden | `TIMESIG::SetDispTimeSig(short, short, MSPEC const&, StaffSpec const&)` |
-| `0x100711b14` | 112 | method | hidden | `TIMESIG::GetNormalTimeSigValues(short&, short&) const` |
-| `0x100711b84` | 152 | method | hidden | `TIMESIG::GetNormalLower(short, short&)` |
-| `0x100711c1c` | 92 | method | hidden | `TIMESIG::BPMToRTURatio(short) const` |
-| `0x100711c78` | 88 | method | hidden | `TIMESIG::BPMValueToRTURatio(int) const` |
-| `0x100711cd0` | 120 | method | hidden | `TIMESIG::RTURatioToBPMValue(int) const` |
-| `0x100711d48` | 84 | method | hidden | `TIMESIG::RTURatioToBPMDouble(int) const` |
-| `0x100711d9c` | 116 | method | hidden | `TIMESIG::IsCompound() const` |
-| `0x100711e10` | 4 | library | file-local | `std::__1::unordered_map<short, std::__1::shared_ptr<DocumentOptions>, std::__1::hash<short>, std::__1::equal_to<short>, std::__1::allocator<std::__1::pair<short const, std::__1::shared_ptr<DocumentOptions>>>>::~unordered_map()` |
-| `0x100711e14` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100711e24` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100711e34` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100711e3c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100711e44` | 104 | C++ function | hidden | `IsAriaPlayerCode(unsigned int)` |
-| `0x100711eac` | 4 | method | hidden | `FinaleIsAriaPlayerCodeTest::run(TestResult&)` |
-| `0x100711eb0` | 268 | C++ function | hidden | `MakeFourCharCode(FinString const&)` |
-| `0x100711fbc` | 552 | method | hidden | `FinaleMakeFourCharCodeTest::run(TestResult&)` |
-| `0x1007121e4` | 108 | constructor | hidden | `FinaleIsAriaPlayerCodeTest::FinaleIsAriaPlayerCodeTest()` |
-| `0x100712250` | 108 | constructor | hidden | `FinaleMakeFourCharCodeTest::FinaleMakeFourCharCodeTest()` |
-| `0x1007122bc` | 100 | static initializer | file-local | `__GLOBAL__sub_I_VirtualInstrumentCommon.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10070f028` | 264 | C++ function | hidden | `ShowLegacyToSMuFLWarningDialog()` | — | none |
+| `0x10070f130` | 228 | method | hidden | `STEMCONNECT::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x10070f214` | 204 | method | hidden | `STEMCONNECT::WriteLibRecord(LIBFILE&) const` | — | 1. `LIBFILE&`<br>qualifier `const` |
+| `0x10070f2e0` | 68 | method | hidden | `STEMCONNECT::ReverseBytes()` | — | none |
+| `0x10070f324` | 28 | constructor | hidden | `STEMCONNECT::STEMCONNECT(STEMCONNECT const&)` | none (constructor) | 1. `STEMCONNECT const&` |
+| `0x10070f340` | 28 | operator | hidden | `STEMCONNECT::operator=(STEMCONNECT const&)` | — | 1. `STEMCONNECT const&` |
+| `0x10070f35c` | 28 | operator | hidden | `STEMCONNECT::operator=(EDTStemConnect const&)` | — | 1. `EDTStemConnect const&` |
+| `0x10070f378` | 12 | method | hidden | `StemConnectionList::GetStemConnection(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x10070f384` | 52 | method | hidden | `StemConnectionList::CountDefinedStemConnections() const` | — | none<br>qualifier `const` |
+| `0x10070f3b8` | 84 | method | hidden | `StemConnectionList::DeleteStemConnection(int)` | — | 1. `int` |
+| `0x10070f40c` | 24 | method | hidden | `StemConnectionList::DeleteAllStemConnections()` | — | none |
+| `0x10070f424` | 96 | method | hidden | `StemConnectionList::SwapStemConnections(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x10070f484` | 80 | method | hidden | `StemConnectionList::CopyStemConnection(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x10070f4d4` | 56 | method | hidden | `StemConnectionList::ResetStemConnections()` | — | none |
+| `0x10070f50c` | 32 | method | hidden | `StemConnectionList::ResetStemConnection(int)` | — | 1. `int` |
+| `0x10070f52c` | 52 | method | hidden | `StemConnectionList::SetStemConnection(int, short, unsigned int, short, short, short, short)` | — | 1. `int`<br>2. `short`<br>3. `unsigned int`<br>4. `short`<br>5. `short`<br>6. `short`<br>7. `short` |
+| `0x10070f560` | 52 | method | hidden | `StemConnectionList::GetStemConnection(int, STEMCONNECT&) const` | — | 1. `int`<br>2. `STEMCONNECT&`<br>qualifier `const` |
+| `0x10070f594` | 52 | method | hidden | `StemConnectionList::SetStemConnection(int, STEMCONNECT const&)` | — | 1. `int`<br>2. `STEMCONNECT const&` |
+| `0x10070f5c8` | 228 | qualified function | hidden | `STEMCONNECT_PreFin2012b32::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x10070f6ac` | 288 | method | hidden | `StemConnectListLib::LoadStemConnectList()` | — | none |
+| `0x10070f7cc` | 252 | method | hidden | `StemConnectListLib::SaveStemConnectList() const` | — | none<br>qualifier `const` |
+| `0x10070f8c8` | 620 | method | hidden | `StemConnectListLib::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x10070fb34` | 364 | method | hidden | `StemConnectListLib::WriteLibRecord(LIBFILE&) const` | — | 1. `LIBFILE&`<br>qualifier `const` |
+| `0x10070fca0` | 100 | method | hidden | `StemConnectListLib::CloneLibPacket() const` | — | none<br>qualifier `const` |
+| `0x10070fd04` | 128 | method | hidden | `StemConnectListLib::ReverseBytes()` | — | none |
+| `0x10070fd84` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10070fd94` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10070fda4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10070fdac` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x10070fdb4` | 140 | C++ function | hidden | `GetDefaultTimeSig()` | — | none |
+| `0x10070fe40` | 100 | method | hidden | `TIMESIG::SetTimeSig(short)` | — | 1. `short` |
+| `0x10070fea4` | 44 | constructor | hidden | `TIMESIG::TIMESIG(short)` | none (constructor) | 1. `short` |
+| `0x10070fed0` | 52 | constructor | hidden | `TIMESIG::TIMESIG(MSPEC const&)` | none (constructor) | 1. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC)) |
+| `0x10070ff04` | 188 | method | hidden | `TIMESIG::SetTimeSig(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x10070ffc0` | 44 | constructor | hidden | `TIMESIG::TIMESIG(short, short)` | none (constructor) | 1. `short`<br>2. `short` |
+| `0x10070ffec` | 156 | method | hidden | `TIMESIG::SetTimeSig(short, short, MSPEC const&)` | — | 1. `short`<br>2. `short`<br>3. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC)) |
+| `0x100710088` | 44 | constructor | hidden | `TIMESIG::TIMESIG(short, short, MSPEC const&)` | none (constructor) | 1. `short`<br>2. `short`<br>3. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC)) |
+| `0x1007100b4` | 112 | method | hidden | `TIMESIG::SetTimeSig(short, short, StaffSpec const&)` | — | 1. `short`<br>2. `short`<br>3. `StaffSpec const&` |
+| `0x100710124` | 44 | constructor | hidden | `TIMESIG::TIMESIG(short, short, StaffSpec const&)` | none (constructor) | 1. `short`<br>2. `short`<br>3. `StaffSpec const&` |
+| `0x100710150` | 104 | method | hidden | `TIMESIG::SetTimeSig(short, short, MSPEC const&, StaffSpec const&)` | — | 1. `short`<br>2. `short`<br>3. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>4. `StaffSpec const&` |
+| `0x1007101b8` | 44 | constructor | hidden | `TIMESIG::TIMESIG(short, short, MSPEC const&, StaffSpec const&)` | none (constructor) | 1. `short`<br>2. `short`<br>3. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>4. `StaffSpec const&` |
+| `0x1007101e4` | 1,308 | method | hidden | `TIMESIG::SetTimeSig(StdTimeSigType)` | — | 1. `StdTimeSigType` |
+| `0x100710700` | 44 | constructor | hidden | `TIMESIG::TIMESIG(StdTimeSigType)` | none (constructor) | 1. `StdTimeSigType` |
+| `0x10071072c` | 236 | C++ function | hidden | `operator==(TIMESIG const&, TIMESIG const&)` | — | 1. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>2. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x100710818` | 24 | C++ function | hidden | `operator!=(TIMESIG const&, TIMESIG const&)` | — | 1. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>2. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x100710830` | 100 | method | hidden | `TIMESIG::GetBeatStart(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100710894` | 552 | method | hidden | `TIMESIG::GetBeatDuration(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100710abc` | 288 | method | hidden | `TIMESIG::CountBeats() const` | — | none<br>qualifier `const` |
+| `0x100710bdc` | 416 | method | hidden | `TIMESIG::CountBeatDivisions(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100710d7c` | 1,032 | method | hidden | `TIMESIG::GetBeatDivisionStart(short, short, short) const` | — | 1. `short`<br>2. `short`<br>3. `short`<br>qualifier `const` |
+| `0x100711184` | 508 | method | hidden | `TIMESIG::CalcTotalDuration() const` | — | none<br>qualifier `const` |
+| `0x100711380` | 216 | method | hidden | `TIMESIG::FindBeat(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x100711458` | 148 | method | hidden | `TIMESIG::FindBeatDivision(short, int) const` | — | 1. `short`<br>2. `int`<br>qualifier `const` |
+| `0x1007114ec` | 40 | method | hidden | `TIMESIG::SetTimeSig(short, short, bool, bool)` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `bool` |
+| `0x100711514` | 56 | method | hidden | `TIMESIG::SetDispTimeSig(short, short, bool, bool, bool, TIMESIG_STYLE)` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `bool`<br>5. `bool`<br>6. `TIMESIG_STYLE` |
+| `0x10071154c` | 180 | method | hidden | `TIMESIG::SetDispTimeSig(StdTimeSigType)` | — | 1. `StdTimeSigType` |
+| `0x100711600` | 740 | method | hidden | `TIMESIG::SetAbbrv()` | — | none |
+| `0x1007118e4` | 288 | method | hidden | `TIMESIG::DeepCopyTimeSig(TIMESIG const&)` | — | 1. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x100711a04` | 96 | method | hidden | `TIMESIG::DeleteTimeSig()` | — | none |
+| `0x100711a64` | 52 | method | hidden | `TIMESIG::SetDispTimeSig(MSPEC const&)` | — | 1. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC)) |
+| `0x100711a98` | 124 | method | hidden | `TIMESIG::SetDispTimeSig(short, short, MSPEC const&, StaffSpec const&)` | — | 1. `short`<br>2. `short`<br>3. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>4. `StaffSpec const&` |
+| `0x100711b14` | 112 | method | hidden | `TIMESIG::GetNormalTimeSigValues(short&, short&) const` | — | 1. `short&`<br>2. `short&`<br>qualifier `const` |
+| `0x100711b84` | 152 | method | hidden | `TIMESIG::GetNormalLower(short, short&)` | — | 1. `short`<br>2. `short&` |
+| `0x100711c1c` | 92 | method | hidden | `TIMESIG::BPMToRTURatio(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100711c78` | 88 | method | hidden | `TIMESIG::BPMValueToRTURatio(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x100711cd0` | 120 | method | hidden | `TIMESIG::RTURatioToBPMValue(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x100711d48` | 84 | method | hidden | `TIMESIG::RTURatioToBPMDouble(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x100711d9c` | 116 | method | hidden | `TIMESIG::IsCompound() const` | — | none<br>qualifier `const` |
+| `0x100711e10` | 4 | library | file-local | `std::__1::unordered_map<short, std::__1::shared_ptr<DocumentOptions>, std::__1::hash<short>, std::__1::equal_to<short>, std::__1::allocator<std::__1::pair<short const, std::__1::shared_ptr<DocumentOptions>>>>::~unordered_map()` | — | none |
+| `0x100711e14` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100711e24` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100711e34` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100711e3c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100711e44` | 104 | C++ function | hidden | `IsAriaPlayerCode(unsigned int)` | — | 1. `unsigned int` |
+| `0x100711eac` | 4 | method | hidden | `FinaleIsAriaPlayerCodeTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100711eb0` | 268 | C++ function | hidden | `MakeFourCharCode(FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x100711fbc` | 552 | method | hidden | `FinaleMakeFourCharCodeTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1007121e4` | 108 | constructor | hidden | `FinaleIsAriaPlayerCodeTest::FinaleIsAriaPlayerCodeTest()` | none (constructor) | none |
+| `0x100712250` | 108 | constructor | hidden | `FinaleMakeFourCharCodeTest::FinaleMakeFourCharCodeTest()` | none (constructor) | none |
+| `0x1007122bc` | 100 | static initializer | file-local | `__GLOBAL__sub_I_VirtualInstrumentCommon.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

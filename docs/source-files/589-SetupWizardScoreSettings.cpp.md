@@ -13,6 +13,7 @@
 | Linkage | hidden 18, file-local 2 |
 | Main owners | `fcdlg::SetupWizardScoreSettings` 18, `std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>>` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 20, return types for 5; see [record layouts](record-layouts.md) |
 | Data placed here | 25 objects: file-local static 22, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 747 exact, plus at most 360 more |
 | Exception tables | 5 (116 bytes) |
@@ -21,28 +22,28 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1009eafec` | 268 | constructor | hidden | `fcdlg::SetupWizardScoreSettings::SetupWizardScoreSettings()` |
-| `0x1009eb0f8` | 4 | constructor | hidden | `fcdlg::SetupWizardScoreSettings::SetupWizardScoreSettings()` |
-| `0x1009eb0fc` | 4 | method | hidden | `fcdlg::SetupWizardScoreSettings::DoDataExchange(void*)` |
-| `0x1009eb100` | 256 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnWM_COMMAND(int, int, long, long)` |
-| `0x1009eb200` | 108 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnWM_COMMAND_CATCH_ALL(int, int, long, long)` |
-| `0x1009eb26c` | 264 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSetupTS(unsigned int)` |
-| `0x1009eb374` | 160 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSelchangeKsMajminPopup()` |
-| `0x1009eb414` | 76 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSetupTempoBase()` |
-| `0x1009eb460` | 148 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnKillfocusSetupTempoText()` |
-| `0x1009eb4f4` | 132 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnMSG(unsigned int, long, long)` |
-| `0x1009eb578` | 128 | method | hidden | `fcdlg::SetupWizardScoreSettings::UpdatePickupPaletteButtons()` |
-| `0x1009eb5f8` | 392 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSetActive()` |
-| `0x1009eb780` | 316 | method | hidden | `fcdlg::SetupWizardScoreSettings::InitDurationPalette()` |
-| `0x1009eb8bc` | 276 | method | hidden | `fcdlg::SetupWizardScoreSettings::InitTempoControls()` |
-| `0x1009eb9d0` | 12 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnWizardFinish()` |
-| `0x1009eb9dc` | 416 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnKillActive()` |
-| `0x1009ebb7c` | 124 | library | file-local | `std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>>::map(std::initializer_list<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>, std::__1::less<UDurationPalette::PaletteButtonKey> const&)` |
-| `0x1009ebbf8` | 4 | destructor | hidden | `fcdlg::SetupWizardScoreSettings::~SetupWizardScoreSettings()` |
-| `0x1009ebbfc` | 20 | destructor | hidden | `fcdlg::SetupWizardScoreSettings::~SetupWizardScoreSettings()` |
-| `0x1009ebc10` | 596 | static initializer | file-local | `__GLOBAL__sub_I_SetupWizardScoreSettings.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1009eafec` | 268 | constructor | hidden | `fcdlg::SetupWizardScoreSettings::SetupWizardScoreSettings()` | none (constructor) | none |
+| `0x1009eb0f8` | 4 | constructor | hidden | `fcdlg::SetupWizardScoreSettings::SetupWizardScoreSettings()` | none (constructor) | none |
+| `0x1009eb0fc` | 4 | method | hidden | `fcdlg::SetupWizardScoreSettings::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x1009eb100` | 256 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1009eb200` | 108 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnWM_COMMAND_CATCH_ALL(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1009eb26c` | 264 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSetupTS(unsigned int)` | — | 1. `unsigned int` |
+| `0x1009eb374` | 160 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSelchangeKsMajminPopup()` | — | none |
+| `0x1009eb414` | 76 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSetupTempoBase()` | — | none |
+| `0x1009eb460` | 148 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnKillfocusSetupTempoText()` | — | none |
+| `0x1009eb4f4` | 132 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnMSG(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` |
+| `0x1009eb578` | 128 | method | hidden | `fcdlg::SetupWizardScoreSettings::UpdatePickupPaletteButtons()` | — | none |
+| `0x1009eb5f8` | 392 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSetActive()` | — | none |
+| `0x1009eb780` | 316 | method | hidden | `fcdlg::SetupWizardScoreSettings::InitDurationPalette()` | — | none |
+| `0x1009eb8bc` | 276 | method | hidden | `fcdlg::SetupWizardScoreSettings::InitTempoControls()` | — | none |
+| `0x1009eb9d0` | 12 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnWizardFinish()` | — | none |
+| `0x1009eb9dc` | 416 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnKillActive()` | — | none |
+| `0x1009ebb7c` | 124 | library | file-local | `std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>>::map(std::initializer_list<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>, std::__1::less<UDurationPalette::PaletteButtonKey> const&)` | — | 1. `std::initializer_list<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>`<br>2. `std::__1::less<UDurationPalette::PaletteButtonKey> const&` |
+| `0x1009ebbf8` | 4 | destructor | hidden | `fcdlg::SetupWizardScoreSettings::~SetupWizardScoreSettings()` | none (destructor) | none |
+| `0x1009ebbfc` | 20 | destructor | hidden | `fcdlg::SetupWizardScoreSettings::~SetupWizardScoreSettings()` | none (destructor) | none |
+| `0x1009ebc10` | 596 | static initializer | file-local | `__GLOBAL__sub_I_SetupWizardScoreSettings.cpp` | `void` | none |
 
 ## Data in binary order
 

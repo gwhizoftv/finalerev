@@ -13,6 +13,7 @@
 | Linkage | hidden 44, file-local 3 |
 | Main owners | (unqualified) 16, `AudioClipEduAttacher` 10, `VirtInstPluginFileInfo` 9, `RECTLIST` 6, `AudioClip` 4 |
 | Cold parts at the end of the code | 2 (168 bytes) |
+| Signatures | parameter types for 47, return types for 13; see [record layouts](record-layouts.md) |
 | Data placed here | 8 objects: file-local static 1, qualified variable 1, typeinfo 2, typeinfo name 2, vtable 2 |
 | Data bytes | 147 exact, plus at most 32 more |
 | Exception tables | 5 (176 bytes) |
@@ -21,55 +22,55 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1002ed53c` | 20 | constructor | hidden | `RECTLIST::RECTLIST()` |
-| `0x1002ed550` | 64 | destructor | hidden | `RECTLIST::~RECTLIST()` |
-| `0x1002ed590` | 64 | destructor | hidden | `RECTLIST::~RECTLIST()` |
-| `0x1002ed5d0` | 172 | method | hidden | `RECTLIST::SectRect(ERECT const&, ERECT*, int*)` |
-| `0x1002ed67c` | 132 | template instantiation | hidden | `FinVector<ERECT>::Iterate(bool (*)(FinVector<ERECT>&, int, ERECT&, void*), void*)` |
-| `0x1002ed700` | 56 | method | hidden | `RECTLIST::DrawRectList(EDIT_TEXT_BLOCK const&, int, bool, short)` |
-| `0x1002ed738` | 300 | C++ function | file-local | `DrawEachRect(FinVector<ERECT>&, int, ERECT&, void*)` |
-| `0x1002ed864` | 148 | method | hidden | `RECTLIST::GetRectXRange(int&, int&) const` |
-| `0x1002ed8f8` | 144 | constructor | hidden | `VirtInstPluginFileInfo::VirtInstPluginFileInfo()` |
-| `0x1002ed988` | 64 | method | hidden | `VirtInstPluginFileInfo::Clear()` |
-| `0x1002ed9c8` | 4 | constructor | hidden | `VirtInstPluginFileInfo::VirtInstPluginFileInfo()` |
-| `0x1002ed9cc` | 68 | destructor | hidden | `VirtInstPluginFileInfo::~VirtInstPluginFileInfo()` |
-| `0x1002eda10` | 4 | destructor | hidden | `VirtInstPluginFileInfo::~VirtInstPluginFileInfo()` |
-| `0x1002eda14` | 20 | destructor | hidden | `VirtInstPluginFileInfo::~VirtInstPluginFileInfo()` |
-| `0x1002eda28` | 168 | constructor | hidden | `VirtInstPluginFileInfo::VirtInstPluginFileInfo(VirtInstPluginFileInfo const&)` |
-| `0x1002edad0` | 4 | constructor | hidden | `VirtInstPluginFileInfo::VirtInstPluginFileInfo(VirtInstPluginFileInfo const&)` |
-| `0x1002edad4` | 100 | operator | hidden | `VirtInstPluginFileInfo::operator=(VirtInstPluginFileInfo const&)` |
-| `0x1002edb38` | 8 | C++ function | hidden | `AllowMultipleAudioTracks()` |
-| `0x1002edb40` | 8 | C++ function | hidden | `AllowMultipleAudioClipsPerTrack()` |
-| `0x1002edb48` | 36 | constructor | hidden | `AudioClipEduAttacher::AudioClipEduAttacher()` |
-| `0x1002edb6c` | 52 | method | hidden | `AudioClipEduAttacher::LoadAudioClipEduAttacher(short, short, short)` |
-| `0x1002edba0` | 16 | method | hidden | `AudioClipEduAttacher::SaveAudioClipEduAttacher()` |
-| `0x1002edbb0` | 168 | method | hidden | `AudioClipEduAttacher::SaveAudioClipEduAttacher(short, short, short)` |
-| `0x1002edc58` | 24 | method | hidden | `AudioClipEduAttacher::Delete(short, short, short)` |
-| `0x1002edc70` | 20 | method | hidden | `AudioClipEduAttacher::SetAttachmentMeasPoint(MeasPoint const&)` |
-| `0x1002edc84` | 20 | method | hidden | `AudioClipEduAttacher::GetAttachmentMeasPoint(MeasPoint&)` |
-| `0x1002edc98` | 20 | method | hidden | `AudioClipEduAttacher::Delete(short)` |
-| `0x1002edcac` | 128 | method | hidden | `AudioClipEduAttacher::Sweep(short, short&, short&)` |
-| `0x1002edd2c` | 128 | method | hidden | `AudioClipEduAttacher::SweepAll(short&, short&, short&)` |
-| `0x1002eddac` | 256 | C++ function | hidden | `CountAudioClipAttachers(short, unsigned int, bool)` |
-| `0x1002edeac` | 16 | constructor | hidden | `AudioClip::AudioClip()` |
-| `0x1002edebc` | 60 | method | hidden | `AudioClip::LoadAudioClip(unsigned int, short)` |
-| `0x1002edef8` | 32 | method | hidden | `AudioClip::SaveAudioClip(unsigned int) const` |
-| `0x1002edf18` | 68 | method | hidden | `AudioClip::GetNextAudioClipID()` |
-| `0x1002edf5c` | 612 | C++ function | hidden | `ResetAudioFileSchema()` |
-| `0x1002ee1c0` | 68 | C++ function | hidden | `DeleteAudioTrackAssociations(short)` |
-| `0x1002ee204` | 140 | C++ function | hidden | `LoadAudioClip()` |
-| `0x1002ee290` | 724 | C++ function | hidden | `PlaceAudioClip(short, short, int)` |
-| `0x1002ee564` | 336 | C++ function | hidden | `telerikLogAudioTrackAdded()` |
-| `0x1002ee6b4` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1002ee750` | 156 | C++ function | hidden | `GetAudioClipColor(AUDIO_CLIP_COLOR)` |
-| `0x1002ee7ec` | 52 | C++ function | hidden | `Finale_dB2lin(double)` |
-| `0x1002ee820` | 44 | C++ function | hidden | `GUI2dB(double)` |
-| `0x1002ee84c` | 104 | C++ function | hidden | `GUI2mB(double)` |
-| `0x1002ee8b4` | 116 | C++ function | hidden | `mB2GUI(int)` |
-| `0x1002ee928` | 20 | C++ function | hidden | `mB2dB(int)` |
-| `0x1002ee93c` | 84 | static initializer | file-local | `__GLOBAL__sub_I_AudioClip.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1002ed53c` | 20 | constructor | hidden | `RECTLIST::RECTLIST()` | none (constructor) | none |
+| `0x1002ed550` | 64 | destructor | hidden | `RECTLIST::~RECTLIST()` | none (destructor) | none |
+| `0x1002ed590` | 64 | destructor | hidden | `RECTLIST::~RECTLIST()` | none (destructor) | none |
+| `0x1002ed5d0` | 172 | method | hidden | `RECTLIST::SectRect(ERECT const&, ERECT*, int*)` | — | 1. `ERECT const&`<br>2. `ERECT*`<br>3. `int*` |
+| `0x1002ed67c` | 132 | template instantiation | hidden | `FinVector<ERECT>::Iterate(bool (*)(FinVector<ERECT>&, int, ERECT&, void*), void*)` | — | 1. `bool (*)(FinVector<ERECT>&, int, ERECT&, void*)`<br>2. `void*` |
+| `0x1002ed700` | 56 | method | hidden | `RECTLIST::DrawRectList(EDIT_TEXT_BLOCK const&, int, bool, short)` | — | 1. `EDIT_TEXT_BLOCK const&`<br>2. `int`<br>3. `bool`<br>4. `short` |
+| `0x1002ed738` | 300 | C++ function | file-local | `DrawEachRect(FinVector<ERECT>&, int, ERECT&, void*)` | — | 1. `FinVector<ERECT>&`<br>2. `int`<br>3. `ERECT&`<br>4. `void*` |
+| `0x1002ed864` | 148 | method | hidden | `RECTLIST::GetRectXRange(int&, int&) const` | — | 1. `int&`<br>2. `int&`<br>qualifier `const` |
+| `0x1002ed8f8` | 144 | constructor | hidden | `VirtInstPluginFileInfo::VirtInstPluginFileInfo()` | none (constructor) | none |
+| `0x1002ed988` | 64 | method | hidden | `VirtInstPluginFileInfo::Clear()` | — | none |
+| `0x1002ed9c8` | 4 | constructor | hidden | `VirtInstPluginFileInfo::VirtInstPluginFileInfo()` | none (constructor) | none |
+| `0x1002ed9cc` | 68 | destructor | hidden | `VirtInstPluginFileInfo::~VirtInstPluginFileInfo()` | none (destructor) | none |
+| `0x1002eda10` | 4 | destructor | hidden | `VirtInstPluginFileInfo::~VirtInstPluginFileInfo()` | none (destructor) | none |
+| `0x1002eda14` | 20 | destructor | hidden | `VirtInstPluginFileInfo::~VirtInstPluginFileInfo()` | none (destructor) | none |
+| `0x1002eda28` | 168 | constructor | hidden | `VirtInstPluginFileInfo::VirtInstPluginFileInfo(VirtInstPluginFileInfo const&)` | none (constructor) | 1. `VirtInstPluginFileInfo const&` |
+| `0x1002edad0` | 4 | constructor | hidden | `VirtInstPluginFileInfo::VirtInstPluginFileInfo(VirtInstPluginFileInfo const&)` | none (constructor) | 1. `VirtInstPluginFileInfo const&` |
+| `0x1002edad4` | 100 | operator | hidden | `VirtInstPluginFileInfo::operator=(VirtInstPluginFileInfo const&)` | — | 1. `VirtInstPluginFileInfo const&` |
+| `0x1002edb38` | 8 | C++ function | hidden | `AllowMultipleAudioTracks()` | — | none |
+| `0x1002edb40` | 8 | C++ function | hidden | `AllowMultipleAudioClipsPerTrack()` | — | none |
+| `0x1002edb48` | 36 | constructor | hidden | `AudioClipEduAttacher::AudioClipEduAttacher()` | none (constructor) | none |
+| `0x1002edb6c` | 52 | method | hidden | `AudioClipEduAttacher::LoadAudioClipEduAttacher(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` |
+| `0x1002edba0` | 16 | method | hidden | `AudioClipEduAttacher::SaveAudioClipEduAttacher()` | — | none |
+| `0x1002edbb0` | 168 | method | hidden | `AudioClipEduAttacher::SaveAudioClipEduAttacher(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` |
+| `0x1002edc58` | 24 | method | hidden | `AudioClipEduAttacher::Delete(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` |
+| `0x1002edc70` | 20 | method | hidden | `AudioClipEduAttacher::SetAttachmentMeasPoint(MeasPoint const&)` | — | 1. `MeasPoint const&` |
+| `0x1002edc84` | 20 | method | hidden | `AudioClipEduAttacher::GetAttachmentMeasPoint(MeasPoint&)` | — | 1. `MeasPoint&` |
+| `0x1002edc98` | 20 | method | hidden | `AudioClipEduAttacher::Delete(short)` | — | 1. `short` |
+| `0x1002edcac` | 128 | method | hidden | `AudioClipEduAttacher::Sweep(short, short&, short&)` | — | 1. `short`<br>2. `short&`<br>3. `short&` |
+| `0x1002edd2c` | 128 | method | hidden | `AudioClipEduAttacher::SweepAll(short&, short&, short&)` | — | 1. `short&`<br>2. `short&`<br>3. `short&` |
+| `0x1002eddac` | 256 | C++ function | hidden | `CountAudioClipAttachers(short, unsigned int, bool)` | — | 1. `short`<br>2. `unsigned int`<br>3. `bool` |
+| `0x1002edeac` | 16 | constructor | hidden | `AudioClip::AudioClip()` | none (constructor) | none |
+| `0x1002edebc` | 60 | method | hidden | `AudioClip::LoadAudioClip(unsigned int, short)` | — | 1. `unsigned int`<br>2. `short` |
+| `0x1002edef8` | 32 | method | hidden | `AudioClip::SaveAudioClip(unsigned int) const` | — | 1. `unsigned int`<br>qualifier `const` |
+| `0x1002edf18` | 68 | method | hidden | `AudioClip::GetNextAudioClipID()` | — | none |
+| `0x1002edf5c` | 612 | C++ function | hidden | `ResetAudioFileSchema()` | — | none |
+| `0x1002ee1c0` | 68 | C++ function | hidden | `DeleteAudioTrackAssociations(short)` | — | 1. `short` |
+| `0x1002ee204` | 140 | C++ function | hidden | `LoadAudioClip()` | — | none |
+| `0x1002ee290` | 724 | C++ function | hidden | `PlaceAudioClip(short, short, int)` | — | 1. `short`<br>2. `short`<br>3. `int` |
+| `0x1002ee564` | 336 | C++ function | hidden | `telerikLogAudioTrackAdded()` | — | none |
+| `0x1002ee6b4` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1002ee750` | 156 | C++ function | hidden | `GetAudioClipColor(AUDIO_CLIP_COLOR)` | — | 1. `AUDIO_CLIP_COLOR` |
+| `0x1002ee7ec` | 52 | C++ function | hidden | `Finale_dB2lin(double)` | — | 1. `double` |
+| `0x1002ee820` | 44 | C++ function | hidden | `GUI2dB(double)` | — | 1. `double` |
+| `0x1002ee84c` | 104 | C++ function | hidden | `GUI2mB(double)` | — | 1. `double` |
+| `0x1002ee8b4` | 116 | C++ function | hidden | `mB2GUI(int)` | — | 1. `int` |
+| `0x1002ee928` | 20 | C++ function | hidden | `mB2dB(int)` | — | 1. `int` |
+| `0x1002ee93c` | 84 | static initializer | file-local | `__GLOBAL__sub_I_AudioClip.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

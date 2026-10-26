@@ -13,6 +13,7 @@
 | Linkage | hidden 3, file-local 1 |
 | Main owners | `FinalelegaldurTest` 2, `escrb` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 4, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 2 objects: global 1, vtable 1 |
 | Data bytes | 40 exact, plus at most 24 more |
 | Exception tables | 2 (48 bytes) |
@@ -21,12 +22,12 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1001fa7cc` | 148 | namespace function | hidden | `escrb::legaldur(int, int*, bool)` |
-| `0x1001fa860` | 272 | method | hidden | `FinalelegaldurTest::run(TestResult&)` |
-| `0x1001fa970` | 108 | constructor | hidden | `FinalelegaldurTest::FinalelegaldurTest()` |
-| `0x1001fa9dc` | 60 | static initializer | file-local | `__GLOBAL__sub_I_LEGALDUR.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1001fa7cc` | 148 | namespace function | hidden | `escrb::legaldur(int, int*, bool)` | — | 1. `int`<br>2. `int*`<br>3. `bool` |
+| `0x1001fa860` | 272 | method | hidden | `FinalelegaldurTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1001fa970` | 108 | constructor | hidden | `FinalelegaldurTest::FinalelegaldurTest()` | none (constructor) | none |
+| `0x1001fa9dc` | 60 | static initializer | file-local | `__GLOBAL__sub_I_LEGALDUR.CPP` | `void` | none |
 
 ## Data in binary order
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 21, file-local 7 |
 | Main owners | `fcdlg::MergerMainDialog` 21, (unqualified) 6, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 28, return types for 4; see [record layouts](record-layouts.md) |
 | Data placed here | 27 objects: file-local static 22, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 2 |
 | Data bytes | 851 exact, plus at most 384 more |
 | Exception tables | 8 (340 bytes) |
@@ -21,36 +22,36 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1006a9588` | 120 | constructor | hidden | `fcdlg::MergerMainDialog::MergerMainDialog(EWND)` |
-| `0x1006a9600` | 4 | C++ function | file-local | `(anonymous namespace)::ScoreMergerFileList::~ScoreMergerFileList()` |
-| `0x1006a9604` | 48 | destructor | hidden | `fcdlg::MergerMainDialog::~MergerMainDialog()` |
-| `0x1006a9634` | 52 | destructor | hidden | `fcdlg::MergerMainDialog::~MergerMainDialog()` |
-| `0x1006a9668` | 96 | method | hidden | `fcdlg::MergerMainDialog::Open(EWND)` |
-| `0x1006a96c8` | 112 | method | hidden | `fcdlg::MergerMainDialog::GetInstance(EWND)` |
-| `0x1006a9738` | 80 | method | hidden | `fcdlg::MergerMainDialog::GetWND()` |
-| `0x1006a9788` | 24 | method | hidden | `fcdlg::MergerMainDialog::OnInitDialog()` |
-| `0x1006a97a0` | 496 | method | hidden | `fcdlg::MergerMainDialog::Setup()` |
-| `0x1006a9990` | 1,016 | method | hidden | `fcdlg::MergerMainDialog::OnOK()` |
-| `0x1006a9d88` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1006a9e24` | 416 | method | hidden | `fcdlg::MergerMainDialog::UpdateOptionsFromInterface()` |
-| `0x1006a9fc4` | 436 | method | hidden | `fcdlg::MergerMainDialog::ChooseSaveMergedFileAs()` |
-| `0x1006aa178` | 104 | method | hidden | `fcdlg::MergerMainDialog::OnCancel()` |
-| `0x1006aa1e0` | 328 | method | hidden | `fcdlg::MergerMainDialog::OnWM_COMMAND(int, int, long, long)` |
-| `0x1006aa328` | 224 | method | hidden | `fcdlg::MergerMainDialog::OnChooseFiles()` |
-| `0x1006aa408` | 152 | method | hidden | `fcdlg::MergerMainDialog::OnRemoveFile()` |
-| `0x1006aa4a0` | 292 | method | hidden | `fcdlg::MergerMainDialog::OnMoveFileUp()` |
-| `0x1006aa5c4` | 320 | method | hidden | `fcdlg::MergerMainDialog::OnMoveFileDown()` |
-| `0x1006aa704` | 96 | method | hidden | `fcdlg::MergerMainDialog::OnViewReport()` |
-| `0x1006aa764` | 460 | method | hidden | `fcdlg::MergerMainDialog::UpdateControlState()` |
-| `0x1006aa930` | 404 | method | hidden | `fcdlg::MergerMainDialog::UpdateButtonsState()` |
-| `0x1006aaac4` | 40 | C++ function | file-local | `(anonymous namespace)::ScoreMergerFileList::SetInitialOptions()` |
-| `0x1006aaaec` | 612 | method | hidden | `fcdlg::MergerMainDialog::UpdateFileList()` |
-| `0x1006aad50` | 20 | C++ function | file-local | `(anonymous namespace)::ScoreMergerFileList::~ScoreMergerFileList()` |
-| `0x1006aad64` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerFileList::CalcInitialSize(short&, short&) const` |
-| `0x1006aad74` | 4 | C++ function | file-local | `(anonymous namespace)::ScoreMergerFileList::SetInitialTitles()` |
-| `0x1006aad78` | 588 | static initializer | file-local | `__GLOBAL__sub_I_MergerMainDialog.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1006a9588` | 120 | constructor | hidden | `fcdlg::MergerMainDialog::MergerMainDialog(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1006a9600` | 4 | C++ function | file-local | `(anonymous namespace)::ScoreMergerFileList::~ScoreMergerFileList()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerFileList::~ScoreMergerFileList()` |
+| `0x1006a9604` | 48 | destructor | hidden | `fcdlg::MergerMainDialog::~MergerMainDialog()` | none (destructor) | none |
+| `0x1006a9634` | 52 | destructor | hidden | `fcdlg::MergerMainDialog::~MergerMainDialog()` | none (destructor) | none |
+| `0x1006a9668` | 96 | method | hidden | `fcdlg::MergerMainDialog::Open(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1006a96c8` | 112 | method | hidden | `fcdlg::MergerMainDialog::GetInstance(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1006a9738` | 80 | method | hidden | `fcdlg::MergerMainDialog::GetWND()` | — | none |
+| `0x1006a9788` | 24 | method | hidden | `fcdlg::MergerMainDialog::OnInitDialog()` | — | none |
+| `0x1006a97a0` | 496 | method | hidden | `fcdlg::MergerMainDialog::Setup()` | — | none |
+| `0x1006a9990` | 1,016 | method | hidden | `fcdlg::MergerMainDialog::OnOK()` | — | none |
+| `0x1006a9d88` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1006a9e24` | 416 | method | hidden | `fcdlg::MergerMainDialog::UpdateOptionsFromInterface()` | — | none |
+| `0x1006a9fc4` | 436 | method | hidden | `fcdlg::MergerMainDialog::ChooseSaveMergedFileAs()` | — | none |
+| `0x1006aa178` | 104 | method | hidden | `fcdlg::MergerMainDialog::OnCancel()` | — | none |
+| `0x1006aa1e0` | 328 | method | hidden | `fcdlg::MergerMainDialog::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1006aa328` | 224 | method | hidden | `fcdlg::MergerMainDialog::OnChooseFiles()` | — | none |
+| `0x1006aa408` | 152 | method | hidden | `fcdlg::MergerMainDialog::OnRemoveFile()` | — | none |
+| `0x1006aa4a0` | 292 | method | hidden | `fcdlg::MergerMainDialog::OnMoveFileUp()` | — | none |
+| `0x1006aa5c4` | 320 | method | hidden | `fcdlg::MergerMainDialog::OnMoveFileDown()` | — | none |
+| `0x1006aa704` | 96 | method | hidden | `fcdlg::MergerMainDialog::OnViewReport()` | — | none |
+| `0x1006aa764` | 460 | method | hidden | `fcdlg::MergerMainDialog::UpdateControlState()` | — | none |
+| `0x1006aa930` | 404 | method | hidden | `fcdlg::MergerMainDialog::UpdateButtonsState()` | — | none |
+| `0x1006aaac4` | 40 | C++ function | file-local | `(anonymous namespace)::ScoreMergerFileList::SetInitialOptions()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerFileList::SetInitialOptions()` |
+| `0x1006aaaec` | 612 | method | hidden | `fcdlg::MergerMainDialog::UpdateFileList()` | — | none |
+| `0x1006aad50` | 20 | C++ function | file-local | `(anonymous namespace)::ScoreMergerFileList::~ScoreMergerFileList()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerFileList::~ScoreMergerFileList()` |
+| `0x1006aad64` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerFileList::CalcInitialSize(short&, short&) const` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerFileList::CalcInitialSize(short&, short&) const` |
+| `0x1006aad74` | 4 | C++ function | file-local | `(anonymous namespace)::ScoreMergerFileList::SetInitialTitles()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerFileList::SetInitialTitles()` |
+| `0x1006aad78` | 588 | static initializer | file-local | `__GLOBAL__sub_I_MergerMainDialog.cpp` | `void` | none |
 
 ## Data in binary order
 

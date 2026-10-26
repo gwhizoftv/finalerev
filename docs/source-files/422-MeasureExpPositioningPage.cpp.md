@@ -13,6 +13,7 @@
 | Linkage | hidden 43, file-local 7 |
 | Main owners | `fcdlg::FCMeasureExpressionPositioningPage` 23, `ahLibFConv::ahAudioFile` 13, `KeySignature` 3, (unqualified) 3, `std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>` 3 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Signatures | parameter types for 50, return types for 9; see [record layouts](record-layouts.md) |
 | Data placed here | 30 objects: file-local static 21, qualified variable 1, static member 5, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 757 exact, plus at most 400 more |
 | Exception tables | 9 (248 bytes) |
@@ -21,58 +22,58 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10070cf94` | 24 | constructor | hidden | `ahLibFConv::ahAudioFile::ahAudioFile(ahLibFConv::ahFile const&)` |
-| `0x10070cfac` | 56 | destructor | hidden | `ahLibFConv::ahAudioFile::~ahAudioFile()` |
-| `0x10070cfe4` | 96 | method | hidden | `ahLibFConv::ahAudioFile::Close()` |
-| `0x10070d044` | 4 | destructor | hidden | `ahLibFConv::ahAudioFile::~ahAudioFile()` |
-| `0x10070d048` | 116 | method | hidden | `ahLibFConv::ahAudioFile::GetNumberOfFrames(float) const` |
-| `0x10070d0bc` | 128 | method | hidden | `ahLibFConv::ahAudioFile::Open(bool)` |
-| `0x10070d13c` | 168 | method | hidden | `ahLibFConv::ahAudioFile::OpenRaw(int, float, int)` |
-| `0x10070d1e4` | 144 | method | hidden | `ahLibFConv::ahAudioFile::Create(int, int, float, int)` |
-| `0x10070d274` | 36 | method | hidden | `ahLibFConv::ahAudioFile::Delete()` |
-| `0x10070d298` | 24 | method | hidden | `ahLibFConv::ahAudioFile::Read(ahLibFConv::ahAudioBuffer&, int)` |
-| `0x10070d2b0` | 24 | method | hidden | `ahLibFConv::ahAudioFile::Write(ahLibFConv::ahAudioBuffer&, int)` |
-| `0x10070d2c8` | 24 | method | hidden | `ahLibFConv::ahAudioFile::Seek(int)` |
-| `0x10070d2e0` | 24 | method | hidden | `ahLibFConv::ahAudioFile::SetASyncRead(bool, int)` |
-| `0x10070d2f8` | 60 | method | hidden | `escrb::ScrbList::QuantizeNormal(int)` |
-| `0x10070d334` | 220 | method | hidden | `escrb::ScrbList::subres(int, bool)` |
-| `0x10070d410` | 36 | operator | hidden | `KeySignature::operator=(KeySignature const&)` |
-| `0x10070d434` | 60 | C++ function | hidden | `operator==(KeySignature const&, KeySignature const&)` |
-| `0x10070d470` | 60 | C++ function | hidden | `operator!=(KeySignature const&, KeySignature const&)` |
-| `0x10070d4ac` | 352 | method | hidden | `KeySignature::GetShowKeyChange(KeySignature const&) const` |
-| `0x10070d60c` | 52 | method | hidden | `KeySignature::SetTransposedKey(unsigned short, short, short, bool)` |
-| `0x10070d640` | 124 | library | file-local | `std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>::map(std::initializer_list<std::__1::pair<short const, short>>, std::__1::less<short> const&)` |
-| `0x10070d6bc` | 40 | library | file-local | `std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>::~map()` |
-| `0x10070d6e4` | 40 | library | file-local | `std::__1::map<short, std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>>>>::~map()` |
-| `0x10070d70c` | 192 | constructor | hidden | `fcdlg::FCMeasureExpressionPositioningPage::FCMeasureExpressionPositioningPage()` |
-| `0x10070d7cc` | 4 | constructor | hidden | `fcdlg::FCMeasureExpressionPositioningPage::FCMeasureExpressionPositioningPage()` |
-| `0x10070d7d0` | 96 | destructor | hidden | `fcdlg::FCMeasureExpressionPositioningPage::~FCMeasureExpressionPositioningPage()` |
-| `0x10070d830` | 4 | destructor | hidden | `fcdlg::FCMeasureExpressionPositioningPage::~FCMeasureExpressionPositioningPage()` |
-| `0x10070d834` | 20 | destructor | hidden | `fcdlg::FCMeasureExpressionPositioningPage::~FCMeasureExpressionPositioningPage()` |
-| `0x10070d848` | 12 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::InitPage(TextExpression&, ShapeExpression&, bool&)` |
-| `0x10070d854` | 4 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::DoDataExchange(void*)` |
-| `0x10070d858` | 164 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x10070d8fc` | 60 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnPopupSelchange()` |
-| `0x10070d938` | 248 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnUseCatPosition()` |
-| `0x10070da30` | 4 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnOK()` |
-| `0x10070da34` | 20 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnQueryCancel()` |
-| `0x10070da48` | 32 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnKillActive()` |
-| `0x10070da68` | 580 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::ExtractSettings()` |
-| `0x10070dcac` | 56 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnSetActive()` |
-| `0x10070dce4` | 664 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::InstallSettings()` |
-| `0x10070df7c` | 584 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnInitDialog()` |
-| `0x10070e1c4` | 148 | namespace function | file-local | `fcdlg::MExPosHorzUserItemProc(EDLG, short, EHRECT)` |
-| `0x10070e258` | 128 | namespace function | file-local | `fcdlg::MExPosVertUserItemProc(EDLG, short, EHRECT)` |
-| `0x10070e2d8` | 28 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::GetCategoryID() const` |
-| `0x10070e2f4` | 28 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::GetMeasExprAlign() const` |
-| `0x10070e310` | 436 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::SetExampleBitmap()` |
-| `0x10070e4c4` | 380 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::UpdateControlsFromCatPosCB()` |
-| `0x10070e640` | 176 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::GetNewAlignment(MeasExprAlign&)` |
-| `0x10070e6f0` | 104 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::ExpressionExistsInDocument() const` |
-| `0x10070e758` | 196 | library | file-local | `std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>::map(std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>> const&)` |
-| `0x10070e81c` | 1,292 | static initializer | file-local | `__GLOBAL__sub_I_MeasureExpPositioningPage.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10070cf94` | 24 | constructor | hidden | `ahLibFConv::ahAudioFile::ahAudioFile(ahLibFConv::ahFile const&)` | none (constructor) | 1. `ahLibFConv::ahFile const&` |
+| `0x10070cfac` | 56 | destructor | hidden | `ahLibFConv::ahAudioFile::~ahAudioFile()` | none (destructor) | none |
+| `0x10070cfe4` | 96 | method | hidden | `ahLibFConv::ahAudioFile::Close()` | — | none |
+| `0x10070d044` | 4 | destructor | hidden | `ahLibFConv::ahAudioFile::~ahAudioFile()` | none (destructor) | none |
+| `0x10070d048` | 116 | method | hidden | `ahLibFConv::ahAudioFile::GetNumberOfFrames(float) const` | — | 1. `float`<br>qualifier `const` |
+| `0x10070d0bc` | 128 | method | hidden | `ahLibFConv::ahAudioFile::Open(bool)` | — | 1. `bool` |
+| `0x10070d13c` | 168 | method | hidden | `ahLibFConv::ahAudioFile::OpenRaw(int, float, int)` | — | 1. `int`<br>2. `float`<br>3. `int` |
+| `0x10070d1e4` | 144 | method | hidden | `ahLibFConv::ahAudioFile::Create(int, int, float, int)` | — | 1. `int`<br>2. `int`<br>3. `float`<br>4. `int` |
+| `0x10070d274` | 36 | method | hidden | `ahLibFConv::ahAudioFile::Delete()` | — | none |
+| `0x10070d298` | 24 | method | hidden | `ahLibFConv::ahAudioFile::Read(ahLibFConv::ahAudioBuffer&, int)` | — | 1. `ahLibFConv::ahAudioBuffer&`<br>2. `int` |
+| `0x10070d2b0` | 24 | method | hidden | `ahLibFConv::ahAudioFile::Write(ahLibFConv::ahAudioBuffer&, int)` | — | 1. `ahLibFConv::ahAudioBuffer&`<br>2. `int` |
+| `0x10070d2c8` | 24 | method | hidden | `ahLibFConv::ahAudioFile::Seek(int)` | — | 1. `int` |
+| `0x10070d2e0` | 24 | method | hidden | `ahLibFConv::ahAudioFile::SetASyncRead(bool, int)` | — | 1. `bool`<br>2. `int` |
+| `0x10070d2f8` | 60 | method | hidden | `escrb::ScrbList::QuantizeNormal(int)` | — | 1. `int` |
+| `0x10070d334` | 220 | method | hidden | `escrb::ScrbList::subres(int, bool)` | — | 1. `int`<br>2. `bool` |
+| `0x10070d410` | 36 | operator | hidden | `KeySignature::operator=(KeySignature const&)` | — | 1. `KeySignature const&` (layout: [KeySignature](record-layouts.md#layout-KeySignature)) |
+| `0x10070d434` | 60 | C++ function | hidden | `operator==(KeySignature const&, KeySignature const&)` | — | 1. `KeySignature const&` (layout: [KeySignature](record-layouts.md#layout-KeySignature))<br>2. `KeySignature const&` (layout: [KeySignature](record-layouts.md#layout-KeySignature)) |
+| `0x10070d470` | 60 | C++ function | hidden | `operator!=(KeySignature const&, KeySignature const&)` | — | 1. `KeySignature const&` (layout: [KeySignature](record-layouts.md#layout-KeySignature))<br>2. `KeySignature const&` (layout: [KeySignature](record-layouts.md#layout-KeySignature)) |
+| `0x10070d4ac` | 352 | method | hidden | `KeySignature::GetShowKeyChange(KeySignature const&) const` | — | 1. `KeySignature const&` (layout: [KeySignature](record-layouts.md#layout-KeySignature))<br>qualifier `const` |
+| `0x10070d60c` | 52 | method | hidden | `KeySignature::SetTransposedKey(unsigned short, short, short, bool)` | — | 1. `unsigned short`<br>2. `short`<br>3. `short`<br>4. `bool` |
+| `0x10070d640` | 124 | library | file-local | `std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>::map(std::initializer_list<std::__1::pair<short const, short>>, std::__1::less<short> const&)` | — | 1. `std::initializer_list<std::__1::pair<short const, short>>`<br>2. `std::__1::less<short> const&` |
+| `0x10070d6bc` | 40 | library | file-local | `std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>::~map()` | — | none |
+| `0x10070d6e4` | 40 | library | file-local | `std::__1::map<short, std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>>>>::~map()` | — | none |
+| `0x10070d70c` | 192 | constructor | hidden | `fcdlg::FCMeasureExpressionPositioningPage::FCMeasureExpressionPositioningPage()` | none (constructor) | none |
+| `0x10070d7cc` | 4 | constructor | hidden | `fcdlg::FCMeasureExpressionPositioningPage::FCMeasureExpressionPositioningPage()` | none (constructor) | none |
+| `0x10070d7d0` | 96 | destructor | hidden | `fcdlg::FCMeasureExpressionPositioningPage::~FCMeasureExpressionPositioningPage()` | none (destructor) | none |
+| `0x10070d830` | 4 | destructor | hidden | `fcdlg::FCMeasureExpressionPositioningPage::~FCMeasureExpressionPositioningPage()` | none (destructor) | none |
+| `0x10070d834` | 20 | destructor | hidden | `fcdlg::FCMeasureExpressionPositioningPage::~FCMeasureExpressionPositioningPage()` | none (destructor) | none |
+| `0x10070d848` | 12 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::InitPage(TextExpression&, ShapeExpression&, bool&)` | — | 1. `TextExpression&`<br>2. `ShapeExpression&`<br>3. `bool&` |
+| `0x10070d854` | 4 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x10070d858` | 164 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x10070d8fc` | 60 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnPopupSelchange()` | — | none |
+| `0x10070d938` | 248 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnUseCatPosition()` | — | none |
+| `0x10070da30` | 4 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnOK()` | — | none |
+| `0x10070da34` | 20 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnQueryCancel()` | — | none |
+| `0x10070da48` | 32 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnKillActive()` | — | none |
+| `0x10070da68` | 580 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::ExtractSettings()` | — | none |
+| `0x10070dcac` | 56 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnSetActive()` | — | none |
+| `0x10070dce4` | 664 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::InstallSettings()` | — | none |
+| `0x10070df7c` | 584 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::OnInitDialog()` | — | none |
+| `0x10070e1c4` | 148 | namespace function | file-local | `fcdlg::MExPosHorzUserItemProc(EDLG, short, EHRECT)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EHRECT` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x10070e258` | 128 | namespace function | file-local | `fcdlg::MExPosVertUserItemProc(EDLG, short, EHRECT)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EHRECT` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x10070e2d8` | 28 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::GetCategoryID() const` | — | none<br>qualifier `const` |
+| `0x10070e2f4` | 28 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::GetMeasExprAlign() const` | — | none<br>qualifier `const` |
+| `0x10070e310` | 436 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::SetExampleBitmap()` | — | none |
+| `0x10070e4c4` | 380 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::UpdateControlsFromCatPosCB()` | — | none |
+| `0x10070e640` | 176 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::GetNewAlignment(MeasExprAlign&)` | — | 1. `MeasExprAlign&` |
+| `0x10070e6f0` | 104 | method | hidden | `fcdlg::FCMeasureExpressionPositioningPage::ExpressionExistsInDocument() const` | — | none<br>qualifier `const` |
+| `0x10070e758` | 196 | library | file-local | `std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>>::map(std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>> const&)` | — | 1. `std::__1::map<short, short, std::__1::less<short>, std::__1::allocator<std::__1::pair<short const, short>>> const&` |
+| `0x10070e81c` | 1,292 | static initializer | file-local | `__GLOBAL__sub_I_MeasureExpPositioningPage.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

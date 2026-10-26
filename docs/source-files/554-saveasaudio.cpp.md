@@ -13,6 +13,7 @@
 | Linkage | hidden 20, file-local 5 |
 | Main owners | `ALIGNED_TEXT_BLOCK` 18, (unqualified) 6, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 4 (264 bytes) |
+| Signatures | parameter types for 22, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 27 objects: file-local static 24, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 237 exact, plus at most 382 more |
 | Exception tables | 1 (296 bytes) |
@@ -21,33 +22,33 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10091a3d8` | 76 | operator | hidden | `ALIGNED_TEXT_BLOCK::operator=(ALIGNED_TEXT_BLOCK const&)` |
-| `0x10091a424` | 124 | method | hidden | `ALIGNED_TEXT_BLOCK::LoadAlignedTextBlock(char const*, EGC_TEXT_ENCODING, unsigned short const*, int, int, HRZALIGN, VRTALIGN, ENIGMAFONT const&, JUSTIFY, bool, TextColorAttributes const&)` |
-| `0x10091a4a0` | 56 | method | hidden | `ALIGNED_TEXT_BLOCK::ComputeOffset()` |
-| `0x10091a4d8` | 100 | method | hidden | `ALIGNED_TEXT_BLOCK::LoadAlignedTextBlock(short, int, int, HRZALIGN, VRTALIGN, EFONTIDX, TextColorAttributes const&)` |
-| `0x10091a53c` | 116 | method | hidden | `ALIGNED_TEXT_BLOCK::LoadAlignedTextBlock(short, int, int, HRZALIGN, VRTALIGN, EFONTIDX, JUSTIFY, bool, TextColorAttributes const&)` |
-| `0x10091a5b0` | 20 | method | hidden | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(short)` |
-| `0x10091a5c4` | 76 | method | hidden | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(short, FinVersion const&)` |
-| `0x10091a610` | 76 | method | hidden | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(unsigned short const*)` |
-| `0x10091a65c` | 128 | method | hidden | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(int, int, HRZALIGN, VRTALIGN)` |
-| `0x10091a6dc` | 92 | method | hidden | `ALIGNED_TEXT_BLOCK::ComputeOffset(EPOINT&) const` |
-| `0x10091a738` | 216 | method | hidden | `ALIGNED_TEXT_BLOCK::AlignRect(ERECT&) const` |
-| `0x10091a810` | 68 | method | hidden | `ALIGNED_TEXT_BLOCK::SetOrigin(EPOINT const&)` |
-| `0x10091a854` | 336 | method | hidden | `ALIGNED_TEXT_BLOCK::SetLineSpacing(bool, short, bool)` |
-| `0x10091a9a4` | 296 | method | hidden | `ALIGNED_TEXT_BLOCK::SetWordWrap(bool, bool)` |
-| `0x10091aacc` | 280 | method | hidden | `ALIGNED_TEXT_BLOCK::ReplaceTextSection(int, int, TEXTSTYLE_LISTELEM const*, char const*, unsigned short const*, EGC_TEXT_ENCODING, bool, bool)` |
-| `0x10091abe4` | 24 | method | hidden | `ALIGNED_TEXT_BLOCK::ApplyStyle(TEXTSTYLE const&, TEXT_STYLE_MASK const&, APPLY_STYLE_MODE)` |
-| `0x10091abfc` | 148 | method | hidden | `ALIGNED_TEXT_BLOCK::ApplyStyleToRange(int, int, TEXTSTYLE const&, TEXT_STYLE_MASK const&, APPLY_STYLE_MODE)` |
-| `0x10091ac90` | 20 | destructor | hidden | `ALIGNED_TEXT_BLOCK::~ALIGNED_TEXT_BLOCK()` |
-| `0x10091aca4` | 12 | C++ function | hidden | `IsSaveAsAudioFile()` |
-| `0x10091acb0` | 2,856 | C++ function | hidden | `DoSaveAsAudioFile()` |
-| `0x10091b7d8` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x10091b874` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10091b884` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10091b89c` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10091b8a8` | 596 | static initializer | file-local | `__GLOBAL__sub_I_saveasaudio.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10091a3d8` | 76 | operator | hidden | `ALIGNED_TEXT_BLOCK::operator=(ALIGNED_TEXT_BLOCK const&)` | — | 1. `ALIGNED_TEXT_BLOCK const&` |
+| `0x10091a424` | 124 | method | hidden | `ALIGNED_TEXT_BLOCK::LoadAlignedTextBlock(char const*, EGC_TEXT_ENCODING, unsigned short const*, int, int, HRZALIGN, VRTALIGN, ENIGMAFONT const&, JUSTIFY, bool, TextColorAttributes const&)` | — | 1. `char const*`<br>2. `EGC_TEXT_ENCODING`<br>3. `unsigned short const*`<br>4. `int`<br>5. `int`<br>6. `HRZALIGN`<br>7. `VRTALIGN`<br>8. `ENIGMAFONT const&` (layout: [ENIGMAFONT](record-layouts.md#layout-ENIGMAFONT))<br>9. `JUSTIFY`<br>10. `bool`<br>11. `TextColorAttributes const&` |
+| `0x10091a4a0` | 56 | method | hidden | `ALIGNED_TEXT_BLOCK::ComputeOffset()` | — | none |
+| `0x10091a4d8` | 100 | method | hidden | `ALIGNED_TEXT_BLOCK::LoadAlignedTextBlock(short, int, int, HRZALIGN, VRTALIGN, EFONTIDX, TextColorAttributes const&)` | — | 1. `short`<br>2. `int`<br>3. `int`<br>4. `HRZALIGN`<br>5. `VRTALIGN`<br>6. `EFONTIDX`<br>7. `TextColorAttributes const&` |
+| `0x10091a53c` | 116 | method | hidden | `ALIGNED_TEXT_BLOCK::LoadAlignedTextBlock(short, int, int, HRZALIGN, VRTALIGN, EFONTIDX, JUSTIFY, bool, TextColorAttributes const&)` | — | 1. `short`<br>2. `int`<br>3. `int`<br>4. `HRZALIGN`<br>5. `VRTALIGN`<br>6. `EFONTIDX`<br>7. `JUSTIFY`<br>8. `bool`<br>9. `TextColorAttributes const&` |
+| `0x10091a5b0` | 20 | method | hidden | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(short)` | — | 1. `short` |
+| `0x10091a5c4` | 76 | method | hidden | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(short, FinVersion const&)` | — | 1. `short`<br>2. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x10091a610` | 76 | method | hidden | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(unsigned short const*)` | — | 1. `unsigned short const*` |
+| `0x10091a65c` | 128 | method | hidden | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(int, int, HRZALIGN, VRTALIGN)` | — | 1. `int`<br>2. `int`<br>3. `HRZALIGN`<br>4. `VRTALIGN` |
+| `0x10091a6dc` | 92 | method | hidden | `ALIGNED_TEXT_BLOCK::ComputeOffset(EPOINT&) const` | — | 1. `EPOINT&`<br>qualifier `const` |
+| `0x10091a738` | 216 | method | hidden | `ALIGNED_TEXT_BLOCK::AlignRect(ERECT&) const` | — | 1. `ERECT&`<br>qualifier `const` |
+| `0x10091a810` | 68 | method | hidden | `ALIGNED_TEXT_BLOCK::SetOrigin(EPOINT const&)` | — | 1. `EPOINT const&` |
+| `0x10091a854` | 336 | method | hidden | `ALIGNED_TEXT_BLOCK::SetLineSpacing(bool, short, bool)` | — | 1. `bool`<br>2. `short`<br>3. `bool` |
+| `0x10091a9a4` | 296 | method | hidden | `ALIGNED_TEXT_BLOCK::SetWordWrap(bool, bool)` | — | 1. `bool`<br>2. `bool` |
+| `0x10091aacc` | 280 | method | hidden | `ALIGNED_TEXT_BLOCK::ReplaceTextSection(int, int, TEXTSTYLE_LISTELEM const*, char const*, unsigned short const*, EGC_TEXT_ENCODING, bool, bool)` | — | 1. `int`<br>2. `int`<br>3. `TEXTSTYLE_LISTELEM const*`<br>4. `char const*`<br>5. `unsigned short const*`<br>6. `EGC_TEXT_ENCODING`<br>7. `bool`<br>8. `bool` |
+| `0x10091abe4` | 24 | method | hidden | `ALIGNED_TEXT_BLOCK::ApplyStyle(TEXTSTYLE const&, TEXT_STYLE_MASK const&, APPLY_STYLE_MODE)` | — | 1. `TEXTSTYLE const&`<br>2. `TEXT_STYLE_MASK const&`<br>3. `APPLY_STYLE_MODE` |
+| `0x10091abfc` | 148 | method | hidden | `ALIGNED_TEXT_BLOCK::ApplyStyleToRange(int, int, TEXTSTYLE const&, TEXT_STYLE_MASK const&, APPLY_STYLE_MODE)` | — | 1. `int`<br>2. `int`<br>3. `TEXTSTYLE const&`<br>4. `TEXT_STYLE_MASK const&`<br>5. `APPLY_STYLE_MODE` |
+| `0x10091ac90` | 20 | destructor | hidden | `ALIGNED_TEXT_BLOCK::~ALIGNED_TEXT_BLOCK()` | none (destructor) | none |
+| `0x10091aca4` | 12 | C++ function | hidden | `IsSaveAsAudioFile()` | — | none |
+| `0x10091acb0` | 2,856 | C++ function | hidden | `DoSaveAsAudioFile()` | — | none |
+| `0x10091b7d8` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x10091b874` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10091b884` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10091b89c` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10091b8a8` | 596 | static initializer | file-local | `__GLOBAL__sub_I_saveasaudio.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

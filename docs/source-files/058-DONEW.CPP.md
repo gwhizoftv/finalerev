@@ -13,6 +13,7 @@
 | Linkage | hidden 5, file-local 2 |
 | Main owners | `FinaleNDDHasCurrentDateAndVersionTest` 4, (unqualified) 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 2 (168 bytes) |
+| Signatures | parameter types for 7, return types for 4; see [record layouts](record-layouts.md) |
 | Data placed here | 25 objects: file-local static 21, global 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 104 exact, plus at most 368 more |
 | Exception tables | 3 (120 bytes) |
@@ -21,15 +22,15 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1000f19b4` | 600 | C++ function | hidden | `DoNew(bool, bool, FinUString const&, bool*)` |
-| `0x1000f1c0c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1000f1ca8` | 48 | destructor | hidden | `FinaleNDDHasCurrentDateAndVersionTest::~FinaleNDDHasCurrentDateAndVersionTest()` |
-| `0x1000f1cd8` | 628 | method | hidden | `FinaleNDDHasCurrentDateAndVersionTest::run(TestResult&)` |
-| `0x1000f1f4c` | 48 | destructor | hidden | `FinaleNDDHasCurrentDateAndVersionTest::~FinaleNDDHasCurrentDateAndVersionTest()` |
-| `0x1000f1f7c` | 108 | constructor | hidden | `FinaleNDDHasCurrentDateAndVersionTest::FinaleNDDHasCurrentDateAndVersionTest()` |
-| `0x1000f1fe8` | 588 | static initializer | file-local | `__GLOBAL__sub_I_DONEW.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1000f19b4` | 600 | C++ function | hidden | `DoNew(bool, bool, FinUString const&, bool*)` | — | 1. `bool`<br>2. `bool`<br>3. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>4. `bool*` |
+| `0x1000f1c0c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1000f1ca8` | 48 | destructor | hidden | `FinaleNDDHasCurrentDateAndVersionTest::~FinaleNDDHasCurrentDateAndVersionTest()` | none (destructor) | none |
+| `0x1000f1cd8` | 628 | method | hidden | `FinaleNDDHasCurrentDateAndVersionTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1000f1f4c` | 48 | destructor | hidden | `FinaleNDDHasCurrentDateAndVersionTest::~FinaleNDDHasCurrentDateAndVersionTest()` | none (destructor) | none |
+| `0x1000f1f7c` | 108 | constructor | hidden | `FinaleNDDHasCurrentDateAndVersionTest::FinaleNDDHasCurrentDateAndVersionTest()` | none (constructor) | none |
+| `0x1000f1fe8` | 588 | static initializer | file-local | `__GLOBAL__sub_I_DONEW.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

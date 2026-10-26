@@ -13,6 +13,7 @@
 | Linkage | hidden 15, file-local 1 |
 | Main owners | `MIDI_OUT_DEV` 9, (unqualified) 5, `VIRTUAL_OUT_DEV` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 16, return types for 5; see [record layouts](record-layouts.md) |
 | Data placed here | 5 objects: file-local static 1, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 135 exact, plus at most 16 more |
 | Exception tables | 0 (0 bytes) |
@@ -21,24 +22,24 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100125910` | 212 | C++ function | hidden | `IsBundle(__CFURL const*)` |
-| `0x1001259e4` | 44 | C++ function | hidden | `GetAppBundle()` |
-| `0x100125a10` | 28 | C++ function | hidden | `FSLM_CFURLGetFSRef(__CFURL const*, FSRef*)` |
-| `0x100125a2c` | 140 | C++ function | hidden | `eftoa(double, char*, int, int)` |
-| `0x100125ab8` | 56 | constructor | hidden | `MIDI_OUT_DEV::MIDI_OUT_DEV()` |
-| `0x100125af0` | 4 | destructor | hidden | `MIDI_OUT_DEV::~MIDI_OUT_DEV()` |
-| `0x100125af4` | 4 | destructor | hidden | `MIDI_OUT_DEV::~MIDI_OUT_DEV()` |
-| `0x100125af8` | 20 | destructor | hidden | `MIDI_OUT_DEV::~MIDI_OUT_DEV()` |
-| `0x100125b0c` | 88 | method | hidden | `MIDI_OUT_DEV::LogKeyEvent(emidi::MIDIPACKET const&)` |
-| `0x100125b64` | 200 | method | hidden | `MIDI_OUT_DEV::TurnOffAllNotes()` |
-| `0x100125c2c` | 84 | method | hidden | `VIRTUAL_OUT_DEV::TransmitChannelizedPacket(emidi::MIDIPACKET const&)` |
-| `0x100125c80` | 220 | method | hidden | `MIDI_OUT_DEV::TurnOffLoggedNotes()` |
-| `0x100125d5c` | 504 | method | hidden | `MIDI_OUT_DEV::SendNoteOffChannelMsg(bool)` |
-| `0x100125f54` | 836 | method | hidden | `VIRTUAL_OUT_DEV::TransmitPacket(emidi::MIDIPACKET const&, bool)` |
-| `0x100126298` | 8 | method | hidden | `MIDI_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` |
-| `0x1001262a0` | 12 | static initializer | file-local | `__GLOBAL__sub_I_MDOUTDEV.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100125910` | 212 | C++ function | hidden | `IsBundle(__CFURL const*)` | — | 1. `__CFURL const*` |
+| `0x1001259e4` | 44 | C++ function | hidden | `GetAppBundle()` | — | none |
+| `0x100125a10` | 28 | C++ function | hidden | `FSLM_CFURLGetFSRef(__CFURL const*, FSRef*)` | — | 1. `__CFURL const*`<br>2. `FSRef*` |
+| `0x100125a2c` | 140 | C++ function | hidden | `eftoa(double, char*, int, int)` | — | 1. `double`<br>2. `char*`<br>3. `int`<br>4. `int` |
+| `0x100125ab8` | 56 | constructor | hidden | `MIDI_OUT_DEV::MIDI_OUT_DEV()` | none (constructor) | none |
+| `0x100125af0` | 4 | destructor | hidden | `MIDI_OUT_DEV::~MIDI_OUT_DEV()` | none (destructor) | none |
+| `0x100125af4` | 4 | destructor | hidden | `MIDI_OUT_DEV::~MIDI_OUT_DEV()` | none (destructor) | none |
+| `0x100125af8` | 20 | destructor | hidden | `MIDI_OUT_DEV::~MIDI_OUT_DEV()` | none (destructor) | none |
+| `0x100125b0c` | 88 | method | hidden | `MIDI_OUT_DEV::LogKeyEvent(emidi::MIDIPACKET const&)` | — | 1. `emidi::MIDIPACKET const&` |
+| `0x100125b64` | 200 | method | hidden | `MIDI_OUT_DEV::TurnOffAllNotes()` | — | none |
+| `0x100125c2c` | 84 | method | hidden | `VIRTUAL_OUT_DEV::TransmitChannelizedPacket(emidi::MIDIPACKET const&)` | — | 1. `emidi::MIDIPACKET const&` |
+| `0x100125c80` | 220 | method | hidden | `MIDI_OUT_DEV::TurnOffLoggedNotes()` | — | none |
+| `0x100125d5c` | 504 | method | hidden | `MIDI_OUT_DEV::SendNoteOffChannelMsg(bool)` | — | 1. `bool` |
+| `0x100125f54` | 836 | method | hidden | `VIRTUAL_OUT_DEV::TransmitPacket(emidi::MIDIPACKET const&, bool)` | — | 1. `emidi::MIDIPACKET const&`<br>2. `bool` |
+| `0x100126298` | 8 | method | hidden | `MIDI_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | — | 1. `emidi::MIDIPACKET const&` |
+| `0x1001262a0` | 12 | static initializer | file-local | `__GLOBAL__sub_I_MDOUTDEV.CPP` | `void` | none |
 
 ## Data in binary order
 

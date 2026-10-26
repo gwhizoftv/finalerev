@@ -13,6 +13,8 @@
 | Linkage | file-local 12 |
 | Main owners | `HP_Tempo_Tab_Controller` 11, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 12, return types for 12; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`HP_Tempo_Tab_Controller`](objective-c-classes.md#class-HP_Tempo_Tab_Controller) |
 | Data placed here | 21 objects: file-local static 21 |
 | Data bytes | 0 exact, plus at most 352 more |
 | Exception tables | 0 (0 bytes) |
@@ -22,20 +24,20 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1004059c8` | 64 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller init]` |
-| `0x100405a08` | 124 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller dealloc]` |
-| `0x100405a84` | 204 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller SetPrefs:]` |
-| `0x100405b50` | 112 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller LockPref:]` |
-| `0x100405bc0` | 200 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller UpdatePref]` |
-| `0x100405c88` | 16 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller FermataText]` |
-| `0x100405c98` | 12 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller setFermataText:]` |
-| `0x100405ca4` | 16 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller FermataRitButton]` |
-| `0x100405cb4` | 12 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller setFermataRitButton:]` |
-| `0x100405cc0` | 16 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller RandomizeTempoButton]` |
-| `0x100405cd0` | 12 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller setRandomizeTempoButton:]` |
-| `0x100405cdc` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Tempo.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1004059c8` | 64 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller init]` | `id` | none |
+| `0x100405a08` | 124 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller dealloc]` | `void` | none |
+| `0x100405a84` | 204 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller SetPrefs:]` | `void` | SetPrefs: `void *` |
+| `0x100405b50` | 112 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller LockPref:]` | `void` | LockPref: `bool` |
+| `0x100405bc0` | 200 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller UpdatePref]` | `void` | none |
+| `0x100405c88` | 16 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller FermataText]` | `id` | none |
+| `0x100405c98` | 12 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller setFermataText:]` | `void` | setFermataText: `id` |
+| `0x100405ca4` | 16 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller FermataRitButton]` | `id` | none |
+| `0x100405cb4` | 12 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller setFermataRitButton:]` | `void` | setFermataRitButton: `id` |
+| `0x100405cc0` | 16 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller RandomizeTempoButton]` | `id` | none |
+| `0x100405cd0` | 12 | Objective-C method | file-local | `-[HP_Tempo_Tab_Controller setRandomizeTempoButton:]` | `void` | setRandomizeTempoButton: `id` |
+| `0x100405cdc` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Tempo.cpp` | `void` | none |
 
 ## Data in binary order
 

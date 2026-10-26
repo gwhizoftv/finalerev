@@ -13,6 +13,7 @@
 | Linkage | hidden 36, file-local 10 |
 | Main owners | (unqualified) 37, `FinaleUniCharTypesTestTest` 2, `FinaleTest_estrncpyTest` 2, `TIE_CALLBACK_DATA` 1, `std::__1` 1 |
 | Cold parts at the end of the code | 8 (288 bytes) |
+| Signatures | parameter types for 42, return types for 5; see [record layouts](record-layouts.md) |
 | Data placed here | 6 objects: file-local static 1, global 2, typeinfo 1, vtable 2 |
 | Data bytes | 104 exact, plus at most 56 more |
 | Exception tables | 19 (732 bytes) |
@@ -21,54 +22,54 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1001c813c` | 12 | C++ function | hidden | `GetValidFilterID(int)` |
-| `0x1001c8148` | 296 | C++ function | hidden | `PrimaryBeamAngleCallBack(short, int, short, short, int, int, int, int, bool, int, short)` |
-| `0x1001c8270` | 1,100 | C++ function | file-local | `MakeBeamAltSelections(short, int, short, short, int, int, int, int, bool, short, short, short, bool)` |
-| `0x1001c86bc` | 304 | C++ function | hidden | `SecondaryBeamAngleCallBack(short, int, short, short, int, int, int, int, bool, short, short, short)` |
-| `0x1001c87ec` | 896 | C++ function | hidden | `BeamExtensionCallBack(TENTRY const*, short, short, short, int, int, int, int, bool)` |
-| `0x1001c8b6c` | 208 | C++ function | hidden | `MeasureCallBack(short, short, short, int, int)` |
-| `0x1001c8c3c` | 684 | C++ function | hidden | `NoteCallBack(NoteCallBackEntryData const&, unsigned int, unsigned int, int, int, bool, bool, short, short, short, bool)` |
-| `0x1001c8ee8` | 540 | C++ function | hidden | `AccidentalCallBack(TENTRY const&, ENOTE const&, int, int, bool, bool, int, int, short, unsigned int, unsigned int, bool)` |
-| `0x1001c9104` | 400 | C++ function | hidden | `CustomStemCallBack(int, int, int, short, bool)` |
-| `0x1001c9294` | 496 | C++ function | hidden | `StemCallBack(int, int, int, int, int, bool, bool)` |
-| `0x1001c9484` | 68 | C++ function | hidden | `DoTieCallBack(short)` |
-| `0x1001c94c8` | 720 | method | hidden | `TIE_CALLBACK_DATA::TieCallBack() const` |
-| `0x1001c9798` | 632 | C++ function | hidden | `DotCallBack(TENTRY const*, ENOTE const*, int, int, int)` |
-| `0x1001c9a10` | 4 | C++ function | hidden | `NextBeamAltSelection(BeamAltSelection*, bool, bool)` |
-| `0x1001c9a14` | 4 | C++ function | hidden | `NextBeamExtSelection(BeamExtSelection*, bool, bool)` |
-| `0x1001c9a18` | 16 | C++ function | hidden | `NoteSel_GetHasNoteAlter(DeprecatedSelectionHandle const&)` |
-| `0x1001c9a28` | 112 | C++ function | file-local | `MakeEntrySelection(int, DeprecatedSelectionHandle&, int, int)` |
-| `0x1001c9a98` | 440 | C++ function | file-local | `CreateNoteSelection(NoteCallBackEntryData const&, unsigned int, unsigned int, int, int, bool, bool, short, short, short, bool, DeprecatedSelectionHandle*)` |
-| `0x1001c9c50` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1001c9c60` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1001c9c70` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1001c9c78` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1001c9c80` | 240 | C++ function | hidden | `GetRangeFromString(char const*, short&, short&)` |
-| `0x1001c9d70` | 152 | C++ function | hidden | `GetNumberList(char const*, FinVector<short>&)` |
-| `0x1001c9e08` | 360 | C++ function | hidden | `FormatNumberList(char*, int, FinVector<short> const&)` |
-| `0x1001c9f70` | 204 | C++ function | hidden | `MeasureAndEduToFinString(TIMESIG const&, short, int)` |
-| `0x1001ca03c` | 200 | C++ function | hidden | `MeasureAndEduToFinUString(TIMESIG const&, short, int)` |
-| `0x1001ca104` | 172 | C++ function | hidden | `MeasureAndEduToFinString(short, short, int)` |
-| `0x1001ca1b0` | 172 | C++ function | hidden | `MeasureAndEduToFinUString(short, short, int)` |
-| `0x1001ca25c` | 492 | C++ function | hidden | `FinStringToMeasureAndEdu(FinString const&, short&, int&)` |
-| `0x1001ca448` | 316 | C++ function | hidden | `NextHexToByte(char const*, unsigned char&, HexToByteErr&, short)` |
-| `0x1001ca584` | 4 | C++ function | hidden | `DeleteExtension(FinUString&)` |
-| `0x1001ca588` | 76 | C++ function | hidden | `void DeleteExtension<FinUString>(FinUString&)` |
-| `0x1001ca5d4` | 4 | method | hidden | `FinaleUniCharTypesTestTest::run(TestResult&)` |
-| `0x1001ca5d8` | 1,400 | C++ function | hidden | `NumberToRoman(int)` |
-| `0x1001cab50` | 272 | C++ function | hidden | `NumberToLetterSequence(int)` |
-| `0x1001cac60` | 396 | C++ function | hidden | `NumberToOrdinalSequence(int)` |
-| `0x1001cadec` | 336 | method | hidden | `FinaleTest_estrncpyTest::run(TestResult&)` |
-| `0x1001caf3c` | 384 | C++ function | hidden | `URLEncode(ahLibFConv::CharString const&, bool)` |
-| `0x1001cb0bc` | 108 | constructor | hidden | `FinaleUniCharTypesTestTest::FinaleUniCharTypesTestTest()` |
-| `0x1001cb128` | 108 | constructor | hidden | `FinaleTest_estrncpyTest::FinaleTest_estrncpyTest()` |
-| `0x1001cb194` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x1001cb1dc` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x1001cb208` | 264 | library | hidden | `void boost::assign_detail::call_push_back<std::__1::vector<int, std::__1::allocator<int>>>::operator()<int>(int&&)` |
-| `0x1001cb310` | 264 | library | hidden | `void boost::assign_detail::call_push_back<std::__1::vector<FinUString, std::__1::allocator<FinUString>>>::operator()<FinUString>(FinUString&&)` |
-| `0x1001cb418` | 100 | static initializer | file-local | `__GLOBAL__sub_I_STRUTIL.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1001c813c` | 12 | C++ function | hidden | `GetValidFilterID(int)` | — | 1. `int` |
+| `0x1001c8148` | 296 | C++ function | hidden | `PrimaryBeamAngleCallBack(short, int, short, short, int, int, int, int, bool, int, short)` | — | 1. `short`<br>2. `int`<br>3. `short`<br>4. `short`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `bool`<br>10. `int`<br>11. `short` |
+| `0x1001c8270` | 1,100 | C++ function | file-local | `MakeBeamAltSelections(short, int, short, short, int, int, int, int, bool, short, short, short, bool)` | — | 1. `short`<br>2. `int`<br>3. `short`<br>4. `short`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `bool`<br>10. `short`<br>11. `short`<br>12. `short`<br>13. `bool` |
+| `0x1001c86bc` | 304 | C++ function | hidden | `SecondaryBeamAngleCallBack(short, int, short, short, int, int, int, int, bool, short, short, short)` | — | 1. `short`<br>2. `int`<br>3. `short`<br>4. `short`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `bool`<br>10. `short`<br>11. `short`<br>12. `short` |
+| `0x1001c87ec` | 896 | C++ function | hidden | `BeamExtensionCallBack(TENTRY const*, short, short, short, int, int, int, int, bool)` | — | 1. `TENTRY const*`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `bool` |
+| `0x1001c8b6c` | 208 | C++ function | hidden | `MeasureCallBack(short, short, short, int, int)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `int`<br>5. `int` |
+| `0x1001c8c3c` | 684 | C++ function | hidden | `NoteCallBack(NoteCallBackEntryData const&, unsigned int, unsigned int, int, int, bool, bool, short, short, short, bool)` | — | 1. `NoteCallBackEntryData const&`<br>2. `unsigned int`<br>3. `unsigned int`<br>4. `int`<br>5. `int`<br>6. `bool`<br>7. `bool`<br>8. `short`<br>9. `short`<br>10. `short`<br>11. `bool` |
+| `0x1001c8ee8` | 540 | C++ function | hidden | `AccidentalCallBack(TENTRY const&, ENOTE const&, int, int, bool, bool, int, int, short, unsigned int, unsigned int, bool)` | — | 1. `TENTRY const&`<br>2. `ENOTE const&`<br>3. `int`<br>4. `int`<br>5. `bool`<br>6. `bool`<br>7. `int`<br>8. `int`<br>9. `short`<br>10. `unsigned int`<br>11. `unsigned int`<br>12. `bool` |
+| `0x1001c9104` | 400 | C++ function | hidden | `CustomStemCallBack(int, int, int, short, bool)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `short`<br>5. `bool` |
+| `0x1001c9294` | 496 | C++ function | hidden | `StemCallBack(int, int, int, int, int, bool, bool)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `bool`<br>7. `bool` |
+| `0x1001c9484` | 68 | C++ function | hidden | `DoTieCallBack(short)` | — | 1. `short` |
+| `0x1001c94c8` | 720 | method | hidden | `TIE_CALLBACK_DATA::TieCallBack() const` | — | none<br>qualifier `const` |
+| `0x1001c9798` | 632 | C++ function | hidden | `DotCallBack(TENTRY const*, ENOTE const*, int, int, int)` | — | 1. `TENTRY const*`<br>2. `ENOTE const*`<br>3. `int`<br>4. `int`<br>5. `int` |
+| `0x1001c9a10` | 4 | C++ function | hidden | `NextBeamAltSelection(BeamAltSelection*, bool, bool)` | — | 1. `BeamAltSelection*`<br>2. `bool`<br>3. `bool` |
+| `0x1001c9a14` | 4 | C++ function | hidden | `NextBeamExtSelection(BeamExtSelection*, bool, bool)` | — | 1. `BeamExtSelection*`<br>2. `bool`<br>3. `bool` |
+| `0x1001c9a18` | 16 | C++ function | hidden | `NoteSel_GetHasNoteAlter(DeprecatedSelectionHandle const&)` | — | 1. `DeprecatedSelectionHandle const&` |
+| `0x1001c9a28` | 112 | C++ function | file-local | `MakeEntrySelection(int, DeprecatedSelectionHandle&, int, int)` | — | 1. `int`<br>2. `DeprecatedSelectionHandle&`<br>3. `int`<br>4. `int` |
+| `0x1001c9a98` | 440 | C++ function | file-local | `CreateNoteSelection(NoteCallBackEntryData const&, unsigned int, unsigned int, int, int, bool, bool, short, short, short, bool, DeprecatedSelectionHandle*)` | — | 1. `NoteCallBackEntryData const&`<br>2. `unsigned int`<br>3. `unsigned int`<br>4. `int`<br>5. `int`<br>6. `bool`<br>7. `bool`<br>8. `short`<br>9. `short`<br>10. `short`<br>11. `bool`<br>12. `DeprecatedSelectionHandle*` |
+| `0x1001c9c50` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1001c9c60` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1001c9c70` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1001c9c78` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1001c9c80` | 240 | C++ function | hidden | `GetRangeFromString(char const*, short&, short&)` | — | 1. `char const*`<br>2. `short&`<br>3. `short&` |
+| `0x1001c9d70` | 152 | C++ function | hidden | `GetNumberList(char const*, FinVector<short>&)` | — | 1. `char const*`<br>2. `FinVector<short>&` |
+| `0x1001c9e08` | 360 | C++ function | hidden | `FormatNumberList(char*, int, FinVector<short> const&)` | — | 1. `char*`<br>2. `int`<br>3. `FinVector<short> const&` |
+| `0x1001c9f70` | 204 | C++ function | hidden | `MeasureAndEduToFinString(TIMESIG const&, short, int)` | — | 1. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>2. `short`<br>3. `int` |
+| `0x1001ca03c` | 200 | C++ function | hidden | `MeasureAndEduToFinUString(TIMESIG const&, short, int)` | — | 1. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG))<br>2. `short`<br>3. `int` |
+| `0x1001ca104` | 172 | C++ function | hidden | `MeasureAndEduToFinString(short, short, int)` | — | 1. `short`<br>2. `short`<br>3. `int` |
+| `0x1001ca1b0` | 172 | C++ function | hidden | `MeasureAndEduToFinUString(short, short, int)` | — | 1. `short`<br>2. `short`<br>3. `int` |
+| `0x1001ca25c` | 492 | C++ function | hidden | `FinStringToMeasureAndEdu(FinString const&, short&, int&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `short&`<br>3. `int&` |
+| `0x1001ca448` | 316 | C++ function | hidden | `NextHexToByte(char const*, unsigned char&, HexToByteErr&, short)` | — | 1. `char const*`<br>2. `unsigned char&`<br>3. `HexToByteErr&`<br>4. `short` |
+| `0x1001ca584` | 4 | C++ function | hidden | `DeleteExtension(FinUString&)` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1001ca588` | 76 | C++ function | hidden | `void DeleteExtension<FinUString>(FinUString&)` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1001ca5d4` | 4 | method | hidden | `FinaleUniCharTypesTestTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1001ca5d8` | 1,400 | C++ function | hidden | `NumberToRoman(int)` | — | 1. `int` |
+| `0x1001cab50` | 272 | C++ function | hidden | `NumberToLetterSequence(int)` | — | 1. `int` |
+| `0x1001cac60` | 396 | C++ function | hidden | `NumberToOrdinalSequence(int)` | — | 1. `int` |
+| `0x1001cadec` | 336 | method | hidden | `FinaleTest_estrncpyTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1001caf3c` | 384 | C++ function | hidden | `URLEncode(ahLibFConv::CharString const&, bool)` | — | 1. `ahLibFConv::CharString const&`<br>2. `bool` |
+| `0x1001cb0bc` | 108 | constructor | hidden | `FinaleUniCharTypesTestTest::FinaleUniCharTypesTestTest()` | none (constructor) | none |
+| `0x1001cb128` | 108 | constructor | hidden | `FinaleTest_estrncpyTest::FinaleTest_estrncpyTest()` | none (constructor) | none |
+| `0x1001cb194` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x1001cb1dc` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x1001cb208` | 264 | library | hidden | `void boost::assign_detail::call_push_back<std::__1::vector<int, std::__1::allocator<int>>>::operator()<int>(int&&)` | `void` | none<br>qualifier `<int>(int&&)` |
+| `0x1001cb310` | 264 | library | hidden | `void boost::assign_detail::call_push_back<std::__1::vector<FinUString, std::__1::allocator<FinUString>>>::operator()<FinUString>(FinUString&&)` | `void` | none<br>qualifier `<FinUString>(FinUString&&)` |
+| `0x1001cb418` | 100 | static initializer | file-local | `__GLOBAL__sub_I_STRUTIL.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

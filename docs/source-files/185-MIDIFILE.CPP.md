@@ -13,6 +13,7 @@
 | Linkage | hidden 66, file-local 11 |
 | Main owners | `MidiFileWriterClass` 16, `fcdlg::FCTupletDefPage` 15, (unqualified) 8, `FinVector<TrackListElement>` 7, `std::__1` 7 |
 | Cold parts at the end of the code | 4 (172 bytes) |
+| Signatures | parameter types for 72, return types for 20; see [record layouts](record-layouts.md) |
 | Data placed here | 50 objects: file-local static 23, function-local static 7, guard variable 5, typeinfo 5, typeinfo name 5, vtable 5 |
 | Data bytes | 1,189 exact, plus at most 1,456 more |
 | Exception tables | 14 (832 bytes) |
@@ -21,85 +22,85 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100337684` | 112 | constructor | hidden | `fcdlg::FCTupletDefPage::FCTupletDefPage()` |
-| `0x1003376f4` | 228 | method | hidden | `fcdlg::FCTupletDefPage::LoadTupletSettings()` |
-| `0x1003377d8` | 4 | constructor | hidden | `fcdlg::FCTupletDefPage::FCTupletDefPage()` |
-| `0x1003377dc` | 4 | destructor | hidden | `fcdlg::FCTupletDefPage::~FCTupletDefPage()` |
-| `0x1003377e0` | 20 | destructor | hidden | `fcdlg::FCTupletDefPage::~FCTupletDefPage()` |
-| `0x1003377f4` | 4 | method | hidden | `fcdlg::FCTupletDefPage::DoDataExchange(void*)` |
-| `0x1003377f8` | 136 | method | hidden | `fcdlg::FCTupletDefPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x100337880` | 136 | method | hidden | `fcdlg::FCTupletDefPage::OnChangeDisplayNumber()` |
-| `0x100337908` | 124 | method | hidden | `fcdlg::FCTupletDefPage::OnChangeDisplayShape()` |
-| `0x100337984` | 136 | method | hidden | `fcdlg::FCTupletDefPage::OnChangeDisplayPlacement()` |
-| `0x100337a0c` | 8 | method | hidden | `fcdlg::FCTupletDefPage::OnInitDialog()` |
-| `0x100337a14` | 1,392 | method | hidden | `fcdlg::FCTupletDefPage::OnKillActive()` |
-| `0x100337f84` | 1,064 | method | hidden | `fcdlg::FCTupletDefPage::OnSetActive()` |
-| `0x1003383ac` | 300 | method | hidden | `fcdlg::FCTupletDefPage::OnOK()` |
-| `0x1003384d8` | 4 | method | hidden | `fcdlg::FCTupletDefPage::LoadSettings()` |
-| `0x1003384dc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1003384ec` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1003384fc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100338504` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x10033850c` | 224 | method | hidden | `escrb::ScrbList::NormalNoteGroup(short, short, short, int, int, TIMESIG const&)` |
-| `0x1003385ec` | 64 | namespace function | hidden | `edlg::MidiThruDialog(EWND)` |
-| `0x10033862c` | 604 | namespace function | file-local | `edlg::MidiThruDialogProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100338888` | 544 | namespace function | file-local | `edlg::MidiThruTableBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100338aa8` | 1,696 | C++ function | hidden | `WriteMidiFile(ENIGMAFILE&, WRITEMIDITYPE, FINREGION const*, std::__1::shared_ptr<IPlayPacketSink>, bool)` |
-| `0x100339148` | 520 | qualified function | hidden | `MidiFileWriterClass::midiDISK(ENIGMAFILE&, eplay::PLAYFILE&, MidiFileType, short, short, short, short, WRITEMIDITYPE, bool, bool, FinVector<MIDICHANNELSTATE>&)` |
-| `0x100339350` | 4 | destructor | hidden | `ETFFILE::~ETFFILE()`<br>also `eplay::PLAYFILE::~PLAYFILE()` |
-| `0x100339354` | 208 | qualified function | hidden | `MidiFileWriterClass::CreateBookmarkTable()` |
-| `0x100339424` | 292 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFileHeader(ENIGMAFILE&, eplay::PLAYFILE&, short, FinVector<TrackListElement>&)` |
-| `0x100339548` | 316 | qualified function | hidden | `MidiFileWriterClass::WriteMidiFileTrack(ENIGMAFILE&, eplay::PLAYFILE&, MidiFileType, short, FinVector<TrackListElement> const&, short, short, short, short, WRITEMIDITYPE, bool, bool, FinVector<MIDICHANNELSTATE>&)` |
-| `0x100339684` | 64 | destructor | hidden | `FinVector<TrackListElement>::~FinVector()` |
-| `0x1003396c4` | 396 | qualified function | hidden | `MidiFileWriterClass::LoadPlaybackTrackList(eplay::PLAYFILE&, FinVector<TrackListElement>&)` |
-| `0x100339850` | 144 | operator | hidden | `FinVector<TrackListElement>::operator[](int) const` |
-| `0x1003398e0` | 3,464 | qualified function | hidden | `MidiFileWriterClass::CreateMIDIFileTrack(ENIGMAFILE&, eplay::PLAYFILE&, MidiFileType, TrackListElement const&, short, short, short, short, WRITEMIDITYPE, bool, bool, FinVector<MIDICHANNELSTATE>&)` |
-| `0x10033a668` | 128 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFileTrackHeader(ENIGMAFILE&, int&)` |
-| `0x10033a6e8` | 460 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFileTextMetaEventPacket(ENIGMAFILE&, int, unsigned char, char const*, bool)` |
-| `0x10033a8b4` | 664 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFileMeasPacket(ENIGMAFILE&, int, short, TrackListElement const&, bool&, bool)` |
-| `0x10033ab4c` | 176 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFileTempoPacket(ENIGMAFILE&, int)` |
-| `0x10033abfc` | 64 | destructor | hidden | `FinVector<emidi::MIDIPACKET>::~FinVector()` |
-| `0x10033ac3c` | 308 | operator | hidden | `FinVector<MIDICHANNELSTATE>::operator[](int)` |
-| `0x10033ad70` | 364 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFileFinPatchPackets(ENIGMAFILE&, int, short, FIN_PATCH const*)` |
-| `0x10033aedc` | 304 | operator | hidden | `FinVector<OUTPUTROUTESTATE>::operator[](int)` |
-| `0x10033b00c` | 3,260 | qualified function | hidden | `MidiFileWriterClass::send_midiPacket(ENIGMAFILE&, eplay::PLAYPACKET const&, short, TrackListElement const&, bool, FinVector<MIDICHANNELSTATE>&, WRITEMIDITYPE)` |
-| `0x10033bcc8` | 164 | qualified function | hidden | `MidiFileWriterClass::UpdateMIDIFileTrackHeader(ENIGMAFILE&, int)` |
-| `0x10033bd6c` | 340 | qualified function | hidden | `MidiFileWriterClass::AddBookmarksAtMeasure(ENIGMAFILE&, short, int)` |
-| `0x10033bec0` | 288 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFilePacket(ENIGMAFILE&, int, short, unsigned char const*, bool)` |
-| `0x10033bfe0` | 292 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFileSysExPacket(ENIGMAFILE&, int, emidi::MIDISysExList const&)` |
-| `0x10033c104` | 144 | operator | hidden | `FinVector<TrackListElement>::operator[](int)` |
-| `0x10033c194` | 252 | template instantiation | hidden | `FinVector<TrackListElement>::AddItem(TrackListElement const&)` |
-| `0x10033c290` | 96 | template instantiation | hidden | `FinVector<TrackListElement>::Sort(int (*)(TrackListElement const*, TrackListElement const*), int, int)` |
-| `0x10033c2f0` | 404 | C++ function | file-local | `TrackListElemCmp(TrackListElement const*, TrackListElement const*)` |
-| `0x10033c484` | 252 | template instantiation | hidden | `FinVector<MarkerInfo>::AddItem(MarkerInfo const&)` |
-| `0x10033c580` | 132 | constructor | hidden | `eplay::PLAYFILE::PLAYFILE()` |
-| `0x10033c604` | 20 | destructor | hidden | `ETFFILE::~ETFFILE()`<br>also `eplay::PLAYFILE::~PLAYFILE()` |
-| `0x10033c618` | 64 | destructor | hidden | `FinVector<MarkerInfo>::~FinVector()` |
-| `0x10033c658` | 64 | destructor | hidden | `FinVector<MarkerInfo>::~FinVector()` |
-| `0x10033c698` | 12 | template instantiation | hidden | `FinVector<MarkerInfo>::SetSize(int)` |
-| `0x10033c6a4` | 44 | library | hidden | `std::__1::vector<MarkerInfo, std::__1::allocator<MarkerInfo>>::resize(unsigned long)` |
-| `0x10033c6d0` | 280 | library | hidden | `std::__1::vector<MarkerInfo, std::__1::allocator<MarkerInfo>>::__append(unsigned long)` |
-| `0x10033c7e8` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x10033c830` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x10033c85c` | 64 | destructor | hidden | `FinVector<TrackListElement>::~FinVector()` |
-| `0x10033c89c` | 12 | template instantiation | hidden | `FinVector<TrackListElement>::SetSize(int)` |
-| `0x10033c8a8` | 44 | library | hidden | `std::__1::vector<TrackListElement, std::__1::allocator<TrackListElement>>::resize(unsigned long)` |
-| `0x10033c8d4` | 308 | library | hidden | `std::__1::vector<TrackListElement, std::__1::allocator<TrackListElement>>::__append(unsigned long)` |
-| `0x10033ca08` | 64 | destructor | hidden | `FinVector<emidi::MIDIPACKET>::~FinVector()` |
-| `0x10033ca48` | 12 | template instantiation | hidden | `FinVector<emidi::MIDIPACKET>::SetSize(int)` |
-| `0x10033ca54` | 60 | library | hidden | `std::__1::vector<emidi::MIDIPACKET, std::__1::allocator<emidi::MIDIPACKET>>::resize(unsigned long)` |
-| `0x10033ca90` | 428 | library | hidden | `std::__1::vector<emidi::MIDIPACKET, std::__1::allocator<emidi::MIDIPACKET>>::__append(unsigned long)` |
-| `0x10033cc3c` | 120 | library | hidden | `std::__1::__split_buffer<emidi::MIDIPACKET, std::__1::allocator<emidi::MIDIPACKET>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<emidi::MIDIPACKET>&)` |
-| `0x10033ccb4` | 1,028 | library | hidden | `void std::__1::__sort<FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` |
-| `0x10033d0b8` | 244 | library | hidden | `unsigned int std::__1::__sort3<FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` |
-| `0x10033d1ac` | 204 | library | hidden | `unsigned int std::__1::__sort4<FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` |
-| `0x10033d278` | 260 | library | hidden | `unsigned int std::__1::__sort5<FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, TrackListElement*, TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` |
-| `0x10033d37c` | 220 | library | hidden | `void std::__1::__insertion_sort_3<FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` |
-| `0x10033d458` | 452 | library | hidden | `bool std::__1::__insertion_sort_incomplete<FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` |
-| `0x10033d61c` | 56 | C function | file-local | `___cxx_global_array_dtor` |
-| `0x10033d654` | 1,792 | static initializer | file-local | `__GLOBAL__sub_I_MIDIFILE.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100337684` | 112 | constructor | hidden | `fcdlg::FCTupletDefPage::FCTupletDefPage()` | none (constructor) | none |
+| `0x1003376f4` | 228 | method | hidden | `fcdlg::FCTupletDefPage::LoadTupletSettings()` | — | none |
+| `0x1003377d8` | 4 | constructor | hidden | `fcdlg::FCTupletDefPage::FCTupletDefPage()` | none (constructor) | none |
+| `0x1003377dc` | 4 | destructor | hidden | `fcdlg::FCTupletDefPage::~FCTupletDefPage()` | none (destructor) | none |
+| `0x1003377e0` | 20 | destructor | hidden | `fcdlg::FCTupletDefPage::~FCTupletDefPage()` | none (destructor) | none |
+| `0x1003377f4` | 4 | method | hidden | `fcdlg::FCTupletDefPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x1003377f8` | 136 | method | hidden | `fcdlg::FCTupletDefPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100337880` | 136 | method | hidden | `fcdlg::FCTupletDefPage::OnChangeDisplayNumber()` | — | none |
+| `0x100337908` | 124 | method | hidden | `fcdlg::FCTupletDefPage::OnChangeDisplayShape()` | — | none |
+| `0x100337984` | 136 | method | hidden | `fcdlg::FCTupletDefPage::OnChangeDisplayPlacement()` | — | none |
+| `0x100337a0c` | 8 | method | hidden | `fcdlg::FCTupletDefPage::OnInitDialog()` | — | none |
+| `0x100337a14` | 1,392 | method | hidden | `fcdlg::FCTupletDefPage::OnKillActive()` | — | none |
+| `0x100337f84` | 1,064 | method | hidden | `fcdlg::FCTupletDefPage::OnSetActive()` | — | none |
+| `0x1003383ac` | 300 | method | hidden | `fcdlg::FCTupletDefPage::OnOK()` | — | none |
+| `0x1003384d8` | 4 | method | hidden | `fcdlg::FCTupletDefPage::LoadSettings()` | — | none |
+| `0x1003384dc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1003384ec` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1003384fc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100338504` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x10033850c` | 224 | method | hidden | `escrb::ScrbList::NormalNoteGroup(short, short, short, int, int, TIMESIG const&)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `int`<br>5. `int`<br>6. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
+| `0x1003385ec` | 64 | namespace function | hidden | `edlg::MidiThruDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x10033862c` | 604 | namespace function | file-local | `edlg::MidiThruDialogProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100338888` | 544 | namespace function | file-local | `edlg::MidiThruTableBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100338aa8` | 1,696 | C++ function | hidden | `WriteMidiFile(ENIGMAFILE&, WRITEMIDITYPE, FINREGION const*, std::__1::shared_ptr<IPlayPacketSink>, bool)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `WRITEMIDITYPE`<br>3. `FINREGION const*` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>4. `std::__1::shared_ptr<IPlayPacketSink>`<br>5. `bool` |
+| `0x100339148` | 520 | qualified function | hidden | `MidiFileWriterClass::midiDISK(ENIGMAFILE&, eplay::PLAYFILE&, MidiFileType, short, short, short, short, WRITEMIDITYPE, bool, bool, FinVector<MIDICHANNELSTATE>&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `eplay::PLAYFILE&`<br>3. `MidiFileType`<br>4. `short`<br>5. `short`<br>6. `short`<br>7. `short`<br>8. `WRITEMIDITYPE`<br>9. `bool`<br>10. `bool`<br>11. `FinVector<MIDICHANNELSTATE>&` |
+| `0x100339350` | 4 | destructor | hidden | `ETFFILE::~ETFFILE()`<br>also `eplay::PLAYFILE::~PLAYFILE()` | none (destructor) | none |
+| `0x100339354` | 208 | qualified function | hidden | `MidiFileWriterClass::CreateBookmarkTable()` | — | none |
+| `0x100339424` | 292 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFileHeader(ENIGMAFILE&, eplay::PLAYFILE&, short, FinVector<TrackListElement>&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `eplay::PLAYFILE&`<br>3. `short`<br>4. `FinVector<TrackListElement>&` |
+| `0x100339548` | 316 | qualified function | hidden | `MidiFileWriterClass::WriteMidiFileTrack(ENIGMAFILE&, eplay::PLAYFILE&, MidiFileType, short, FinVector<TrackListElement> const&, short, short, short, short, WRITEMIDITYPE, bool, bool, FinVector<MIDICHANNELSTATE>&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `eplay::PLAYFILE&`<br>3. `MidiFileType`<br>4. `short`<br>5. `FinVector<TrackListElement> const&`<br>6. `short`<br>7. `short`<br>8. `short`<br>9. `short`<br>10. `WRITEMIDITYPE`<br>11. `bool`<br>12. `bool`<br>13. `FinVector<MIDICHANNELSTATE>&` |
+| `0x100339684` | 64 | destructor | hidden | `FinVector<TrackListElement>::~FinVector()` | none (destructor) | none |
+| `0x1003396c4` | 396 | qualified function | hidden | `MidiFileWriterClass::LoadPlaybackTrackList(eplay::PLAYFILE&, FinVector<TrackListElement>&)` | — | 1. `eplay::PLAYFILE&`<br>2. `FinVector<TrackListElement>&` |
+| `0x100339850` | 144 | operator | hidden | `FinVector<TrackListElement>::operator[](int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x1003398e0` | 3,464 | qualified function | hidden | `MidiFileWriterClass::CreateMIDIFileTrack(ENIGMAFILE&, eplay::PLAYFILE&, MidiFileType, TrackListElement const&, short, short, short, short, WRITEMIDITYPE, bool, bool, FinVector<MIDICHANNELSTATE>&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `eplay::PLAYFILE&`<br>3. `MidiFileType`<br>4. `TrackListElement const&`<br>5. `short`<br>6. `short`<br>7. `short`<br>8. `short`<br>9. `WRITEMIDITYPE`<br>10. `bool`<br>11. `bool`<br>12. `FinVector<MIDICHANNELSTATE>&` |
+| `0x10033a668` | 128 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFileTrackHeader(ENIGMAFILE&, int&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `int&` |
+| `0x10033a6e8` | 460 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFileTextMetaEventPacket(ENIGMAFILE&, int, unsigned char, char const*, bool)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `int`<br>3. `unsigned char`<br>4. `char const*`<br>5. `bool` |
+| `0x10033a8b4` | 664 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFileMeasPacket(ENIGMAFILE&, int, short, TrackListElement const&, bool&, bool)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `int`<br>3. `short`<br>4. `TrackListElement const&`<br>5. `bool&`<br>6. `bool` |
+| `0x10033ab4c` | 176 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFileTempoPacket(ENIGMAFILE&, int)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `int` |
+| `0x10033abfc` | 64 | destructor | hidden | `FinVector<emidi::MIDIPACKET>::~FinVector()` | none (destructor) | none |
+| `0x10033ac3c` | 308 | operator | hidden | `FinVector<MIDICHANNELSTATE>::operator[](int)` | — | 1. `int` |
+| `0x10033ad70` | 364 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFileFinPatchPackets(ENIGMAFILE&, int, short, FIN_PATCH const*)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `int`<br>3. `short`<br>4. `FIN_PATCH const*` (layout: [FIN_PATCH](record-layouts.md#layout-FIN_PATCH)) |
+| `0x10033aedc` | 304 | operator | hidden | `FinVector<OUTPUTROUTESTATE>::operator[](int)` | — | 1. `int` |
+| `0x10033b00c` | 3,260 | qualified function | hidden | `MidiFileWriterClass::send_midiPacket(ENIGMAFILE&, eplay::PLAYPACKET const&, short, TrackListElement const&, bool, FinVector<MIDICHANNELSTATE>&, WRITEMIDITYPE)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `eplay::PLAYPACKET const&`<br>3. `short`<br>4. `TrackListElement const&`<br>5. `bool`<br>6. `FinVector<MIDICHANNELSTATE>&`<br>7. `WRITEMIDITYPE` |
+| `0x10033bcc8` | 164 | qualified function | hidden | `MidiFileWriterClass::UpdateMIDIFileTrackHeader(ENIGMAFILE&, int)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `int` |
+| `0x10033bd6c` | 340 | qualified function | hidden | `MidiFileWriterClass::AddBookmarksAtMeasure(ENIGMAFILE&, short, int)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `short`<br>3. `int` |
+| `0x10033bec0` | 288 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFilePacket(ENIGMAFILE&, int, short, unsigned char const*, bool)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `int`<br>3. `short`<br>4. `unsigned char const*`<br>5. `bool` |
+| `0x10033bfe0` | 292 | qualified function | hidden | `MidiFileWriterClass::WriteMIDIFileSysExPacket(ENIGMAFILE&, int, emidi::MIDISysExList const&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `int`<br>3. `emidi::MIDISysExList const&` |
+| `0x10033c104` | 144 | operator | hidden | `FinVector<TrackListElement>::operator[](int)` | — | 1. `int` |
+| `0x10033c194` | 252 | template instantiation | hidden | `FinVector<TrackListElement>::AddItem(TrackListElement const&)` | — | 1. `TrackListElement const&` |
+| `0x10033c290` | 96 | template instantiation | hidden | `FinVector<TrackListElement>::Sort(int (*)(TrackListElement const*, TrackListElement const*), int, int)` | — | 1. `int (*)(TrackListElement const*, TrackListElement const*)`<br>2. `int`<br>3. `int` |
+| `0x10033c2f0` | 404 | C++ function | file-local | `TrackListElemCmp(TrackListElement const*, TrackListElement const*)` | — | 1. `TrackListElement const*`<br>2. `TrackListElement const*` |
+| `0x10033c484` | 252 | template instantiation | hidden | `FinVector<MarkerInfo>::AddItem(MarkerInfo const&)` | — | 1. `MarkerInfo const&` |
+| `0x10033c580` | 132 | constructor | hidden | `eplay::PLAYFILE::PLAYFILE()` | none (constructor) | none |
+| `0x10033c604` | 20 | destructor | hidden | `ETFFILE::~ETFFILE()`<br>also `eplay::PLAYFILE::~PLAYFILE()` | none (destructor) | none |
+| `0x10033c618` | 64 | destructor | hidden | `FinVector<MarkerInfo>::~FinVector()` | none (destructor) | none |
+| `0x10033c658` | 64 | destructor | hidden | `FinVector<MarkerInfo>::~FinVector()` | none (destructor) | none |
+| `0x10033c698` | 12 | template instantiation | hidden | `FinVector<MarkerInfo>::SetSize(int)` | — | 1. `int` |
+| `0x10033c6a4` | 44 | library | hidden | `std::__1::vector<MarkerInfo, std::__1::allocator<MarkerInfo>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x10033c6d0` | 280 | library | hidden | `std::__1::vector<MarkerInfo, std::__1::allocator<MarkerInfo>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x10033c7e8` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x10033c830` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x10033c85c` | 64 | destructor | hidden | `FinVector<TrackListElement>::~FinVector()` | none (destructor) | none |
+| `0x10033c89c` | 12 | template instantiation | hidden | `FinVector<TrackListElement>::SetSize(int)` | — | 1. `int` |
+| `0x10033c8a8` | 44 | library | hidden | `std::__1::vector<TrackListElement, std::__1::allocator<TrackListElement>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x10033c8d4` | 308 | library | hidden | `std::__1::vector<TrackListElement, std::__1::allocator<TrackListElement>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x10033ca08` | 64 | destructor | hidden | `FinVector<emidi::MIDIPACKET>::~FinVector()` | none (destructor) | none |
+| `0x10033ca48` | 12 | template instantiation | hidden | `FinVector<emidi::MIDIPACKET>::SetSize(int)` | — | 1. `int` |
+| `0x10033ca54` | 60 | library | hidden | `std::__1::vector<emidi::MIDIPACKET, std::__1::allocator<emidi::MIDIPACKET>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x10033ca90` | 428 | library | hidden | `std::__1::vector<emidi::MIDIPACKET, std::__1::allocator<emidi::MIDIPACKET>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x10033cc3c` | 120 | library | hidden | `std::__1::__split_buffer<emidi::MIDIPACKET, std::__1::allocator<emidi::MIDIPACKET>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<emidi::MIDIPACKET>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<emidi::MIDIPACKET>&` |
+| `0x10033ccb4` | 1,028 | library | hidden | `void std::__1::__sort<FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` | `void` | 1. `int (*)(TrackListElement const*, TrackListElement const*)`<br>2. `std::__1::__wrap_iter<TrackListElement*> const&`<br>3. `std::__1::__wrap_iter<TrackListElement*> const&`<br>qualifier `::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` |
+| `0x10033d0b8` | 244 | library | hidden | `unsigned int std::__1::__sort3<FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` | `unsigned int` | 1. `int (*)(TrackListElement const*, TrackListElement const*)`<br>2. `std::__1::__wrap_iter<TrackListElement*> const&`<br>3. `std::__1::__wrap_iter<TrackListElement*> const&`<br>qualifier `::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` |
+| `0x10033d1ac` | 204 | library | hidden | `unsigned int std::__1::__sort4<FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` | `unsigned int` | 1. `int (*)(TrackListElement const*, TrackListElement const*)`<br>2. `std::__1::__wrap_iter<TrackListElement*> const&`<br>3. `std::__1::__wrap_iter<TrackListElement*> const&`<br>qualifier `::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` |
+| `0x10033d278` | 260 | library | hidden | `unsigned int std::__1::__sort5<FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, TrackListElement*, TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` | `unsigned int` | 1. `int (*)(TrackListElement const*, TrackListElement const*)`<br>2. `std::__1::__wrap_iter<TrackListElement*> const&`<br>3. `std::__1::__wrap_iter<TrackListElement*> const&`<br>qualifier `::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, TrackListElement*, TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` |
+| `0x10033d37c` | 220 | library | hidden | `void std::__1::__insertion_sort_3<FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` | `void` | 1. `int (*)(TrackListElement const*, TrackListElement const*)`<br>2. `std::__1::__wrap_iter<TrackListElement*> const&`<br>3. `std::__1::__wrap_iter<TrackListElement*> const&`<br>qualifier `::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` |
+| `0x10033d458` | 452 | library | hidden | `bool std::__1::__insertion_sort_incomplete<FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` | `bool` | 1. `int (*)(TrackListElement const*, TrackListElement const*)`<br>2. `std::__1::__wrap_iter<TrackListElement*> const&`<br>3. `std::__1::__wrap_iter<TrackListElement*> const&`<br>qualifier `::'lambda'(TrackListElement const&, TrackListElement const&)&, TrackListElement*>(TrackListElement*, TrackListElement*, FinVector<TrackListElement>::SortWithIterators(int (*)(TrackListElement const*, TrackListElement const*), std::__1::__wrap_iter<TrackListElement*> const&, std::__1::__wrap_iter<TrackListElement*> const&)::'lambda'(TrackListElement const&, TrackListElement const&)&)` |
+| `0x10033d61c` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — |
+| `0x10033d654` | 1,792 | static initializer | file-local | `__GLOBAL__sub_I_MIDIFILE.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

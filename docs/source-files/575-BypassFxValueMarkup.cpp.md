@@ -13,6 +13,7 @@
 | Linkage | hidden 55, file-local 9 |
 | Main owners | `NAMEPOS` 46, `BypassFxValue` 6, (unqualified) 5, `std::__1` 4, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 4 (144 bytes) |
+| Signatures | parameter types for 56, return types for 7; see [record layouts](record-layouts.md) |
 | Data placed here | 3 objects: qualified variable 2, static member 1 |
 | Data bytes | 0 exact, plus at most 104 more |
 | Exception tables | 7 (192 bytes) |
@@ -21,72 +22,72 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100999380` | 8 | constructor | hidden | `NAMEPOS::NAMEPOS()` |
-| `0x100999388` | 52 | method | hidden | `NAMEPOS::LoadNamePos(short, short)` |
-| `0x1009993bc` | 92 | constructor | hidden | `NAMEPOS::NAMEPOS(short, short)` |
-| `0x100999418` | 12 | method | hidden | `NAMEPOS::SetOffsets(short, short)` |
-| `0x100999424` | 32 | method | hidden | `NAMEPOS::SetIndivPos(bool)` |
-| `0x100999444` | 16 | method | hidden | `NAMEPOS::SetJustify(JUSTIFY)` |
-| `0x100999454` | 24 | method | hidden | `NAMEPOS::SetAlign(HRZALIGN)` |
-| `0x10099946c` | 28 | method | hidden | `NAMEPOS::SetExpandSingleWord(bool)` |
-| `0x100999488` | 40 | method | hidden | `NAMEPOS::LoadNamePos(short, short, short)` |
-| `0x1009994b0` | 80 | constructor | hidden | `NAMEPOS::NAMEPOS(short, short, short)` |
-| `0x100999500` | 68 | method | hidden | `NAMEPOS::ReverseBytes()` |
-| `0x100999544` | 4 | destructor | hidden | `NAMEPOS::~NAMEPOS()` |
-| `0x100999548` | 396 | method | hidden | `NAMEPOS::Reset(short)` |
-| `0x1009996d4` | 140 | operator | hidden | `NAMEPOS::operator=(DefStaffOrGroupNamePos const&)` |
-| `0x100999760` | 60 | operator | hidden | `NAMEPOS::operator!=(NAMEPOS const&) const` |
-| `0x10099979c` | 140 | constructor | hidden | `NAMEPOS::NAMEPOS(DefStaffOrGroupNamePos const&)` |
-| `0x100999828` | 4 | constructor | hidden | `NAMEPOS::NAMEPOS(DefStaffOrGroupNamePos const&)` |
-| `0x10099982c` | 24 | method | hidden | `NAMEPOS::SaveNamePos(short, short, bool, LINK_ITEMS_TYPE) const` |
-| `0x100999844` | 600 | method | hidden | `NAMEPOS::SaveNamePos(short, short, short, bool, LINK_ITEMS_TYPE) const` |
-| `0x100999a9c` | 12 | method | hidden | `NAMEPOS::Exist(short, short)` |
-| `0x100999aa8` | 12 | method | hidden | `NAMEPOS::GetIndivPos() const` |
-| `0x100999ab4` | 12 | method | hidden | `NAMEPOS::GetHidden() const` |
-| `0x100999ac0` | 32 | method | hidden | `NAMEPOS::SetHidden(bool)` |
-| `0x100999ae0` | 296 | method | hidden | `NAMEPOS::SetLinkState(SET_LINK_STATE, short, unsigned short, LINK_ITEMS_TYPE)` |
-| `0x100999c08` | 48 | method | hidden | `NAMEPOS::LoadNamePosFull(short)` |
-| `0x100999c38` | 32 | method | hidden | `NAMEPOS::SaveNamePosFull(short) const` |
-| `0x100999c58` | 48 | method | hidden | `NAMEPOS::LoadNamePosAbbrv(short)` |
-| `0x100999c88` | 32 | method | hidden | `NAMEPOS::SaveNamePosAbbrv(short) const` |
-| `0x100999ca8` | 48 | method | hidden | `NAMEPOS::LoadNamePosFullStyle(short)` |
-| `0x100999cd8` | 32 | method | hidden | `NAMEPOS::SaveNamePosFullStyle(short) const` |
-| `0x100999cf8` | 48 | method | hidden | `NAMEPOS::LoadNamePosAbbrvStyle(short)` |
-| `0x100999d28` | 32 | method | hidden | `NAMEPOS::SaveNamePosAbbrvStyle(short) const` |
-| `0x100999d48` | 20 | method | hidden | `NAMEPOS::GetOffsets(short&, short&) const` |
-| `0x100999d5c` | 12 | method | hidden | `NAMEPOS::GetJustify() const` |
-| `0x100999d68` | 12 | method | hidden | `NAMEPOS::GetAlign() const` |
-| `0x100999d74` | 12 | method | hidden | `NAMEPOS::GetExpandSingleWord() const` |
-| `0x100999d80` | 12 | method | hidden | `NAMEPOS::DeleteNamePos(short, short)` |
-| `0x100999d8c` | 96 | method | hidden | `NAMEPOS::SweepAllNamePos(short, short&)` |
-| `0x100999dec` | 96 | method | hidden | `NAMEPOS::SweepBackNamePos(short, short&)` |
-| `0x100999e4c` | 144 | method | hidden | `NAMEPOS::GetLinkState(short, unsigned short)` |
-| `0x100999edc` | 232 | method | hidden | `NAMEPOS::FX_LoadEData(unsigned int, EDataID const&, void*, int&, FinVersion const&)` |
-| `0x100999fc4` | 200 | method | hidden | `NAMEPOS::FX_SaveEData(unsigned int, EDataID const&, void const*, int, FinVersion const&)` |
-| `0x10099a08c` | 24 | method | hidden | `NAMEPOS::FX_CreateEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` |
-| `0x10099a0a4` | 132 | method | hidden | `NAMEPOS::FX_DeleteEData(unsigned int, EDataID const&, FinVersion const&)` |
-| `0x10099a128` | 192 | method | hidden | `NAMEPOS::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` |
-| `0x10099a1e8` | 204 | method | hidden | `NAMEPOS::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` |
-| `0x10099a2b4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10099a2c4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10099a2d4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10099a2dc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x10099a2e4` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x10099a380` | 88 | qualified function | hidden | `BypassFxValueTags::GetInstance()` |
-| `0x10099a3d8` | 68 | method | hidden | `BypassFxValue::GetBypassFxValueSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x10099a41c` | 12 | method | hidden | `BypassFxValue::SetBypass(BypassFxValue&, MarkupElement const&)` |
-| `0x10099a428` | 180 | method | hidden | `BypassFxValue::CreateMarkupMap()` |
-| `0x10099a4dc` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(BypassFxValue&, MarkupElement const&)>>>::~map()` |
-| `0x10099a504` | 216 | method | hidden | `BypassFxValue::CreateBypassFxValue(MarkupElement const&, void*)` |
-| `0x10099a5dc` | 88 | method | hidden | `BypassFxValue::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` |
-| `0x10099a634` | 264 | method | hidden | `BypassFxValue::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` |
-| `0x10099a73c` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
-| `0x10099a7e0` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
-| `0x10099a84c` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
-| `0x10099a898` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
-| `0x10099a918` | 184 | static initializer | file-local | `__GLOBAL__sub_I_BypassFxValueMarkup.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100999380` | 8 | constructor | hidden | `NAMEPOS::NAMEPOS()` | none (constructor) | none |
+| `0x100999388` | 52 | method | hidden | `NAMEPOS::LoadNamePos(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x1009993bc` | 92 | constructor | hidden | `NAMEPOS::NAMEPOS(short, short)` | none (constructor) | 1. `short`<br>2. `short` |
+| `0x100999418` | 12 | method | hidden | `NAMEPOS::SetOffsets(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x100999424` | 32 | method | hidden | `NAMEPOS::SetIndivPos(bool)` | — | 1. `bool` |
+| `0x100999444` | 16 | method | hidden | `NAMEPOS::SetJustify(JUSTIFY)` | — | 1. `JUSTIFY` |
+| `0x100999454` | 24 | method | hidden | `NAMEPOS::SetAlign(HRZALIGN)` | — | 1. `HRZALIGN` |
+| `0x10099946c` | 28 | method | hidden | `NAMEPOS::SetExpandSingleWord(bool)` | — | 1. `bool` |
+| `0x100999488` | 40 | method | hidden | `NAMEPOS::LoadNamePos(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` |
+| `0x1009994b0` | 80 | constructor | hidden | `NAMEPOS::NAMEPOS(short, short, short)` | none (constructor) | 1. `short`<br>2. `short`<br>3. `short` |
+| `0x100999500` | 68 | method | hidden | `NAMEPOS::ReverseBytes()` | — | none |
+| `0x100999544` | 4 | destructor | hidden | `NAMEPOS::~NAMEPOS()` | none (destructor) | none |
+| `0x100999548` | 396 | method | hidden | `NAMEPOS::Reset(short)` | — | 1. `short` |
+| `0x1009996d4` | 140 | operator | hidden | `NAMEPOS::operator=(DefStaffOrGroupNamePos const&)` | — | 1. `DefStaffOrGroupNamePos const&` |
+| `0x100999760` | 60 | operator | hidden | `NAMEPOS::operator!=(NAMEPOS const&) const` | — | 1. `NAMEPOS const&`<br>qualifier `const` |
+| `0x10099979c` | 140 | constructor | hidden | `NAMEPOS::NAMEPOS(DefStaffOrGroupNamePos const&)` | none (constructor) | 1. `DefStaffOrGroupNamePos const&` |
+| `0x100999828` | 4 | constructor | hidden | `NAMEPOS::NAMEPOS(DefStaffOrGroupNamePos const&)` | none (constructor) | 1. `DefStaffOrGroupNamePos const&` |
+| `0x10099982c` | 24 | method | hidden | `NAMEPOS::SaveNamePos(short, short, bool, LINK_ITEMS_TYPE) const` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `LINK_ITEMS_TYPE`<br>qualifier `const` |
+| `0x100999844` | 600 | method | hidden | `NAMEPOS::SaveNamePos(short, short, short, bool, LINK_ITEMS_TYPE) const` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `bool`<br>5. `LINK_ITEMS_TYPE`<br>qualifier `const` |
+| `0x100999a9c` | 12 | method | hidden | `NAMEPOS::Exist(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x100999aa8` | 12 | method | hidden | `NAMEPOS::GetIndivPos() const` | — | none<br>qualifier `const` |
+| `0x100999ab4` | 12 | method | hidden | `NAMEPOS::GetHidden() const` | — | none<br>qualifier `const` |
+| `0x100999ac0` | 32 | method | hidden | `NAMEPOS::SetHidden(bool)` | — | 1. `bool` |
+| `0x100999ae0` | 296 | method | hidden | `NAMEPOS::SetLinkState(SET_LINK_STATE, short, unsigned short, LINK_ITEMS_TYPE)` | — | 1. `SET_LINK_STATE`<br>2. `short`<br>3. `unsigned short`<br>4. `LINK_ITEMS_TYPE` |
+| `0x100999c08` | 48 | method | hidden | `NAMEPOS::LoadNamePosFull(short)` | — | 1. `short` |
+| `0x100999c38` | 32 | method | hidden | `NAMEPOS::SaveNamePosFull(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100999c58` | 48 | method | hidden | `NAMEPOS::LoadNamePosAbbrv(short)` | — | 1. `short` |
+| `0x100999c88` | 32 | method | hidden | `NAMEPOS::SaveNamePosAbbrv(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100999ca8` | 48 | method | hidden | `NAMEPOS::LoadNamePosFullStyle(short)` | — | 1. `short` |
+| `0x100999cd8` | 32 | method | hidden | `NAMEPOS::SaveNamePosFullStyle(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100999cf8` | 48 | method | hidden | `NAMEPOS::LoadNamePosAbbrvStyle(short)` | — | 1. `short` |
+| `0x100999d28` | 32 | method | hidden | `NAMEPOS::SaveNamePosAbbrvStyle(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x100999d48` | 20 | method | hidden | `NAMEPOS::GetOffsets(short&, short&) const` | — | 1. `short&`<br>2. `short&`<br>qualifier `const` |
+| `0x100999d5c` | 12 | method | hidden | `NAMEPOS::GetJustify() const` | — | none<br>qualifier `const` |
+| `0x100999d68` | 12 | method | hidden | `NAMEPOS::GetAlign() const` | — | none<br>qualifier `const` |
+| `0x100999d74` | 12 | method | hidden | `NAMEPOS::GetExpandSingleWord() const` | — | none<br>qualifier `const` |
+| `0x100999d80` | 12 | method | hidden | `NAMEPOS::DeleteNamePos(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x100999d8c` | 96 | method | hidden | `NAMEPOS::SweepAllNamePos(short, short&)` | — | 1. `short`<br>2. `short&` |
+| `0x100999dec` | 96 | method | hidden | `NAMEPOS::SweepBackNamePos(short, short&)` | — | 1. `short`<br>2. `short&` |
+| `0x100999e4c` | 144 | method | hidden | `NAMEPOS::GetLinkState(short, unsigned short)` | — | 1. `short`<br>2. `unsigned short` |
+| `0x100999edc` | 232 | method | hidden | `NAMEPOS::FX_LoadEData(unsigned int, EDataID const&, void*, int&, FinVersion const&)` | — | 1. `unsigned int`<br>2. `EDataID const&`<br>3. `void*`<br>4. `int&`<br>5. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x100999fc4` | 200 | method | hidden | `NAMEPOS::FX_SaveEData(unsigned int, EDataID const&, void const*, int, FinVersion const&)` | — | 1. `unsigned int`<br>2. `EDataID const&`<br>3. `void const*`<br>4. `int`<br>5. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x10099a08c` | 24 | method | hidden | `NAMEPOS::FX_CreateEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | — | 1. `unsigned int`<br>2. `EDataID&`<br>3. `void const*`<br>4. `int`<br>5. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x10099a0a4` | 132 | method | hidden | `NAMEPOS::FX_DeleteEData(unsigned int, EDataID const&, FinVersion const&)` | — | 1. `unsigned int`<br>2. `EDataID const&`<br>3. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x10099a128` | 192 | method | hidden | `NAMEPOS::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | — | 1. `unsigned int`<br>2. `EDataID&`<br>3. `void*`<br>4. `int`<br>5. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x10099a1e8` | 204 | method | hidden | `NAMEPOS::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | — | 1. `unsigned int`<br>2. `EDataID&`<br>3. `void*`<br>4. `int`<br>5. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x10099a2b4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10099a2c4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10099a2d4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10099a2dc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x10099a2e4` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x10099a380` | 88 | qualified function | hidden | `BypassFxValueTags::GetInstance()` | — | none |
+| `0x10099a3d8` | 68 | method | hidden | `BypassFxValue::GetBypassFxValueSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x10099a41c` | 12 | method | hidden | `BypassFxValue::SetBypass(BypassFxValue&, MarkupElement const&)` | — | 1. `BypassFxValue&`<br>2. `MarkupElement const&` |
+| `0x10099a428` | 180 | method | hidden | `BypassFxValue::CreateMarkupMap()` | — | none |
+| `0x10099a4dc` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(BypassFxValue&, MarkupElement const&)>>>::~map()` | — | — |
+| `0x10099a504` | 216 | method | hidden | `BypassFxValue::CreateBypassFxValue(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
+| `0x10099a5dc` | 88 | method | hidden | `BypassFxValue::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `edb::eOtherKey const&` |
+| `0x10099a634` | 264 | method | hidden | `BypassFxValue::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>2. `unsigned short`<br>qualifier `const` |
+| `0x10099a73c` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — |
+| `0x10099a7e0` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — |
+| `0x10099a84c` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(BypassFxValue&, MarkupElement const&)>, void*>>>>::~unique_ptr()` | — | — |
+| `0x10099a898` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x10099a918` | 184 | static initializer | file-local | `__GLOBAL__sub_I_BypassFxValueMarkup.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

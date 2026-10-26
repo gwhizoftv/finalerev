@@ -13,6 +13,7 @@
 | Linkage | hidden 11, file-local 2 |
 | Main owners | `JuceAudioRecordingMech` 11, `std::__1::unique_ptr<JuceAudioRecordingMech, std::__1::default_delete<JuceAudioRecordingMech>>` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 13, return types for 3; see [record layouts](record-layouts.md) |
 | Data placed here | 5 objects: file-local static 1, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 73 exact, plus at most 16 more |
 | Exception tables | 2 (32 bytes) |
@@ -21,21 +22,21 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10025e0a0` | 48 | method | hidden | `JuceAudioRecordingMech::DeleteCurrentRecordFile()` |
-| `0x10025e0d0` | 60 | destructor | hidden | `JuceAudioRecordingMech::~JuceAudioRecordingMech()` |
-| `0x10025e10c` | 60 | destructor | hidden | `JuceAudioRecordingMech::~JuceAudioRecordingMech()` |
-| `0x10025e148` | 40 | method | hidden | `JuceAudioRecordingMech::UpdateToCurrentAudioDeviceSettings()` |
-| `0x10025e170` | 64 | method | hidden | `JuceAudioRecordingMech::Initialize()` |
-| `0x10025e1b0` | 104 | method | hidden | `JuceAudioRecordingMech::SetRecordFile(juce::File const&)` |
-| `0x10025e218` | 68 | method | hidden | `JuceAudioRecordingMech::EndRecording()` |
-| `0x10025e25c` | 48 | method | hidden | `JuceAudioRecordingMech::StartRecording()` |
-| `0x10025e28c` | 36 | method | hidden | `JuceAudioRecordingMech::UpdateBuffer(juce::AudioBuffer<float> const&)` |
-| `0x10025e2b0` | 56 | library | file-local | `std::__1::unique_ptr<JuceAudioRecordingMech, std::__1::default_delete<JuceAudioRecordingMech>>::~unique_ptr()` |
-| `0x10025e2e8` | 140 | method | hidden | `JuceAudioRecordingMech::GetInstance()` |
-| `0x10025e374` | 32 | method | hidden | `JuceAudioRecordingMech::DestroyInstance()` |
-| `0x10025e394` | 52 | static initializer | file-local | `__GLOBAL__sub_I_JuceAudioRecordingMech.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10025e0a0` | 48 | method | hidden | `JuceAudioRecordingMech::DeleteCurrentRecordFile()` | — | none |
+| `0x10025e0d0` | 60 | destructor | hidden | `JuceAudioRecordingMech::~JuceAudioRecordingMech()` | none (destructor) | none |
+| `0x10025e10c` | 60 | destructor | hidden | `JuceAudioRecordingMech::~JuceAudioRecordingMech()` | none (destructor) | none |
+| `0x10025e148` | 40 | method | hidden | `JuceAudioRecordingMech::UpdateToCurrentAudioDeviceSettings()` | — | none |
+| `0x10025e170` | 64 | method | hidden | `JuceAudioRecordingMech::Initialize()` | — | none |
+| `0x10025e1b0` | 104 | method | hidden | `JuceAudioRecordingMech::SetRecordFile(juce::File const&)` | — | 1. `juce::File const&` |
+| `0x10025e218` | 68 | method | hidden | `JuceAudioRecordingMech::EndRecording()` | — | none |
+| `0x10025e25c` | 48 | method | hidden | `JuceAudioRecordingMech::StartRecording()` | — | none |
+| `0x10025e28c` | 36 | method | hidden | `JuceAudioRecordingMech::UpdateBuffer(juce::AudioBuffer<float> const&)` | — | 1. `juce::AudioBuffer<float> const&` |
+| `0x10025e2b0` | 56 | library | file-local | `std::__1::unique_ptr<JuceAudioRecordingMech, std::__1::default_delete<JuceAudioRecordingMech>>::~unique_ptr()` | — | none |
+| `0x10025e2e8` | 140 | method | hidden | `JuceAudioRecordingMech::GetInstance()` | — | none |
+| `0x10025e374` | 32 | method | hidden | `JuceAudioRecordingMech::DestroyInstance()` | — | none |
+| `0x10025e394` | 52 | static initializer | file-local | `__GLOBAL__sub_I_JuceAudioRecordingMech.cpp` | `void` | none |
 
 ## Data in binary order
 

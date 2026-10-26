@@ -13,6 +13,7 @@
 | Linkage | hidden 6, file-local 1 |
 | Main owners | (unqualified) 5, `FinaleDecodeCaretTest` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 7, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 21 objects: file-local static 20, vtable 1 |
 | Data bytes | 40 exact, plus at most 320 more |
 | Exception tables | 2 (716 bytes) |
@@ -21,15 +22,15 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1002e3d64` | 4 | C++ function | hidden | `DecodeCaret(char const*)` |
-| `0x1002e3d68` | 1,024 | C++ function | hidden | `short DecodeCaret<unsigned char>(unsigned char const*)` |
-| `0x1002e4168` | 4 | C++ function | hidden | `DecodeCaret(unsigned short const*)` |
-| `0x1002e416c` | 1,024 | C++ function | hidden | `short DecodeCaret<unsigned short>(unsigned short const*)` |
-| `0x1002e456c` | 4,296 | method | hidden | `FinaleDecodeCaretTest::run(TestResult&)` |
-| `0x1002e5634` | 108 | constructor | hidden | `FinaleDecodeCaretTest::FinaleDecodeCaretTest()` |
-| `0x1002e56a0` | 536 | static initializer | file-local | `__GLOBAL__sub_I_DCDCARAT.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1002e3d64` | 4 | C++ function | hidden | `DecodeCaret(char const*)` | — | 1. `char const*` |
+| `0x1002e3d68` | 1,024 | C++ function | hidden | `short DecodeCaret<unsigned char>(unsigned char const*)` | — | 1. `unsigned char const*` |
+| `0x1002e4168` | 4 | C++ function | hidden | `DecodeCaret(unsigned short const*)` | — | 1. `unsigned short const*` |
+| `0x1002e416c` | 1,024 | C++ function | hidden | `short DecodeCaret<unsigned short>(unsigned short const*)` | — | 1. `unsigned short const*` |
+| `0x1002e456c` | 4,296 | method | hidden | `FinaleDecodeCaretTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1002e5634` | 108 | constructor | hidden | `FinaleDecodeCaretTest::FinaleDecodeCaretTest()` | none (constructor) | none |
+| `0x1002e56a0` | 536 | static initializer | file-local | `__GLOBAL__sub_I_DCDCARAT.CPP` | `void` | none |
 
 ## Data in binary order
 

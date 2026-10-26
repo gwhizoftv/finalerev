@@ -13,6 +13,7 @@
 | Linkage | hidden 15, file-local 7 |
 | Main owners | `fcdlg::OverwritePropertyPageLayout` 7, (unqualified) 5, `edlg` 3, `escrb::ScrbList` 2, `std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>` 1 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Signatures | parameter types for 22, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 3 objects: file-local static 1, typeinfo 1, typeinfo name 1 |
 | Data bytes | 62 exact, plus at most 24 more |
 | Exception tables | 6 (608 bytes) |
@@ -21,30 +22,30 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1002e93ac` | 64 | method | hidden | `fcdlg::OverwritePropertyPageLayout::OnWM_COMMAND(int, int, long, long)` |
-| `0x1002e93ec` | 700 | method | hidden | `fcdlg::OverwritePropertyPageLayout::OnUploadSeparateClicked()` |
-| `0x1002e96a8` | 740 | method | hidden | `fcdlg::OverwritePropertyPageLayout::OnOverwriteClicked()` |
-| `0x1002e998c` | 8 | method | hidden | `fcdlg::OverwritePropertyPageLayout::OnInitDialog()` |
-| `0x1002e9994` | 188 | library | file-local | `std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>::basic_string<std::nullptr_t>(char16_t const*)` |
-| `0x1002e9a50` | 84 | method | hidden | `fcdlg::OverwritePropertyPageLayout::HandleNewBundleException(std::exception const&) const` |
-| `0x1002e9aa4` | 236 | method | hidden | `fcdlg::OverwritePropertyPageLayout::CalcNextPageForOverwrite() const` |
-| `0x1002e9b90` | 132 | method | hidden | `fcdlg::OverwritePropertyPageLayout::HandleUpdateException(std::exception const&) const` |
-| `0x1002e9c14` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` |
-| `0x1002e9c48` | 184 | global variable initializer | file-local | `___cxx_global_var_init.20` |
-| `0x1002e9d00` | 36 | namespace function | hidden | `edlg::ExplodeMusicDialog(EWND)` |
-| `0x1002e9d24` | 160 | namespace function | file-local | `edlg::LoadExplodeDialog(edlg::EXPLODE_STUFF&)` |
-| `0x1002e9dc4` | 88 | namespace function | hidden | `edlg::ExplodeMusicDialog(EWND, MM_EXPLODE_OPTIONS&)` |
-| `0x1002e9e1c` | 2,920 | C++ function | hidden | `ExplodeMusic(FINREGION const&, FINMUSICPOINT const&, short, bool)` |
-| `0x1002ea984` | 324 | C++ function | file-local | `GetMultipleSplitStartAndNumber(short, short, short, bool, escrb::SPLIT_EXTRA, escrb::SPLIT_DIR, short const*, short&)` |
-| `0x1002eaac8` | 768 | method | hidden | `escrb::ScrbList::ComputeMultipleSplits(short, bool, escrb::SPLIT_EXTRA, escrb::SPLIT_DIR, short const*)` |
-| `0x1002eadc8` | 264 | method | hidden | `escrb::ScrbList::SplitScrbListMultiple(escrb::ScrbList&, escrb::ScrbList&, short)` |
-| `0x1002eaed0` | 220 | C++ function | hidden | `GetClefForNewExplodedStaff(short)` |
-| `0x1002eafac` | 16 | namespace function | file-local | `escrb::multSplitCmpFunc(void const*, void const*)` |
-| `0x1002eafbc` | 420 | template instantiation | hidden | `FinVector<escrb::SCRBRECORD>::AddItem(escrb::SCRBRECORD const&)` |
-| `0x1002eb160` | 216 | method | hidden | `eplay::FinalePlayback::LogPlayPacket(eplay::PLAYPACKET&, eplay::PLAYMODE)` |
-| `0x1002eb238` | 72 | static initializer | file-local | `__GLOBAL__sub_I_LOGINPLA.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1002e93ac` | 64 | method | hidden | `fcdlg::OverwritePropertyPageLayout::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1002e93ec` | 700 | method | hidden | `fcdlg::OverwritePropertyPageLayout::OnUploadSeparateClicked()` | — | none |
+| `0x1002e96a8` | 740 | method | hidden | `fcdlg::OverwritePropertyPageLayout::OnOverwriteClicked()` | — | none |
+| `0x1002e998c` | 8 | method | hidden | `fcdlg::OverwritePropertyPageLayout::OnInitDialog()` | — | none |
+| `0x1002e9994` | 188 | library | file-local | `std::__1::basic_string<char16_t, std::__1::char_traits<char16_t>, std::__1::allocator<char16_t>>::basic_string<std::nullptr_t>(char16_t const*)` | — | 1. `char16_t const*` |
+| `0x1002e9a50` | 84 | method | hidden | `fcdlg::OverwritePropertyPageLayout::HandleNewBundleException(std::exception const&) const` | — | 1. `std::exception const&`<br>qualifier `const` |
+| `0x1002e9aa4` | 236 | method | hidden | `fcdlg::OverwritePropertyPageLayout::CalcNextPageForOverwrite() const` | — | none<br>qualifier `const` |
+| `0x1002e9b90` | 132 | method | hidden | `fcdlg::OverwritePropertyPageLayout::HandleUpdateException(std::exception const&) const` | — | 1. `std::exception const&`<br>qualifier `const` |
+| `0x1002e9c14` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` | — | none |
+| `0x1002e9c48` | 184 | global variable initializer | file-local | `___cxx_global_var_init.20` | `void` | none |
+| `0x1002e9d00` | 36 | namespace function | hidden | `edlg::ExplodeMusicDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1002e9d24` | 160 | namespace function | file-local | `edlg::LoadExplodeDialog(edlg::EXPLODE_STUFF&)` | — | 1. `edlg::EXPLODE_STUFF&` |
+| `0x1002e9dc4` | 88 | namespace function | hidden | `edlg::ExplodeMusicDialog(EWND, MM_EXPLODE_OPTIONS&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `MM_EXPLODE_OPTIONS&` (layout: [MM_EXPLODE_OPTIONS](record-layouts.md#layout-MM_EXPLODE_OPTIONS)) |
+| `0x1002e9e1c` | 2,920 | C++ function | hidden | `ExplodeMusic(FINREGION const&, FINMUSICPOINT const&, short, bool)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `FINMUSICPOINT const&` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT))<br>3. `short`<br>4. `bool` |
+| `0x1002ea984` | 324 | C++ function | file-local | `GetMultipleSplitStartAndNumber(short, short, short, bool, escrb::SPLIT_EXTRA, escrb::SPLIT_DIR, short const*, short&)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `bool`<br>5. `escrb::SPLIT_EXTRA`<br>6. `escrb::SPLIT_DIR`<br>7. `short const*`<br>8. `short&` |
+| `0x1002eaac8` | 768 | method | hidden | `escrb::ScrbList::ComputeMultipleSplits(short, bool, escrb::SPLIT_EXTRA, escrb::SPLIT_DIR, short const*)` | — | 1. `short`<br>2. `bool`<br>3. `escrb::SPLIT_EXTRA`<br>4. `escrb::SPLIT_DIR`<br>5. `short const*` |
+| `0x1002eadc8` | 264 | method | hidden | `escrb::ScrbList::SplitScrbListMultiple(escrb::ScrbList&, escrb::ScrbList&, short)` | — | 1. `escrb::ScrbList&`<br>2. `escrb::ScrbList&`<br>3. `short` |
+| `0x1002eaed0` | 220 | C++ function | hidden | `GetClefForNewExplodedStaff(short)` | — | 1. `short` |
+| `0x1002eafac` | 16 | namespace function | file-local | `escrb::multSplitCmpFunc(void const*, void const*)` | — | 1. `void const*`<br>2. `void const*` |
+| `0x1002eafbc` | 420 | template instantiation | hidden | `FinVector<escrb::SCRBRECORD>::AddItem(escrb::SCRBRECORD const&)` | — | 1. `escrb::SCRBRECORD const&` |
+| `0x1002eb160` | 216 | method | hidden | `eplay::FinalePlayback::LogPlayPacket(eplay::PLAYPACKET&, eplay::PLAYMODE)` | — | 1. `eplay::PLAYPACKET&`<br>2. `eplay::PLAYMODE` |
+| `0x1002eb238` | 72 | static initializer | file-local | `__GLOBAL__sub_I_LOGINPLA.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

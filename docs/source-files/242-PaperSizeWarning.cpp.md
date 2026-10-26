@@ -13,6 +13,7 @@
 | Linkage | hidden 5, file-local 3 |
 | Main owners | (unqualified) 5, `FinalePaperSizeWarningTest` 2, `edlg` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 8, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 23 objects: file-local static 21, global 1, vtable 1 |
 | Data bytes | 40 exact, plus at most 346 more |
 | Exception tables | 3 (232 bytes) |
@@ -21,16 +22,16 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10042c594` | 12 | C++ function | hidden | `GetShowPaperSizeWarning()` |
-| `0x10042c5a0` | 12 | C++ function | hidden | `SetShowPaperSizeWarning(bool)` |
-| `0x10042c5ac` | 216 | C++ function | hidden | `DoPaperSizeWarning(PrinterPaperDims const&)` |
-| `0x10042c684` | 236 | C++ function | file-local | `PageMatchesPaperSize(double, double, PrinterPaperDims const&, bool*)` |
-| `0x10042c770` | 1,576 | method | hidden | `FinalePaperSizeWarningTest::run(TestResult&)` |
-| `0x10042cd98` | 108 | constructor | hidden | `FinalePaperSizeWarningTest::FinalePaperSizeWarningTest()` |
-| `0x10042ce04` | 224 | namespace function | file-local | `edlg::PaperSizeWarningProc(EDLG, unsigned int, long, long, void*)` |
-| `0x10042cee4` | 536 | static initializer | file-local | `__GLOBAL__sub_I_PaperSizeWarning.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10042c594` | 12 | C++ function | hidden | `GetShowPaperSizeWarning()` | — | none |
+| `0x10042c5a0` | 12 | C++ function | hidden | `SetShowPaperSizeWarning(bool)` | — | 1. `bool` |
+| `0x10042c5ac` | 216 | C++ function | hidden | `DoPaperSizeWarning(PrinterPaperDims const&)` | — | 1. `PrinterPaperDims const&` (layout: [PrinterPaperDims](record-layouts.md#layout-PrinterPaperDims)) |
+| `0x10042c684` | 236 | C++ function | file-local | `PageMatchesPaperSize(double, double, PrinterPaperDims const&, bool*)` | — | 1. `double`<br>2. `double`<br>3. `PrinterPaperDims const&` (layout: [PrinterPaperDims](record-layouts.md#layout-PrinterPaperDims))<br>4. `bool*` |
+| `0x10042c770` | 1,576 | method | hidden | `FinalePaperSizeWarningTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10042cd98` | 108 | constructor | hidden | `FinalePaperSizeWarningTest::FinalePaperSizeWarningTest()` | none (constructor) | none |
+| `0x10042ce04` | 224 | namespace function | file-local | `edlg::PaperSizeWarningProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x10042cee4` | 536 | static initializer | file-local | `__GLOBAL__sub_I_PaperSizeWarning.cpp` | `void` | none |
 
 ## Data in binary order
 

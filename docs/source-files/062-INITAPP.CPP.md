@@ -13,6 +13,8 @@
 | Linkage | hidden 40, file-local 131 |
 | Main owners | (unqualified) 46, `FCKeyboardShortsDlgController` 34, `FCFitMeasureDlgController` 22, `FCShortcutDefineDlgController` 16, `FCSetDistancesDlgController` 13 |
 | Cold parts at the end of the code | 25 (1,300 bytes) |
+| Signatures | parameter types for 146, return types for 115; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`FCFitMeasureDlgController`](objective-c-classes.md#class-FCFitMeasureDlgController), [`FCHelpButton`](objective-c-classes.md#class-FCHelpButton), [`FCKeyboardShortsDlgController`](objective-c-classes.md#class-FCKeyboardShortsDlgController), [`FCKeyEditView`](objective-c-classes.md#class-FCKeyEditView), [`FCSetDistancesDlgController`](objective-c-classes.md#class-FCSetDistancesDlgController), [`FCShortcutDefineDlgController`](objective-c-classes.md#class-FCShortcutDefineDlgController) |
 | Data placed here | 39 objects: block data 3, file-local static 24, function-local static 5, global 2, guard variable 1, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 72 exact, plus at most 856 more |
 | Exception tables | 31 (1,428 bytes) |
@@ -22,179 +24,179 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1000fc61c` | 52 | Objective-C method | file-local | `-[FCSetDistancesDlgController initWithWindow:]` |
-| `0x1000fc650` | 228 | Objective-C method | file-local | `-[FCSetDistancesDlgController windowDidLoad]` |
-| `0x1000fc734` | 16 | Objective-C method | file-local | `-[FCSetDistancesDlgController setStuffData:]` |
-| `0x1000fc744` | 196 | Objective-C method | file-local | `-[FCSetDistancesDlgController dealloc]` |
-| `0x1000fc808` | 16 | Objective-C method | file-local | `-[FCSetDistancesDlgController onCancel:]` |
-| `0x1000fc818` | 112 | Objective-C method | file-local | `-[FCSetDistancesDlgController onOK:]` |
-| `0x1000fc888` | 12 | Objective-C method | file-local | `-[FCSetDistancesDlgController onHelp:]` |
-| `0x1000fc894` | 316 | Objective-C method | file-local | `-[FCSetDistancesDlgController controlTextDidChange:]` |
-| `0x1000fc9d0` | 412 | Objective-C method | file-local | `-[FCSetDistancesDlgController isValidDistance:]` |
-| `0x1000fcb6c` | 16 | Objective-C method | file-local | `-[FCSetDistancesDlgController lastValidTopStaffDistance]` |
-| `0x1000fcb7c` | 12 | Objective-C method | file-local | `-[FCSetDistancesDlgController setLastValidTopStaffDistance:]` |
-| `0x1000fcb88` | 16 | Objective-C method | file-local | `-[FCSetDistancesDlgController lastValidDistanceBetweenStaves]` |
-| `0x1000fcb98` | 12 | Objective-C method | file-local | `-[FCSetDistancesDlgController setLastValidDistanceBetweenStaves:]` |
-| `0x1000fcba4` | 108 | Objective-C method | file-local | `-[FCFitMeasureDlgController initWithWindow:]` |
-| `0x1000fcc10` | 52 | Objective-C method | file-local | `-[FCFitMeasureDlgController initWithWindowNibName:]` |
-| `0x1000fcc44` | 516 | Objective-C method | file-local | `-[FCFitMeasureDlgController windowDidLoad]` |
-| `0x1000fce48` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1000fcee4` | 200 | Objective-C method | file-local | `-[FCFitMeasureDlgController dealloc]` |
-| `0x1000fcfac` | 684 | Objective-C method | file-local | `-[FCFitMeasureDlgController populateValues]` |
-| `0x1000fd258` | 896 | Objective-C method | file-local | `-[FCFitMeasureDlgController populatePopUpMenuValues]` |
-| `0x1000fd5d8` | 484 | Objective-C method | file-local | `-[FCFitMeasureDlgController onActionMatrixValueChanged:]` |
-| `0x1000fd7bc` | 132 | Objective-C method | file-local | `-[FCFitMeasureDlgController onChangeScorePopUpValueChanged:]` |
-| `0x1000fd840` | 188 | Objective-C method | file-local | `-[FCFitMeasureDlgController onChangeScoreSelect:]` |
-| `0x1000fd8fc` | 112 | Objective-C method | file-local | `-[FCFitMeasureDlgController onChangeScoreMatrixValueChanged:]` |
-| `0x1000fd96c` | 16 | Objective-C method | file-local | `-[FCFitMeasureDlgController onCancel:]` |
-| `0x1000fd97c` | 1,044 | Objective-C method | file-local | `-[FCFitMeasureDlgController onOK:]` |
-| `0x1000fdd90` | 12 | Objective-C method | file-local | `-[FCFitMeasureDlgController helpButtonClicked:]` |
-| `0x1000fdd9c` | 272 | Objective-C method | file-local | `-[FCFitMeasureDlgController controlTextDidChange:]` |
-| `0x1000fdeac` | 92 | Objective-C method | file-local | `-[FCFitMeasureDlgController control:didFailToFormatString:errorDescription:]` |
-| `0x1000fdf08` | 48 | Objective-C method | file-local | `-[FCFitMeasureDlgController doMeasPerLine]` |
-| `0x1000fdf38` | 16 | Objective-C method | file-local | `-[FCFitMeasureDlgController lastValidLockLayoutMeasureNumber]` |
-| `0x1000fdf48` | 12 | Objective-C method | file-local | `-[FCFitMeasureDlgController setLastValidLockLayoutMeasureNumber:]` |
-| `0x1000fdf54` | 16 | Objective-C method | file-local | `-[FCFitMeasureDlgController changeScorePopupValues]` |
-| `0x1000fdf64` | 12 | Objective-C method | file-local | `-[FCFitMeasureDlgController setChangeScorePopupValues:]` |
-| `0x1000fdf70` | 16 | Objective-C method | file-local | `-[FCFitMeasureDlgController selPartControl]` |
-| `0x1000fdf80` | 12 | Objective-C method | file-local | `-[FCFitMeasureDlgController setSelPartControl:]` |
-| `0x1000fdf8c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1000fdf9c` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1000fdfb4` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1000fdfc0` | 72 | constructor | hidden | `EngineString::EngineString()` |
-| `0x1000fe008` | 4 | constructor | hidden | `EngineString::EngineString()` |
-| `0x1000fe00c` | 88 | constructor | hidden | `EngineString::EngineString(char16_t const*)` |
-| `0x1000fe064` | 4 | constructor | hidden | `EngineString::EngineString(char16_t const*)` |
-| `0x1000fe068` | 104 | constructor | hidden | `EngineString::EngineString(EngineString const&)` |
-| `0x1000fe0d0` | 12 | method | hidden | `EngineString::c_str() const` |
-| `0x1000fe0dc` | 4 | constructor | hidden | `EngineString::EngineString(EngineString const&)` |
-| `0x1000fe0e0` | 88 | constructor | hidden | `EngineString::EngineString(FinUString const&)` |
-| `0x1000fe138` | 4 | constructor | hidden | `EngineString::EngineString(FinUString const&)` |
-| `0x1000fe13c` | 44 | operator | hidden | `EngineString::operator=(EngineString const&)` |
-| `0x1000fe168` | 56 | destructor | hidden | `EngineString::~EngineString()` |
-| `0x1000fe1a0` | 32 | constructor | hidden | `ETIMER::ETIMER()` |
-| `0x1000fe1c0` | 4 | destructor | hidden | `ETIMER::~ETIMER()` |
-| `0x1000fe1c4` | 4 | destructor | hidden | `ETIMER::~ETIMER()` |
-| `0x1000fe1c8` | 4 | method | hidden | `ETIMER::Start()` |
-| `0x1000fe1cc` | 4 | method | hidden | `ETIMER::Stop()` |
-| `0x1000fe1d0` | 136 | C++ function | hidden | `CreatePStringFromCString(char const*, unsigned char (&) [256])` |
-| `0x1000fe258` | 92 | constructor | hidden | `PStr::PStr(FinString const&)` |
-| `0x1000fe2b4` | 80 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController initWithWindow:]` |
-| `0x1000fe304` | 600 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController windowDidLoad]` |
-| `0x1000fe55c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1000fe5f8` | 244 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController dealloc]` |
-| `0x1000fe6ec` | 352 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onInitDialog]` |
-| `0x1000fe84c` | 836 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController buildNamePopup]` |
-| `0x1000feb90` | 204 | block | file-local | `___47-[FCKeyboardShortsDlgController buildNamePopup]_block_invoke` |
-| `0x1000fec5c` | 584 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController buildModePopup]` |
-| `0x1000feea4` | 204 | block | file-local | `___47-[FCKeyboardShortsDlgController buildModePopup]_block_invoke` |
-| `0x1000fef70` | 1,052 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController buildCommandsList]` |
-| `0x1000ff38c` | 260 | operator | hidden | `FinVector<FCCommandTable>::operator[](int)` |
-| `0x1000ff490` | 276 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController selectItem:byValue:fromValues:]` |
-| `0x1000ff5a4` | 128 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController keyDown:]` |
-| `0x1000ff624` | 16 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onCancel:]` |
-| `0x1000ff634` | 600 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onOK:]` |
-| `0x1000ff88c` | 12 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onHelp:]` |
-| `0x1000ff898` | 160 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onChangeMode:]` |
-| `0x1000ff938` | 772 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onAdd:]` |
-| `0x1000ffc3c` | 936 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onEdit:]` |
-| `0x1000fffe4` | 276 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onDelete:]` |
-| `0x1001000f8` | 180 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onChangeTable:]` |
-| `0x1001001ac` | 264 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onNewSet:]` |
-| `0x1001002b4` | 344 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onDeleteSet:]` |
-| `0x10010040c` | 188 | template instantiation | hidden | `FinVector<FCCommandTable>::DeleteItem(int)` |
-| `0x1001004c8` | 368 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onDuplicateSet:]` |
-| `0x100100638` | 212 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onResetToDefaults:]` |
-| `0x10010070c` | 24 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController numberOfRowsInTableView:]` |
-| `0x100100724` | 60 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController tableView:objectValueForTableColumn:row:]` |
-| `0x100100760` | 252 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController controlTextDidChange:]` |
-| `0x10010085c` | 16 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController namePopupItems]` |
-| `0x10010086c` | 12 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController setNamePopupItems:]` |
-| `0x100100878` | 16 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController modePopupItems]` |
-| `0x100100888` | 12 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController setModePopupItems:]` |
-| `0x100100894` | 16 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController selectedTableItems]` |
-| `0x1001008a4` | 12 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController setSelectedTableItems:]` |
-| `0x1001008b0` | 16 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController keyShortsModified]` |
-| `0x1001008c0` | 16 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController setKeyShortsModified:]` |
-| `0x1001008d0` | 28 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController .cxx_destruct]` |
-| `0x1001008ec` | 52 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController .cxx_construct]` |
-| `0x100100920` | 140 | Objective-C method | file-local | `-[FCShortcutDefineDlgController initWithWindow:]` |
-| `0x1001009ac` | 452 | Objective-C method | file-local | `-[FCShortcutDefineDlgController windowDidLoad]` |
-| `0x100100b70` | 168 | Objective-C method | file-local | `-[FCShortcutDefineDlgController dealloc]` |
-| `0x100100c18` | 80 | Objective-C method | file-local | `-[FCShortcutDefineDlgController initWithCommandShortcut:andCommandMode:]` |
-| `0x100100c68` | 20 | Objective-C method | file-local | `-[FCShortcutDefineDlgController getShortcut]` |
-| `0x100100c7c` | 300 | Objective-C method | file-local | `-[FCShortcutDefineDlgController onInitDialog]` |
-| `0x100100da8` | 660 | Objective-C method | file-local | `-[FCShortcutDefineDlgController buildCommandsList]` |
-| `0x10010103c` | 16 | Objective-C method | file-local | `-[FCShortcutDefineDlgController onCancel:]` |
-| `0x10010104c` | 760 | Objective-C method | file-local | `-[FCShortcutDefineDlgController onOK:]` |
-| `0x100101344` | 12 | Objective-C method | file-local | `-[FCShortcutDefineDlgController onHelp:]` |
-| `0x100101350` | 24 | Objective-C method | file-local | `-[FCShortcutDefineDlgController numberOfRowsInTableView:]` |
-| `0x100101368` | 60 | Objective-C method | file-local | `-[FCShortcutDefineDlgController tableView:objectValueForTableColumn:row:]` |
-| `0x1001013a4` | 16 | Objective-C method | file-local | `-[FCShortcutDefineDlgController commandsTableItems]` |
-| `0x1001013b4` | 12 | Objective-C method | file-local | `-[FCShortcutDefineDlgController setCommandsTableItems:]` |
-| `0x1001013c0` | 4 | Objective-C method | file-local | `-[FCShortcutDefineDlgController .cxx_destruct]` |
-| `0x1001013c4` | 24 | Objective-C method | file-local | `-[FCShortcutDefineDlgController .cxx_construct]` |
-| `0x1001013dc` | 16 | Objective-C method | file-local | `-[FCKeyEditView awakeFromNib]` |
-| `0x1001013ec` | 8 | Objective-C method | file-local | `-[FCKeyEditView acceptsFirstResponder]` |
-| `0x1001013f4` | 748 | Objective-C method | file-local | `-[FCKeyEditView drawRect:]` |
-| `0x1001016e0` | 28 | Objective-C method | file-local | `-[FCKeyEditView drawFocusRingMask]` |
-| `0x1001016fc` | 12 | Objective-C method | file-local | `-[FCKeyEditView focusRingMaskBounds]` |
-| `0x100101708` | 508 | Objective-C method | file-local | `-[FCKeyEditView keyDown:]` |
-| `0x100101904` | 36 | Objective-C method | file-local | `-[FCKeyEditView becomeFirstResponder]` |
-| `0x100101928` | 36 | Objective-C method | file-local | `-[FCKeyEditView resignFirstResponder]` |
-| `0x10010194c` | 16 | Objective-C method | file-local | `-[FCKeyEditView currentKey]` |
-| `0x10010195c` | 16 | Objective-C method | file-local | `-[FCKeyEditView setCurrentKey:]` |
-| `0x10010196c` | 24 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100101984` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100101994` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1001019a0` | 16 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1001019b0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` |
-| `0x1001019b8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_5` |
-| `0x1001019c0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` |
-| `0x1001019c8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` |
-| `0x1001019d0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_8` |
-| `0x1001019d8` | 12 | C function | file-local | `_OUTLINED_FUNCTION_9` |
-| `0x1001019e4` | 64 | Objective-C method | file-local | `-[FCHelpButton awakeFromNib]` |
-| `0x100101a24` | 76 | Objective-C method | file-local | `-[FCHelpButton openHelp:]` |
-| `0x100101a70` | 16 | Objective-C method | file-local | `-[FCHelpButton helpID]` |
-| `0x100101a80` | 16 | Objective-C method | file-local | `-[FCHelpButton setHelpID:]` |
-| `0x100101a90` | 1,152 | C++ function | hidden | `GetFontsWithDisplayNameErrors(bool)` |
-| `0x100101f10` | 96 | C++ function | hidden | `IsTrueTypeFont(__CTFont const*)` |
-| `0x100101f70` | 144 | C++ function | hidden | `FSLM_CTFontCopyDisplayName(__CTFont const*)` |
-| `0x100102000` | 1,032 | C++ function | hidden | `GetFontsWithLocalizedFamilyNameErrors(bool)` |
-| `0x100102408` | 164 | C++ function | hidden | `FSLM_CTFontCopyLocalizedFamilyName(__CTFont const*, __CFString const**)` |
-| `0x1001024ac` | 340 | C++ function | hidden | `GetFontsWithStringEncodingErrors(bool)` |
-| `0x100102600` | 2,052 | C++ function | file-local | `GetFontsWithStringEncodingErrorsRegardlessOfOSVersion()` |
-| `0x100102e04` | 132 | C++ function | hidden | `FSLM_CTFontGetStringEncoding(__CTFont const*)` |
-| `0x100102e88` | 56 | C++ function | hidden | `IsValidLanguageForFontName(__CFString const*)` |
-| `0x100102ec0` | 352 | C++ function | hidden | `IsValidLanguageForFontName(__CFString const*, NSArray<NSString*>*)` |
-| `0x100103020` | 152 | C++ function | file-local | `GetCanonicalLanguageIdentiferFromLanguage(__CFString const*)` |
-| `0x1001030b8` | 128 | C++ function | hidden | `GetTextEncodingFromEFontID(short)` |
-| `0x100103138` | 164 | C++ function | hidden | `GetTextEncodingFromEFontName(FinUString const&, short)` |
-| `0x1001031dc` | 1,064 | constructor | hidden | `fcdlg::FinMessageBoxWithSuppression::FinMessageBoxWithSuppression(EngineInterface::GeneralMessageBox const*)` |
-| `0x100103604` | 84 | destructor | hidden | `fcdlg::FinMessageBoxWithSuppression::~FinMessageBoxWithSuppression()` |
-| `0x100103658` | 196 | method | hidden | `fcdlg::FinMessageBoxWithSuppression::Start(EngineInterface::DialogData*)` |
-| `0x10010371c` | 72 | method | hidden | `fcdlg::FinMessageBoxWithSuppression::doFinHelp() const` |
-| `0x100103764` | 4,448 | C++ function | hidden | `InitApp()` |
-| `0x1001048c4` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x100104960` | 140 | C++ function | hidden | `MySleepCallback(void*, unsigned int, unsigned int, void*)` |
-| `0x1001049ec` | 56 | C++ function | file-local | `MyRegisteredFontsChangedNotificationCallback(__CFNotificationCenter*, void*, __CFString const*, void const*, __CFDictionary const*)` |
-| `0x100104a24` | 64 | C++ function | hidden | `DoInitialMovableModals()` |
-| `0x100104a64` | 204 | C++ function | hidden | `DoStartupAction()` |
-| `0x100104b30` | 212 | C++ function | hidden | `InitPlugins(bool)` |
-| `0x100104c04` | 24 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100104c1c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100104c2c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100104c3c` | 12 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100104c48` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` |
-| `0x100104c50` | 8 | C function | file-local | `_OUTLINED_FUNCTION_5` |
-| `0x100104c58` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` |
-| `0x100104c60` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` |
-| `0x100104c68` | 8 | C function | file-local | `_OUTLINED_FUNCTION_8` |
-| `0x100104c70` | 12 | C function | file-local | `_OUTLINED_FUNCTION_9` |
-| `0x100104c7c` | 620 | static initializer | file-local | `__GLOBAL__sub_I_INITAPP.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1000fc61c` | 52 | Objective-C method | file-local | `-[FCSetDistancesDlgController initWithWindow:]` | `id` | initWithWindow: `id` |
+| `0x1000fc650` | 228 | Objective-C method | file-local | `-[FCSetDistancesDlgController windowDidLoad]` | `void` | none |
+| `0x1000fc734` | 16 | Objective-C method | file-local | `-[FCSetDistancesDlgController setStuffData:]` | `void` | setStuffData: `struct MTrkSetStuff *` (layout: [MTrkSetStuff](record-layouts.md#layout-MTrkSetStuff)) |
+| `0x1000fc744` | 196 | Objective-C method | file-local | `-[FCSetDistancesDlgController dealloc]` | `void` | none |
+| `0x1000fc808` | 16 | Objective-C method | file-local | `-[FCSetDistancesDlgController onCancel:]` | `void` | onCancel: `id` |
+| `0x1000fc818` | 112 | Objective-C method | file-local | `-[FCSetDistancesDlgController onOK:]` | `void` | onOK: `id` |
+| `0x1000fc888` | 12 | Objective-C method | file-local | `-[FCSetDistancesDlgController onHelp:]` | `void` | onHelp: `id` |
+| `0x1000fc894` | 316 | Objective-C method | file-local | `-[FCSetDistancesDlgController controlTextDidChange:]` | `void` | controlTextDidChange: `id` |
+| `0x1000fc9d0` | 412 | Objective-C method | file-local | `-[FCSetDistancesDlgController isValidDistance:]` | `bool` | isValidDistance: `id` |
+| `0x1000fcb6c` | 16 | Objective-C method | file-local | `-[FCSetDistancesDlgController lastValidTopStaffDistance]` | `id` | none |
+| `0x1000fcb7c` | 12 | Objective-C method | file-local | `-[FCSetDistancesDlgController setLastValidTopStaffDistance:]` | `void` | setLastValidTopStaffDistance: `id` |
+| `0x1000fcb88` | 16 | Objective-C method | file-local | `-[FCSetDistancesDlgController lastValidDistanceBetweenStaves]` | `id` | none |
+| `0x1000fcb98` | 12 | Objective-C method | file-local | `-[FCSetDistancesDlgController setLastValidDistanceBetweenStaves:]` | `void` | setLastValidDistanceBetweenStaves: `id` |
+| `0x1000fcba4` | 108 | Objective-C method | file-local | `-[FCFitMeasureDlgController initWithWindow:]` | `id` | initWithWindow: `id` |
+| `0x1000fcc10` | 52 | Objective-C method | file-local | `-[FCFitMeasureDlgController initWithWindowNibName:]` | `id` | initWithWindowNibName: `id` |
+| `0x1000fcc44` | 516 | Objective-C method | file-local | `-[FCFitMeasureDlgController windowDidLoad]` | `void` | none |
+| `0x1000fce48` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1000fcee4` | 200 | Objective-C method | file-local | `-[FCFitMeasureDlgController dealloc]` | `void` | none |
+| `0x1000fcfac` | 684 | Objective-C method | file-local | `-[FCFitMeasureDlgController populateValues]` | `void` | none |
+| `0x1000fd258` | 896 | Objective-C method | file-local | `-[FCFitMeasureDlgController populatePopUpMenuValues]` | `void` | none |
+| `0x1000fd5d8` | 484 | Objective-C method | file-local | `-[FCFitMeasureDlgController onActionMatrixValueChanged:]` | `void` | onActionMatrixValueChanged: `id` |
+| `0x1000fd7bc` | 132 | Objective-C method | file-local | `-[FCFitMeasureDlgController onChangeScorePopUpValueChanged:]` | `void` | onChangeScorePopUpValueChanged: `id` |
+| `0x1000fd840` | 188 | Objective-C method | file-local | `-[FCFitMeasureDlgController onChangeScoreSelect:]` | `void` | onChangeScoreSelect: `id` |
+| `0x1000fd8fc` | 112 | Objective-C method | file-local | `-[FCFitMeasureDlgController onChangeScoreMatrixValueChanged:]` | `void` | onChangeScoreMatrixValueChanged: `id` |
+| `0x1000fd96c` | 16 | Objective-C method | file-local | `-[FCFitMeasureDlgController onCancel:]` | `void` | onCancel: `id` |
+| `0x1000fd97c` | 1,044 | Objective-C method | file-local | `-[FCFitMeasureDlgController onOK:]` | `void` | onOK: `id` |
+| `0x1000fdd90` | 12 | Objective-C method | file-local | `-[FCFitMeasureDlgController helpButtonClicked:]` | `void` | helpButtonClicked: `id` |
+| `0x1000fdd9c` | 272 | Objective-C method | file-local | `-[FCFitMeasureDlgController controlTextDidChange:]` | `void` | controlTextDidChange: `id` |
+| `0x1000fdeac` | 92 | Objective-C method | file-local | `-[FCFitMeasureDlgController control:didFailToFormatString:errorDescription:]` | `bool` | control: `id`<br>didFailToFormatString: `id`<br>errorDescription: `id` |
+| `0x1000fdf08` | 48 | Objective-C method | file-local | `-[FCFitMeasureDlgController doMeasPerLine]` | `bool` | none |
+| `0x1000fdf38` | 16 | Objective-C method | file-local | `-[FCFitMeasureDlgController lastValidLockLayoutMeasureNumber]` | `id` | none |
+| `0x1000fdf48` | 12 | Objective-C method | file-local | `-[FCFitMeasureDlgController setLastValidLockLayoutMeasureNumber:]` | `void` | setLastValidLockLayoutMeasureNumber: `id` |
+| `0x1000fdf54` | 16 | Objective-C method | file-local | `-[FCFitMeasureDlgController changeScorePopupValues]` | `id` | none |
+| `0x1000fdf64` | 12 | Objective-C method | file-local | `-[FCFitMeasureDlgController setChangeScorePopupValues:]` | `void` | setChangeScorePopupValues: `id` |
+| `0x1000fdf70` | 16 | Objective-C method | file-local | `-[FCFitMeasureDlgController selPartControl]` | `id` | none |
+| `0x1000fdf80` | 12 | Objective-C method | file-local | `-[FCFitMeasureDlgController setSelPartControl:]` | `void` | setSelPartControl: `id` |
+| `0x1000fdf8c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1000fdf9c` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1000fdfb4` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1000fdfc0` | 72 | constructor | hidden | `EngineString::EngineString()` | none (constructor) | none |
+| `0x1000fe008` | 4 | constructor | hidden | `EngineString::EngineString()` | none (constructor) | none |
+| `0x1000fe00c` | 88 | constructor | hidden | `EngineString::EngineString(char16_t const*)` | none (constructor) | 1. `char16_t const*` |
+| `0x1000fe064` | 4 | constructor | hidden | `EngineString::EngineString(char16_t const*)` | none (constructor) | 1. `char16_t const*` |
+| `0x1000fe068` | 104 | constructor | hidden | `EngineString::EngineString(EngineString const&)` | none (constructor) | 1. `EngineString const&` |
+| `0x1000fe0d0` | 12 | method | hidden | `EngineString::c_str() const` | — | none<br>qualifier `const` |
+| `0x1000fe0dc` | 4 | constructor | hidden | `EngineString::EngineString(EngineString const&)` | none (constructor) | 1. `EngineString const&` |
+| `0x1000fe0e0` | 88 | constructor | hidden | `EngineString::EngineString(FinUString const&)` | none (constructor) | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1000fe138` | 4 | constructor | hidden | `EngineString::EngineString(FinUString const&)` | none (constructor) | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1000fe13c` | 44 | operator | hidden | `EngineString::operator=(EngineString const&)` | — | 1. `EngineString const&` |
+| `0x1000fe168` | 56 | destructor | hidden | `EngineString::~EngineString()` | none (destructor) | none |
+| `0x1000fe1a0` | 32 | constructor | hidden | `ETIMER::ETIMER()` | none (constructor) | none |
+| `0x1000fe1c0` | 4 | destructor | hidden | `ETIMER::~ETIMER()` | none (destructor) | none |
+| `0x1000fe1c4` | 4 | destructor | hidden | `ETIMER::~ETIMER()` | none (destructor) | none |
+| `0x1000fe1c8` | 4 | method | hidden | `ETIMER::Start()` | — | none |
+| `0x1000fe1cc` | 4 | method | hidden | `ETIMER::Stop()` | — | none |
+| `0x1000fe1d0` | 136 | C++ function | hidden | `CreatePStringFromCString(char const*, unsigned char (&) [256])` | — | 1. `char const*`<br>2. `unsigned char (&) [256]` |
+| `0x1000fe258` | 92 | constructor | hidden | `PStr::PStr(FinString const&)` | none (constructor) | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x1000fe2b4` | 80 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController initWithWindow:]` | `id` | initWithWindow: `id` |
+| `0x1000fe304` | 600 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController windowDidLoad]` | `void` | none |
+| `0x1000fe55c` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1000fe5f8` | 244 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController dealloc]` | `void` | none |
+| `0x1000fe6ec` | 352 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onInitDialog]` | `void` | none |
+| `0x1000fe84c` | 836 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController buildNamePopup]` | `void` | none |
+| `0x1000feb90` | 204 | block | file-local | `___47-[FCKeyboardShortsDlgController buildNamePopup]_block_invoke` | — | — |
+| `0x1000fec5c` | 584 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController buildModePopup]` | `void` | none |
+| `0x1000feea4` | 204 | block | file-local | `___47-[FCKeyboardShortsDlgController buildModePopup]_block_invoke` | — | — |
+| `0x1000fef70` | 1,052 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController buildCommandsList]` | `void` | none |
+| `0x1000ff38c` | 260 | operator | hidden | `FinVector<FCCommandTable>::operator[](int)` | — | 1. `int` |
+| `0x1000ff490` | 276 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController selectItem:byValue:fromValues:]` | `void` | selectItem: `id`<br>byValue: `int`<br>fromValues: `id` |
+| `0x1000ff5a4` | 128 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController keyDown:]` | `void` | keyDown: `id` |
+| `0x1000ff624` | 16 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onCancel:]` | `void` | onCancel: `id` |
+| `0x1000ff634` | 600 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onOK:]` | `void` | onOK: `id` |
+| `0x1000ff88c` | 12 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onHelp:]` | `void` | onHelp: `id` |
+| `0x1000ff898` | 160 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onChangeMode:]` | `void` | onChangeMode: `id` |
+| `0x1000ff938` | 772 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onAdd:]` | `void` | onAdd: `id` |
+| `0x1000ffc3c` | 936 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onEdit:]` | `void` | onEdit: `id` |
+| `0x1000fffe4` | 276 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onDelete:]` | `void` | onDelete: `id` |
+| `0x1001000f8` | 180 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onChangeTable:]` | `void` | onChangeTable: `id` |
+| `0x1001001ac` | 264 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onNewSet:]` | `void` | onNewSet: `id` |
+| `0x1001002b4` | 344 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onDeleteSet:]` | `void` | onDeleteSet: `id` |
+| `0x10010040c` | 188 | template instantiation | hidden | `FinVector<FCCommandTable>::DeleteItem(int)` | — | 1. `int` |
+| `0x1001004c8` | 368 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onDuplicateSet:]` | `void` | onDuplicateSet: `id` |
+| `0x100100638` | 212 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController onResetToDefaults:]` | `void` | onResetToDefaults: `id` |
+| `0x10010070c` | 24 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController numberOfRowsInTableView:]` | `long long` | numberOfRowsInTableView: `id` |
+| `0x100100724` | 60 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController tableView:objectValueForTableColumn:row:]` | `id` | tableView: `id`<br>objectValueForTableColumn: `id`<br>row: `long long` |
+| `0x100100760` | 252 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController controlTextDidChange:]` | `void` | controlTextDidChange: `id` |
+| `0x10010085c` | 16 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController namePopupItems]` | `id` | none |
+| `0x10010086c` | 12 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController setNamePopupItems:]` | `void` | setNamePopupItems: `id` |
+| `0x100100878` | 16 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController modePopupItems]` | `id` | none |
+| `0x100100888` | 12 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController setModePopupItems:]` | `void` | setModePopupItems: `id` |
+| `0x100100894` | 16 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController selectedTableItems]` | `id` | none |
+| `0x1001008a4` | 12 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController setSelectedTableItems:]` | `void` | setSelectedTableItems: `id` |
+| `0x1001008b0` | 16 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController keyShortsModified]` | `bool` | none |
+| `0x1001008c0` | 16 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController setKeyShortsModified:]` | `void` | setKeyShortsModified: `bool` |
+| `0x1001008d0` | 28 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController .cxx_destruct]` | `void` | none |
+| `0x1001008ec` | 52 | Objective-C method | file-local | `-[FCKeyboardShortsDlgController .cxx_construct]` | `id` | none |
+| `0x100100920` | 140 | Objective-C method | file-local | `-[FCShortcutDefineDlgController initWithWindow:]` | `id` | initWithWindow: `id` |
+| `0x1001009ac` | 452 | Objective-C method | file-local | `-[FCShortcutDefineDlgController windowDidLoad]` | `void` | none |
+| `0x100100b70` | 168 | Objective-C method | file-local | `-[FCShortcutDefineDlgController dealloc]` | `void` | none |
+| `0x100100c18` | 80 | Objective-C method | file-local | `-[FCShortcutDefineDlgController initWithCommandShortcut:andCommandMode:]` | `void` | initWithCommandShortcut: `struct FCCommandShortcut *` (layout: [FCCommandShortcut](record-layouts.md#layout-FCCommandShortcut))<br>andCommandMode: `int` |
+| `0x100100c68` | 20 | Objective-C method | file-local | `-[FCShortcutDefineDlgController getShortcut]` | `struct FCCommandShortcut` (layout: [FCCommandShortcut](record-layouts.md#layout-FCCommandShortcut)) | none |
+| `0x100100c7c` | 300 | Objective-C method | file-local | `-[FCShortcutDefineDlgController onInitDialog]` | `void` | none |
+| `0x100100da8` | 660 | Objective-C method | file-local | `-[FCShortcutDefineDlgController buildCommandsList]` | `void` | none |
+| `0x10010103c` | 16 | Objective-C method | file-local | `-[FCShortcutDefineDlgController onCancel:]` | `void` | onCancel: `id` |
+| `0x10010104c` | 760 | Objective-C method | file-local | `-[FCShortcutDefineDlgController onOK:]` | `void` | onOK: `id` |
+| `0x100101344` | 12 | Objective-C method | file-local | `-[FCShortcutDefineDlgController onHelp:]` | `void` | onHelp: `id` |
+| `0x100101350` | 24 | Objective-C method | file-local | `-[FCShortcutDefineDlgController numberOfRowsInTableView:]` | `long long` | numberOfRowsInTableView: `id` |
+| `0x100101368` | 60 | Objective-C method | file-local | `-[FCShortcutDefineDlgController tableView:objectValueForTableColumn:row:]` | `id` | tableView: `id`<br>objectValueForTableColumn: `id`<br>row: `long long` |
+| `0x1001013a4` | 16 | Objective-C method | file-local | `-[FCShortcutDefineDlgController commandsTableItems]` | `id` | none |
+| `0x1001013b4` | 12 | Objective-C method | file-local | `-[FCShortcutDefineDlgController setCommandsTableItems:]` | `void` | setCommandsTableItems: `id` |
+| `0x1001013c0` | 4 | Objective-C method | file-local | `-[FCShortcutDefineDlgController .cxx_destruct]` | `void` | none |
+| `0x1001013c4` | 24 | Objective-C method | file-local | `-[FCShortcutDefineDlgController .cxx_construct]` | `id` | none |
+| `0x1001013dc` | 16 | Objective-C method | file-local | `-[FCKeyEditView awakeFromNib]` | `void` | none |
+| `0x1001013ec` | 8 | Objective-C method | file-local | `-[FCKeyEditView acceptsFirstResponder]` | `bool` | none |
+| `0x1001013f4` | 748 | Objective-C method | file-local | `-[FCKeyEditView drawRect:]` | `void` | drawRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect)) |
+| `0x1001016e0` | 28 | Objective-C method | file-local | `-[FCKeyEditView drawFocusRingMask]` | `void` | none |
+| `0x1001016fc` | 12 | Objective-C method | file-local | `-[FCKeyEditView focusRingMaskBounds]` | `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect)) | none |
+| `0x100101708` | 508 | Objective-C method | file-local | `-[FCKeyEditView keyDown:]` | `void` | keyDown: `id` |
+| `0x100101904` | 36 | Objective-C method | file-local | `-[FCKeyEditView becomeFirstResponder]` | `bool` | none |
+| `0x100101928` | 36 | Objective-C method | file-local | `-[FCKeyEditView resignFirstResponder]` | `bool` | none |
+| `0x10010194c` | 16 | Objective-C method | file-local | `-[FCKeyEditView currentKey]` | `int` | none |
+| `0x10010195c` | 16 | Objective-C method | file-local | `-[FCKeyEditView setCurrentKey:]` | `void` | setCurrentKey: `int` |
+| `0x10010196c` | 24 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100101984` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100101994` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1001019a0` | 16 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1001019b0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — |
+| `0x1001019b8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_5` | — | — |
+| `0x1001019c0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` | — | — |
+| `0x1001019c8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` | — | — |
+| `0x1001019d0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_8` | — | — |
+| `0x1001019d8` | 12 | C function | file-local | `_OUTLINED_FUNCTION_9` | — | — |
+| `0x1001019e4` | 64 | Objective-C method | file-local | `-[FCHelpButton awakeFromNib]` | `void` | none |
+| `0x100101a24` | 76 | Objective-C method | file-local | `-[FCHelpButton openHelp:]` | `void` | openHelp: `id` |
+| `0x100101a70` | 16 | Objective-C method | file-local | `-[FCHelpButton helpID]` | `int` | none |
+| `0x100101a80` | 16 | Objective-C method | file-local | `-[FCHelpButton setHelpID:]` | `void` | setHelpID: `int` |
+| `0x100101a90` | 1,152 | C++ function | hidden | `GetFontsWithDisplayNameErrors(bool)` | — | 1. `bool` |
+| `0x100101f10` | 96 | C++ function | hidden | `IsTrueTypeFont(__CTFont const*)` | — | 1. `__CTFont const*` |
+| `0x100101f70` | 144 | C++ function | hidden | `FSLM_CTFontCopyDisplayName(__CTFont const*)` | — | 1. `__CTFont const*` |
+| `0x100102000` | 1,032 | C++ function | hidden | `GetFontsWithLocalizedFamilyNameErrors(bool)` | — | 1. `bool` |
+| `0x100102408` | 164 | C++ function | hidden | `FSLM_CTFontCopyLocalizedFamilyName(__CTFont const*, __CFString const**)` | — | 1. `__CTFont const*`<br>2. `__CFString const**` |
+| `0x1001024ac` | 340 | C++ function | hidden | `GetFontsWithStringEncodingErrors(bool)` | — | 1. `bool` |
+| `0x100102600` | 2,052 | C++ function | file-local | `GetFontsWithStringEncodingErrorsRegardlessOfOSVersion()` | — | none |
+| `0x100102e04` | 132 | C++ function | hidden | `FSLM_CTFontGetStringEncoding(__CTFont const*)` | — | 1. `__CTFont const*` |
+| `0x100102e88` | 56 | C++ function | hidden | `IsValidLanguageForFontName(__CFString const*)` | — | 1. `__CFString const*` |
+| `0x100102ec0` | 352 | C++ function | hidden | `IsValidLanguageForFontName(__CFString const*, NSArray<NSString*>*)` | — | 1. `__CFString const*`<br>2. `NSArray<NSString*>*` |
+| `0x100103020` | 152 | C++ function | file-local | `GetCanonicalLanguageIdentiferFromLanguage(__CFString const*)` | — | 1. `__CFString const*` |
+| `0x1001030b8` | 128 | C++ function | hidden | `GetTextEncodingFromEFontID(short)` | — | 1. `short` |
+| `0x100103138` | 164 | C++ function | hidden | `GetTextEncodingFromEFontName(FinUString const&, short)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `short` |
+| `0x1001031dc` | 1,064 | constructor | hidden | `fcdlg::FinMessageBoxWithSuppression::FinMessageBoxWithSuppression(EngineInterface::GeneralMessageBox const*)` | none (constructor) | 1. `EngineInterface::GeneralMessageBox const*` |
+| `0x100103604` | 84 | destructor | hidden | `fcdlg::FinMessageBoxWithSuppression::~FinMessageBoxWithSuppression()` | none (destructor) | none |
+| `0x100103658` | 196 | method | hidden | `fcdlg::FinMessageBoxWithSuppression::Start(EngineInterface::DialogData*)` | — | 1. `EngineInterface::DialogData*` |
+| `0x10010371c` | 72 | method | hidden | `fcdlg::FinMessageBoxWithSuppression::doFinHelp() const` | — | none<br>qualifier `const` |
+| `0x100103764` | 4,448 | C++ function | hidden | `InitApp()` | — | none |
+| `0x1001048c4` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x100104960` | 140 | C++ function | hidden | `MySleepCallback(void*, unsigned int, unsigned int, void*)` | — | 1. `void*`<br>2. `unsigned int`<br>3. `unsigned int`<br>4. `void*` |
+| `0x1001049ec` | 56 | C++ function | file-local | `MyRegisteredFontsChangedNotificationCallback(__CFNotificationCenter*, void*, __CFString const*, void const*, __CFDictionary const*)` | — | 1. `__CFNotificationCenter*`<br>2. `void*`<br>3. `__CFString const*`<br>4. `void const*`<br>5. `__CFDictionary const*` |
+| `0x100104a24` | 64 | C++ function | hidden | `DoInitialMovableModals()` | — | none |
+| `0x100104a64` | 204 | C++ function | hidden | `DoStartupAction()` | — | none |
+| `0x100104b30` | 212 | C++ function | hidden | `InitPlugins(bool)` | — | 1. `bool` |
+| `0x100104c04` | 24 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100104c1c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100104c2c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100104c3c` | 12 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100104c48` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — |
+| `0x100104c50` | 8 | C function | file-local | `_OUTLINED_FUNCTION_5` | — | — |
+| `0x100104c58` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` | — | — |
+| `0x100104c60` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` | — | — |
+| `0x100104c68` | 8 | C function | file-local | `_OUTLINED_FUNCTION_8` | — | — |
+| `0x100104c70` | 12 | C function | file-local | `_OUTLINED_FUNCTION_9` | — | — |
+| `0x100104c7c` | 620 | static initializer | file-local | `__GLOBAL__sub_I_INITAPP.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 7, file-local 8 |
 | Main owners | (unqualified) 8, `EGraphicsPath` 4, `PATHSTUFF` 3 |
 | Cold parts at the end of the code | 5 (244 bytes) |
+| Signatures | parameter types for 8, return types for 3; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 22 |
 | Data bytes | 0 exact, plus at most 360 more |
 | Exception tables | 4 (332 bytes) |
@@ -21,23 +22,23 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100176774` | 4,536 | method | hidden | `EGraphicsPath::FillPath(short, short, bool, int, int, EROTATION const&, EROTATION const&, EPOINT const&, bool, bool, PATHMODE_HITTEST, FINHITTEST*)` |
-| `0x10017792c` | 96 | method | hidden | `EGraphicsPath::OnFillGotoOrigin(EROTATION const&, PATHSTUFF&)` |
-| `0x10017798c` | 196 | method | hidden | `EGraphicsPath::OnFillClosePath(short, DPOINT const&, DPOINT const&, PATHMODE_HITTEST, FINHITTEST*)` |
-| `0x100177a50` | 672 | method | hidden | `EGraphicsPath::OnFillDrawChar(bool&, short&, DPOINT&, DPOINT const&, DPOINT&, egraf::EGraphicsContext&, unsigned int, short, short, int, int, EROTATION const&, bool, bool, PATHMODE_HITTEST, FINHITTEST*)` |
-| `0x100177cf0` | 124 | method | hidden | `PATHSTUFF::DoEndPath(short, bool, bool, bool)` |
-| `0x100177d6c` | 160 | constructor | hidden | `PATHSTUFF::PATHSTUFF()` |
-| `0x100177e0c` | 140 | destructor | hidden | `PATHSTUFF::~PATHSTUFF()` |
-| `0x100177e98` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100177ea8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100177eb8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100177ec8` | 12 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100177ed4` | 20 | C function | file-local | `_OUTLINED_FUNCTION_4` |
-| `0x100177ee8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_5` |
-| `0x100177ef0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` |
-| `0x100177ef8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FILLPATH.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100176774` | 4,536 | method | hidden | `EGraphicsPath::FillPath(short, short, bool, int, int, EROTATION const&, EROTATION const&, EPOINT const&, bool, bool, PATHMODE_HITTEST, FINHITTEST*)` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `int`<br>5. `int`<br>6. `EROTATION const&`<br>7. `EROTATION const&`<br>8. `EPOINT const&`<br>9. `bool`<br>10. `bool`<br>11. `PATHMODE_HITTEST`<br>12. `FINHITTEST*` |
+| `0x10017792c` | 96 | method | hidden | `EGraphicsPath::OnFillGotoOrigin(EROTATION const&, PATHSTUFF&)` | — | 1. `EROTATION const&`<br>2. `PATHSTUFF&` |
+| `0x10017798c` | 196 | method | hidden | `EGraphicsPath::OnFillClosePath(short, DPOINT const&, DPOINT const&, PATHMODE_HITTEST, FINHITTEST*)` | — | 1. `short`<br>2. `DPOINT const&`<br>3. `DPOINT const&`<br>4. `PATHMODE_HITTEST`<br>5. `FINHITTEST*` |
+| `0x100177a50` | 672 | method | hidden | `EGraphicsPath::OnFillDrawChar(bool&, short&, DPOINT&, DPOINT const&, DPOINT&, egraf::EGraphicsContext&, unsigned int, short, short, int, int, EROTATION const&, bool, bool, PATHMODE_HITTEST, FINHITTEST*)` | — | 1. `bool&`<br>2. `short&`<br>3. `DPOINT&`<br>4. `DPOINT const&`<br>5. `DPOINT&`<br>6. `egraf::EGraphicsContext&`<br>7. `unsigned int`<br>8. `short`<br>9. `short`<br>10. `int`<br>11. `int`<br>12. `EROTATION const&`<br>13. `bool`<br>14. `bool`<br>15. `PATHMODE_HITTEST`<br>16. `FINHITTEST*` |
+| `0x100177cf0` | 124 | method | hidden | `PATHSTUFF::DoEndPath(short, bool, bool, bool)` | — | 1. `short`<br>2. `bool`<br>3. `bool`<br>4. `bool` |
+| `0x100177d6c` | 160 | constructor | hidden | `PATHSTUFF::PATHSTUFF()` | none (constructor) | none |
+| `0x100177e0c` | 140 | destructor | hidden | `PATHSTUFF::~PATHSTUFF()` | none (destructor) | none |
+| `0x100177e98` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100177ea8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100177eb8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100177ec8` | 12 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100177ed4` | 20 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — |
+| `0x100177ee8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_5` | — | — |
+| `0x100177ef0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` | — | — |
+| `0x100177ef8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FILLPATH.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

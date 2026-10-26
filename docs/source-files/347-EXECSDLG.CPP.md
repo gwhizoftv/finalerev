@@ -13,6 +13,7 @@
 | Linkage | hidden 1, file-local 2 |
 | Main owners | `edlg` 2, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 3, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 22 |
 | Data bytes | 0 exact, plus at most 360 more |
 | Exception tables | 0 (0 bytes) |
@@ -21,11 +22,11 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10060943c` | 128 | namespace function | hidden | `edlg::ExecutableShapeDesignerDialog(EWND, short, EXECSHAPE&)` |
-| `0x1006094bc` | 1,636 | namespace function | file-local | `edlg::ExecutableShapeDesignerBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x100609b20` | 592 | static initializer | file-local | `__GLOBAL__sub_I_EXECSDLG.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10060943c` | 128 | namespace function | hidden | `edlg::ExecutableShapeDesignerDialog(EWND, short, EXECSHAPE&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `EXECSHAPE&` |
+| `0x1006094bc` | 1,636 | namespace function | file-local | `edlg::ExecutableShapeDesignerBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x100609b20` | 592 | static initializer | file-local | `__GLOBAL__sub_I_EXECSDLG.CPP` | `void` | none |
 
 ## Data in binary order
 

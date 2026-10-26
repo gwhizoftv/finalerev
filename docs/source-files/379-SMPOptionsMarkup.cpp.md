@@ -13,6 +13,7 @@
 | Linkage | hidden 33, file-local 5 |
 | Main owners | `SMP_OPTIONS` 29, `std::__1` 4, `SMPOptionsTags` 2, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 34, return types for 5; see [record layouts](record-layouts.md) |
 | Data placed here | 4 objects: qualified variable 3, static member 1 |
 | Data bytes | 0 exact, plus at most 105 more |
 | Exception tables | 17 (872 bytes) |
@@ -21,46 +22,46 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10066df38` | 1,460 | constructor | hidden | `SMPOptionsTags::SMPOptionsTags()` |
-| `0x10066e4ec` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x10066e588` | 80 | method | hidden | `SMPOptionsTags::GetInstance()` |
-| `0x10066e5d8` | 68 | method | hidden | `SMP_OPTIONS::GetSMPOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x10066e61c` | 44 | method | hidden | `SMP_OPTIONS::SetSoloStaff(SMP_OPTIONS&, MarkupElement const&)` |
-| `0x10066e648` | 44 | method | hidden | `SMP_OPTIONS::SetSoloInst(SMP_OPTIONS&, MarkupElement const&)` |
-| `0x10066e674` | 12 | method | hidden | `SMP_OPTIONS::SetIaEnabled(SMP_OPTIONS&, MarkupElement const&)` |
-| `0x10066e680` | 12 | method | hidden | `SMP_OPTIONS::SetIncludeMusFile(SMP_OPTIONS&, MarkupElement const&)` |
-| `0x10066e68c` | 12 | method | hidden | `SMP_OPTIONS::SetIsAssessable(SMP_OPTIONS&, MarkupElement const&)` |
-| `0x10066e698` | 12 | method | hidden | `SMP_OPTIONS::SetIncludeAudio(SMP_OPTIONS&, MarkupElement const&)` |
-| `0x10066e6a4` | 12 | method | hidden | `SMP_OPTIONS::SetUseLinkedPartsForSmInsts(SMP_OPTIONS&, MarkupElement const&)` |
-| `0x10066e6b0` | 44 | method | hidden | `SMP_OPTIONS::SetPartIDForDisplay(SMP_OPTIONS&, MarkupElement const&)` |
-| `0x10066e6dc` | 64 | method | hidden | `SMP_OPTIONS::SetAccomp(SMP_OPTIONS&, MarkupElement const&)` |
-| `0x10066e71c` | 88 | method | hidden | `SMP_OPTIONS::SetSmInstName(SMP_OPTIONS&, MarkupElement const&)` |
-| `0x10066e774` | 88 | method | hidden | `SMP_OPTIONS::SetTitle(SMP_OPTIONS&, MarkupElement const&)` |
-| `0x10066e7cc` | 88 | method | hidden | `SMP_OPTIONS::SetComposer(SMP_OPTIONS&, MarkupElement const&)` |
-| `0x10066e824` | 88 | method | hidden | `SMP_OPTIONS::SetCopyright(SMP_OPTIONS&, MarkupElement const&)` |
-| `0x10066e87c` | 1,200 | method | hidden | `SMP_OPTIONS::CreateMarkupMap()` |
-| `0x10066ed2c` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(SMP_OPTIONS&, MarkupElement const&)>>>::~map()` |
-| `0x10066ed54` | 480 | method | hidden | `SMP_OPTIONS::CreateSMPOptions(MarkupElement const&, void*)` |
-| `0x10066ef34` | 140 | method | hidden | `SMP_OPTIONS::Exist()` |
-| `0x10066efc0` | 200 | method | hidden | `SMP_OPTIONS::Load()` |
-| `0x10066f088` | 220 | method | hidden | `SMP_OPTIONS::Save()` |
-| `0x10066f164` | 92 | method | hidden | `SMP_OPTIONS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` |
-| `0x10066f1c0` | 1,012 | method | hidden | `SMP_OPTIONS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` |
-| `0x10066f5b4` | 236 | method | hidden | `SMP_OPTIONS::ResetDefaults()` |
-| `0x10066f6a0` | 72 | method | hidden | `SMP_OPTIONS::LoadSMStrings()` |
-| `0x10066f6e8` | 328 | method | hidden | `SMP_OPTIONS::LoadSMString(short, FinUString&)` |
-| `0x10066f830` | 72 | method | hidden | `SMP_OPTIONS::SaveSMStrings()` |
-| `0x10066f878` | 200 | method | hidden | `SMP_OPTIONS::SaveSMString(short, FinUString const&)` |
-| `0x10066f940` | 208 | constructor | hidden | `SMP_OPTIONS::SMP_OPTIONS(char const*)` |
-| `0x10066fa10` | 96 | destructor | hidden | `SMP_OPTIONS::~SMP_OPTIONS()` |
-| `0x10066fa70` | 224 | constructor | hidden | `SMP_OPTIONS::SMP_OPTIONS()` |
-| `0x10066fb50` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
-| `0x10066fbf4` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
-| `0x10066fc60` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
-| `0x10066fcac` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
-| `0x10066fd2c` | 184 | static initializer | file-local | `__GLOBAL__sub_I_SMPOptionsMarkup.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10066df38` | 1,460 | constructor | hidden | `SMPOptionsTags::SMPOptionsTags()` | none (constructor) | none |
+| `0x10066e4ec` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x10066e588` | 80 | method | hidden | `SMPOptionsTags::GetInstance()` | — | none |
+| `0x10066e5d8` | 68 | method | hidden | `SMP_OPTIONS::GetSMPOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x10066e61c` | 44 | method | hidden | `SMP_OPTIONS::SetSoloStaff(SMP_OPTIONS&, MarkupElement const&)` | — | 1. `SMP_OPTIONS&`<br>2. `MarkupElement const&` |
+| `0x10066e648` | 44 | method | hidden | `SMP_OPTIONS::SetSoloInst(SMP_OPTIONS&, MarkupElement const&)` | — | 1. `SMP_OPTIONS&`<br>2. `MarkupElement const&` |
+| `0x10066e674` | 12 | method | hidden | `SMP_OPTIONS::SetIaEnabled(SMP_OPTIONS&, MarkupElement const&)` | — | 1. `SMP_OPTIONS&`<br>2. `MarkupElement const&` |
+| `0x10066e680` | 12 | method | hidden | `SMP_OPTIONS::SetIncludeMusFile(SMP_OPTIONS&, MarkupElement const&)` | — | 1. `SMP_OPTIONS&`<br>2. `MarkupElement const&` |
+| `0x10066e68c` | 12 | method | hidden | `SMP_OPTIONS::SetIsAssessable(SMP_OPTIONS&, MarkupElement const&)` | — | 1. `SMP_OPTIONS&`<br>2. `MarkupElement const&` |
+| `0x10066e698` | 12 | method | hidden | `SMP_OPTIONS::SetIncludeAudio(SMP_OPTIONS&, MarkupElement const&)` | — | 1. `SMP_OPTIONS&`<br>2. `MarkupElement const&` |
+| `0x10066e6a4` | 12 | method | hidden | `SMP_OPTIONS::SetUseLinkedPartsForSmInsts(SMP_OPTIONS&, MarkupElement const&)` | — | 1. `SMP_OPTIONS&`<br>2. `MarkupElement const&` |
+| `0x10066e6b0` | 44 | method | hidden | `SMP_OPTIONS::SetPartIDForDisplay(SMP_OPTIONS&, MarkupElement const&)` | — | 1. `SMP_OPTIONS&`<br>2. `MarkupElement const&` |
+| `0x10066e6dc` | 64 | method | hidden | `SMP_OPTIONS::SetAccomp(SMP_OPTIONS&, MarkupElement const&)` | — | 1. `SMP_OPTIONS&`<br>2. `MarkupElement const&` |
+| `0x10066e71c` | 88 | method | hidden | `SMP_OPTIONS::SetSmInstName(SMP_OPTIONS&, MarkupElement const&)` | — | 1. `SMP_OPTIONS&`<br>2. `MarkupElement const&` |
+| `0x10066e774` | 88 | method | hidden | `SMP_OPTIONS::SetTitle(SMP_OPTIONS&, MarkupElement const&)` | — | 1. `SMP_OPTIONS&`<br>2. `MarkupElement const&` |
+| `0x10066e7cc` | 88 | method | hidden | `SMP_OPTIONS::SetComposer(SMP_OPTIONS&, MarkupElement const&)` | — | 1. `SMP_OPTIONS&`<br>2. `MarkupElement const&` |
+| `0x10066e824` | 88 | method | hidden | `SMP_OPTIONS::SetCopyright(SMP_OPTIONS&, MarkupElement const&)` | — | 1. `SMP_OPTIONS&`<br>2. `MarkupElement const&` |
+| `0x10066e87c` | 1,200 | method | hidden | `SMP_OPTIONS::CreateMarkupMap()` | — | none |
+| `0x10066ed2c` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(SMP_OPTIONS&, MarkupElement const&)>>>::~map()` | — | — |
+| `0x10066ed54` | 480 | method | hidden | `SMP_OPTIONS::CreateSMPOptions(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
+| `0x10066ef34` | 140 | method | hidden | `SMP_OPTIONS::Exist()` | — | none |
+| `0x10066efc0` | 200 | method | hidden | `SMP_OPTIONS::Load()` | — | none |
+| `0x10066f088` | 220 | method | hidden | `SMP_OPTIONS::Save()` | — | none |
+| `0x10066f164` | 92 | method | hidden | `SMP_OPTIONS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&` |
+| `0x10066f1c0` | 1,012 | method | hidden | `SMP_OPTIONS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>qualifier `const` |
+| `0x10066f5b4` | 236 | method | hidden | `SMP_OPTIONS::ResetDefaults()` | — | none |
+| `0x10066f6a0` | 72 | method | hidden | `SMP_OPTIONS::LoadSMStrings()` | — | none |
+| `0x10066f6e8` | 328 | method | hidden | `SMP_OPTIONS::LoadSMString(short, FinUString&)` | — | 1. `short`<br>2. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x10066f830` | 72 | method | hidden | `SMP_OPTIONS::SaveSMStrings()` | — | none |
+| `0x10066f878` | 200 | method | hidden | `SMP_OPTIONS::SaveSMString(short, FinUString const&)` | — | 1. `short`<br>2. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x10066f940` | 208 | constructor | hidden | `SMP_OPTIONS::SMP_OPTIONS(char const*)` | none (constructor) | 1. `char const*` |
+| `0x10066fa10` | 96 | destructor | hidden | `SMP_OPTIONS::~SMP_OPTIONS()` | none (destructor) | none |
+| `0x10066fa70` | 224 | constructor | hidden | `SMP_OPTIONS::SMP_OPTIONS()` | none (constructor) | none |
+| `0x10066fb50` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — |
+| `0x10066fbf4` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — |
+| `0x10066fc60` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(SMP_OPTIONS&, MarkupElement const&)>, void*>>>>::~unique_ptr()` | — | — |
+| `0x10066fcac` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x10066fd2c` | 184 | static initializer | file-local | `__GLOBAL__sub_I_SMPOptionsMarkup.cpp` | `void` | none |
 
 ## Data in binary order
 

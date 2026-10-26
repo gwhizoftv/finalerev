@@ -13,6 +13,7 @@
 | Linkage | hidden 380, file-local 5 |
 | Main owners | `NumericGlobalHandler` 372, `fcdlg::FCSimpleTupletDialog` 8, (unqualified) 5 |
 | Cold parts at the end of the code | 610 (21,960 bytes) |
+| Signatures | parameter types for 381, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 25 objects: file-local static 22, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 671 exact, plus at most 360 more |
 | Exception tables | 360 (12,920 bytes) |
@@ -21,393 +22,393 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100a054a8` | 60 | constructor | hidden | `fcdlg::FCSimpleTupletDialog::FCSimpleTupletDialog(EWND)` |
-| `0x100a054e4` | 8 | method | hidden | `fcdlg::FCSimpleTupletDialog::OnWM_COMMAND(int, int, long, long)` |
-| `0x100a054ec` | 16 | method | hidden | `fcdlg::FCSimpleTupletDialog::Init(TupletDef&)` |
-| `0x100a054fc` | 320 | method | hidden | `fcdlg::FCSimpleTupletDialog::OnInitDialog()` |
-| `0x100a0563c` | 152 | method | hidden | `fcdlg::FCSimpleTupletDialog::DurToOffset(int)` |
-| `0x100a056d4` | 540 | method | hidden | `fcdlg::FCSimpleTupletDialog::OnOK()` |
-| `0x100a058f0` | 100 | method | hidden | `fcdlg::FCSimpleTupletDialog::OnCancel()` |
-| `0x100a05954` | 8 | method | hidden | `fcdlg::FCSimpleTupletDialog::SaveAsDefault()` |
-| `0x100a0595c` | 812 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal01Inci0(OTHERBLOCK&)` |
-| `0x100a05c88` | 908 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal01Inci0(OTHERBLOCK const&)` |
-| `0x100a06014` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal02Inci0(OTHERBLOCK&)` |
-| `0x100a060fc` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal02Inci0(OTHERBLOCK const&)` |
-| `0x100a06200` | 820 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal03Inci0(OTHERBLOCK&)` |
-| `0x100a06534` | 916 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal03Inci0(OTHERBLOCK const&)` |
-| `0x100a068c8` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal04Inci0(OTHERBLOCK&)` |
-| `0x100a06a00` | 332 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal04Inci0(OTHERBLOCK const&)` |
-| `0x100a06b4c` | 824 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal05Inci0(OTHERBLOCK&)` |
-| `0x100a06e84` | 920 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal05Inci0(OTHERBLOCK const&)` |
-| `0x100a0721c` | 200 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal06Inci0(OTHERBLOCK&)` |
-| `0x100a072e4` | 224 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal06Inci0(OTHERBLOCK const&)` |
-| `0x100a073c4` | 216 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal07Inci0(OTHERBLOCK&)` |
-| `0x100a0749c` | 256 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal07Inci0(OTHERBLOCK const&)` |
-| `0x100a0759c` | 204 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal08Inci0(OTHERBLOCK&)` |
-| `0x100a07668` | 232 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal08Inci0(OTHERBLOCK const&)` |
-| `0x100a07750` | 408 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal09Inci0(OTHERBLOCK&)` |
-| `0x100a078e8` | 496 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal09Inci0(OTHERBLOCK const&)` |
-| `0x100a07ad8` | 612 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal10Inci0(OTHERBLOCK&)` |
-| `0x100a07d3c` | 720 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal10Inci0(OTHERBLOCK const&)` |
-| `0x100a0800c` | 204 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal11Inci0(OTHERBLOCK&)` |
-| `0x100a080d8` | 248 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal11Inci0(OTHERBLOCK const&)` |
-| `0x100a081d0` | 844 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal12Inci0(OTHERBLOCK&)` |
-| `0x100a0851c` | 720 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal12Inci0(OTHERBLOCK const&)` |
-| `0x100a087ec` | 200 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal12Inci1(OTHERBLOCK&)` |
-| `0x100a088b4` | 220 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal12Inci1(OTHERBLOCK const&)` |
-| `0x100a08990` | 808 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal13Inci0(OTHERBLOCK&)` |
-| `0x100a08cb8` | 928 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal13Inci0(OTHERBLOCK const&)` |
-| `0x100a09058` | 800 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal14Inci0(OTHERBLOCK&)` |
-| `0x100a09378` | 900 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal14Inci0(OTHERBLOCK const&)` |
-| `0x100a096fc` | 596 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal15Inci0(OTHERBLOCK&)` |
-| `0x100a09950` | 724 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal15Inci0(OTHERBLOCK const&)` |
-| `0x100a09c24` | 436 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal16Inci0(OTHERBLOCK&)` |
-| `0x100a09dd8` | 508 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal16Inci0(OTHERBLOCK const&)` |
-| `0x100a09fd4` | 416 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal17Inci0(OTHERBLOCK&)` |
-| `0x100a0a174` | 508 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal17Inci0(OTHERBLOCK const&)` |
-| `0x100a0a370` | 484 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal18Inci0(OTHERBLOCK&)` |
-| `0x100a0a554` | 504 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal18Inci0(OTHERBLOCK const&)` |
-| `0x100a0a74c` | 444 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal18Inci1(OTHERBLOCK&)` |
-| `0x100a0a908` | 512 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal18Inci1(OTHERBLOCK const&)` |
-| `0x100a0ab08` | 204 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal18Inci2(OTHERBLOCK&)` |
-| `0x100a0abd4` | 224 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal18Inci2(OTHERBLOCK const&)` |
-| `0x100a0acb4` | 624 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal19Inci0(OTHERBLOCK&)` |
-| `0x100a0af24` | 724 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal19Inci0(OTHERBLOCK const&)` |
-| `0x100a0b1f8` | 608 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal20Inci0(OTHERBLOCK&)` |
-| `0x100a0b458` | 700 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal20Inci0(OTHERBLOCK const&)` |
-| `0x100a0b714` | 804 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal21Inci0(OTHERBLOCK&)` |
-| `0x100a0ba38` | 900 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal21Inci0(OTHERBLOCK const&)` |
-| `0x100a0bdbc` | 636 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal22Inci0(OTHERBLOCK&)` |
-| `0x100a0c038` | 716 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal22Inci0(OTHERBLOCK const&)` |
-| `0x100a0c304` | 808 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal23Inci0(OTHERBLOCK&)` |
-| `0x100a0c62c` | 912 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal23Inci0(OTHERBLOCK const&)` |
-| `0x100a0c9bc` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal25Inci0(OTHERBLOCK&)` |
-| `0x100a0ca98` | 256 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal25Inci0(OTHERBLOCK const&)` |
-| `0x100a0cb98` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal25Inci1(OTHERBLOCK&)` |
-| `0x100a0cc74` | 256 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal25Inci1(OTHERBLOCK const&)` |
-| `0x100a0cd74` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci0(OTHERBLOCK&)` |
-| `0x100a0ceac` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci0(OTHERBLOCK const&)` |
-| `0x100a0cff0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci1(OTHERBLOCK&)` |
-| `0x100a0d128` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci1(OTHERBLOCK const&)` |
-| `0x100a0d26c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci2(OTHERBLOCK&)` |
-| `0x100a0d3a4` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci2(OTHERBLOCK const&)` |
-| `0x100a0d4e8` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci3(OTHERBLOCK&)` |
-| `0x100a0d620` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci3(OTHERBLOCK const&)` |
-| `0x100a0d764` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci4(OTHERBLOCK&)` |
-| `0x100a0d89c` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci4(OTHERBLOCK const&)` |
-| `0x100a0d9e0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci5(OTHERBLOCK&)` |
-| `0x100a0db18` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci5(OTHERBLOCK const&)` |
-| `0x100a0dc5c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci6(OTHERBLOCK&)` |
-| `0x100a0dd94` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci6(OTHERBLOCK const&)` |
-| `0x100a0ded8` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci7(OTHERBLOCK&)` |
-| `0x100a0e010` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci7(OTHERBLOCK const&)` |
-| `0x100a0e154` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci8(OTHERBLOCK&)` |
-| `0x100a0e28c` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci8(OTHERBLOCK const&)` |
-| `0x100a0e3d0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci9(OTHERBLOCK&)` |
-| `0x100a0e508` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci9(OTHERBLOCK const&)` |
-| `0x100a0e64c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci10(OTHERBLOCK&)` |
-| `0x100a0e784` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci10(OTHERBLOCK const&)` |
-| `0x100a0e8c8` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci11(OTHERBLOCK&)` |
-| `0x100a0ea00` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci11(OTHERBLOCK const&)` |
-| `0x100a0eb44` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci12(OTHERBLOCK&)` |
-| `0x100a0ec7c` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci12(OTHERBLOCK const&)` |
-| `0x100a0edc0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci13(OTHERBLOCK&)` |
-| `0x100a0eef8` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci13(OTHERBLOCK const&)` |
-| `0x100a0f03c` | 240 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci14(OTHERBLOCK&)` |
-| `0x100a0f12c` | 244 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci14(OTHERBLOCK const&)` |
-| `0x100a0f220` | 1,016 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal27Inci0(OTHERBLOCK&)` |
-| `0x100a0f618` | 1,128 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal27Inci0(OTHERBLOCK const&)` |
-| `0x100a0fa80` | 192 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal29Inci0(OTHERBLOCK&)` |
-| `0x100a0fb40` | 212 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal29Inci0(OTHERBLOCK const&)` |
-| `0x100a0fc14` | 192 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal30Inci0(OTHERBLOCK&)` |
-| `0x100a0fcd4` | 212 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal30Inci0(OTHERBLOCK const&)` |
-| `0x100a0fda8` | 200 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal31Inci0(OTHERBLOCK&)` |
-| `0x100a0fe70` | 220 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal31Inci0(OTHERBLOCK const&)` |
-| `0x100a0ff4c` | 420 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal34Inci0(OTHERBLOCK&)` |
-| `0x100a100f0` | 492 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal34Inci0(OTHERBLOCK const&)` |
-| `0x100a102dc` | 228 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal35Inci0(OTHERBLOCK&)` |
-| `0x100a103c0` | 268 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal35Inci0(OTHERBLOCK const&)` |
-| `0x100a104cc` | 440 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal36Inci0(OTHERBLOCK&)` |
-| `0x100a10684` | 536 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal36Inci0(OTHERBLOCK const&)` |
-| `0x100a1089c` | 424 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal37Inci0(OTHERBLOCK&)` |
-| `0x100a10a44` | 528 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal37Inci0(OTHERBLOCK const&)` |
-| `0x100a10c54` | 412 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal38Inci0(OTHERBLOCK&)` |
-| `0x100a10df0` | 496 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal38Inci0(OTHERBLOCK const&)` |
-| `0x100a10fe0` | 980 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal39Inci0(OTHERBLOCK&)` |
-| `0x100a113b4` | 1,064 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal39Inci0(OTHERBLOCK const&)` |
-| `0x100a117dc` | 840 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal41Inci0(OTHERBLOCK&)` |
-| `0x100a11b24` | 928 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal41Inci0(OTHERBLOCK const&)` |
-| `0x100a11ec4` | 304 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal41Inci1(OTHERBLOCK&)` |
-| `0x100a11ff4` | 288 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal41Inci1(OTHERBLOCK const&)` |
-| `0x100a12114` | 908 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal41Inci2(OTHERBLOCK&)` |
-| `0x100a124a0` | 952 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal41Inci2(OTHERBLOCK const&)` |
-| `0x100a12858` | 208 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal42Inci0(OTHERBLOCK&)` |
-| `0x100a12928` | 248 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal42Inci0(OTHERBLOCK const&)` |
-| `0x100a12a20` | 484 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal43Inci0(OTHERBLOCK&)` |
-| `0x100a12c04` | 500 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal43Inci0(OTHERBLOCK const&)` |
-| `0x100a12df8` | 1,256 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal44Inci0(OTHERBLOCK&)` |
-| `0x100a132e0` | 1,348 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal44Inci0(OTHERBLOCK const&)` |
-| `0x100a13824` | 492 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal45Inci0(OTHERBLOCK&)` |
-| `0x100a13a10` | 596 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal45Inci0(OTHERBLOCK const&)` |
-| `0x100a13c64` | 452 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal46Inci0(OTHERBLOCK&)` |
-| `0x100a13e28` | 476 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal46Inci0(OTHERBLOCK const&)` |
-| `0x100a14004` | 244 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal47Inci0(OTHERBLOCK&)` |
-| `0x100a140f8` | 332 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal47Inci0(OTHERBLOCK const&)` |
-| `0x100a14244` | 304 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal48Inci0(OTHERBLOCK&)` |
-| `0x100a14374` | 256 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal48Inci0(OTHERBLOCK const&)` |
-| `0x100a14474` | 256 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal48Inci1(OTHERBLOCK&)` |
-| `0x100a14574` | 256 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal48Inci1(OTHERBLOCK const&)` |
-| `0x100a14674` | 304 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal48Inci2(OTHERBLOCK&)` |
-| `0x100a147a4` | 256 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal48Inci2(OTHERBLOCK const&)` |
-| `0x100a148a4` | 248 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal48Inci3(OTHERBLOCK&)` |
-| `0x100a1499c` | 248 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal48Inci3(OTHERBLOCK const&)` |
-| `0x100a14a94` | 288 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal48Inci4(OTHERBLOCK&)` |
-| `0x100a14bb4` | 268 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal48Inci4(OTHERBLOCK const&)` |
-| `0x100a14cc0` | 288 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal48Inci5(OTHERBLOCK&)` |
-| `0x100a14de0` | 268 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal48Inci5(OTHERBLOCK const&)` |
-| `0x100a14eec` | 248 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal48Inci6(OTHERBLOCK&)` |
-| `0x100a14fe4` | 280 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal48Inci6(OTHERBLOCK const&)` |
-| `0x100a150fc` | 240 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal50Inci0(OTHERBLOCK&)` |
-| `0x100a151ec` | 304 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal50Inci0(OTHERBLOCK const&)` |
-| `0x100a1531c` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal51Inci0(OTHERBLOCK&)` |
-| `0x100a15404` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal51Inci0(OTHERBLOCK const&)` |
-| `0x100a15508` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal52Inci0(OTHERBLOCK&)` |
-| `0x100a15640` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal52Inci0(OTHERBLOCK const&)` |
-| `0x100a15784` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal52Inci1(OTHERBLOCK&)` |
-| `0x100a158bc` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal52Inci1(OTHERBLOCK const&)` |
-| `0x100a15a00` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal53Inci0(OTHERBLOCK&)` |
-| `0x100a15ae8` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal53Inci0(OTHERBLOCK const&)` |
-| `0x100a15bec` | 236 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal53Inci1(OTHERBLOCK&)` |
-| `0x100a15cd8` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal53Inci1(OTHERBLOCK const&)` |
-| `0x100a15ddc` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal55Inci0(OTHERBLOCK&)` |
-| `0x100a15ebc` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal55Inci0(OTHERBLOCK const&)` |
-| `0x100a16000` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal55Inci1(OTHERBLOCK&)` |
-| `0x100a160e0` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal55Inci1(OTHERBLOCK const&)` |
-| `0x100a16224` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal55Inci2(OTHERBLOCK&)` |
-| `0x100a16304` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal55Inci2(OTHERBLOCK const&)` |
-| `0x100a16448` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal55Inci3(OTHERBLOCK&)` |
-| `0x100a16528` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal55Inci3(OTHERBLOCK const&)` |
-| `0x100a1666c` | 208 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal55Inci4(OTHERBLOCK&)` |
-| `0x100a1673c` | 244 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal55Inci4(OTHERBLOCK const&)` |
-| `0x100a16830` | 444 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal57Inci0(OTHERBLOCK&)` |
-| `0x100a169ec` | 516 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal57Inci0(OTHERBLOCK const&)` |
-| `0x100a16bf0` | 604 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal58Inci0(OTHERBLOCK&)` |
-| `0x100a16e4c` | 696 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal58Inci0(OTHERBLOCK const&)` |
-| `0x100a17104` | 236 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal58Inci1(OTHERBLOCK&)` |
-| `0x100a171f0` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal58Inci1(OTHERBLOCK const&)` |
-| `0x100a172f4` | 416 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal59Inci0(OTHERBLOCK&)` |
-| `0x100a17494` | 524 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal59Inci0(OTHERBLOCK const&)` |
-| `0x100a176a0` | 320 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal60Inci0(OTHERBLOCK&)` |
-| `0x100a177e0` | 352 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal60Inci0(OTHERBLOCK const&)` |
-| `0x100a17940` | 320 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal61Inci0(OTHERBLOCK&)` |
-| `0x100a17a80` | 352 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal61Inci0(OTHERBLOCK const&)` |
-| `0x100a17be0` | 484 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal62Inci0(OTHERBLOCK&)` |
-| `0x100a17dc4` | 564 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal62Inci0(OTHERBLOCK const&)` |
-| `0x100a17ff8` | 648 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal64Inci0(OTHERBLOCK&)` |
-| `0x100a18280` | 724 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal64Inci0(OTHERBLOCK const&)` |
-| `0x100a18554` | 484 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal65Inci0(OTHERBLOCK&)` |
-| `0x100a18738` | 564 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal65Inci0(OTHERBLOCK const&)` |
-| `0x100a1896c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal66Inci0(OTHERBLOCK&)` |
-| `0x100a18aa4` | 332 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal66Inci0(OTHERBLOCK const&)` |
-| `0x100a18bf0` | 620 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal67Inci0(OTHERBLOCK&)` |
-| `0x100a18e5c` | 704 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal67Inci0(OTHERBLOCK const&)` |
-| `0x100a1911c` | 416 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal68Inci0(OTHERBLOCK&)` |
-| `0x100a192bc` | 492 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal68Inci0(OTHERBLOCK const&)` |
-| `0x100a194a8` | 600 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal69Inci0(OTHERBLOCK&)` |
-| `0x100a19700` | 756 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal69Inci0(OTHERBLOCK const&)` |
-| `0x100a199f4` | 228 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal70Inci0(OTHERBLOCK&)` |
-| `0x100a19ad8` | 256 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal70Inci0(OTHERBLOCK const&)` |
-| `0x100a19bd8` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal71Inci0(OTHERBLOCK&)` |
-| `0x100a19cc0` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal71Inci0(OTHERBLOCK const&)` |
-| `0x100a19dc4` | 204 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal72Inci0(OTHERBLOCK&)` |
-| `0x100a19e90` | 232 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal72Inci0(OTHERBLOCK const&)` |
-| `0x100a19f78` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal72Inci1(OTHERBLOCK&)` |
-| `0x100a1a058` | 244 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal72Inci1(OTHERBLOCK const&)` |
-| `0x100a1a14c` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal73Inci0(OTHERBLOCK&)` |
-| `0x100a1a22c` | 252 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal73Inci0(OTHERBLOCK const&)` |
-| `0x100a1a328` | 192 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal73Inci1(OTHERBLOCK&)` |
-| `0x100a1a3e8` | 212 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal73Inci1(OTHERBLOCK const&)` |
-| `0x100a1a4bc` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal74Inci0(OTHERBLOCK&)` |
-| `0x100a1a59c` | 252 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal74Inci0(OTHERBLOCK const&)` |
-| `0x100a1a698` | 424 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci0(OTHERBLOCK&)` |
-| `0x100a1a840` | 496 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci0(OTHERBLOCK const&)` |
-| `0x100a1aa30` | 200 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci1(OTHERBLOCK&)` |
-| `0x100a1aaf8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci1(OTHERBLOCK const&)` |
-| `0x100a1abdc` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci2(OTHERBLOCK&)` |
-| `0x100a1acb8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci2(OTHERBLOCK const&)` |
-| `0x100a1ad9c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci3(OTHERBLOCK&)` |
-| `0x100a1ae78` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci3(OTHERBLOCK const&)` |
-| `0x100a1af5c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci4(OTHERBLOCK&)` |
-| `0x100a1b038` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci4(OTHERBLOCK const&)` |
-| `0x100a1b11c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci5(OTHERBLOCK&)` |
-| `0x100a1b1f8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci5(OTHERBLOCK const&)` |
-| `0x100a1b2dc` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci6(OTHERBLOCK&)` |
-| `0x100a1b3b8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci6(OTHERBLOCK const&)` |
-| `0x100a1b49c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci7(OTHERBLOCK&)` |
-| `0x100a1b578` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci7(OTHERBLOCK const&)` |
-| `0x100a1b65c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci8(OTHERBLOCK&)` |
-| `0x100a1b738` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci8(OTHERBLOCK const&)` |
-| `0x100a1b81c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci9(OTHERBLOCK&)` |
-| `0x100a1b8f8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci9(OTHERBLOCK const&)` |
-| `0x100a1b9dc` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci10(OTHERBLOCK&)` |
-| `0x100a1bab8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci10(OTHERBLOCK const&)` |
-| `0x100a1bb9c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci11(OTHERBLOCK&)` |
-| `0x100a1bc78` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci11(OTHERBLOCK const&)` |
-| `0x100a1bd5c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci12(OTHERBLOCK&)` |
-| `0x100a1be38` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci12(OTHERBLOCK const&)` |
-| `0x100a1bf1c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci13(OTHERBLOCK&)` |
-| `0x100a1bff8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci13(OTHERBLOCK const&)` |
-| `0x100a1c0dc` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci14(OTHERBLOCK&)` |
-| `0x100a1c1b8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci14(OTHERBLOCK const&)` |
-| `0x100a1c29c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci15(OTHERBLOCK&)` |
-| `0x100a1c378` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci15(OTHERBLOCK const&)` |
-| `0x100a1c45c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci16(OTHERBLOCK&)` |
-| `0x100a1c538` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci16(OTHERBLOCK const&)` |
-| `0x100a1c61c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci17(OTHERBLOCK&)` |
-| `0x100a1c6f8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci17(OTHERBLOCK const&)` |
-| `0x100a1c7dc` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci18(OTHERBLOCK&)` |
-| `0x100a1c8b8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci18(OTHERBLOCK const&)` |
-| `0x100a1c99c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci19(OTHERBLOCK&)` |
-| `0x100a1ca78` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci19(OTHERBLOCK const&)` |
-| `0x100a1cb5c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci20(OTHERBLOCK&)` |
-| `0x100a1cc38` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci20(OTHERBLOCK const&)` |
-| `0x100a1cd1c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci21(OTHERBLOCK&)` |
-| `0x100a1cdf8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci21(OTHERBLOCK const&)` |
-| `0x100a1cedc` | 208 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci22(OTHERBLOCK&)` |
-| `0x100a1cfac` | 220 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci22(OTHERBLOCK const&)` |
-| `0x100a1d088` | 816 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal76Inci0(OTHERBLOCK&)` |
-| `0x100a1d3b8` | 928 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal76Inci0(OTHERBLOCK const&)` |
-| `0x100a1d758` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal77Inci0(OTHERBLOCK&)` |
-| `0x100a1d838` | 236 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal77Inci0(OTHERBLOCK const&)` |
-| `0x100a1d924` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal77Inci1(OTHERBLOCK&)` |
-| `0x100a1da04` | 252 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal77Inci1(OTHERBLOCK const&)` |
-| `0x100a1db00` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal77Inci2(OTHERBLOCK&)` |
-| `0x100a1dbe0` | 252 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal77Inci2(OTHERBLOCK const&)` |
-| `0x100a1dcdc` | 248 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal77Inci3(OTHERBLOCK&)` |
-| `0x100a1ddd4` | 276 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal77Inci3(OTHERBLOCK const&)` |
-| `0x100a1dee8` | 192 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal77Inci4(OTHERBLOCK&)` |
-| `0x100a1dfa8` | 212 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal77Inci4(OTHERBLOCK const&)` |
-| `0x100a1e07c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal79Inci0(OTHERBLOCK&)` |
-| `0x100a1e1b4` | 288 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal79Inci0(OTHERBLOCK const&)` |
-| `0x100a1e2d4` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal80Inci0(OTHERBLOCK&)` |
-| `0x100a1e40c` | 288 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal80Inci0(OTHERBLOCK const&)` |
-| `0x100a1e52c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal81Inci0(OTHERBLOCK&)` |
-| `0x100a1e608` | 252 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal81Inci0(OTHERBLOCK const&)` |
-| `0x100a1e704` | 248 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal82Inci0(OTHERBLOCK&)` |
-| `0x100a1e7fc` | 276 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal82Inci0(OTHERBLOCK const&)` |
-| `0x100a1e910` | 420 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal83Inci0(OTHERBLOCK&)` |
-| `0x100a1eab4` | 492 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal83Inci0(OTHERBLOCK const&)` |
-| `0x100a1eca0` | 240 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal84Inci0(OTHERBLOCK&)` |
-| `0x100a1ed90` | 268 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal84Inci0(OTHERBLOCK const&)` |
-| `0x100a1ee9c` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal84Inci1(OTHERBLOCK&)` |
-| `0x100a1ef84` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal84Inci1(OTHERBLOCK const&)` |
-| `0x100a1f088` | 256 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal84Inci2(OTHERBLOCK&)` |
-| `0x100a1f188` | 284 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal84Inci2(OTHERBLOCK const&)` |
-| `0x100a1f2a4` | 248 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal84Inci3(OTHERBLOCK&)` |
-| `0x100a1f39c` | 276 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal84Inci3(OTHERBLOCK const&)` |
-| `0x100a1f4b0` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal85Inci0(OTHERBLOCK&)` |
-| `0x100a1f590` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal85Inci0(OTHERBLOCK const&)` |
-| `0x100a1f674` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal85Inci1(OTHERBLOCK&)` |
-| `0x100a1f754` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal85Inci1(OTHERBLOCK const&)` |
-| `0x100a1f838` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal85Inci2(OTHERBLOCK&)` |
-| `0x100a1f918` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal85Inci2(OTHERBLOCK const&)` |
-| `0x100a1f9fc` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal85Inci3(OTHERBLOCK&)` |
-| `0x100a1fadc` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal85Inci3(OTHERBLOCK const&)` |
-| `0x100a1fbc0` | 216 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal86Inci0(OTHERBLOCK&)` |
-| `0x100a1fc98` | 236 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal86Inci0(OTHERBLOCK const&)` |
-| `0x100a1fd84` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal86Inci1(OTHERBLOCK&)` |
-| `0x100a1fe64` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal86Inci1(OTHERBLOCK const&)` |
-| `0x100a1ff68` | 228 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal86Inci2(OTHERBLOCK&)` |
-| `0x100a2004c` | 284 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal86Inci2(OTHERBLOCK const&)` |
-| `0x100a20168` | 228 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal86Inci3(OTHERBLOCK&)` |
-| `0x100a2024c` | 276 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal86Inci3(OTHERBLOCK const&)` |
-| `0x100a20360` | 212 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal86Inci4(OTHERBLOCK&)` |
-| `0x100a20434` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal86Inci4(OTHERBLOCK const&)` |
-| `0x100a20518` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal87Inci0(OTHERBLOCK&)` |
-| `0x100a20600` | 232 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal87Inci0(OTHERBLOCK const&)` |
-| `0x100a206e8` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal87Inci1(OTHERBLOCK&)` |
-| `0x100a207d0` | 232 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal87Inci1(OTHERBLOCK const&)` |
-| `0x100a208b8` | 236 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci0(OTHERBLOCK&)` |
-| `0x100a209a4` | 308 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci0(OTHERBLOCK const&)` |
-| `0x100a20ad8` | 228 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci1(OTHERBLOCK&)` |
-| `0x100a20bbc` | 308 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci1(OTHERBLOCK const&)` |
-| `0x100a20cf0` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci2(OTHERBLOCK&)` |
-| `0x100a20dd0` | 316 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci2(OTHERBLOCK const&)` |
-| `0x100a20f0c` | 256 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci3(OTHERBLOCK&)` |
-| `0x100a2100c` | 280 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci3(OTHERBLOCK const&)` |
-| `0x100a21124` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci4(OTHERBLOCK&)` |
-| `0x100a21204` | 308 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci4(OTHERBLOCK const&)` |
-| `0x100a21338` | 228 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci5(OTHERBLOCK&)` |
-| `0x100a2141c` | 308 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci5(OTHERBLOCK const&)` |
-| `0x100a21550` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci6(OTHERBLOCK&)` |
-| `0x100a2162c` | 300 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci6(OTHERBLOCK const&)` |
-| `0x100a21758` | 256 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci7(OTHERBLOCK&)` |
-| `0x100a21858` | 232 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci7(OTHERBLOCK const&)` |
-| `0x100a21940` | 212 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci8(OTHERBLOCK&)` |
-| `0x100a21a14` | 248 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci8(OTHERBLOCK const&)` |
-| `0x100a21b0c` | 204 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci9(OTHERBLOCK&)` |
-| `0x100a21bd8` | 232 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci9(OTHERBLOCK const&)` |
-| `0x100a21cc0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci0(OTHERBLOCK&)` |
-| `0x100a21df8` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci0(OTHERBLOCK const&)` |
-| `0x100a21f3c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci1(OTHERBLOCK&)` |
-| `0x100a22074` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci1(OTHERBLOCK const&)` |
-| `0x100a221b8` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci2(OTHERBLOCK&)` |
-| `0x100a222f0` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci2(OTHERBLOCK const&)` |
-| `0x100a22434` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci3(OTHERBLOCK&)` |
-| `0x100a2256c` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci3(OTHERBLOCK const&)` |
-| `0x100a226b0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci4(OTHERBLOCK&)` |
-| `0x100a227e8` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci4(OTHERBLOCK const&)` |
-| `0x100a2292c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci5(OTHERBLOCK&)` |
-| `0x100a22a64` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci5(OTHERBLOCK const&)` |
-| `0x100a22ba8` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci6(OTHERBLOCK&)` |
-| `0x100a22ce0` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci6(OTHERBLOCK const&)` |
-| `0x100a22e24` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci7(OTHERBLOCK&)` |
-| `0x100a22f5c` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci7(OTHERBLOCK const&)` |
-| `0x100a230a0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci8(OTHERBLOCK&)` |
-| `0x100a231d8` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci8(OTHERBLOCK const&)` |
-| `0x100a2331c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal91Inci0(OTHERBLOCK&)` |
-| `0x100a23454` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal91Inci0(OTHERBLOCK const&)` |
-| `0x100a23598` | 212 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal92Inci0(OTHERBLOCK&)` |
-| `0x100a2366c` | 236 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal92Inci0(OTHERBLOCK const&)` |
-| `0x100a23758` | 672 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal93Inci0(OTHERBLOCK&)` |
-| `0x100a239f8` | 776 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal93Inci0(OTHERBLOCK const&)` |
-| `0x100a23d00` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal94Inci0(OTHERBLOCK&)` |
-| `0x100a23de0` | 252 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal94Inci0(OTHERBLOCK const&)` |
-| `0x100a23edc` | 272 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal94Inci1(OTHERBLOCK&)` |
-| `0x100a23fec` | 328 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal94Inci1(OTHERBLOCK const&)` |
-| `0x100a24134` | 268 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal94Inci2(OTHERBLOCK&)` |
-| `0x100a24240` | 316 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal94Inci2(OTHERBLOCK const&)` |
-| `0x100a2437c` | 468 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal97Inci0(OTHERBLOCK&)` |
-| `0x100a24550` | 564 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal97Inci0(OTHERBLOCK const&)` |
-| `0x100a24784` | 244 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal97Inci1(OTHERBLOCK&)` |
-| `0x100a24878` | 268 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal97Inci1(OTHERBLOCK const&)` |
-| `0x100a24984` | 208 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal97Inci2(OTHERBLOCK&)` |
-| `0x100a24a54` | 240 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal97Inci2(OTHERBLOCK const&)` |
-| `0x100a24b44` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal98Inci0(OTHERBLOCK&)` |
-| `0x100a24c7c` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal98Inci0(OTHERBLOCK const&)` |
-| `0x100a24dc0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal98Inci1(OTHERBLOCK&)` |
-| `0x100a24ef8` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal98Inci1(OTHERBLOCK const&)` |
-| `0x100a2503c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal98Inci2(OTHERBLOCK&)` |
-| `0x100a25174` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal98Inci2(OTHERBLOCK const&)` |
-| `0x100a252b8` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal98Inci3(OTHERBLOCK&)` |
-| `0x100a253f0` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal98Inci3(OTHERBLOCK const&)` |
-| `0x100a25534` | 456 | qualified function | hidden | `NumericGlobalHandler::GetDataFromFinPrefCmper10Inci0(OTHERBLOCK&)` |
-| `0x100a256fc` | 516 | qualified function | hidden | `NumericGlobalHandler::SetDataFromFinPrefCmper10Inci0(OTHERBLOCK const&)` |
-| `0x100a25900` | 400 | qualified function | hidden | `NumericGlobalHandler::GetDataFromFinPrefCmper11Inci0(OTHERBLOCK&)` |
-| `0x100a25a90` | 504 | qualified function | hidden | `NumericGlobalHandler::SetDataFromFinPrefCmper11Inci0(OTHERBLOCK const&)` |
-| `0x100a25c88` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromFinPrefCmper12Inci0(OTHERBLOCK&)` |
-| `0x100a25d70` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromFinPrefCmper12Inci0(OTHERBLOCK const&)` |
-| `0x100a25e74` | 192 | qualified function | hidden | `NumericGlobalHandler::GetDataFromFinPrefCmper13Inci0(OTHERBLOCK&)` |
-| `0x100a25f34` | 212 | qualified function | hidden | `NumericGlobalHandler::SetDataFromFinPrefCmper13Inci0(OTHERBLOCK const&)` |
-| `0x100a26008` | 3,484 | qualified function | hidden | `NumericGlobalHandler::FX_LoadEData(short, EDataID const&, OTHERBLOCK*, int&, FinVersion const&)` |
-| `0x100a26da4` | 3,488 | qualified function | hidden | `NumericGlobalHandler::FX_SaveEData(short, EDataID const&, OTHERBLOCK const*, int, FinVersion const&)` |
-| `0x100a27b44` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100a27b54` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100a27b64` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100a27b6c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100a27b74` | 592 | static initializer | file-local | `__GLOBAL__sub_I_NumericGlobalHandler.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100a054a8` | 60 | constructor | hidden | `fcdlg::FCSimpleTupletDialog::FCSimpleTupletDialog(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x100a054e4` | 8 | method | hidden | `fcdlg::FCSimpleTupletDialog::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100a054ec` | 16 | method | hidden | `fcdlg::FCSimpleTupletDialog::Init(TupletDef&)` | — | 1. `TupletDef&` |
+| `0x100a054fc` | 320 | method | hidden | `fcdlg::FCSimpleTupletDialog::OnInitDialog()` | — | none |
+| `0x100a0563c` | 152 | method | hidden | `fcdlg::FCSimpleTupletDialog::DurToOffset(int)` | — | 1. `int` |
+| `0x100a056d4` | 540 | method | hidden | `fcdlg::FCSimpleTupletDialog::OnOK()` | — | none |
+| `0x100a058f0` | 100 | method | hidden | `fcdlg::FCSimpleTupletDialog::OnCancel()` | — | none |
+| `0x100a05954` | 8 | method | hidden | `fcdlg::FCSimpleTupletDialog::SaveAsDefault()` | — | none |
+| `0x100a0595c` | 812 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal01Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a05c88` | 908 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal01Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a06014` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal02Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a060fc` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal02Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a06200` | 820 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal03Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a06534` | 916 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal03Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a068c8` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal04Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a06a00` | 332 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal04Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a06b4c` | 824 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal05Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a06e84` | 920 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal05Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0721c` | 200 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal06Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a072e4` | 224 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal06Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a073c4` | 216 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal07Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0749c` | 256 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal07Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0759c` | 204 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal08Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a07668` | 232 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal08Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a07750` | 408 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal09Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a078e8` | 496 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal09Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a07ad8` | 612 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal10Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a07d3c` | 720 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal10Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0800c` | 204 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal11Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a080d8` | 248 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal11Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a081d0` | 844 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal12Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0851c` | 720 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal12Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a087ec` | 200 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal12Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a088b4` | 220 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal12Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a08990` | 808 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal13Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a08cb8` | 928 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal13Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a09058` | 800 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal14Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a09378` | 900 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal14Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a096fc` | 596 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal15Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a09950` | 724 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal15Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a09c24` | 436 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal16Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a09dd8` | 508 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal16Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a09fd4` | 416 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal17Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0a174` | 508 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal17Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0a370` | 484 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal18Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0a554` | 504 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal18Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0a74c` | 444 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal18Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0a908` | 512 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal18Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0ab08` | 204 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal18Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0abd4` | 224 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal18Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0acb4` | 624 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal19Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0af24` | 724 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal19Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0b1f8` | 608 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal20Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0b458` | 700 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal20Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0b714` | 804 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal21Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0ba38` | 900 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal21Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0bdbc` | 636 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal22Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0c038` | 716 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal22Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0c304` | 808 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal23Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0c62c` | 912 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal23Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0c9bc` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal25Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0ca98` | 256 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal25Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0cb98` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal25Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0cc74` | 256 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal25Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0cd74` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0ceac` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0cff0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0d128` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0d26c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0d3a4` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0d4e8` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci3(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0d620` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci3(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0d764` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci4(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0d89c` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci4(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0d9e0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci5(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0db18` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci5(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0dc5c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci6(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0dd94` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci6(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0ded8` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci7(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0e010` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci7(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0e154` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci8(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0e28c` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci8(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0e3d0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci9(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0e508` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci9(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0e64c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci10(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0e784` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci10(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0e8c8` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci11(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0ea00` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci11(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0eb44` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci12(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0ec7c` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci12(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0edc0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci13(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0eef8` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci13(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0f03c` | 240 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal26Inci14(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0f12c` | 244 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal26Inci14(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0f220` | 1,016 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal27Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0f618` | 1,128 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal27Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0fa80` | 192 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal29Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0fb40` | 212 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal29Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0fc14` | 192 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal30Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0fcd4` | 212 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal30Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0fda8` | 200 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal31Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a0fe70` | 220 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal31Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a0ff4c` | 420 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal34Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a100f0` | 492 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal34Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a102dc` | 228 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal35Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a103c0` | 268 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal35Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a104cc` | 440 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal36Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a10684` | 536 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal36Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1089c` | 424 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal37Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a10a44` | 528 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal37Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a10c54` | 412 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal38Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a10df0` | 496 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal38Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a10fe0` | 980 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal39Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a113b4` | 1,064 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal39Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a117dc` | 840 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal41Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a11b24` | 928 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal41Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a11ec4` | 304 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal41Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a11ff4` | 288 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal41Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a12114` | 908 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal41Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a124a0` | 952 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal41Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a12858` | 208 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal42Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a12928` | 248 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal42Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a12a20` | 484 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal43Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a12c04` | 500 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal43Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a12df8` | 1,256 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal44Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a132e0` | 1,348 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal44Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a13824` | 492 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal45Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a13a10` | 596 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal45Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a13c64` | 452 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal46Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a13e28` | 476 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal46Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a14004` | 244 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal47Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a140f8` | 332 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal47Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a14244` | 304 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal48Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a14374` | 256 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal48Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a14474` | 256 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal48Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a14574` | 256 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal48Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a14674` | 304 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal48Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a147a4` | 256 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal48Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a148a4` | 248 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal48Inci3(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1499c` | 248 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal48Inci3(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a14a94` | 288 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal48Inci4(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a14bb4` | 268 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal48Inci4(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a14cc0` | 288 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal48Inci5(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a14de0` | 268 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal48Inci5(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a14eec` | 248 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal48Inci6(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a14fe4` | 280 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal48Inci6(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a150fc` | 240 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal50Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a151ec` | 304 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal50Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1531c` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal51Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a15404` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal51Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a15508` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal52Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a15640` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal52Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a15784` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal52Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a158bc` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal52Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a15a00` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal53Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a15ae8` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal53Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a15bec` | 236 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal53Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a15cd8` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal53Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a15ddc` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal55Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a15ebc` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal55Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a16000` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal55Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a160e0` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal55Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a16224` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal55Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a16304` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal55Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a16448` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal55Inci3(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a16528` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal55Inci3(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1666c` | 208 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal55Inci4(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1673c` | 244 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal55Inci4(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a16830` | 444 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal57Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a169ec` | 516 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal57Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a16bf0` | 604 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal58Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a16e4c` | 696 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal58Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a17104` | 236 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal58Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a171f0` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal58Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a172f4` | 416 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal59Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a17494` | 524 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal59Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a176a0` | 320 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal60Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a177e0` | 352 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal60Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a17940` | 320 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal61Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a17a80` | 352 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal61Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a17be0` | 484 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal62Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a17dc4` | 564 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal62Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a17ff8` | 648 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal64Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a18280` | 724 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal64Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a18554` | 484 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal65Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a18738` | 564 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal65Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1896c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal66Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a18aa4` | 332 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal66Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a18bf0` | 620 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal67Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a18e5c` | 704 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal67Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1911c` | 416 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal68Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a192bc` | 492 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal68Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a194a8` | 600 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal69Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a19700` | 756 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal69Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a199f4` | 228 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal70Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a19ad8` | 256 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal70Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a19bd8` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal71Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a19cc0` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal71Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a19dc4` | 204 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal72Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a19e90` | 232 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal72Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a19f78` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal72Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1a058` | 244 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal72Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1a14c` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal73Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1a22c` | 252 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal73Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1a328` | 192 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal73Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1a3e8` | 212 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal73Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1a4bc` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal74Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1a59c` | 252 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal74Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1a698` | 424 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1a840` | 496 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1aa30` | 200 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1aaf8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1abdc` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1acb8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1ad9c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci3(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1ae78` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci3(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1af5c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci4(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1b038` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci4(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1b11c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci5(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1b1f8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci5(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1b2dc` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci6(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1b3b8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci6(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1b49c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci7(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1b578` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci7(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1b65c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci8(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1b738` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci8(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1b81c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci9(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1b8f8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci9(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1b9dc` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci10(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1bab8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci10(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1bb9c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci11(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1bc78` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci11(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1bd5c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci12(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1be38` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci12(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1bf1c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci13(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1bff8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci13(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1c0dc` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci14(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1c1b8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci14(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1c29c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci15(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1c378` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci15(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1c45c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci16(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1c538` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci16(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1c61c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci17(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1c6f8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci17(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1c7dc` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci18(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1c8b8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci18(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1c99c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci19(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1ca78` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci19(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1cb5c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci20(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1cc38` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci20(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1cd1c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci21(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1cdf8` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci21(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1cedc` | 208 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal75Inci22(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1cfac` | 220 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal75Inci22(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1d088` | 816 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal76Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1d3b8` | 928 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal76Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1d758` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal77Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1d838` | 236 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal77Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1d924` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal77Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1da04` | 252 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal77Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1db00` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal77Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1dbe0` | 252 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal77Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1dcdc` | 248 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal77Inci3(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1ddd4` | 276 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal77Inci3(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1dee8` | 192 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal77Inci4(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1dfa8` | 212 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal77Inci4(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1e07c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal79Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1e1b4` | 288 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal79Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1e2d4` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal80Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1e40c` | 288 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal80Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1e52c` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal81Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1e608` | 252 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal81Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1e704` | 248 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal82Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1e7fc` | 276 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal82Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1e910` | 420 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal83Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1eab4` | 492 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal83Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1eca0` | 240 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal84Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1ed90` | 268 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal84Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1ee9c` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal84Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1ef84` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal84Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1f088` | 256 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal84Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1f188` | 284 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal84Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1f2a4` | 248 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal84Inci3(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1f39c` | 276 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal84Inci3(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1f4b0` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal85Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1f590` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal85Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1f674` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal85Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1f754` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal85Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1f838` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal85Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1f918` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal85Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1f9fc` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal85Inci3(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1fadc` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal85Inci3(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1fbc0` | 216 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal86Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1fc98` | 236 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal86Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1fd84` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal86Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a1fe64` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal86Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a1ff68` | 228 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal86Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a2004c` | 284 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal86Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a20168` | 228 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal86Inci3(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a2024c` | 276 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal86Inci3(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a20360` | 212 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal86Inci4(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a20434` | 228 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal86Inci4(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a20518` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal87Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a20600` | 232 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal87Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a206e8` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal87Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a207d0` | 232 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal87Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a208b8` | 236 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a209a4` | 308 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a20ad8` | 228 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a20bbc` | 308 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a20cf0` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a20dd0` | 316 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a20f0c` | 256 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci3(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a2100c` | 280 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci3(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a21124` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci4(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a21204` | 308 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci4(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a21338` | 228 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci5(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a2141c` | 308 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci5(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a21550` | 220 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci6(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a2162c` | 300 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci6(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a21758` | 256 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci7(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a21858` | 232 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci7(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a21940` | 212 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci8(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a21a14` | 248 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci8(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a21b0c` | 204 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal88Inci9(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a21bd8` | 232 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal88Inci9(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a21cc0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a21df8` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a21f3c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a22074` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a221b8` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a222f0` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a22434` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci3(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a2256c` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci3(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a226b0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci4(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a227e8` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci4(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a2292c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci5(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a22a64` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci5(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a22ba8` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci6(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a22ce0` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci6(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a22e24` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci7(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a22f5c` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci7(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a230a0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal90Inci8(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a231d8` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal90Inci8(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a2331c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal91Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a23454` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal91Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a23598` | 212 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal92Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a2366c` | 236 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal92Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a23758` | 672 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal93Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a239f8` | 776 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal93Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a23d00` | 224 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal94Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a23de0` | 252 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal94Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a23edc` | 272 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal94Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a23fec` | 328 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal94Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a24134` | 268 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal94Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a24240` | 316 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal94Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a2437c` | 468 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal97Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a24550` | 564 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal97Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a24784` | 244 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal97Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a24878` | 268 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal97Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a24984` | 208 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal97Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a24a54` | 240 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal97Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a24b44` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal98Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a24c7c` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal98Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a24dc0` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal98Inci1(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a24ef8` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal98Inci1(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a2503c` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal98Inci2(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a25174` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal98Inci2(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a252b8` | 312 | qualified function | hidden | `NumericGlobalHandler::GetDataFromGlobal98Inci3(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a253f0` | 324 | qualified function | hidden | `NumericGlobalHandler::SetDataFromGlobal98Inci3(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a25534` | 456 | qualified function | hidden | `NumericGlobalHandler::GetDataFromFinPrefCmper10Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a256fc` | 516 | qualified function | hidden | `NumericGlobalHandler::SetDataFromFinPrefCmper10Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a25900` | 400 | qualified function | hidden | `NumericGlobalHandler::GetDataFromFinPrefCmper11Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a25a90` | 504 | qualified function | hidden | `NumericGlobalHandler::SetDataFromFinPrefCmper11Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a25c88` | 232 | qualified function | hidden | `NumericGlobalHandler::GetDataFromFinPrefCmper12Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a25d70` | 260 | qualified function | hidden | `NumericGlobalHandler::SetDataFromFinPrefCmper12Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a25e74` | 192 | qualified function | hidden | `NumericGlobalHandler::GetDataFromFinPrefCmper13Inci0(OTHERBLOCK&)` | — | 1. `OTHERBLOCK&` |
+| `0x100a25f34` | 212 | qualified function | hidden | `NumericGlobalHandler::SetDataFromFinPrefCmper13Inci0(OTHERBLOCK const&)` | — | 1. `OTHERBLOCK const&` |
+| `0x100a26008` | 3,484 | qualified function | hidden | `NumericGlobalHandler::FX_LoadEData(short, EDataID const&, OTHERBLOCK*, int&, FinVersion const&)` | — | 1. `short`<br>2. `EDataID const&`<br>3. `OTHERBLOCK*`<br>4. `int&`<br>5. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x100a26da4` | 3,488 | qualified function | hidden | `NumericGlobalHandler::FX_SaveEData(short, EDataID const&, OTHERBLOCK const*, int, FinVersion const&)` | — | 1. `short`<br>2. `EDataID const&`<br>3. `OTHERBLOCK const*`<br>4. `int`<br>5. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x100a27b44` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100a27b54` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100a27b64` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100a27b6c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100a27b74` | 592 | static initializer | file-local | `__GLOBAL__sub_I_NumericGlobalHandler.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

@@ -13,6 +13,8 @@
 | Linkage | hidden 52, file-local 65 |
 | Main owners | (unqualified) 54, `FCTransposeDlgController` 35, `FCPlaybackPaletteController` 15, `PROGRESSDATA` 3, `FileString` 2 |
 | Cold parts at the end of the code | 4 (264 bytes) |
+| Signatures | parameter types for 110, return types for 57; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`FCPlaybackPalette`](objective-c-classes.md#class-FCPlaybackPalette), [`FCPlaybackPaletteController`](objective-c-classes.md#class-FCPlaybackPaletteController), [`FCTransposeDlgController`](objective-c-classes.md#class-FCTransposeDlgController), [`MCPrintAccessoryStaticTextField`](objective-c-classes.md#class-MCPrintAccessoryStaticTextField) |
 | Data placed here | 33 objects: block data 3, file-local static 25, function-local static 1, global 1, guard variable 1, typeinfo 1, vtable 1 |
 | Data bytes | 56 exact, plus at most 1,184 more |
 | Exception tables | 19 (588 bytes) |
@@ -22,125 +24,125 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10001f868` | 132 | Objective-C method | file-local | `-[FCTransposeDlgController initWithWindow:]` |
-| `0x10001f8ec` | 52 | Objective-C method | file-local | `-[FCTransposeDlgController initWithWindowNibName:]` |
-| `0x10001f920` | 516 | Objective-C method | file-local | `-[FCTransposeDlgController windowDidLoad]` |
-| `0x10001fb24` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x10001fbc0` | 148 | Objective-C method | file-local | `-[FCTransposeDlgController dealloc]` |
-| `0x10001fc54` | 968 | Objective-C method | file-local | `-[FCTransposeDlgController populateValues]` |
-| `0x10002001c` | 72 | Objective-C method | file-local | `-[FCTransposeDlgController findChromaticIndexWith:andAlt:]` |
-| `0x100020064` | 92 | Objective-C method | file-local | `-[FCTransposeDlgController findChromaticIntervalWith:]` |
-| `0x1000200c0` | 68 | Objective-C method | file-local | `-[FCTransposeDlgController onDirectionMatrixValueChanged:]` |
-| `0x100020104` | 280 | Objective-C method | file-local | `-[FCTransposeDlgController onMethodMatrixValueChanged:]` |
-| `0x10002021c` | 176 | Objective-C method | file-local | `-[FCTransposeDlgController onPopUpButtonValueChanged:]` |
-| `0x1000202cc` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController onCancel:]` |
-| `0x1000202dc` | 732 | Objective-C method | file-local | `-[FCTransposeDlgController onOK:]` |
-| `0x1000205b8` | 12 | Objective-C method | file-local | `-[FCTransposeDlgController helpButtonClicked:]` |
-| `0x1000205c4` | 380 | Objective-C method | file-local | `-[FCTransposeDlgController loadIntervalTransposeDialog]` |
-| `0x100020740` | 408 | Objective-C method | file-local | `-[FCTransposeDlgController controlTextDidChange:]` |
-| `0x1000208d8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController directionUp]` |
-| `0x1000208e8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setDirectionUp:]` |
-| `0x1000208f8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController steps]` |
-| `0x100020908` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setSteps:]` |
-| `0x100020918` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController diaStep]` |
-| `0x100020928` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setDiaStep:]` |
-| `0x100020938` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController direction]` |
-| `0x100020948` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setDirection:]` |
-| `0x100020958` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController alt]` |
-| `0x100020968` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setAlt:]` |
-| `0x100020978` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController octaves]` |
-| `0x100020988` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setOctaves:]` |
-| `0x100020998` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController isDiatonic]` |
-| `0x1000209a8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setIsDiatonic:]` |
-| `0x1000209b8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController showKeepButton]` |
-| `0x1000209c8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setShowKeepButton:]` |
-| `0x1000209d8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController keep]` |
-| `0x1000209e8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setKeep:]` |
-| `0x1000209f8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController lastValidOctavesValue]` |
-| `0x100020a08` | 12 | Objective-C method | file-local | `-[FCTransposeDlgController setLastValidOctavesValue:]` |
-| `0x100020a14` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100020a24` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100020a3c` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100020a48` | 40 | C++ function | hidden | `esprintf(char*, unsigned long, char const*, ...)` |
-| `0x100020a70` | 4 | C++ function | hidden | `evsprintf(char*, unsigned long, char const*, char*)` |
-| `0x100020a74` | 32 | C++ function | hidden | `estrchr(unsigned short*, unsigned short)` |
-| `0x100020a94` | 32 | C++ function | hidden | `estrchr(unsigned short const*, unsigned short)` |
-| `0x100020ab4` | 64 | C++ function | hidden | `estrrchr(unsigned short*, unsigned short)` |
-| `0x100020af4` | 132 | C++ function | hidden | `estrcmp(unsigned short const*, unsigned short const*)` |
-| `0x100020b78` | 224 | C++ function | hidden | `estrncmp(unsigned short const*, unsigned short const*, unsigned long)` |
-| `0x100020c58` | 4 | C++ function | hidden | `etoupper(unsigned int)` |
-| `0x100020c5c` | 28 | C++ function | hidden | `eislower(unsigned int)` |
-| `0x100020c78` | 28 | C++ function | hidden | `eisalpha(unsigned int)` |
-| `0x100020c94` | 28 | C++ function | hidden | `eisspace(unsigned short)` |
-| `0x100020cb0` | 28 | C++ function | hidden | `eisspace(unsigned int)` |
-| `0x100020ccc` | 16 | C++ function | hidden | `estrcpy(unsigned short*, unsigned long, unsigned short const*)` |
-| `0x100020cdc` | 96 | C++ function | hidden | `estrncpy(unsigned short*, unsigned long, unsigned short const*, unsigned long)` |
-| `0x100020d3c` | 36 | C++ function | hidden | `estrcat(unsigned short*, unsigned long, unsigned short const*)` |
-| `0x100020d60` | 64 | C++ function | hidden | `estrncat(unsigned short*, unsigned long, unsigned short const*, unsigned long)` |
-| `0x100020da0` | 248 | C++ function | hidden | `esprintf(unsigned short*, unsigned long, unsigned short const*, ...)` |
-| `0x100020e98` | 112 | C++ function | hidden | `HardGetString(int, char*, int)` |
-| `0x100020f08` | 184 | C++ function | hidden | `HardGetString(int, unsigned short*, int)` |
-| `0x100020fc0` | 128 | C++ function | hidden | `HardGetString(int, FinUString&)` |
-| `0x100021040` | 216 | C++ function | hidden | `HardGetString(int, FinString&)` |
-| `0x100021118` | 152 | C++ function | hidden | `HardSort(void*, unsigned int, unsigned int, int (*)(void const*, void const*))` |
-| `0x1000211b0` | 12 | C++ function | file-local | `HardSortCompare(void const*, void const*)` |
-| `0x1000211bc` | 16 | C++ function | hidden | `TwobyteSortCmpProc(short const*, short const*)` |
-| `0x1000211cc` | 392 | C++ function | hidden | `ReportEnigmaError(ENIGMA_ERROR)` |
-| `0x100021354` | 264 | C++ function | file-local | `EnigmaErrNumToString(ENIGMA_ERROR, char*, short)` |
-| `0x10002145c` | 408 | C++ function | hidden | `ReportEnigmaMarkupError(ENIGMA_ERROR, FinUString const&)` |
-| `0x1000215f4` | 532 | C++ function | hidden | `ReportEnigmaFileError(ENIGMA_ERROR, ENIGMAFILE const&)` |
-| `0x100021808` | 320 | C++ function | hidden | `ReportEnigmaFileError(ENIGMA_ERROR, ENIGMAFILE const&, ENIGMAFILE const&)` |
-| `0x100021948` | 448 | C++ function | hidden | `FinMessageBox(EWND, unsigned short, int, ...)` |
-| `0x100021b08` | 144 | C++ function | hidden | `MenuCheck(EMENU, int, bool)` |
-| `0x100021b98` | 232 | C++ function | hidden | `MenuEnable(EMENU, int, bool, bool)` |
-| `0x100021c80` | 20 | C++ function | hidden | `MenuEnableSelf(EWND, short, bool)` |
-| `0x100021c94` | 176 | C++ function | hidden | `SetEMenuItemText(EMENU, int, int)` |
-| `0x100021d44` | 52 | C++ function | hidden | `GetDoubleClickTimeTicks()` |
-| `0x100021d78` | 204 | C++ function | hidden | `FinDebugString(char const*, ...)` |
-| `0x100021e44` | 184 | C++ function | hidden | `FinDebugString(unsigned short const*, ...)` |
-| `0x100021efc` | 152 | C++ function | hidden | `FinDebugString(FinUString, ...)` |
-| `0x100021f94` | 184 | C++ function | hidden | `GetHFileInDataFolder(FileString const&)` |
-| `0x10002204c` | 352 | C++ function | hidden | `FinDebugStringFile(char const*, char const*, ...)` |
-| `0x1000221ac` | 4 | destructor | hidden | `FileString::~FileString()` |
-| `0x1000221b0` | 48 | destructor | hidden | `StDisableSpinCursor::~StDisableSpinCursor()` |
-| `0x1000221e0` | 20 | destructor | hidden | `FileString::~FileString()` |
-| `0x1000221f4` | 148 | Objective-C method | file-local | `-[MCPrintAccessoryStaticTextField setEnabled:]` |
-| `0x100022288` | 528 | method | hidden | `PROGRESSDATA::EditProgress(unsigned short, short, short, short, short)` |
-| `0x100022498` | 300 | method | hidden | `PROGRESSDATA::StartMassEdit(FINREGION const*, int)` |
-| `0x1000225c4` | 124 | method | hidden | `PROGRESSDATA::EndMassEdit(bool)` |
-| `0x100022640` | 48 | C++ function | hidden | `GetActiveDocumentWnd(short)` |
-| `0x100022670` | 28 | C++ function | hidden | `HasActiveDocumentWnd()` |
-| `0x10002268c` | 52 | Objective-C method | file-local | `-[FCPlaybackPalette cancelOperation:]` |
-| `0x1000226c0` | 60 | Objective-C method | file-local | `-[FCPlaybackPalette zoom:]` |
-| `0x1000226fc` | 16 | C++ function | hidden | `GetPlaybackPaletteRect()` |
-| `0x10002270c` | 16 | C++ function | hidden | `SetPlaybackPaletteRect(EHRECT&)` |
-| `0x10002271c` | 132 | Objective-C method | file-local | `-[FCPlaybackPaletteController initWithWindow:]` |
-| `0x1000227a0` | 116 | Objective-C method | file-local | `-[FCPlaybackPaletteController dealloc]` |
-| `0x100022814` | 48 | Objective-C method | file-local | `-[FCPlaybackPaletteController resyncReWireData:]` |
-| `0x100022844` | 500 | Objective-C method | file-local | `-[FCPlaybackPaletteController windowDidLoad]` |
-| `0x100022a38` | 260 | block | file-local | `___44-[FCPlaybackPaletteController windowDidLoad]_block_invoke` |
-| `0x100022b3c` | 212 | block | file-local | `___44-[FCPlaybackPaletteController windowDidLoad]_block_invoke_2` |
-| `0x100022c10` | 52 | C++ function | hidden | `OnRewirePlayPositionChange(double, void*)` |
-| `0x100022c44` | 60 | C function | hidden | `___copy_helper_block_e8_32r40r` |
-| `0x100022c80` | 48 | C function | hidden | `___destroy_helper_block_e8_32r40r` |
-| `0x100022cb0` | 160 | Objective-C method | file-local | `-[FCPlaybackPaletteController windowDidResize:]` |
-| `0x100022d50` | 160 | Objective-C method | file-local | `-[FCPlaybackPaletteController windowDidMove:]` |
-| `0x100022df0` | 416 | Objective-C method | file-local | `-[FCPlaybackPaletteController applicationDidChangeScreenParameters:]` |
-| `0x100022f90` | 128 | Objective-C method | file-local | `-[FCPlaybackPaletteController saveWindowLocation]` |
-| `0x100023010` | 48 | Objective-C method | file-local | `-[FCPlaybackPaletteController windowRectIsValid:]` |
-| `0x100023040` | 16 | Objective-C method | file-local | `-[FCPlaybackPaletteController resyncMidiPlaybackButton]` |
-| `0x100023050` | 16 | Objective-C method | file-local | `-[FCPlaybackPaletteController setResyncMidiPlaybackButton:]` |
-| `0x100023060` | 16 | Objective-C method | file-local | `-[FCPlaybackPaletteController deviceToReWireHostButton]` |
-| `0x100023070` | 16 | Objective-C method | file-local | `-[FCPlaybackPaletteController setDeviceToReWireHostButton:]` |
-| `0x100023080` | 16 | Objective-C method | file-local | `-[FCPlaybackPaletteController playbackTransportControlsEnclosingView]` |
-| `0x100023090` | 16 | Objective-C method | file-local | `-[FCPlaybackPaletteController setPlaybackTransportControlsEnclosingView:]` |
-| `0x1000230a0` | 16 | block | file-local | `invocation function for block in OnRewirePlayPositionChange(double, void*)` |
-| `0x1000230b0` | 300 | template instantiation | hidden | `SignalBase<double>::connect(void (*)(double, void*), void*)` |
-| `0x1000231dc` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x100023224` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x100023250` | 604 | static initializer | file-local | `__GLOBAL__sub_I_FCPlaybackPalette.mm` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10001f868` | 132 | Objective-C method | file-local | `-[FCTransposeDlgController initWithWindow:]` | `id` | initWithWindow: `id` |
+| `0x10001f8ec` | 52 | Objective-C method | file-local | `-[FCTransposeDlgController initWithWindowNibName:]` | `id` | initWithWindowNibName: `id` |
+| `0x10001f920` | 516 | Objective-C method | file-local | `-[FCTransposeDlgController windowDidLoad]` | `void` | none |
+| `0x10001fb24` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x10001fbc0` | 148 | Objective-C method | file-local | `-[FCTransposeDlgController dealloc]` | `void` | none |
+| `0x10001fc54` | 968 | Objective-C method | file-local | `-[FCTransposeDlgController populateValues]` | `void` | none |
+| `0x10002001c` | 72 | Objective-C method | file-local | `-[FCTransposeDlgController findChromaticIndexWith:andAlt:]` | `short` | findChromaticIndexWith: `short`<br>andAlt: `short` |
+| `0x100020064` | 92 | Objective-C method | file-local | `-[FCTransposeDlgController findChromaticIntervalWith:]` | `short` | findChromaticIntervalWith: `short` |
+| `0x1000200c0` | 68 | Objective-C method | file-local | `-[FCTransposeDlgController onDirectionMatrixValueChanged:]` | `void` | onDirectionMatrixValueChanged: `id` |
+| `0x100020104` | 280 | Objective-C method | file-local | `-[FCTransposeDlgController onMethodMatrixValueChanged:]` | `void` | onMethodMatrixValueChanged: `id` |
+| `0x10002021c` | 176 | Objective-C method | file-local | `-[FCTransposeDlgController onPopUpButtonValueChanged:]` | `void` | onPopUpButtonValueChanged: `id` |
+| `0x1000202cc` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController onCancel:]` | `void` | onCancel: `id` |
+| `0x1000202dc` | 732 | Objective-C method | file-local | `-[FCTransposeDlgController onOK:]` | `void` | onOK: `id` |
+| `0x1000205b8` | 12 | Objective-C method | file-local | `-[FCTransposeDlgController helpButtonClicked:]` | `void` | helpButtonClicked: `id` |
+| `0x1000205c4` | 380 | Objective-C method | file-local | `-[FCTransposeDlgController loadIntervalTransposeDialog]` | `void` | none |
+| `0x100020740` | 408 | Objective-C method | file-local | `-[FCTransposeDlgController controlTextDidChange:]` | `void` | controlTextDidChange: `id` |
+| `0x1000208d8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController directionUp]` | `bool` | none |
+| `0x1000208e8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setDirectionUp:]` | `void` | setDirectionUp: `bool` |
+| `0x1000208f8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController steps]` | `short` | none |
+| `0x100020908` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setSteps:]` | `void` | setSteps: `short` |
+| `0x100020918` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController diaStep]` | `short` | none |
+| `0x100020928` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setDiaStep:]` | `void` | setDiaStep: `short` |
+| `0x100020938` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController direction]` | `short` | none |
+| `0x100020948` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setDirection:]` | `void` | setDirection: `short` |
+| `0x100020958` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController alt]` | `short` | none |
+| `0x100020968` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setAlt:]` | `void` | setAlt: `short` |
+| `0x100020978` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController octaves]` | `short` | none |
+| `0x100020988` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setOctaves:]` | `void` | setOctaves: `short` |
+| `0x100020998` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController isDiatonic]` | `bool` | none |
+| `0x1000209a8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setIsDiatonic:]` | `void` | setIsDiatonic: `bool` |
+| `0x1000209b8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController showKeepButton]` | `bool` | none |
+| `0x1000209c8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setShowKeepButton:]` | `void` | setShowKeepButton: `bool` |
+| `0x1000209d8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController keep]` | `bool` | none |
+| `0x1000209e8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController setKeep:]` | `void` | setKeep: `bool` |
+| `0x1000209f8` | 16 | Objective-C method | file-local | `-[FCTransposeDlgController lastValidOctavesValue]` | `id` | none |
+| `0x100020a08` | 12 | Objective-C method | file-local | `-[FCTransposeDlgController setLastValidOctavesValue:]` | `void` | setLastValidOctavesValue: `id` |
+| `0x100020a14` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100020a24` | 24 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100020a3c` | 12 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100020a48` | 40 | C++ function | hidden | `esprintf(char*, unsigned long, char const*, ...)` | — | 1. `char*`<br>2. `unsigned long`<br>3. `char const*`<br>4. `...` |
+| `0x100020a70` | 4 | C++ function | hidden | `evsprintf(char*, unsigned long, char const*, char*)` | — | 1. `char*`<br>2. `unsigned long`<br>3. `char const*`<br>4. `char*` |
+| `0x100020a74` | 32 | C++ function | hidden | `estrchr(unsigned short*, unsigned short)` | — | 1. `unsigned short*`<br>2. `unsigned short` |
+| `0x100020a94` | 32 | C++ function | hidden | `estrchr(unsigned short const*, unsigned short)` | — | 1. `unsigned short const*`<br>2. `unsigned short` |
+| `0x100020ab4` | 64 | C++ function | hidden | `estrrchr(unsigned short*, unsigned short)` | — | 1. `unsigned short*`<br>2. `unsigned short` |
+| `0x100020af4` | 132 | C++ function | hidden | `estrcmp(unsigned short const*, unsigned short const*)` | — | 1. `unsigned short const*`<br>2. `unsigned short const*` |
+| `0x100020b78` | 224 | C++ function | hidden | `estrncmp(unsigned short const*, unsigned short const*, unsigned long)` | — | 1. `unsigned short const*`<br>2. `unsigned short const*`<br>3. `unsigned long` |
+| `0x100020c58` | 4 | C++ function | hidden | `etoupper(unsigned int)` | — | 1. `unsigned int` |
+| `0x100020c5c` | 28 | C++ function | hidden | `eislower(unsigned int)` | — | 1. `unsigned int` |
+| `0x100020c78` | 28 | C++ function | hidden | `eisalpha(unsigned int)` | — | 1. `unsigned int` |
+| `0x100020c94` | 28 | C++ function | hidden | `eisspace(unsigned short)` | — | 1. `unsigned short` |
+| `0x100020cb0` | 28 | C++ function | hidden | `eisspace(unsigned int)` | — | 1. `unsigned int` |
+| `0x100020ccc` | 16 | C++ function | hidden | `estrcpy(unsigned short*, unsigned long, unsigned short const*)` | — | 1. `unsigned short*`<br>2. `unsigned long`<br>3. `unsigned short const*` |
+| `0x100020cdc` | 96 | C++ function | hidden | `estrncpy(unsigned short*, unsigned long, unsigned short const*, unsigned long)` | — | 1. `unsigned short*`<br>2. `unsigned long`<br>3. `unsigned short const*`<br>4. `unsigned long` |
+| `0x100020d3c` | 36 | C++ function | hidden | `estrcat(unsigned short*, unsigned long, unsigned short const*)` | — | 1. `unsigned short*`<br>2. `unsigned long`<br>3. `unsigned short const*` |
+| `0x100020d60` | 64 | C++ function | hidden | `estrncat(unsigned short*, unsigned long, unsigned short const*, unsigned long)` | — | 1. `unsigned short*`<br>2. `unsigned long`<br>3. `unsigned short const*`<br>4. `unsigned long` |
+| `0x100020da0` | 248 | C++ function | hidden | `esprintf(unsigned short*, unsigned long, unsigned short const*, ...)` | — | 1. `unsigned short*`<br>2. `unsigned long`<br>3. `unsigned short const*`<br>4. `...` |
+| `0x100020e98` | 112 | C++ function | hidden | `HardGetString(int, char*, int)` | — | 1. `int`<br>2. `char*`<br>3. `int` |
+| `0x100020f08` | 184 | C++ function | hidden | `HardGetString(int, unsigned short*, int)` | — | 1. `int`<br>2. `unsigned short*`<br>3. `int` |
+| `0x100020fc0` | 128 | C++ function | hidden | `HardGetString(int, FinUString&)` | — | 1. `int`<br>2. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x100021040` | 216 | C++ function | hidden | `HardGetString(int, FinString&)` | — | 1. `int`<br>2. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x100021118` | 152 | C++ function | hidden | `HardSort(void*, unsigned int, unsigned int, int (*)(void const*, void const*))` | — | 1. `void*`<br>2. `unsigned int`<br>3. `unsigned int`<br>4. `int (*)(void const*, void const*)` |
+| `0x1000211b0` | 12 | C++ function | file-local | `HardSortCompare(void const*, void const*)` | — | 1. `void const*`<br>2. `void const*` |
+| `0x1000211bc` | 16 | C++ function | hidden | `TwobyteSortCmpProc(short const*, short const*)` | — | 1. `short const*`<br>2. `short const*` |
+| `0x1000211cc` | 392 | C++ function | hidden | `ReportEnigmaError(ENIGMA_ERROR)` | — | 1. `ENIGMA_ERROR` |
+| `0x100021354` | 264 | C++ function | file-local | `EnigmaErrNumToString(ENIGMA_ERROR, char*, short)` | — | 1. `ENIGMA_ERROR`<br>2. `char*`<br>3. `short` |
+| `0x10002145c` | 408 | C++ function | hidden | `ReportEnigmaMarkupError(ENIGMA_ERROR, FinUString const&)` | — | 1. `ENIGMA_ERROR`<br>2. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1000215f4` | 532 | C++ function | hidden | `ReportEnigmaFileError(ENIGMA_ERROR, ENIGMAFILE const&)` | — | 1. `ENIGMA_ERROR`<br>2. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x100021808` | 320 | C++ function | hidden | `ReportEnigmaFileError(ENIGMA_ERROR, ENIGMAFILE const&, ENIGMAFILE const&)` | — | 1. `ENIGMA_ERROR`<br>2. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>3. `ENIGMAFILE const&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x100021948` | 448 | C++ function | hidden | `FinMessageBox(EWND, unsigned short, int, ...)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `unsigned short`<br>3. `int`<br>4. `...` |
+| `0x100021b08` | 144 | C++ function | hidden | `MenuCheck(EMENU, int, bool)` | — | 1. `EMENU` (layout: [EMENU](record-layouts.md#layout-EMENU))<br>2. `int`<br>3. `bool` |
+| `0x100021b98` | 232 | C++ function | hidden | `MenuEnable(EMENU, int, bool, bool)` | — | 1. `EMENU` (layout: [EMENU](record-layouts.md#layout-EMENU))<br>2. `int`<br>3. `bool`<br>4. `bool` |
+| `0x100021c80` | 20 | C++ function | hidden | `MenuEnableSelf(EWND, short, bool)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `bool` |
+| `0x100021c94` | 176 | C++ function | hidden | `SetEMenuItemText(EMENU, int, int)` | — | 1. `EMENU` (layout: [EMENU](record-layouts.md#layout-EMENU))<br>2. `int`<br>3. `int` |
+| `0x100021d44` | 52 | C++ function | hidden | `GetDoubleClickTimeTicks()` | — | none |
+| `0x100021d78` | 204 | C++ function | hidden | `FinDebugString(char const*, ...)` | — | 1. `char const*`<br>2. `...` |
+| `0x100021e44` | 184 | C++ function | hidden | `FinDebugString(unsigned short const*, ...)` | — | 1. `unsigned short const*`<br>2. `...` |
+| `0x100021efc` | 152 | C++ function | hidden | `FinDebugString(FinUString, ...)` | — | 1. `FinUString` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `...` |
+| `0x100021f94` | 184 | C++ function | hidden | `GetHFileInDataFolder(FileString const&)` | — | 1. `FileString const&` |
+| `0x10002204c` | 352 | C++ function | hidden | `FinDebugStringFile(char const*, char const*, ...)` | — | 1. `char const*`<br>2. `char const*`<br>3. `...` |
+| `0x1000221ac` | 4 | destructor | hidden | `FileString::~FileString()` | none (destructor) | none |
+| `0x1000221b0` | 48 | destructor | hidden | `StDisableSpinCursor::~StDisableSpinCursor()` | none (destructor) | none |
+| `0x1000221e0` | 20 | destructor | hidden | `FileString::~FileString()` | none (destructor) | none |
+| `0x1000221f4` | 148 | Objective-C method | file-local | `-[MCPrintAccessoryStaticTextField setEnabled:]` | `void` | setEnabled: `bool` |
+| `0x100022288` | 528 | method | hidden | `PROGRESSDATA::EditProgress(unsigned short, short, short, short, short)` | — | 1. `unsigned short`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short` |
+| `0x100022498` | 300 | method | hidden | `PROGRESSDATA::StartMassEdit(FINREGION const*, int)` | — | 1. `FINREGION const*` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `int` |
+| `0x1000225c4` | 124 | method | hidden | `PROGRESSDATA::EndMassEdit(bool)` | — | 1. `bool` |
+| `0x100022640` | 48 | C++ function | hidden | `GetActiveDocumentWnd(short)` | — | 1. `short` |
+| `0x100022670` | 28 | C++ function | hidden | `HasActiveDocumentWnd()` | — | none |
+| `0x10002268c` | 52 | Objective-C method | file-local | `-[FCPlaybackPalette cancelOperation:]` | `void` | cancelOperation: `id` |
+| `0x1000226c0` | 60 | Objective-C method | file-local | `-[FCPlaybackPalette zoom:]` | `void` | zoom: `id` |
+| `0x1000226fc` | 16 | C++ function | hidden | `GetPlaybackPaletteRect()` | — | none |
+| `0x10002270c` | 16 | C++ function | hidden | `SetPlaybackPaletteRect(EHRECT&)` | — | 1. `EHRECT&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x10002271c` | 132 | Objective-C method | file-local | `-[FCPlaybackPaletteController initWithWindow:]` | `id` | initWithWindow: `id` |
+| `0x1000227a0` | 116 | Objective-C method | file-local | `-[FCPlaybackPaletteController dealloc]` | `void` | none |
+| `0x100022814` | 48 | Objective-C method | file-local | `-[FCPlaybackPaletteController resyncReWireData:]` | `void` | resyncReWireData: `id` |
+| `0x100022844` | 500 | Objective-C method | file-local | `-[FCPlaybackPaletteController windowDidLoad]` | `void` | none |
+| `0x100022a38` | 260 | block | file-local | `___44-[FCPlaybackPaletteController windowDidLoad]_block_invoke` | — | — |
+| `0x100022b3c` | 212 | block | file-local | `___44-[FCPlaybackPaletteController windowDidLoad]_block_invoke_2` | — | — |
+| `0x100022c10` | 52 | C++ function | hidden | `OnRewirePlayPositionChange(double, void*)` | — | 1. `double`<br>2. `void*` |
+| `0x100022c44` | 60 | C function | hidden | `___copy_helper_block_e8_32r40r` | — | — |
+| `0x100022c80` | 48 | C function | hidden | `___destroy_helper_block_e8_32r40r` | — | — |
+| `0x100022cb0` | 160 | Objective-C method | file-local | `-[FCPlaybackPaletteController windowDidResize:]` | `void` | windowDidResize: `id` |
+| `0x100022d50` | 160 | Objective-C method | file-local | `-[FCPlaybackPaletteController windowDidMove:]` | `void` | windowDidMove: `id` |
+| `0x100022df0` | 416 | Objective-C method | file-local | `-[FCPlaybackPaletteController applicationDidChangeScreenParameters:]` | `void` | applicationDidChangeScreenParameters: `id` |
+| `0x100022f90` | 128 | Objective-C method | file-local | `-[FCPlaybackPaletteController saveWindowLocation]` | `void` | none |
+| `0x100023010` | 48 | Objective-C method | file-local | `-[FCPlaybackPaletteController windowRectIsValid:]` | `bool` | windowRectIsValid: `struct EHRECT *` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x100023040` | 16 | Objective-C method | file-local | `-[FCPlaybackPaletteController resyncMidiPlaybackButton]` | `id` | none |
+| `0x100023050` | 16 | Objective-C method | file-local | `-[FCPlaybackPaletteController setResyncMidiPlaybackButton:]` | `void` | setResyncMidiPlaybackButton: `id` |
+| `0x100023060` | 16 | Objective-C method | file-local | `-[FCPlaybackPaletteController deviceToReWireHostButton]` | `id` | none |
+| `0x100023070` | 16 | Objective-C method | file-local | `-[FCPlaybackPaletteController setDeviceToReWireHostButton:]` | `void` | setDeviceToReWireHostButton: `id` |
+| `0x100023080` | 16 | Objective-C method | file-local | `-[FCPlaybackPaletteController playbackTransportControlsEnclosingView]` | `id` | none |
+| `0x100023090` | 16 | Objective-C method | file-local | `-[FCPlaybackPaletteController setPlaybackTransportControlsEnclosingView:]` | `void` | setPlaybackTransportControlsEnclosingView: `id` |
+| `0x1000230a0` | 16 | block | file-local | `invocation function for block in OnRewirePlayPositionChange(double, void*)` | — | 1. `double`<br>2. `void*` |
+| `0x1000230b0` | 300 | template instantiation | hidden | `SignalBase<double>::connect(void (*)(double, void*), void*)` | — | 1. `void (*)(double, void*)`<br>2. `void*` |
+| `0x1000231dc` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x100023224` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x100023250` | 604 | static initializer | file-local | `__GLOBAL__sub_I_FCPlaybackPalette.mm` | `void` | none |
 
 ## Cold parts at the end of the code
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 18, file-local 3 |
 | Main owners | `eplay::FinPriorityQueue` 11, `FinVector<eplay::PQPLAYPACKET>` 4, `std::__1::vector<eplay::PQPLAYPACKET, std::__1::allocator<eplay::PQPLAYPACKET>>` 2, `std::__1::__split_buffer<eplay::PQPLAYPACKET, std::__1::allocator<eplay::PQPLAYPACKET>&>` 1, `std::__1` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 21, return types for 3; see [record layouts](record-layouts.md) |
 | Data placed here | 7 objects: file-local static 1, function-local static 1, guard variable 1, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 91 exact, plus at most 80 more |
 | Exception tables | 1 (16 bytes) |
@@ -21,29 +22,29 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1009b3ef4` | 124 | method | hidden | `eplay::FinPriorityQueue::GetPQ()` |
-| `0x1009b3f70` | 64 | destructor | hidden | `FinVector<eplay::PQPLAYPACKET>::~FinVector()`<br>also `eplay::FinPriorityQueue::~FinPriorityQueue()` |
-| `0x1009b3fb0` | 84 | method | hidden | `eplay::FinPriorityQueue::WaitForPQSemaphore()` |
-| `0x1009b4004` | 64 | method | hidden | `eplay::FinPriorityQueue::NewPQ()` |
-| `0x1009b4044` | 64 | method | hidden | `eplay::FinPriorityQueue::FreePQ()` |
-| `0x1009b4084` | 72 | method | hidden | `eplay::FinPriorityQueue::PQGetSize()` |
-| `0x1009b40cc` | 100 | method | hidden | `eplay::FinPriorityQueue::IsPQFull()` |
-| `0x1009b4130` | 208 | method | hidden | `eplay::FinPriorityQueue::PQInsert(eplay::PQPLAYPACKET&)` |
-| `0x1009b4200` | 408 | template instantiation | hidden | `FinVector<eplay::PQPLAYPACKET>::AddItem(eplay::PQPLAYPACKET const&)` |
-| `0x1009b4398` | 304 | method | hidden | `eplay::FinPriorityQueue::siftup(eplay::PQPLAYPACKET*, int)` |
-| `0x1009b44c8` | 364 | method | hidden | `eplay::FinPriorityQueue::PQExtract(int, eplay::PQPLAYPACKET*, bool, bool)` |
-| `0x1009b4634` | 420 | method | hidden | `eplay::FinPriorityQueue::siftdown(eplay::PQPLAYPACKET*, int, int)` |
-| `0x1009b47d8` | 388 | method | hidden | `eplay::FinPriorityQueue::FindInPlay(int, unsigned char, unsigned char, unsigned char, unsigned char, eplay::PLINK_DATA const&)` |
-| `0x1009b495c` | 64 | destructor | hidden | `FinVector<eplay::PQPLAYPACKET>::~FinVector()` |
-| `0x1009b499c` | 12 | template instantiation | hidden | `FinVector<eplay::PQPLAYPACKET>::SetSize(int)` |
-| `0x1009b49a8` | 68 | library | hidden | `std::__1::vector<eplay::PQPLAYPACKET, std::__1::allocator<eplay::PQPLAYPACKET>>::resize(unsigned long)` |
-| `0x1009b49ec` | 500 | library | hidden | `std::__1::vector<eplay::PQPLAYPACKET, std::__1::allocator<eplay::PQPLAYPACKET>>::__append(unsigned long)` |
-| `0x1009b4be0` | 124 | library | hidden | `std::__1::__split_buffer<eplay::PQPLAYPACKET, std::__1::allocator<eplay::PQPLAYPACKET>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<eplay::PQPLAYPACKET>&)` |
-| `0x1009b4c5c` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x1009b4ca4` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x1009b4cd0` | 72 | static initializer | file-local | `__GLOBAL__sub_I_PQUEUE.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1009b3ef4` | 124 | method | hidden | `eplay::FinPriorityQueue::GetPQ()` | — | none |
+| `0x1009b3f70` | 64 | destructor | hidden | `FinVector<eplay::PQPLAYPACKET>::~FinVector()`<br>also `eplay::FinPriorityQueue::~FinPriorityQueue()` | none (destructor) | none |
+| `0x1009b3fb0` | 84 | method | hidden | `eplay::FinPriorityQueue::WaitForPQSemaphore()` | — | none |
+| `0x1009b4004` | 64 | method | hidden | `eplay::FinPriorityQueue::NewPQ()` | — | none |
+| `0x1009b4044` | 64 | method | hidden | `eplay::FinPriorityQueue::FreePQ()` | — | none |
+| `0x1009b4084` | 72 | method | hidden | `eplay::FinPriorityQueue::PQGetSize()` | — | none |
+| `0x1009b40cc` | 100 | method | hidden | `eplay::FinPriorityQueue::IsPQFull()` | — | none |
+| `0x1009b4130` | 208 | method | hidden | `eplay::FinPriorityQueue::PQInsert(eplay::PQPLAYPACKET&)` | — | 1. `eplay::PQPLAYPACKET&` |
+| `0x1009b4200` | 408 | template instantiation | hidden | `FinVector<eplay::PQPLAYPACKET>::AddItem(eplay::PQPLAYPACKET const&)` | — | 1. `eplay::PQPLAYPACKET const&` |
+| `0x1009b4398` | 304 | method | hidden | `eplay::FinPriorityQueue::siftup(eplay::PQPLAYPACKET*, int)` | — | 1. `eplay::PQPLAYPACKET*`<br>2. `int` |
+| `0x1009b44c8` | 364 | method | hidden | `eplay::FinPriorityQueue::PQExtract(int, eplay::PQPLAYPACKET*, bool, bool)` | — | 1. `int`<br>2. `eplay::PQPLAYPACKET*`<br>3. `bool`<br>4. `bool` |
+| `0x1009b4634` | 420 | method | hidden | `eplay::FinPriorityQueue::siftdown(eplay::PQPLAYPACKET*, int, int)` | — | 1. `eplay::PQPLAYPACKET*`<br>2. `int`<br>3. `int` |
+| `0x1009b47d8` | 388 | method | hidden | `eplay::FinPriorityQueue::FindInPlay(int, unsigned char, unsigned char, unsigned char, unsigned char, eplay::PLINK_DATA const&)` | — | 1. `int`<br>2. `unsigned char`<br>3. `unsigned char`<br>4. `unsigned char`<br>5. `unsigned char`<br>6. `eplay::PLINK_DATA const&` |
+| `0x1009b495c` | 64 | destructor | hidden | `FinVector<eplay::PQPLAYPACKET>::~FinVector()` | none (destructor) | none |
+| `0x1009b499c` | 12 | template instantiation | hidden | `FinVector<eplay::PQPLAYPACKET>::SetSize(int)` | — | 1. `int` |
+| `0x1009b49a8` | 68 | library | hidden | `std::__1::vector<eplay::PQPLAYPACKET, std::__1::allocator<eplay::PQPLAYPACKET>>::resize(unsigned long)` | — | 1. `unsigned long` |
+| `0x1009b49ec` | 500 | library | hidden | `std::__1::vector<eplay::PQPLAYPACKET, std::__1::allocator<eplay::PQPLAYPACKET>>::__append(unsigned long)` | — | 1. `unsigned long` |
+| `0x1009b4be0` | 124 | library | hidden | `std::__1::__split_buffer<eplay::PQPLAYPACKET, std::__1::allocator<eplay::PQPLAYPACKET>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<eplay::PQPLAYPACKET>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<eplay::PQPLAYPACKET>&` |
+| `0x1009b4c5c` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x1009b4ca4` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x1009b4cd0` | 72 | static initializer | file-local | `__GLOBAL__sub_I_PQUEUE.CPP` | `void` | none |
 
 ## Data in binary order
 

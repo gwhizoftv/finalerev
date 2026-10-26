@@ -13,6 +13,7 @@
 | Linkage | hidden 15, file-local 8 |
 | Main owners | `fcdlg::FCAltNotOptionsPage` 14, (unqualified) 5, `std::__1::map<int, AltNoteType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, AltNoteType>>>` 2, `std::__1` 1, `std::out_of_range` 1 |
 | Cold parts at the end of the code | 7 (252 bytes) |
+| Signatures | parameter types for 19, return types for 5; see [record layouts](record-layouts.md) |
 | Data placed here | 27 objects: file-local static 22, qualified variable 2, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 758 exact, plus at most 392 more |
 | Exception tables | 5 (280 bytes) |
@@ -21,31 +22,31 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100872fa8` | 40 | library | file-local | `std::__1::map<int, AltNoteType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, AltNoteType>>>::~map()` |
-| `0x100872fd0` | 112 | constructor | hidden | `fcdlg::FCAltNotOptionsPage::FCAltNotOptionsPage()` |
-| `0x100873040` | 924 | method | hidden | `fcdlg::FCAltNotOptionsPage::LoadAltNotSettings()` |
-| `0x1008733dc` | 4 | constructor | hidden | `fcdlg::FCAltNotOptionsPage::FCAltNotOptionsPage()` |
-| `0x1008733e0` | 52 | destructor | hidden | `fcdlg::FCAltNotOptionsPage::~FCAltNotOptionsPage()` |
-| `0x100873414` | 56 | destructor | hidden | `fcdlg::FCAltNotOptionsPage::~FCAltNotOptionsPage()` |
-| `0x10087344c` | 4 | method | hidden | `fcdlg::FCAltNotOptionsPage::DoDataExchange(void*)` |
-| `0x100873450` | 184 | method | hidden | `fcdlg::FCAltNotOptionsPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x100873508` | 284 | method | hidden | `fcdlg::FCAltNotOptionsPage::OnSelectClicked()` |
-| `0x100873624` | 4 | method | hidden | `fcdlg::FCAltNotOptionsPage::OnOK()` |
-| `0x100873628` | 1,172 | method | hidden | `fcdlg::FCAltNotOptionsPage::SaveSettings()` |
-| `0x100873abc` | 8 | method | hidden | `fcdlg::FCAltNotOptionsPage::OnInitDialog()` |
-| `0x100873ac4` | 316 | method | hidden | `fcdlg::FCAltNotOptionsPage::OnSetActive()` |
-| `0x100873c00` | 224 | method | hidden | `fcdlg::FCAltNotOptionsPage::OnKillActive()` |
-| `0x100873ce0` | 4 | method | hidden | `fcdlg::FCAltNotOptionsPage::LoadSettings()` |
-| `0x100873ce4` | 84 | library | hidden | `std::__1::map<int, AltNoteType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, AltNoteType>>>::at(int const&) const` |
-| `0x100873d38` | 72 | library | file-local | `std::__1::__throw_out_of_range(char const*)` |
-| `0x100873d80` | 44 | library | file-local | `std::out_of_range::out_of_range(char const*)` |
-| `0x100873dac` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x100873dbc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100873dcc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100873dd4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100873ddc` | 804 | static initializer | file-local | `__GLOBAL__sub_I_altnotoptionspage.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100872fa8` | 40 | library | file-local | `std::__1::map<int, AltNoteType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, AltNoteType>>>::~map()` | — | none |
+| `0x100872fd0` | 112 | constructor | hidden | `fcdlg::FCAltNotOptionsPage::FCAltNotOptionsPage()` | none (constructor) | none |
+| `0x100873040` | 924 | method | hidden | `fcdlg::FCAltNotOptionsPage::LoadAltNotSettings()` | — | none |
+| `0x1008733dc` | 4 | constructor | hidden | `fcdlg::FCAltNotOptionsPage::FCAltNotOptionsPage()` | none (constructor) | none |
+| `0x1008733e0` | 52 | destructor | hidden | `fcdlg::FCAltNotOptionsPage::~FCAltNotOptionsPage()` | none (destructor) | none |
+| `0x100873414` | 56 | destructor | hidden | `fcdlg::FCAltNotOptionsPage::~FCAltNotOptionsPage()` | none (destructor) | none |
+| `0x10087344c` | 4 | method | hidden | `fcdlg::FCAltNotOptionsPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x100873450` | 184 | method | hidden | `fcdlg::FCAltNotOptionsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100873508` | 284 | method | hidden | `fcdlg::FCAltNotOptionsPage::OnSelectClicked()` | — | none |
+| `0x100873624` | 4 | method | hidden | `fcdlg::FCAltNotOptionsPage::OnOK()` | — | none |
+| `0x100873628` | 1,172 | method | hidden | `fcdlg::FCAltNotOptionsPage::SaveSettings()` | — | none |
+| `0x100873abc` | 8 | method | hidden | `fcdlg::FCAltNotOptionsPage::OnInitDialog()` | — | none |
+| `0x100873ac4` | 316 | method | hidden | `fcdlg::FCAltNotOptionsPage::OnSetActive()` | — | none |
+| `0x100873c00` | 224 | method | hidden | `fcdlg::FCAltNotOptionsPage::OnKillActive()` | — | none |
+| `0x100873ce0` | 4 | method | hidden | `fcdlg::FCAltNotOptionsPage::LoadSettings()` | — | none |
+| `0x100873ce4` | 84 | library | hidden | `std::__1::map<int, AltNoteType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, AltNoteType>>>::at(int const&) const` | — | 1. `int const&`<br>qualifier `const` |
+| `0x100873d38` | 72 | library | file-local | `std::__1::__throw_out_of_range(char const*)` | — | 1. `char const*` |
+| `0x100873d80` | 44 | library | file-local | `std::out_of_range::out_of_range(char const*)` | — | 1. `char const*` |
+| `0x100873dac` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x100873dbc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100873dcc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100873dd4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100873ddc` | 804 | static initializer | file-local | `__GLOBAL__sub_I_altnotoptionspage.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

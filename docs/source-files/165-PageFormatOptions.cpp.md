@@ -13,6 +13,7 @@
 | Linkage | hidden 105, file-local 16 |
 | Main owners | `PageFormatOptions` 49, `FCEntryCursor` 28, (unqualified) 9, `fcdlg::HPWarningMessage` 5, `fcdlg::AHPWarningMessage` 5 |
 | Cold parts at the end of the code | 13 (468 bytes) |
+| Signatures | parameter types for 109, return types for 13; see [record layouts](record-layouts.md) |
 | Data placed here | 54 objects: file-local static 21, function-local static 16, qualified variable 6, static member 5, typeinfo 2, typeinfo name 2, vtable 2 |
 | Data bytes | 1,335 exact, plus at most 822 more |
 | Exception tables | 34 (2,636 bytes) |
@@ -21,129 +22,129 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1002f56ec` | 4 | destructor | hidden | `FCEntryCursor::~FCEntryCursor()` |
-| `0x1002f56f0` | 60 | method | hidden | `FCEntryCursor::Init()` |
-| `0x1002f572c` | 60 | method | hidden | `FCEntryCursor::Exit()` |
-| `0x1002f5768` | 28 | method | hidden | `FCEntryCursor::Erase(FCEntryCursor::UPDATE_TYPE)` |
-| `0x1002f5784` | 84 | method | hidden | `FCEntryCursor::StartPause(bool)` |
-| `0x1002f57d8` | 148 | method | hidden | `FCEntryCursor::EndPause()` |
-| `0x1002f586c` | 232 | method | hidden | `FCEntryCursor::Track(EHPOINT const&)` |
-| `0x1002f5954` | 288 | method | hidden | `FCEntryCursor::Update(FCEntryCursor::UPDATE_TYPE, bool, bool)` |
-| `0x1002f5a74` | 1,208 | method | hidden | `FCEntryCursor::SetupCursorDrawValues(EHPOINT const&)` |
-| `0x1002f5f2c` | 1,160 | method | hidden | `FCEntryCursor::FindClosestIMT(EHPOINT, bool)` |
-| `0x1002f63b4` | 64 | method | hidden | `FCEntryCursor::CheckHideCursor(EHPOINT const&)` |
-| `0x1002f63f4` | 248 | method | hidden | `FCEntryCursor::DrawSimpleIcon(int, int, int) const` |
-| `0x1002f64ec` | 268 | method | hidden | `FCEntryCursor::ValidMusicEntryPoint(EHPOINT const&)` |
-| `0x1002f65f8` | 52 | method | hidden | `FCEntryCursor::EraseAll()` |
-| `0x1002f662c` | 1,524 | method | hidden | `FCEntryCursor::CaretMoveTo(short, short, int, bool)` |
-| `0x1002f6c20` | 564 | method | hidden | `FCEntryCursor::SetCaretLocation(short, short, int, bool, bool)` |
-| `0x1002f6e54` | 336 | method | hidden | `FCEntryCursor::AdjustCaretPitch(short)` |
-| `0x1002f6fa4` | 4 | method | hidden | `FCEntryCursor::GetCaretPitch(short&, short&, short*, unsigned short*)` |
-| `0x1002f6fa8` | 772 | method | hidden | `FCEntryCursor::PositionToPitch(short&, short&, short*, unsigned short*)` |
-| `0x1002f72ac` | 620 | method | hidden | `FCEntryCursor::SetCaretPitch(unsigned int)` |
-| `0x1002f7518` | 796 | method | hidden | `FCEntryCursor::DrawCursor()` |
-| `0x1002f7834` | 3,688 | method | hidden | `FCEntryCursor::DrawEntry(edraw::IMTRACKER const&, unsigned short, int, int, int, int, int, int, int, bool)` |
-| `0x1002f869c` | 2,656 | method | hidden | `FCEntryCursor::DrawCaret()` |
-| `0x1002f90fc` | 556 | method | hidden | `FCEntryCursor::DrawArticulation(int, int) const` |
-| `0x1002f9328` | 172 | method | hidden | `FCEntryCursor::SetCaretTabString(int)` |
-| `0x1002f93d4` | 68 | method | hidden | `FCEntryCursor::AdjustCaretMeasure(short, short, bool)` |
-| `0x1002f9418` | 832 | method | hidden | `FCEntryCursor::ValidateCaretPosition()` |
-| `0x1002f9758` | 440 | method | hidden | `FCEntryCursor::MoveCaretIntoCurrentView()` |
-| `0x1002f9910` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1002f9920` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1002f9930` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1002f9938` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1002f9940` | 56 | constructor | hidden | `fcdlg::HPWarningMessage::HPWarningMessage(EWND)` |
-| `0x1002f9978` | 4 | method | hidden | `fcdlg::HPWarningMessage::DoDataExchange(void*)` |
-| `0x1002f997c` | 128 | method | hidden | `fcdlg::HPWarningMessage::OnOK()` |
-| `0x1002f99fc` | 12 | qualified function | hidden | `fcdlg::HPWarningMessagePrefs::SetShowDialog(bool)` |
-| `0x1002f9a08` | 128 | method | hidden | `fcdlg::HPWarningMessage::OnCancel()` |
-| `0x1002f9a88` | 8 | method | hidden | `fcdlg::HPWarningMessage::OnWM_COMMAND(int, int, long, long)` |
-| `0x1002f9a90` | 56 | constructor | hidden | `fcdlg::AHPWarningMessage::AHPWarningMessage(EWND)` |
-| `0x1002f9ac8` | 4 | method | hidden | `fcdlg::AHPWarningMessage::DoDataExchange(void*)` |
-| `0x1002f9acc` | 128 | method | hidden | `fcdlg::AHPWarningMessage::OnOK()` |
-| `0x1002f9b4c` | 128 | method | hidden | `fcdlg::AHPWarningMessage::OnCancel()` |
-| `0x1002f9bcc` | 8 | method | hidden | `fcdlg::AHPWarningMessage::OnWM_COMMAND(int, int, long, long)` |
-| `0x1002f9bd4` | 40 | qualified function | hidden | `fcdlg::HPWarningMessagePrefs::SetShowDialog(bool, bool)` |
-| `0x1002f9bfc` | 56 | qualified function | hidden | `fcdlg::HPWarningMessagePrefs::GetShowDialog()` |
-| `0x1002f9c34` | 88 | method | hidden | `EGraphicsPath::SetPathDouble(bool)` |
-| `0x1002f9c8c` | 652 | method | hidden | `EGraphicsPath::SetPathDataTypeObject(short, short, bool)` |
-| `0x1002f9f18` | 244 | method | hidden | `AdjustPageScopeMarkup::CreateMarkupMap()` |
-| `0x1002fa00c` | 40 | library | file-local | `std::__1::map<FinString, AdjustPageScope, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, AdjustPageScope>>>::~map()` |
-| `0x1002fa034` | 80 | method | hidden | `PageFormatOptionsTags::GetInstance()` |
-| `0x1002fa084` | 328 | template instantiation | hidden | `AdjustPageScope const MarkupReaderForEnum::GetEnumerationFromMarkupText<std::__1::map<FinString, AdjustPageScope, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, AdjustPageScope>>>, AdjustPageScope, FinString>(std::__1::map<FinString, AdjustPageScope, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, AdjustPageScope>>> const&, AdjustPageScope const&, FinString const&)` |
-| `0x1002fa1cc` | 104 | method | hidden | `AdjustPageScopeMarkup::GetMarkupTextFromAdjustPageScope(AdjustPageScope, bool)` |
-| `0x1002fa234` | 192 | constructor | hidden | `PageFormatOptionsTags::PageFormatOptionsTags()` |
-| `0x1002fa2f4` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x1002fa390` | 1,252 | constructor | hidden | `PartBasedPageFormatOptionsTags::PartBasedPageFormatOptionsTags()` |
-| `0x1002fa874` | 80 | method | hidden | `PartBasedPageFormatOptionsTags::GetInstance()` |
-| `0x1002fa8c4` | 104 | constructor | hidden | `PageFormatOptions::PageFormatOptions(PageFormatOptions const&)` |
-| `0x1002fa92c` | 468 | method | hidden | `PageFormatOptions::CopyPageFormatOptionsFromSrc(PageFormatOptions const&, bool)` |
-| `0x1002fab00` | 4 | constructor | hidden | `PageFormatOptions::PageFormatOptions(PageFormatOptions const&)` |
-| `0x1002fab04` | 76 | operator | hidden | `PageFormatOptions::operator=(PageFormatOptions const&)` |
-| `0x1002fab50` | 72 | method | hidden | `PageFormatOptions::Load()` |
-| `0x1002fab98` | 172 | method | hidden | `PageFormatOptions::Reset()` |
-| `0x1002fac44` | 80 | method | hidden | `PageFormatOptions::Save() const` |
-| `0x1002fac94` | 68 | method | hidden | `PageFormatOptions::GetPageFormatOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x1002facd8` | 68 | method | hidden | `PageFormatOptions::GetPartBasedPageFormatOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` |
-| `0x1002fad1c` | 60 | method | hidden | `PageFormatOptions::SetPageFormatScore(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fad58` | 60 | method | hidden | `PageFormatOptions::SetPageFormatParts(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fad94` | 12 | method | hidden | `PageFormatOptions::SetAvoidSystemMarginCollisions(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fada0` | 112 | method | hidden | `PageFormatOptions::SetAdjustPageScope(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fae10` | 92 | method | hidden | `PageFormatOptions::SetPageHeight(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fae6c` | 96 | method | hidden | `PageFormatOptions::SetPageWidth(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002faecc` | 96 | method | hidden | `PageFormatOptions::SetPagePercent(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002faf2c` | 96 | method | hidden | `PageFormatOptions::SetSysPercent(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002faf8c` | 96 | method | hidden | `PageFormatOptions::SetRawStaffHeight(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fafec` | 68 | method | hidden | `PageFormatOptions::SetLeftPageMarginTop(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb030` | 68 | method | hidden | `PageFormatOptions::SetLeftPageMarginLeft(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb074` | 68 | method | hidden | `PageFormatOptions::SetLeftPageMarginBottom(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb0b8` | 68 | method | hidden | `PageFormatOptions::SetLeftPageMarginRight(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb0fc` | 68 | method | hidden | `PageFormatOptions::SetRightPageMarginTop(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb140` | 68 | method | hidden | `PageFormatOptions::SetRightPageMarginLeft(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb184` | 68 | method | hidden | `PageFormatOptions::SetRightPageMarginBottom(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb1c8` | 68 | method | hidden | `PageFormatOptions::SetRightPageMarginRight(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb20c` | 68 | method | hidden | `PageFormatOptions::SetSysMarginTop(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb250` | 68 | method | hidden | `PageFormatOptions::SetSysMarginLeft(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb294` | 68 | method | hidden | `PageFormatOptions::SetSysMarginBottom(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb2d8` | 68 | method | hidden | `PageFormatOptions::SetSysMarginRight(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb31c` | 68 | method | hidden | `PageFormatOptions::SetSysDistanceBetween(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb360` | 36 | method | hidden | `PageFormatOptions::SetFacingPages(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb384` | 36 | method | hidden | `PageFormatOptions::SetDifferentFirstSysMargin(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb3a8` | 36 | method | hidden | `PageFormatOptions::SetDifferentFirstPageMargin(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb3cc` | 68 | method | hidden | `PageFormatOptions::SetFirstPageMarginTop(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb410` | 68 | method | hidden | `PageFormatOptions::SetFirstSysMarginTop(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb454` | 68 | method | hidden | `PageFormatOptions::SetFirstSysMarginLeft(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb498` | 68 | method | hidden | `PageFormatOptions::SetFirstSysMarginDistance(PageFormatOptions&, MarkupElement const&)` |
-| `0x1002fb4dc` | 444 | method | hidden | `PageFormatOptions::CreateMarkupMap()` |
-| `0x1002fb698` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(PageFormatOptions&, MarkupElement const&)>>>::~map()` |
-| `0x1002fb6c0` | 2,208 | method | hidden | `PageFormatOptions::CreatePartBasedMarkupMap()` |
-| `0x1002fbf60` | 688 | method | hidden | `PageFormatOptions::CreatePageFormatOptions(MarkupElement const&, void*)` |
-| `0x1002fc210` | 1,872 | method | hidden | `PageFormatOptions::AddPartBasedPageFormatOptionsToMarkup(MarkupElement&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, bool) const` |
-| `0x1002fc960` | 208 | method | hidden | `PageFormatOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` |
-| `0x1002fca30` | 492 | method | hidden | `PageFormatOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` |
-| `0x1002fcc1c` | 312 | method | hidden | `PageFormatOptions::InitializeLibIOList() const` |
-| `0x1002fcd54` | 140 | method | hidden | `PageFormatOptions::ReadLibRecord(LIBFILE&)` |
-| `0x1002fcde0` | 140 | method | hidden | `PageFormatOptions::WriteLibRecord(LIBFILE&) const` |
-| `0x1002fce6c` | 676 | method | hidden | `PageFormatOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` |
-| `0x1002fd110` | 504 | method | hidden | `PageFormatOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` |
-| `0x1002fd308` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` |
-| `0x1002fd33c` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<FinString, AdjustPageScope>, std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<FinString, AdjustPageScope>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, AdjustPageScope>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, AdjustPageScope>>>::__emplace_unique_key_args<FinString, std::__1::piecewise_construct_t const&, std::__1::tuple<FinString const&>, std::__1::tuple<>>(FinString const&, std::__1::piecewise_construct_t const&, std::__1::tuple<FinString const&>&&, std::__1::tuple<>&&)` |
-| `0x1002fd3e0` | 892 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<FinString, AdjustPageScope>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, AdjustPageScope>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, AdjustPageScope>>>::__find_equal<FinString>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, FinString const&)` |
-| `0x1002fd75c` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>>>> std::__1::__tree<std::__1::__value_type<FinString, AdjustPageScope>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, AdjustPageScope>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, AdjustPageScope>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<FinString const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<FinString const&>&&, std::__1::tuple<>&&)` |
-| `0x1002fd7c8` | 68 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>>>>::~unique_ptr()` |
-| `0x1002fd80c` | 856 | library | hidden | `std::__1::__tree_const_iterator<std::__1::__value_type<FinString, AdjustPageScope>, std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>*, long> std::__1::__tree<std::__1::__value_type<FinString, AdjustPageScope>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, AdjustPageScope>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, AdjustPageScope>>>::find<FinString>(FinString const&) const` |
-| `0x1002fdb64` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
-| `0x1002fdbe4` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
-| `0x1002fdc88` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` |
-| `0x1002fdcf4` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, void*>>>>::~unique_ptr()` |
-| `0x1002fdd40` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1002fdd50` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1002fdd60` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1002fdd68` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1002fdd70` | 1,176 | static initializer | file-local | `__GLOBAL__sub_I_PageFormatOptions.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1002f56ec` | 4 | destructor | hidden | `FCEntryCursor::~FCEntryCursor()` | none (destructor) | none |
+| `0x1002f56f0` | 60 | method | hidden | `FCEntryCursor::Init()` | — | none |
+| `0x1002f572c` | 60 | method | hidden | `FCEntryCursor::Exit()` | — | none |
+| `0x1002f5768` | 28 | method | hidden | `FCEntryCursor::Erase(FCEntryCursor::UPDATE_TYPE)` | — | 1. `FCEntryCursor::UPDATE_TYPE` |
+| `0x1002f5784` | 84 | method | hidden | `FCEntryCursor::StartPause(bool)` | — | 1. `bool` |
+| `0x1002f57d8` | 148 | method | hidden | `FCEntryCursor::EndPause()` | — | none |
+| `0x1002f586c` | 232 | method | hidden | `FCEntryCursor::Track(EHPOINT const&)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x1002f5954` | 288 | method | hidden | `FCEntryCursor::Update(FCEntryCursor::UPDATE_TYPE, bool, bool)` | — | 1. `FCEntryCursor::UPDATE_TYPE`<br>2. `bool`<br>3. `bool` |
+| `0x1002f5a74` | 1,208 | method | hidden | `FCEntryCursor::SetupCursorDrawValues(EHPOINT const&)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x1002f5f2c` | 1,160 | method | hidden | `FCEntryCursor::FindClosestIMT(EHPOINT, bool)` | — | 1. `EHPOINT` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>2. `bool` |
+| `0x1002f63b4` | 64 | method | hidden | `FCEntryCursor::CheckHideCursor(EHPOINT const&)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x1002f63f4` | 248 | method | hidden | `FCEntryCursor::DrawSimpleIcon(int, int, int) const` | — | 1. `int`<br>2. `int`<br>3. `int`<br>qualifier `const` |
+| `0x1002f64ec` | 268 | method | hidden | `FCEntryCursor::ValidMusicEntryPoint(EHPOINT const&)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x1002f65f8` | 52 | method | hidden | `FCEntryCursor::EraseAll()` | — | none |
+| `0x1002f662c` | 1,524 | method | hidden | `FCEntryCursor::CaretMoveTo(short, short, int, bool)` | — | 1. `short`<br>2. `short`<br>3. `int`<br>4. `bool` |
+| `0x1002f6c20` | 564 | method | hidden | `FCEntryCursor::SetCaretLocation(short, short, int, bool, bool)` | — | 1. `short`<br>2. `short`<br>3. `int`<br>4. `bool`<br>5. `bool` |
+| `0x1002f6e54` | 336 | method | hidden | `FCEntryCursor::AdjustCaretPitch(short)` | — | 1. `short` |
+| `0x1002f6fa4` | 4 | method | hidden | `FCEntryCursor::GetCaretPitch(short&, short&, short*, unsigned short*)` | — | 1. `short&`<br>2. `short&`<br>3. `short*`<br>4. `unsigned short*` |
+| `0x1002f6fa8` | 772 | method | hidden | `FCEntryCursor::PositionToPitch(short&, short&, short*, unsigned short*)` | — | 1. `short&`<br>2. `short&`<br>3. `short*`<br>4. `unsigned short*` |
+| `0x1002f72ac` | 620 | method | hidden | `FCEntryCursor::SetCaretPitch(unsigned int)` | — | 1. `unsigned int` |
+| `0x1002f7518` | 796 | method | hidden | `FCEntryCursor::DrawCursor()` | — | none |
+| `0x1002f7834` | 3,688 | method | hidden | `FCEntryCursor::DrawEntry(edraw::IMTRACKER const&, unsigned short, int, int, int, int, int, int, int, bool)` | — | 1. `edraw::IMTRACKER const&`<br>2. `unsigned short`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `int`<br>8. `int`<br>9. `int`<br>10. `bool` |
+| `0x1002f869c` | 2,656 | method | hidden | `FCEntryCursor::DrawCaret()` | — | none |
+| `0x1002f90fc` | 556 | method | hidden | `FCEntryCursor::DrawArticulation(int, int) const` | — | 1. `int`<br>2. `int`<br>qualifier `const` |
+| `0x1002f9328` | 172 | method | hidden | `FCEntryCursor::SetCaretTabString(int)` | — | 1. `int` |
+| `0x1002f93d4` | 68 | method | hidden | `FCEntryCursor::AdjustCaretMeasure(short, short, bool)` | — | 1. `short`<br>2. `short`<br>3. `bool` |
+| `0x1002f9418` | 832 | method | hidden | `FCEntryCursor::ValidateCaretPosition()` | — | none |
+| `0x1002f9758` | 440 | method | hidden | `FCEntryCursor::MoveCaretIntoCurrentView()` | — | none |
+| `0x1002f9910` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1002f9920` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1002f9930` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1002f9938` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1002f9940` | 56 | constructor | hidden | `fcdlg::HPWarningMessage::HPWarningMessage(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1002f9978` | 4 | method | hidden | `fcdlg::HPWarningMessage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x1002f997c` | 128 | method | hidden | `fcdlg::HPWarningMessage::OnOK()` | — | none |
+| `0x1002f99fc` | 12 | qualified function | hidden | `fcdlg::HPWarningMessagePrefs::SetShowDialog(bool)` | — | 1. `bool` |
+| `0x1002f9a08` | 128 | method | hidden | `fcdlg::HPWarningMessage::OnCancel()` | — | none |
+| `0x1002f9a88` | 8 | method | hidden | `fcdlg::HPWarningMessage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1002f9a90` | 56 | constructor | hidden | `fcdlg::AHPWarningMessage::AHPWarningMessage(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1002f9ac8` | 4 | method | hidden | `fcdlg::AHPWarningMessage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x1002f9acc` | 128 | method | hidden | `fcdlg::AHPWarningMessage::OnOK()` | — | none |
+| `0x1002f9b4c` | 128 | method | hidden | `fcdlg::AHPWarningMessage::OnCancel()` | — | none |
+| `0x1002f9bcc` | 8 | method | hidden | `fcdlg::AHPWarningMessage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1002f9bd4` | 40 | qualified function | hidden | `fcdlg::HPWarningMessagePrefs::SetShowDialog(bool, bool)` | — | 1. `bool`<br>2. `bool` |
+| `0x1002f9bfc` | 56 | qualified function | hidden | `fcdlg::HPWarningMessagePrefs::GetShowDialog()` | — | none |
+| `0x1002f9c34` | 88 | method | hidden | `EGraphicsPath::SetPathDouble(bool)` | — | 1. `bool` |
+| `0x1002f9c8c` | 652 | method | hidden | `EGraphicsPath::SetPathDataTypeObject(short, short, bool)` | — | 1. `short`<br>2. `short`<br>3. `bool` |
+| `0x1002f9f18` | 244 | method | hidden | `AdjustPageScopeMarkup::CreateMarkupMap()` | — | none |
+| `0x1002fa00c` | 40 | library | file-local | `std::__1::map<FinString, AdjustPageScope, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, AdjustPageScope>>>::~map()` | — | none |
+| `0x1002fa034` | 80 | method | hidden | `PageFormatOptionsTags::GetInstance()` | — | none |
+| `0x1002fa084` | 328 | template instantiation | hidden | `AdjustPageScope const MarkupReaderForEnum::GetEnumerationFromMarkupText<std::__1::map<FinString, AdjustPageScope, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, AdjustPageScope>>>, AdjustPageScope, FinString>(std::__1::map<FinString, AdjustPageScope, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, AdjustPageScope>>> const&, AdjustPageScope const&, FinString const&)` | `AdjustPageScope const` | 1. `std::__1::map<FinString, AdjustPageScope, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, AdjustPageScope>>> const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `AdjustPageScope const&`<br>3. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x1002fa1cc` | 104 | method | hidden | `AdjustPageScopeMarkup::GetMarkupTextFromAdjustPageScope(AdjustPageScope, bool)` | — | 1. `AdjustPageScope`<br>2. `bool` |
+| `0x1002fa234` | 192 | constructor | hidden | `PageFormatOptionsTags::PageFormatOptionsTags()` | none (constructor) | none |
+| `0x1002fa2f4` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x1002fa390` | 1,252 | constructor | hidden | `PartBasedPageFormatOptionsTags::PartBasedPageFormatOptionsTags()` | none (constructor) | none |
+| `0x1002fa874` | 80 | method | hidden | `PartBasedPageFormatOptionsTags::GetInstance()` | — | none |
+| `0x1002fa8c4` | 104 | constructor | hidden | `PageFormatOptions::PageFormatOptions(PageFormatOptions const&)` | none (constructor) | 1. `PageFormatOptions const&` |
+| `0x1002fa92c` | 468 | method | hidden | `PageFormatOptions::CopyPageFormatOptionsFromSrc(PageFormatOptions const&, bool)` | — | 1. `PageFormatOptions const&`<br>2. `bool` |
+| `0x1002fab00` | 4 | constructor | hidden | `PageFormatOptions::PageFormatOptions(PageFormatOptions const&)` | none (constructor) | 1. `PageFormatOptions const&` |
+| `0x1002fab04` | 76 | operator | hidden | `PageFormatOptions::operator=(PageFormatOptions const&)` | — | 1. `PageFormatOptions const&` |
+| `0x1002fab50` | 72 | method | hidden | `PageFormatOptions::Load()` | — | none |
+| `0x1002fab98` | 172 | method | hidden | `PageFormatOptions::Reset()` | — | none |
+| `0x1002fac44` | 80 | method | hidden | `PageFormatOptions::Save() const` | — | none<br>qualifier `const` |
+| `0x1002fac94` | 68 | method | hidden | `PageFormatOptions::GetPageFormatOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x1002facd8` | 68 | method | hidden | `PageFormatOptions::GetPartBasedPageFormatOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | — | 1. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&` |
+| `0x1002fad1c` | 60 | method | hidden | `PageFormatOptions::SetPageFormatScore(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fad58` | 60 | method | hidden | `PageFormatOptions::SetPageFormatParts(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fad94` | 12 | method | hidden | `PageFormatOptions::SetAvoidSystemMarginCollisions(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fada0` | 112 | method | hidden | `PageFormatOptions::SetAdjustPageScope(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fae10` | 92 | method | hidden | `PageFormatOptions::SetPageHeight(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fae6c` | 96 | method | hidden | `PageFormatOptions::SetPageWidth(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002faecc` | 96 | method | hidden | `PageFormatOptions::SetPagePercent(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002faf2c` | 96 | method | hidden | `PageFormatOptions::SetSysPercent(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002faf8c` | 96 | method | hidden | `PageFormatOptions::SetRawStaffHeight(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fafec` | 68 | method | hidden | `PageFormatOptions::SetLeftPageMarginTop(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb030` | 68 | method | hidden | `PageFormatOptions::SetLeftPageMarginLeft(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb074` | 68 | method | hidden | `PageFormatOptions::SetLeftPageMarginBottom(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb0b8` | 68 | method | hidden | `PageFormatOptions::SetLeftPageMarginRight(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb0fc` | 68 | method | hidden | `PageFormatOptions::SetRightPageMarginTop(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb140` | 68 | method | hidden | `PageFormatOptions::SetRightPageMarginLeft(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb184` | 68 | method | hidden | `PageFormatOptions::SetRightPageMarginBottom(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb1c8` | 68 | method | hidden | `PageFormatOptions::SetRightPageMarginRight(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb20c` | 68 | method | hidden | `PageFormatOptions::SetSysMarginTop(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb250` | 68 | method | hidden | `PageFormatOptions::SetSysMarginLeft(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb294` | 68 | method | hidden | `PageFormatOptions::SetSysMarginBottom(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb2d8` | 68 | method | hidden | `PageFormatOptions::SetSysMarginRight(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb31c` | 68 | method | hidden | `PageFormatOptions::SetSysDistanceBetween(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb360` | 36 | method | hidden | `PageFormatOptions::SetFacingPages(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb384` | 36 | method | hidden | `PageFormatOptions::SetDifferentFirstSysMargin(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb3a8` | 36 | method | hidden | `PageFormatOptions::SetDifferentFirstPageMargin(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb3cc` | 68 | method | hidden | `PageFormatOptions::SetFirstPageMarginTop(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb410` | 68 | method | hidden | `PageFormatOptions::SetFirstSysMarginTop(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb454` | 68 | method | hidden | `PageFormatOptions::SetFirstSysMarginLeft(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb498` | 68 | method | hidden | `PageFormatOptions::SetFirstSysMarginDistance(PageFormatOptions&, MarkupElement const&)` | — | 1. `PageFormatOptions&`<br>2. `MarkupElement const&` |
+| `0x1002fb4dc` | 444 | method | hidden | `PageFormatOptions::CreateMarkupMap()` | — | none |
+| `0x1002fb698` | 40 | library | file-local | `std::__1::map<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&), std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::allocator<std::__1::pair<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const, void (*)(PageFormatOptions&, MarkupElement const&)>>>::~map()` | — | — |
+| `0x1002fb6c0` | 2,208 | method | hidden | `PageFormatOptions::CreatePartBasedMarkupMap()` | — | none |
+| `0x1002fbf60` | 688 | method | hidden | `PageFormatOptions::CreatePageFormatOptions(MarkupElement const&, void*)` | — | 1. `MarkupElement const&`<br>2. `void*` |
+| `0x1002fc210` | 1,872 | method | hidden | `PageFormatOptions::AddPartBasedPageFormatOptionsToMarkup(MarkupElement&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, bool) const` | — | 1. `MarkupElement&`<br>2. `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>`<br>3. `bool`<br>qualifier `const` |
+| `0x1002fc960` | 208 | method | hidden | `PageFormatOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&` |
+| `0x1002fca30` | 492 | method | hidden | `PageFormatOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&`<br>qualifier `const` |
+| `0x1002fcc1c` | 312 | method | hidden | `PageFormatOptions::InitializeLibIOList() const` | — | none<br>qualifier `const` |
+| `0x1002fcd54` | 140 | method | hidden | `PageFormatOptions::ReadLibRecord(LIBFILE&)` | — | 1. `LIBFILE&` |
+| `0x1002fcde0` | 140 | method | hidden | `PageFormatOptions::WriteLibRecord(LIBFILE&) const` | — | 1. `LIBFILE&`<br>qualifier `const` |
+| `0x1002fce6c` | 676 | method | hidden | `PageFormatOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void*`<br>3. `int&`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x1002fd110` | 504 | method | hidden | `PageFormatOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void const*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x1002fd308` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` | — | none |
+| `0x1002fd33c` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<FinString, AdjustPageScope>, std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<FinString, AdjustPageScope>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, AdjustPageScope>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, AdjustPageScope>>>::__emplace_unique_key_args<FinString, std::__1::piecewise_construct_t const&, std::__1::tuple<FinString const&>, std::__1::tuple<>>(FinString const&, std::__1::piecewise_construct_t const&, std::__1::tuple<FinString const&>&&, std::__1::tuple<>&&)` | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<FinString, AdjustPageScope>, std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>*, long>, bool>` (layout: [FinString](record-layouts.md#layout-FinString)) | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `std::__1::piecewise_construct_t const&`<br>3. `std::__1::tuple<FinString const&>&&` (layout: [FinString](record-layouts.md#layout-FinString))<br>4. `std::__1::tuple<>&&` |
+| `0x1002fd3e0` | 892 | library | hidden | `std::__1::__tree_node_base<void*>*& std::__1::__tree<std::__1::__value_type<FinString, AdjustPageScope>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, AdjustPageScope>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, AdjustPageScope>>>::__find_equal<FinString>(std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&, FinString const&)` | `std::__1::__tree_node_base<void*>*&` | 1. `std::__1::__tree_end_node<std::__1::__tree_node_base<void*>*>*&`<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x1002fd75c` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>>>> std::__1::__tree<std::__1::__value_type<FinString, AdjustPageScope>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, AdjustPageScope>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, AdjustPageScope>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<FinString const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<FinString const&>&&, std::__1::tuple<>&&)` | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>>>>` (layout: [FinString](record-layouts.md#layout-FinString)) | 1. `std::__1::piecewise_construct_t const&`<br>2. `std::__1::tuple<FinString const&>&&` (layout: [FinString](record-layouts.md#layout-FinString))<br>3. `std::__1::tuple<>&&` |
+| `0x1002fd7c8` | 68 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>>>>::~unique_ptr()` | — | none |
+| `0x1002fd80c` | 856 | library | hidden | `std::__1::__tree_const_iterator<std::__1::__value_type<FinString, AdjustPageScope>, std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>*, long> std::__1::__tree<std::__1::__value_type<FinString, AdjustPageScope>, std::__1::__map_value_compare<FinString, std::__1::__value_type<FinString, AdjustPageScope>, std::__1::less<FinString>, true>, std::__1::allocator<std::__1::__value_type<FinString, AdjustPageScope>>>::find<FinString>(FinString const&) const` | `std::__1::__tree_const_iterator<std::__1::__value_type<FinString, AdjustPageScope>, std::__1::__tree_node<std::__1::__value_type<FinString, AdjustPageScope>, void*>*, long>` (layout: [FinString](record-layouts.md#layout-FinString)) | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>qualifier `const` |
+| `0x1002fdb64` | 128 | library | file-local | `std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>::operator()(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` | — | none<br>qualifier `(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&) const` |
+| `0x1002fdbe4` | 164 | library | hidden | `std::__1::pair<std::__1::__tree_iterator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, void*>*, long>, bool> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>>>::__emplace_unique_key_args<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — |
+| `0x1002fdc88` | 108 | library | hidden | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, void*>>>> std::__1::__tree<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, std::__1::__map_value_compare<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, std::__1::less<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, true>, std::__1::allocator<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>>>::__construct_node<std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>, std::__1::tuple<>>(std::__1::piecewise_construct_t const&, std::__1::tuple<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&>&&, std::__1::tuple<>&&)` | — | — |
+| `0x1002fdcf4` | 76 | library | file-local | `std::__1::unique_ptr<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, void*>, std::__1::__tree_node_destructor<std::__1::allocator<std::__1::__tree_node<std::__1::__value_type<std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, void (*)(PageFormatOptions&, MarkupElement const&)>, void*>>>>::~unique_ptr()` | — | — |
+| `0x1002fdd40` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1002fdd50` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1002fdd60` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1002fdd68` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1002fdd70` | 1,176 | static initializer | file-local | `__GLOBAL__sub_I_PageFormatOptions.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

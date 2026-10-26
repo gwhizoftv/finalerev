@@ -13,6 +13,7 @@
 | Linkage | hidden 14, file-local 6 |
 | Main owners | (unqualified) 14, `TEXTSTYLE` 4, `FinaleFontCategoryTagsTest` 2 |
 | Cold parts at the end of the code | 10 (360 bytes) |
+| Signatures | parameter types for 16, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 23 objects: file-local static 21, global 1, vtable 1 |
 | Data bytes | 40 exact, plus at most 360 more |
 | Exception tables | 4 (448 bytes) |
@@ -21,28 +22,28 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1008f8808` | 24 | method | hidden | `TEXTSTYLE::proc_caret(char const*, bool, INSERTINFO*)` |
-| `0x1008f8820` | 24 | method | hidden | `TEXTSTYLE::proc_caret(unsigned short*, bool, INSERTINFO*)` |
-| `0x1008f8838` | 24 | method | hidden | `TEXTSTYLE::proc_caret(unsigned short const*, bool, INSERTINFO*)` |
-| `0x1008f8850` | 12 | method | hidden | `TEXTSTYLE::CalcIsTwobyteFont() const` |
-| `0x1008f885c` | 732 | C++ function | hidden | `char const* proc_caret<char>(char const*)` |
-| `0x1008f8b38` | 4 | C++ function | hidden | `proc_caret(unsigned short const*)` |
-| `0x1008f8b3c` | 860 | C++ function | hidden | `unsigned short const* proc_caret<unsigned short>(unsigned short const*)` |
-| `0x1008f8e98` | 1,872 | method | hidden | `FinaleFontCategoryTagsTest::run(TestResult&)` |
-| `0x1008f95e8` | 348 | C++ function | hidden | `BinaryTagToAsciiTag(short)` |
-| `0x1008f9744` | 712 | C++ function | hidden | `AsciiTagToBinaryTag(short)` |
-| `0x1008f9a0c` | 168 | C++ function | hidden | `IsTextBlockInsertTag(short)` |
-| `0x1008f9ab4` | 2,088 | C++ function | hidden | `char const* proc_caret<char>(char const*, bool, INSERTINFO*, TEXTSTYLE&)` |
-| `0x1008fa2dc` | 108 | C++ function | file-local | `FontTagToCategory(short)` |
-| `0x1008fa348` | 2,256 | C++ function | hidden | `unsigned short const* proc_caret<unsigned short>(unsigned short const*, bool, INSERTINFO*, TEXTSTYLE&)` |
-| `0x1008fac18` | 108 | constructor | hidden | `FinaleFontCategoryTagsTest::FinaleFontCategoryTagsTest()` |
-| `0x1008fac84` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1008fac94` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1008faca4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1008facac` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1008facb4` | 580 | static initializer | file-local | `__GLOBAL__sub_I_PROCARAT.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1008f8808` | 24 | method | hidden | `TEXTSTYLE::proc_caret(char const*, bool, INSERTINFO*)` | — | 1. `char const*`<br>2. `bool`<br>3. `INSERTINFO*` |
+| `0x1008f8820` | 24 | method | hidden | `TEXTSTYLE::proc_caret(unsigned short*, bool, INSERTINFO*)` | — | 1. `unsigned short*`<br>2. `bool`<br>3. `INSERTINFO*` |
+| `0x1008f8838` | 24 | method | hidden | `TEXTSTYLE::proc_caret(unsigned short const*, bool, INSERTINFO*)` | — | 1. `unsigned short const*`<br>2. `bool`<br>3. `INSERTINFO*` |
+| `0x1008f8850` | 12 | method | hidden | `TEXTSTYLE::CalcIsTwobyteFont() const` | — | none<br>qualifier `const` |
+| `0x1008f885c` | 732 | C++ function | hidden | `char const* proc_caret<char>(char const*)` | — | 1. `char const*` |
+| `0x1008f8b38` | 4 | C++ function | hidden | `proc_caret(unsigned short const*)` | — | 1. `unsigned short const*` |
+| `0x1008f8b3c` | 860 | C++ function | hidden | `unsigned short const* proc_caret<unsigned short>(unsigned short const*)` | — | 1. `unsigned short const*` |
+| `0x1008f8e98` | 1,872 | method | hidden | `FinaleFontCategoryTagsTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1008f95e8` | 348 | C++ function | hidden | `BinaryTagToAsciiTag(short)` | — | 1. `short` |
+| `0x1008f9744` | 712 | C++ function | hidden | `AsciiTagToBinaryTag(short)` | — | 1. `short` |
+| `0x1008f9a0c` | 168 | C++ function | hidden | `IsTextBlockInsertTag(short)` | — | 1. `short` |
+| `0x1008f9ab4` | 2,088 | C++ function | hidden | `char const* proc_caret<char>(char const*, bool, INSERTINFO*, TEXTSTYLE&)` | — | 1. `char const*`<br>2. `bool`<br>3. `INSERTINFO*`<br>4. `TEXTSTYLE&` |
+| `0x1008fa2dc` | 108 | C++ function | file-local | `FontTagToCategory(short)` | — | 1. `short` |
+| `0x1008fa348` | 2,256 | C++ function | hidden | `unsigned short const* proc_caret<unsigned short>(unsigned short const*, bool, INSERTINFO*, TEXTSTYLE&)` | — | 1. `unsigned short const*`<br>2. `bool`<br>3. `INSERTINFO*`<br>4. `TEXTSTYLE&` |
+| `0x1008fac18` | 108 | constructor | hidden | `FinaleFontCategoryTagsTest::FinaleFontCategoryTagsTest()` | none (constructor) | none |
+| `0x1008fac84` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1008fac94` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1008faca4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1008facac` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1008facb4` | 580 | static initializer | file-local | `__GLOBAL__sub_I_PROCARAT.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

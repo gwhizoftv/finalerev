@@ -13,6 +13,7 @@
 | Linkage | hidden 1, file-local 5 |
 | Main owners | (unqualified) 6 |
 | Cold parts at the end of the code | 8 (288 bytes) |
+| Signatures | parameter types for 2, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 22 objects: file-local static 22 |
 | Data bytes | 0 exact, plus at most 360 more |
 | Exception tables | 1 (312 bytes) |
@@ -21,14 +22,14 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1006aafc4` | 3,228 | C++ function | hidden | `InitNewFinaleDocument()` |
-| `0x1006abc60` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1006abc70` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1006abc80` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1006abc88` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1006abc90` | 592 | static initializer | file-local | `__GLOBAL__sub_I_NEWFILE.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1006aafc4` | 3,228 | C++ function | hidden | `InitNewFinaleDocument()` | — | none |
+| `0x1006abc60` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1006abc70` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1006abc80` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1006abc88` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1006abc90` | 592 | static initializer | file-local | `__GLOBAL__sub_I_NEWFILE.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

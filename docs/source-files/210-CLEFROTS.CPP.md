@@ -13,6 +13,7 @@
 | Linkage | hidden 94, file-local 27 |
 | Main owners | (unqualified) 28, `fcdlg::FCPageLayoutEditSysMargins` 18, `fcdlg::FCPgLayoutEditPageMargins` 16, `fcdlg::FCPgLayoutEditPageSize` 15, `ftool::ClefTool` 15 |
 | Cold parts at the end of the code | 31 (1,348 bytes) |
+| Signatures | parameter types for 107, return types for 14; see [record layouts](record-layouts.md) |
 | Data placed here | 72 objects: file-local static 22, function-local static 1, guard variable 1, qualified variable 12, static member 9, typeinfo 9, typeinfo name 9, vtable 9 |
 | Data bytes | 4,346 exact, plus at most 424 more |
 | Exception tables | 31 (2,360 bytes) |
@@ -21,129 +22,129 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100383818` | 84 | constructor | hidden | `fcdlg::FCPageLayoutEditSysMargins::FCPageLayoutEditSysMargins(EWND)` |
-| `0x10038386c` | 172 | destructor | hidden | `fcdlg::FCPageLayoutEditSysMargins::~FCPageLayoutEditSysMargins()` |
-| `0x100383918` | 4 | destructor | hidden | `fcdlg::FCPageLayoutEditSysMargins::~FCPageLayoutEditSysMargins()` |
-| `0x10038391c` | 20 | destructor | hidden | `fcdlg::FCPageLayoutEditSysMargins::~FCPageLayoutEditSysMargins()` |
-| `0x100383930` | 260 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::ShowWindow(bool)` |
-| `0x100383a34` | 164 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::SaveWindowPos()` |
-| `0x100383ad8` | 212 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnMSG(unsigned int, long, long)` |
-| `0x100383bac` | 500 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnWM_COMMAND(int, int, long, long)` |
-| `0x100383da0` | 68 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnSelectAll()` |
-| `0x100383de4` | 148 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnChangeSysrangeFrom()` |
-| `0x100383e78` | 136 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnChangeSysrangeTo()` |
-| `0x100383f00` | 424 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnApplyTo()` |
-| `0x1003840a8` | 316 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnInitDialog()` |
-| `0x1003841e4` | 896 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::UpdateDialog(short, bool)` |
-| `0x100384564` | 408 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnApply()` |
-| `0x1003846fc` | 1,576 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnApply(bool)` |
-| `0x100384d24` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x100384dc0` | 420 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnCancel()` |
-| `0x100384f64` | 4 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnOK()` |
-| `0x100384f68` | 60 | constructor | hidden | `fcdlg::FCPgLayoutEditPageMargins::FCPgLayoutEditPageMargins(EWND)` |
-| `0x100384fa4` | 260 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::ShowWindow(bool)` |
-| `0x1003850a8` | 136 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::SaveWindowPos()` |
-| `0x100385130` | 212 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnMSG(unsigned int, long, long)` |
-| `0x100385204` | 296 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnWM_COMMAND(int, int, long, long)` |
-| `0x10038532c` | 92 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnChangePageRangeFrom()` |
-| `0x100385388` | 92 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnChangePageRangeTo()` |
-| `0x1003853e4` | 608 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnChangeRadioButton()` |
-| `0x100385644` | 52 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnAdjustLrWithinRange()` |
-| `0x100385678` | 424 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnApplyTo()` |
-| `0x100385820` | 424 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnCancel()` |
-| `0x1003859c8` | 4 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnOK()` |
-| `0x1003859cc` | 408 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnApply()` |
-| `0x100385b64` | 248 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnInitDialog()` |
-| `0x100385c5c` | 816 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::UpdateDialog()` |
-| `0x100385f8c` | 1,596 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnApply(bool)` |
-| `0x1003865c8` | 112 | constructor | hidden | `fcdlg::FCPgLayoutEditPageSize::FCPgLayoutEditPageSize(EWND)` |
-| `0x100386638` | 4 | constructor | hidden | `fcdlg::FCPgLayoutEditPageSize::FCPgLayoutEditPageSize(EWND)` |
-| `0x10038663c` | 232 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnWM_COMMAND(int, int, long, long)` |
-| `0x100386724` | 188 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnSelchangeSizePopup()` |
-| `0x1003867e0` | 148 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnPortrait()` |
-| `0x100386874` | 148 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnLandscape()` |
-| `0x100386908` | 232 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnChangeSizeEdit()` |
-| `0x1003869f0` | 44 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnChangePartMenu()` |
-| `0x100386a1c` | 56 | destructor | hidden | `fcdlg::FCPgLayoutEditPageSize::~FCPgLayoutEditPageSize()` |
-| `0x100386a54` | 4 | destructor | hidden | `fcdlg::FCPgLayoutEditPageSize::~FCPgLayoutEditPageSize()` |
-| `0x100386a58` | 20 | destructor | hidden | `fcdlg::FCPgLayoutEditPageSize::~FCPgLayoutEditPageSize()` |
-| `0x100386a6c` | 168 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::FindPageSize(int, int)` |
-| `0x100386b14` | 488 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::InitPopup()` |
-| `0x100386cfc` | 424 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnInitDialog()` |
-| `0x100386ea4` | 1,120 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnOK()` |
-| `0x100387304` | 56 | constructor | hidden | `fcdlg::FCSpaceSystemsEvenly::FCSpaceSystemsEvenly(EWND)` |
-| `0x10038733c` | 156 | method | hidden | `fcdlg::FCSpaceSystemsEvenly::OnWM_COMMAND(int, int, long, long)` |
-| `0x1003873d8` | 44 | method | hidden | `fcdlg::FCSpaceSystemsEvenly::OnChangePartMenu()` |
-| `0x100387404` | 500 | method | hidden | `fcdlg::FCSpaceSystemsEvenly::OnOK()` |
-| `0x1003875f8` | 456 | method | hidden | `fcdlg::FCSpaceSystemsEvenly::OnInitDialog()` |
-| `0x1003877c0` | 56 | constructor | hidden | `fcdlg::FCInsertSystems::FCInsertSystems(EWND)` |
-| `0x1003877f8` | 8 | method | hidden | `fcdlg::FCInsertSystems::OnWM_COMMAND(int, int, long, long)` |
-| `0x100387800` | 208 | method | hidden | `fcdlg::FCInsertSystems::OnOK()` |
-| `0x1003878d0` | 140 | method | hidden | `fcdlg::FCInsertSystems::OnInitDialog()` |
-| `0x10038795c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10038796c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10038797c` | 24 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100387994` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x10038799c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` |
-| `0x1003879a4` | 12 | C function | file-local | `_OUTLINED_FUNCTION_5` |
-| `0x1003879b0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` |
-| `0x1003879b8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` |
-| `0x1003879c0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_8` |
-| `0x1003879c8` | 12 | C function | file-local | `_OUTLINED_FUNCTION_9` |
-| `0x1003879d4` | 24 | method | hidden | `IFolderWatcher::Action()` |
-| `0x1003879ec` | 68 | method | hidden | `ftool::ClefTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` |
-| `0x100387a30` | 1,268 | C++ function | file-local | `BuildClefSelections(bool)` |
-| `0x100387f24` | 72 | method | hidden | `ftool::ClefTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` |
-| `0x100387f6c` | 36 | method | hidden | `ftool::ClefTool::DoUpdateDoneHandler()` |
-| `0x100387f90` | 116 | method | hidden | `ftool::ClefTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` |
-| `0x100388004` | 168 | method | hidden | `ftool::ClefTool::DoPostUpdateHandler()` |
-| `0x1003880ac` | 32 | method | hidden | `ftool::ClefTool::DoScrollHandler(bool)` |
-| `0x1003880cc` | 84 | method | hidden | `ftool::ClefTool::DoRegionChangePrepareHandler()` |
-| `0x100388120` | 148 | method | hidden | `ftool::ClefTool::DoRegionChangeDoneHandler()` |
-| `0x1003881b4` | 32 | method | hidden | `ftool::ClefTool::DoSelectItemHandler(edraw::HitList_Item const&)` |
-| `0x1003881d4` | 616 | C++ function | file-local | `CL_SelectItemTask(edraw::HitList_Item const*, bool)` |
-| `0x10038843c` | 76 | method | hidden | `ftool::ClefTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` |
-| `0x100388488` | 284 | C++ function | file-local | `ClefToolContextMenu(EWND, EHPOINT const&)` |
-| `0x1003885a4` | 52 | method | hidden | `ftool::ClefTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` |
-| `0x1003885d8` | 372 | C++ function | hidden | `DoClefToolContextMenuCommand(int)` |
-| `0x10038874c` | 180 | method | hidden | `ftool::ClefTool::DoMenuHandler(TM_MENU_DATA const&)` |
-| `0x100388800` | 2,624 | method | hidden | `ftool::ClefTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` |
-| `0x100389240` | 268 | C++ function | file-local | `DoEditClefDlgForRegion(short)` |
-| `0x10038934c` | 2,880 | C++ function | hidden | `CreateClefChange(FINREGION const&, CLEFRANGE, short, CLEFMODE, short, bool, short, short)` |
-| `0x100389e8c` | 980 | method | hidden | `ClefSelection::DeleteClef() const` |
-| `0x10038a260` | 992 | method | hidden | `ClefSelection::EditMultClef(short) const` |
-| `0x10038a640` | 1,420 | C++ function | file-local | `MoveSelectedClefs(int, int, bool, bool)` |
-| `0x10038abcc` | 548 | C++ function | file-local | `LastClefDeleted(short, short)` |
-| `0x10038adf0` | 432 | C++ function | file-local | `UpdateClefMeasures(short, short, short)` |
-| `0x10038afa0` | 2,052 | method | hidden | `ftool::ClefTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` |
-| `0x10038b7a4` | 228 | method | hidden | `ftool::ClefTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` |
-| `0x10038b888` | 408 | method | hidden | `ClefSelection::EditSingleClef(short)` |
-| `0x10038ba20` | 168 | method | hidden | `ClefSelection::GetInstMeasPos()` |
-| `0x10038bac8` | 1,968 | C++ function | hidden | `EditSingleClef(short, GFHOLD const*, int, EHPOINT const*, int, bool, bool)` |
-| `0x10038c278` | 936 | C++ function | hidden | `GetClefChanges(FINREGION const&, FinVector<ClefChange>&, bool)` |
-| `0x10038c620` | 268 | template instantiation | hidden | `FinVector<ClefChange>::AddItem(ClefChange const&)` |
-| `0x10038c72c` | 268 | C++ function | hidden | `CreateClefsWithChangeList(FinVector<ClefChange> const&, FINREGION const&)` |
-| `0x10038c838` | 132 | operator | hidden | `FinVector<ClefChange>::operator[](int) const` |
-| `0x10038c8bc` | 152 | method | hidden | `edlg::MIDCLEF_STUFF::GetHorzEDUs(EDLG, short) const` |
-| `0x10038c954` | 160 | method | hidden | `edlg::MIDCLEF_STUFF::SetHorzEDUs(EDLG, int, short) const` |
-| `0x10038c9f4` | 236 | C++ function | file-local | `GetClefObjectID(short, short, short, int, bool)` |
-| `0x10038cae0` | 176 | constructor | hidden | `ClefDragger::ClefDragger(ECNTL)` |
-| `0x10038cb90` | 80 | method | hidden | `ClefDragger::UpdateStartDrag()` |
-| `0x10038cbe0` | 12 | method | hidden | `ClefDragger::UpdateEndDrag()` |
-| `0x10038cbec` | 132 | method | hidden | `ClefDragger::UpdateTrackMouseCallback()` |
-| `0x10038cc70` | 84 | method | hidden | `INSTMEASPOS::Clone() const` |
-| `0x10038ccc4` | 108 | operator | hidden | `INSTMEASPOS::operator=(SelectionHandleAuxData const&)` |
-| `0x10038cd30` | 44 | operator | hidden | `INSTMEASPOS::operator=(INSTMEASPOS const&)` |
-| `0x10038cd5c` | 1,640 | namespace function | file-local | `edlg::MultipleClefBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x10038d3c4` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x10038d40c` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x10038d438` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x10038d448` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x10038d458` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x10038d460` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x10038d468` | 596 | static initializer | file-local | `__GLOBAL__sub_I_CLEFROTS.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100383818` | 84 | constructor | hidden | `fcdlg::FCPageLayoutEditSysMargins::FCPageLayoutEditSysMargins(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x10038386c` | 172 | destructor | hidden | `fcdlg::FCPageLayoutEditSysMargins::~FCPageLayoutEditSysMargins()` | none (destructor) | none |
+| `0x100383918` | 4 | destructor | hidden | `fcdlg::FCPageLayoutEditSysMargins::~FCPageLayoutEditSysMargins()` | none (destructor) | none |
+| `0x10038391c` | 20 | destructor | hidden | `fcdlg::FCPageLayoutEditSysMargins::~FCPageLayoutEditSysMargins()` | none (destructor) | none |
+| `0x100383930` | 260 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::ShowWindow(bool)` | — | 1. `bool` |
+| `0x100383a34` | 164 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::SaveWindowPos()` | — | none |
+| `0x100383ad8` | 212 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnMSG(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` |
+| `0x100383bac` | 500 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100383da0` | 68 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnSelectAll()` | — | none |
+| `0x100383de4` | 148 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnChangeSysrangeFrom()` | — | none |
+| `0x100383e78` | 136 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnChangeSysrangeTo()` | — | none |
+| `0x100383f00` | 424 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnApplyTo()` | — | none |
+| `0x1003840a8` | 316 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnInitDialog()` | — | none |
+| `0x1003841e4` | 896 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::UpdateDialog(short, bool)` | — | 1. `short`<br>2. `bool` |
+| `0x100384564` | 408 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnApply()` | — | none |
+| `0x1003846fc` | 1,576 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnApply(bool)` | — | 1. `bool` |
+| `0x100384d24` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x100384dc0` | 420 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnCancel()` | — | none |
+| `0x100384f64` | 4 | method | hidden | `fcdlg::FCPageLayoutEditSysMargins::OnOK()` | — | none |
+| `0x100384f68` | 60 | constructor | hidden | `fcdlg::FCPgLayoutEditPageMargins::FCPgLayoutEditPageMargins(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x100384fa4` | 260 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::ShowWindow(bool)` | — | 1. `bool` |
+| `0x1003850a8` | 136 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::SaveWindowPos()` | — | none |
+| `0x100385130` | 212 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnMSG(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` |
+| `0x100385204` | 296 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x10038532c` | 92 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnChangePageRangeFrom()` | — | none |
+| `0x100385388` | 92 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnChangePageRangeTo()` | — | none |
+| `0x1003853e4` | 608 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnChangeRadioButton()` | — | none |
+| `0x100385644` | 52 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnAdjustLrWithinRange()` | — | none |
+| `0x100385678` | 424 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnApplyTo()` | — | none |
+| `0x100385820` | 424 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnCancel()` | — | none |
+| `0x1003859c8` | 4 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnOK()` | — | none |
+| `0x1003859cc` | 408 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnApply()` | — | none |
+| `0x100385b64` | 248 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnInitDialog()` | — | none |
+| `0x100385c5c` | 816 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::UpdateDialog()` | — | none |
+| `0x100385f8c` | 1,596 | method | hidden | `fcdlg::FCPgLayoutEditPageMargins::OnApply(bool)` | — | 1. `bool` |
+| `0x1003865c8` | 112 | constructor | hidden | `fcdlg::FCPgLayoutEditPageSize::FCPgLayoutEditPageSize(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x100386638` | 4 | constructor | hidden | `fcdlg::FCPgLayoutEditPageSize::FCPgLayoutEditPageSize(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x10038663c` | 232 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100386724` | 188 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnSelchangeSizePopup()` | — | none |
+| `0x1003867e0` | 148 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnPortrait()` | — | none |
+| `0x100386874` | 148 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnLandscape()` | — | none |
+| `0x100386908` | 232 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnChangeSizeEdit()` | — | none |
+| `0x1003869f0` | 44 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnChangePartMenu()` | — | none |
+| `0x100386a1c` | 56 | destructor | hidden | `fcdlg::FCPgLayoutEditPageSize::~FCPgLayoutEditPageSize()` | none (destructor) | none |
+| `0x100386a54` | 4 | destructor | hidden | `fcdlg::FCPgLayoutEditPageSize::~FCPgLayoutEditPageSize()` | none (destructor) | none |
+| `0x100386a58` | 20 | destructor | hidden | `fcdlg::FCPgLayoutEditPageSize::~FCPgLayoutEditPageSize()` | none (destructor) | none |
+| `0x100386a6c` | 168 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::FindPageSize(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x100386b14` | 488 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::InitPopup()` | — | none |
+| `0x100386cfc` | 424 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnInitDialog()` | — | none |
+| `0x100386ea4` | 1,120 | method | hidden | `fcdlg::FCPgLayoutEditPageSize::OnOK()` | — | none |
+| `0x100387304` | 56 | constructor | hidden | `fcdlg::FCSpaceSystemsEvenly::FCSpaceSystemsEvenly(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x10038733c` | 156 | method | hidden | `fcdlg::FCSpaceSystemsEvenly::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1003873d8` | 44 | method | hidden | `fcdlg::FCSpaceSystemsEvenly::OnChangePartMenu()` | — | none |
+| `0x100387404` | 500 | method | hidden | `fcdlg::FCSpaceSystemsEvenly::OnOK()` | — | none |
+| `0x1003875f8` | 456 | method | hidden | `fcdlg::FCSpaceSystemsEvenly::OnInitDialog()` | — | none |
+| `0x1003877c0` | 56 | constructor | hidden | `fcdlg::FCInsertSystems::FCInsertSystems(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1003877f8` | 8 | method | hidden | `fcdlg::FCInsertSystems::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100387800` | 208 | method | hidden | `fcdlg::FCInsertSystems::OnOK()` | — | none |
+| `0x1003878d0` | 140 | method | hidden | `fcdlg::FCInsertSystems::OnInitDialog()` | — | none |
+| `0x10038795c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10038796c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10038797c` | 24 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100387994` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x10038799c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — |
+| `0x1003879a4` | 12 | C function | file-local | `_OUTLINED_FUNCTION_5` | — | — |
+| `0x1003879b0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_6` | — | — |
+| `0x1003879b8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_7` | — | — |
+| `0x1003879c0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_8` | — | — |
+| `0x1003879c8` | 12 | C function | file-local | `_OUTLINED_FUNCTION_9` | — | — |
+| `0x1003879d4` | 24 | method | hidden | `IFolderWatcher::Action()` | — | none |
+| `0x1003879ec` | 68 | method | hidden | `ftool::ClefTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
+| `0x100387a30` | 1,268 | C++ function | file-local | `BuildClefSelections(bool)` | — | 1. `bool` |
+| `0x100387f24` | 72 | method | hidden | `ftool::ClefTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | — | 1. `ftool::TOOL_INIT_MODE` |
+| `0x100387f6c` | 36 | method | hidden | `ftool::ClefTool::DoUpdateDoneHandler()` | — | none |
+| `0x100387f90` | 116 | method | hidden | `ftool::ClefTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | — | 1. `ftool::UPDATE_MODE` |
+| `0x100388004` | 168 | method | hidden | `ftool::ClefTool::DoPostUpdateHandler()` | — | none |
+| `0x1003880ac` | 32 | method | hidden | `ftool::ClefTool::DoScrollHandler(bool)` | — | 1. `bool` |
+| `0x1003880cc` | 84 | method | hidden | `ftool::ClefTool::DoRegionChangePrepareHandler()` | — | none |
+| `0x100388120` | 148 | method | hidden | `ftool::ClefTool::DoRegionChangeDoneHandler()` | — | none |
+| `0x1003881b4` | 32 | method | hidden | `ftool::ClefTool::DoSelectItemHandler(edraw::HitList_Item const&)` | — | 1. `edraw::HitList_Item const&` |
+| `0x1003881d4` | 616 | C++ function | file-local | `CL_SelectItemTask(edraw::HitList_Item const*, bool)` | — | 1. `edraw::HitList_Item const*`<br>2. `bool` |
+| `0x10038843c` | 76 | method | hidden | `ftool::ClefTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | — | 1. `TM_ITEM_CONTEXTMENU_DISPLAY_DATA&` |
+| `0x100388488` | 284 | C++ function | file-local | `ClefToolContextMenu(EWND, EHPOINT const&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
+| `0x1003885a4` | 52 | method | hidden | `ftool::ClefTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | — | 1. `TM_ITEM_CONTEXTMENU_COMMAND_DATA const&` |
+| `0x1003885d8` | 372 | C++ function | hidden | `DoClefToolContextMenuCommand(int)` | — | 1. `int` |
+| `0x10038874c` | 180 | method | hidden | `ftool::ClefTool::DoMenuHandler(TM_MENU_DATA const&)` | — | 1. `TM_MENU_DATA const&` |
+| `0x100388800` | 2,624 | method | hidden | `ftool::ClefTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | — | 1. `TM_KEYDOWN_DATA const&` |
+| `0x100389240` | 268 | C++ function | file-local | `DoEditClefDlgForRegion(short)` | — | 1. `short` |
+| `0x10038934c` | 2,880 | C++ function | hidden | `CreateClefChange(FINREGION const&, CLEFRANGE, short, CLEFMODE, short, bool, short, short)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `CLEFRANGE`<br>3. `short`<br>4. `CLEFMODE`<br>5. `short`<br>6. `bool`<br>7. `short`<br>8. `short` |
+| `0x100389e8c` | 980 | method | hidden | `ClefSelection::DeleteClef() const` | — | none<br>qualifier `const` |
+| `0x10038a260` | 992 | method | hidden | `ClefSelection::EditMultClef(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x10038a640` | 1,420 | C++ function | file-local | `MoveSelectedClefs(int, int, bool, bool)` | — | 1. `int`<br>2. `int`<br>3. `bool`<br>4. `bool` |
+| `0x10038abcc` | 548 | C++ function | file-local | `LastClefDeleted(short, short)` | — | 1. `short`<br>2. `short` |
+| `0x10038adf0` | 432 | C++ function | file-local | `UpdateClefMeasures(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` |
+| `0x10038afa0` | 2,052 | method | hidden | `ftool::ClefTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
+| `0x10038b7a4` | 228 | method | hidden | `ftool::ClefTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | — | 1. `TM_MOUSECLICK_DATA const&` (layout: [TM_MOUSECLICK_DATA](record-layouts.md#layout-TM_MOUSECLICK_DATA)) |
+| `0x10038b888` | 408 | method | hidden | `ClefSelection::EditSingleClef(short)` | — | 1. `short` |
+| `0x10038ba20` | 168 | method | hidden | `ClefSelection::GetInstMeasPos()` | — | none |
+| `0x10038bac8` | 1,968 | C++ function | hidden | `EditSingleClef(short, GFHOLD const*, int, EHPOINT const*, int, bool, bool)` | — | 1. `short`<br>2. `GFHOLD const*`<br>3. `int`<br>4. `EHPOINT const*` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>5. `int`<br>6. `bool`<br>7. `bool` |
+| `0x10038c278` | 936 | C++ function | hidden | `GetClefChanges(FINREGION const&, FinVector<ClefChange>&, bool)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `FinVector<ClefChange>&`<br>3. `bool` |
+| `0x10038c620` | 268 | template instantiation | hidden | `FinVector<ClefChange>::AddItem(ClefChange const&)` | — | 1. `ClefChange const&` |
+| `0x10038c72c` | 268 | C++ function | hidden | `CreateClefsWithChangeList(FinVector<ClefChange> const&, FINREGION const&)` | — | 1. `FinVector<ClefChange> const&`<br>2. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x10038c838` | 132 | operator | hidden | `FinVector<ClefChange>::operator[](int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x10038c8bc` | 152 | method | hidden | `edlg::MIDCLEF_STUFF::GetHorzEDUs(EDLG, short) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>qualifier `const` |
+| `0x10038c954` | 160 | method | hidden | `edlg::MIDCLEF_STUFF::SetHorzEDUs(EDLG, int, short) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `int`<br>3. `short`<br>qualifier `const` |
+| `0x10038c9f4` | 236 | C++ function | file-local | `GetClefObjectID(short, short, short, int, bool)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `int`<br>5. `bool` |
+| `0x10038cae0` | 176 | constructor | hidden | `ClefDragger::ClefDragger(ECNTL)` | none (constructor) | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL)) |
+| `0x10038cb90` | 80 | method | hidden | `ClefDragger::UpdateStartDrag()` | — | none |
+| `0x10038cbe0` | 12 | method | hidden | `ClefDragger::UpdateEndDrag()` | — | none |
+| `0x10038cbec` | 132 | method | hidden | `ClefDragger::UpdateTrackMouseCallback()` | — | none |
+| `0x10038cc70` | 84 | method | hidden | `INSTMEASPOS::Clone() const` | — | none<br>qualifier `const` |
+| `0x10038ccc4` | 108 | operator | hidden | `INSTMEASPOS::operator=(SelectionHandleAuxData const&)` | — | 1. `SelectionHandleAuxData const&` |
+| `0x10038cd30` | 44 | operator | hidden | `INSTMEASPOS::operator=(INSTMEASPOS const&)` | — | 1. `INSTMEASPOS const&` |
+| `0x10038cd5c` | 1,640 | namespace function | file-local | `edlg::MultipleClefBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x10038d3c4` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x10038d40c` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x10038d438` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x10038d448` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x10038d458` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x10038d460` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x10038d468` | 596 | static initializer | file-local | `__GLOBAL__sub_I_CLEFROTS.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

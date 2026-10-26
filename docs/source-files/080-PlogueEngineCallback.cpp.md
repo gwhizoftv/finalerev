@@ -13,6 +13,7 @@
 | Linkage | hidden 13, file-local 6 |
 | Main owners | (unqualified) 5, `PlogueEngineGoverness` 2, `std::__1::vector<ReWireTransportEntry, std::__1::allocator<ReWireTransportEntry>>` 2, `std::__1` 2, `CommandQueue<ReWireTransportEntry>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 19, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 12 objects: function-local static 7, guard variable 4, qualified variable 1 |
 | Data bytes | 0 exact, plus at most 525,256 more |
 | Exception tables | 7 (208 bytes) |
@@ -21,27 +22,27 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10016a810` | 484 | method | hidden | `PlogueEngineGoverness::PlogueEngineStandaloneModeCallback(PEMIDIEvents*, PESyncInfo*, double, int, double, float**, float**, float**)` |
-| `0x10016a9f4` | 188 | C++ function | hidden | `HandleInputBuffer(float**, int)` |
-| `0x10016aab0` | 188 | C++ function | hidden | `FillAudioFileBuffer(float**, int)` |
-| `0x10016ab6c` | 400 | C++ function | hidden | `FillClickBuffer(PEMIDIEvents&, float**, int, double)` |
-| `0x10016acfc` | 1,792 | method | hidden | `PlogueEngineGoverness::PlogueEngineReWireModeCallback(PEMIDIEvents*, PESyncInfo*, double, int, double, float**, float**, float**)` |
-| `0x10016b3fc` | 220 | template instantiation | hidden | `CommandQueue<ReWireTransportEntry>::Pop(ReWireTransportEntry&)` |
-| `0x10016b4d8` | 332 | library | file-local | `std::__1::vector<ReWireTransportEntry, std::__1::allocator<ReWireTransportEntry>>::push_back(ReWireTransportEntry const&)` |
-| `0x10016b624` | 96 | library | hidden | `juce::AudioBuffer<float>::setDataToReferTo(float**, int, int)` |
-| `0x10016b684` | 100 | C++ function | hidden | `PlogueEngineCallback(PEMIDIEvents*, PESyncInfo*, double, int, float**, float**, float**, void*)` |
-| `0x10016b6e8` | 92 | template instantiation | hidden | `SignalBase<double>::emit(double)` |
-| `0x10016b744` | 192 | library | hidden | `std::__1::thread::thread<SignalBase<double>::emit(double)::'lambda'(), void>(SignalBase<double>::emit(double)::'lambda'()&&)` |
-| `0x10016b804` | 180 | library | file-local | `void* std::__1::__thread_proxy<std::__1::tuple<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struct>>, SignalBase<double>::emit(double)::'lambda'()>>(void*)` |
-| `0x10016b8b8` | 52 | library | file-local | `std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struct>>::~unique_ptr()` |
-| `0x10016b8ec` | 132 | library | hidden | `std::__1::deque<ReWireTransportEntry, std::__1::allocator<ReWireTransportEntry>>::pop_front()` |
-| `0x10016b970` | 140 | library | hidden | `std::__1::vector<ReWireTransportEntry, std::__1::allocator<ReWireTransportEntry>>::__swap_out_circular_buffer(std::__1::__split_buffer<ReWireTransportEntry, std::__1::allocator<ReWireTransportEntry>&>&)` |
-| `0x10016b9fc` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` |
-| `0x10016ba44` | 44 | library | file-local | `std::length_error::length_error(char const*)` |
-| `0x10016ba70` | 80 | library | hidden | `std::__1::__split_buffer<ReWireTransportEntry, std::__1::allocator<ReWireTransportEntry>&>::~__split_buffer()` |
-| `0x10016bac0` | 12 | static initializer | file-local | `__GLOBAL__sub_I_PlogueEngineCallback.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10016a810` | 484 | method | hidden | `PlogueEngineGoverness::PlogueEngineStandaloneModeCallback(PEMIDIEvents*, PESyncInfo*, double, int, double, float**, float**, float**)` | — | 1. `PEMIDIEvents*`<br>2. `PESyncInfo*`<br>3. `double`<br>4. `int`<br>5. `double`<br>6. `float**`<br>7. `float**`<br>8. `float**` |
+| `0x10016a9f4` | 188 | C++ function | hidden | `HandleInputBuffer(float**, int)` | — | 1. `float**`<br>2. `int` |
+| `0x10016aab0` | 188 | C++ function | hidden | `FillAudioFileBuffer(float**, int)` | — | 1. `float**`<br>2. `int` |
+| `0x10016ab6c` | 400 | C++ function | hidden | `FillClickBuffer(PEMIDIEvents&, float**, int, double)` | — | 1. `PEMIDIEvents&`<br>2. `float**`<br>3. `int`<br>4. `double` |
+| `0x10016acfc` | 1,792 | method | hidden | `PlogueEngineGoverness::PlogueEngineReWireModeCallback(PEMIDIEvents*, PESyncInfo*, double, int, double, float**, float**, float**)` | — | 1. `PEMIDIEvents*`<br>2. `PESyncInfo*`<br>3. `double`<br>4. `int`<br>5. `double`<br>6. `float**`<br>7. `float**`<br>8. `float**` |
+| `0x10016b3fc` | 220 | template instantiation | hidden | `CommandQueue<ReWireTransportEntry>::Pop(ReWireTransportEntry&)` | — | 1. `ReWireTransportEntry&` |
+| `0x10016b4d8` | 332 | library | file-local | `std::__1::vector<ReWireTransportEntry, std::__1::allocator<ReWireTransportEntry>>::push_back(ReWireTransportEntry const&)` | — | 1. `ReWireTransportEntry const&` |
+| `0x10016b624` | 96 | library | hidden | `juce::AudioBuffer<float>::setDataToReferTo(float**, int, int)` | — | 1. `float**`<br>2. `int`<br>3. `int` |
+| `0x10016b684` | 100 | C++ function | hidden | `PlogueEngineCallback(PEMIDIEvents*, PESyncInfo*, double, int, float**, float**, float**, void*)` | — | 1. `PEMIDIEvents*`<br>2. `PESyncInfo*`<br>3. `double`<br>4. `int`<br>5. `float**`<br>6. `float**`<br>7. `float**`<br>8. `void*` |
+| `0x10016b6e8` | 92 | template instantiation | hidden | `SignalBase<double>::emit(double)` | — | 1. `double` |
+| `0x10016b744` | 192 | library | hidden | `std::__1::thread::thread<SignalBase<double>::emit(double)::'lambda'(), void>(SignalBase<double>::emit(double)::'lambda'()&&)` | — | 1. `double`<br>qualifier `::'lambda'(), void>(SignalBase<double>::emit(double)::'lambda'()&&)` |
+| `0x10016b804` | 180 | library | file-local | `void* std::__1::__thread_proxy<std::__1::tuple<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struct>>, SignalBase<double>::emit(double)::'lambda'()>>(void*)` | `void*` | 1. `double`<br>qualifier `::'lambda'()>>(void*)` |
+| `0x10016b8b8` | 52 | library | file-local | `std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struct>>::~unique_ptr()` | — | none |
+| `0x10016b8ec` | 132 | library | hidden | `std::__1::deque<ReWireTransportEntry, std::__1::allocator<ReWireTransportEntry>>::pop_front()` | — | none |
+| `0x10016b970` | 140 | library | hidden | `std::__1::vector<ReWireTransportEntry, std::__1::allocator<ReWireTransportEntry>>::__swap_out_circular_buffer(std::__1::__split_buffer<ReWireTransportEntry, std::__1::allocator<ReWireTransportEntry>&>&)` | — | 1. `std::__1::__split_buffer<ReWireTransportEntry, std::__1::allocator<ReWireTransportEntry>&>&` |
+| `0x10016b9fc` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
+| `0x10016ba44` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
+| `0x10016ba70` | 80 | library | hidden | `std::__1::__split_buffer<ReWireTransportEntry, std::__1::allocator<ReWireTransportEntry>&>::~__split_buffer()` | — | none |
+| `0x10016bac0` | 12 | static initializer | file-local | `__GLOBAL__sub_I_PlogueEngineCallback.cpp` | `void` | none |
 
 ## Data in binary order
 

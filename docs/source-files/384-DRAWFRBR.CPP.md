@@ -13,6 +13,7 @@
 | Linkage | hidden 37, file-local 13 |
 | Main owners | `EHRECT` 13, `fcdlg::WizardFileInfoPage` 11, `edraw` 11, (unqualified) 6, `D32RECT` 4 |
 | Cold parts at the end of the code | 8 (288 bytes) |
+| Signatures | parameter types for 46, return types for 8; see [record layouts](record-layouts.md) |
 | Data placed here | 25 objects: file-local static 22, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 741 exact, plus at most 360 more |
 | Exception tables | 10 (908 bytes) |
@@ -21,58 +22,58 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10067c2e4` | 352 | constructor | hidden | `fcdlg::WizardFileInfoPage::WizardFileInfoPage(unsigned int, bool, bool)` |
-| `0x10067c444` | 4 | constructor | hidden | `fcdlg::WizardFileInfoPage::WizardFileInfoPage(unsigned int, bool, bool)` |
-| `0x10067c448` | 96 | destructor | hidden | `fcdlg::WizardFileInfoPage::~WizardFileInfoPage()` |
-| `0x10067c4a8` | 4 | destructor | hidden | `fcdlg::WizardFileInfoPage::~WizardFileInfoPage()` |
-| `0x10067c4ac` | 20 | destructor | hidden | `fcdlg::WizardFileInfoPage::~WizardFileInfoPage()` |
-| `0x10067c4c0` | 4 | method | hidden | `fcdlg::WizardFileInfoPage::DoDataExchange(void*)` |
-| `0x10067c4c4` | 332 | method | hidden | `fcdlg::WizardFileInfoPage::OnSetActive()` |
-| `0x10067c610` | 32 | method | hidden | `fcdlg::WizardFileInfoPage::OnWizardFinish()` |
-| `0x10067c630` | 204 | method | hidden | `fcdlg::WizardFileInfoPage::OnKillActive()` |
-| `0x10067c6fc` | 8 | method | hidden | `fcdlg::WizardFileInfoPage::OnWM_COMMAND(int, int, long, long)` |
-| `0x10067c704` | 288 | method | hidden | `fcdlg::WizardFileInfoPage::OnMSG(unsigned int, long, long)` |
-| `0x10067c824` | 20 | operator | hidden | `EHPOINT::operator Point()` |
-| `0x10067c838` | 16 | operator | hidden | `HPOINT::operator EHPOINT()` |
-| `0x10067c848` | 16 | operator | hidden | `HPOINT::operator EHPOINT const() const` |
-| `0x10067c858` | 12 | constructor | hidden | `EHRECT::EHRECT(D32RECT const&)` |
-| `0x10067c864` | 148 | method | hidden | `EHRECT::ERECTtoEHRECT(ERECT const&)` |
-| `0x10067c8f8` | 36 | constructor | hidden | `EHRECT::EHRECT(ERECT const&)` |
-| `0x10067c91c` | 12 | operator | hidden | `EHRECT::operator=(D32RECT const&)` |
-| `0x10067c928` | 72 | method | hidden | `EHRECT::PtInEHRECT(EHPOINT const&) const` |
-| `0x10067c970` | 64 | method | hidden | `EHRECT::PtInEHRECT(int, int) const` |
-| `0x10067c9b0` | 72 | method | hidden | `EHRECT::PtInEHRECT(HPOINT const&) const` |
-| `0x10067c9f8` | 52 | method | hidden | `EHRECT::InsetEHRECT(int, int)` |
-| `0x10067ca2c` | 52 | method | hidden | `EHRECT::InflateEHRECT(int, int)` |
-| `0x10067ca60` | 124 | method | hidden | `EHRECT::InflateEHRECTToTileBoundaries(int, int)` |
-| `0x10067cadc` | 272 | method | hidden | `EHRECT::IntersectEHRECTs(EHRECT const&, EHRECT const&)` |
-| `0x10067cbec` | 256 | method | hidden | `EHRECT::UnionEHRECTs(EHRECT const&, EHRECT const&)` |
-| `0x10067ccec` | 36 | operator | hidden | `EHRECT::operator Rect()` |
-| `0x10067cd10` | 148 | method | hidden | `D32RECT::ERECTtoD32RECT(ERECT const&)` |
-| `0x10067cda4` | 68 | method | hidden | `D32RECT::PtInD32RECT(EHPOINT const&) const` |
-| `0x10067cde8` | 36 | method | hidden | `D32RECT::InsetD32RECT(int, int)` |
-| `0x10067ce0c` | 40 | method | hidden | `D32RECT::IntersectD32RECTs(D32RECT const&, D32RECT const&)` |
-| `0x10067ce34` | 136 | C++ function | hidden | `GetDialogItemRect(EDLG, short, EHRECT&)` |
-| `0x10067cebc` | 2,832 | method | hidden | `edraw::StaffSystemInfo::DrawRepeatBarStack(short, short, int, int, int, MSPEC const&, MSPEC const&, unsigned short, bool, int, int, int*)` |
-| `0x10067d9cc` | 732 | namespace function | file-local | `edraw::CheckForwardRepeatBars(IULIST const&, StaffSpec const*, StaffSpec const*, bool&, short, MSPEC const&, bool, int, bool)` |
-| `0x10067dca8` | 708 | namespace function | file-local | `edraw::CheckBackwardRepeatBars(IULIST const&, StaffSpec const*, StaffSpec const*, bool&, short, MSPEC const&, bool, int, bool)` |
-| `0x10067df6c` | 1,520 | namespace function | file-local | `edraw::DrawGroupRepeats(StaffSystemSpec const&, IULIST const&, short, int, int, bool, bool, int, bool*, StaffSpec const*, bool)` |
-| `0x10067e55c` | 752 | namespace function | file-local | `edraw::drawRepeatBar(int, int, int, bool, bool, bool)` |
-| `0x10067e84c` | 1,288 | namespace function | file-local | `edraw::DrawRepeatDots(StaffSpec const&, int, int, int, int, short, bool, bool)` |
-| `0x10067ed54` | 392 | namespace function | hidden | `edraw::GetRepeatDotVertPos(StaffSpec const&, int&, int&)` |
-| `0x10067eedc` | 2,020 | method | hidden | `edraw::StaffSystemInfo::GetRepeatWidths(short, short, MSPEC const&, MSPEC const&, unsigned short, bool, int, int, int&, int&, int&) const` |
-| `0x10067f6c0` | 116 | namespace function | hidden | `edraw::DrawForwardRepeatBar(int, int, int, bool, bool)` |
-| `0x10067f734` | 116 | namespace function | hidden | `edraw::DrawBackwardRepeatBar(int, int, int, bool, bool)` |
-| `0x10067f7a8` | 380 | namespace function | file-local | `edraw::drawRepeatLine(int, int, int, int, TRepeatWingStyle, int, int, bool)` |
-| `0x10067f924` | 984 | namespace function | file-local | `edraw::DrawStraightWing(int, int, int, int, bool, bool, bool)` |
-| `0x10067fcfc` | 988 | namespace function | file-local | `edraw::DrawCurveWing(int, int, int, bool, bool)` |
-| `0x1006800d8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1006800e8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1006800f8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100680100` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100680108` | 592 | static initializer | file-local | `__GLOBAL__sub_I_DRAWFRBR.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10067c2e4` | 352 | constructor | hidden | `fcdlg::WizardFileInfoPage::WizardFileInfoPage(unsigned int, bool, bool)` | none (constructor) | 1. `unsigned int`<br>2. `bool`<br>3. `bool` |
+| `0x10067c444` | 4 | constructor | hidden | `fcdlg::WizardFileInfoPage::WizardFileInfoPage(unsigned int, bool, bool)` | none (constructor) | 1. `unsigned int`<br>2. `bool`<br>3. `bool` |
+| `0x10067c448` | 96 | destructor | hidden | `fcdlg::WizardFileInfoPage::~WizardFileInfoPage()` | none (destructor) | none |
+| `0x10067c4a8` | 4 | destructor | hidden | `fcdlg::WizardFileInfoPage::~WizardFileInfoPage()` | none (destructor) | none |
+| `0x10067c4ac` | 20 | destructor | hidden | `fcdlg::WizardFileInfoPage::~WizardFileInfoPage()` | none (destructor) | none |
+| `0x10067c4c0` | 4 | method | hidden | `fcdlg::WizardFileInfoPage::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x10067c4c4` | 332 | method | hidden | `fcdlg::WizardFileInfoPage::OnSetActive()` | — | none |
+| `0x10067c610` | 32 | method | hidden | `fcdlg::WizardFileInfoPage::OnWizardFinish()` | — | none |
+| `0x10067c630` | 204 | method | hidden | `fcdlg::WizardFileInfoPage::OnKillActive()` | — | none |
+| `0x10067c6fc` | 8 | method | hidden | `fcdlg::WizardFileInfoPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x10067c704` | 288 | method | hidden | `fcdlg::WizardFileInfoPage::OnMSG(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` |
+| `0x10067c824` | 20 | operator | hidden | `EHPOINT::operator Point()` | — | none |
+| `0x10067c838` | 16 | operator | hidden | `HPOINT::operator EHPOINT()` | — | none |
+| `0x10067c848` | 16 | operator | hidden | `HPOINT::operator EHPOINT const() const` | — | none<br>qualifier `const` |
+| `0x10067c858` | 12 | constructor | hidden | `EHRECT::EHRECT(D32RECT const&)` | none (constructor) | 1. `D32RECT const&` |
+| `0x10067c864` | 148 | method | hidden | `EHRECT::ERECTtoEHRECT(ERECT const&)` | — | 1. `ERECT const&` |
+| `0x10067c8f8` | 36 | constructor | hidden | `EHRECT::EHRECT(ERECT const&)` | none (constructor) | 1. `ERECT const&` |
+| `0x10067c91c` | 12 | operator | hidden | `EHRECT::operator=(D32RECT const&)` | — | 1. `D32RECT const&` |
+| `0x10067c928` | 72 | method | hidden | `EHRECT::PtInEHRECT(EHPOINT const&) const` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>qualifier `const` |
+| `0x10067c970` | 64 | method | hidden | `EHRECT::PtInEHRECT(int, int) const` | — | 1. `int`<br>2. `int`<br>qualifier `const` |
+| `0x10067c9b0` | 72 | method | hidden | `EHRECT::PtInEHRECT(HPOINT const&) const` | — | 1. `HPOINT const&`<br>qualifier `const` |
+| `0x10067c9f8` | 52 | method | hidden | `EHRECT::InsetEHRECT(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x10067ca2c` | 52 | method | hidden | `EHRECT::InflateEHRECT(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x10067ca60` | 124 | method | hidden | `EHRECT::InflateEHRECTToTileBoundaries(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x10067cadc` | 272 | method | hidden | `EHRECT::IntersectEHRECTs(EHRECT const&, EHRECT const&)` | — | 1. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x10067cbec` | 256 | method | hidden | `EHRECT::UnionEHRECTs(EHRECT const&, EHRECT const&)` | — | 1. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x10067ccec` | 36 | operator | hidden | `EHRECT::operator Rect()` | — | none |
+| `0x10067cd10` | 148 | method | hidden | `D32RECT::ERECTtoD32RECT(ERECT const&)` | — | 1. `ERECT const&` |
+| `0x10067cda4` | 68 | method | hidden | `D32RECT::PtInD32RECT(EHPOINT const&) const` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>qualifier `const` |
+| `0x10067cde8` | 36 | method | hidden | `D32RECT::InsetD32RECT(int, int)` | — | 1. `int`<br>2. `int` |
+| `0x10067ce0c` | 40 | method | hidden | `D32RECT::IntersectD32RECTs(D32RECT const&, D32RECT const&)` | — | 1. `D32RECT const&`<br>2. `D32RECT const&` |
+| `0x10067ce34` | 136 | C++ function | hidden | `GetDialogItemRect(EDLG, short, EHRECT&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `EHRECT&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x10067cebc` | 2,832 | method | hidden | `edraw::StaffSystemInfo::DrawRepeatBarStack(short, short, int, int, int, MSPEC const&, MSPEC const&, unsigned short, bool, int, int, int*)` | — | 1. `short`<br>2. `short`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>7. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>8. `unsigned short`<br>9. `bool`<br>10. `int`<br>11. `int`<br>12. `int*` |
+| `0x10067d9cc` | 732 | namespace function | file-local | `edraw::CheckForwardRepeatBars(IULIST const&, StaffSpec const*, StaffSpec const*, bool&, short, MSPEC const&, bool, int, bool)` | — | 1. `IULIST const&`<br>2. `StaffSpec const*`<br>3. `StaffSpec const*`<br>4. `bool&`<br>5. `short`<br>6. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>7. `bool`<br>8. `int`<br>9. `bool` |
+| `0x10067dca8` | 708 | namespace function | file-local | `edraw::CheckBackwardRepeatBars(IULIST const&, StaffSpec const*, StaffSpec const*, bool&, short, MSPEC const&, bool, int, bool)` | — | 1. `IULIST const&`<br>2. `StaffSpec const*`<br>3. `StaffSpec const*`<br>4. `bool&`<br>5. `short`<br>6. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>7. `bool`<br>8. `int`<br>9. `bool` |
+| `0x10067df6c` | 1,520 | namespace function | file-local | `edraw::DrawGroupRepeats(StaffSystemSpec const&, IULIST const&, short, int, int, bool, bool, int, bool*, StaffSpec const*, bool)` | — | 1. `StaffSystemSpec const&`<br>2. `IULIST const&`<br>3. `short`<br>4. `int`<br>5. `int`<br>6. `bool`<br>7. `bool`<br>8. `int`<br>9. `bool*`<br>10. `StaffSpec const*`<br>11. `bool` |
+| `0x10067e55c` | 752 | namespace function | file-local | `edraw::drawRepeatBar(int, int, int, bool, bool, bool)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `bool`<br>5. `bool`<br>6. `bool` |
+| `0x10067e84c` | 1,288 | namespace function | file-local | `edraw::DrawRepeatDots(StaffSpec const&, int, int, int, int, short, bool, bool)` | — | 1. `StaffSpec const&`<br>2. `int`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `short`<br>7. `bool`<br>8. `bool` |
+| `0x10067ed54` | 392 | namespace function | hidden | `edraw::GetRepeatDotVertPos(StaffSpec const&, int&, int&)` | — | 1. `StaffSpec const&`<br>2. `int&`<br>3. `int&` |
+| `0x10067eedc` | 2,020 | method | hidden | `edraw::StaffSystemInfo::GetRepeatWidths(short, short, MSPEC const&, MSPEC const&, unsigned short, bool, int, int, int&, int&, int&) const` | — | 1. `short`<br>2. `short`<br>3. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>4. `MSPEC const&` (layout: [MSPEC](record-layouts.md#layout-MSPEC))<br>5. `unsigned short`<br>6. `bool`<br>7. `int`<br>8. `int`<br>9. `int&`<br>10. `int&`<br>11. `int&`<br>qualifier `const` |
+| `0x10067f6c0` | 116 | namespace function | hidden | `edraw::DrawForwardRepeatBar(int, int, int, bool, bool)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `bool`<br>5. `bool` |
+| `0x10067f734` | 116 | namespace function | hidden | `edraw::DrawBackwardRepeatBar(int, int, int, bool, bool)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `bool`<br>5. `bool` |
+| `0x10067f7a8` | 380 | namespace function | file-local | `edraw::drawRepeatLine(int, int, int, int, TRepeatWingStyle, int, int, bool)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `int`<br>5. `TRepeatWingStyle`<br>6. `int`<br>7. `int`<br>8. `bool` |
+| `0x10067f924` | 984 | namespace function | file-local | `edraw::DrawStraightWing(int, int, int, int, bool, bool, bool)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `int`<br>5. `bool`<br>6. `bool`<br>7. `bool` |
+| `0x10067fcfc` | 988 | namespace function | file-local | `edraw::DrawCurveWing(int, int, int, bool, bool)` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `bool`<br>5. `bool` |
+| `0x1006800d8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1006800e8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1006800f8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100680100` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100680108` | 592 | static initializer | file-local | `__GLOBAL__sub_I_DRAWFRBR.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

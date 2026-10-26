@@ -13,6 +13,7 @@
 | Linkage | hidden 3, file-local 1 |
 | Main owners | `ChordAssign` 2, `EGraphicsPath` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 4, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 1 object: file-local static 1 |
 | Data bytes | 0 exact, plus at most 24 more |
 | Exception tables | 1 (28 bytes) |
@@ -21,12 +22,12 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100746e84` | 692 | method | hidden | `EGraphicsPath::PackTextLineIntersections(int, int, FinVector<TEXTISECT>&)` |
-| `0x100747138` | 92 | method | hidden | `ChordAssign::GetChordKeyNumber(EKeySig const&) const` |
-| `0x100747194` | 92 | method | hidden | `ChordAssign::GetAltBassKeyNumber(EKeySig const&) const` |
-| `0x1007471f0` | 72 | static initializer | file-local | `__GLOBAL__sub_I_CHDLKYNO.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100746e84` | 692 | method | hidden | `EGraphicsPath::PackTextLineIntersections(int, int, FinVector<TEXTISECT>&)` | — | 1. `int`<br>2. `int`<br>3. `FinVector<TEXTISECT>&` |
+| `0x100747138` | 92 | method | hidden | `ChordAssign::GetChordKeyNumber(EKeySig const&) const` | — | 1. `EKeySig const&`<br>qualifier `const` |
+| `0x100747194` | 92 | method | hidden | `ChordAssign::GetAltBassKeyNumber(EKeySig const&) const` | — | 1. `EKeySig const&`<br>qualifier `const` |
+| `0x1007471f0` | 72 | static initializer | file-local | `__GLOBAL__sub_I_CHDLKYNO.CPP` | `void` | none |
 
 ## Data in binary order
 

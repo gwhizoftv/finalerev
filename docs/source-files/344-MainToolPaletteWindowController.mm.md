@@ -13,6 +13,8 @@
 | Linkage | hidden 2, file-local 9 |
 | Main owners | `MainToolPaletteWindowController` 8, (unqualified) 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 11, return types for 9; see [record layouts](record-layouts.md) |
+| Objective-C classes | [`MainToolPaletteWindowController`](objective-c-classes.md#class-MainToolPaletteWindowController) |
 | Data placed here | 3 objects: file-local static 3 |
 | Data bytes | 0 exact, plus at most 32 more |
 | Exception tables | 2 (60 bytes) |
@@ -22,19 +24,19 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1005fbbac` | 20 | C++ function | hidden | `GetMainToolPaletteRect()` |
-| `0x1005fbbc0` | 20 | C++ function | hidden | `SetMainToolPaletteRect(EHRECT&)` |
-| `0x1005fbbd4` | 700 | Objective-C method | file-local | `-[MainToolPaletteWindowController initWithWindow:]` |
-| `0x1005fbe90` | 92 | Objective-C method | file-local | `-[MainToolPaletteWindowController awakeFromNib]` |
-| `0x1005fbeec` | 104 | Objective-C method | file-local | `-[MainToolPaletteWindowController toolChangedCallback:]` |
-| `0x1005fbf54` | 112 | Objective-C method | file-local | `-[MainToolPaletteWindowController getMainToolIDFromToolID:]` |
-| `0x1005fbfc4` | 112 | Objective-C method | file-local | `-[MainToolPaletteWindowController showHideSubPalettes:]` |
-| `0x1005fc034` | 432 | Objective-C method | file-local | `-[MainToolPaletteWindowController showHideSubWindows:show:]` |
-| `0x1005fc1e4` | 160 | Objective-C method | file-local | `-[MainToolPaletteWindowController useToolSet:]` |
-| `0x1005fc284` | 52 | Objective-C method | file-local | `-[MainToolPaletteWindowController defineToolSet:]` |
-| `0x1005fc2b8` | 44 | static initializer | file-local | `__GLOBAL__sub_I_MainToolPaletteWindowController.mm` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1005fbbac` | 20 | C++ function | hidden | `GetMainToolPaletteRect()` | — | none |
+| `0x1005fbbc0` | 20 | C++ function | hidden | `SetMainToolPaletteRect(EHRECT&)` | — | 1. `EHRECT&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x1005fbbd4` | 700 | Objective-C method | file-local | `-[MainToolPaletteWindowController initWithWindow:]` | `id` | initWithWindow: `id` |
+| `0x1005fbe90` | 92 | Objective-C method | file-local | `-[MainToolPaletteWindowController awakeFromNib]` | `void` | none |
+| `0x1005fbeec` | 104 | Objective-C method | file-local | `-[MainToolPaletteWindowController toolChangedCallback:]` | `void` | toolChangedCallback: `int` |
+| `0x1005fbf54` | 112 | Objective-C method | file-local | `-[MainToolPaletteWindowController getMainToolIDFromToolID:]` | `int` | getMainToolIDFromToolID: `int` |
+| `0x1005fbfc4` | 112 | Objective-C method | file-local | `-[MainToolPaletteWindowController showHideSubPalettes:]` | `void` | showHideSubPalettes: `int` |
+| `0x1005fc034` | 432 | Objective-C method | file-local | `-[MainToolPaletteWindowController showHideSubWindows:show:]` | `void` | showHideSubWindows: `int`<br>show: `bool` |
+| `0x1005fc1e4` | 160 | Objective-C method | file-local | `-[MainToolPaletteWindowController useToolSet:]` | `void` | useToolSet: `int` |
+| `0x1005fc284` | 52 | Objective-C method | file-local | `-[MainToolPaletteWindowController defineToolSet:]` | `void` | defineToolSet: `int` |
+| `0x1005fc2b8` | 44 | static initializer | file-local | `__GLOBAL__sub_I_MainToolPaletteWindowController.mm` | `void` | none |
 
 ## Data in binary order
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 16, file-local 8 |
 | Main owners | `fcdlg::FCKeySignatureOptions` 14, (unqualified) 6, `std::__1::map<int, KeySigType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, KeySigType>>>` 2, `std::__1` 1, `std::out_of_range` 1 |
 | Cold parts at the end of the code | 7 (252 bytes) |
+| Signatures | parameter types for 20, return types for 5; see [record layouts](record-layouts.md) |
 | Data placed here | 27 objects: file-local static 23, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 1 |
 | Data bytes | 760 exact, plus at most 385 more |
 | Exception tables | 6 (276 bytes) |
@@ -21,32 +22,32 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1006b57b4` | 244 | C++ function | hidden | `RegisterPerformanceLoggerCategorySharableLockLabels()` |
-| `0x1006b58a8` | 40 | library | file-local | `std::__1::map<int, KeySigType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, KeySigType>>>::~map()` |
-| `0x1006b58d0` | 128 | constructor | hidden | `fcdlg::FCKeySignatureOptions::FCKeySignatureOptions()` |
-| `0x1006b5950` | 876 | method | hidden | `fcdlg::FCKeySignatureOptions::LoadKeySigSettings()` |
-| `0x1006b5cbc` | 4 | constructor | hidden | `fcdlg::FCKeySignatureOptions::FCKeySignatureOptions()` |
-| `0x1006b5cc0` | 52 | destructor | hidden | `fcdlg::FCKeySignatureOptions::~FCKeySignatureOptions()` |
-| `0x1006b5cf4` | 56 | destructor | hidden | `fcdlg::FCKeySignatureOptions::~FCKeySignatureOptions()` |
-| `0x1006b5d2c` | 4 | method | hidden | `fcdlg::FCKeySignatureOptions::DoDataExchange(void*)` |
-| `0x1006b5d30` | 108 | method | hidden | `fcdlg::FCKeySignatureOptions::OnWM_COMMAND(int, int, long, long)` |
-| `0x1006b5d9c` | 336 | method | hidden | `fcdlg::FCKeySignatureOptions::OnSelectMusicCharacter()` |
-| `0x1006b5eec` | 400 | method | hidden | `fcdlg::FCKeySignatureOptions::OnKillActive()` |
-| `0x1006b607c` | 1,024 | method | hidden | `fcdlg::FCKeySignatureOptions::OnOK()` |
-| `0x1006b647c` | 464 | method | hidden | `fcdlg::FCKeySignatureOptions::OnSetActive()` |
-| `0x1006b664c` | 8 | method | hidden | `fcdlg::FCKeySignatureOptions::OnInitDialog()` |
-| `0x1006b6654` | 96 | method | hidden | `fcdlg::FCKeySignatureOptions::OnValueModified()` |
-| `0x1006b66b4` | 84 | library | hidden | `std::__1::map<int, KeySigType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, KeySigType>>>::at(int const&) const` |
-| `0x1006b6708` | 4 | method | hidden | `fcdlg::FCKeySignatureOptions::LoadSettings()` |
-| `0x1006b670c` | 72 | library | file-local | `std::__1::__throw_out_of_range(char const*)` |
-| `0x1006b6754` | 44 | library | file-local | `std::out_of_range::out_of_range(char const*)` |
-| `0x1006b6780` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1006b6790` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1006b67a0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1006b67a8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1006b67b0` | 796 | static initializer | file-local | `__GLOBAL__sub_I_keysigoptions.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1006b57b4` | 244 | C++ function | hidden | `RegisterPerformanceLoggerCategorySharableLockLabels()` | — | none |
+| `0x1006b58a8` | 40 | library | file-local | `std::__1::map<int, KeySigType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, KeySigType>>>::~map()` | — | none |
+| `0x1006b58d0` | 128 | constructor | hidden | `fcdlg::FCKeySignatureOptions::FCKeySignatureOptions()` | none (constructor) | none |
+| `0x1006b5950` | 876 | method | hidden | `fcdlg::FCKeySignatureOptions::LoadKeySigSettings()` | — | none |
+| `0x1006b5cbc` | 4 | constructor | hidden | `fcdlg::FCKeySignatureOptions::FCKeySignatureOptions()` | none (constructor) | none |
+| `0x1006b5cc0` | 52 | destructor | hidden | `fcdlg::FCKeySignatureOptions::~FCKeySignatureOptions()` | none (destructor) | none |
+| `0x1006b5cf4` | 56 | destructor | hidden | `fcdlg::FCKeySignatureOptions::~FCKeySignatureOptions()` | none (destructor) | none |
+| `0x1006b5d2c` | 4 | method | hidden | `fcdlg::FCKeySignatureOptions::DoDataExchange(void*)` | — | 1. `void*` |
+| `0x1006b5d30` | 108 | method | hidden | `fcdlg::FCKeySignatureOptions::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1006b5d9c` | 336 | method | hidden | `fcdlg::FCKeySignatureOptions::OnSelectMusicCharacter()` | — | none |
+| `0x1006b5eec` | 400 | method | hidden | `fcdlg::FCKeySignatureOptions::OnKillActive()` | — | none |
+| `0x1006b607c` | 1,024 | method | hidden | `fcdlg::FCKeySignatureOptions::OnOK()` | — | none |
+| `0x1006b647c` | 464 | method | hidden | `fcdlg::FCKeySignatureOptions::OnSetActive()` | — | none |
+| `0x1006b664c` | 8 | method | hidden | `fcdlg::FCKeySignatureOptions::OnInitDialog()` | — | none |
+| `0x1006b6654` | 96 | method | hidden | `fcdlg::FCKeySignatureOptions::OnValueModified()` | — | none |
+| `0x1006b66b4` | 84 | library | hidden | `std::__1::map<int, KeySigType, std::__1::less<int>, std::__1::allocator<std::__1::pair<int const, KeySigType>>>::at(int const&) const` | — | 1. `int const&`<br>qualifier `const` |
+| `0x1006b6708` | 4 | method | hidden | `fcdlg::FCKeySignatureOptions::LoadSettings()` | — | none |
+| `0x1006b670c` | 72 | library | file-local | `std::__1::__throw_out_of_range(char const*)` | — | 1. `char const*` |
+| `0x1006b6754` | 44 | library | file-local | `std::out_of_range::out_of_range(char const*)` | — | 1. `char const*` |
+| `0x1006b6780` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1006b6790` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1006b67a0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1006b67a8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1006b67b0` | 796 | static initializer | file-local | `__GLOBAL__sub_I_keysigoptions.cpp` | `void` | none |
 
 ## Cold parts at the end of the code
 

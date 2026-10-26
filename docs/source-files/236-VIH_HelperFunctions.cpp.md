@@ -13,6 +13,7 @@
 | Linkage | hidden 12, file-local 1 |
 | Main owners | (unqualified) 13 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 13, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 1 object: qualified variable 1 |
 | Data bytes | 0 exact, plus at most 8 more |
 | Exception tables | 3 (100 bytes) |
@@ -21,21 +22,21 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10042466c` | 500 | C++ function | hidden | `ReplaceHardCodedStringsWithResources(ahLibFConv::ahList<ahLibFConv::CharString*, 16>&)` |
-| `0x100424860` | 64 | C++ function | hidden | `VIH_GetInputSources(std::__1::vector<FinUString, std::__1::allocator<FinUString>>&)` |
-| `0x1004248a0` | 52 | C++ function | hidden | `VIH_GetAudioSettings(AudioSettings&)` |
-| `0x1004248d4` | 96 | C++ function | hidden | `VIH_GetInputSource(FinUString&)` |
-| `0x100424934` | 224 | C++ function | hidden | `VIH_SetInputSource(FinUString const&)` |
-| `0x100424a14` | 52 | C++ function | hidden | `VIH_GetDeviceBufferSizeInt()` |
-| `0x100424a48` | 84 | C++ function | hidden | `VIH_SetDeviceBufferSizeInt(int)` |
-| `0x100424a9c` | 36 | C++ function | hidden | `VIH_GetMicVolume()` |
-| `0x100424ac0` | 72 | C++ function | hidden | `VIH_SetMicVolume(float)` |
-| `0x100424b08` | 24 | C++ function | hidden | `VIH_GetInputSignalMagnitude()` |
-| `0x100424b20` | 36 | C++ function | hidden | `VIH_DoInputSignalMagnitudeCalc(bool)` |
-| `0x100424b44` | 28 | C++ function | hidden | `VIH_PlayTestSound()` |
-| `0x100424b60` | 12 | static initializer | file-local | `__GLOBAL__sub_I_VIH_HelperFunctions.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10042466c` | 500 | C++ function | hidden | `ReplaceHardCodedStringsWithResources(ahLibFConv::ahList<ahLibFConv::CharString*, 16>&)` | — | 1. `ahLibFConv::ahList<ahLibFConv::CharString*, 16>&` |
+| `0x100424860` | 64 | C++ function | hidden | `VIH_GetInputSources(std::__1::vector<FinUString, std::__1::allocator<FinUString>>&)` | — | 1. `std::__1::vector<FinUString, std::__1::allocator<FinUString>>&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1004248a0` | 52 | C++ function | hidden | `VIH_GetAudioSettings(AudioSettings&)` | — | 1. `AudioSettings&` |
+| `0x1004248d4` | 96 | C++ function | hidden | `VIH_GetInputSource(FinUString&)` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x100424934` | 224 | C++ function | hidden | `VIH_SetInputSource(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x100424a14` | 52 | C++ function | hidden | `VIH_GetDeviceBufferSizeInt()` | — | none |
+| `0x100424a48` | 84 | C++ function | hidden | `VIH_SetDeviceBufferSizeInt(int)` | — | 1. `int` |
+| `0x100424a9c` | 36 | C++ function | hidden | `VIH_GetMicVolume()` | — | none |
+| `0x100424ac0` | 72 | C++ function | hidden | `VIH_SetMicVolume(float)` | — | 1. `float` |
+| `0x100424b08` | 24 | C++ function | hidden | `VIH_GetInputSignalMagnitude()` | — | none |
+| `0x100424b20` | 36 | C++ function | hidden | `VIH_DoInputSignalMagnitudeCalc(bool)` | — | 1. `bool` |
+| `0x100424b44` | 28 | C++ function | hidden | `VIH_PlayTestSound()` | — | none |
+| `0x100424b60` | 12 | static initializer | file-local | `__GLOBAL__sub_I_VIH_HelperFunctions.cpp` | `void` | none |
 
 ## Data in binary order
 

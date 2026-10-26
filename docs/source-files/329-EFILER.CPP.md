@@ -13,6 +13,7 @@
 | Linkage | hidden 69, file-local 12 |
 | Main owners | `EnigmaFileHeader` 29, (unqualified) 22, `EFILEVERSIONINFOEXT` 10, `fcdlg::UsageTrackingOptInDlg` 6, `edlg::BaselineDlgData` 4 |
 | Cold parts at the end of the code | 10 (392 bytes) |
+| Signatures | parameter types for 72, return types for 8; see [record layouts](record-layouts.md) |
 | Data placed here | 31 objects: file-local static 21, function-local static 2, typeinfo 3, typeinfo name 3, vtable 2 |
 | Data bytes | 831 exact, plus at most 340 more |
 | Exception tables | 16 (892 bytes) |
@@ -21,89 +22,89 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1005c1bcc` | 228 | namespace function | hidden | `edlg::AdjustLyricBaselinesDialog(EWND, short, short, short, short)` |
-| `0x1005c1cb0` | 36 | namespace function | file-local | `edlg::AdjustLyricBaselinesBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1005c1cd4` | 908 | method | hidden | `edlg::BaselineDlgData::BaselineBoxProc(unsigned int, long, long)` |
-| `0x1005c2060` | 296 | method | hidden | `edlg::BaselineDlgData::TotalBaselines() const` |
-| `0x1005c2188` | 104 | method | hidden | `edlg::BaselineDlgData::LogoffBaselines() const` |
-| `0x1005c21f0` | 656 | method | hidden | `edlg::LyricBaselineDlgData::BaselineBoxProc(unsigned int, long, long)` |
-| `0x1005c2480` | 504 | method | hidden | `edlg::BaselineDlgData::LogonBaselines()` |
-| `0x1005c2678` | 380 | method | hidden | `edlg::LyricBaselineDlgData::LogonBaselines()` |
-| `0x1005c27f4` | 268 | method | hidden | `edlg::LyricBaselineDlgData::DisplayLyrLineOffset(short, short, short) const` |
-| `0x1005c2900` | 200 | method | hidden | `edlg::LyricBaselineDlgData::UpdateLyrLineDetail(short, short, short) const` |
-| `0x1005c29c8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1005c29d8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1005c29e8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1005c29f0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1005c29f8` | 56 | constructor | hidden | `fcdlg::UsageTrackingOptInDlg::UsageTrackingOptInDlg(EWND)` |
-| `0x1005c2a30` | 40 | method | hidden | `fcdlg::UsageTrackingOptInDlg::OnWM_COMMAND(int, int, long, long)` |
-| `0x1005c2a58` | 100 | method | hidden | `fcdlg::UsageTrackingOptInDlg::OnRadioSelection()` |
-| `0x1005c2abc` | 228 | method | hidden | `fcdlg::UsageTrackingOptInDlg::OnInitDialog()` |
-| `0x1005c2ba0` | 220 | method | hidden | `fcdlg::UsageTrackingOptInDlg::OnOK()` |
-| `0x1005c2c7c` | 4 | method | hidden | `fcdlg::UsageTrackingOptInDlg::OnCancel()` |
-| `0x1005c2c80` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1005c2c90` | 580 | C++ function | hidden | `IsGraphicUsed(unsigned short)` |
-| `0x1005c2ed4` | 1,036 | C++ function | hidden | `RemoveUnusedGraphics()` |
-| `0x1005c32e0` | 752 | C++ function | hidden | `ReadMusicFile(ENIGMAFILE&, EFILE_TYPE&, short, bool, bool, bool, bool, bool)` |
-| `0x1005c35d0` | 1,268 | C++ function | hidden | `LoadMusicFile(ENIGMAFILE&, bool, bool, bool, bool)` |
-| `0x1005c3ac4` | 328 | C++ function | hidden | `ReadEnigmaFile(FinUString const&, ENIGMAFILE&, EFILE_TYPE&, bool, bool)` |
-| `0x1005c3c0c` | 204 | C++ function | hidden | `IsUnicodeDefaultMusicFontFromFutureVersion()` |
-| `0x1005c3cd8` | 1,264 | C++ function | file-local | `DoPostOpenFileProcessing(FinUString const&, bool)` |
-| `0x1005c41c8` | 760 | C++ function | hidden | `CreateDocumentInformationString(short, short, FinVersion const&)` |
-| `0x1005c44c0` | 220 | C++ function | hidden | `VerifyEnigmaFile(ENIGMAFILE&, bool, EFILE_TYPE)` |
-| `0x1005c459c` | 20 | C++ function | hidden | `ReverseUtwobyte(unsigned short&)` |
-| `0x1005c45b0` | 16 | C++ function | hidden | `ReverseUfourbyte(unsigned int&)` |
-| `0x1005c45c0` | 136 | constructor | hidden | `EnigmaFileHeader::EnigmaFileHeader()` |
-| `0x1005c4648` | 4 | constructor | hidden | `EFILEVERSIONINFO::EFILEVERSIONINFO()` |
-| `0x1005c464c` | 16 | constructor | hidden | `EFILEVERSIONINFOEXT::EFILEVERSIONINFOEXT()` |
-| `0x1005c465c` | 80 | method | hidden | `EnigmaFileHeader::SetTextEncoding(TEXT_ENCODING)` |
-| `0x1005c46ac` | 4 | constructor | hidden | `EnigmaFileHeader::EnigmaFileHeader()` |
-| `0x1005c46b0` | 48 | destructor | hidden | `EnigmaFileHeader::~EnigmaFileHeader()` |
-| `0x1005c46e0` | 308 | operator | hidden | `EnigmaFileHeader::operator=(EnigmaFileHeader const&)` |
-| `0x1005c4814` | 416 | method | hidden | `EnigmaFileHeader::ConvertFileInfoText()` |
-| `0x1005c49b4` | 96 | method | hidden | `EnigmaFileHeader::SetDescription(char const*)` |
-| `0x1005c4a14` | 64 | method | hidden | `EnigmaFileHeader::GetHeaderSize() const` |
-| `0x1005c4a54` | 200 | method | hidden | `EnigmaFileHeader::GetPlatform(short) const` |
-| `0x1005c4b1c` | 72 | method | hidden | `EFILEVERSIONINFOEXT::GetPlatformText(unsigned short*, int) const` |
-| `0x1005c4b64` | 272 | method | hidden | `EnigmaFileHeader::GetEnigmaFileHeader()` |
-| `0x1005c4c74` | 28 | method | hidden | `EnigmaFileHeader::GetTextEncoding(bool) const` |
-| `0x1005c4c90` | 352 | method | hidden | `EnigmaFileHeader::UpdateEnigmaFileHeader(bool, EFILE_TYPE)` |
-| `0x1005c4df0` | 104 | method | hidden | `EnigmaFileHeader::SaveEnigmaFileHeader() const` |
-| `0x1005c4e58` | 804 | method | hidden | `EnigmaFileHeader::ReadEnigmaFileHeader(ENIGMAFILE&)` |
-| `0x1005c517c` | 432 | method | hidden | `EFILEVERSIONINFO::ReadEFILEVERSIONINFO(ENIGMAFILE&, bool, EFILEVERSIONINFO_Pre25_3&)` |
-| `0x1005c532c` | 408 | method | hidden | `EFILEVERSIONINFOEXT::ConvertFromEFILEVERSIONINFO_Pre25_3(EFILEVERSIONINFO_Pre25_3 const&)` |
-| `0x1005c54c4` | 132 | method | hidden | `EFILEVERSIONINFOEXT::ReadEFILEVERSIONINFOEXT(ENIGMAFILE&)` |
-| `0x1005c5548` | 320 | method | hidden | `EnigmaFileHeader::GetApplication(short) const` |
-| `0x1005c5688` | 232 | method | hidden | `EnigmaFileHeader::WriteNewEnigmaFileHeader(ENIGMAFILE&, FinVersion const&)` |
-| `0x1005c5770` | 564 | method | hidden | `EnigmaFileHeader::WriteEnigmaFileHeader(ENIGMAFILE&) const` |
-| `0x1005c59a4` | 316 | method | hidden | `EFILEVERSIONINFO::WriteEFILEVERSIONINFO(ENIGMAFILE&) const` |
-| `0x1005c5ae0` | 120 | method | hidden | `EFILEVERSIONINFOEXT::WriteEFILEVERSIONINFOEXT(ENIGMAFILE&) const` |
-| `0x1005c5b58` | 64 | method | hidden | `EFILEVERSIONINFOEXT::SetApplicationText(unsigned short const*)` |
-| `0x1005c5b98` | 64 | method | hidden | `EFILEVERSIONINFOEXT::SetPlatformText(unsigned short const*)` |
-| `0x1005c5bd8` | 1,604 | method | hidden | `EnigmaFileHeader::IdentifyEnigmaFile(char const*, EFILE_TYPE&)` |
-| `0x1005c621c` | 116 | method | hidden | `EnigmaFileHeader::CreateDocumentInformationString(short) const` |
-| `0x1005c6290` | 72 | method | hidden | `EFILEVERSIONINFOEXT::GetApplicationText(unsigned short*, int) const` |
-| `0x1005c62d8` | 8 | method | hidden | `EnigmaFileHeader::GetFileCreationInfo(FinUString&, FinUString&, FinUString&) const` |
-| `0x1005c62e0` | 284 | method | hidden | `EnigmaFileHeader::GetFileInfo(FinUString&, FinUString&, FinUString&, short) const` |
-| `0x1005c63fc` | 68 | method | hidden | `EFILEVERSIONINFOEXT::SetModifiedByText(unsigned short const*)` |
-| `0x1005c6440` | 120 | method | hidden | `EnigmaFileHeader::GetFileModifiedByText(int) const` |
-| `0x1005c64b8` | 72 | method | hidden | `EFILEVERSIONINFOEXT::GetModifiedByText(unsigned short*, int) const` |
-| `0x1005c6500` | 120 | method | hidden | `EnigmaFileHeader::GetApplicationText(int) const` |
-| `0x1005c6578` | 120 | method | hidden | `EnigmaFileHeader::GetPlatformText(int) const` |
-| `0x1005c65f0` | 112 | method | hidden | `EnigmaFileHeader::GetFileCreatedByText() const` |
-| `0x1005c6660` | 48 | method | hidden | `EnigmaFileHeader::SetFileCreatedByText(FinUString const&)` |
-| `0x1005c6690` | 8 | method | hidden | `EnigmaFileHeader::GetFileLastModifiedInfo(FinUString&, FinUString&, FinUString&) const` |
-| `0x1005c6698` | 112 | method | hidden | `EnigmaFileHeader::GetFileLastModifiedByText() const` |
-| `0x1005c6708` | 48 | method | hidden | `EnigmaFileHeader::SetFileLastModifiedByText(FinUString const&)` |
-| `0x1005c6738` | 84 | constructor | hidden | `EFILEVERSIONINFO::EFILEVERSIONINFO()` |
-| `0x1005c678c` | 224 | C++ function | hidden | `FormatEnigmaFileModifiedDate(EDATEFORM)` |
-| `0x1005c686c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1005c687c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x1005c688c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x1005c6894` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x1005c689c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_EFILER.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1005c1bcc` | 228 | namespace function | hidden | `edlg::AdjustLyricBaselinesDialog(EWND, short, short, short, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short` |
+| `0x1005c1cb0` | 36 | namespace function | file-local | `edlg::AdjustLyricBaselinesBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1005c1cd4` | 908 | method | hidden | `edlg::BaselineDlgData::BaselineBoxProc(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` |
+| `0x1005c2060` | 296 | method | hidden | `edlg::BaselineDlgData::TotalBaselines() const` | — | none<br>qualifier `const` |
+| `0x1005c2188` | 104 | method | hidden | `edlg::BaselineDlgData::LogoffBaselines() const` | — | none<br>qualifier `const` |
+| `0x1005c21f0` | 656 | method | hidden | `edlg::LyricBaselineDlgData::BaselineBoxProc(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` |
+| `0x1005c2480` | 504 | method | hidden | `edlg::BaselineDlgData::LogonBaselines()` | — | none |
+| `0x1005c2678` | 380 | method | hidden | `edlg::LyricBaselineDlgData::LogonBaselines()` | — | none |
+| `0x1005c27f4` | 268 | method | hidden | `edlg::LyricBaselineDlgData::DisplayLyrLineOffset(short, short, short) const` | — | 1. `short`<br>2. `short`<br>3. `short`<br>qualifier `const` |
+| `0x1005c2900` | 200 | method | hidden | `edlg::LyricBaselineDlgData::UpdateLyrLineDetail(short, short, short) const` | — | 1. `short`<br>2. `short`<br>3. `short`<br>qualifier `const` |
+| `0x1005c29c8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1005c29d8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1005c29e8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1005c29f0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1005c29f8` | 56 | constructor | hidden | `fcdlg::UsageTrackingOptInDlg::UsageTrackingOptInDlg(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
+| `0x1005c2a30` | 40 | method | hidden | `fcdlg::UsageTrackingOptInDlg::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x1005c2a58` | 100 | method | hidden | `fcdlg::UsageTrackingOptInDlg::OnRadioSelection()` | — | none |
+| `0x1005c2abc` | 228 | method | hidden | `fcdlg::UsageTrackingOptInDlg::OnInitDialog()` | — | none |
+| `0x1005c2ba0` | 220 | method | hidden | `fcdlg::UsageTrackingOptInDlg::OnOK()` | — | none |
+| `0x1005c2c7c` | 4 | method | hidden | `fcdlg::UsageTrackingOptInDlg::OnCancel()` | — | none |
+| `0x1005c2c80` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1005c2c90` | 580 | C++ function | hidden | `IsGraphicUsed(unsigned short)` | — | 1. `unsigned short` |
+| `0x1005c2ed4` | 1,036 | C++ function | hidden | `RemoveUnusedGraphics()` | — | none |
+| `0x1005c32e0` | 752 | C++ function | hidden | `ReadMusicFile(ENIGMAFILE&, EFILE_TYPE&, short, bool, bool, bool, bool, bool)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `EFILE_TYPE&`<br>3. `short`<br>4. `bool`<br>5. `bool`<br>6. `bool`<br>7. `bool`<br>8. `bool` |
+| `0x1005c35d0` | 1,268 | C++ function | hidden | `LoadMusicFile(ENIGMAFILE&, bool, bool, bool, bool)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `bool`<br>3. `bool`<br>4. `bool`<br>5. `bool` |
+| `0x1005c3ac4` | 328 | C++ function | hidden | `ReadEnigmaFile(FinUString const&, ENIGMAFILE&, EFILE_TYPE&, bool, bool)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>3. `EFILE_TYPE&`<br>4. `bool`<br>5. `bool` |
+| `0x1005c3c0c` | 204 | C++ function | hidden | `IsUnicodeDefaultMusicFontFromFutureVersion()` | — | none |
+| `0x1005c3cd8` | 1,264 | C++ function | file-local | `DoPostOpenFileProcessing(FinUString const&, bool)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `bool` |
+| `0x1005c41c8` | 760 | C++ function | hidden | `CreateDocumentInformationString(short, short, FinVersion const&)` | — | 1. `short`<br>2. `short`<br>3. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x1005c44c0` | 220 | C++ function | hidden | `VerifyEnigmaFile(ENIGMAFILE&, bool, EFILE_TYPE)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `bool`<br>3. `EFILE_TYPE` |
+| `0x1005c459c` | 20 | C++ function | hidden | `ReverseUtwobyte(unsigned short&)` | — | 1. `unsigned short&` |
+| `0x1005c45b0` | 16 | C++ function | hidden | `ReverseUfourbyte(unsigned int&)` | — | 1. `unsigned int&` |
+| `0x1005c45c0` | 136 | constructor | hidden | `EnigmaFileHeader::EnigmaFileHeader()` | none (constructor) | none |
+| `0x1005c4648` | 4 | constructor | hidden | `EFILEVERSIONINFO::EFILEVERSIONINFO()` | none (constructor) | none |
+| `0x1005c464c` | 16 | constructor | hidden | `EFILEVERSIONINFOEXT::EFILEVERSIONINFOEXT()` | none (constructor) | none |
+| `0x1005c465c` | 80 | method | hidden | `EnigmaFileHeader::SetTextEncoding(TEXT_ENCODING)` | — | 1. `TEXT_ENCODING` |
+| `0x1005c46ac` | 4 | constructor | hidden | `EnigmaFileHeader::EnigmaFileHeader()` | none (constructor) | none |
+| `0x1005c46b0` | 48 | destructor | hidden | `EnigmaFileHeader::~EnigmaFileHeader()` | none (destructor) | none |
+| `0x1005c46e0` | 308 | operator | hidden | `EnigmaFileHeader::operator=(EnigmaFileHeader const&)` | — | 1. `EnigmaFileHeader const&` |
+| `0x1005c4814` | 416 | method | hidden | `EnigmaFileHeader::ConvertFileInfoText()` | — | none |
+| `0x1005c49b4` | 96 | method | hidden | `EnigmaFileHeader::SetDescription(char const*)` | — | 1. `char const*` |
+| `0x1005c4a14` | 64 | method | hidden | `EnigmaFileHeader::GetHeaderSize() const` | — | none<br>qualifier `const` |
+| `0x1005c4a54` | 200 | method | hidden | `EnigmaFileHeader::GetPlatform(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x1005c4b1c` | 72 | method | hidden | `EFILEVERSIONINFOEXT::GetPlatformText(unsigned short*, int) const` | — | 1. `unsigned short*`<br>2. `int`<br>qualifier `const` |
+| `0x1005c4b64` | 272 | method | hidden | `EnigmaFileHeader::GetEnigmaFileHeader()` | — | none |
+| `0x1005c4c74` | 28 | method | hidden | `EnigmaFileHeader::GetTextEncoding(bool) const` | — | 1. `bool`<br>qualifier `const` |
+| `0x1005c4c90` | 352 | method | hidden | `EnigmaFileHeader::UpdateEnigmaFileHeader(bool, EFILE_TYPE)` | — | 1. `bool`<br>2. `EFILE_TYPE` |
+| `0x1005c4df0` | 104 | method | hidden | `EnigmaFileHeader::SaveEnigmaFileHeader() const` | — | none<br>qualifier `const` |
+| `0x1005c4e58` | 804 | method | hidden | `EnigmaFileHeader::ReadEnigmaFileHeader(ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x1005c517c` | 432 | method | hidden | `EFILEVERSIONINFO::ReadEFILEVERSIONINFO(ENIGMAFILE&, bool, EFILEVERSIONINFO_Pre25_3&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `bool`<br>3. `EFILEVERSIONINFO_Pre25_3&` |
+| `0x1005c532c` | 408 | method | hidden | `EFILEVERSIONINFOEXT::ConvertFromEFILEVERSIONINFO_Pre25_3(EFILEVERSIONINFO_Pre25_3 const&)` | — | 1. `EFILEVERSIONINFO_Pre25_3 const&` |
+| `0x1005c54c4` | 132 | method | hidden | `EFILEVERSIONINFOEXT::ReadEFILEVERSIONINFOEXT(ENIGMAFILE&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE)) |
+| `0x1005c5548` | 320 | method | hidden | `EnigmaFileHeader::GetApplication(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x1005c5688` | 232 | method | hidden | `EnigmaFileHeader::WriteNewEnigmaFileHeader(ENIGMAFILE&, FinVersion const&)` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>2. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
+| `0x1005c5770` | 564 | method | hidden | `EnigmaFileHeader::WriteEnigmaFileHeader(ENIGMAFILE&) const` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>qualifier `const` |
+| `0x1005c59a4` | 316 | method | hidden | `EFILEVERSIONINFO::WriteEFILEVERSIONINFO(ENIGMAFILE&) const` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>qualifier `const` |
+| `0x1005c5ae0` | 120 | method | hidden | `EFILEVERSIONINFOEXT::WriteEFILEVERSIONINFOEXT(ENIGMAFILE&) const` | — | 1. `ENIGMAFILE&` (layout: [ENIGMAFILE](record-layouts.md#layout-ENIGMAFILE))<br>qualifier `const` |
+| `0x1005c5b58` | 64 | method | hidden | `EFILEVERSIONINFOEXT::SetApplicationText(unsigned short const*)` | — | 1. `unsigned short const*` |
+| `0x1005c5b98` | 64 | method | hidden | `EFILEVERSIONINFOEXT::SetPlatformText(unsigned short const*)` | — | 1. `unsigned short const*` |
+| `0x1005c5bd8` | 1,604 | method | hidden | `EnigmaFileHeader::IdentifyEnigmaFile(char const*, EFILE_TYPE&)` | — | 1. `char const*`<br>2. `EFILE_TYPE&` |
+| `0x1005c621c` | 116 | method | hidden | `EnigmaFileHeader::CreateDocumentInformationString(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x1005c6290` | 72 | method | hidden | `EFILEVERSIONINFOEXT::GetApplicationText(unsigned short*, int) const` | — | 1. `unsigned short*`<br>2. `int`<br>qualifier `const` |
+| `0x1005c62d8` | 8 | method | hidden | `EnigmaFileHeader::GetFileCreationInfo(FinUString&, FinUString&, FinUString&) const` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>3. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>qualifier `const` |
+| `0x1005c62e0` | 284 | method | hidden | `EnigmaFileHeader::GetFileInfo(FinUString&, FinUString&, FinUString&, short) const` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>3. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>4. `short`<br>qualifier `const` |
+| `0x1005c63fc` | 68 | method | hidden | `EFILEVERSIONINFOEXT::SetModifiedByText(unsigned short const*)` | — | 1. `unsigned short const*` |
+| `0x1005c6440` | 120 | method | hidden | `EnigmaFileHeader::GetFileModifiedByText(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x1005c64b8` | 72 | method | hidden | `EFILEVERSIONINFOEXT::GetModifiedByText(unsigned short*, int) const` | — | 1. `unsigned short*`<br>2. `int`<br>qualifier `const` |
+| `0x1005c6500` | 120 | method | hidden | `EnigmaFileHeader::GetApplicationText(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x1005c6578` | 120 | method | hidden | `EnigmaFileHeader::GetPlatformText(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x1005c65f0` | 112 | method | hidden | `EnigmaFileHeader::GetFileCreatedByText() const` | — | none<br>qualifier `const` |
+| `0x1005c6660` | 48 | method | hidden | `EnigmaFileHeader::SetFileCreatedByText(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1005c6690` | 8 | method | hidden | `EnigmaFileHeader::GetFileLastModifiedInfo(FinUString&, FinUString&, FinUString&) const` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>3. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>qualifier `const` |
+| `0x1005c6698` | 112 | method | hidden | `EnigmaFileHeader::GetFileLastModifiedByText() const` | — | none<br>qualifier `const` |
+| `0x1005c6708` | 48 | method | hidden | `EnigmaFileHeader::SetFileLastModifiedByText(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
+| `0x1005c6738` | 84 | constructor | hidden | `EFILEVERSIONINFO::EFILEVERSIONINFO()` | none (constructor) | none |
+| `0x1005c678c` | 224 | C++ function | hidden | `FormatEnigmaFileModifiedDate(EDATEFORM)` | — | 1. `EDATEFORM` |
+| `0x1005c686c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1005c687c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x1005c688c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x1005c6894` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x1005c689c` | 592 | static initializer | file-local | `__GLOBAL__sub_I_EFILER.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

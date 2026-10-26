@@ -13,6 +13,7 @@
 | Linkage | hidden 15, file-local 7 |
 | Main owners | `fcdlg::EditJunctionDialog` 15, (unqualified) 6, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 22, return types for 4; see [record layouts](record-layouts.md) |
 | Data placed here | 27 objects: file-local static 22, qualified variable 1, typeinfo 1, typeinfo name 1, vtable 2 |
 | Data bytes | 853 exact, plus at most 384 more |
 | Exception tables | 5 (524 bytes) |
@@ -21,30 +22,30 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100a3f508` | 144 | constructor | hidden | `fcdlg::EditJunctionDialog::EditJunctionDialog(EWND, short, scoremerger::MergerLibrary&)` |
-| `0x100a3f598` | 4 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::~ScoreMergerEditJunctionList()` |
-| `0x100a3f59c` | 48 | destructor | hidden | `fcdlg::EditJunctionDialog::~EditJunctionDialog()` |
-| `0x100a3f5cc` | 52 | destructor | hidden | `fcdlg::EditJunctionDialog::~EditJunctionDialog()` |
-| `0x100a3f600` | 140 | method | hidden | `fcdlg::EditJunctionDialog::Open(EWND, short, scoremerger::MergerLibrary&)` |
-| `0x100a3f68c` | 136 | method | hidden | `fcdlg::EditJunctionDialog::GetInstance(EWND, short, scoremerger::MergerLibrary&)` |
-| `0x100a3f714` | 868 | method | hidden | `fcdlg::EditJunctionDialog::OnInitDialog()` |
-| `0x100a3fa78` | 40 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::SetInitialOptions()` |
-| `0x100a3faa0` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` |
-| `0x100a3fb3c` | 1,156 | method | hidden | `fcdlg::EditJunctionDialog::UpdateJunctionEditList()` |
-| `0x100a3ffc0` | 292 | method | hidden | `fcdlg::EditJunctionDialog::UpdateControlState()` |
-| `0x100a400e4` | 100 | method | hidden | `fcdlg::EditJunctionDialog::OnOK()` |
-| `0x100a40148` | 100 | method | hidden | `fcdlg::EditJunctionDialog::OnCancel()` |
-| `0x100a401ac` | 868 | method | hidden | `fcdlg::EditJunctionDialog::OnJoin()` |
-| `0x100a40510` | 236 | method | hidden | `fcdlg::EditJunctionDialog::OnSeparate()` |
-| `0x100a405fc` | 264 | method | hidden | `fcdlg::EditJunctionDialog::OnInsertAbove()` |
-| `0x100a40704` | 264 | method | hidden | `fcdlg::EditJunctionDialog::OnInsertBelow()` |
-| `0x100a4080c` | 112 | method | hidden | `fcdlg::EditJunctionDialog::OnWM_COMMAND(int, int, long, long)` |
-| `0x100a4087c` | 20 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::~ScoreMergerEditJunctionList()` |
-| `0x100a40890` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::CalcInitialSize(short&, short&) const` |
-| `0x100a408a0` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::SetInitialTitles()` |
-| `0x100a408b0` | 588 | static initializer | file-local | `__GLOBAL__sub_I_EditJunctionDialog.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100a3f508` | 144 | constructor | hidden | `fcdlg::EditJunctionDialog::EditJunctionDialog(EWND, short, scoremerger::MergerLibrary&)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `scoremerger::MergerLibrary&` |
+| `0x100a3f598` | 4 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::~ScoreMergerEditJunctionList()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::~ScoreMergerEditJunctionList()` |
+| `0x100a3f59c` | 48 | destructor | hidden | `fcdlg::EditJunctionDialog::~EditJunctionDialog()` | none (destructor) | none |
+| `0x100a3f5cc` | 52 | destructor | hidden | `fcdlg::EditJunctionDialog::~EditJunctionDialog()` | none (destructor) | none |
+| `0x100a3f600` | 140 | method | hidden | `fcdlg::EditJunctionDialog::Open(EWND, short, scoremerger::MergerLibrary&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `scoremerger::MergerLibrary&` |
+| `0x100a3f68c` | 136 | method | hidden | `fcdlg::EditJunctionDialog::GetInstance(EWND, short, scoremerger::MergerLibrary&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `scoremerger::MergerLibrary&` |
+| `0x100a3f714` | 868 | method | hidden | `fcdlg::EditJunctionDialog::OnInitDialog()` | — | none |
+| `0x100a3fa78` | 40 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::SetInitialOptions()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::SetInitialOptions()` |
+| `0x100a3faa0` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
+| `0x100a3fb3c` | 1,156 | method | hidden | `fcdlg::EditJunctionDialog::UpdateJunctionEditList()` | — | none |
+| `0x100a3ffc0` | 292 | method | hidden | `fcdlg::EditJunctionDialog::UpdateControlState()` | — | none |
+| `0x100a400e4` | 100 | method | hidden | `fcdlg::EditJunctionDialog::OnOK()` | — | none |
+| `0x100a40148` | 100 | method | hidden | `fcdlg::EditJunctionDialog::OnCancel()` | — | none |
+| `0x100a401ac` | 868 | method | hidden | `fcdlg::EditJunctionDialog::OnJoin()` | — | none |
+| `0x100a40510` | 236 | method | hidden | `fcdlg::EditJunctionDialog::OnSeparate()` | — | none |
+| `0x100a405fc` | 264 | method | hidden | `fcdlg::EditJunctionDialog::OnInsertAbove()` | — | none |
+| `0x100a40704` | 264 | method | hidden | `fcdlg::EditJunctionDialog::OnInsertBelow()` | — | none |
+| `0x100a4080c` | 112 | method | hidden | `fcdlg::EditJunctionDialog::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
+| `0x100a4087c` | 20 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::~ScoreMergerEditJunctionList()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::~ScoreMergerEditJunctionList()` |
+| `0x100a40890` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::CalcInitialSize(short&, short&) const` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::CalcInitialSize(short&, short&) const` |
+| `0x100a408a0` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::SetInitialTitles()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::SetInitialTitles()` |
+| `0x100a408b0` | 588 | static initializer | file-local | `__GLOBAL__sub_I_EditJunctionDialog.cpp` | `void` | none |
 
 ## Data in binary order
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 4, file-local 1 |
 | Main owners | `TestAudioSignal` 4, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 5, return types for 3; see [record layouts](record-layouts.md) |
 | Data placed here | 3 objects: qualified variable 1, typeinfo 1, typeinfo name 1 |
 | Data bytes | 34 exact, plus at most 1 more |
 | Exception tables | 1 (12 bytes) |
@@ -21,13 +22,13 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1004485c0` | 116 | constructor | hidden | `TestAudioSignal::TestAudioSignal()` |
-| `0x100448634` | 912 | method | hidden | `TestAudioSignal::Prepare(double, double)` |
-| `0x1004489c4` | 4 | constructor | hidden | `TestAudioSignal::TestAudioSignal()` |
-| `0x1004489c8` | 120 | method | hidden | `TestAudioSignal::AddToBuffer(juce::AudioBuffer<float>&, bool&)` |
-| `0x100448a40` | 12 | static initializer | file-local | `__GLOBAL__sub_I_TestAudioSignal.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1004485c0` | 116 | constructor | hidden | `TestAudioSignal::TestAudioSignal()` | none (constructor) | none |
+| `0x100448634` | 912 | method | hidden | `TestAudioSignal::Prepare(double, double)` | — | 1. `double`<br>2. `double` |
+| `0x1004489c4` | 4 | constructor | hidden | `TestAudioSignal::TestAudioSignal()` | none (constructor) | none |
+| `0x1004489c8` | 120 | method | hidden | `TestAudioSignal::AddToBuffer(juce::AudioBuffer<float>&, bool&)` | — | 1. `juce::AudioBuffer<float>&`<br>2. `bool&` |
+| `0x100448a40` | 12 | static initializer | file-local | `__GLOBAL__sub_I_TestAudioSignal.cpp` | `void` | none |
 
 ## Data in binary order
 

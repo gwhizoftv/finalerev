@@ -13,6 +13,7 @@
 | Linkage | hidden 2, file-local 1 |
 | Main owners | (unqualified) 3 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 3, return types for 1; see [record layouts](record-layouts.md) |
 | Data placed here | 7 objects: file-local static 7 |
 | Data bytes | 0 exact, plus at most 1,572,904 more |
 | Exception tables | 0 (0 bytes) |
@@ -21,11 +22,11 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1003c9b10` | 352 | C++ function | hidden | `PrePlogueEngineProcessMIDIData(short, int, int, int, int, int)` |
-| `0x1003c9c70` | 820 | C++ function | hidden | `ProcessMidiData(PEMIDIEvents*, PEMIDIEvents*, double)` |
-| `0x1003c9fa4` | 196 | static initializer | file-local | `__GLOBAL__sub_I_PrePlogueEngineMidi.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1003c9b10` | 352 | C++ function | hidden | `PrePlogueEngineProcessMIDIData(short, int, int, int, int, int)` | — | 1. `short`<br>2. `int`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `int` |
+| `0x1003c9c70` | 820 | C++ function | hidden | `ProcessMidiData(PEMIDIEvents*, PEMIDIEvents*, double)` | — | 1. `PEMIDIEvents*`<br>2. `PEMIDIEvents*`<br>3. `double` |
+| `0x1003c9fa4` | 196 | static initializer | file-local | `__GLOBAL__sub_I_PrePlogueEngineMidi.cpp` | `void` | none |
 
 ## Data in binary order
 

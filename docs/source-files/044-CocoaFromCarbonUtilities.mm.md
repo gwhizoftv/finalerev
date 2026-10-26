@@ -13,6 +13,7 @@
 | Linkage | hidden 27, file-local 1 |
 | Main owners | (unqualified) 20, `FinaleUnicodeToConsoleWithCocoaTest` 4, `FinaleTestCFStringConvertEncodingToNSStringEncodingTest` 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 28, return types for 7; see [record layouts](record-layouts.md) |
 | Data placed here | 30 objects: file-local static 21, function-local static 1, global 2, typeinfo 2, typeinfo name 2, vtable 2 |
 | Data bytes | 224 exact, plus at most 376 more |
 | Exception tables | 15 (724 bytes) |
@@ -21,36 +22,36 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1000c0334` | 120 | C++ function | hidden | `GetCurrentEnigmaDate(unsigned char*)` |
-| `0x1000c03ac` | 64 | C++ function | hidden | `FormatCurrentEnigmaDate(EDATEFORM)` |
-| `0x1000c03ec` | 384 | C++ function | hidden | `FormatEnigmaDate(unsigned char const*, EDATEFORM)` |
-| `0x1000c056c` | 300 | C++ function | hidden | `FormatCurrentEnigmaTime(bool)` |
-| `0x1000c0698` | 188 | C++ function | hidden | `CreateCocoaCursor(CGImage*, float, float)` |
-| `0x1000c0754` | 4 | C++ function | hidden | `ReleaseCocoaCursor(void*)` |
-| `0x1000c0758` | 12 | C++ function | hidden | `SetCocoaCursor(void*)` |
-| `0x1000c0764` | 1,520 | C++ function | hidden | `FinMessageBox_Cocoa(EWND, unsigned short, __CFString const*, __CFString const*)` |
-| `0x1000c0d54` | 112 | C++ function | hidden | `NSShow(__CFString const*)` |
-| `0x1000c0dc4` | 48 | destructor | hidden | `FinaleUnicodeToConsoleWithCocoaTest::~FinaleUnicodeToConsoleWithCocoaTest()` |
-| `0x1000c0df4` | 180 | method | hidden | `FinaleUnicodeToConsoleWithCocoaTest::run(TestResult&)` |
-| `0x1000c0ea8` | 48 | destructor | hidden | `FinaleTestCFStringConvertEncodingToNSStringEncodingTest::~FinaleTestCFStringConvertEncodingToNSStringEncodingTest()` |
-| `0x1000c0ed8` | 292 | method | hidden | `FinaleTestCFStringConvertEncodingToNSStringEncodingTest::run(TestResult&)` |
-| `0x1000c0ffc` | 176 | C++ function | hidden | `CocoaUpdateCommandStatus(void*, EHICommand const&)` |
-| `0x1000c10ac` | 160 | C++ function | hidden | `CocoaProcessCommand(void*, EHICommand const&)` |
-| `0x1000c114c` | 276 | C++ function | hidden | `CocoaDoesFontExistOnSystem(__CFString const*)` |
-| `0x1000c1260` | 28 | C++ function | hidden | `ResetDoesFontExistOnSystemCache()` |
-| `0x1000c127c` | 1,284 | C++ function | hidden | `LoadFontAnnotationFilesCocoa(FolderSpec const&, FontAnnotationList&)` |
-| `0x1000c1780` | 856 | C++ function | hidden | `CopyReplacementFontName(__CFString const*, unsigned char const*)` |
-| `0x1000c1ad8` | 360 | C++ function | hidden | `CopyFolderURL(CopyFolderURLDomain, unsigned int, bool)` |
-| `0x1000c1c40` | 20 | C++ function | hidden | `GetAppNSBundle()` |
-| `0x1000c1c54` | 124 | C++ function | hidden | `CompareFilePaths(FinString const&, FinString const&)` |
-| `0x1000c1cd0` | 732 | C++ function | hidden | `operator==(FinString const&, FinString const&)` |
-| `0x1000c1fac` | 48 | destructor | hidden | `FinaleUnicodeToConsoleWithCocoaTest::~FinaleUnicodeToConsoleWithCocoaTest()` |
-| `0x1000c1fdc` | 48 | destructor | hidden | `FinaleTestCFStringConvertEncodingToNSStringEncodingTest::~FinaleTestCFStringConvertEncodingToNSStringEncodingTest()` |
-| `0x1000c200c` | 108 | constructor | hidden | `FinaleUnicodeToConsoleWithCocoaTest::FinaleUnicodeToConsoleWithCocoaTest()` |
-| `0x1000c2078` | 108 | constructor | hidden | `FinaleTestCFStringConvertEncodingToNSStringEncodingTest::FinaleTestCFStringConvertEncodingToNSStringEncodingTest()` |
-| `0x1000c20e4` | 576 | static initializer | file-local | `__GLOBAL__sub_I_CocoaFromCarbonUtilities.mm` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1000c0334` | 120 | C++ function | hidden | `GetCurrentEnigmaDate(unsigned char*)` | — | 1. `unsigned char*` |
+| `0x1000c03ac` | 64 | C++ function | hidden | `FormatCurrentEnigmaDate(EDATEFORM)` | — | 1. `EDATEFORM` |
+| `0x1000c03ec` | 384 | C++ function | hidden | `FormatEnigmaDate(unsigned char const*, EDATEFORM)` | — | 1. `unsigned char const*`<br>2. `EDATEFORM` |
+| `0x1000c056c` | 300 | C++ function | hidden | `FormatCurrentEnigmaTime(bool)` | — | 1. `bool` |
+| `0x1000c0698` | 188 | C++ function | hidden | `CreateCocoaCursor(CGImage*, float, float)` | — | 1. `CGImage*`<br>2. `float`<br>3. `float` |
+| `0x1000c0754` | 4 | C++ function | hidden | `ReleaseCocoaCursor(void*)` | — | 1. `void*` |
+| `0x1000c0758` | 12 | C++ function | hidden | `SetCocoaCursor(void*)` | — | 1. `void*` |
+| `0x1000c0764` | 1,520 | C++ function | hidden | `FinMessageBox_Cocoa(EWND, unsigned short, __CFString const*, __CFString const*)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `unsigned short`<br>3. `__CFString const*`<br>4. `__CFString const*` |
+| `0x1000c0d54` | 112 | C++ function | hidden | `NSShow(__CFString const*)` | — | 1. `__CFString const*` |
+| `0x1000c0dc4` | 48 | destructor | hidden | `FinaleUnicodeToConsoleWithCocoaTest::~FinaleUnicodeToConsoleWithCocoaTest()` | none (destructor) | none |
+| `0x1000c0df4` | 180 | method | hidden | `FinaleUnicodeToConsoleWithCocoaTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1000c0ea8` | 48 | destructor | hidden | `FinaleTestCFStringConvertEncodingToNSStringEncodingTest::~FinaleTestCFStringConvertEncodingToNSStringEncodingTest()` | none (destructor) | none |
+| `0x1000c0ed8` | 292 | method | hidden | `FinaleTestCFStringConvertEncodingToNSStringEncodingTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x1000c0ffc` | 176 | C++ function | hidden | `CocoaUpdateCommandStatus(void*, EHICommand const&)` | — | 1. `void*`<br>2. `EHICommand const&` (layout: [EHICommand](record-layouts.md#layout-EHICommand)) |
+| `0x1000c10ac` | 160 | C++ function | hidden | `CocoaProcessCommand(void*, EHICommand const&)` | — | 1. `void*`<br>2. `EHICommand const&` (layout: [EHICommand](record-layouts.md#layout-EHICommand)) |
+| `0x1000c114c` | 276 | C++ function | hidden | `CocoaDoesFontExistOnSystem(__CFString const*)` | — | 1. `__CFString const*` |
+| `0x1000c1260` | 28 | C++ function | hidden | `ResetDoesFontExistOnSystemCache()` | — | none |
+| `0x1000c127c` | 1,284 | C++ function | hidden | `LoadFontAnnotationFilesCocoa(FolderSpec const&, FontAnnotationList&)` | — | 1. `FolderSpec const&`<br>2. `FontAnnotationList&` |
+| `0x1000c1780` | 856 | C++ function | hidden | `CopyReplacementFontName(__CFString const*, unsigned char const*)` | — | 1. `__CFString const*`<br>2. `unsigned char const*` |
+| `0x1000c1ad8` | 360 | C++ function | hidden | `CopyFolderURL(CopyFolderURLDomain, unsigned int, bool)` | — | 1. `CopyFolderURLDomain`<br>2. `unsigned int`<br>3. `bool` |
+| `0x1000c1c40` | 20 | C++ function | hidden | `GetAppNSBundle()` | — | none |
+| `0x1000c1c54` | 124 | C++ function | hidden | `CompareFilePaths(FinString const&, FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x1000c1cd0` | 732 | C++ function | hidden | `operator==(FinString const&, FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x1000c1fac` | 48 | destructor | hidden | `FinaleUnicodeToConsoleWithCocoaTest::~FinaleUnicodeToConsoleWithCocoaTest()` | none (destructor) | none |
+| `0x1000c1fdc` | 48 | destructor | hidden | `FinaleTestCFStringConvertEncodingToNSStringEncodingTest::~FinaleTestCFStringConvertEncodingToNSStringEncodingTest()` | none (destructor) | none |
+| `0x1000c200c` | 108 | constructor | hidden | `FinaleUnicodeToConsoleWithCocoaTest::FinaleUnicodeToConsoleWithCocoaTest()` | none (constructor) | none |
+| `0x1000c2078` | 108 | constructor | hidden | `FinaleTestCFStringConvertEncodingToNSStringEncodingTest::FinaleTestCFStringConvertEncodingToNSStringEncodingTest()` | none (constructor) | none |
+| `0x1000c20e4` | 576 | static initializer | file-local | `__GLOBAL__sub_I_CocoaFromCarbonUtilities.mm` | `void` | none |
 
 ## Data in binary order
 

@@ -13,6 +13,7 @@
 | Linkage | hidden 12, file-local 2 |
 | Main owners | (unqualified) 6, `TDictionary` 4, `TMutableDictionary` 4 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 14, return types for 9; see [record layouts](record-layouts.md) |
 | Data placed here | 8 objects: file-local static 2, typeinfo 2, typeinfo name 2, vtable 2 |
 | Data bytes | 211 exact, plus at most 40 more |
 | Exception tables | 3 (136 bytes) |
@@ -21,22 +22,22 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1001121e4` | 148 | constructor | hidden | `TDictionary::TDictionary(__CFDictionary const*, CFOwnership)` |
-| `0x100112278` | 4 | constructor | hidden | `TDictionary::TDictionary(__CFDictionary const*, CFOwnership)` |
-| `0x10011227c` | 4 | destructor | hidden | `TDictionary::~TDictionary()` |
-| `0x100112280` | 20 | destructor | hidden | `TDictionary::~TDictionary()` |
-| `0x100112294` | 132 | constructor | hidden | `TMutableDictionary::TMutableDictionary(long, CFDictionaryKeyCallBacks const*, CFDictionaryValueCallBacks const*)` |
-| `0x100112318` | 4 | constructor | hidden | `TMutableDictionary::TMutableDictionary(long, CFDictionaryKeyCallBacks const*, CFDictionaryValueCallBacks const*)` |
-| `0x10011231c` | 4 | destructor | hidden | `TMutableDictionary::~TMutableDictionary()` |
-| `0x100112320` | 20 | destructor | hidden | `TMutableDictionary::~TMutableDictionary()` |
-| `0x100112334` | 12 | C++ function | hidden | `GetTipFilePosition()` |
-| `0x100112340` | 12 | C++ function | hidden | `SaveTipFilePosition(int)` |
-| `0x10011234c` | 8 | C++ function | hidden | `GetNextTipOfDay(FinString&)` |
-| `0x100112354` | 568 | C++ function | file-local | `GetNextPreviousTipOfDay(FinString&, bool)` |
-| `0x10011258c` | 8 | C++ function | hidden | `GetPreviousTipOfDay(FinString&)` |
-| `0x100112594` | 64 | static initializer | file-local | `__GLOBAL__sub_I_TIPDLG.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1001121e4` | 148 | constructor | hidden | `TDictionary::TDictionary(__CFDictionary const*, CFOwnership)` | none (constructor) | 1. `__CFDictionary const*`<br>2. `CFOwnership` |
+| `0x100112278` | 4 | constructor | hidden | `TDictionary::TDictionary(__CFDictionary const*, CFOwnership)` | none (constructor) | 1. `__CFDictionary const*`<br>2. `CFOwnership` |
+| `0x10011227c` | 4 | destructor | hidden | `TDictionary::~TDictionary()` | none (destructor) | none |
+| `0x100112280` | 20 | destructor | hidden | `TDictionary::~TDictionary()` | none (destructor) | none |
+| `0x100112294` | 132 | constructor | hidden | `TMutableDictionary::TMutableDictionary(long, CFDictionaryKeyCallBacks const*, CFDictionaryValueCallBacks const*)` | none (constructor) | 1. `long`<br>2. `CFDictionaryKeyCallBacks const*`<br>3. `CFDictionaryValueCallBacks const*` |
+| `0x100112318` | 4 | constructor | hidden | `TMutableDictionary::TMutableDictionary(long, CFDictionaryKeyCallBacks const*, CFDictionaryValueCallBacks const*)` | none (constructor) | 1. `long`<br>2. `CFDictionaryKeyCallBacks const*`<br>3. `CFDictionaryValueCallBacks const*` |
+| `0x10011231c` | 4 | destructor | hidden | `TMutableDictionary::~TMutableDictionary()` | none (destructor) | none |
+| `0x100112320` | 20 | destructor | hidden | `TMutableDictionary::~TMutableDictionary()` | none (destructor) | none |
+| `0x100112334` | 12 | C++ function | hidden | `GetTipFilePosition()` | — | none |
+| `0x100112340` | 12 | C++ function | hidden | `SaveTipFilePosition(int)` | — | 1. `int` |
+| `0x10011234c` | 8 | C++ function | hidden | `GetNextTipOfDay(FinString&)` | — | 1. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x100112354` | 568 | C++ function | file-local | `GetNextPreviousTipOfDay(FinString&, bool)` | — | 1. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `bool` |
+| `0x10011258c` | 8 | C++ function | hidden | `GetPreviousTipOfDay(FinString&)` | — | 1. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString)) |
+| `0x100112594` | 64 | static initializer | file-local | `__GLOBAL__sub_I_TIPDLG.CPP` | `void` | none |
 
 ## Data in binary order
 

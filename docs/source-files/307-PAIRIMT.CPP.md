@@ -13,6 +13,7 @@
 | Linkage | hidden 45, file-local 12 |
 | Main owners | `edraw::EPageMgr` 18, (unqualified) 14, `MeasDragMover` 6, `edraw::IMTRACKER` 4, `std::__1::vector<bool, std::__1::allocator<bool>>` 4 |
 | Cold parts at the end of the code | 6 (216 bytes) |
+| Signatures | parameter types for 53, return types for 12; see [record layouts](record-layouts.md) |
 | Data placed here | 36 objects: file-local static 23, function-local static 2, global 2, guard variable 1, typeinfo 3, typeinfo name 1, vtable 4 |
 | Data bytes | 352 exact, plus at most 424 more |
 | Exception tables | 22 (1,168 bytes) |
@@ -21,65 +22,65 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x100552e70` | 184 | method | hidden | `edraw::EPageMgr::pair_imt_current(FINMUSICPOINT*, EHPOINT const&, bool, bool, EHRECT*, EWND*, bool, bool, bool)` |
-| `0x100552f28` | 2,996 | method | hidden | `edraw::EPageMgr::pair_imt(FINREGION&, FINMUSICPOINT*, EHPOINT const&, bool, bool, EHRECT*, EWND*, bool, bool, bool)` |
-| `0x100553adc` | 324 | method | hidden | `edraw::EPageMgr::IsClickInRegion(EHPOINT const&, FINREGION const&) const` |
-| `0x100553c20` | 100 | method | hidden | `edraw::EPageMgr::HitTestIMT(EHPOINT&, bool, bool) const` |
-| `0x100553c84` | 412 | method | hidden | `edraw::IMTRACKER::CalcEDUFromX(int) const` |
-| `0x100553e20` | 60 | C++ function | hidden | `IsRealDrag(EHRECT const&)` |
-| `0x100553e5c` | 1,412 | method | hidden | `edraw::EPageMgr::ExtendIMTSelectionWithMassUpdate(FINREGION&, bool, FINMUSICPOINT&, bool)` |
-| `0x1005543e0` | 360 | method | hidden | `edraw::EPageMgr::mass_update(EDC, FINREGION const&, DMODE, UpdateRectList*, bool, bool, FinVector<EHRECT>*)` |
-| `0x100554548` | 764 | method | hidden | `edraw::EPageMgr::RectSelectMass(FINREGION&, EHRECT const&, bool, bool) const` |
-| `0x100554844` | 808 | C++ function | file-local | `DoQuantizeEndPoints(FINREGION&)` |
-| `0x100554b6c` | 156 | method | hidden | `MeasDragMover::ComputeDropPoint(FINREGION const&, EHPOINT const&, FINMUSICPOINT&)` |
-| `0x100554c08` | 4 | destructor | hidden | `MeasDragMover::~MeasDragMover()` |
-| `0x100554c0c` | 396 | method | hidden | `edraw::EPageMgr::SelectEntireSlot(FINREGION&, EHRECT const&, edraw::IMTRACKER const&, bool)` |
-| `0x100554d98` | 216 | method | hidden | `edraw::EPageMgr::GetHitMusicPoint(EHPOINT const&, FINMUSICPOINT&, bool, bool) const` |
-| `0x100554e70` | 296 | method | hidden | `edraw::EPageMgr::EHPointToDropPoint(EHPOINT, int, bool, bool, FINMUSICPOINT*) const` |
-| `0x100554f98` | 1,820 | C++ function | file-local | `DoQuantizePoint(FINMUSICPOINT_TYPE, FINMUSICPOINT&, int, bool)` |
-| `0x1005556b4` | 220 | namespace function | hidden | `edraw::GetTimeFromBeat(FINREGION const&)` |
-| `0x100555790` | 8 | method | hidden | `MeasDragMover::TrackCallBack()` |
-| `0x100555798` | 3,412 | method | hidden | `edraw::EPageMgr::HiliteRegion(EDC, FINREGION const&, FINREGION const*, DMODE, EHPOINT const*, EWND, EWND, UpdateRectList*, bool, bool, bool, FinVector<EHRECT>*, DragTargetInfo*, EHRECT*, std::__1::vector<bool, std::__1::allocator<bool>>*)` |
-| `0x1005564ec` | 136 | C++ function | file-local | `IsInsertAllowed(DMODE, bool, bool)` |
-| `0x100556574` | 656 | method | hidden | `edraw::IMTRACKER::ComputeIMTRect(EHRECT&, int, int) const` |
-| `0x100556804` | 356 | method | hidden | `edraw::IMTRACKER::DrawOutlineOrX(EDC, EHRECT const&, DMODE, int, int, UpdateRectList*) const` |
-| `0x100556968` | 240 | library | hidden | `std::__1::vector<bool, std::__1::allocator<bool>>::erase(std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0ul>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0ul>)` |
-| `0x100556a58` | 1,076 | C++ function | file-local | `DrawPaperIntoRectList(FinVector<EHRECT> const&)` |
-| `0x100556e8c` | 720 | method | hidden | `edraw::EPageMgr::PlayDispListIntoRects(StQuartzContext&, FinVector<EHRECT> const&, FinVector<EHRECT> const*)` |
-| `0x10055715c` | 272 | method | hidden | `FinaleIsInsertAllowedTest::run(TestResult&)` |
-| `0x10055726c` | 536 | method | hidden | `FinaleIsInsertAllowedMIDITest::run(TestResult&)` |
-| `0x100557484` | 20 | C++ function | hidden | `SetInsertAllowed(bool)` |
-| `0x100557498` | 132 | operator | hidden | `FinVector<EHRECT>::operator[](int) const` |
-| `0x10055751c` | 136 | method | hidden | `edraw::EPageMgr::mass_update_current(EDC, DMODE, UpdateRectList*, bool, bool, FinVector<EHRECT>*)` |
-| `0x1005575a4` | 176 | method | hidden | `edraw::EPageMgr::mass_erase_current(EDC, UpdateRectList*, bool)` |
-| `0x100557654` | 68 | method | hidden | `edraw::EPageMgr::mass_erase(EDC, FINREGION const&, UpdateRectList*, bool)` |
-| `0x100557698` | 768 | method | hidden | `edraw::EPageMgr::rect_imt(EHRECT const&, FINREGION&, bool) const` |
-| `0x100557998` | 144 | C++ function | file-local | `FixStartOfMMRests(FINREGION&)` |
-| `0x100557a28` | 128 | C++ function | file-local | `GetEndMeasure(short)` |
-| `0x100557aa8` | 352 | method | hidden | `edraw::IMTRACKER::CalcXFromEDU(int) const` |
-| `0x100557c08` | 120 | method | hidden | `edraw::EPageMgr::ExtendMassSelectCurrent(TM_KEYDOWN_DATA const&, bool)` |
-| `0x100557c80` | 228 | method | hidden | `edraw::EPageMgr::ExtendMassSelect(FINREGION&, TM_KEYDOWN_DATA const&, bool)` |
-| `0x100557d64` | 20 | destructor | hidden | `MeasDragMover::~MeasDragMover()` |
-| `0x100557d78` | 196 | method | hidden | `MeasDragSelector::DrawInitialBackground(EDC)` |
-| `0x100557e3c` | 124 | constructor | hidden | `MeasDragMover::MeasDragMover()` |
-| `0x100557eb8` | 140 | destructor | hidden | `MeasDragMover::~MeasDragMover()` |
-| `0x100557f44` | 108 | constructor | hidden | `FinaleIsInsertAllowedTest::FinaleIsInsertAllowedTest()` |
-| `0x100557fb0` | 108 | constructor | hidden | `FinaleIsInsertAllowedMIDITest::FinaleIsInsertAllowedMIDITest()` |
-| `0x10055801c` | 164 | library | hidden | `std::__1::vector<bool, std::__1::allocator<bool>>::push_back(bool const&)` |
-| `0x1005580c0` | 180 | library | hidden | `std::__1::vector<bool, std::__1::allocator<bool>>::reserve(unsigned long)` |
-| `0x100558174` | 248 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0ul>>::value, void>::type std::__1::vector<bool, std::__1::allocator<bool>>::__construct_at_end<std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0ul>>(std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0ul>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0ul>)` |
-| `0x10055826c` | 348 | library | hidden | `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0> std::__1::__copy_aligned<std::__1::vector<bool, std::__1::allocator<bool>>, false>(std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>)` |
-| `0x1005583c8` | 576 | library | hidden | `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0> std::__1::__copy_unaligned<std::__1::vector<bool, std::__1::allocator<bool>>, false>(std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>)` |
-| `0x100558608` | 148 | C++ function | file-local | `IsMeasEDUInRegion(FINREGION const&, short, int)` |
-| `0x10055869c` | 316 | library | hidden | `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0> std::__1::__copy_aligned<std::__1::vector<bool, std::__1::allocator<bool>>, true>(std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>)` |
-| `0x1005587d8` | 532 | library | hidden | `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0> std::__1::__copy_unaligned<std::__1::vector<bool, std::__1::allocator<bool>>, true>(std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>)` |
-| `0x1005589ec` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` |
-| `0x1005589fc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` |
-| `0x100558a0c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` |
-| `0x100558a14` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` |
-| `0x100558a1c` | 620 | static initializer | file-local | `__GLOBAL__sub_I_PAIRIMT.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100552e70` | 184 | method | hidden | `edraw::EPageMgr::pair_imt_current(FINMUSICPOINT*, EHPOINT const&, bool, bool, EHRECT*, EWND*, bool, bool, bool)` | — | 1. `FINMUSICPOINT*` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `bool`<br>4. `bool`<br>5. `EHRECT*` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>6. `EWND*` (layout: [EWND](record-layouts.md#layout-EWND))<br>7. `bool`<br>8. `bool`<br>9. `bool` |
+| `0x100552f28` | 2,996 | method | hidden | `edraw::EPageMgr::pair_imt(FINREGION&, FINMUSICPOINT*, EHPOINT const&, bool, bool, EHRECT*, EWND*, bool, bool, bool)` | — | 1. `FINREGION&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `FINMUSICPOINT*` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT))<br>3. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>4. `bool`<br>5. `bool`<br>6. `EHRECT*` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>7. `EWND*` (layout: [EWND](record-layouts.md#layout-EWND))<br>8. `bool`<br>9. `bool`<br>10. `bool` |
+| `0x100553adc` | 324 | method | hidden | `edraw::EPageMgr::IsClickInRegion(EHPOINT const&, FINREGION const&) const` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>2. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>qualifier `const` |
+| `0x100553c20` | 100 | method | hidden | `edraw::EPageMgr::HitTestIMT(EHPOINT&, bool, bool) const` | — | 1. `EHPOINT&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>2. `bool`<br>3. `bool`<br>qualifier `const` |
+| `0x100553c84` | 412 | method | hidden | `edraw::IMTRACKER::CalcEDUFromX(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x100553e20` | 60 | C++ function | hidden | `IsRealDrag(EHRECT const&)` | — | 1. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x100553e5c` | 1,412 | method | hidden | `edraw::EPageMgr::ExtendIMTSelectionWithMassUpdate(FINREGION&, bool, FINMUSICPOINT&, bool)` | — | 1. `FINREGION&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `bool`<br>3. `FINMUSICPOINT&` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT))<br>4. `bool` |
+| `0x1005543e0` | 360 | method | hidden | `edraw::EPageMgr::mass_update(EDC, FINREGION const&, DMODE, UpdateRectList*, bool, bool, FinVector<EHRECT>*)` | — | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>3. `DMODE`<br>4. `UpdateRectList*`<br>5. `bool`<br>6. `bool`<br>7. `FinVector<EHRECT>*` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x100554548` | 764 | method | hidden | `edraw::EPageMgr::RectSelectMass(FINREGION&, EHRECT const&, bool, bool) const` | — | 1. `FINREGION&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>3. `bool`<br>4. `bool`<br>qualifier `const` |
+| `0x100554844` | 808 | C++ function | file-local | `DoQuantizeEndPoints(FINREGION&)` | — | 1. `FINREGION&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x100554b6c` | 156 | method | hidden | `MeasDragMover::ComputeDropPoint(FINREGION const&, EHPOINT const&, FINMUSICPOINT&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>3. `FINMUSICPOINT&` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT)) |
+| `0x100554c08` | 4 | destructor | hidden | `MeasDragMover::~MeasDragMover()` | none (destructor) | none |
+| `0x100554c0c` | 396 | method | hidden | `edraw::EPageMgr::SelectEntireSlot(FINREGION&, EHRECT const&, edraw::IMTRACKER const&, bool)` | — | 1. `FINREGION&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>3. `edraw::IMTRACKER const&`<br>4. `bool` |
+| `0x100554d98` | 216 | method | hidden | `edraw::EPageMgr::GetHitMusicPoint(EHPOINT const&, FINMUSICPOINT&, bool, bool) const` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>2. `FINMUSICPOINT&` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT))<br>3. `bool`<br>4. `bool`<br>qualifier `const` |
+| `0x100554e70` | 296 | method | hidden | `edraw::EPageMgr::EHPointToDropPoint(EHPOINT, int, bool, bool, FINMUSICPOINT*) const` | — | 1. `EHPOINT` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>2. `int`<br>3. `bool`<br>4. `bool`<br>5. `FINMUSICPOINT*` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT))<br>qualifier `const` |
+| `0x100554f98` | 1,820 | C++ function | file-local | `DoQuantizePoint(FINMUSICPOINT_TYPE, FINMUSICPOINT&, int, bool)` | — | 1. `FINMUSICPOINT_TYPE`<br>2. `FINMUSICPOINT&` (layout: [FINMUSICPOINT](record-layouts.md#layout-FINMUSICPOINT))<br>3. `int`<br>4. `bool` |
+| `0x1005556b4` | 220 | namespace function | hidden | `edraw::GetTimeFromBeat(FINREGION const&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x100555790` | 8 | method | hidden | `MeasDragMover::TrackCallBack()` | — | none |
+| `0x100555798` | 3,412 | method | hidden | `edraw::EPageMgr::HiliteRegion(EDC, FINREGION const&, FINREGION const*, DMODE, EHPOINT const*, EWND, EWND, UpdateRectList*, bool, bool, bool, FinVector<EHRECT>*, DragTargetInfo*, EHRECT*, std::__1::vector<bool, std::__1::allocator<bool>>*)` | — | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>3. `FINREGION const*` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>4. `DMODE`<br>5. `EHPOINT const*` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT))<br>6. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>7. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>8. `UpdateRectList*`<br>9. `bool`<br>10. `bool`<br>11. `bool`<br>12. `FinVector<EHRECT>*` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>13. `DragTargetInfo*`<br>14. `EHRECT*` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>15. `std::__1::vector<bool, std::__1::allocator<bool>>*` |
+| `0x1005564ec` | 136 | C++ function | file-local | `IsInsertAllowed(DMODE, bool, bool)` | — | 1. `DMODE`<br>2. `bool`<br>3. `bool` |
+| `0x100556574` | 656 | method | hidden | `edraw::IMTRACKER::ComputeIMTRect(EHRECT&, int, int) const` | — | 1. `EHRECT&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>2. `int`<br>3. `int`<br>qualifier `const` |
+| `0x100556804` | 356 | method | hidden | `edraw::IMTRACKER::DrawOutlineOrX(EDC, EHRECT const&, DMODE, int, int, UpdateRectList*) const` | — | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>3. `DMODE`<br>4. `int`<br>5. `int`<br>6. `UpdateRectList*`<br>qualifier `const` |
+| `0x100556968` | 240 | library | hidden | `std::__1::vector<bool, std::__1::allocator<bool>>::erase(std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0ul>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0ul>)` | — | 1. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0ul>`<br>2. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0ul>` |
+| `0x100556a58` | 1,076 | C++ function | file-local | `DrawPaperIntoRectList(FinVector<EHRECT> const&)` | — | 1. `FinVector<EHRECT> const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x100556e8c` | 720 | method | hidden | `edraw::EPageMgr::PlayDispListIntoRects(StQuartzContext&, FinVector<EHRECT> const&, FinVector<EHRECT> const*)` | — | 1. `StQuartzContext&`<br>2. `FinVector<EHRECT> const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>3. `FinVector<EHRECT> const*` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x10055715c` | 272 | method | hidden | `FinaleIsInsertAllowedTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10055726c` | 536 | method | hidden | `FinaleIsInsertAllowedMIDITest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x100557484` | 20 | C++ function | hidden | `SetInsertAllowed(bool)` | — | 1. `bool` |
+| `0x100557498` | 132 | operator | hidden | `FinVector<EHRECT>::operator[](int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x10055751c` | 136 | method | hidden | `edraw::EPageMgr::mass_update_current(EDC, DMODE, UpdateRectList*, bool, bool, FinVector<EHRECT>*)` | — | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `DMODE`<br>3. `UpdateRectList*`<br>4. `bool`<br>5. `bool`<br>6. `FinVector<EHRECT>*` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
+| `0x1005575a4` | 176 | method | hidden | `edraw::EPageMgr::mass_erase_current(EDC, UpdateRectList*, bool)` | — | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `UpdateRectList*`<br>3. `bool` |
+| `0x100557654` | 68 | method | hidden | `edraw::EPageMgr::mass_erase(EDC, FINREGION const&, UpdateRectList*, bool)` | — | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC))<br>2. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>3. `UpdateRectList*`<br>4. `bool` |
+| `0x100557698` | 768 | method | hidden | `edraw::EPageMgr::rect_imt(EHRECT const&, FINREGION&, bool) const` | — | 1. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT))<br>2. `FINREGION&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>3. `bool`<br>qualifier `const` |
+| `0x100557998` | 144 | C++ function | file-local | `FixStartOfMMRests(FINREGION&)` | — | 1. `FINREGION&` (layout: [FINREGION](record-layouts.md#layout-FINREGION)) |
+| `0x100557a28` | 128 | C++ function | file-local | `GetEndMeasure(short)` | — | 1. `short` |
+| `0x100557aa8` | 352 | method | hidden | `edraw::IMTRACKER::CalcXFromEDU(int) const` | — | 1. `int`<br>qualifier `const` |
+| `0x100557c08` | 120 | method | hidden | `edraw::EPageMgr::ExtendMassSelectCurrent(TM_KEYDOWN_DATA const&, bool)` | — | 1. `TM_KEYDOWN_DATA const&`<br>2. `bool` |
+| `0x100557c80` | 228 | method | hidden | `edraw::EPageMgr::ExtendMassSelect(FINREGION&, TM_KEYDOWN_DATA const&, bool)` | — | 1. `FINREGION&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `TM_KEYDOWN_DATA const&`<br>3. `bool` |
+| `0x100557d64` | 20 | destructor | hidden | `MeasDragMover::~MeasDragMover()` | none (destructor) | none |
+| `0x100557d78` | 196 | method | hidden | `MeasDragSelector::DrawInitialBackground(EDC)` | — | 1. `EDC` (layout: [EDC](record-layouts.md#layout-EDC)) |
+| `0x100557e3c` | 124 | constructor | hidden | `MeasDragMover::MeasDragMover()` | none (constructor) | none |
+| `0x100557eb8` | 140 | destructor | hidden | `MeasDragMover::~MeasDragMover()` | none (destructor) | none |
+| `0x100557f44` | 108 | constructor | hidden | `FinaleIsInsertAllowedTest::FinaleIsInsertAllowedTest()` | none (constructor) | none |
+| `0x100557fb0` | 108 | constructor | hidden | `FinaleIsInsertAllowedMIDITest::FinaleIsInsertAllowedMIDITest()` | none (constructor) | none |
+| `0x10055801c` | 164 | library | hidden | `std::__1::vector<bool, std::__1::allocator<bool>>::push_back(bool const&)` | — | 1. `bool const&` |
+| `0x1005580c0` | 180 | library | hidden | `std::__1::vector<bool, std::__1::allocator<bool>>::reserve(unsigned long)` | — | 1. `unsigned long` |
+| `0x100558174` | 248 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0ul>>::value, void>::type std::__1::vector<bool, std::__1::allocator<bool>>::__construct_at_end<std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0ul>>(std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0ul>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0ul>)` | `std::__1::enable_if<__is_cpp17_forward_iterator<std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0ul>>::value, void>::type` | 1. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0ul>`<br>2. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0ul>` |
+| `0x10055826c` | 348 | library | hidden | `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0> std::__1::__copy_aligned<std::__1::vector<bool, std::__1::allocator<bool>>, false>(std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>)` | `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>` | 1. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>`<br>2. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>`<br>3. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>` |
+| `0x1005583c8` | 576 | library | hidden | `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0> std::__1::__copy_unaligned<std::__1::vector<bool, std::__1::allocator<bool>>, false>(std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>)` | `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>` | 1. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>`<br>2. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>`<br>3. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>` |
+| `0x100558608` | 148 | C++ function | file-local | `IsMeasEDUInRegion(FINREGION const&, short, int)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `short`<br>3. `int` |
+| `0x10055869c` | 316 | library | hidden | `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0> std::__1::__copy_aligned<std::__1::vector<bool, std::__1::allocator<bool>>, true>(std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>)` | `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>` | 1. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0>`<br>2. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0>`<br>3. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>` |
+| `0x1005587d8` | 532 | library | hidden | `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0> std::__1::__copy_unaligned<std::__1::vector<bool, std::__1::allocator<bool>>, true>(std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0>, std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>)` | `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>` | 1. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0>`<br>2. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, true, 0>`<br>3. `std::__1::__bit_iterator<std::__1::vector<bool, std::__1::allocator<bool>>, false, 0>` |
+| `0x1005589ec` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
+| `0x1005589fc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
+| `0x100558a0c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
+| `0x100558a14` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
+| `0x100558a1c` | 620 | static initializer | file-local | `__GLOBAL__sub_I_PAIRIMT.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

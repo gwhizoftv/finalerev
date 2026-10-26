@@ -13,6 +13,7 @@
 | Linkage | hidden 31, file-local 20 |
 | Main owners | `edlg` 12, `FETCH_TCD_PARAMS` 10, `std::__1::__function` 9, `ENOTE` 8, `AudioSettings` 6 |
 | Cold parts at the end of the code | 1 (64 bytes) |
+| Signatures | parameter types for 51, return types for 12; see [record layouts](record-layouts.md) |
 | Data placed here | 29 objects: file-local static 23, qualified variable 2, typeinfo 3, vtable 1 |
 | Data bytes | 144 exact, plus at most 900 more |
 | Exception tables | 7 (200 bytes) |
@@ -21,59 +22,59 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x1001c3a14` | 20 | constructor | hidden | `AudioSettings::AudioSettings()` |
-| `0x1001c3a28` | 72 | operator | hidden | `AudioSettings::operator=(AudioSettings const&)` |
-| `0x1001c3a70` | 172 | method | hidden | `AudioSettings::UpdateGlobalFromCurrentSystem()` |
-| `0x1001c3b1c` | 224 | method | hidden | `AudioSettings::SetAudioSettings(AudioSettings const&)` |
-| `0x1001c3bfc` | 12 | method | hidden | `AudioSettings::GetAudioSettings(AudioSettings&)` |
-| `0x1001c3c08` | 108 | method | hidden | `AudioSettings::SetAudioSettingsFromPrefs()` |
-| `0x1001c3c74` | 204 | C++ function | hidden | `BinaryGTESearch(void const*, void const*, int, int, int (*)(void const*, void const*, void const*), bool*, void const*)` |
-| `0x1001c3d40` | 96 | namespace function | hidden | `edlg::ResizeNoteheadDialog(EWND, short&)` |
-| `0x1001c3da0` | 292 | namespace function | file-local | `edlg::ResizeNoteheadBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1001c3ec4` | 64 | namespace function | hidden | `edlg::ResizeNoteDialog(EWND, std::__1::shared_ptr<IDialogController>)` |
-| `0x1001c3f04` | 872 | namespace function | file-local | `edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1001c426c` | 184 | namespace function | hidden | `edlg::ResizeStaffDialog(EWND, short&, short&, short&)` |
-| `0x1001c4324` | 1,092 | namespace function | file-local | `edlg::ResizeStaffBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1001c4768` | 304 | namespace function | hidden | `edlg::ResizeStaffSystemDialog(EWND, short&, int&, short&, short&, bool&, bool&, bool&, bool&)` |
-| `0x1001c4898` | 1,792 | namespace function | file-local | `edlg::ResizeStaffSystemBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1001c4f98` | 260 | namespace function | hidden | `edlg::ResizePageDialog(EWND, short&, short&, short&, bool&, bool&, bool&)` |
-| `0x1001c509c` | 1,432 | namespace function | file-local | `edlg::ResizePageBoxProc(EDLG, unsigned int, long, long, void*)` |
-| `0x1001c5634` | 68 | library | file-local | `std::__1::any::~any()` |
-| `0x1001c5678` | 4 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::~__func()` |
-| `0x1001c567c` | 4 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::~__func()` |
-| `0x1001c5680` | 72 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::__clone() const` |
-| `0x1001c56c8` | 48 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::__clone(std::__1::__function::__base<void (std::__1::any const&, std::__1::any const&)>*) const` |
-| `0x1001c56f8` | 4 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::destroy()` |
-| `0x1001c56fc` | 4 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::destroy_deallocate()` |
-| `0x1001c5700` | 108 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::operator()(std::__1::any const&, std::__1::any const&)` |
-| `0x1001c576c` | 60 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::target(std::type_info const&) const` |
-| `0x1001c57a8` | 12 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::target_type() const` |
-| `0x1001c57b4` | 76 | library | file-local | `std::type_info::operator==(std::type_info const&) const` |
-| `0x1001c5800` | 196 | library | file-local | `std::__1::__any_imp::_SmallHandler<short>::__handle(std::__1::__any_imp::_Action, std::__1::any const*, std::__1::any*, std::type_info const*, void const*)` |
-| `0x1001c58c4` | 400 | namespace function | file-local | `edlg::CheckRange(EDLG, short, short, short, short, short, short&, short&)` |
-| `0x1001c5a54` | 364 | namespace function | file-local | `edlg::SetResultingStaffSize(EDLG)` |
-| `0x1001c5bc0` | 52 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS()` |
-| `0x1001c5bf4` | 80 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(EKeySig const&, TENTRY const&)` |
-| `0x1001c5c44` | 4 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(EKeySig const&, TENTRY const&)` |
-| `0x1001c5c48` | 44 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(EKeySig const&, HENTRY const&)` |
-| `0x1001c5c74` | 128 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(EKeySig const&, bool, int)` |
-| `0x1001c5cf4` | 4 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(EKeySig const&, bool, int)` |
-| `0x1001c5cf8` | 132 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(short, short, TENTRY const&)` |
-| `0x1001c5d7c` | 4 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(short, short, TENTRY const&)` |
-| `0x1001c5d80` | 116 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(short, short, HENTRY const&)` |
-| `0x1001c5df4` | 4 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(short, short, HENTRY const&)` |
-| `0x1001c5df8` | 36 | method | hidden | `ENOTE::ReverseBytes()` |
-| `0x1001c5e1c` | 296 | method | hidden | `ENOTE::fetch_tcd(FETCH_TCD_PARAMS const&, short*) const` |
-| `0x1001c5f44` | 172 | method | hidden | `ENOTE::fetch_tcd(int, short*) const` |
-| `0x1001c5ff0` | 280 | method | hidden | `ENOTE::fetch_tcd(bool, bool, int, EKeySig const&, short*) const` |
-| `0x1001c6108` | 52 | method | hidden | `ENOTE::AssembleTCD(short, short, bool, unsigned short*)` |
-| `0x1001c613c` | 400 | C++ function | hidden | `asm_tcd(short, short, bool, unsigned short*)` |
-| `0x1001c62cc` | 64 | method | hidden | `ENOTE::AssembleTCD(unsigned short)` |
-| `0x1001c630c` | 8 | method | hidden | `ENOTE::GetRawTCD(bool) const` |
-| `0x1001c6314` | 184 | method | hidden | `ENOTE::GetTCD(FETCH_TCD_PARAMS const&) const` |
-| `0x1001c63cc` | 596 | static initializer | file-local | `__GLOBAL__sub_I_FETCHTCD.CPP` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x1001c3a14` | 20 | constructor | hidden | `AudioSettings::AudioSettings()` | none (constructor) | none |
+| `0x1001c3a28` | 72 | operator | hidden | `AudioSettings::operator=(AudioSettings const&)` | — | 1. `AudioSettings const&` |
+| `0x1001c3a70` | 172 | method | hidden | `AudioSettings::UpdateGlobalFromCurrentSystem()` | — | none |
+| `0x1001c3b1c` | 224 | method | hidden | `AudioSettings::SetAudioSettings(AudioSettings const&)` | — | 1. `AudioSettings const&` |
+| `0x1001c3bfc` | 12 | method | hidden | `AudioSettings::GetAudioSettings(AudioSettings&)` | — | 1. `AudioSettings&` |
+| `0x1001c3c08` | 108 | method | hidden | `AudioSettings::SetAudioSettingsFromPrefs()` | — | none |
+| `0x1001c3c74` | 204 | C++ function | hidden | `BinaryGTESearch(void const*, void const*, int, int, int (*)(void const*, void const*, void const*), bool*, void const*)` | — | 1. `void const*`<br>2. `void const*`<br>3. `int`<br>4. `int`<br>5. `int (*)(void const*, void const*, void const*)`<br>6. `bool*`<br>7. `void const*` |
+| `0x1001c3d40` | 96 | namespace function | hidden | `edlg::ResizeNoteheadDialog(EWND, short&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short&` |
+| `0x1001c3da0` | 292 | namespace function | file-local | `edlg::ResizeNoteheadBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1001c3ec4` | 64 | namespace function | hidden | `edlg::ResizeNoteDialog(EWND, std::__1::shared_ptr<IDialogController>)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `std::__1::shared_ptr<IDialogController>` |
+| `0x1001c3f04` | 872 | namespace function | file-local | `edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1001c426c` | 184 | namespace function | hidden | `edlg::ResizeStaffDialog(EWND, short&, short&, short&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short&`<br>3. `short&`<br>4. `short&` |
+| `0x1001c4324` | 1,092 | namespace function | file-local | `edlg::ResizeStaffBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1001c4768` | 304 | namespace function | hidden | `edlg::ResizeStaffSystemDialog(EWND, short&, int&, short&, short&, bool&, bool&, bool&, bool&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short&`<br>3. `int&`<br>4. `short&`<br>5. `short&`<br>6. `bool&`<br>7. `bool&`<br>8. `bool&`<br>9. `bool&` |
+| `0x1001c4898` | 1,792 | namespace function | file-local | `edlg::ResizeStaffSystemBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1001c4f98` | 260 | namespace function | hidden | `edlg::ResizePageDialog(EWND, short&, short&, short&, bool&, bool&, bool&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short&`<br>3. `short&`<br>4. `short&`<br>5. `bool&`<br>6. `bool&`<br>7. `bool&` |
+| `0x1001c509c` | 1,432 | namespace function | file-local | `edlg::ResizePageBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
+| `0x1001c5634` | 68 | library | file-local | `std::__1::any::~any()` | — | none |
+| `0x1001c5678` | 4 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::~__func()` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*`<br>qualifier `::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::~__func()` |
+| `0x1001c567c` | 4 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::~__func()` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*`<br>qualifier `::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::~__func()` |
+| `0x1001c5680` | 72 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::__clone() const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*`<br>qualifier `::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::__clone() const` |
+| `0x1001c56c8` | 48 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::__clone(std::__1::__function::__base<void (std::__1::any const&, std::__1::any const&)>*) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*`<br>qualifier `::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::__clone(std::__1::__function::__base<void (std::__1::any const&, std::__1::any const&)>*) const` |
+| `0x1001c56f8` | 4 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::destroy()` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*`<br>qualifier `::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::destroy()` |
+| `0x1001c56fc` | 4 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::destroy_deallocate()` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*`<br>qualifier `::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::destroy_deallocate()` |
+| `0x1001c5700` | 108 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::operator()(std::__1::any const&, std::__1::any const&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*`<br>qualifier `::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::operator()(std::__1::any const&, std::__1::any const&)` |
+| `0x1001c576c` | 60 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::target(std::type_info const&) const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*`<br>qualifier `::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::target(std::type_info const&) const` |
+| `0x1001c57a8` | 12 | library | file-local | `std::__1::__function::__func<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::target_type() const` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*`<br>qualifier `::$_0, std::__1::allocator<edlg::ResizeNoteBoxProc(EDLG, unsigned int, long, long, void*)::$_0>, void (std::__1::any const&, std::__1::any const&)>::target_type() const` |
+| `0x1001c57b4` | 76 | library | file-local | `std::type_info::operator==(std::type_info const&) const` | — | 1. `std::type_info const&`<br>qualifier `const` |
+| `0x1001c5800` | 196 | library | file-local | `std::__1::__any_imp::_SmallHandler<short>::__handle(std::__1::__any_imp::_Action, std::__1::any const*, std::__1::any*, std::type_info const*, void const*)` | — | 1. `std::__1::__any_imp::_Action`<br>2. `std::__1::any const*`<br>3. `std::__1::any*`<br>4. `std::type_info const*`<br>5. `void const*` |
+| `0x1001c58c4` | 400 | namespace function | file-local | `edlg::CheckRange(EDLG, short, short, short, short, short, short&, short&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `short`<br>6. `short`<br>7. `short&`<br>8. `short&` |
+| `0x1001c5a54` | 364 | namespace function | file-local | `edlg::SetResultingStaffSize(EDLG)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG)) |
+| `0x1001c5bc0` | 52 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS()` | none (constructor) | none |
+| `0x1001c5bf4` | 80 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(EKeySig const&, TENTRY const&)` | none (constructor) | 1. `EKeySig const&`<br>2. `TENTRY const&` |
+| `0x1001c5c44` | 4 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(EKeySig const&, TENTRY const&)` | none (constructor) | 1. `EKeySig const&`<br>2. `TENTRY const&` |
+| `0x1001c5c48` | 44 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(EKeySig const&, HENTRY const&)` | none (constructor) | 1. `EKeySig const&`<br>2. `HENTRY const&` |
+| `0x1001c5c74` | 128 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(EKeySig const&, bool, int)` | none (constructor) | 1. `EKeySig const&`<br>2. `bool`<br>3. `int` |
+| `0x1001c5cf4` | 4 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(EKeySig const&, bool, int)` | none (constructor) | 1. `EKeySig const&`<br>2. `bool`<br>3. `int` |
+| `0x1001c5cf8` | 132 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(short, short, TENTRY const&)` | none (constructor) | 1. `short`<br>2. `short`<br>3. `TENTRY const&` |
+| `0x1001c5d7c` | 4 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(short, short, TENTRY const&)` | none (constructor) | 1. `short`<br>2. `short`<br>3. `TENTRY const&` |
+| `0x1001c5d80` | 116 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(short, short, HENTRY const&)` | none (constructor) | 1. `short`<br>2. `short`<br>3. `HENTRY const&` |
+| `0x1001c5df4` | 4 | constructor | hidden | `FETCH_TCD_PARAMS::FETCH_TCD_PARAMS(short, short, HENTRY const&)` | none (constructor) | 1. `short`<br>2. `short`<br>3. `HENTRY const&` |
+| `0x1001c5df8` | 36 | method | hidden | `ENOTE::ReverseBytes()` | — | none |
+| `0x1001c5e1c` | 296 | method | hidden | `ENOTE::fetch_tcd(FETCH_TCD_PARAMS const&, short*) const` | — | 1. `FETCH_TCD_PARAMS const&`<br>2. `short*`<br>qualifier `const` |
+| `0x1001c5f44` | 172 | method | hidden | `ENOTE::fetch_tcd(int, short*) const` | — | 1. `int`<br>2. `short*`<br>qualifier `const` |
+| `0x1001c5ff0` | 280 | method | hidden | `ENOTE::fetch_tcd(bool, bool, int, EKeySig const&, short*) const` | — | 1. `bool`<br>2. `bool`<br>3. `int`<br>4. `EKeySig const&`<br>5. `short*`<br>qualifier `const` |
+| `0x1001c6108` | 52 | method | hidden | `ENOTE::AssembleTCD(short, short, bool, unsigned short*)` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `unsigned short*` |
+| `0x1001c613c` | 400 | C++ function | hidden | `asm_tcd(short, short, bool, unsigned short*)` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `unsigned short*` |
+| `0x1001c62cc` | 64 | method | hidden | `ENOTE::AssembleTCD(unsigned short)` | — | 1. `unsigned short` |
+| `0x1001c630c` | 8 | method | hidden | `ENOTE::GetRawTCD(bool) const` | — | 1. `bool`<br>qualifier `const` |
+| `0x1001c6314` | 184 | method | hidden | `ENOTE::GetTCD(FETCH_TCD_PARAMS const&) const` | — | 1. `FETCH_TCD_PARAMS const&`<br>qualifier `const` |
+| `0x1001c63cc` | 596 | static initializer | file-local | `__GLOBAL__sub_I_FETCHTCD.CPP` | `void` | none |
 
 ## Cold parts at the end of the code
 

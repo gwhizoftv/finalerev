@@ -13,6 +13,7 @@
 | Linkage | hidden 23, file-local 1 |
 | Main owners | `fcdlg::FCPartsTable` 13, `fcdlg::FCPrintPartsTable` 3, `fcdlg::FCPartSpacingTable` 3, `fcdlg::FCExtractPartsTable` 2, `fcdlg::FinaleAllowSelectionTest` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
+| Signatures | parameter types for 24, return types for 2; see [record layouts](record-layouts.md) |
 | Data placed here | 35 objects: file-local static 21, qualified variable 2, typeinfo 4, typeinfo name 4, vtable 4 |
 | Data bytes | 918 exact, plus at most 400 more |
 | Exception tables | 7 (256 bytes) |
@@ -21,32 +22,32 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol |
-| --- | ---: | --- | --- | --- |
-| `0x10060c69c` | 100 | method | hidden | `fcdlg::FCPartsTable::SetInitialOptions()` |
-| `0x10060c700` | 620 | method | hidden | `fcdlg::FCPartsTable::BuildPartsList()` |
-| `0x10060c96c` | 128 | method | hidden | `fcdlg::FCPartsTable::AddAllCheckbox(short&)` |
-| `0x10060c9ec` | 220 | method | hidden | `fcdlg::FCPrintPartsTable::AddPartToList(FCPartDefinition const&, int)` |
-| `0x10060cac8` | 256 | method | hidden | `fcdlg::FCPartsTable::AddPartToList(FCPartDefinition const&, int)` |
-| `0x10060cbc8` | 68 | method | hidden | `fcdlg::FCExtractPartsTable::AddPartToList(FCPartDefinition const&, int)` |
-| `0x10060cc0c` | 68 | method | hidden | `fcdlg::FCPartSpacingTable::AddPartToList(FCPartDefinition const&, int)` |
-| `0x10060cc50` | 200 | method | hidden | `fcdlg::FCPrintPartsTable::HandleCheckboxState(FCPartDefinition&, bool, int) const` |
-| `0x10060cd18` | 32 | method | hidden | `fcdlg::FCExtractPartsTable::HandleCheckboxState(FCPartDefinition&, bool, int) const` |
-| `0x10060cd38` | 32 | method | hidden | `fcdlg::FCPartSpacingTable::HandleCheckboxState(FCPartDefinition&, bool, int) const` |
-| `0x10060cd58` | 88 | method | hidden | `fcdlg::FCPartsTable::SaveCheckboxState(FCPartDefinition&, int) const` |
-| `0x10060cdb0` | 480 | method | hidden | `fcdlg::FCPartsTable::SavePartsList() const` |
-| `0x10060cf90` | 36 | method | hidden | `fcdlg::FCPartsTable::OnOKDialog()` |
-| `0x10060cfb4` | 764 | method | hidden | `fcdlg::FinaleAllowSelectionTest::run(TestResult&)` |
-| `0x10060d2b0` | 4 | method | hidden | `fcdlg::FCPrintPartsTable::SetupColumns()` |
-| `0x10060d2b4` | 4 | method | hidden | `fcdlg::FCPartsTable::SetupColumns()` |
-| `0x10060d2b8` | 36 | method | hidden | `fcdlg::FCPartsTable::GetColumnType(short) const` |
-| `0x10060d2dc` | 96 | method | hidden | `fcdlg::FCPartsTable::OnInitDialog(EDLG, short, bool)` |
-| `0x10060d33c` | 120 | method | hidden | `fcdlg::FCPartsTable::CheckCurrent()` |
-| `0x10060d3b4` | 12 | method | hidden | `fcdlg::FCPartsTable::PopulateLinkedPartsList(FinVector<FCPartSpec>&) const` |
-| `0x10060d3c0` | 52 | method | hidden | `fcdlg::FCPartSpacingTable::CheckOnlyParts()` |
-| `0x10060d3f4` | 16 | method | hidden | `fcdlg::FCPartsTable::CalcInitialSize(short&, short&) const` |
-| `0x10060d404` | 108 | constructor | hidden | `fcdlg::FinaleAllowSelectionTest::FinaleAllowSelectionTest()` |
-| `0x10060d470` | 620 | static initializer | file-local | `__GLOBAL__sub_I_LinkedPartsTables.cpp` |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x10060c69c` | 100 | method | hidden | `fcdlg::FCPartsTable::SetInitialOptions()` | — | none |
+| `0x10060c700` | 620 | method | hidden | `fcdlg::FCPartsTable::BuildPartsList()` | — | none |
+| `0x10060c96c` | 128 | method | hidden | `fcdlg::FCPartsTable::AddAllCheckbox(short&)` | — | 1. `short&` |
+| `0x10060c9ec` | 220 | method | hidden | `fcdlg::FCPrintPartsTable::AddPartToList(FCPartDefinition const&, int)` | — | 1. `FCPartDefinition const&` (layout: [FCPartDefinition](record-layouts.md#layout-FCPartDefinition))<br>2. `int` |
+| `0x10060cac8` | 256 | method | hidden | `fcdlg::FCPartsTable::AddPartToList(FCPartDefinition const&, int)` | — | 1. `FCPartDefinition const&` (layout: [FCPartDefinition](record-layouts.md#layout-FCPartDefinition))<br>2. `int` |
+| `0x10060cbc8` | 68 | method | hidden | `fcdlg::FCExtractPartsTable::AddPartToList(FCPartDefinition const&, int)` | — | 1. `FCPartDefinition const&` (layout: [FCPartDefinition](record-layouts.md#layout-FCPartDefinition))<br>2. `int` |
+| `0x10060cc0c` | 68 | method | hidden | `fcdlg::FCPartSpacingTable::AddPartToList(FCPartDefinition const&, int)` | — | 1. `FCPartDefinition const&` (layout: [FCPartDefinition](record-layouts.md#layout-FCPartDefinition))<br>2. `int` |
+| `0x10060cc50` | 200 | method | hidden | `fcdlg::FCPrintPartsTable::HandleCheckboxState(FCPartDefinition&, bool, int) const` | — | 1. `FCPartDefinition&` (layout: [FCPartDefinition](record-layouts.md#layout-FCPartDefinition))<br>2. `bool`<br>3. `int`<br>qualifier `const` |
+| `0x10060cd18` | 32 | method | hidden | `fcdlg::FCExtractPartsTable::HandleCheckboxState(FCPartDefinition&, bool, int) const` | — | 1. `FCPartDefinition&` (layout: [FCPartDefinition](record-layouts.md#layout-FCPartDefinition))<br>2. `bool`<br>3. `int`<br>qualifier `const` |
+| `0x10060cd38` | 32 | method | hidden | `fcdlg::FCPartSpacingTable::HandleCheckboxState(FCPartDefinition&, bool, int) const` | — | 1. `FCPartDefinition&` (layout: [FCPartDefinition](record-layouts.md#layout-FCPartDefinition))<br>2. `bool`<br>3. `int`<br>qualifier `const` |
+| `0x10060cd58` | 88 | method | hidden | `fcdlg::FCPartsTable::SaveCheckboxState(FCPartDefinition&, int) const` | — | 1. `FCPartDefinition&` (layout: [FCPartDefinition](record-layouts.md#layout-FCPartDefinition))<br>2. `int`<br>qualifier `const` |
+| `0x10060cdb0` | 480 | method | hidden | `fcdlg::FCPartsTable::SavePartsList() const` | — | none<br>qualifier `const` |
+| `0x10060cf90` | 36 | method | hidden | `fcdlg::FCPartsTable::OnOKDialog()` | — | none |
+| `0x10060cfb4` | 764 | method | hidden | `fcdlg::FinaleAllowSelectionTest::run(TestResult&)` | — | 1. `TestResult&` |
+| `0x10060d2b0` | 4 | method | hidden | `fcdlg::FCPrintPartsTable::SetupColumns()` | — | none |
+| `0x10060d2b4` | 4 | method | hidden | `fcdlg::FCPartsTable::SetupColumns()` | — | none |
+| `0x10060d2b8` | 36 | method | hidden | `fcdlg::FCPartsTable::GetColumnType(short) const` | — | 1. `short`<br>qualifier `const` |
+| `0x10060d2dc` | 96 | method | hidden | `fcdlg::FCPartsTable::OnInitDialog(EDLG, short, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `bool` |
+| `0x10060d33c` | 120 | method | hidden | `fcdlg::FCPartsTable::CheckCurrent()` | — | none |
+| `0x10060d3b4` | 12 | method | hidden | `fcdlg::FCPartsTable::PopulateLinkedPartsList(FinVector<FCPartSpec>&) const` | — | 1. `FinVector<FCPartSpec>&`<br>qualifier `const` |
+| `0x10060d3c0` | 52 | method | hidden | `fcdlg::FCPartSpacingTable::CheckOnlyParts()` | — | none |
+| `0x10060d3f4` | 16 | method | hidden | `fcdlg::FCPartsTable::CalcInitialSize(short&, short&) const` | — | 1. `short&`<br>2. `short&`<br>qualifier `const` |
+| `0x10060d404` | 108 | constructor | hidden | `fcdlg::FinaleAllowSelectionTest::FinaleAllowSelectionTest()` | none (constructor) | none |
+| `0x10060d470` | 620 | static initializer | file-local | `__GLOBAL__sub_I_LinkedPartsTables.cpp` | `void` | none |
 
 ## Data in binary order
 
