@@ -8,7 +8,7 @@ Read for: `textOptions`.
 
 | Tag | Setter | Status | Offset | Width | Bits | Type | Conversion | Path | Writer | Evidence |
 | --- | --- | --- | ---: | ---: | --- | --- | --- | --- | --- | --- |
-| `insertSymbolInfo` | `TextOptions::SetInsertSymbolInfo`<br>`0x10058b8c8` | delegated |  |  |  |  | nested element read with ILIST::CreateMarkupMap(), InsertSymbolInfo::CreateInsertSymbolInfoMarkupMap() |  | not compared | TextOptions::SetInsertSymbolInfo(TextOptions&, MarkupElement const&) at 0x10058b8c8: tracker found no field store |
+| `insertSymbolInfo` | `TextOptions::SetInsertSymbolInfo`<br>`0x10058b8c8` | delegated |  |  |  |  | nested element read with InsertSymbolInfo::CreateInsertSymbolInfoMarkupMap() |  | not compared | TextOptions::SetInsertSymbolInfo(TextOptions&, MarkupElement const&) at 0x10058b8c8: tracker found no field store |
 | `textLineSpacingEvpu` | `TextOptions::SetTextLineSpacingEvpu`<br>`0x10058b7a8` | mapped | `0x2` | 2 |  | `int16_t` | GetTwobyteContent |  | confirmed by TextOptions::GetMarkupText at 0x10058c4dc | store at 0x10058b7c4: GetTwobyteContent() |
 | `textLineSpacingEvpu` | `TextOptions::SetTextLineSpacingEvpu`<br>`0x10058b7a8` | mapped | `0x0` | 2 |  | `int16_t` | presence stores 0 |  | mismatch: TextOptions::GetMarkupText reads +2 (2 bytes) at 0x10058c4dc | store at 0x10058b7c8: 0 |
 | `showTimeSeconds` | `TextOptions::SetShowTimeSeconds`<br>`0x10058b820` | mapped | `0x6` | 2 |  | `int16_t` | presence stores 1 |  | confirmed by TextOptions::GetMarkupText at 0x10058c518 | store at 0x10058b824: 1 |

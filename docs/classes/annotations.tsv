@@ -380,6 +380,10 @@ FCFretGroup	field 0x0000	xml	fretInstID	Stored by FCFretGroup::SetFretInstID; se
 FCFretGroup	field 0x006a	width	2	Stored by FCFretGroup::SetName; see docs/enigmaxml-fields/FCFretGroup.CreateMarkupMap.md
 FCFretGroup	field 0x006a	type	int16_t	Stored by FCFretGroup::SetName; see docs/enigmaxml-fields/FCFretGroup.CreateMarkupMap.md
 FCFretGroup	field 0x006a	xml	name	Stored by FCFretGroup::SetName; see docs/enigmaxml-fields/FCFretGroup.CreateMarkupMap.md
+FCFretInst	field 0x0000	type	int16_t	Stored by FCFretInst::SetFret; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md
+FCFretInst	field 0x0000	xml	fret	Stored by FCFretInst::SetFret; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md
+FCFretInst	field 0x0002	type	int16_t	Stored by FCFretInst::SetFret; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md
+FCFretInst	field 0x0002	xml	fret	Stored by FCFretInst::SetFret; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md
 FCFretInst	field 0x0004	type	uint16_t	Stored by FCFretInst::SetNumFrets; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md
 FCFretInst	field 0x0004	xml	numFrets	Stored by FCFretInst::SetNumFrets; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md
 FCFretInst	field 0x0006	type	uint16_t	Stored by FCFretInst::SetNumStrings; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md
@@ -1596,10 +1600,6 @@ SHAPELIST	field 0x0000	type	int64_t	Stored by SHAPELIST::SetInstruction; see doc
 SHAPELIST	field 0x0000	xml	instruct	Stored by SHAPELIST::SetInstruction; see docs/enigmaxml-fields/SHAPELIST.CreateMarkupMap.md
 SHAPELIST	field 0x0008	type	int32_t	Stored by SHAPELIST::SetInstruction; see docs/enigmaxml-fields/SHAPELIST.CreateMarkupMap.md
 SHAPELIST	field 0x0008	xml	instruct	Stored by SHAPELIST::SetInstruction; see docs/enigmaxml-fields/SHAPELIST.CreateMarkupMap.md
-SMP_OPTIONS	field 0x0008	type	int64_t	Stored by SMP_OPTIONS::SetAccomp; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
-SMP_OPTIONS	field 0x0008	xml	accomp	Stored by SMP_OPTIONS::SetAccomp; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
-SMP_OPTIONS	field 0x0010	type	int64_t	Stored by SMP_OPTIONS::SetAccomp; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
-SMP_OPTIONS	field 0x0010	xml	accomp	Stored by SMP_OPTIONS::SetAccomp; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
 SMP_OPTIONS	field 0x0082	type	int16_t	Stored by SMP_OPTIONS::SetSoloStaff; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
 SMP_OPTIONS	field 0x0082	xml	soloStaff	Stored by SMP_OPTIONS::SetSoloStaff; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
 SMP_OPTIONS	field 0x0084	type	int16_t	Stored by SMP_OPTIONS::SetSoloInst; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md

@@ -4,7 +4,7 @@
 
 Map value type: `void (*)(AccidentalOptions&, MarkupElement const&)`. Built at `0x10062a78c`; stored in `0x102bc30b0`.
 
-Read for: `stemOptions`, `beamExtendDownStem`, `beamExtendUpStem`.
+Read for: `stemOptions`.
 
 | Tag | Setter | Status | Offset | Width | Bits | Type | Conversion | Path | Writer | Evidence |
 | --- | --- | --- | ---: | ---: | --- | --- | --- | --- | --- | --- |

@@ -4,7 +4,7 @@
 
 Map value type: `void (*)(OssiaHeader&, MarkupElement const&)`. Built at `0x10048134c`; stored in `0x102bc1138`.
 
-Read for: `ossiaHeader`, `shapeList`, `shapeData`, `tempoDef`, `data (in SHAPEDATA::CreateMarkupMap())`.
+Read for: `ossiaHeader`.
 
 | Tag | Setter | Status | Offset | Width | Bits | Type | Conversion | Path | Writer | Evidence |
 | --- | --- | --- | ---: | ---: | --- | --- | --- | --- | --- | --- |

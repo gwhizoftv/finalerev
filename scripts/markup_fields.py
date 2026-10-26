@@ -74,6 +74,12 @@ SPOT_CHECKS = [  # (element, tag, expectation, source of the expectation)
 CALLER_SAVED = [f"r{n}" for n in range(19)] + [f"v{n}" for n in list(range(8)) + list(range(16, 32))]
 MEMORY = re.compile(r"^\[(\w+)(?:, #(-?0x[0-9a-f]+|-?\d+))?\](!?)$")
 INSTRUCTION = re.compile(r"^\s*([0-9a-f]+):\s+(\S+)\s*(.*?)\s*$")
+# MarkupElement::AddChildElementOffInPart pushes the <offInPart/> child onto the std::vector<MarkupElement> at +0xa8;
+# a setter that compares that vector's begin and end sets its flag only when the element has no child.
+CHILDREN = 0xa8
+ITEM_SIZES = {"short": 2, "unsigned short": 2, "int": 4, "unsigned int": 4, "char": 1, "unsigned char": 1,
+              "signed char": 1, "long": 8, "unsigned long": 8, "long long": 8, "float": 4, "double": 8, "bool": 1}
+OFF_IN_PART = "no child element"
 OPAQUE = ("std::", "FinString::", "FinUString::", "operator new", "operator delete", "MarkupElement::")
 
 
@@ -208,6 +214,7 @@ class Tracker:
                     regs["callee"] = pointer
                 result = None
                 if self.on_call:
+                    self.stack = stack  # the caller's stack slots, for a hook that reads a value passed by address
                     result = self.on_call(self, site, target, regs, depth, path)
                 before = regs
                 for n in range(8):
@@ -446,6 +453,10 @@ def content_getter(value):
     for leaf in leaves(value):
         if leaf[0] == "ret" and leaf[1].startswith("MarkupElement::Get"):
             return leaf[1].split("::", 1)[1].split("(", 1)[0]
+    for leaf in leaves(value):
+        if leaf[0] == "flags" and leaf[1] == "cmp" and {(v[1], v[2]) for v in leaf[2:4] if v and v[0] == "load"} == \
+                {("element", CHILDREN), ("element", CHILDREN + 8)}:
+            return OFF_IN_PART
     for leaf in leaves(value):
         if leaf[0] == "load" and leaf[1] == "element":
             return f"MarkupElement+{hexa(leaf[2])} read inline"
@@ -910,7 +921,20 @@ class Markup:
             if callee.startswith("MarkupElement::"):
                 return None
             objects = [(n, regs.get(f"r{n}")) for n in range(8)]
-            objects = [(n, v) for n, v in objects if v and v[0] == "ptr" and v[1] == "obj"]
+            objects = [(n, v) for n, v in objects if v and v[0] == "ptr" and v[1] in ("obj", "obj2")]
+            container = re.match(r"(FinVector<(.+)>::AddItem\(|std::__1::vector<([^,]+),.*>::push_back\()", callee)
+            receiver = regs.get("r0")
+            if container and receiver and receiver[0] == "ptr" and receiver[1] in ("obj", "obj2"):
+                # identical template code may be folded under several names, each naming its own item type
+                items = sorted({(m[2] or m[3]).strip() for m in (re.match(
+                    r"(FinVector<(.+)>::AddItem\(|std::__1::vector<([^,]+),.*>::push_back\()", n)
+                    for n in tracker.code.names.get(target, [callee])) if m})
+                item = items[0] if len(items) == 1 else "item of one of " + " or ".join(items)
+                slot = regs.get("r1")
+                value = tracker.stack.get(slot[2]) if slot and slot[0] == "ptr" and slot[1] == "stack" else None
+                stores.append({"offset": receiver[2], "width": ITEM_SIZES.get(item), "value": value, "site": site,
+                               "path": path, "base": receiver[1], "append": f"{item}, by {short_function(callee)}"})
+                return None
             if not objects:
                 return None
             internal = target in tracker.code.functions and target not in tracker.code.stubs
@@ -920,12 +944,14 @@ class Markup:
                             depth + 1, path + (callee,))
                 return None
             for n, v in objects:
-                delegations.append({"callee": callee, "offset": v[2], "argument": n, "site": site, "path": path})
+                delegations.append({"callee": callee, "offset": v[2], "argument": n, "site": site, "path": path,
+                                    "object": "second" if v[1] == "obj2" else "first"})
             return None
 
         def on_store(tracker, site, where, width, value, depth, path):
-            if where[0] == "ptr" and where[1] == "obj":
-                stores.append({"offset": where[2], "width": width, "value": value, "site": site, "path": path})
+            if where[0] == "ptr" and where[1] in ("obj", "obj2"):
+                stores.append({"offset": where[2], "width": width, "value": value, "site": site, "path": path,
+                               "base": where[1]})
             elif where[0] == "addr":
                 globals_.append({"address": where[1], "width": width, "value": value, "site": site, "path": path})
 
@@ -938,11 +964,15 @@ class Markup:
         params = parameters(display)
         element = next((i for i, p in enumerate(params) if "MarkupElement" in p), None)
         record = next((i for i, p in enumerate(params) if i != element and p.endswith(("&", "*"))), None)
+        second = next((i for i, p in enumerate(params) if record is not None and i not in (element, record)
+                       and p == params[record]), None)
         regs = {}
         if element is not None:
             regs[f"r{element}"] = ("ptr", "element", 0)
         if record is not None:
             regs[f"r{record}"] = ("ptr", "obj", 0)
+        if second is not None:
+            regs[f"r{second}"] = ("ptr", "obj2", 0)  # a second record of the same class, such as NAMEPOS's
         stores, delegations, globals_ = self.trace(address, regs) if regs else ([], [], [])
         fields = [self.classify(s) for s in stores]
         staged = [g for g in globals_ if content_getter(g["value"])]
@@ -1006,15 +1036,17 @@ class Markup:
                             info["status"] = self.status(info["fields"], info["delegations"], info["staged"])
 
     def classify(self, store):
-        value, offset, width = store["value"], store["offset"], store["width"]
+        value, offset, width = store["value"], store["offset"], store["width"] or 8
         choice = None
         if value and value[0] == "op" and value[1] == "choice":
             value, choice = value[2], value[3]
+        base = store.get("base", "obj")
         getter = content_getter(value)
-        mask = bit_mask(value, offset, "obj")
+        mask = bit_mask(value, offset, base)
         through = [c for c in conversions(value) if not re.search(r"::(?:Get)?Instance\(\)$", c)]
-        result = {"offset": offset, "width": width, "bits": None, "type": WIDTH_TYPES.get(width, f"uint8_t[{width}]"),
-                  "site": store["site"], "path": store["path"], "expression": render(value)}
+        result = {"offset": offset, "width": store["width"], "bits": None, "type": WIDTH_TYPES.get(width, f"uint8_t[{width}]"),
+                  "site": store["site"], "path": store["path"], "expression": render(value),
+                  "object": "second" if base == "obj2" else "first"}
         if getter:
             native = TYPES.get(getter)
             widths = {"int16_t": 2, "uint16_t": 2, "int32_t": 4, "uint32_t": 4, "uint8_t": 1, "float": 4, "double": 8}
@@ -1026,8 +1058,13 @@ class Markup:
             if mask and mask[1] is not None:
                 result["bits"] = mask[1] & ((1 << (8 * width)) - 1)
             plain = value[0] == "ret" and not through
-            result.update(kind="value", conversion=f"{getter}" + ("" if plain else f"; {render(value)}") +
-                          "".join(f"; via {c}" for c in through))
+            if getter == OFF_IN_PART:
+                result.update(kind="flag", conversion="set when the element has no child element: an <offInPart/> "
+                              "child clears it (the begin and end of the children vector at MarkupElement+0xa8 are "
+                              "compared)" + "".join(f"; via {c}" for c in through))
+            else:
+                result.update(kind="value", conversion=f"{getter}" + ("" if plain else f"; {render(value)}") +
+                              "".join(f"; via {c}" for c in through))
         elif mask:
             kind, bits = mask
             result["bits"] = bits & ((1 << (8 * width)) - 1) if bits is not None else None
@@ -1035,11 +1072,14 @@ class Markup:
                                                    "insert": f"bits from {render(value)}"}[kind])
         elif value and value[0] == "const":
             result.update(kind="constant", conversion=f"presence stores {render(value)}")
+        elif value and value[0] == "load" and value[1] == "global":
+            result.update(kind="constant", conversion=f"presence copies {value[3]} bytes from the global at "
+                                                      f"{hexa(value[2])}")
         elif any("LoopThroughMarkupIt" in c for c in through):
             result.update(kind="nested", conversion="the field is read and written by a nested markup reader: "
                           + "; ".join(c for c in through if "LoopThroughMarkupIt" in c))
-        elif constant_rewrite(value, offset, "obj", width):
-            set_bits, cleared = constant_rewrite(value, offset, "obj", width)
+        elif constant_rewrite(value, offset, base, width):
+            set_bits, cleared = constant_rewrite(value, offset, base, width)
             result["bits"] = set_bits | cleared
             words = ([f"sets {hexa(set_bits)}"] if set_bits else []) + ([f"clears {hexa(cleared)}"] if cleared else [])
             result.update(kind="flag", conversion="presence " + (" and ".join(words) or "leaves the field unchanged"))
@@ -1050,6 +1090,14 @@ class Markup:
         if choice:
             result["conversion"] += f"; {choice}"
             result["packed"] = True
+        if store.get("append"):
+            result["conversion"] = f"appends one {store['append']} to the container at this offset: " + \
+                result["conversion"]
+            result["type"] = store["append"].split(",")[0] if store["width"] else ""
+            result["append"] = True
+            result["packed"] = not store["width"]  # the item's size is not known
+        if base == "obj2":
+            result["conversion"] = "into the second record parameter: " + result["conversion"]
         return result
 
     # writers ----------------------------------------------------------------------------------------
@@ -1113,19 +1161,35 @@ class Markup:
     # elements ---------------------------------------------------------------------------------------
     def references(self, address):
         """Addresses one function forms with adrp/add, adrp/ldr or adr."""
-        refs, pages = set(), {}
+        refs, values = set(), {}  # register -> the address it holds
         for site, op, args in self.code.instructions(address):
+            dest = reg(args[0]) if args else None
             if op in ("adrp", "adr") and args:
-                pages[args[0]] = int(args[1].split()[0], 16)
+                values[dest] = int(args[1].split()[0], 16)
                 if op == "adr":
-                    refs.add(pages[args[0]])
-            elif op == "add" and len(args) >= 3 and args[1] in pages and args[2].startswith("#"):
-                refs.add(pages[args[1]] + immediate(args[2]))
-            elif op.startswith("ldr") and len(args) > 1:
+                    refs.add(values[dest])
+                continue
+            if op == "add" and len(args) >= 3 and reg(args[1]) in values and args[2].startswith("#"):
+                values[dest] = values[reg(args[1])] + shifted(args, 2)
+                refs.add(values[dest])
+                continue
+            if op.startswith("ldr") and len(args) > 1:
                 m = MEMORY.match(args[1])
-                if m and m[1] in pages:
-                    refs.add(pages[m[1]] + (int(m[2], 0) if m[2] else 0))
+                if m and reg(m[1]) in values:
+                    refs.add(values[reg(m[1])] + (int(m[2], 0) if m[2] else 0))
+            if op in ("bl", "blr"):
+                values = {r: v for r, v in values.items() if r not in CALLER_SAVED}
+            elif dest and not (op.startswith(("st", "cmp", "cmn", "tst", "cb", "tb", "b.")) or op in ("b", "br", "ret")):
+                values.pop(dest, None)
         return refs
+
+    def pointer_table(self, location, limit=64):
+        """Pointers stored in consecutive rebased words from `location`, such as a table of markup readers."""
+        pointers, image = [], self.code.image
+        while location in image.rebases and len(pointers) < limit:
+            pointers.append(image.word(location))
+            location += 8
+        return pointers
 
     def reach(self, start, limit):
         """Builders whose map a function reaches within `limit` calls: by calling the builder, by forming the
@@ -1142,10 +1206,13 @@ class Markup:
                 for location in self.references(function):
                     for builder in by_map.get(location, ()):
                         found.setdefault(builder, here + (f"map {hexa(location)}",))
-                    for stored in sorted(self.object_functions.get(location, ())):
-                        if stored not in seen and depth < limit:
-                            seen.add(stored)
-                            following.append((stored, here + (f"object {hexa(location)}",)))
+                    for target, via in [(location, f"object {hexa(location)}")] + [
+                            (pointer, f"object {hexa(pointer)} from the pointer table at {hexa(location)}")
+                            for pointer in self.pointer_table(location)]:
+                        for stored in sorted(self.object_functions.get(target, ())):
+                            if stored not in seen and depth < limit:
+                                seen.add(stored)
+                                following.append((stored, here + (via,)))
                 for site, target in self.code.calls(function):
                     if target in self.maps:
                         found.setdefault(target, here)
@@ -1232,12 +1299,13 @@ class Markup:
                                    conversion="; ".join(notes) or "no store to the object or a global was found",
                                    evidence=f"{setter['display']} at {hexa(setter['address'])}: tracker found no field store")
                     else:
-                        row.update(offset=hexa(field["offset"]), width=str(field["width"]),
+                        row.update(offset=hexa(field["offset"]), width=str(field["width"] or ""),
                                    bits=hexa(field["bits"]) if field["bits"] else "", type=field["type"],
                                    conversion=field["conversion"] + "".join(f"; enum table {e}" for e in enums)
                                    + "".join(f"; nested element read with {n}" for n in nested if field["kind"] == "nested"),
                                    path=" > ".join(field["path"]),
-                                   writer=self.cross_check(field, writers.get(key, [])),
+                                   writer="not compared (second record parameter)" if field.get("object") == "second"
+                                   else self.cross_check(field, writers.get(key, [])),
                                    evidence=f"store at {hexa(field['site'])}: {field['expression']}")
                     result.append(row)
                 for d in setter["delegations"] if setter["fields"] else []:
@@ -1303,7 +1371,9 @@ def read_tsv(path, header):
 def writer_kind(text):
     for prefix, kind in (("confirmed as part", "confirmed as part of the field"), ("confirmed", "confirmed"),
                          ("mismatch", "mismatch"), ("writer found", "writer value not traced"),
-                         ("no writer", "no writer found"), ("not compared", "not compared (no field)")):
+                         ("no writer", "no writer found"),
+                         ("not compared (second", "not compared (second record parameter)"),
+                         ("not compared", "not compared (no field)")):
         if text.startswith(prefix):
             return kind
     return text
@@ -1373,7 +1443,8 @@ class Outputs:
         groups = defaultdict(list)
         for row in self.rows:
             if row["status"] in ("mapped", "partial") and row["offset"] and row["width"] and row["tag"] and \
-                    not row["conversion"].startswith(("value not traced", "the field is read and written by a nested")) \
+                    not row["conversion"].startswith(("value not traced", "the field is read and written by a nested",
+                                                      "into the second record parameter", "appends one")) \
                     and not row["conversion"].startswith("delegated"):
                 groups[(row["record_class"], int(row["offset"], 16))].append(row)
         generated, skipped = [], []
@@ -1570,6 +1641,11 @@ class Outputs:
                  ", ".join(f"{s} {entries[s]:,}" for s in STATUSES) + " |",
                  f"| Distinct setters | {len(m.setters):,}: " + ", ".join(f"{s} {statuses[s]:,}" for s in STATUSES) + " |",
                  f"| Rows in fields.tsv | {len(rows):,} |",
+                 f"| Flags cleared by `<offInPart/>` | "
+                 f"{sum(1 for r in rows if r['conversion'].startswith('set when the element has no child')):,} rows |",
+                 f"| Stores into a second record parameter | "
+                 f"{sum(1 for r in rows if r['conversion'].startswith('into the second record')):,} rows |",
+                 f"| Container appends | {sum(1 for r in rows if r['conversion'].startswith('appends one')):,} rows |",
                  "| Writer cross-check (rows) | " + ", ".join(f"{k} {v:,}" for k, v in writer_kinds.most_common()) + " |",
                  f"| Tag tables (`XTags` singletons) | {len(m.tags):,}, {sum(len(t) for t in m.tags.values()):,} tags |",
                  f"| Enum-table entries | {sum(len(m.maps[b]['entries']) for b in m.builders if m.maps[b]['kind'] == 'enum'):,} "
@@ -1608,6 +1684,42 @@ class Outputs:
             lines.append(f"| [{code(short_function(info['name']))}](enigmaxml-fields/{page_of[info['name']]}) | "
                          f"{', '.join(code(c) for c in classes)} | {len(info['entries'])} | " +
                          " | ".join(str(counts[s]) for s in STATUSES) + " |")
+        unlinked = [e for e in m.elements if not e["builders"]]
+        if unlinked:
+            lines += ["", "## Elements without a tag-to-setter map", "",
+                      "Handlers that reach no markup map within three calls, and what they do call within two.", "",
+                      "| Element | Handler | Evidence |", "| --- | --- | --- |"]
+            for e in sorted(unlinked, key=lambda e: e["element"]):
+                callees, frontier = [], [e["handler"]]
+                for _ in range(2):
+                    following = []
+                    for function in frontier:
+                        for _, target in m.code.calls(function):
+                            name = m.code.name(target)
+                            if name.startswith(("edb::", "TextsMarkupReader::", "MappingsMarkupReader::")) \
+                                    and short_function(name) not in callees:
+                                callees.append(short_function(name))
+                            if target in m.code.functions and not name.startswith(OPAQUE):
+                                following.append(target)
+                    frontier = following
+                lines.append(f"| {code(e['element'])} | {code(short_function(m.code.name(e['handler'])))} | "
+                             + (", ".join(code(c) for c in callees[:6]) or "no database or reader call found") + " |")
+        reached = {b for e in m.elements for b in e["builders"]} | \
+            {b for links in m.setter_links.values() for b in links["nested"]}
+        orphans = [b for b in m.builders if m.maps[b]["kind"] == "setter" and b not in reached]
+        if orphans:
+            lines += ["", "## Maps no element reaches", "",
+                      "Tag-to-setter maps that no element handler or setter reaches in the static code, with the "
+                      "functions that reference their reader objects.", "", "| Map | Reader objects and their users |",
+                      "| --- | --- |"]
+            for b in orphans:
+                lookups = {f for f in m.code.functions if m.map_address.get(b) in m.references(f)}
+                objects = sorted(o for o, fs in m.object_functions.items() if fs & lookups)
+                users = sorted({short_function(m.code.name(f)) for o in objects for f in m.code.text
+                                if o in m.references(f)})
+                lines.append(f"| {code(short_function(m.maps[b]['name']))} | " +
+                             "; ".join(f"`{hexa(o)}`" for o in objects) + (": " + ", ".join(code(u) for u in users)
+                                                                             if users else "") + " |")
         accepted = sorted(e["key"] for e in m.element_entries["entries"] if e["function"] is None)
         lines += ["", "## Elements accepted with a part ID", "",
                   "`MarkupTagMap::MarkupTagMap()` also fills a set of names at `MarkupTagMap+0x20`. "

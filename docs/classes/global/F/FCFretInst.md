@@ -16,12 +16,16 @@
 | Declared in the header | 54 functions; 0 commented out with a reason | |
 | Fields | 16 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 8 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 12 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
 
 **Notes from annotations.**
 
+- field 0x0000 type: `int16_t` — Stored by FCFretInst::SetFret; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md
+- field 0x0000 xml: `fret` — Stored by FCFretInst::SetFret; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by FCFretInst::SetFret; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md
+- field 0x0002 xml: `fret` — Stored by FCFretInst::SetFret; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md
 - field 0x0004 type: `uint16_t` — Stored by FCFretInst::SetNumFrets; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md
 - field 0x0004 xml: `numFrets` — Stored by FCFretInst::SetNumFrets; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md
 - field 0x0006 type: `uint16_t` — Stored by FCFretInst::SetNumStrings; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md
@@ -35,8 +39,8 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×7; write 2×3; write 4×1; write 8×3; write 32×2 | 15 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×6; write 2×2 | 8 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×7; write 2×3; write 4×1; write 8×3; write 32×2 | 15 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `fret` |
+| `0x0002` | 2 | read 2×6; write 2×2 | 8 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `fret` |
 | `0x0004` | 2 | read 2×4; write 2×2 | 4 | `uint16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `numFrets` |
 | `0x0006` | 2 | read 2×18; write 2×2 | 8 | `uint16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `numStrings` |
 | `0x0008` | 2 | read 2×1; write 2×5 | 6 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `speedyClef` |
@@ -136,8 +140,8 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class FCFretInst {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML fret
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML fret
     uint16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML numFrets
     uint16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML numStrings
     int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML speedyClef

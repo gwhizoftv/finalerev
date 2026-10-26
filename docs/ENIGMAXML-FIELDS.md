@@ -56,6 +56,39 @@ a branch are read in turn. It reads:
   them, to the maps they use. Nested elements are found the same way from a
   setter.
 
+- **pointer tables**: a referenced address that starts a run of rebased
+  pointers, such as the table `NAMEPOS::ProcessMarkup` indexes to pick one of
+  its four readers, is followed to the objects it points to;
+- **container appends**: a setter that passes its object to
+  `FinVector<T>::AddItem` or `std::vector<T>::push_back` appends one item.
+  When identical template code is folded under several names, every alias's
+  item type is listed and the width is left open.
+
+## Score and part values
+
+Finale's linked parts let an edit apply to one part only, leaving the score
+as it was, or to the score and the parts that share it. The file carries that
+choice in three ways, all read here from the binary:
+
+- **`<offInPart/>`.** `MarkupElement::AddChildElementOffInPart(tag)` writes a
+  flag as `<tag><offInPart/></tag>`: it pushes an `offInPart` child onto the
+  element's children vector at `MarkupElement+0xa8`. The flag setters that read
+  it compare that vector's begin and end, and set the bit only when the
+  element has no child, so `<offInPart/>` clears the flag in the record being
+  read. Such rows say "set when the element has no child element".
+- **Part IDs on elements.** `MarkupFileReader::CreateEnigmaDatabaseItem` calls
+  an element's handler only when `MarkupTagMap::IsScoreOrUnlinkable` allows
+  it: always for the score (part ID 0), and for a part only when the element's
+  name is in the set listed under
+  [Elements accepted with a part ID](#elements-accepted-with-a-part-id).
+- **Two records per setter.** Some setters take two records of one class, as
+  `NAMEPOS::SetHidden(NAMEPOS&, NAMEPOS&, MarkupElement const&)` does, driven
+  by a `MarkupReaderForPartialShareTag`. The element's value goes into the
+  first; the second gets fixed values, such as `SetHidden(true)` or a copy of
+  a stored default. Those stores are listed with "into the second record
+  parameter" and are not annotated or cross-checked. Which of the two is the
+  score's and which the part's is not decoded here.
+
 ### Status
 
 | Status | Meaning |
@@ -122,14 +155,17 @@ scripts/finale-env.sh python3 scripts/markup_fields.py
 | Property | Value |
 | --- | --- |
 | Markup-map builders decoded | 347 of 347: 230 tag-to-setter maps, 117 enum tables |
-| Tag-to-setter pairs | 2,133: mapped 1,864, partial 47, delegated 132, not decoded 90 |
-| Distinct setters | 2,132: mapped 1,863, partial 47, delegated 132, not decoded 90 |
-| Rows in fields.tsv | 2,366 |
-| Writer cross-check (rows) | confirmed 1,455, writer value not traced 475, not compared (no field) 225, no writer found 145, mismatch 40, confirmed as part of the field 26 |
+| Tag-to-setter pairs | 2,133: mapped 1,867, partial 49, delegated 130, not decoded 87 |
+| Distinct setters | 2,132: mapped 1,866, partial 49, delegated 130, not decoded 87 |
+| Rows in fields.tsv | 2,906 |
+| Flags cleared by `<offInPart/>` | 144 rows |
+| Stores into a second record parameter | 552 rows |
+| Container appends | 4 rows |
+| Writer cross-check (rows) | confirmed 1,455, not compared (second record parameter) 552, writer value not traced 469, not compared (no field) 225, no writer found 139, mismatch 40, confirmed as part of the field 26 |
 | Tag tables (`XTags` singletons) | 187, 2,144 tags |
 | Enum-table entries | 825 ([enum tables](enigmaxml-fields/enum-tables.md)) |
 | Elements in `MarkupTagMap` | 269 with handlers; 68 names without one |
-| Generated annotations | 2,271 rows; 218 fields not annotated (see below) |
+| Generated annotations | 2,271 rows; 216 fields not annotated (see below) |
 
 ## Spot checks
 
@@ -187,12 +223,12 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | `chordSuffix` | `ChordSuffix::CreateChordSuffix` | [`ChordSuffix::CreateMarkupMap`](enigmaxml-fields/ChordSuffix.CreateMarkupMap.md) |
 | `chordSuffixPlay` | `CHSUFFIXPLAY::CreateChordSuffixPlay` | [`CHSUFFIXPLAY::CreateMarkupMap`](enigmaxml-fields/CHSUFFIXPLAY.CreateMarkupMap.md) |
 | `clefEnum` | `CLEFENUM::CreateCLEFENUM` | [`CLEFENUM::CreateMarkupMap`](enigmaxml-fields/CLEFENUM.CreateMarkupMap.md) |
-| `drumLayoutPmmRef` | `DrumLayoutPMMRef::CreateDrumLayoutPmmRef` | [`DrumLayoutPMMRef::CreateMarkupMap`](enigmaxml-fields/DrumLayoutPMMRef.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `drumLayoutPmmRef` | `DrumLayoutPMMRef::CreateDrumLayoutPmmRef` | [`DrumLayoutPMMRef::CreateMarkupMap`](enigmaxml-fields/DrumLayoutPMMRef.CreateMarkupMap.md) |
 | `drumLibName` | `DrumLibName::CreateDrumLibName` | [`DrumLibName::CreateMarkupMap`](enigmaxml-fields/DrumLibName.CreateMarkupMap.md) |
 | `drumStaff` | `DRUMSTAFF::CreateDrumStaff` | [`DRUMSTAFF::CreateMarkupMap`](enigmaxml-fields/DRUMSTAFF.CreateMarkupMap.md) |
 | `drumStaffStyle` | `DRUMSTAFF::CreateDrumStaffStyle` | [`DRUMSTAFF::CreateMarkupMap`](enigmaxml-fields/DRUMSTAFF.CreateMarkupMap.md) |
 | `durAllot` | `DURALLOT::CreateDurAllot` | [`DURALLOT::CreateMarkupMap`](enigmaxml-fields/DURALLOT.CreateMarkupMap.md) |
-| `execList` | `EXECLIST::CreateExecList` | [`EXECLIST::CreateMarkupMap`](enigmaxml-fields/EXECLIST.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `execList` | `EXECLIST::CreateExecList` | [`EXECLIST::CreateMarkupMap`](enigmaxml-fields/EXECLIST.CreateMarkupMap.md) |
 | `execShape` | `EXECSHAPE::CreateExecShape` | [`EXECSHAPE::CreateMarkupMap`](enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md) |
 | `fileAlias` | `FileAlias::CreateGraphicsFileAlias` | [`FileAlias::CreateMarkupMap`](enigmaxml-fields/FileAlias.CreateMarkupMap.md) |
 | `fileDesc` | `FILEDESC::CreateGraphicsFileDesc` | [`FILEDESC::CreateMarkupMap`](enigmaxml-fields/FILEDESC.CreateMarkupMap.md) |
@@ -202,10 +238,10 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | `finnamFileDesc` | `FILEDESC::CreateMidiDeviceFileDesc` | [`FILEDESC::CreateMarkupMap`](enigmaxml-fields/FILEDESC.CreateMarkupMap.md) |
 | `finnamFilePath` | `FilePath::CreateMidiDeviceFilePath` | [`FilePath::CreateMarkupMap`](enigmaxml-fields/FilePath.CreateMarkupMap.md) |
 | `finnamFileURLBookmark` | `FileURLBookmark::CreateMidiDeviceFileURLBookmark` | [`FileURLBookmark::CreateMarkupMap`](enigmaxml-fields/FileURLBookmark.CreateMarkupMap.md) |
-| `fontName` | `EFONTINFO::CreateEnigmaFontInfo` | [`EFONTINFO::CreateMarkupMap`](enigmaxml-fields/EFONTINFO.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `fontName` | `EFONTINFO::CreateEnigmaFontInfo` | [`EFONTINFO::CreateMarkupMap`](enigmaxml-fields/EFONTINFO.CreateMarkupMap.md) |
 | `frameAtts` | `FRAMEATTS::CreateFrameAtts` | [`FRAMEATTS::CreateMarkupMap`](enigmaxml-fields/FRAMEATTS.CreateMarkupMap.md) |
 | `frameSpec` | `FRAMESPEC::CreateFrameSpec` | [`FRAMESPEC::CreateMarkupMap`](enigmaxml-fields/FRAMESPEC.CreateMarkupMap.md) |
-| `fretboardSymbol` | `FretboardSymbol::CreateFretboardSymbol` | [`FretboardSymbol::CreateMarkupMap`](enigmaxml-fields/FretboardSymbol.CreateMarkupMap.md), [`ENIGMAFONT::CreateMarkupMap`](enigmaxml-fields/ENIGMAFONT.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `fretboardSymbol` | `FretboardSymbol::CreateFretboardSymbol` | [`FretboardSymbol::CreateMarkupMap`](enigmaxml-fields/FretboardSymbol.CreateMarkupMap.md), [`ENIGMAFONT::CreateMarkupMap`](enigmaxml-fields/ENIGMAFONT.CreateMarkupMap.md) |
 | `fretGroup` | `FCFretGroup::CreateFretGroup` | [`FCFretGroup::CreateMarkupMap`](enigmaxml-fields/FCFretGroup.CreateMarkupMap.md) |
 | `fretInst` | `FCFretInst::CreateFretInst` | [`FCFretInst::CreateMarkupMap`](enigmaxml-fields/FCFretInst.CreateMarkupMap.md) |
 | `fretStyle` | `FCFretStyle::CreateFretStyle` | [`FCFretStyle::CreateMarkupMap`](enigmaxml-fields/FCFretStyle.CreateMarkupMap.md) |
@@ -215,7 +251,7 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | `hpOptions` | `HP_OPTIONS::CreateHPOptions` | [`HP_OPTIONS::CreateMarkupMap`](enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md) |
 | `hpPrefData` | `FC_HPPref_Data::CreateHPPreferences` | [`FC_HPPref_Data::CreateMarkupMap`](enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md) |
 | `hpPrefName` | `HPPrefName::CreateHPPrefName` | [`HPPrefName::CreateMarkupMap`](enigmaxml-fields/HPPrefName.CreateMarkupMap.md) |
-| `instUsed` | `INSTUSED::CreateInstUsed` | [`INSTUSED::CreateMarkupMap`](enigmaxml-fields/INSTUSED.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `instUsed` | `INSTUSED::CreateInstUsed` | [`INSTUSED::CreateMarkupMap`](enigmaxml-fields/INSTUSED.CreateMarkupMap.md) |
 | `keyFormat` | `KEYFORMAT::CreateKeyFormat` | [`KEYFORMAT::CreateMarkupMap`](enigmaxml-fields/KEYFORMAT.CreateMarkupMap.md) |
 | `keyMap` | `KEYMAP::CreateKeyMap` | [`KEYMAP::CreateMarkupMap`](enigmaxml-fields/KEYMAP.CreateMarkupMap.md) |
 | `keysAttrib` | `KEYSATTRIB::CreateKeysAttrib` | [`KEYSATTRIB::CreateMarkupMap`](enigmaxml-fields/KEYSATTRIB.CreateMarkupMap.md) |
@@ -234,7 +270,7 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | `metaKeySig` | `METAKEYSIG::CreateMetaKeySig` | [`METAKEYSIG::CreateMarkupMap`](enigmaxml-fields/METAKEYSIG.CreateMarkupMap.md) |
 | `metaRepeat` | `METAREPEAT::CreateMetaRepeat` | [`METAREPEAT::CreateMarkupMap`](enigmaxml-fields/METAREPEAT.CreateMarkupMap.md) |
 | `metaShape` | `METASHAPE::CreateMetaShape` | [`METASHAPE::CreateMarkupMap`](enigmaxml-fields/METASHAPE.CreateMarkupMap.md) |
-| `metaStaffStyle` | `METASTAFFSTYLE::CreateMetaStaffStyle` | [`METASTAFFSTYLE::CreateMarkupMap`](enigmaxml-fields/METASTAFFSTYLE.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `metaStaffStyle` | `METASTAFFSTYLE::CreateMetaStaffStyle` | [`METASTAFFSTYLE::CreateMarkupMap`](enigmaxml-fields/METASTAFFSTYLE.CreateMarkupMap.md) |
 | `metaTimeSig` | `METATIMESIG::CreateMetaTimeSig` | [`METATIMESIG::CreateMarkupMap`](enigmaxml-fields/METATIMESIG.CreateMarkupMap.md) |
 | `metaTuplet` | `METATUPLET::CreateMetaTuplet` | [`TupletDef::CreateMarkupMap`](enigmaxml-fields/TupletDef.CreateMarkupMap.md) |
 | `mmRest` | `MULTIMEASREST::CreateMultimeasRest` | [`MULTIMEASREST::CreateMarkupMap`](enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md) |
@@ -246,16 +282,16 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | `moviePlayerVolume` | `MoviePlayerVolume::CreateMoviePlayerVolume` | [`MoviePlayerVolume::CreateMarkupMap`](enigmaxml-fields/MoviePlayerVolume.CreateMarkupMap.md) |
 | `multiStaffGroupID` | `MultiStaffGroupID::CreateMultiStaffGroupID` | [`MultiStaffGroupID::CreateMarkupMap`](enigmaxml-fields/MultiStaffGroupID.CreateMarkupMap.md) |
 | `multiStaffInstGroup` | `MultiStaffInstGroup::CreateMultiStaffInstGroup` | [`MultiStaffInstGroup::CreateMarkupMap`](enigmaxml-fields/MultiStaffInstGroup.CreateMarkupMap.md) |
-| `namePosAbbrv` | `NAMEPOS::CreateNamePosAbbrv` | none reached |
-| `namePosAbbrvStyle` | `NAMEPOS::CreateNamePosAbbrvStyle` | none reached |
-| `namePosFull` | `NAMEPOS::CreateNamePosFull` | none reached |
-| `namePosFullStyle` | `NAMEPOS::CreateNamePosFullStyle` | none reached |
+| `namePosAbbrv` | `NAMEPOS::CreateNamePosAbbrv` | [`NAMEPOS::CreateMarkupMap`](enigmaxml-fields/NAMEPOS.CreateMarkupMap.md) |
+| `namePosAbbrvStyle` | `NAMEPOS::CreateNamePosAbbrvStyle` | [`NAMEPOS::CreateMarkupMap`](enigmaxml-fields/NAMEPOS.CreateMarkupMap.md) |
+| `namePosFull` | `NAMEPOS::CreateNamePosFull` | [`NAMEPOS::CreateMarkupMap`](enigmaxml-fields/NAMEPOS.CreateMarkupMap.md) |
+| `namePosFullStyle` | `NAMEPOS::CreateNamePosFullStyle` | [`NAMEPOS::CreateMarkupMap`](enigmaxml-fields/NAMEPOS.CreateMarkupMap.md) |
 | `ossiaBounds` | `OssiaBounds::CreateOssiaBounds` | [`OssiaBounds::CreateMarkupMap`](enigmaxml-fields/OssiaBounds.CreateMarkupMap.md) |
 | `ossiaHeader` | `OssiaHeader::CreateOssiaHeader` | [`OssiaHeader::CreateMarkupMap`](enigmaxml-fields/OssiaHeader.CreateMarkupMap.md) |
 | `ossiaMusic` | `OssiaMusic::CreateOssiaMusic` | [`OssiaMusic::CreateMarkupMap`](enigmaxml-fields/OssiaMusic.CreateMarkupMap.md) |
 | `pageGraphicAssign` | `TGRAPHIC::CreatePageGraphic` | [`TGRAPHIC::CreateMarkupMap`](enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md) |
 | `pageOssiaAssign` | `PageOssiaAssign::CreatePageOssiaAssign` | [`PageOssiaAssign::CreateMarkupMap`](enigmaxml-fields/PageOssiaAssign.CreateMarkupMap.md) |
-| `pageSpec` | `PageSpec::CreatePageSpec` | [`PageSpec::CreateMarkupMap`](enigmaxml-fields/PageSpec.CreateMarkupMap.md), [`FCFretStyle::CreateMarkupMap`](enigmaxml-fields/FCFretStyle.CreateMarkupMap.md) |
+| `pageSpec` | `PageSpec::CreatePageSpec` | [`PageSpec::CreateMarkupMap`](enigmaxml-fields/PageSpec.CreateMarkupMap.md) |
 | `pageTextAssign` | `PageTextAssign::CreatePageTextAssign` | [`PageTextAssign::CreateMarkupMap`](enigmaxml-fields/PageTextAssign.CreateMarkupMap.md) |
 | `partDef` | `FCPartDefinition::CreateFCPartDefinition` | [`FCPartDefinition::CreateMarkupMap`](enigmaxml-fields/FCPartDefinition.CreateMarkupMap.md) |
 | `partGlobals` | `PartOptions::CreatePartOptions` | [`PartOptions::CreateMarkupMap`](enigmaxml-fields/PartOptions.CreateMarkupMap.md) |
@@ -266,7 +302,7 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | `playDefs` | `PLAYDEFS::CreatePlayDefs` | [`PLAYDEFS::CreateMarkupMap`](enigmaxml-fields/PLAYDEFS.CreateMarkupMap.md) |
 | `playDumpShape` | `PLAYDUMP::CreatePlayDump` | [`PLAYDUMP::CreateMarkupMap`](enigmaxml-fields/PLAYDUMP.CreateMarkupMap.md) |
 | `playDumpText` | `PLAYDUMP::CreatePlayDump` | [`PLAYDUMP::CreateMarkupMap`](enigmaxml-fields/PLAYDUMP.CreateMarkupMap.md) |
-| `repeatBack` | `RepeatBack::CreateRepeatBack` | [`RepeatBack::CreateMarkupMap`](enigmaxml-fields/RepeatBack.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `repeatBack` | `RepeatBack::CreateRepeatBack` | [`RepeatBack::CreateMarkupMap`](enigmaxml-fields/RepeatBack.CreateMarkupMap.md) |
 | `repeatEndingStart` | `RepeatEndingStart::CreateRepeatEndingStart` | [`RepeatEndingStart::CreateMarkupMap`](enigmaxml-fields/RepeatEndingStart.CreateMarkupMap.md) |
 | `repeatEndingText` | `RepeatEndingText::CreateRepeatEndingText` | [`RepeatEndingText::CreateMarkupMap`](enigmaxml-fields/RepeatEndingText.CreateMarkupMap.md) |
 | `repeatPassList` | `RepeatPassList::CreateRepeatPassList` | [`RepeatPassList::CreateMarkupMap`](enigmaxml-fields/RepeatPassList.CreateMarkupMap.md) |
@@ -279,11 +315,11 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | `separatesRepeatEndingLine` | `SEPARATES_RepeatEndingLine::CreateSeparatesRepeatEndingLine` | [`SEPARATES_RepeatEndingLine::CreateMarkupMap`](enigmaxml-fields/SEPARATES_RepeatEndingLine.CreateMarkupMap.md) |
 | `separatesRepeatEndingText` | `SEPARATES_RepeatEndingText::CreateSeparatesRepeatEndingText` | [`SEPARATES_RepeatEndingText::CreateMarkupMap`](enigmaxml-fields/SEPARATES_RepeatEndingText.CreateMarkupMap.md) |
 | `separatesTextRepeat` | `SEPARATES_TextRepeat::CreateSeparatesTextRepeat` | [`SEPARATES_TextRepeat::CreateMarkupMap`](enigmaxml-fields/SEPARATES_TextRepeat.CreateMarkupMap.md) |
-| `shapeData` | `SHAPEDATA::CreateShapeData` | [`SHAPEDATA::CreateMarkupMap`](enigmaxml-fields/SHAPEDATA.CreateMarkupMap.md), [`OssiaHeader::CreateMarkupMap`](enigmaxml-fields/OssiaHeader.CreateMarkupMap.md) |
+| `shapeData` | `SHAPEDATA::CreateShapeData` | [`SHAPEDATA::CreateMarkupMap`](enigmaxml-fields/SHAPEDATA.CreateMarkupMap.md) |
 | `shapeDef` | `SHAPEDEF::CreateShapeDef` | [`SHAPEDEF::CreateMarkupMap`](enigmaxml-fields/SHAPEDEF.CreateMarkupMap.md) |
 | `shapeExprDef` | `ShapeExprDef::CreateShapeExprDef` | [`ShapeExprDef::CreateMarkupMap`](enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md) |
 | `shapeGraphicAssign` | `TGRAPHIC::CreateShapeGraphic` | [`TGRAPHIC::CreateMarkupMap`](enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md) |
-| `shapeList` | `SHAPELIST::CreateShapeList` | [`SHAPELIST::CreateMarkupMap`](enigmaxml-fields/SHAPELIST.CreateMarkupMap.md), [`OssiaHeader::CreateMarkupMap`](enigmaxml-fields/OssiaHeader.CreateMarkupMap.md) |
+| `shapeList` | `SHAPELIST::CreateShapeList` | [`SHAPELIST::CreateMarkupMap`](enigmaxml-fields/SHAPELIST.CreateMarkupMap.md) |
 | `smartShape` | `SmartShape::CreateSmartShape` | [`SmartShape::CreateMarkupMap`](enigmaxml-fields/SmartShape.CreateMarkupMap.md) |
 | `smartShapeMeasMark` | `SmartShapeMeasMark::CreateSmartShapeMeasMark` | [`SmartShapeMeasMark::CreateMarkupMap`](enigmaxml-fields/SmartShapeMeasMark.CreateMarkupMap.md) |
 | `splitMeas` | `SPLITMEAS::CreateSplitMeas` | [`SPLITMEAS::CreateMarkupMap`](enigmaxml-fields/SPLITMEAS.CreateMarkupMap.md) |
@@ -294,12 +330,12 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | `staffAssignStaffListScore` | `ILIST::CreateIList` | [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
 | `staffAssignStaffListScoreOverride` | `ILIST::CreateIList` | [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
 | `staffPlayData` | `FC_PlayData::CreateStaffPlayData` | [`FC_PlayData::CreateMarkupMap`](enigmaxml-fields/FC_PlayData.CreateMarkupMap.md) |
-| `staffSpec` | `StaffSpec::CreateStaffSpec` | [`StaffSpecBase::CreateMarkupMap`](enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
-| `staffStyle` | `StaffStyle::CreateStaffStyle` | [`StaffStyle::CreateMarkupMap`](enigmaxml-fields/StaffStyle.CreateMarkupMap.md), [`StaffSpecBase::CreateMarkupMap`](enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `staffSpec` | `StaffSpec::CreateStaffSpec` | [`StaffSpecBase::CreateMarkupMap`](enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md) |
+| `staffStyle` | `StaffStyle::CreateStaffStyle` | [`StaffStyle::CreateMarkupMap`](enigmaxml-fields/StaffStyle.CreateMarkupMap.md), [`StaffSpecBase::CreateMarkupMap`](enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md) |
 | `staffStyleAssign` | `StaffStyleAssign::CreateStaffStyleAssign` | [`StaffStyleAssign::CreateMarkupMap`](enigmaxml-fields/StaffStyleAssign.CreateMarkupMap.md) |
 | `staffSystemSpec` | `StaffSystemSpec::CreateStaffSystemSpec` | [`StaffSystemSpec::CreateMarkupMap`](enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md) |
 | `stylePlayData` | `FC_PlayData::CreateStylePlayData` | [`FC_PlayData::CreateMarkupMap`](enigmaxml-fields/FC_PlayData.CreateMarkupMap.md) |
-| `tempoDef` | `TempoDef::CreateTempoDef` | [`TempoDef::CreateMarkupMap`](enigmaxml-fields/TempoDef.CreateMarkupMap.md), [`OssiaHeader::CreateMarkupMap`](enigmaxml-fields/OssiaHeader.CreateMarkupMap.md) |
+| `tempoDef` | `TempoDef::CreateTempoDef` | [`TempoDef::CreateMarkupMap`](enigmaxml-fields/TempoDef.CreateMarkupMap.md) |
 | `textBlock` | `ETextBlock::CreateETextBlock` | [`ETextBlock::CreateMarkupMap`](enigmaxml-fields/ETextBlock.CreateMarkupMap.md) |
 | `textExprDef` | `TextExprDef::CreateTextExprDef` | [`TextExprDef::CreateMarkupMap`](enigmaxml-fields/TextExprDef.CreateMarkupMap.md) |
 | `textExpressionEnclosure` | `TextExpressionEnclosure::CreateTextExpressionEnclosure` | [`EnclosureSpec::CreateMarkupMap`](enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md) |
@@ -337,13 +373,13 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | `baselinesSysLyricsChorus` | `BASELINES::CreateSysLyricsChorusBaselinesRecord` | [`BASELINES::CreateMarkupMap`](enigmaxml-fields/BASELINES.CreateMarkupMap.md) |
 | `baselinesSysLyricsSection` | `BASELINES::CreateSysLyricsSectionBaselinesRecord` | [`BASELINES::CreateMarkupMap`](enigmaxml-fields/BASELINES.CreateMarkupMap.md) |
 | `baselinesSysLyricsVerse` | `BASELINES::CreateSysLyricsVerseBaselinesRecord` | [`BASELINES::CreateMarkupMap`](enigmaxml-fields/BASELINES.CreateMarkupMap.md) |
-| `beamAltPrimDownStem` | `BeamAlt::CreateBeamAlt` | none reached |
-| `beamAltPrimUpStem` | `BeamAlt::CreateBeamAlt` | none reached |
-| `beamAltSecDownStem` | `BeamAlt::CreateBeamAlt` | none reached |
-| `beamAltSecUpStem` | `BeamAlt::CreateBeamAlt` | none reached |
+| `beamAltPrimDownStem` | `BeamAlt::CreateBeamAlt` | [`BeamAlt::CreateMarkupMap`](enigmaxml-fields/BeamAlt.CreateMarkupMap.md) |
+| `beamAltPrimUpStem` | `BeamAlt::CreateBeamAlt` | [`BeamAlt::CreateMarkupMap`](enigmaxml-fields/BeamAlt.CreateMarkupMap.md) |
+| `beamAltSecDownStem` | `BeamAlt::CreateBeamAlt` | [`BeamAlt::CreateMarkupMap`](enigmaxml-fields/BeamAlt.CreateMarkupMap.md) |
+| `beamAltSecUpStem` | `BeamAlt::CreateBeamAlt` | [`BeamAlt::CreateMarkupMap`](enigmaxml-fields/BeamAlt.CreateMarkupMap.md) |
 | `beamChart` | `BeamChart::CreateBeamChart` | [`BeamChart::CreateMarkupMap`](enigmaxml-fields/BeamChart.CreateMarkupMap.md) |
-| `beamExtendDownStem` | `BeamExtend::CreateBeamExtend` | [`BeamExtend::CreateMarkupMap`](enigmaxml-fields/BeamExtend.CreateMarkupMap.md), [`StemOptions::CreateMarkupMap`](enigmaxml-fields/StemOptions.CreateMarkupMap.md) |
-| `beamExtendUpStem` | `BeamExtend::CreateBeamExtend` | [`BeamExtend::CreateMarkupMap`](enigmaxml-fields/BeamExtend.CreateMarkupMap.md), [`StemOptions::CreateMarkupMap`](enigmaxml-fields/StemOptions.CreateMarkupMap.md) |
+| `beamExtendDownStem` | `BeamExtend::CreateBeamExtend` | [`BeamExtend::CreateMarkupMap`](enigmaxml-fields/BeamExtend.CreateMarkupMap.md) |
+| `beamExtendUpStem` | `BeamExtend::CreateBeamExtend` | [`BeamExtend::CreateMarkupMap`](enigmaxml-fields/BeamExtend.CreateMarkupMap.md) |
 | `beamStemAdjust` | `StemAdjust::CreateBeamStemAdjust` | [`StemAdjust::CreateMarkupMap`](enigmaxml-fields/StemAdjust.CreateMarkupMap.md) |
 | `beamStub` | `BeamStub::CreateBeamStub` | [`BeamStub::CreateMarkupMap`](enigmaxml-fields/BeamStub.CreateMarkupMap.md) |
 | `brackSpec` | `BRACKSPEC::CreateBrackSpec` | [`BRACKSPEC::CreateMarkupMap`](enigmaxml-fields/BRACKSPEC.CreateMarkupMap.md) |
@@ -375,14 +411,14 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | `measTextAssign` | `MeasTextAssign::CreateMeasTextAssign` | [`MeasTextAssign::CreateMarkupMap`](enigmaxml-fields/MeasTextAssign.CreateMarkupMap.md) |
 | `midiExprs` | `MidiExprs::CreateMidiExprs` | [`MidiExprs::CreateMarkupMap`](enigmaxml-fields/MidiExprs.CreateMarkupMap.md) |
 | `noteAlter` | `NoteAlterBase::CreateNoteAlter` | [`NoteAlterBase::CreateMarkupMap`](enigmaxml-fields/NoteAlterBase.CreateMarkupMap.md) |
-| `percussionNoteCode` | `PercussionNoteCode::CreatePercussionNoteCode` | [`PercussionNoteCode::CreateMarkupMap`](enigmaxml-fields/PercussionNoteCode.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `percussionNoteCode` | `PercussionNoteCode::CreatePercussionNoteCode` | [`PercussionNoteCode::CreateMarkupMap`](enigmaxml-fields/PercussionNoteCode.CreateMarkupMap.md) |
 | `perfData` | `PERFDATA::CreatePerfData` | [`PERFDATA::CreateMarkupMap`](enigmaxml-fields/PERFDATA.CreateMarkupMap.md) |
 | `secBeamBreak` | `SecBeamBreak::CreateSecBeamBrk` | [`SecBeamBreak::CreateMarkupMap`](enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md) |
 | `shapeNote` | `NoteShapesList::CreateShapeNoteList` | [`NoteShapesList::CreateMarkupMap`](enigmaxml-fields/NoteShapesList.CreateMarkupMap.md) |
 | `shapeNoteStyle` | `NoteShapesList::CreateShapeNoteStyleList` | [`NoteShapesList::CreateMarkupMap`](enigmaxml-fields/NoteShapesList.CreateMarkupMap.md) |
 | `smartShapeEntryMark` | `SmartShapeEntryMark::CreateSmartShapeEntryMark` | [`SmartShapeEntryMark::CreateMarkupMap`](enigmaxml-fields/SmartShapeEntryMark.CreateMarkupMap.md) |
 | `staffGroup` | `StaffGroup::CreateStaffGroup` | [`StaffGroup::CreateMarkupMap`](enigmaxml-fields/StaffGroup.CreateMarkupMap.md) |
-| `staffSize` | `StaffSize::CreateStaffSize` | [`StaffSize::CreateMarkupMap`](enigmaxml-fields/StaffSize.CreateMarkupMap.md), [`FCFretStyle::CreateMarkupMap`](enigmaxml-fields/FCFretStyle.CreateMarkupMap.md) |
+| `staffSize` | `StaffSize::CreateStaffSize` | [`StaffSize::CreateMarkupMap`](enigmaxml-fields/StaffSize.CreateMarkupMap.md) |
 | `stemAdjust` | `StemAdjust::CreateStemAdjust` | [`StemAdjust::CreateMarkupMap`](enigmaxml-fields/StemAdjust.CreateMarkupMap.md) |
 | `stemDefDown` | `StemDef::CreateDownStemDef` | [`StemDef::CreateMarkupMap`](enigmaxml-fields/StemDef.CreateMarkupMap.md) |
 | `stemDefUp` | `StemDef::CreateUpStemDef` | [`StemDef::CreateMarkupMap`](enigmaxml-fields/StemDef.CreateMarkupMap.md) |
@@ -410,9 +446,7 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | `ctlPtAdj (in CenterShape::CreateMarkupMap())` | `CenterShape::SetCtlPtAdj` | [`SSCTLPTADJ::CreateMarkupMap`](enigmaxml-fields/SSCTLPTADJ.CreateMarkupMap.md) |
 | `ctlPtAdj (in SSTERMSEG::CreateMarkupMap())` | `SSTERMSEG::SetCtlPtAdj` | [`SSCTLPTADJ::CreateMarkupMap`](enigmaxml-fields/SSCTLPTADJ.CreateMarkupMap.md) |
 | `dashedParams (in SSLINESTYLE::CreateMarkupMap())` | `SSLINESTYLE::SetDashedParams` | [`SSLINESTYLE_DASHED_PARAMS::CreateMarkupMap`](enigmaxml-fields/SSLINESTYLE_DASHED_PARAMS.CreateMarkupMap.md) |
-| `data (in SHAPEDATA::CreateMarkupMap())` | `SHAPEDATA::SetData` | [`OssiaHeader::CreateMarkupMap`](enigmaxml-fields/OssiaHeader.CreateMarkupMap.md) |
 | `dispSig (in METATIMESIG::CreateMarkupMap())` | `METATIMESIG::SetDispSig` | [`METATIMESIG::CreateTimeSigMarkupMap`](enigmaxml-fields/METATIMESIG.CreateTimeSigMarkupMap.md) |
-| `efx (in ENIGMAFONT::CreateMarkupMap())` | `ENIGMAFONT::SetEfx` | [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
 | `encl (in MeasNumbIndivPos::CreateMarkupMap())` | `MeasNumbIndivPos::SetEncl` | [`EnclosureSpec::CreateMarkupMap`](enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md) |
 | `endBreakAdj (in CenterShape::CreateMarkupMap())` | `CenterShape::SetEndBreakAdj` | [`SSENDPTADJ::CreateMarkupMap`](enigmaxml-fields/SSENDPTADJ.CreateMarkupMap.md) |
 | `endPt (in SSTERMSEG::CreateMarkupMap())` | `SSTERMSEG::SetEndPt` | [`SSENDPT::CreateMarkupMap`](enigmaxml-fields/SSENDPT.CreateMarkupMap.md) |
@@ -430,7 +464,6 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | `hyperclickBarNote (in PlaybackOptions::CreateMarkupMap())` | `PlaybackOptions::SetHyperclickBarNote` | [`PlaybackOptions::CreateHyperClickMarkupMap`](enigmaxml-fields/PlaybackOptions.CreateHyperClickMarkupMap.md) |
 | `hyperclickBeatData (in PlaybackOptions::CreateMarkupMap())` | `PlaybackOptions::SetHyperclickBeatData` | [`PlaybackOptions::CreateHyperClickMarkupMap`](enigmaxml-fields/PlaybackOptions.CreateHyperClickMarkupMap.md) |
 | `hyperclickBeatNote (in PlaybackOptions::CreateMarkupMap())` | `PlaybackOptions::SetHyperclickBeatNote` | [`PlaybackOptions::CreateHyperClickMarkupMap`](enigmaxml-fields/PlaybackOptions.CreateHyperClickMarkupMap.md) |
-| `insertSymbolInfo (in TextOptions::CreateMarkupMap())` | `TextOptions::SetInsertSymbolInfo` | [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
 | `insertSymbolInfo (in TextOptions::CreateMarkupMap())` | `TextOptions::SetInsertSymbolInfo` | [`InsertSymbolInfo::CreateInsertSymbolInfoMarkupMap`](enigmaxml-fields/InsertSymbolInfo.CreateInsertSymbolInfoMarkupMap.md) |
 | `keySig (in FloatKeyTime::CreateMarkupMap())` | `FloatKeyTime::SetKeySig` | [`KeySignature::CreateMarkupMap`](enigmaxml-fields/KeySignature.CreateMarkupMap.md) |
 | `keySig (in METAKEYSIG::CreateMarkupMap())` | `METAKEYSIG::SetKeySig` | [`KeySignature::CreateMarkupMap`](enigmaxml-fields/KeySignature.CreateMarkupMap.md) |
@@ -496,17 +529,17 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | `expression` | `TextsMarkupReader::CreateExpressionText` | none reached |
 | `extractPartOptions` | `ExtractPartOptions::CreateExtractPartOptions` | [`ExtractPartOptions::CreateMarkupMap`](enigmaxml-fields/ExtractPartOptions.CreateMarkupMap.md) |
 | `fileInfo` | `TextsMarkupReader::CreateFileInfoText` | none reached |
-| `flagOptions` | `FlagOptions::CreateFlagOptions` | [`FlagOptions::CreateMarkupMap`](enigmaxml-fields/FlagOptions.CreateMarkupMap.md), [`edb::MusicSharingLinkage::CreateMarkupMap`](enigmaxml-fields/edb.MusicSharingLinkage.CreateMarkupMap.md) |
+| `flagOptions` | `FlagOptions::CreateFlagOptions` | [`FlagOptions::CreateMarkupMap`](enigmaxml-fields/FlagOptions.CreateMarkupMap.md) |
 | `fontOptions` | `FontOptions::CreateFontOptions` | [`FontOptions::CreateMarkupMap`](enigmaxml-fields/FontOptions.CreateMarkupMap.md) |
-| `graceNoteOptions` | `GraceNoteOptions::CreateGraceNoteOptions` | [`GraceNoteOptions::CreateMarkupMap`](enigmaxml-fields/GraceNoteOptions.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `graceNoteOptions` | `GraceNoteOptions::CreateGraceNoteOptions` | [`GraceNoteOptions::CreateMarkupMap`](enigmaxml-fields/GraceNoteOptions.CreateMarkupMap.md) |
 | `gridGuideOptions` | `GridGuideOptions::CreateGridGuideOptions` | [`GridGuideOptions::CreateMarkupMap`](enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md) |
-| `headerData` | `EnigmaFileHeader::CreateEnigmaFileHeader` | [`EnigmaFileHeader::CreateMarkupMap`](enigmaxml-fields/EnigmaFileHeader.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `headerData` | `EnigmaFileHeader::CreateEnigmaFileHeader` | [`EnigmaFileHeader::CreateMarkupMap`](enigmaxml-fields/EnigmaFileHeader.CreateMarkupMap.md) |
 | `keySignatureOptions` | `KeySignatureOptions::CreateKeySignatureOptions` | [`KeySignatureOptions::CreateMarkupMap`](enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md) |
 | `lineCurveOptions` | `LineCurveOptions::CreateLineCurveOptions` | [`LineCurveOptions::CreateMarkupMap`](enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md) |
 | `lyricOptions` | `LyricOptions::CreateLyricOptions` | [`LyricOptions::CreateMarkupMap`](enigmaxml-fields/LyricOptions.CreateMarkupMap.md) |
 | `mapGroup` | `MappingsMarkupReader::CreateMappingsFromGroup` | none reached |
 | `metatoolOptions` | `MetatoolOptions::CreateMetatoolOptions` | [`MetatoolOptions::CreateMarkupMap`](enigmaxml-fields/MetatoolOptions.CreateMarkupMap.md) |
-| `miscOptions` | `MiscOptions::CreateMiscOptions` | [`MiscOptions::CreateMarkupMap`](enigmaxml-fields/MiscOptions.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `miscOptions` | `MiscOptions::CreateMiscOptions` | [`MiscOptions::CreateMarkupMap`](enigmaxml-fields/MiscOptions.CreateMarkupMap.md) |
 | `multimeasureRestOptions` | `MultimeasureRestOptions::CreateMultimeasureRestOptions` | [`MULTIMEASREST::CreateMarkupMap`](enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md), [`MultimeasureRestOptions::CreateMarkupMap`](enigmaxml-fields/MultimeasureRestOptions.CreateMarkupMap.md) |
 | `musicSharingLinkage` | `edb::MusicSharingLinkage::CreateMusicSharingLinkage` | [`edb::MusicSharingLinkage::CreateMarkupMap`](enigmaxml-fields/edb.MusicSharingLinkage.CreateMarkupMap.md) |
 | `musicSpacingOptions` | `MusicSpacingOptions::CreateMusicSpacingOptions` | [`MusicSpacingOptions::CreateMarkupMap`](enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md) |
@@ -518,16 +551,16 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | `printRecord` | `PrintRecord::CreatePrintRecord` | [`PrintRecord::CreateMarkupMap`](enigmaxml-fields/PrintRecord.CreateMarkupMap.md) |
 | `printRecordCocoa` | `PrintRecordCocoa::CreatePrintRecordCocoa` | [`PrintRecordCocoa::CreateMarkupMap`](enigmaxml-fields/PrintRecordCocoa.CreateMarkupMap.md) |
 | `repeatOptions` | `RepeatOptions::CreateRepeatOptions` | [`RepeatOptions::CreateMarkupMap`](enigmaxml-fields/RepeatOptions.CreateMarkupMap.md) |
-| `scoreManagerOptions` | `ScoreManagerOptions::CreateScoreManagerOptions` | [`ScoreManagerOptions::CreateMarkupMap`](enigmaxml-fields/ScoreManagerOptions.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `scoreManagerOptions` | `ScoreManagerOptions::CreateScoreManagerOptions` | [`ScoreManagerOptions::CreateMarkupMap`](enigmaxml-fields/ScoreManagerOptions.CreateMarkupMap.md) |
 | `section` | `TextsMarkupReader::CreateSectionText` | none reached |
 | `smartShapeOptions` | `SmartShapeOptions::CreateSmartShapeOptions` | [`SmartShapeOptions::CreateMarkupMap`](enigmaxml-fields/SmartShapeOptions.CreateMarkupMap.md) |
 | `smartShapeText` | `TextsMarkupReader::CreateSmartShapeText` | none reached |
 | `smpOptions` | `SMP_OPTIONS::CreateSMPOptions` | [`SMP_OPTIONS::CreateMarkupMap`](enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md) |
 | `staffOptions` | `StaffOptions::CreateStaffOptions` | [`StaffOptions::CreateMarkupMap`](enigmaxml-fields/StaffOptions.CreateMarkupMap.md) |
 | `stemOptions` | `StemOptions::CreateStemOptions` | [`StemOptions::CreateMarkupMap`](enigmaxml-fields/StemOptions.CreateMarkupMap.md) |
-| `textOptions` | `TextOptions::CreateTextOptions` | [`TextOptions::CreateMarkupMap`](enigmaxml-fields/TextOptions.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `textOptions` | `TextOptions::CreateTextOptions` | [`TextOptions::CreateMarkupMap`](enigmaxml-fields/TextOptions.CreateMarkupMap.md) |
 | `tieOptions` | `TieOptions::CreateTieOptions` | [`TieOptions::CreateMarkupMap`](enigmaxml-fields/TieOptions.CreateMarkupMap.md) |
-| `timeSignatureOptions` | `TimeSignatureOptions::CreateTimeSignatureOptions` | [`TimeSignatureOptions::CreateMarkupMap`](enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md), [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) |
+| `timeSignatureOptions` | `TimeSignatureOptions::CreateTimeSignatureOptions` | [`TimeSignatureOptions::CreateMarkupMap`](enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md) |
 | `tupletOptions` | `TupletOptions::CreateTupletOptions` | [`TupletOptions::CreateMarkupMap`](enigmaxml-fields/TupletOptions.CreateMarkupMap.md), [`TupletDef::CreateMarkupMap`](enigmaxml-fields/TupletDef.CreateMarkupMap.md) |
 | `verse` | `TextsMarkupReader::CreateVerseText` | none reached |
 
@@ -607,7 +640,7 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | [`FC_ChannelPlayData::CreateMarkupMap`](enigmaxml-fields/FC_ChannelPlayData.CreateMarkupMap.md) | `FC_ChannelPlayData` | 6 | 6 | 0 | 0 | 0 |
 | [`SHAPEDATA::CreateMarkupMap`](enigmaxml-fields/SHAPEDATA.CreateMarkupMap.md) | `SHAPEDATA` | 1 | 0 | 1 | 0 | 0 |
 | [`FileURLBookmark::CreateMarkupMap`](enigmaxml-fields/FileURLBookmark.CreateMarkupMap.md) | `FileURLBookmark` | 2 | 1 | 0 | 1 | 0 |
-| [`FCFretInst::CreateMarkupMap`](enigmaxml-fields/FCFretInst.CreateMarkupMap.md) | `FCFretInst` | 9 | 2 | 2 | 0 | 5 |
+| [`FCFretInst::CreateMarkupMap`](enigmaxml-fields/FCFretInst.CreateMarkupMap.md) | `FCFretInst` | 9 | 3 | 2 | 0 | 4 |
 | [`StemDef::CreateMarkupMap`](enigmaxml-fields/StemDef.CreateMarkupMap.md) | `StemDef` | 3 | 3 | 0 | 0 | 0 |
 | [`PianoBraceBracketOptions::CreateMarkupMap`](enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md) | `PianoBraceBracketOptions` | 12 | 12 | 0 | 0 | 0 |
 | [`TieSpec::CreateMarkupMap`](enigmaxml-fields/TieSpec.CreateMarkupMap.md) | `TieSpec` | 34 | 34 | 0 | 0 | 0 |
@@ -641,7 +674,7 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | [`ETextBlock::CreateMarkupMap`](enigmaxml-fields/ETextBlock.CreateMarkupMap.md) | `ETextBlock` | 19 | 19 | 0 | 0 | 0 |
 | [`PageTextAssign::CreateMarkupMap`](enigmaxml-fields/PageTextAssign.CreateMarkupMap.md) | `PageTextAssign` | 15 | 15 | 0 | 0 | 0 |
 | [`MeasTextAssign::CreateMarkupMap`](enigmaxml-fields/MeasTextAssign.CreateMarkupMap.md) | `MeasTextAssign` | 7 | 7 | 0 | 0 | 0 |
-| [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) | `FinVector<short>` | 1 | 0 | 1 | 0 | 0 |
+| [`ILIST::CreateMarkupMap`](enigmaxml-fields/ILIST.CreateMarkupMap.md) | `FinVector<short>` | 1 | 1 | 0 | 0 | 0 |
 | [`RepeatBack::CreateMarkupMap`](enigmaxml-fields/RepeatBack.CreateMarkupMap.md) | `RepeatBack` | 13 | 13 | 0 | 0 | 0 |
 | [`TextOptions::CreateMarkupMap`](enigmaxml-fields/TextOptions.CreateMarkupMap.md) | `TextOptions` | 16 | 15 | 0 | 1 | 0 |
 | [`DrumLayoutPMMRef::CreateMarkupMap`](enigmaxml-fields/DrumLayoutPMMRef.CreateMarkupMap.md) | `DrumLayoutPMMRef` | 1 | 1 | 0 | 0 | 0 |
@@ -666,7 +699,7 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | [`FileAlias::CreateMarkupMap`](enigmaxml-fields/FileAlias.CreateMarkupMap.md) | `FileAlias` | 2 | 1 | 0 | 1 | 0 |
 | [`BeamChart::CreateMarkupMap`](enigmaxml-fields/BeamChart.CreateMarkupMap.md) | `BeamChart` | 2 | 2 | 0 | 0 | 0 |
 | [`HPTechniqueFilter::CreateMarkupMap`](enigmaxml-fields/HPTechniqueFilter.CreateMarkupMap.md) | `HPTechniqueFilter` | 1 | 0 | 0 | 1 | 0 |
-| [`SMP_OPTIONS::CreateMarkupMap`](enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md) | `SMP_OPTIONS` | 13 | 8 | 1 | 4 | 0 |
+| [`SMP_OPTIONS::CreateMarkupMap`](enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md) | `SMP_OPTIONS` | 13 | 9 | 0 | 4 | 0 |
 | [`LAYERATTS::CreateMarkupMap`](enigmaxml-fields/LAYERATTS.CreateMarkupMap.md) | `LAYERATTS` | 11 | 11 | 0 | 0 | 0 |
 | [`HENTRY::CreateMarkupMap`](enigmaxml-fields/HENTRY.CreateMarkupMap.md) | `HENTRY` | 42 | 41 | 0 | 1 | 0 |
 | [`BankInfo::CreateMarkupMap`](enigmaxml-fields/BankInfo.CreateMarkupMap.md) | `BankInfo` | 3 | 2 | 0 | 1 | 0 |
@@ -724,8 +757,8 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | [`FontOptions::CreateMarkupMap`](enigmaxml-fields/FontOptions.CreateMarkupMap.md) | `FontOptions` | 1 | 0 | 0 | 1 | 0 |
 | [`SSENTCNCTSTYLE::CreateMarkupMap`](enigmaxml-fields/SSENTCNCTSTYLE.CreateMarkupMap.md) | `SSENTCNCTSTYLE` | 3 | 3 | 0 | 0 | 0 |
 | [`SSCTLPTSTYLE::CreateMarkupMap`](enigmaxml-fields/SSCTLPTSTYLE.CreateMarkupMap.md) | `SSCTLPTSTYLE` | 3 | 3 | 0 | 0 | 0 |
-| [`SSENDPTADJ::CreateMarkupMap`](enigmaxml-fields/SSENDPTADJ.CreateMarkupMap.md) | `SSENDPTADJ` | 5 | 4 | 0 | 0 | 1 |
-| [`SSCTLPTADJ::CreateMarkupMap`](enigmaxml-fields/SSCTLPTADJ.CreateMarkupMap.md) | `SSCTLPTADJ` | 7 | 6 | 0 | 0 | 1 |
+| [`SSENDPTADJ::CreateMarkupMap`](enigmaxml-fields/SSENDPTADJ.CreateMarkupMap.md) | `SSENDPTADJ` | 5 | 4 | 1 | 0 | 0 |
+| [`SSCTLPTADJ::CreateMarkupMap`](enigmaxml-fields/SSCTLPTADJ.CreateMarkupMap.md) | `SSCTLPTADJ` | 7 | 6 | 1 | 0 | 0 |
 | [`SSENDPT::CreateMarkupMap`](enigmaxml-fields/SSENDPT.CreateMarkupMap.md) | `SSENDPT` | 4 | 4 | 0 | 0 | 0 |
 | [`SSTERMSEG::CreateMarkupMap`](enigmaxml-fields/SSTERMSEG.CreateMarkupMap.md) | `SSTERMSEG` | 4 | 0 | 0 | 4 | 0 |
 | [`SmartShape::CreateMarkupMap`](enigmaxml-fields/SmartShape.CreateMarkupMap.md) | `SmartShape` | 22 | 19 | 0 | 3 | 0 |
@@ -755,7 +788,7 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | [`GridGuideOptions::CreateMarkupMap`](enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md) | `GridGuideOptions` | 55 | 50 | 0 | 2 | 3 |
 | [`FCFretboard::CreateCellMarkupMap`](enigmaxml-fields/FCFretboard.CreateCellMarkupMap.md) | `FCFretCell` | 4 | 4 | 0 | 0 | 0 |
 | [`FCFretboard::CreateBarreMarkupMap`](enigmaxml-fields/FCFretboard.CreateBarreMarkupMap.md) | `FCFretBarre` | 3 | 3 | 0 | 0 | 0 |
-| [`FCFretboard::CreateMarkupMap`](enigmaxml-fields/FCFretboard.CreateMarkupMap.md) | `FCFretboard` | 9 | 7 | 0 | 2 | 0 |
+| [`FCFretboard::CreateMarkupMap`](enigmaxml-fields/FCFretboard.CreateMarkupMap.md) | `FCFretboard` | 9 | 7 | 2 | 0 | 0 |
 | [`MusicSymbolOptions::CreateMarkupMap`](enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md) | `MusicSymbolOptions` | 65 | 65 | 0 | 0 | 0 |
 | [`TABALTER::CreateMarkupMap`](enigmaxml-fields/TABALTER.CreateMarkupMap.md) | `TABALTER` | 2 | 2 | 0 | 0 | 0 |
 | [`BOOKMARK::CreateMarkupMap`](enigmaxml-fields/BOOKMARK.CreateMarkupMap.md) | `BOOKMARK` | 15 | 15 | 0 | 0 | 0 |
@@ -765,6 +798,30 @@ Each element's handler comes from `MarkupTagMap::MarkupTagMap()`. Its segment is
 | [`FCFretStyle::CreateMarkupMap`](enigmaxml-fields/FCFretStyle.CreateMarkupMap.md) | `FCFretStyle` | 25 | 21 | 2 | 2 | 0 |
 | [`StaffSize::CreateMarkupMap`](enigmaxml-fields/StaffSize.CreateMarkupMap.md) | `StaffSize` | 1 | 1 | 0 | 0 | 0 |
 | [`PageSpec::CreateMarkupMap`](enigmaxml-fields/PageSpec.CreateMarkupMap.md) | `PageSpec` | 9 | 9 | 0 | 0 | 0 |
+
+## Elements without a tag-to-setter map
+
+Handlers that reach no markup map within three calls, and what they do call within two.
+
+| Element | Handler | Evidence |
+| --- | --- | --- |
+| `blockText` | `TextsMarkupReader::CreateBlockText` | `TextsMarkupReader::CreateText`, `TextsMarkupReader::ConvertSpecialCharacters`, `edb::put_text` |
+| `bookmarkText` | `TextsMarkupReader::CreateBookmarkText` | `TextsMarkupReader::CreateText`, `TextsMarkupReader::ConvertSpecialCharacters`, `edb::put_text` |
+| `chorus` | `TextsMarkupReader::CreateChorusText` | `TextsMarkupReader::CreateText`, `TextsMarkupReader::ConvertSpecialCharacters`, `edb::put_text` |
+| `expression` | `TextsMarkupReader::CreateExpressionText` | `TextsMarkupReader::CreateText`, `TextsMarkupReader::ConvertSpecialCharacters`, `edb::put_text` |
+| `fileInfo` | `TextsMarkupReader::CreateFileInfoText` | `TextsMarkupReader::ConvertSpecialCharacters`, `TextsMarkupReader::GetFileInfoTextID`, `edb::put_text`, `edb::eDocList::put_text` |
+| `mapGroup` | `MappingsMarkupReader::CreateMappingsFromGroup` | `MappingsMarkupReader::MapGroupOutOfRange`, `MappingsMarkupReader::GetInstance`, `MappingsMarkupReader::AddToMoveMap`, `MappingsMarkupReader::AddToSwitchMap`, `MappingsMarkupReader::AddToEnumMap`, `MappingsMarkupReader::GetMoveMapForTag` |
+| `section` | `TextsMarkupReader::CreateSectionText` | `TextsMarkupReader::CreateText`, `TextsMarkupReader::ConvertSpecialCharacters`, `edb::put_text` |
+| `smartShapeText` | `TextsMarkupReader::CreateSmartShapeText` | `TextsMarkupReader::CreateText`, `TextsMarkupReader::ConvertSpecialCharacters`, `edb::put_text` |
+| `verse` | `TextsMarkupReader::CreateVerseText` | `TextsMarkupReader::CreateText`, `TextsMarkupReader::ConvertSpecialCharacters`, `edb::put_text` |
+
+## Maps no element reaches
+
+Tag-to-setter maps that no element handler or setter reaches in the static code, with the functions that reference their reader objects.
+
+| Map | Reader objects and their users |
+| --- | --- |
+| `TieControlPoint::CreateMarkupMap` | `0x102bbcb18`: `MarkupReaderForTagBase::PopulateMoveMapsForAllTags`, `__GLOBAL__sub_I_TieOptions.cpp` |
 
 ## Elements accepted with a part ID
 
@@ -817,8 +874,6 @@ Mapped fields that did not become annotations, with the reason.
 | `FC_HPTechnique_Data` | `0x12` | overlaps the field at +10 |
 | `FC_HPTechnique_Data` | `0x14` | overlaps the field at +10 |
 | `FC_HPTechnique_Data` | `0x16` | overlaps the field at +10 |
-| `FinVector<short>` | `0x8` | no class page |
-| `FinVector<short>` | `0x10` | no class page |
 | `FretboardSymbol` | `0x0` | the page's field there is 2 bytes, the setter stores 4 |
 | `GraceNoteOptions` | `0x0` | the page's field there is 8 bytes, the setter stores 2 |
 | `GraceNoteOptions` | `0x2` | overlaps the field at +0 |

@@ -28720,6 +28720,30 @@
  "FCFretInst": {
   "annotations": [
    {
+    "evidence": "Stored by FCFretInst::SetFret; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md",
+    "item": "field 0x0000",
+    "property": "type",
+    "value": "int16_t"
+   },
+   {
+    "evidence": "Stored by FCFretInst::SetFret; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md",
+    "item": "field 0x0000",
+    "property": "xml",
+    "value": "fret"
+   },
+   {
+    "evidence": "Stored by FCFretInst::SetFret; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md",
+    "item": "field 0x0002",
+    "property": "type",
+    "value": "int16_t"
+   },
+   {
+    "evidence": "Stored by FCFretInst::SetFret; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md",
+    "item": "field 0x0002",
+    "property": "xml",
+    "value": "fret"
+   },
+   {
     "evidence": "Stored by FCFretInst::SetNumFrets; see docs/enigmaxml-fields/FCFretInst.CreateMarkupMap.md",
     "item": "field 0x0004",
     "property": "type",
@@ -28773,7 +28797,7 @@
    {
     "name": "field_0x0000",
     "offset": "0x0",
-    "slot": true,
+    "slot": false,
     "source": "observed accesses",
     "type": "int16_t",
     "width": 2
@@ -28781,7 +28805,7 @@
    {
     "name": "field_0x0002",
     "offset": "0x2",
-    "slot": true,
+    "slot": false,
     "source": "observed accesses",
     "type": "int16_t",
     "width": 2
@@ -91928,30 +91952,6 @@
  "SMP_OPTIONS": {
   "annotations": [
    {
-    "evidence": "Stored by SMP_OPTIONS::SetAccomp; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md",
-    "item": "field 0x0008",
-    "property": "type",
-    "value": "int64_t"
-   },
-   {
-    "evidence": "Stored by SMP_OPTIONS::SetAccomp; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md",
-    "item": "field 0x0008",
-    "property": "xml",
-    "value": "accomp"
-   },
-   {
-    "evidence": "Stored by SMP_OPTIONS::SetAccomp; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md",
-    "item": "field 0x0010",
-    "property": "type",
-    "value": "int64_t"
-   },
-   {
-    "evidence": "Stored by SMP_OPTIONS::SetAccomp; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md",
-    "item": "field 0x0010",
-    "property": "xml",
-    "value": "accomp"
-   },
-   {
     "evidence": "Stored by SMP_OPTIONS::SetSoloStaff; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md",
     "item": "field 0x0082",
     "property": "type",
@@ -92013,7 +92013,7 @@
    {
     "name": "field_0x0008",
     "offset": "0x8",
-    "slot": false,
+    "slot": true,
     "source": "observed accesses",
     "type": "int64_t",
     "width": 8
@@ -92021,7 +92021,7 @@
    {
     "name": "field_0x0010",
     "offset": "0x10",
-    "slot": false,
+    "slot": true,
     "source": "observed accesses",
     "type": "int64_t",
     "width": 8

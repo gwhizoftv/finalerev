@@ -4,7 +4,7 @@
 
 Map value type: `void (*)(edb::MusicSharingLinkage&, MarkupElement const&)`. Built at `0x1006f6bf8`; stored in `0x102bc4068`.
 
-Read for: `flagOptions`, `musicSharingLinkage`.
+Read for: `musicSharingLinkage`.
 
 | Tag | Setter | Status | Offset | Width | Bits | Type | Conversion | Path | Writer | Evidence |
 | --- | --- | --- | ---: | ---: | --- | --- | --- | --- | --- | --- |

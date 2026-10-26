@@ -4,7 +4,7 @@
 
 Map value type: `void (*)(FCFretStyle&, MarkupElement const&)`. Built at `0x100ac2a14`; stored in `0x102bc8050`.
 
-Read for: `staffSize`, `fretStyle`, `pageSpec`.
+Read for: `fretStyle`.
 
 | Tag | Setter | Status | Offset | Width | Bits | Type | Conversion | Path | Writer | Evidence |
 | --- | --- | --- | ---: | ---: | --- | --- | --- | --- | --- | --- |
