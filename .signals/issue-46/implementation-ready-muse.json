@@ -1,0 +1,23 @@
+{
+  "protocolVersion": 1,
+  "issue": 46,
+  "issueSessionId": "issue-46:bc2e33d36e63b0af85702bf5eecf5397184266cc",
+  "agent": "muse",
+  "inputSetHash": "bfe530269ec6a82c01f2f9d6d91f76d01b44fa06846501228aff56aa673d16e1",
+  "artifact": "implementation-ready",
+  "implementationCommitSha": "f639723ef2e75ef46d06fe83f8a813497e929e33",
+  "scopeHash": "40f7271032f723b7e1c5be5d4775974ba15dcde2d3d9bf4daa689ce266fb5e6c",
+  "approvedPaths": [
+    "THIRD-PARTY-NOTICES.md",
+    "docs/OPENMUSX-EVALUATION.md",
+    "docs/THIRD-PARTY.md",
+    "docs/openmusx-evaluation/evidence.json",
+    "scripts/finale-gui.mjs",
+    "scripts/openmusx-evaluation.py",
+    "scripts/test_openmusx_evaluation.py",
+    "tools/openmusx-evaluation/CMakeLists.txt",
+    "tools/openmusx-evaluation/dependencies.json",
+    "tools/openmusx-evaluation/offline.sb",
+    "tools/openmusx-evaluation/probe.cpp"
+  ]
+}
