@@ -12,39 +12,92 @@
 | Declared in the header | 49 functions; 0 commented out with a reason | |
 | Fields | 26 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 47 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 50 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int32_t` — Stored by RepeatOptions::SetBracketHeight; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0000 xml: `bracketHeight` — Stored by RepeatOptions::SetBracketHeight; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by RepeatOptions::SetMaxPasses; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0004 xml: `maxPasses` — Stored by RepeatOptions::SetMaxPasses; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by RepeatOptions::SetAddPeriod; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0006 xml: `addPeriod` — Stored by RepeatOptions::SetAddPeriod; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by RepeatOptions::SetThickLineWidth; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0008 xml: `thickLineWidth` — Stored by RepeatOptions::SetThickLineWidth; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by RepeatOptions::SetThinLineWidth; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x000a xml: `thinLineWidth` — Stored by RepeatOptions::SetThinLineWidth; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by RepeatOptions::SetLineSpace; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x000c xml: `lineSpace` — Stored by RepeatOptions::SetLineSpace; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by RepeatOptions::SetBackToBackStyle; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x000e xml: `backToBackStyle` — Stored by RepeatOptions::SetBackToBackStyle; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0010 type: `int32_t` — Stored by RepeatOptions::SetForwardDotHPos; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0010 xml: `forwardDotHPos` — Stored by RepeatOptions::SetForwardDotHPos; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0014 type: `int32_t` — Stored by RepeatOptions::SetBackwardDotHPos; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0014 xml: `backwardDotHPos` — Stored by RepeatOptions::SetBackwardDotHPos; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0018 type: `int32_t` — Stored by RepeatOptions::SetUpperDotVPos; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0018 xml: `upperDotVPos` — Stored by RepeatOptions::SetUpperDotVPos; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x001c type: `int32_t` — Stored by RepeatOptions::SetLowerDotVPos; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x001c xml: `lowerDotVPos` — Stored by RepeatOptions::SetLowerDotVPos; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0020 type: `int16_t` — Stored by RepeatOptions::SetWingStyle; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0020 xml: `wingStyle` — Stored by RepeatOptions::SetWingStyle; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0022 type: `int16_t` — Stored by RepeatOptions::SetBracketLineWidth; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0022 xml: `bracketLineWidth` — Stored by RepeatOptions::SetBracketLineWidth; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0024 type: `int32_t` — Stored by RepeatOptions::SetAfterClefSpace; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0024 xml: `afterClefSpace` — Stored by RepeatOptions::SetAfterClefSpace; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0028 type: `int32_t` — Stored by RepeatOptions::SetAfterKeySpace; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0028 xml: `afterKeySpace` — Stored by RepeatOptions::SetAfterKeySpace; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x002c type: `int32_t` — Stored by RepeatOptions::SetAfterTimeSpace; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x002c xml: `afterTimeSpace` — Stored by RepeatOptions::SetAfterTimeSpace; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0030 type: `int32_t` — Stored by RepeatOptions::SetBracketHookLen; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0030 xml: `bracketHookLen` — Stored by RepeatOptions::SetBracketHookLen; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0034 type: `int32_t` — Stored by RepeatOptions::SetBracketStartInset; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0034 xml: `bracketStartInset` — Stored by RepeatOptions::SetBracketStartInset; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0038 type: `int32_t` — Stored by RepeatOptions::SetBracketEndInset; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0038 xml: `bracketEndInset` — Stored by RepeatOptions::SetBracketEndInset; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x003c type: `int32_t` — Stored by RepeatOptions::SetBracketTextHPos; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x003c xml: `bracketTextHPos` — Stored by RepeatOptions::SetBracketTextHPos; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0040 type: `int32_t` — Stored by RepeatOptions::SetBracketTextVPos; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0040 xml: `bracketTextVPos` — Stored by RepeatOptions::SetBracketTextVPos; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0044 type: `int32_t` — Stored by RepeatOptions::SetBracketEndHookLen; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0044 xml: `bracketEndHookLen` — Stored by RepeatOptions::SetBracketEndHookLen; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0048 type: `int16_t` — Stored by RepeatOptions::SetBracketEndAnchorThinLine; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x0048 xml: `bracketEndAnchorThinLine` — Stored by RepeatOptions::SetBracketEndAnchorThinLine; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x004a type: `int16_t` — Stored by RepeatOptions::SetShowOnTopStaffOnly; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x004a xml: `showOnTopStaffOnly` — Stored by RepeatOptions::SetShowOnTopStaffOnly; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x004c type: `int16_t` — Stored by RepeatOptions::SetShowOnStaffListNumber; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
+- field 0x004c xml: `showOnStaffListNumber` — Stored by RepeatOptions::SetShowOnStaffListNumber; see docs/enigmaxml-fields/RepeatOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 4 | read 4×1; write 4×4; write 16×1 | 5 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×5; write 2×5 | 6 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×2; write 8×2 | 5 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; write 2×1; write 4×1 | 3 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 4 | read 4×2; read 8×1; write 4×2; write 16×3; write 32×1 | 8 | `int32_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0014` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0018` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001c` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x001c` **slot** | observed accesses |
-| `0x0020` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
-| `0x0022` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
-| `0x0024` | 4 | read 4×1; write 4×1; write 16×3 | 5 | `int32_t` **slot** | `field_0x0024` **slot** | observed accesses |
-| `0x0028` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0028` **slot** | observed accesses |
-| `0x002c` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x002c` **slot** | observed accesses |
-| `0x0030` | 4 | read 4×1; write 4×1; write 32×1 | 3 | `int32_t` **slot** | `field_0x0030` **slot** | observed accesses |
-| `0x0034` | 4 | read 4×1; write 4×1; write 16×3 | 5 | `int32_t` **slot** | `field_0x0034` **slot** | observed accesses |
-| `0x0038` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0038` **slot** | observed accesses |
-| `0x003c` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x003c` **slot** | observed accesses |
-| `0x0040` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0040` **slot** | observed accesses |
-| `0x0044` | 4 | read 4×1; write 4×3; write 8×1 | 5 | `int32_t` **slot** | `field_0x0044` **slot** | observed accesses |
-| `0x0048` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0048` **slot** | observed accesses |
-| `0x004a` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x004a` **slot** | observed accesses |
-| `0x004c` | 2 | read 2×2; write 2×5 | 6 | `int16_t` **slot** | `field_0x004c` **slot** | observed accesses |
+| `0x0000` | 4 | read 4×1; write 4×4; write 16×1 | 5 | `int32_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `bracketHeight` |
+| `0x0004` | 2 | read 2×5; write 2×5 | 6 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `maxPasses` |
+| `0x0006` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `addPeriod` |
+| `0x0008` | 2 | read 2×1; write 2×2; write 8×2 | 5 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `thickLineWidth` |
+| `0x000a` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `thinLineWidth` |
+| `0x000c` | 2 | read 2×1; write 2×1; write 4×1 | 3 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `lineSpace` |
+| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `backToBackStyle` |
+| `0x0010` | 4 | read 4×2; read 8×1; write 4×2; write 16×3; write 32×1 | 8 | `int32_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `forwardDotHPos` |
+| `0x0014` | 4 | read 4×2; write 4×2 | 4 | `int32_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `backwardDotHPos` |
+| `0x0018` | 4 | read 4×2; write 4×2 | 4 | `int32_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `upperDotVPos` |
+| `0x001c` | 4 | read 4×2; write 4×2 | 4 | `int32_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `lowerDotVPos` |
+| `0x0020` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `wingStyle` |
+| `0x0022` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x0022` **slot** | observed accesses; EnigmaXML `bracketLineWidth` |
+| `0x0024` | 4 | read 4×1; write 4×1; write 16×3 | 5 | `int32_t` | `field_0x0024` **slot** | observed accesses; EnigmaXML `afterClefSpace` |
+| `0x0028` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x0028` **slot** | observed accesses; EnigmaXML `afterKeySpace` |
+| `0x002c` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x002c` **slot** | observed accesses; EnigmaXML `afterTimeSpace` |
+| `0x0030` | 4 | read 4×1; write 4×1; write 32×1 | 3 | `int32_t` | `field_0x0030` **slot** | observed accesses; EnigmaXML `bracketHookLen` |
+| `0x0034` | 4 | read 4×1; write 4×1; write 16×3 | 5 | `int32_t` | `field_0x0034` **slot** | observed accesses; EnigmaXML `bracketStartInset` |
+| `0x0038` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x0038` **slot** | observed accesses; EnigmaXML `bracketEndInset` |
+| `0x003c` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x003c` **slot** | observed accesses; EnigmaXML `bracketTextHPos` |
+| `0x0040` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x0040` **slot** | observed accesses; EnigmaXML `bracketTextVPos` |
+| `0x0044` | 4 | read 4×1; write 4×3; write 8×1 | 5 | `int32_t` | `field_0x0044` **slot** | observed accesses; EnigmaXML `bracketEndHookLen` |
+| `0x0048` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0048` **slot** | observed accesses; EnigmaXML `bracketEndAnchorThinLine` |
+| `0x004a` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x004a` **slot** | observed accesses; EnigmaXML `showOnTopStaffOnly` |
+| `0x004c` | 2 | read 2×2; write 2×5 | 6 | `int16_t` | `field_0x004c` **slot** | observed accesses; EnigmaXML `showOnStaffListNumber` |
 | `0x0050` | 4 | write 4×1 | 1 | `int32_t` **slot** | `field_0x0050` **slot** | observed accesses |
 
 ## Functions
@@ -171,31 +224,31 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class RepeatOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int32_t field_0x0010;  // +0x10, 4 bytes, observed accesses
-    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses
-    int32_t field_0x0018;  // +0x18, 4 bytes, observed accesses
-    int32_t field_0x001c;  // +0x1c, 4 bytes, observed accesses
-    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
-    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses
-    int32_t field_0x0024;  // +0x24, 4 bytes, observed accesses
-    int32_t field_0x0028;  // +0x28, 4 bytes, observed accesses
-    int32_t field_0x002c;  // +0x2c, 4 bytes, observed accesses
-    int32_t field_0x0030;  // +0x30, 4 bytes, observed accesses
-    int32_t field_0x0034;  // +0x34, 4 bytes, observed accesses
-    int32_t field_0x0038;  // +0x38, 4 bytes, observed accesses
-    int32_t field_0x003c;  // +0x3c, 4 bytes, observed accesses
-    int32_t field_0x0040;  // +0x40, 4 bytes, observed accesses
-    int32_t field_0x0044;  // +0x44, 4 bytes, observed accesses
-    int16_t field_0x0048;  // +0x48, 2 bytes, observed accesses
-    int16_t field_0x004a;  // +0x4a, 2 bytes, observed accesses
-    int16_t field_0x004c;  // +0x4c, 2 bytes, observed accesses
+    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses; EnigmaXML bracketHeight
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML maxPasses
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML addPeriod
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML thickLineWidth
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML thinLineWidth
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML lineSpace
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML backToBackStyle
+    int32_t field_0x0010;  // +0x10, 4 bytes, observed accesses; EnigmaXML forwardDotHPos
+    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses; EnigmaXML backwardDotHPos
+    int32_t field_0x0018;  // +0x18, 4 bytes, observed accesses; EnigmaXML upperDotVPos
+    int32_t field_0x001c;  // +0x1c, 4 bytes, observed accesses; EnigmaXML lowerDotVPos
+    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses; EnigmaXML wingStyle
+    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses; EnigmaXML bracketLineWidth
+    int32_t field_0x0024;  // +0x24, 4 bytes, observed accesses; EnigmaXML afterClefSpace
+    int32_t field_0x0028;  // +0x28, 4 bytes, observed accesses; EnigmaXML afterKeySpace
+    int32_t field_0x002c;  // +0x2c, 4 bytes, observed accesses; EnigmaXML afterTimeSpace
+    int32_t field_0x0030;  // +0x30, 4 bytes, observed accesses; EnigmaXML bracketHookLen
+    int32_t field_0x0034;  // +0x34, 4 bytes, observed accesses; EnigmaXML bracketStartInset
+    int32_t field_0x0038;  // +0x38, 4 bytes, observed accesses; EnigmaXML bracketEndInset
+    int32_t field_0x003c;  // +0x3c, 4 bytes, observed accesses; EnigmaXML bracketTextHPos
+    int32_t field_0x0040;  // +0x40, 4 bytes, observed accesses; EnigmaXML bracketTextVPos
+    int32_t field_0x0044;  // +0x44, 4 bytes, observed accesses; EnigmaXML bracketEndHookLen
+    int16_t field_0x0048;  // +0x48, 2 bytes, observed accesses; EnigmaXML bracketEndAnchorThinLine
+    int16_t field_0x004a;  // +0x4a, 2 bytes, observed accesses; EnigmaXML showOnTopStaffOnly
+    int16_t field_0x004c;  // +0x4c, 2 bytes, observed accesses; EnigmaXML showOnStaffListNumber
     uint8_t unknown_0x004e[2];
     int32_t field_0x0050;  // +0x50, 4 bytes, observed accesses
     // Constructors and destructor.

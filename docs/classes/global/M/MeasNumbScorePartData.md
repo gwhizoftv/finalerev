@@ -12,9 +12,36 @@
 | Declared in the header | 54 functions; 0 commented out with a reason | |
 | Fields | 23 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 24 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0042 type: `int16_t` — Stored by MeasNumbScorePartData::SetStartXdisp; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x0042 xml: `startXdisp` — Stored by MeasNumbScorePartData::SetStartXdisp; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x0044 type: `int16_t` — Stored by MeasNumbScorePartData::SetStartYdisp; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x0044 xml: `startYdisp` — Stored by MeasNumbScorePartData::SetStartYdisp; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x0046 type: `int16_t` — Stored by MeasNumbScorePartData::SetMultipleXdisp; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x0046 xml: `multipleXdisp` — Stored by MeasNumbScorePartData::SetMultipleXdisp; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x0048 type: `int16_t` — Stored by MeasNumbScorePartData::SetMultipleYdisp; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x0048 xml: `multipleYdisp` — Stored by MeasNumbScorePartData::SetMultipleYdisp; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x004a type: `int16_t` — Stored by MeasNumbScorePartData::SetMmRestXdisp; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x004a xml: `mmRestXdisp` — Stored by MeasNumbScorePartData::SetMmRestXdisp; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x004c type: `int16_t` — Stored by MeasNumbScorePartData::SetMmRestYdisp; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x004c xml: `mmRestYdisp` — Stored by MeasNumbScorePartData::SetMmRestYdisp; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x004e type: `uint32_t` — Stored by MeasNumbScorePartData::SetLeftMmBracketChar; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x004e xml: `leftMmBracketChar` — Stored by MeasNumbScorePartData::SetLeftMmBracketChar; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x0052 type: `uint32_t` — Stored by MeasNumbScorePartData::SetRightMmBracketChar; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x0052 xml: `rightMmBracketChar` — Stored by MeasNumbScorePartData::SetRightMmBracketChar; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x0056 type: `int16_t` — Stored by MeasNumbScorePartData::SetStartWith; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x0056 xml: `startWith` — Stored by MeasNumbScorePartData::SetStartWith; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x0058 type: `int16_t` — Stored by MeasNumbScorePartData::SetIncidence; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x0058 xml: `incidence` — Stored by MeasNumbScorePartData::SetIncidence; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x005a type: `int16_t` — Stored by MeasNumbScorePartData::SetExceptFirstMeas, MeasNumbScorePartData::SetExcludeOthers, MeasNumbScorePartData::SetMmRestAlign …; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x005a xml: `exceptFirstMeas[0x100], excludeOthers[0x8000], mmRestAlign[0x30], mmRestRange[0x200], mmRestRangeForce[0x400], multipleAlign[0xc], multipleOf[0x80], showOnBottom[0x4000], showOnTop[0x2000], startAlign[0x3], startOfLine[0x40], useMultipleEncl[0x1000], useStartEncl[0x800]` — Stored by MeasNumbScorePartData::SetExceptFirstMeas, MeasNumbScorePartData::SetExcludeOthers, MeasNumbScorePartData::SetMmRestAlign …; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x005c type: `int16_t` — Stored by MeasNumbScorePartData::SetBreakMmRest, MeasNumbScorePartData::SetMmRestJustify, MeasNumbScorePartData::SetMultipleJustify …; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
+- field 0x005c xml: `breakMmRest[0x1], mmRestJustify[0xc0], multipleJustify[0x30], startJustify[0xc]` — Stored by MeasNumbScorePartData::SetBreakMmRest, MeasNumbScorePartData::SetMmRestJustify, MeasNumbScorePartData::SetMultipleJustify …; see docs/enigmaxml-fields/MeasNumbScorePartData.CreateMarkupMap.md
 
 ## Fields
 
@@ -31,18 +58,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | `0x0010` | 2 | write 2×1 | 1 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
 | `0x0022` | 8 | read 8×1; write 8×1 | 2 | `int64_t` **slot** | `field_0x0022` **slot** | observed accesses |
 | `0x003a` | 8 | read 8×1; write 8×1 | 2 | `int64_t` **slot** | `field_0x003a` **slot** | observed accesses |
-| `0x0042` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` **slot** | `field_0x0042` **slot** | observed accesses |
-| `0x0044` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0044` **slot** | observed accesses |
-| `0x0046` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0046` **slot** | observed accesses |
-| `0x0048` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0048` **slot** | observed accesses |
-| `0x004a` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x004a` **slot** | observed accesses |
-| `0x004c` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x004c` **slot** | observed accesses |
-| `0x004e` | 4 | read 4×1; write 4×2; write 8×1 | 3 | `int32_t` **slot** | `field_0x004e` **slot** | observed accesses |
-| `0x0052` | 4 | read 4×1; write 4×2 | 3 | `int32_t` **slot** | `field_0x0052` **slot** | observed accesses |
-| `0x0056` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` **slot** | `field_0x0056` **slot** | observed accesses |
-| `0x0058` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0058` **slot** | observed accesses |
-| `0x005a` | 2 | read 2×28; write 2×13 | 19 | `int16_t` **slot** | `field_0x005a` **slot** | observed accesses |
-| `0x005c` | 2 | read 2×10; write 2×5 | 10 | `int16_t` **slot** | `field_0x005c` **slot** | observed accesses |
+| `0x0042` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` | `field_0x0042` **slot** | observed accesses; EnigmaXML `startXdisp` |
+| `0x0044` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0044` **slot** | observed accesses; EnigmaXML `startYdisp` |
+| `0x0046` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0046` **slot** | observed accesses; EnigmaXML `multipleXdisp` |
+| `0x0048` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0048` **slot** | observed accesses; EnigmaXML `multipleYdisp` |
+| `0x004a` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x004a` **slot** | observed accesses; EnigmaXML `mmRestXdisp` |
+| `0x004c` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x004c` **slot** | observed accesses; EnigmaXML `mmRestYdisp` |
+| `0x004e` | 4 | read 4×1; write 4×2; write 8×1 | 3 | `uint32_t` | `field_0x004e` **slot** | observed accesses; EnigmaXML `leftMmBracketChar` |
+| `0x0052` | 4 | read 4×1; write 4×2 | 3 | `uint32_t` | `field_0x0052` **slot** | observed accesses; EnigmaXML `rightMmBracketChar` |
+| `0x0056` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` | `field_0x0056` **slot** | observed accesses; EnigmaXML `startWith` |
+| `0x0058` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0058` **slot** | observed accesses; EnigmaXML `incidence` |
+| `0x005a` | 2 | read 2×28; write 2×13 | 19 | `int16_t` | `field_0x005a` **slot** | observed accesses; EnigmaXML `exceptFirstMeas[0x100], excludeOthers[0x8000], mmRestAlign[0x30], mmRestRange[0x200], mmRestRangeForce[0x400], multipleAlign[0xc], multipleOf[0x80], showOnBottom[0x4000], showOnTop[0x2000], startAlign[0x3], startOfLine[0x40], useMultipleEncl[0x1000], useStartEncl[0x800]` |
+| `0x005c` | 2 | read 2×10; write 2×5 | 10 | `int16_t` | `field_0x005c` **slot** | observed accesses; EnigmaXML `breakMmRest[0x1], mmRestJustify[0xc0], multipleJustify[0x30], startJustify[0xc]` |
 
 ## Functions
 
@@ -141,18 +168,18 @@ public:
     int64_t field_0x0022;  // +0x22, 8 bytes, observed accesses
     uint8_t unknown_0x002a[16];
     int64_t field_0x003a;  // +0x3a, 8 bytes, observed accesses
-    int16_t field_0x0042;  // +0x42, 2 bytes, observed accesses
-    int16_t field_0x0044;  // +0x44, 2 bytes, observed accesses
-    int16_t field_0x0046;  // +0x46, 2 bytes, observed accesses
-    int16_t field_0x0048;  // +0x48, 2 bytes, observed accesses
-    int16_t field_0x004a;  // +0x4a, 2 bytes, observed accesses
-    int16_t field_0x004c;  // +0x4c, 2 bytes, observed accesses
-    int32_t field_0x004e;  // +0x4e, 4 bytes, observed accesses
-    int32_t field_0x0052;  // +0x52, 4 bytes, observed accesses
-    int16_t field_0x0056;  // +0x56, 2 bytes, observed accesses
-    int16_t field_0x0058;  // +0x58, 2 bytes, observed accesses
-    int16_t field_0x005a;  // +0x5a, 2 bytes, observed accesses
-    int16_t field_0x005c;  // +0x5c, 2 bytes, observed accesses
+    int16_t field_0x0042;  // +0x42, 2 bytes, observed accesses; EnigmaXML startXdisp
+    int16_t field_0x0044;  // +0x44, 2 bytes, observed accesses; EnigmaXML startYdisp
+    int16_t field_0x0046;  // +0x46, 2 bytes, observed accesses; EnigmaXML multipleXdisp
+    int16_t field_0x0048;  // +0x48, 2 bytes, observed accesses; EnigmaXML multipleYdisp
+    int16_t field_0x004a;  // +0x4a, 2 bytes, observed accesses; EnigmaXML mmRestXdisp
+    int16_t field_0x004c;  // +0x4c, 2 bytes, observed accesses; EnigmaXML mmRestYdisp
+    uint32_t field_0x004e;  // +0x4e, 4 bytes, observed accesses; EnigmaXML leftMmBracketChar
+    uint32_t field_0x0052;  // +0x52, 4 bytes, observed accesses; EnigmaXML rightMmBracketChar
+    int16_t field_0x0056;  // +0x56, 2 bytes, observed accesses; EnigmaXML startWith
+    int16_t field_0x0058;  // +0x58, 2 bytes, observed accesses; EnigmaXML incidence
+    int16_t field_0x005a;  // +0x5a, 2 bytes, observed accesses; EnigmaXML exceptFirstMeas[0x100], excludeOthers[0x8000], mmRestAlign[0x30], mmRestRange[0x200], mmRestRangeForce[0x400], multipleAlign[0xc], multipleOf[0x80], showOnBottom[0x4000], showOnTop[0x2000], startAlign[0x3], startOfLine[0x40], useMultipleEncl[0x1000], useStartEncl[0x800]
+    int16_t field_0x005c;  // +0x5c, 2 bytes, observed accesses; EnigmaXML breakMmRest[0x1], mmRestJustify[0xc0], multipleJustify[0x30], startJustify[0xc]
     // Constructors and destructor.
     MeasNumbScorePartData(MeasNumbScorePartData_Fin2010b23 const& a1);
     // Methods.

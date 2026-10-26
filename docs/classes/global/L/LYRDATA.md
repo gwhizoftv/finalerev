@@ -12,21 +12,38 @@
 | Declared in the header | 33 functions; 0 commented out with a reason | |
 | Fields | 10 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 5 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 14 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by LYRDATA::SetLyricNumber; see docs/enigmaxml-fields/LYRDATA.CreateMarkupMap.md
+- field 0x0000 xml: `lyricNumber[0xfff]` — Stored by LYRDATA::SetLyricNumber; see docs/enigmaxml-fields/LYRDATA.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by LYRDATA::SetSyll; see docs/enigmaxml-fields/LYRDATA.CreateMarkupMap.md
+- field 0x0002 xml: `syll` — Stored by LYRDATA::SetSyll; see docs/enigmaxml-fields/LYRDATA.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by LYRDATA::SetHorzOff; see docs/enigmaxml-fields/LYRDATA.CreateMarkupMap.md
+- field 0x0004 xml: `horzOff` — Stored by LYRDATA::SetHorzOff; see docs/enigmaxml-fields/LYRDATA.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by LYRDATA::SetVertOff; see docs/enigmaxml-fields/LYRDATA.CreateMarkupMap.md
+- field 0x0006 xml: `vertOff` — Stored by LYRDATA::SetVertOff; see docs/enigmaxml-fields/LYRDATA.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by LYRDATA::SetWext; see docs/enigmaxml-fields/LYRDATA.CreateMarkupMap.md
+- field 0x0008 xml: `wext` — Stored by LYRDATA::SetWext; see docs/enigmaxml-fields/LYRDATA.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by LYRDATA::SetFloatingHorzOff; see docs/enigmaxml-fields/LYRDATA.CreateMarkupMap.md
+- field 0x000a xml: `floatingHorzOff` — Stored by LYRDATA::SetFloatingHorzOff; see docs/enigmaxml-fields/LYRDATA.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by LYRDATA::SetDisplayVerseNum; see docs/enigmaxml-fields/LYRDATA.CreateMarkupMap.md
+- field 0x000c xml: `displayVerseNum[0x8000]` — Stored by LYRDATA::SetDisplayVerseNum; see docs/enigmaxml-fields/LYRDATA.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×2; write 2×1; write 16×1 | 3 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×2; write 2×1 | 2 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×2; write 2×1; write 16×1 | 3 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `lyricNumber[0xfff]` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `syll` |
+| `0x0004` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `horzOff` |
+| `0x0006` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `vertOff` |
+| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `wext` |
+| `0x000a` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `floatingHorzOff` |
+| `0x000c` | 2 | read 2×2; write 2×1 | 2 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `displayVerseNum[0x8000]` |
 | `0x0010` | 4 | write 4×1 | 1 | `int32_t` **slot** | `field_0x0010` **slot** | observed accesses |
 | `0x0078` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0078` **slot** | observed accesses |
 | `0x0084` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0084` **slot** | observed accesses |
@@ -97,13 +114,13 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class LYRDATA {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML lyricNumber[0xfff]
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML syll
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML horzOff
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML vertOff
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML wext
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML floatingHorzOff
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML displayVerseNum[0x8000]
     uint8_t unknown_0x000e[2];
     int32_t field_0x0010;  // +0x10, 4 bytes, observed accesses
     uint8_t unknown_0x0014[100];

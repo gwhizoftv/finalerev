@@ -5,43 +5,84 @@
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 36, constructor 4, operator 1 |
-| Size | not recorded; observed fields reach 160 bytes | |
+| Size | not recorded; observed fields reach 170 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
 | Functions | 39 in 1 file range | [463](../../../source-files/463-LyricOptions.cpp.md) (39) |
 | Declared in the header | 39 functions; 0 commented out with a reason | |
-| Fields | 22 written in the header | loads and stores through the first argument in this class's functions |
+| Fields | 23 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 11 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 37 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `uint32_t` — Stored by LyricOptions::SetHyphenChar; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0000 xml: `hyphenChar` — Stored by LyricOptions::SetHyphenChar; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0004 type: `int32_t` — Stored by LyricOptions::SetMaxHyphenSeparation; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0004 xml: `maxHyphenSeparation` — Stored by LyricOptions::SetMaxHyphenSeparation; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by LyricOptions::SetWordExtVertOffset; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0008 xml: `wordExtVertOffset` — Stored by LyricOptions::SetWordExtVertOffset; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by LyricOptions::SetWordExtHorzOffset; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x000a xml: `wordExtHorzOffset` — Stored by LyricOptions::SetWordExtHorzOffset; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by LyricOptions::SetUseSmartWordExtensions; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x000c xml: `useSmartWordExtensions` — Stored by LyricOptions::SetUseSmartWordExtensions; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by LyricOptions::SetUseAltHyphenFont; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x000e xml: `useAltHyphenFont` — Stored by LyricOptions::SetUseAltHyphenFont; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by LyricOptions::SetUseSmartHyphens; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0016 xml: `useSmartHyphens` — Stored by LyricOptions::SetUseSmartHyphens; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by LyricOptions::SetSmartHyphenStart; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0018 xml: `smartHyphenStart` — Stored by LyricOptions::SetSmartHyphenStart; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by LyricOptions::SetWordExtNeedUnderscore; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x001a xml: `wordExtNeedUnderscore` — Stored by LyricOptions::SetWordExtNeedUnderscore; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x001c type: `int16_t` — Stored by LyricOptions::SetWordExtMinLength; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x001c xml: `wordExtMinLength` — Stored by LyricOptions::SetWordExtMinLength; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x001e type: `int16_t` — Stored by LyricOptions::SetWordExtOffsetToNotehead; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x001e xml: `wordExtOffsetToNotehead` — Stored by LyricOptions::SetWordExtOffsetToNotehead; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0020 type: `int16_t` — Stored by LyricOptions::SetLyricUseEdgePunctuation; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0020 xml: `lyricUseEdgePunctuation` — Stored by LyricOptions::SetLyricUseEdgePunctuation; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0022 type: `int16_t` — Stored by LyricOptions::SetShowAutoNumbersOnVerses; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0022 xml: `showAutoNumbersOnVerses` — Stored by LyricOptions::SetShowAutoNumbersOnVerses; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0024 type: `int16_t` — Stored by LyricOptions::SetShowAutoNumbersOnChoruses; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0024 xml: `showAutoNumbersOnChoruses` — Stored by LyricOptions::SetShowAutoNumbersOnChoruses; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0026 type: `int16_t` — Stored by LyricOptions::SetShowAutoNumbersOnSections; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0026 xml: `showAutoNumbersOnSections` — Stored by LyricOptions::SetShowAutoNumbersOnSections; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0028 type: `int16_t` — Stored by LyricOptions::SetLyricAutoNumType; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x0028 xml: `lyricAutoNumType` — Stored by LyricOptions::SetLyricAutoNumType; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x002a type: `int16_t` — Stored by LyricOptions::SetWordExtLineWidth; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x002a xml: `wordExtLineWidth` — Stored by LyricOptions::SetWordExtLineWidth; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x00a6 width: `4` — Stored by LyricOptions::SetLyricPunctuationToIgnore; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x00a6 type: `int32_t` — Stored by LyricOptions::SetLyricPunctuationToIgnore; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
+- field 0x00a6 xml: `lyricPunctuationToIgnore` — Stored by LyricOptions::SetLyricPunctuationToIgnore; see docs/enigmaxml-fields/LyricOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 4 | read 4×1; write 4×3; write 8×3 | 6 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0004` | 4 | read 4×1; write 4×1; write 16×2 | 4 | `int32_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×3; write 8×1 | 5 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
+| `0x0000` | 4 | read 4×1; write 4×3; write 8×3 | 6 | `uint32_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `hyphenChar` |
+| `0x0004` | 4 | read 4×1; write 4×1; write 16×2 | 4 | `int32_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `maxHyphenSeparation` |
+| `0x0008` | 2 | read 2×1; write 2×3; write 8×1 | 5 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `wordExtVertOffset` |
+| `0x000a` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `wordExtHorzOffset` |
+| `0x000c` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `useSmartWordExtensions` |
+| `0x000e` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `useAltHyphenFont` |
 | `0x0010` | 4 | read 2×3; read 8×1; write 4×4 | 7 | `int32_t` **slot** | `field_0x0010` **slot** | observed accesses |
 | `0x0014` | 2 | read 2×2; write 2×4; write 16×2 | 6 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×1; write 2×3; write 8×1 | 5 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001c` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
-| `0x001e` | 2 | read 2×1; write 2×2; write 8×2 | 5 | `int16_t` **slot** | `field_0x001e` **slot** | observed accesses |
-| `0x0020` | 2 | read 2×1; write 2×1; write 8×1; write 16×2 | 5 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
-| `0x0022` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
-| `0x0024` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0024` **slot** | observed accesses |
-| `0x0026` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0026` **slot** | observed accesses |
-| `0x0028` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x0028` **slot** | observed accesses |
-| `0x002a` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x002a` **slot** | observed accesses |
+| `0x0016` | 2 | read 2×1; write 2×3; write 8×1 | 5 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `useSmartHyphens` |
+| `0x0018` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `smartHyphenStart` |
+| `0x001a` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `wordExtNeedUnderscore` |
+| `0x001c` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `wordExtMinLength` |
+| `0x001e` | 2 | read 2×1; write 2×2; write 8×2 | 5 | `int16_t` | `field_0x001e` **slot** | observed accesses; EnigmaXML `wordExtOffsetToNotehead` |
+| `0x0020` | 2 | read 2×1; write 2×1; write 8×1; write 16×2 | 5 | `int16_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `lyricUseEdgePunctuation` |
+| `0x0022` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0022` **slot** | observed accesses; EnigmaXML `showAutoNumbersOnVerses` |
+| `0x0024` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0024` **slot** | observed accesses; EnigmaXML `showAutoNumbersOnChoruses` |
+| `0x0026` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0026` **slot** | observed accesses; EnigmaXML `showAutoNumbersOnSections` |
+| `0x0028` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x0028` **slot** | observed accesses; EnigmaXML `lyricAutoNumType` |
+| `0x002a` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x002a` **slot** | observed accesses; EnigmaXML `wordExtLineWidth` |
 | `0x0058` | 8 | write 8×1; write 16×1 | 2 | `int64_t` **slot** | `field_0x0058` **slot** | observed accesses |
 | `0x0096` | 8 | write 8×2 | 2 | `int64_t` **slot** | `field_0x0096` **slot** | observed accesses |
 | `0x009e` | 2 | write 2×1 | 1 | `int16_t` **slot** | `field_0x009e` **slot** | observed accesses |
+| `0x00a6` | 4 |  | 0 | `int32_t` | `field_0x00a6` **slot** | annotation; EnigmaXML `lyricPunctuationToIgnore` |
 
 ## Functions
 
@@ -121,30 +162,32 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class LyricOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
-    int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
+    uint32_t field_0x0000;  // +0x0, 4 bytes, observed accesses; EnigmaXML hyphenChar
+    int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses; EnigmaXML maxHyphenSeparation
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML wordExtVertOffset
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML wordExtHorzOffset
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML useSmartWordExtensions
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML useAltHyphenFont
     int32_t field_0x0010;  // +0x10, 4 bytes, observed accesses
     int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
-    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
-    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses
-    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
-    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses
-    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses
-    int16_t field_0x0026;  // +0x26, 2 bytes, observed accesses
-    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses
-    int16_t field_0x002a;  // +0x2a, 2 bytes, observed accesses
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML useSmartHyphens
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML smartHyphenStart
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML wordExtNeedUnderscore
+    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses; EnigmaXML wordExtMinLength
+    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses; EnigmaXML wordExtOffsetToNotehead
+    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses; EnigmaXML lyricUseEdgePunctuation
+    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses; EnigmaXML showAutoNumbersOnVerses
+    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses; EnigmaXML showAutoNumbersOnChoruses
+    int16_t field_0x0026;  // +0x26, 2 bytes, observed accesses; EnigmaXML showAutoNumbersOnSections
+    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses; EnigmaXML lyricAutoNumType
+    int16_t field_0x002a;  // +0x2a, 2 bytes, observed accesses; EnigmaXML wordExtLineWidth
     uint8_t unknown_0x002c[44];
     int64_t field_0x0058;  // +0x58, 8 bytes, observed accesses
     uint8_t unknown_0x0060[54];
     int64_t field_0x0096;  // +0x96, 8 bytes, observed accesses
     int16_t field_0x009e;  // +0x9e, 2 bytes, observed accesses
+    uint8_t unknown_0x00a0[6];
+    int32_t field_0x00a6;  // +0xa6, 4 bytes, annotation; EnigmaXML lyricPunctuationToIgnore
     // Constructors and destructor.
     LyricOptions();
     LyricOptions(LyricOptions const& a1);
@@ -224,5 +267,6 @@ static_assert(__builtin_offsetof(LyricOptions, field_0x002a) == 0x2a, "");
 static_assert(__builtin_offsetof(LyricOptions, field_0x0058) == 0x58, "");
 static_assert(__builtin_offsetof(LyricOptions, field_0x0096) == 0x96, "");
 static_assert(__builtin_offsetof(LyricOptions, field_0x009e) == 0x9e, "");
+static_assert(__builtin_offsetof(LyricOptions, field_0x00a6) == 0xa6, "");
 #pragma clang diagnostic pop
 ```

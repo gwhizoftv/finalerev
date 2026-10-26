@@ -12,9 +12,20 @@
 | Declared in the header | 69 functions; 0 commented out with a reason | |
 | Fields | 12 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 8 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x002a type: `int16_t` — Stored by PageTextAssign::SetEndPage; see docs/enigmaxml-fields/PageTextAssign.CreateMarkupMap.md
+- field 0x002a xml: `endPage` — Stored by PageTextAssign::SetEndPage; see docs/enigmaxml-fields/PageTextAssign.CreateMarkupMap.md
+- field 0x002c type: `int16_t` — Stored by PageTextAssign::SetHposLp, PageTextAssign::SetHposPageEdge, PageTextAssign::SetHposRp …; see docs/enigmaxml-fields/PageTextAssign.CreateMarkupMap.md
+- field 0x002c xml: `hposLp[0xc], hposPageEdge[0x40], hposRp[0x30], indRpPos[0x800], oddEven[0x3], postIt[0x80], vpos[0x300], vposPageEdge[0x400]` — Stored by PageTextAssign::SetHposLp, PageTextAssign::SetHposPageEdge, PageTextAssign::SetHposRp …; see docs/enigmaxml-fields/PageTextAssign.CreateMarkupMap.md
+- field 0x002e type: `int16_t` — Stored by PageTextAssign::SetRightPgXdisp; see docs/enigmaxml-fields/PageTextAssign.CreateMarkupMap.md
+- field 0x002e xml: `rightPgXdisp` — Stored by PageTextAssign::SetRightPgXdisp; see docs/enigmaxml-fields/PageTextAssign.CreateMarkupMap.md
+- field 0x0030 type: `int16_t` — Stored by PageTextAssign::SetRightPgYdisp; see docs/enigmaxml-fields/PageTextAssign.CreateMarkupMap.md
+- field 0x0030 xml: `rightPgYdisp` — Stored by PageTextAssign::SetRightPgYdisp; see docs/enigmaxml-fields/PageTextAssign.CreateMarkupMap.md
 
 ## Fields
 
@@ -25,10 +36,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | `0x0018` | 8 | write 8×2 | 2 | `int64_t` **slot** | `field_0x0018` **slot** | observed accesses |
 | `0x0020` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
 | `0x0022` | 8 | read 2×1; write 2×1; write 8×2 | 4 | `int64_t` **slot** | `field_0x0022` **slot** | observed accesses |
-| `0x002a` | 2 | read 2×3; write 2×2; write 8×2 | 7 | `int16_t` **slot** | `field_0x002a` **slot** | observed accesses |
-| `0x002c` | 2 | read 1×2; read 2×13; write 2×8 | 15 | `int16_t` **slot** | `field_0x002c` **slot** | observed accesses |
-| `0x002e` | 2 | read 2×3; write 2×2 | 5 | `int16_t` **slot** | `field_0x002e` **slot** | observed accesses |
-| `0x0030` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0030` **slot** | observed accesses |
+| `0x002a` | 2 | read 2×3; write 2×2; write 8×2 | 7 | `int16_t` | `field_0x002a` **slot** | observed accesses; EnigmaXML `endPage` |
+| `0x002c` | 2 | read 1×2; read 2×13; write 2×8 | 15 | `int16_t` | `field_0x002c` **slot** | observed accesses; EnigmaXML `hposLp[0xc], hposPageEdge[0x40], hposRp[0x30], indRpPos[0x800], oddEven[0x3], postIt[0x80], vpos[0x300], vposPageEdge[0x400]` |
+| `0x002e` | 2 | read 2×3; write 2×2 | 5 | `int16_t` | `field_0x002e` **slot** | observed accesses; EnigmaXML `rightPgXdisp` |
+| `0x0030` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0030` **slot** | observed accesses; EnigmaXML `rightPgYdisp` |
 | `0x0032` | 8 | write 8×1 | 1 | `int64_t` **slot** | `field_0x0032` **slot** | observed accesses |
 | `0x0068` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0068` **slot** | observed accesses |
 | `0x0084` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0084` **slot** | observed accesses |
@@ -145,10 +156,10 @@ public:
     int64_t field_0x0018;  // +0x18, 8 bytes, observed accesses
     int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
     int64_t field_0x0022;  // +0x22, 8 bytes, observed accesses
-    int16_t field_0x002a;  // +0x2a, 2 bytes, observed accesses
-    int16_t field_0x002c;  // +0x2c, 2 bytes, observed accesses
-    int16_t field_0x002e;  // +0x2e, 2 bytes, observed accesses
-    int16_t field_0x0030;  // +0x30, 2 bytes, observed accesses
+    int16_t field_0x002a;  // +0x2a, 2 bytes, observed accesses; EnigmaXML endPage
+    int16_t field_0x002c;  // +0x2c, 2 bytes, observed accesses; EnigmaXML hposLp[0xc], hposPageEdge[0x40], hposRp[0x30], indRpPos[0x800], oddEven[0x3], postIt[0x80], vpos[0x300], vposPageEdge[0x400]
+    int16_t field_0x002e;  // +0x2e, 2 bytes, observed accesses; EnigmaXML rightPgXdisp
+    int16_t field_0x0030;  // +0x30, 2 bytes, observed accesses; EnigmaXML rightPgYdisp
     int64_t field_0x0032;  // +0x32, 8 bytes, observed accesses
     uint8_t unknown_0x003a[46];
     int32_t field_0x0068;  // +0x68, 4 bytes, observed accesses

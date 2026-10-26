@@ -12,20 +12,33 @@
 | Declared in the header | 28 functions; 0 commented out with a reason | |
 | Fields | 8 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 5 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 10 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0008 type: `int16_t` — Stored by ClefOptions::SetClefBack; see docs/enigmaxml-fields/ClefOptions.CreateMarkupMap.md
+- field 0x0008 xml: `clefBack` — Stored by ClefOptions::SetClefBack; see docs/enigmaxml-fields/ClefOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by ClefOptions::SetShowClefFirstSystemOnly; see docs/enigmaxml-fields/ClefOptions.CreateMarkupMap.md
+- field 0x000a xml: `showClefFirstSystemOnly` — Stored by ClefOptions::SetShowClefFirstSystemOnly; see docs/enigmaxml-fields/ClefOptions.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by ClefOptions::SetClefKey; see docs/enigmaxml-fields/ClefOptions.CreateMarkupMap.md
+- field 0x000c xml: `clefKey` — Stored by ClefOptions::SetClefKey; see docs/enigmaxml-fields/ClefOptions.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by ClefOptions::SetClefTime; see docs/enigmaxml-fields/ClefOptions.CreateMarkupMap.md
+- field 0x000e xml: `clefTime` — Stored by ClefOptions::SetClefTime; see docs/enigmaxml-fields/ClefOptions.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by ClefOptions::SetCautionaryClefChanges; see docs/enigmaxml-fields/ClefOptions.CreateMarkupMap.md
+- field 0x0010 xml: `cautionaryClefChanges` — Stored by ClefOptions::SetCautionaryClefChanges; see docs/enigmaxml-fields/ClefOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
 | `0x0000` | 8 | read 2×1; write 2×1; write 8×3; write 32×1 | 5 | `int64_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×3; write 8×1 | 5 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×1; read 8×1; write 2×4 | 6 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
+| `0x0008` | 2 | read 2×1; write 2×3; write 8×1 | 5 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `clefBack` |
+| `0x000a` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `showClefFirstSystemOnly` |
+| `0x000c` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `clefKey` |
+| `0x000e` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `clefTime` |
+| `0x0010` | 2 | read 2×1; read 8×1; write 2×4 | 6 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `cautionaryClefChanges` |
 | `0x001f` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x001f` **slot** | observed accesses |
 | `0x01c0` | 8 | write 8×1 | 1 | `int64_t` **slot** | `field_0x01c0` **slot** | observed accesses |
 
@@ -91,11 +104,11 @@ class ClefOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
     int64_t field_0x0000;  // +0x0, 8 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML clefBack
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML showClefFirstSystemOnly
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML clefKey
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML clefTime
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML cautionaryClefChanges
     uint8_t unknown_0x0012[13];
     uint8_t field_0x001f;  // +0x1f, 1 bytes, observed accesses
     uint8_t unknown_0x0020[416];

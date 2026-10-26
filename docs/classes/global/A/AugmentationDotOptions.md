@@ -12,20 +12,35 @@
 | Declared in the header | 21 functions; 0 commented out with a reason | |
 | Fields | 8 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 8 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 12 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by AugmentationDotOptions::SetDotUpFlagOffset; see docs/enigmaxml-fields/AugmentationDotOptions.CreateMarkupMap.md
+- field 0x0000 xml: `dotUpFlagOffset` — Stored by AugmentationDotOptions::SetDotUpFlagOffset; see docs/enigmaxml-fields/AugmentationDotOptions.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by AugmentationDotOptions::SetDotOffset; see docs/enigmaxml-fields/AugmentationDotOptions.CreateMarkupMap.md
+- field 0x0002 xml: `dotOffset` — Stored by AugmentationDotOptions::SetDotOffset; see docs/enigmaxml-fields/AugmentationDotOptions.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by AugmentationDotOptions::SetDoDotDownAdjust; see docs/enigmaxml-fields/AugmentationDotOptions.CreateMarkupMap.md
+- field 0x0004 xml: `doDotDownAdjust` — Stored by AugmentationDotOptions::SetDoDotDownAdjust; see docs/enigmaxml-fields/AugmentationDotOptions.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by AugmentationDotOptions::SetDotFirstOffset; see docs/enigmaxml-fields/AugmentationDotOptions.CreateMarkupMap.md
+- field 0x0006 xml: `dotFirstOffset` — Stored by AugmentationDotOptions::SetDotFirstOffset; see docs/enigmaxml-fields/AugmentationDotOptions.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by AugmentationDotOptions::SetDotLift; see docs/enigmaxml-fields/AugmentationDotOptions.CreateMarkupMap.md
+- field 0x0008 xml: `dotLift` — Stored by AugmentationDotOptions::SetDotLift; see docs/enigmaxml-fields/AugmentationDotOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by AugmentationDotOptions::SetSkip27_4DotDownAdjust; see docs/enigmaxml-fields/AugmentationDotOptions.CreateMarkupMap.md
+- field 0x000a xml: `skip27_4DotAdjust` — Stored by AugmentationDotOptions::SetSkip27_4DotDownAdjust; see docs/enigmaxml-fields/AugmentationDotOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×4; write 8×1 | 5 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×3; write 4×2 | 5 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×4; write 8×1 | 5 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `dotUpFlagOffset` |
+| `0x0002` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `dotOffset` |
+| `0x0004` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `doDotDownAdjust` |
+| `0x0006` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `dotFirstOffset` |
+| `0x0008` | 2 | read 2×1; write 2×3; write 4×2 | 5 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `dotLift` |
+| `0x000a` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `skip27_4DotAdjust` |
 | `0x0010` | 8 | read 8×1 | 1 | `int64_t` **slot** | `field_0x0010` **slot** | observed accesses |
 | `0x001f` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x001f` **slot** | observed accesses |
 
@@ -86,12 +101,12 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class AugmentationDotOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML dotUpFlagOffset
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML dotOffset
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML doDotDownAdjust
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML dotFirstOffset
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML dotLift
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML skip27_4DotAdjust
     uint8_t unknown_0x000c[4];
     int64_t field_0x0010;  // +0x10, 8 bytes, observed accesses
     uint8_t unknown_0x0018[7];

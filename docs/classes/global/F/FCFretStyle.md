@@ -12,33 +12,78 @@
 | Declared in the header | 75 functions; 0 commented out with a reason | |
 | Fields | 33 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 42 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by FCFretStyle::SetShowLastFret; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0000 xml: `showLastFret` — Stored by FCFretStyle::SetShowLastFret; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by FCFretStyle::SetRotate; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0002 xml: `rotate` — Stored by FCFretStyle::SetRotate; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by FCFretStyle::SetFingNumWhite; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0004 xml: `fingNumWhite` — Stored by FCFretStyle::SetFingNumWhite; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by FCFretStyle::SetFingStrShapeID; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0006 xml: `fingStrShapeID` — Stored by FCFretStyle::SetFingStrShapeID; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by FCFretStyle::SetOpenStrShapeID; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0008 xml: `openStrShapeID` — Stored by FCFretStyle::SetOpenStrShapeID; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by FCFretStyle::SetMuteStrShapeID; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x000a xml: `muteStrShapeID` — Stored by FCFretStyle::SetMuteStrShapeID; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by FCFretStyle::SetBarreShapeID; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x000c xml: `barreShapeID` — Stored by FCFretStyle::SetBarreShapeID; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by FCFretStyle::SetCustomShapeID; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x000e xml: `customShapeID` — Stored by FCFretStyle::SetCustomShapeID; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0010 type: `uint16_t` — Stored by FCFretStyle::SetDefNumFrets; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0010 xml: `defNumFrets` — Stored by FCFretStyle::SetDefNumFrets; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0012 type: `int32_t` — Stored by FCFretStyle::SetStringGap; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0012 xml: `stringGap` — Stored by FCFretStyle::SetStringGap; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0016 type: `int32_t` — Stored by FCFretStyle::SetFretGap; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0016 xml: `fretGap` — Stored by FCFretStyle::SetFretGap; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x001a type: `int32_t` — Stored by FCFretStyle::SetStringWidth; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x001a xml: `stringWidth` — Stored by FCFretStyle::SetStringWidth; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x001e type: `int32_t` — Stored by FCFretStyle::SetFretWidth; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x001e xml: `fretWidth` — Stored by FCFretStyle::SetFretWidth; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0022 type: `int32_t` — Stored by FCFretStyle::SetNutWidth; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0022 xml: `nutWidth` — Stored by FCFretStyle::SetNutWidth; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0026 type: `int32_t` — Stored by FCFretStyle::SetVertTextOff; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0026 xml: `vertTextOff` — Stored by FCFretStyle::SetVertTextOff; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x002a type: `int32_t` — Stored by FCFretStyle::SetHorzTextOff; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x002a xml: `horzTextOff` — Stored by FCFretStyle::SetHorzTextOff; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x002e type: `int32_t` — Stored by FCFretStyle::SetHorzHandleOff; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x002e xml: `horzHandleOff` — Stored by FCFretStyle::SetHorzHandleOff; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0032 type: `int32_t` — Stored by FCFretStyle::SetVertHandleOff; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0032 xml: `vertHandleOff` — Stored by FCFretStyle::SetVertHandleOff; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0036 type: `int32_t` — Stored by FCFretStyle::SetWhiteout; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0036 xml: `whiteout` — Stored by FCFretStyle::SetWhiteout; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x00b0 type: `int16_t` — Stored by FCFretStyle::SetFretNumText; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x00b0 xml: `fretNumText` — Stored by FCFretStyle::SetFretNumText; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0110 type: `int16_t` — Stored by FCFretStyle::SetName; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
+- field 0x0110 xml: `name` — Stored by FCFretStyle::SetName; see docs/enigmaxml-fields/FCFretStyle.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×2; write 2×3; write 16×5 | 9 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×2; write 2×3; write 16×2; write 32×2 | 9 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 4 | read 2×2; write 4×2; write 16×3 | 6 | `int32_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0016` | 4 | read 2×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x001a` | 4 | read 2×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001e` | 4 | read 2×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x001e` **slot** | observed accesses |
-| `0x0022` | 4 | read 2×2; write 4×2; write 16×4 | 7 | `int32_t` **slot** | `field_0x0022` **slot** | observed accesses |
-| `0x0026` | 4 | read 2×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0026` **slot** | observed accesses |
-| `0x002a` | 4 | read 2×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x002a` **slot** | observed accesses |
-| `0x002e` | 4 | read 2×2; write 4×2; write 8×1 | 5 | `int32_t` **slot** | `field_0x002e` **slot** | observed accesses |
-| `0x0032` | 4 | read 2×2; write 4×2; write 8×2; write 16×2 | 7 | `int32_t` **slot** | `field_0x0032` **slot** | observed accesses |
-| `0x0036` | 4 | read 2×2; write 4×3 | 5 | `int32_t` **slot** | `field_0x0036` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×2; write 2×3; write 16×5 | 9 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `showLastFret` |
+| `0x0002` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `rotate` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `fingNumWhite` |
+| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `fingStrShapeID` |
+| `0x0008` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `openStrShapeID` |
+| `0x000a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `muteStrShapeID` |
+| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `barreShapeID` |
+| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `customShapeID` |
+| `0x0010` | 2 | read 2×2; write 2×3; write 16×2; write 32×2 | 9 | `uint16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `defNumFrets` |
+| `0x0012` | 4 | read 2×2; write 4×2; write 16×3 | 6 | `int32_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `stringGap` |
+| `0x0016` | 4 | read 2×2; write 4×2 | 4 | `int32_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `fretGap` |
+| `0x001a` | 4 | read 2×2; write 4×2 | 4 | `int32_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `stringWidth` |
+| `0x001e` | 4 | read 2×2; write 4×2 | 4 | `int32_t` | `field_0x001e` **slot** | observed accesses; EnigmaXML `fretWidth` |
+| `0x0022` | 4 | read 2×2; write 4×2; write 16×4 | 7 | `int32_t` | `field_0x0022` **slot** | observed accesses; EnigmaXML `nutWidth` |
+| `0x0026` | 4 | read 2×2; write 4×2 | 4 | `int32_t` | `field_0x0026` **slot** | observed accesses; EnigmaXML `vertTextOff` |
+| `0x002a` | 4 | read 2×2; write 4×2 | 4 | `int32_t` | `field_0x002a` **slot** | observed accesses; EnigmaXML `horzTextOff` |
+| `0x002e` | 4 | read 2×2; write 4×2; write 8×1 | 5 | `int32_t` | `field_0x002e` **slot** | observed accesses; EnigmaXML `horzHandleOff` |
+| `0x0032` | 4 | read 2×2; write 4×2; write 8×2; write 16×2 | 7 | `int32_t` | `field_0x0032` **slot** | observed accesses; EnigmaXML `vertHandleOff` |
+| `0x0036` | 4 | read 2×2; write 4×3 | 5 | `int32_t` | `field_0x0036` **slot** | observed accesses; EnigmaXML `whiteout` |
 | `0x003a` | 2 | read 4×1; write 2×2; write 8×2 | 5 | `int16_t` **slot** | `field_0x003a` **slot** | observed accesses |
 | `0x003c` | 4 | write 2×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x003c` **slot** | observed accesses |
 | `0x0040` | 2 | read 4×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x0040` **slot** | observed accesses |
@@ -48,8 +93,8 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | `0x0050` | 2 | write 2×1; write 32×2 | 3 | `int16_t` **slot** | `field_0x0050` **slot** | observed accesses |
 | `0x0052` | 2 | write 2×1 | 1 | `int16_t` **slot** | `field_0x0052` **slot** | observed accesses |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
-| `0x00b0` | 2 | write 2×1; write 32×2 | 3 | `int16_t` **slot** | `field_0x00b0` **slot** | observed accesses |
-| `0x0110` | 2 | write 2×1; write 32×2 | 3 | `int16_t` **slot** | `field_0x0110` **slot** | observed accesses |
+| `0x00b0` | 2 | write 2×1; write 32×2 | 3 | `int16_t` | `field_0x00b0` **slot** | observed accesses; EnigmaXML `fretNumText` |
+| `0x0110` | 2 | write 2×1; write 32×2 | 3 | `int16_t` | `field_0x0110` **slot** | observed accesses; EnigmaXML `name` |
 | `0x0170` | 4 | write 4×2 | 2 | `int32_t` **slot** | `field_0x0170` **slot** | observed accesses |
 | `0x0174` | 2 | read 2×2; write 2×7; write 4×1 | 7 | `int16_t` **slot** | `field_0x0174` **slot** | observed accesses |
 | `0x0176` | 2 | read 2×4; write 2×3 | 5 | `int16_t` **slot** | `field_0x0176` **slot** | observed accesses |
@@ -159,25 +204,25 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class FCFretStyle {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int32_t field_0x0012;  // +0x12, 4 bytes, observed accesses
-    int32_t field_0x0016;  // +0x16, 4 bytes, observed accesses
-    int32_t field_0x001a;  // +0x1a, 4 bytes, observed accesses
-    int32_t field_0x001e;  // +0x1e, 4 bytes, observed accesses
-    int32_t field_0x0022;  // +0x22, 4 bytes, observed accesses
-    int32_t field_0x0026;  // +0x26, 4 bytes, observed accesses
-    int32_t field_0x002a;  // +0x2a, 4 bytes, observed accesses
-    int32_t field_0x002e;  // +0x2e, 4 bytes, observed accesses
-    int32_t field_0x0032;  // +0x32, 4 bytes, observed accesses
-    int32_t field_0x0036;  // +0x36, 4 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML showLastFret
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML rotate
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML fingNumWhite
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML fingStrShapeID
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML openStrShapeID
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML muteStrShapeID
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML barreShapeID
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML customShapeID
+    uint16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML defNumFrets
+    int32_t field_0x0012;  // +0x12, 4 bytes, observed accesses; EnigmaXML stringGap
+    int32_t field_0x0016;  // +0x16, 4 bytes, observed accesses; EnigmaXML fretGap
+    int32_t field_0x001a;  // +0x1a, 4 bytes, observed accesses; EnigmaXML stringWidth
+    int32_t field_0x001e;  // +0x1e, 4 bytes, observed accesses; EnigmaXML fretWidth
+    int32_t field_0x0022;  // +0x22, 4 bytes, observed accesses; EnigmaXML nutWidth
+    int32_t field_0x0026;  // +0x26, 4 bytes, observed accesses; EnigmaXML vertTextOff
+    int32_t field_0x002a;  // +0x2a, 4 bytes, observed accesses; EnigmaXML horzTextOff
+    int32_t field_0x002e;  // +0x2e, 4 bytes, observed accesses; EnigmaXML horzHandleOff
+    int32_t field_0x0032;  // +0x32, 4 bytes, observed accesses; EnigmaXML vertHandleOff
+    int32_t field_0x0036;  // +0x36, 4 bytes, observed accesses; EnigmaXML whiteout
     int16_t field_0x003a;  // +0x3a, 2 bytes, observed accesses
     int32_t field_0x003c;  // +0x3c, 4 bytes, observed accesses
     int16_t field_0x0040;  // +0x40, 2 bytes, observed accesses
@@ -189,9 +234,9 @@ public:
     uint8_t unknown_0x0054[20];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     uint8_t unknown_0x006a[70];
-    int16_t field_0x00b0;  // +0xb0, 2 bytes, observed accesses
+    int16_t field_0x00b0;  // +0xb0, 2 bytes, observed accesses; EnigmaXML fretNumText
     uint8_t unknown_0x00b2[94];
-    int16_t field_0x0110;  // +0x110, 2 bytes, observed accesses
+    int16_t field_0x0110;  // +0x110, 2 bytes, observed accesses; EnigmaXML name
     uint8_t unknown_0x0112[94];
     int32_t field_0x0170;  // +0x170, 4 bytes, observed accesses
     int16_t field_0x0174;  // +0x174, 2 bytes, observed accesses

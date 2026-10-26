@@ -12,15 +12,20 @@
 | Declared in the header | 3 functions; 0 commented out with a reason | |
 | Fields | 1 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 2 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by SSLINESTYLE_SOLID_PARAMS::SetLineWidth; see docs/enigmaxml-fields/SSLINESTYLE_SOLID_PARAMS.CreateMarkupMap.md
+- field 0x0000 xml: `lineWidth` — Stored by SSLINESTYLE_SOLID_PARAMS::SetLineWidth; see docs/enigmaxml-fields/SSLINESTYLE_SOLID_PARAMS.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | write 2×1 | 1 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
+| `0x0000` | 2 | write 2×1 | 1 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `lineWidth` |
 
 ## Functions
 
@@ -55,7 +60,7 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class SSLINESTYLE_SOLID_PARAMS {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML lineWidth
     // Methods.
     unknown_return_t CreateMarkupMap();
     unknown_return_t GetSolidLineStyleSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& a1);

@@ -12,17 +12,26 @@
 | Declared in the header | 30 functions; 0 commented out with a reason | |
 | Fields | 3 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 6 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 6 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by StemAdjust::SetUpVertAdjust; see docs/enigmaxml-fields/StemAdjust.CreateMarkupMap.md
+- field 0x0000 xml: `upVertAdjust` — Stored by StemAdjust::SetUpVertAdjust; see docs/enigmaxml-fields/StemAdjust.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by StemAdjust::SetDownVertAdjust; see docs/enigmaxml-fields/StemAdjust.CreateMarkupMap.md
+- field 0x0002 xml: `downVertAdjust` — Stored by StemAdjust::SetDownVertAdjust; see docs/enigmaxml-fields/StemAdjust.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by StemAdjust::SetDownHorzAdjust, StemAdjust::SetUpHorzAdjust; see docs/enigmaxml-fields/StemAdjust.CreateMarkupMap.md
+- field 0x0008 xml: `downHorzAdjust[0xff00], upHorzAdjust[0xff00]` — Stored by StemAdjust::SetDownHorzAdjust, StemAdjust::SetUpHorzAdjust; see docs/enigmaxml-fields/StemAdjust.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0008` | 2 | read 1×2; read 2×1; write 2×2 | 4 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `upVertAdjust` |
+| `0x0002` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `downVertAdjust` |
+| `0x0008` | 2 | read 1×2; read 2×1; write 2×2 | 4 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `downHorzAdjust[0xff00], upHorzAdjust[0xff00]` |
 
 ## Functions
 
@@ -88,10 +97,10 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class StemAdjust {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML upVertAdjust
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML downVertAdjust
     uint8_t unknown_0x0004[4];
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML downHorzAdjust[0xff00], upHorzAdjust[0xff00]
     // Methods.
     unknown_return_t CreateBeamStemAdjust(MarkupElement const& a1, void* a2);
     unknown_return_t CreateMarkupMap();

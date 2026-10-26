@@ -12,19 +12,32 @@
 | Declared in the header | 18 functions; 0 commented out with a reason | |
 | Fields | 5 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 5 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 10 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by FILEDESC::SetVersion; see docs/enigmaxml-fields/FILEDESC.CreateMarkupMap.md
+- field 0x0000 xml: `version` — Stored by FILEDESC::SetVersion; see docs/enigmaxml-fields/FILEDESC.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by FILEDESC::SetPathType; see docs/enigmaxml-fields/FILEDESC.CreateMarkupMap.md
+- field 0x0002 xml: `pathType` — Stored by FILEDESC::SetPathType; see docs/enigmaxml-fields/FILEDESC.CreateMarkupMap.md
+- field 0x0004 type: `uint16_t` — Stored by FILEDESC::SetPathID; see docs/enigmaxml-fields/FILEDESC.CreateMarkupMap.md
+- field 0x0004 xml: `pathID` — Stored by FILEDESC::SetPathID; see docs/enigmaxml-fields/FILEDESC.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by FILEDESC::SetVolRefNum; see docs/enigmaxml-fields/FILEDESC.CreateMarkupMap.md
+- field 0x0006 xml: `volRefNum` — Stored by FILEDESC::SetVolRefNum; see docs/enigmaxml-fields/FILEDESC.CreateMarkupMap.md
+- field 0x0008 type: `int32_t` — Stored by FILEDESC::SetDirID; see docs/enigmaxml-fields/FILEDESC.CreateMarkupMap.md
+- field 0x0008 xml: `dirID` — Stored by FILEDESC::SetDirID; see docs/enigmaxml-fields/FILEDESC.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×3; write 2×1 | 3 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×4; write 2×1 | 3 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `version` |
+| `0x0002` | 2 | read 2×3; write 2×1 | 3 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `pathType` |
+| `0x0004` | 2 | read 2×4; write 2×1 | 3 | `uint16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `pathID` |
+| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `volRefNum` |
+| `0x0008` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `dirID` |
 
 ## Functions
 
@@ -77,11 +90,11 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class FILEDESC {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML version
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML pathType
+    uint16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML pathID
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML volRefNum
+    int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses; EnigmaXML dirID
     // Methods.
     unknown_return_t CreateAudioFileDesc(MarkupElement const& a1, void* a2);
     unknown_return_t CreateFileDesc(short a1, MarkupElement const& a2, void* a3);

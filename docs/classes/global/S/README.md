@@ -166,7 +166,7 @@
 | `StaffSizeTags` | class or namespace |  |  | 1 | 0 | [StaffSizeTags.md](StaffSizeTags.md) |
 | `StaffSpec` | class | 132 |  | 55 | 36 | [StaffSpec.md](StaffSpec.md) |
 | `StaffSpec_Pre2010b23` | class |  |  | 6 | 12 | [StaffSpec_Pre2010b23.md](StaffSpec_Pre2010b23.md) |
-| `StaffSpecBase` | class |  |  | 192 | 34 | [StaffSpecBase.md](StaffSpecBase.md) |
+| `StaffSpecBase` | class |  |  | 192 | 35 | [StaffSpecBase.md](StaffSpecBase.md) |
 | `StaffSpecBase_Pre2010b23` | class |  |  | 19 | 15 | [StaffSpecBase_Pre2010b23.md](StaffSpecBase_Pre2010b23.md) |
 | `StaffSpecList` | class |  | yes | 6 | 0 | [StaffSpecList.md](StaffSpecList.md) |
 | `StaffSpecRangeList` | class |  | yes | 3 | 0 | [StaffSpecRangeList.md](StaffSpecRangeList.md) |

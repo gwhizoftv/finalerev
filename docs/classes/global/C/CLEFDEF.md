@@ -12,22 +12,35 @@
 | Declared in the header | 30 functions; 0 commented out with a reason | |
 | Fields | 10 written in the header | record layout from Objective-C encodings |
 | Static members | 5 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 10 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by CLEFDEF::SetAdjust; see docs/enigmaxml-fields/CLEFDEF.CreateMarkupMap.md
+- field 0x0000 xml: `adjust` — Stored by CLEFDEF::SetAdjust; see docs/enigmaxml-fields/CLEFDEF.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by CLEFDEF::SetClefYDisp; see docs/enigmaxml-fields/CLEFDEF.CreateMarkupMap.md
+- field 0x0006 xml: `clefYDisp` — Stored by CLEFDEF::SetClefYDisp; see docs/enigmaxml-fields/CLEFDEF.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by CLEFDEF::SetBaseAdjust; see docs/enigmaxml-fields/CLEFDEF.CreateMarkupMap.md
+- field 0x0008 xml: `baseAdjust` — Stored by CLEFDEF::SetBaseAdjust; see docs/enigmaxml-fields/CLEFDEF.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by CLEFDEF::SetShapeID; see docs/enigmaxml-fields/CLEFDEF.CreateMarkupMap.md
+- field 0x000a xml: `shapeID` — Stored by CLEFDEF::SetShapeID; see docs/enigmaxml-fields/CLEFDEF.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by CLEFDEF::SetIsShape, CLEFDEF::SetScaleToStaffHeight, CLEFDEF::SetUseOwnFont; see docs/enigmaxml-fields/CLEFDEF.CreateMarkupMap.md
+- field 0x0012 xml: `isShape[0x1], scaleToStaffHeight[0x4], useOwnFont[0x2]` — Stored by CLEFDEF::SetIsShape, CLEFDEF::SetScaleToStaffHeight, CLEFDEF::SetUseOwnFont; see docs/enigmaxml-fields/CLEFDEF.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×5; write 2×2; write 16×2 | 7 | `short` **slot** | `field_0x0000` **slot** | record layout field 1: `short` |
+| `0x0000` | 2 | read 2×5; write 2×2; write 16×2 | 7 | `int16_t` | `field_0x0000` **slot** | record layout field 1: `short`; EnigmaXML `adjust` |
 | `0x0002` | 2 | read 2×2; read 4×1; write 2×1; write 4×1 | 5 | `unsigned short` **slot** | `field_0x0002` **slot** | record layout field 2: `unsigned short` |
 | `0x0004` | 2 | read 2×2; write 2×1 | 3 | `unsigned short` **slot** | `field_0x0004` **slot** | record layout field 3: `unsigned short` |
-| `0x0006` | 2 | read 2×3; write 2×2 | 5 | `short` **slot** | `field_0x0006` **slot** | record layout field 4: `short` |
-| `0x0008` | 2 | read 2×3; write 2×2 | 5 | `short` **slot** | `field_0x0008` **slot** | record layout field 5: `short` |
-| `0x000a` | 2 | read 2×3; write 2×4 | 5 | `short` **slot** | `field_0x000a` **slot** | record layout field 6: `short` |
+| `0x0006` | 2 | read 2×3; write 2×2 | 5 | `int16_t` | `field_0x0006` **slot** | record layout field 4: `short`; EnigmaXML `clefYDisp` |
+| `0x0008` | 2 | read 2×3; write 2×2 | 5 | `int16_t` | `field_0x0008` **slot** | record layout field 5: `short`; EnigmaXML `baseAdjust` |
+| `0x000a` | 2 | read 2×3; write 2×4 | 5 | `int16_t` | `field_0x000a` **slot** | record layout field 6: `short`; EnigmaXML `shapeID` |
 | `0x000c` | 6 | read 2×2; write 4×1 | 3 | `ENIGMAFONT` **slot** | `field_0x000c` **slot** | record layout field 7: `struct ENIGMAFONT` |
-| `0x0012` | 2 | read 2×8; write 2×4 | 7 | `unsigned short` **slot** | `field_0x0012` **slot** | record layout field 8: `unsigned short` |
+| `0x0012` | 2 | read 2×8; write 2×4 | 7 | `int16_t` | `field_0x0012` **slot** | record layout field 8: `unsigned short`; EnigmaXML `isShape[0x1], scaleToStaffHeight[0x4], useOwnFont[0x2]` |
 | `0x0014` | 2 |  | 0 | `short` **slot** | `field_0x0014` **slot** | record layout field 9: `short` |
 | `0x0016` | 2 |  | 0 | `short` **slot** | `field_0x0016` **slot** | record layout field 10: `short` |
 
@@ -95,14 +108,14 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class CLEFDEF {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    short field_0x0000;  // +0x0, 2 bytes, record layout field 1: `short`
+    int16_t field_0x0000;  // +0x0, 2 bytes, record layout field 1: `short`; EnigmaXML adjust
     unsigned short field_0x0002;  // +0x2, 2 bytes, record layout field 2: `unsigned short`
     unsigned short field_0x0004;  // +0x4, 2 bytes, record layout field 3: `unsigned short`
-    short field_0x0006;  // +0x6, 2 bytes, record layout field 4: `short`
-    short field_0x0008;  // +0x8, 2 bytes, record layout field 5: `short`
-    short field_0x000a;  // +0xa, 2 bytes, record layout field 6: `short`
+    int16_t field_0x0006;  // +0x6, 2 bytes, record layout field 4: `short`; EnigmaXML clefYDisp
+    int16_t field_0x0008;  // +0x8, 2 bytes, record layout field 5: `short`; EnigmaXML baseAdjust
+    int16_t field_0x000a;  // +0xa, 2 bytes, record layout field 6: `short`; EnigmaXML shapeID
     ENIGMAFONT field_0x000c;  // +0xc, 6 bytes, record layout field 7: `struct ENIGMAFONT`
-    unsigned short field_0x0012;  // +0x12, 2 bytes, record layout field 8: `unsigned short`
+    int16_t field_0x0012;  // +0x12, 2 bytes, record layout field 8: `unsigned short`; EnigmaXML isShape[0x1], scaleToStaffHeight[0x4], useOwnFont[0x2]
     short field_0x0014;  // +0x14, 2 bytes, record layout field 9: `short`
     short field_0x0016;  // +0x16, 2 bytes, record layout field 10: `short`
     // Methods.

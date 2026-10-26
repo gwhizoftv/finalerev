@@ -12,9 +12,18 @@
 | Declared in the header | 17 functions; 0 commented out with a reason | |
 | Fields | 7 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 4 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 6 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0020 type: `int16_t` — Stored by TupletOptions::SetTupLineWidth; see docs/enigmaxml-fields/TupletOptions.CreateMarkupMap.md
+- field 0x0020 xml: `tupLineWidth` — Stored by TupletOptions::SetTupLineWidth; see docs/enigmaxml-fields/TupletOptions.CreateMarkupMap.md
+- field 0x0022 type: `int16_t` — Stored by TupletOptions::SetTupNUpstemOffset; see docs/enigmaxml-fields/TupletOptions.CreateMarkupMap.md
+- field 0x0022 xml: `tupNUpstemOffset` — Stored by TupletOptions::SetTupNUpstemOffset; see docs/enigmaxml-fields/TupletOptions.CreateMarkupMap.md
+- field 0x0024 type: `int16_t` — Stored by TupletOptions::SetTupNDownstemOffset; see docs/enigmaxml-fields/TupletOptions.CreateMarkupMap.md
+- field 0x0024 xml: `tupNDownstemOffset` — Stored by TupletOptions::SetTupNDownstemOffset; see docs/enigmaxml-fields/TupletOptions.CreateMarkupMap.md
 
 ## Fields
 
@@ -24,9 +33,9 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | `0x0008` | 8 | read 8×1; write 16×2 | 3 | `int64_t` **slot** | `field_0x0008` **slot** | observed accesses |
 | `0x0010` | 8 | read 8×1 | 1 | `int64_t` **slot** | `field_0x0010` **slot** | observed accesses |
 | `0x0018` | 8 | write 8×2 | 2 | `int64_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x0020` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
-| `0x0022` | 2 | read 2×1; write 2×1; write 4×2 | 4 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
-| `0x0024` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0024` **slot** | observed accesses |
+| `0x0020` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `tupLineWidth` |
+| `0x0022` | 2 | read 2×1; write 2×1; write 4×2 | 4 | `int16_t` | `field_0x0022` **slot** | observed accesses; EnigmaXML `tupNUpstemOffset` |
+| `0x0024` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0024` **slot** | observed accesses; EnigmaXML `tupNDownstemOffset` |
 
 ## Functions
 
@@ -81,9 +90,9 @@ public:
     int64_t field_0x0008;  // +0x8, 8 bytes, observed accesses
     int64_t field_0x0010;  // +0x10, 8 bytes, observed accesses
     int64_t field_0x0018;  // +0x18, 8 bytes, observed accesses
-    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
-    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses
-    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses
+    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses; EnigmaXML tupLineWidth
+    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses; EnigmaXML tupNUpstemOffset
+    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses; EnigmaXML tupNDownstemOffset
     // Methods.
     unknown_return_t CreateMarkupMap();
     unknown_return_t CreateTupletOptions(MarkupElement const& a1, void* a2);

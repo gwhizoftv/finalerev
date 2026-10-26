@@ -12,20 +12,35 @@
 | Declared in the header | 21 functions; 0 commented out with a reason | |
 | Fields | 8 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 5 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 12 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by AccidentalOptions::SetOverlap; see docs/enigmaxml-fields/AccidentalOptions.CreateMarkupMap.md
+- field 0x0000 xml: `overlap` — Stored by AccidentalOptions::SetOverlap; see docs/enigmaxml-fields/AccidentalOptions.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by AccidentalOptions::SetMultiSymAcciIntraSymGap; see docs/enigmaxml-fields/AccidentalOptions.CreateMarkupMap.md
+- field 0x0002 xml: `bacciAdd` — Stored by AccidentalOptions::SetMultiSymAcciIntraSymGap; see docs/enigmaxml-fields/AccidentalOptions.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by AccidentalOptions::SetUseNewAcciPositioning; see docs/enigmaxml-fields/AccidentalOptions.CreateMarkupMap.md
+- field 0x0004 xml: `useNewAcciPositioning` — Stored by AccidentalOptions::SetUseNewAcciPositioning; see docs/enigmaxml-fields/AccidentalOptions.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by AccidentalOptions::SetFrontAcciSepar; see docs/enigmaxml-fields/AccidentalOptions.CreateMarkupMap.md
+- field 0x0006 xml: `frontAcciSepar` — Stored by AccidentalOptions::SetFrontAcciSepar; see docs/enigmaxml-fields/AccidentalOptions.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by AccidentalOptions::SetAcciNoteSpace; see docs/enigmaxml-fields/AccidentalOptions.CreateMarkupMap.md
+- field 0x0008 xml: `acciNoteSpace` — Stored by AccidentalOptions::SetAcciNoteSpace; see docs/enigmaxml-fields/AccidentalOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by AccidentalOptions::SetAcciAcciSpace; see docs/enigmaxml-fields/AccidentalOptions.CreateMarkupMap.md
+- field 0x000a xml: `acciAcciSpace` — Stored by AccidentalOptions::SetAcciAcciSpace; see docs/enigmaxml-fields/AccidentalOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×3; write 8×2 | 5 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×3; write 4×2 | 5 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×3; write 8×2 | 5 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `overlap` |
+| `0x0002` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `bacciAdd` |
+| `0x0004` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `useNewAcciPositioning` |
+| `0x0006` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `frontAcciSepar` |
+| `0x0008` | 2 | read 2×1; write 2×3; write 4×2 | 5 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `acciNoteSpace` |
+| `0x000a` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `acciAcciSpace` |
 | `0x0010` | 8 | read 8×1 | 1 | `int64_t` **slot** | `field_0x0010` **slot** | observed accesses |
 | `0x001f` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x001f` **slot** | observed accesses |
 
@@ -83,12 +98,12 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class AccidentalOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML overlap
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML bacciAdd
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML useNewAcciPositioning
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML frontAcciSepar
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML acciNoteSpace
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML acciAcciSpace
     uint8_t unknown_0x000c[4];
     int64_t field_0x0010;  // +0x10, 8 bytes, observed accesses
     uint8_t unknown_0x0018[7];

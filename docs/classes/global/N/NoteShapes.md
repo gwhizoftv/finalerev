@@ -12,18 +12,29 @@
 | Declared in the header | 17 functions; 0 commented out with a reason | |
 | Fields | 4 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 8 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `uint32_t` — Stored by NoteShapes::SetD; see docs/enigmaxml-fields/NoteShapes.CreateMarkupMap.md
+- field 0x0000 xml: `d` — Stored by NoteShapes::SetD; see docs/enigmaxml-fields/NoteShapes.CreateMarkupMap.md
+- field 0x0004 type: `uint32_t` — Stored by NoteShapes::SetW; see docs/enigmaxml-fields/NoteShapes.CreateMarkupMap.md
+- field 0x0004 xml: `w` — Stored by NoteShapes::SetW; see docs/enigmaxml-fields/NoteShapes.CreateMarkupMap.md
+- field 0x0008 type: `uint32_t` — Stored by NoteShapes::SetH; see docs/enigmaxml-fields/NoteShapes.CreateMarkupMap.md
+- field 0x0008 xml: `h` — Stored by NoteShapes::SetH; see docs/enigmaxml-fields/NoteShapes.CreateMarkupMap.md
+- field 0x000c type: `uint32_t` — Stored by NoteShapes::SetQ; see docs/enigmaxml-fields/NoteShapes.CreateMarkupMap.md
+- field 0x000c xml: `q` — Stored by NoteShapes::SetQ; see docs/enigmaxml-fields/NoteShapes.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0004` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0008` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000c` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x000c` **slot** | observed accesses |
+| `0x0000` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `d` |
+| `0x0004` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `w` |
+| `0x0008` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `h` |
+| `0x000c` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `q` |
 
 ## Functions
 
@@ -72,10 +83,10 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class NoteShapes {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
-    int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses
-    int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses
-    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses
+    uint32_t field_0x0000;  // +0x0, 4 bytes, observed accesses; EnigmaXML d
+    uint32_t field_0x0004;  // +0x4, 4 bytes, observed accesses; EnigmaXML w
+    uint32_t field_0x0008;  // +0x8, 4 bytes, observed accesses; EnigmaXML h
+    uint32_t field_0x000c;  // +0xc, 4 bytes, observed accesses; EnigmaXML q
     // Methods.
     unknown_return_t AddToMarkup(MarkupElement& a1, int a2) const;
     unknown_return_t CreateMarkupMap();

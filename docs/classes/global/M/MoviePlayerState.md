@@ -12,17 +12,26 @@
 | Declared in the header | 8 functions; 0 commented out with a reason | |
 | Fields | 4 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 6 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by MoviePlayerState::SetSyncState; see docs/enigmaxml-fields/MoviePlayerState.CreateMarkupMap.md
+- field 0x0000 xml: `syncState` — Stored by MoviePlayerState::SetSyncState; see docs/enigmaxml-fields/MoviePlayerState.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by MoviePlayerState::SetSizeState; see docs/enigmaxml-fields/MoviePlayerState.CreateMarkupMap.md
+- field 0x0002 xml: `sizeState` — Stored by MoviePlayerState::SetSizeState; see docs/enigmaxml-fields/MoviePlayerState.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by MoviePlayerState::SetShowState; see docs/enigmaxml-fields/MoviePlayerState.CreateMarkupMap.md
+- field 0x0004 xml: `showState` — Stored by MoviePlayerState::SetShowState; see docs/enigmaxml-fields/MoviePlayerState.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `syncState` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `sizeState` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `showState` |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Functions
@@ -63,9 +72,9 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class MoviePlayerState {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML syncState
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML sizeState
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML showState
     uint8_t unknown_0x0006[98];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     // Methods.

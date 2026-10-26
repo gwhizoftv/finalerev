@@ -12,34 +12,77 @@
 | Declared in the header | 66 functions; 0 commented out with a reason | |
 | Fields | 20 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 3 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 40 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by FlagOptions::SetSeparation; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0000 xml: `separ` — Stored by FlagOptions::SetSeparation; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by FlagOptions::SetExtra; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0002 xml: `extra` — Stored by FlagOptions::SetExtra; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by FlagOptions::SetUpHAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0004 xml: `upHAdj` — Stored by FlagOptions::SetUpHAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by FlagOptions::SetDownHAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0006 xml: `downHAdj` — Stored by FlagOptions::SetDownHAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by FlagOptions::SetUpHAdj2; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0008 xml: `upHAdj2` — Stored by FlagOptions::SetUpHAdj2; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by FlagOptions::SetDownHAdj2; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x000a xml: `downHAdj2` — Stored by FlagOptions::SetDownHAdj2; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by FlagOptions::SetUpHAdj16; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x000c xml: `upHAdj16` — Stored by FlagOptions::SetUpHAdj16; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by FlagOptions::SetDownHAdj16; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x000e xml: `downHAdj16` — Stored by FlagOptions::SetDownHAdj16; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by FlagOptions::SetStUpHAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0010 xml: `stUpHAdj` — Stored by FlagOptions::SetStUpHAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by FlagOptions::SetStDownHAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0012 xml: `stDownHAdj` — Stored by FlagOptions::SetStDownHAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by FlagOptions::SetUpVAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0014 xml: `upVAdj` — Stored by FlagOptions::SetUpVAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by FlagOptions::SetDownVAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0016 xml: `downVAdj` — Stored by FlagOptions::SetDownVAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by FlagOptions::SetUpVAdj2; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0018 xml: `upVadj2` — Stored by FlagOptions::SetUpVAdj2; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by FlagOptions::SetDownVAdj2; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x001a xml: `downVAdj2` — Stored by FlagOptions::SetDownVAdj2; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x001c type: `int16_t` — Stored by FlagOptions::SetUpVAdj16; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x001c xml: `upVAdj16` — Stored by FlagOptions::SetUpVAdj16; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x001e type: `int16_t` — Stored by FlagOptions::SetDownVAdj16; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x001e xml: `downVAdj16` — Stored by FlagOptions::SetDownVAdj16; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0020 type: `int16_t` — Stored by FlagOptions::SetStUpVAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0020 xml: `stUpVAdj` — Stored by FlagOptions::SetStUpVAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0022 type: `int16_t` — Stored by FlagOptions::SetStDownVAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0022 xml: `stDownVAdj` — Stored by FlagOptions::SetStDownVAdj; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0024 type: `int16_t` — Stored by FlagOptions::SetEighthFlagHoist; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0024 xml: `eighthFlagHoist` — Stored by FlagOptions::SetEighthFlagHoist; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0026 type: `int16_t` — Stored by FlagOptions::SetStraightFlags; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
+- field 0x0026 xml: `straightFlags` — Stored by FlagOptions::SetStraightFlags; see docs/enigmaxml-fields/FlagOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1; write 16×1; write 32×3 | 5 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×2; read 8×1; write 2×2; write 32×1 | 6 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001c` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
-| `0x001e` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x001e` **slot** | observed accesses |
-| `0x0020` | 2 | read 2×2; write 2×2; write 8×3 | 7 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
-| `0x0022` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
-| `0x0024` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x0024` **slot** | observed accesses |
-| `0x0026` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0026` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1; write 16×1; write 32×3 | 5 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `separ` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `extra` |
+| `0x0004` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `upHAdj` |
+| `0x0006` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `downHAdj` |
+| `0x0008` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `upHAdj2` |
+| `0x000a` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `downHAdj2` |
+| `0x000c` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `upHAdj16` |
+| `0x000e` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `downHAdj16` |
+| `0x0010` | 2 | read 2×2; read 8×1; write 2×2; write 32×1 | 6 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `stUpHAdj` |
+| `0x0012` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `stDownHAdj` |
+| `0x0014` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `upVAdj` |
+| `0x0016` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `downVAdj` |
+| `0x0018` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `upVadj2` |
+| `0x001a` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `downVAdj2` |
+| `0x001c` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `upVAdj16` |
+| `0x001e` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x001e` **slot** | observed accesses; EnigmaXML `downVAdj16` |
+| `0x0020` | 2 | read 2×2; write 2×2; write 8×3 | 7 | `int16_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `stUpVAdj` |
+| `0x0022` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0022` **slot** | observed accesses; EnigmaXML `stDownVAdj` |
+| `0x0024` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x0024` **slot** | observed accesses; EnigmaXML `eighthFlagHoist` |
+| `0x0026` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0026` **slot** | observed accesses; EnigmaXML `straightFlags` |
 
 ## Functions
 
@@ -138,26 +181,26 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class FlagOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
-    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
-    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses
-    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
-    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses
-    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses
-    int16_t field_0x0026;  // +0x26, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML separ
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML extra
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML upHAdj
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML downHAdj
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML upHAdj2
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML downHAdj2
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML upHAdj16
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML downHAdj16
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML stUpHAdj
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML stDownHAdj
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML upVAdj
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML downVAdj
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML upVadj2
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML downVAdj2
+    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses; EnigmaXML upVAdj16
+    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses; EnigmaXML downVAdj16
+    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses; EnigmaXML stUpVAdj
+    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses; EnigmaXML stDownVAdj
+    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses; EnigmaXML eighthFlagHoist
+    int16_t field_0x0026;  // +0x26, 2 bytes, observed accesses; EnigmaXML straightFlags
     // Constructors and destructor.
     FlagOptions(FlagOptions const& a1);
     // Methods.

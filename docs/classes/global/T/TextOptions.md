@@ -12,24 +12,39 @@
 | Declared in the header | 31 functions; 0 commented out with a reason | |
 | Fields | 10 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 4 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 12 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by TextOptions::SetTextLineSpacingEvpu, TextOptions::SetTextLineSpacingPercent; see docs/enigmaxml-fields/TextOptions.CreateMarkupMap.md
+- field 0x0000 xml: `textLineSpacingEvpu, textLineSpacingPercent` — Stored by TextOptions::SetTextLineSpacingEvpu, TextOptions::SetTextLineSpacingPercent; see docs/enigmaxml-fields/TextOptions.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by TextOptions::SetTextLineSpacingEvpu; see docs/enigmaxml-fields/TextOptions.CreateMarkupMap.md
+- field 0x0002 xml: `textLineSpacingEvpu` — Stored by TextOptions::SetTextLineSpacingEvpu; see docs/enigmaxml-fields/TextOptions.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by TextOptions::SetTextLineSpacingPercent; see docs/enigmaxml-fields/TextOptions.CreateMarkupMap.md
+- field 0x0004 xml: `textLineSpacingPercent` — Stored by TextOptions::SetTextLineSpacingPercent; see docs/enigmaxml-fields/TextOptions.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by TextOptions::SetShowTimeSeconds; see docs/enigmaxml-fields/TextOptions.CreateMarkupMap.md
+- field 0x0006 xml: `showTimeSeconds` — Stored by TextOptions::SetShowTimeSeconds; see docs/enigmaxml-fields/TextOptions.CreateMarkupMap.md
+- field 0x000c type: `int32_t` — Stored by TextOptions::SetTextTracking; see docs/enigmaxml-fields/TextOptions.CreateMarkupMap.md
+- field 0x000c xml: `textTracking` — Stored by TextOptions::SetTextTracking; see docs/enigmaxml-fields/TextOptions.CreateMarkupMap.md
+- field 0x0024 type: `int16_t` — Stored by TextOptions::SetTextIsEdgeAligned; see docs/enigmaxml-fields/TextOptions.CreateMarkupMap.md
+- field 0x0024 xml: `textIsEdgeAligned` — Stored by TextOptions::SetTextIsEdgeAligned; see docs/enigmaxml-fields/TextOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | write 2×2; write 8×1 | 3 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | write 2×1 | 1 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | write 2×1 | 1 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | write 2×1 | 1 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
+| `0x0000` | 2 | write 2×2; write 8×1 | 3 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `textLineSpacingEvpu, textLineSpacingPercent` |
+| `0x0002` | 2 | write 2×1 | 1 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `textLineSpacingEvpu` |
+| `0x0004` | 2 | write 2×1 | 1 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `textLineSpacingPercent` |
+| `0x0006` | 2 | write 2×1 | 1 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `showTimeSeconds` |
 | `0x0008` | 4 | write 2×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000c` | 4 | write 4×2 | 2 | `int32_t` **slot** | `field_0x000c` **slot** | observed accesses |
+| `0x000c` | 4 | write 4×2 | 2 | `int32_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `textTracking` |
 | `0x0010` | 8 | read 8×1; write 4×1; write 8×1 | 3 | `int64_t` **slot** | `field_0x0010` **slot** | observed accesses |
 | `0x0018` | 8 | write 2×1; write 8×1 | 2 | `int64_t` **slot** | `field_0x0018` **slot** | observed accesses |
 | `0x0020` | 4 | write 2×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0020` **slot** | observed accesses |
-| `0x0024` | 2 | write 2×2 | 2 | `int16_t` **slot** | `field_0x0024` **slot** | observed accesses |
+| `0x0024` | 2 | write 2×2 | 2 | `int16_t` | `field_0x0024` **slot** | observed accesses; EnigmaXML `textIsEdgeAligned` |
 
 ## Functions
 
@@ -94,16 +109,16 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class TextOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML textLineSpacingEvpu, textLineSpacingPercent
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML textLineSpacingEvpu
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML textLineSpacingPercent
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML showTimeSeconds
     int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses
-    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses
+    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses; EnigmaXML textTracking
     int64_t field_0x0010;  // +0x10, 8 bytes, observed accesses
     int64_t field_0x0018;  // +0x18, 8 bytes, observed accesses
     int32_t field_0x0020;  // +0x20, 4 bytes, observed accesses
-    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses
+    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses; EnigmaXML textIsEdgeAligned
     // Methods.
     unknown_return_t CreateMarkupMap();
     unknown_return_t CreateTextOptions(MarkupElement const& a1, void* a2);

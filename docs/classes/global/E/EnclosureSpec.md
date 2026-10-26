@@ -12,21 +12,38 @@
 | Declared in the header | 30 functions; 0 commented out with a reason | |
 | Fields | 7 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 14 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by EnclosureSpec::SetXAdd; see docs/enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md
+- field 0x0000 xml: `xAdd` — Stored by EnclosureSpec::SetXAdd; see docs/enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by EnclosureSpec::SetYAdd; see docs/enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md
+- field 0x0002 xml: `yAdd` — Stored by EnclosureSpec::SetYAdd; see docs/enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by EnclosureSpec::SetXMargin; see docs/enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md
+- field 0x0004 xml: `xMargin` — Stored by EnclosureSpec::SetXMargin; see docs/enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by EnclosureSpec::SetYMargin; see docs/enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md
+- field 0x0006 xml: `yMargin` — Stored by EnclosureSpec::SetYMargin; see docs/enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by EnclosureSpec::SetLineWidth; see docs/enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md
+- field 0x0008 xml: `lineWidth` — Stored by EnclosureSpec::SetLineWidth; see docs/enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by EnclosureSpec::SetEqualAspect, EnclosureSpec::SetFixedSize, EnclosureSpec::SetNotTall …; see docs/enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md
+- field 0x000a xml: `equalAspect[0x4000], fixedSize[0x800], notTall[0x1000], opaque[0x8000], roundCorners[0x400], sides[0xf]` — Stored by EnclosureSpec::SetEqualAspect, EnclosureSpec::SetFixedSize, EnclosureSpec::SetNotTall …; see docs/enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md
+- field 0x000c type: `int32_t` — Stored by EnclosureSpec::SetCornerRadius; see docs/enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md
+- field 0x000c xml: `cornerRadius` — Stored by EnclosureSpec::SetCornerRadius; see docs/enigmaxml-fields/EnclosureSpec.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×2; write 2×1; write 8×1; write 16×1 | 5 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×6; write 2×2 | 4 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×17; write 2×10 | 11 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 4 | read 4×3; write 4×2 | 4 | `int32_t` **slot** | `field_0x000c` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×2; write 2×1; write 8×1; write 16×1 | 5 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `xAdd` |
+| `0x0002` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `yAdd` |
+| `0x0004` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `xMargin` |
+| `0x0006` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `yMargin` |
+| `0x0008` | 2 | read 2×6; write 2×2 | 4 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `lineWidth` |
+| `0x000a` | 2 | read 2×17; write 2×10 | 11 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `equalAspect[0x4000], fixedSize[0x800], notTall[0x1000], opaque[0x8000], roundCorners[0x400], sides[0xf]` |
+| `0x000c` | 4 | read 4×3; write 4×2 | 4 | `int32_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `cornerRadius` |
 
 ## Functions
 
@@ -88,13 +105,13 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class EnclosureSpec {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML xAdd
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML yAdd
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML xMargin
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML yMargin
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML lineWidth
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML equalAspect[0x4000], fixedSize[0x800], notTall[0x1000], opaque[0x8000], roundCorners[0x400], sides[0xf]
+    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses; EnigmaXML cornerRadius
     // Constructors and destructor.
     EnclosureSpec(short a1, short a2);
     // Methods.

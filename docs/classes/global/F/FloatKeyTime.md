@@ -12,23 +12,40 @@
 | Declared in the header | 41 functions; 0 commented out with a reason | |
 | Fields | 12 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 14 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0002 type: `int16_t` — Stored by FloatKeyTime::SetBeats; see docs/enigmaxml-fields/FloatKeyTime.CreateMarkupMap.md
+- field 0x0002 xml: `beats` — Stored by FloatKeyTime::SetBeats; see docs/enigmaxml-fields/FloatKeyTime.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by FloatKeyTime::SetDivBeat; see docs/enigmaxml-fields/FloatKeyTime.CreateMarkupMap.md
+- field 0x0004 xml: `divBeat` — Stored by FloatKeyTime::SetDivBeat; see docs/enigmaxml-fields/FloatKeyTime.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by FloatKeyTime::SetAltDenTsig, FloatKeyTime::SetAltNumTsig, FloatKeyTime::SetDisplayAbbrvTime …; see docs/enigmaxml-fields/FloatKeyTime.CreateMarkupMap.md
+- field 0x0008 xml: `altDenTsig[0x40], altNumTsig[0x80], displayAbbrvTime[0x4], displayAltDenTsig[0x2], displayAltNumTsig[0x1], hasDispTime[0x200], hasKey[0x800], hasTime[0x400]` — Stored by FloatKeyTime::SetAltDenTsig, FloatKeyTime::SetAltNumTsig, FloatKeyTime::SetDisplayAbbrvTime …; see docs/enigmaxml-fields/FloatKeyTime.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by FloatKeyTime::SetDispBeats; see docs/enigmaxml-fields/FloatKeyTime.CreateMarkupMap.md
+- field 0x000a xml: `dispBeats` — Stored by FloatKeyTime::SetDispBeats; see docs/enigmaxml-fields/FloatKeyTime.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by FloatKeyTime::SetDispDivBeat; see docs/enigmaxml-fields/FloatKeyTime.CreateMarkupMap.md
+- field 0x000c xml: `dispDivBeat` — Stored by FloatKeyTime::SetDispDivBeat; see docs/enigmaxml-fields/FloatKeyTime.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by FloatKeyTime::SetKey; see docs/enigmaxml-fields/FloatKeyTime.CreateMarkupMap.md
+- field 0x000e xml: `key` — Stored by FloatKeyTime::SetKey; see docs/enigmaxml-fields/FloatKeyTime.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by FloatKeyTime::SetKey; see docs/enigmaxml-fields/FloatKeyTime.CreateMarkupMap.md
+- field 0x0010 xml: `key` — Stored by FloatKeyTime::SetKey; see docs/enigmaxml-fields/FloatKeyTime.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
 | `0x0000` | 2 | read 2×9; write 2×6 | 10 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×10; write 2×7; write 4×1 | 14 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×4; write 2×5 | 9 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
+| `0x0002` | 2 | read 2×10; write 2×7; write 4×1 | 14 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `beats` |
+| `0x0004` | 2 | read 2×4; write 2×5 | 9 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `divBeat` |
 | `0x0006` | 2 | write 2×1 | 1 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×24; write 2×21 | 17 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×2; write 2×2; write 4×1 | 5 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | write 2×2 | 2 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | write 2×2 | 2 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
+| `0x0008` | 2 | read 2×24; write 2×21 | 17 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `altDenTsig[0x40], altNumTsig[0x80], displayAbbrvTime[0x4], displayAltDenTsig[0x2], displayAltNumTsig[0x1], hasDispTime[0x200], hasKey[0x800], hasTime[0x400]` |
+| `0x000a` | 2 | read 2×2; write 2×2; write 4×1 | 5 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `dispBeats` |
+| `0x000c` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `dispDivBeat` |
+| `0x000e` | 2 | write 2×2 | 2 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `key` |
+| `0x0010` | 2 | write 2×2 | 2 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `key` |
 | `0x0012` | 2 | write 2×1 | 1 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
 | `0x006c` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x006c` **slot** | observed accesses |
 | `0x0070` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0070` **slot** | observed accesses |
@@ -105,14 +122,14 @@ class FloatKeyTime {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
     int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML beats
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML divBeat
     int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML altDenTsig[0x40], altNumTsig[0x80], displayAbbrvTime[0x4], displayAltDenTsig[0x2], displayAltNumTsig[0x1], hasDispTime[0x200], hasKey[0x800], hasTime[0x400]
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML dispBeats
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML dispDivBeat
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML key
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML key
     int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
     uint8_t unknown_0x0014[88];
     int16_t field_0x006c;  // +0x6c, 2 bytes, observed accesses

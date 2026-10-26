@@ -12,21 +12,38 @@
 | Declared in the header | 43 functions; 0 commented out with a reason | |
 | Fields | 9 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 14 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0008 type: `int16_t` — Stored by GFHOLD::SetClefID, GFHOLD::SetClefListID; see docs/enigmaxml-fields/GFHOLD.CreateMarkupMap.md
+- field 0x0008 xml: `clefID, clefListID` — Stored by GFHOLD::SetClefID, GFHOLD::SetClefListID; see docs/enigmaxml-fields/GFHOLD.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by GFHOLD::SetClefAfterBarline, GFHOLD::SetClefListID, GFHOLD::SetClefMode …; see docs/enigmaxml-fields/GFHOLD.CreateMarkupMap.md
+- field 0x000a xml: `clefAfterBarline[0x1], clefListID[0x400], clefMode[0x30], mirrorFrame[0x40]` — Stored by GFHOLD::SetClefAfterBarline, GFHOLD::SetClefListID, GFHOLD::SetClefMode …; see docs/enigmaxml-fields/GFHOLD.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by GFHOLD::SetClefPercent; see docs/enigmaxml-fields/GFHOLD.CreateMarkupMap.md
+- field 0x000c xml: `clefPercent` — Stored by GFHOLD::SetClefPercent; see docs/enigmaxml-fields/GFHOLD.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by GFHOLD::SetFrame1; see docs/enigmaxml-fields/GFHOLD.CreateMarkupMap.md
+- field 0x000e xml: `frame1` — Stored by GFHOLD::SetFrame1; see docs/enigmaxml-fields/GFHOLD.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by GFHOLD::SetFrame2; see docs/enigmaxml-fields/GFHOLD.CreateMarkupMap.md
+- field 0x0010 xml: `frame2` — Stored by GFHOLD::SetFrame2; see docs/enigmaxml-fields/GFHOLD.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by GFHOLD::SetFrame3; see docs/enigmaxml-fields/GFHOLD.CreateMarkupMap.md
+- field 0x0012 xml: `frame3` — Stored by GFHOLD::SetFrame3; see docs/enigmaxml-fields/GFHOLD.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by GFHOLD::SetFrame4; see docs/enigmaxml-fields/GFHOLD.CreateMarkupMap.md
+- field 0x0014 xml: `frame4` — Stored by GFHOLD::SetFrame4; see docs/enigmaxml-fields/GFHOLD.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0008` | 2 | read 2×5; write 2×3; write 4×2; write 8×1 | 9 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×10; write 2×6 | 8 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×3; write 2×5 | 7 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×2; write 2×1; write 8×3 | 6 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
+| `0x0008` | 2 | read 2×5; write 2×3; write 4×2; write 8×1 | 9 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `clefID, clefListID` |
+| `0x000a` | 2 | read 2×10; write 2×6 | 8 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `clefAfterBarline[0x1], clefListID[0x400], clefMode[0x30], mirrorFrame[0x40]` |
+| `0x000c` | 2 | read 2×3; write 2×5 | 7 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `clefPercent` |
+| `0x000e` | 2 | read 2×2; write 2×1; write 8×3 | 6 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `frame1` |
+| `0x0010` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `frame2` |
+| `0x0012` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `frame3` |
+| `0x0014` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `frame4` |
 | `0x006c` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x006c` **slot** | observed accesses |
 | `0x0070` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0070` **slot** | observed accesses |
 
@@ -114,13 +131,13 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class GFHOLD {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML clefID, clefListID
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML clefAfterBarline[0x1], clefListID[0x400], clefMode[0x30], mirrorFrame[0x40]
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML clefPercent
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML frame1
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML frame2
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML frame3
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML frame4
     uint8_t unknown_0x0016[86];
     int16_t field_0x006c;  // +0x6c, 2 bytes, observed accesses
     uint8_t unknown_0x006e[2];

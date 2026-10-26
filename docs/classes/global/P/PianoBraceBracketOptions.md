@@ -12,25 +12,48 @@
 | Declared in the header | 30 functions; 0 commented out with a reason | |
 | Fields | 11 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 4 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 20 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by PianoBraceBracketOptions::SetDefBracketPos; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x0000 xml: `defBracketPos` — Stored by PianoBraceBracketOptions::SetDefBracketPos; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x0004 type: `int32_t` — Stored by PianoBraceBracketOptions::SetCenterThickness; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x0004 xml: `centerThickness` — Stored by PianoBraceBracketOptions::SetCenterThickness; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x0008 type: `int32_t` — Stored by PianoBraceBracketOptions::SetEndThickness; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x0008 xml: `endThickness` — Stored by PianoBraceBracketOptions::SetEndThickness; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x000c type: `int32_t` — Stored by PianoBraceBracketOptions::SetOuterWingY; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x000c xml: `outerWingY` — Stored by PianoBraceBracketOptions::SetOuterWingY; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x0010 type: `int32_t` — Stored by PianoBraceBracketOptions::SetInnerTipY; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x0010 xml: `innerTipY` — Stored by PianoBraceBracketOptions::SetInnerTipY; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x0014 type: `int32_t` — Stored by PianoBraceBracketOptions::SetInnerWingY; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x0014 xml: `innerWingY` — Stored by PianoBraceBracketOptions::SetInnerWingY; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x0018 type: `int32_t` — Stored by PianoBraceBracketOptions::SetOuterTipX; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x0018 xml: `outerTipX` — Stored by PianoBraceBracketOptions::SetOuterTipX; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x001c type: `int32_t` — Stored by PianoBraceBracketOptions::SetOuterTipY; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x001c xml: `outerTipY` — Stored by PianoBraceBracketOptions::SetOuterTipY; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x0020 type: `int32_t` — Stored by PianoBraceBracketOptions::SetOuterWingX; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x0020 xml: `outerWingX` — Stored by PianoBraceBracketOptions::SetOuterWingX; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x002c type: `int32_t` — Stored by PianoBraceBracketOptions::SetInnerWingX; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
+- field 0x002c xml: `innerWingX` — Stored by PianoBraceBracketOptions::SetInnerWingX; see docs/enigmaxml-fields/PianoBraceBracketOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×5; write 16×1 | 6 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0004` | 4 | read 4×1; read 8×1; write 4×1; write 8×1; write 16×4 | 8 | `int32_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0008` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000c` | 4 | read 4×1; read 8×1; write 4×2 | 4 | `int32_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x0010` | 4 | read 4×1; read 8×1; write 4×2; write 32×1 | 5 | `int32_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0014` | 4 | read 4×2; write 4×2; write 16×4 | 8 | `int32_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0018` | 4 | read 4×1; read 8×1; write 4×1; write 16×1 | 4 | `int32_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001c` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x001c` **slot** | observed accesses |
-| `0x0020` | 4 | read 4×1; read 8×1; write 4×1 | 3 | `int32_t` **slot** | `field_0x0020` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×5; write 16×1 | 6 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `defBracketPos` |
+| `0x0004` | 4 | read 4×1; read 8×1; write 4×1; write 8×1; write 16×4 | 8 | `int32_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `centerThickness` |
+| `0x0008` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `endThickness` |
+| `0x000c` | 4 | read 4×1; read 8×1; write 4×2 | 4 | `int32_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `outerWingY` |
+| `0x0010` | 4 | read 4×1; read 8×1; write 4×2; write 32×1 | 5 | `int32_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `innerTipY` |
+| `0x0014` | 4 | read 4×2; write 4×2; write 16×4 | 8 | `int32_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `innerWingY` |
+| `0x0018` | 4 | read 4×1; read 8×1; write 4×1; write 16×1 | 4 | `int32_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `outerTipX` |
+| `0x001c` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `outerTipY` |
+| `0x0020` | 4 | read 4×1; read 8×1; write 4×1 | 3 | `int32_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `outerWingX` |
 | `0x0024` | 8 | read 4×1; write 4×1; write 8×4 | 6 | `int64_t` **slot** | `field_0x0024` **slot** | observed accesses |
-| `0x002c` | 4 | read 4×1; write 4×6 | 7 | `int32_t` **slot** | `field_0x002c` **slot** | observed accesses |
+| `0x002c` | 4 | read 4×1; write 4×6 | 7 | `int32_t` | `field_0x002c` **slot** | observed accesses; EnigmaXML `innerWingX` |
 
 ## Functions
 
@@ -94,18 +117,18 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class PianoBraceBracketOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML defBracketPos
     uint8_t unknown_0x0002[2];
-    int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses
-    int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses
-    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses
-    int32_t field_0x0010;  // +0x10, 4 bytes, observed accesses
-    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses
-    int32_t field_0x0018;  // +0x18, 4 bytes, observed accesses
-    int32_t field_0x001c;  // +0x1c, 4 bytes, observed accesses
-    int32_t field_0x0020;  // +0x20, 4 bytes, observed accesses
+    int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses; EnigmaXML centerThickness
+    int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses; EnigmaXML endThickness
+    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses; EnigmaXML outerWingY
+    int32_t field_0x0010;  // +0x10, 4 bytes, observed accesses; EnigmaXML innerTipY
+    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses; EnigmaXML innerWingY
+    int32_t field_0x0018;  // +0x18, 4 bytes, observed accesses; EnigmaXML outerTipX
+    int32_t field_0x001c;  // +0x1c, 4 bytes, observed accesses; EnigmaXML outerTipY
+    int32_t field_0x0020;  // +0x20, 4 bytes, observed accesses; EnigmaXML outerWingX
     int64_t field_0x0024;  // +0x24, 8 bytes, observed accesses
-    int32_t field_0x002c;  // +0x2c, 4 bytes, observed accesses
+    int32_t field_0x002c;  // +0x2c, 4 bytes, observed accesses; EnigmaXML innerWingX
     // Constructors and destructor.
     PianoBraceBracketOptions(PianoBraceBracketOptions const& a1);
     // Methods.

@@ -12,19 +12,32 @@
 | Declared in the header | 22 functions; 0 commented out with a reason | |
 | Fields | 7 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 10 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by StaffStyleAssign::SetStyle; see docs/enigmaxml-fields/StaffStyleAssign.CreateMarkupMap.md
+- field 0x0000 xml: `style` — Stored by StaffStyleAssign::SetStyle; see docs/enigmaxml-fields/StaffStyleAssign.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by StaffStyleAssign::SetStartMeas; see docs/enigmaxml-fields/StaffStyleAssign.CreateMarkupMap.md
+- field 0x000c xml: `startMeas` — Stored by StaffStyleAssign::SetStartMeas; see docs/enigmaxml-fields/StaffStyleAssign.CreateMarkupMap.md
+- field 0x000e type: `int32_t` — Stored by StaffStyleAssign::SetStartEdu; see docs/enigmaxml-fields/StaffStyleAssign.CreateMarkupMap.md
+- field 0x000e xml: `startEdu` — Stored by StaffStyleAssign::SetStartEdu; see docs/enigmaxml-fields/StaffStyleAssign.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by StaffStyleAssign::SetEndMeas; see docs/enigmaxml-fields/StaffStyleAssign.CreateMarkupMap.md
+- field 0x0012 xml: `endMeas` — Stored by StaffStyleAssign::SetEndMeas; see docs/enigmaxml-fields/StaffStyleAssign.CreateMarkupMap.md
+- field 0x0014 type: `int32_t` — Stored by StaffStyleAssign::SetEndEdu; see docs/enigmaxml-fields/StaffStyleAssign.CreateMarkupMap.md
+- field 0x0014 xml: `endEdu` — Stored by StaffStyleAssign::SetEndEdu; see docs/enigmaxml-fields/StaffStyleAssign.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×5; write 2×2 | 6 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0014` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×5; write 2×2 | 6 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `style` |
+| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `startMeas` |
+| `0x000e` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `startEdu` |
+| `0x0012` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `endMeas` |
+| `0x0014` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `endEdu` |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 | `0x0084` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0084` **slot** | observed accesses |
 
@@ -80,12 +93,12 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class StaffStyleAssign {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML style
     uint8_t unknown_0x0002[10];
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int32_t field_0x000e;  // +0xe, 4 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML startMeas
+    int32_t field_0x000e;  // +0xe, 4 bytes, observed accesses; EnigmaXML startEdu
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML endMeas
+    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses; EnigmaXML endEdu
     uint8_t unknown_0x0018[80];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     uint8_t unknown_0x006a[26];

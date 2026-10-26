@@ -12,17 +12,24 @@
 | Declared in the header | 32 functions; 0 commented out with a reason | |
 | Fields | 7 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 6 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 4 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0004 type: `int16_t` — Stored by DotOffset::SetYadd; see docs/enigmaxml-fields/DotOffset.CreateMarkupMap.md
+- field 0x0004 xml: `yadd` — Stored by DotOffset::SetYadd; see docs/enigmaxml-fields/DotOffset.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by DotOffset::SetPosIncr; see docs/enigmaxml-fields/DotOffset.CreateMarkupMap.md
+- field 0x0006 xml: `posIncr` — Stored by DotOffset::SetPosIncr; see docs/enigmaxml-fields/DotOffset.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
 | `0x0000` | 4 | read 2×4; read 4×10; write 2×1; write 4×4 | 13 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×8; write 2×5 | 10 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
+| `0x0004` | 2 | read 2×8; write 2×5 | 10 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `yadd` |
+| `0x0006` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `posIncr` |
 | `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
 | `0x000a` | 2 | read 2×1 | 1 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
 | `0x0078` | 4 | read 4×4 | 1 | `int32_t` **slot** | `field_0x0078` **slot** | observed accesses |
@@ -95,8 +102,8 @@ class DotOffset {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
     int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML yadd
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML posIncr
     int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
     int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
     uint8_t unknown_0x000c[108];

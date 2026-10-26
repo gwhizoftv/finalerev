@@ -12,26 +12,51 @@
 | Declared in the header | 28 functions; 0 commented out with a reason | |
 | Fields | 12 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 6 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 22 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by LineCurveOptions::SetRestLegerFrontLength; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0000 xml: `restLegerFrontLength` — Stored by LineCurveOptions::SetRestLegerFrontLength; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by LineCurveOptions::SetRestLegerBackLength; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0002 xml: `restLegerBackLength` — Stored by LineCurveOptions::SetRestLegerBackLength; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by LineCurveOptions::SetBezierStep; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0004 xml: `bezierStep` — Stored by LineCurveOptions::SetBezierStep; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by LineCurveOptions::SetEnclosureWidth; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0006 xml: `enclosureWidth` — Stored by LineCurveOptions::SetEnclosureWidth; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0008 type: `int32_t` — Stored by LineCurveOptions::SetEnclosureCornerRadius; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0008 xml: `enclosureCornerRadius` — Stored by LineCurveOptions::SetEnclosureCornerRadius; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by LineCurveOptions::SetRoundEnclosureCorners; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x000c xml: `enclosureRoundCorners` — Stored by LineCurveOptions::SetRoundEnclosureCorners; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by LineCurveOptions::SetStaffLineWidth; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x000e xml: `staffLineWidth` — Stored by LineCurveOptions::SetStaffLineWidth; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by LineCurveOptions::SetLegerLineWidth; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0010 xml: `legerLineWidth` — Stored by LineCurveOptions::SetLegerLineWidth; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by LineCurveOptions::SetLegerFrontLength; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0012 xml: `legerFrontLength` — Stored by LineCurveOptions::SetLegerFrontLength; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by LineCurveOptions::SetLegerBackLength; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0014 xml: `legerBackLength` — Stored by LineCurveOptions::SetLegerBackLength; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0020 type: `int32_t` — Stored by LineCurveOptions::SetPathSlurTipWidth; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
+- field 0x0020 xml: `pathSlurTipWidth` — Stored by LineCurveOptions::SetPathSlurTipWidth; see docs/enigmaxml-fields/LineCurveOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×3; write 4×1; write 32×1 | 5 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×5 | 5 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 4 | read 4×1; write 4×4 | 5 | `int32_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×2; write 8×2 | 5 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×1; read 8×1; write 2×2 | 4 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×1; write 2×1; write 4×1 | 3 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×3; write 4×1; write 32×1 | 5 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `restLegerFrontLength` |
+| `0x0002` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `restLegerBackLength` |
+| `0x0004` | 2 | read 2×1; write 2×5 | 5 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `bezierStep` |
+| `0x0006` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `enclosureWidth` |
+| `0x0008` | 4 | read 4×1; write 4×4 | 5 | `int32_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `enclosureCornerRadius` |
+| `0x000c` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `enclosureRoundCorners` |
+| `0x000e` | 2 | read 2×1; write 2×2; write 8×2 | 5 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `staffLineWidth` |
+| `0x0010` | 2 | read 2×1; read 8×1; write 2×2 | 4 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `legerLineWidth` |
+| `0x0012` | 2 | read 2×1; write 2×1; write 4×1 | 3 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `legerFrontLength` |
+| `0x0014` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `legerBackLength` |
 | `0x0018` | 8 | read 4×1; write 4×1; write 8×3 | 5 | `int64_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x0020` | 4 | read 4×1; write 4×5 | 5 | `int32_t` **slot** | `field_0x0020` **slot** | observed accesses |
+| `0x0020` | 4 | read 4×1; write 4×5 | 5 | `int32_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `pathSlurTipWidth` |
 
 ## Functions
 
@@ -95,19 +120,19 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class LineCurveOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML restLegerFrontLength
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML restLegerBackLength
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML bezierStep
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML enclosureWidth
+    int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses; EnigmaXML enclosureCornerRadius
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML enclosureRoundCorners
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML staffLineWidth
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML legerLineWidth
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML legerFrontLength
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML legerBackLength
     uint8_t unknown_0x0016[2];
     int64_t field_0x0018;  // +0x18, 8 bytes, observed accesses
-    int32_t field_0x0020;  // +0x20, 4 bytes, observed accesses
+    int32_t field_0x0020;  // +0x20, 4 bytes, observed accesses; EnigmaXML pathSlurTipWidth
     // Constructors and destructor.
     LineCurveOptions(LineCurveOptions const& a1);
     // Methods.

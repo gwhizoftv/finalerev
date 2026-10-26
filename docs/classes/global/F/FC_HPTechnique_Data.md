@@ -12,22 +12,41 @@
 | Declared in the header | 26 functions; 0 commented out with a reason | |
 | Fields | 15 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 16 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by FC_HPTechnique_Data::SetInstrumentType; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x0000 xml: `instrumentType` — Stored by FC_HPTechnique_Data::SetInstrumentType; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by FC_HPTechnique_Data::SetAction1; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x0002 xml: `action1` — Stored by FC_HPTechnique_Data::SetAction1; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by FC_HPTechnique_Data::SetParam1a; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x0004 xml: `param1a` — Stored by FC_HPTechnique_Data::SetParam1a; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by FC_HPTechnique_Data::SetParam1b; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x0006 xml: `param1b` — Stored by FC_HPTechnique_Data::SetParam1b; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by FC_HPTechnique_Data::SetAction2; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x0008 xml: `action2` — Stored by FC_HPTechnique_Data::SetAction2; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by FC_HPTechnique_Data::SetParam2a; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x000a xml: `param2a` — Stored by FC_HPTechnique_Data::SetParam2a; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by FC_HPTechnique_Data::SetParam2b; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x000c xml: `param2b` — Stored by FC_HPTechnique_Data::SetParam2b; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by FC_HPTechnique_Data::SetAction3; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
+- field 0x000e xml: `action3` — Stored by FC_HPTechnique_Data::SetAction3; see docs/enigmaxml-fields/FC_HPTechnique_Data.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1; write 16×3 | 5 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1; write 16×3 | 5 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `instrumentType` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `action1` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `param1a` |
+| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `param1b` |
+| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `action2` |
+| `0x000a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `param2a` |
+| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `param2b` |
+| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `action3` |
 | `0x0010` | 8 | read 2×1; write 2×1; write 8×3 | 5 | `int64_t` **slot** | `field_0x0010` **slot** | observed accesses |
 | `0x0020` | 2 | read 2×1 | 1 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
 | `0x0022` | 2 | read 2×1 | 1 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
@@ -92,14 +111,14 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class FC_HPTechnique_Data {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML instrumentType
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML action1
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML param1a
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML param1b
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML action2
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML param2a
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML param2b
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML action3
     int64_t field_0x0010;  // +0x10, 8 bytes, observed accesses
     uint8_t unknown_0x0018[8];
     int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses

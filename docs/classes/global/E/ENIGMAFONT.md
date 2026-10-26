@@ -12,17 +12,26 @@
 | Declared in the header | 34 functions; 0 commented out with a reason | |
 | Fields | 3 written in the header | record layout from Objective-C encodings |
 | Static members | 4 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 6 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by ENIGMAFONT::SetFontID; see docs/enigmaxml-fields/ENIGMAFONT.CreateMarkupMap.md
+- field 0x0000 xml: `fontID` — Stored by ENIGMAFONT::SetFontID; see docs/enigmaxml-fields/ENIGMAFONT.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by ENIGMAFONT::SetSize; see docs/enigmaxml-fields/ENIGMAFONT.CreateMarkupMap.md
+- field 0x0002 xml: `fontSize` — Stored by ENIGMAFONT::SetSize; see docs/enigmaxml-fields/ENIGMAFONT.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by ENIGMAFONT::SetEfx; see docs/enigmaxml-fields/ENIGMAFONT.CreateMarkupMap.md
+- field 0x0004 xml: `efx` — Stored by ENIGMAFONT::SetEfx; see docs/enigmaxml-fields/ENIGMAFONT.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×14; write 2×7; write 4×2 | 17 | `short` **slot** | `field_0x0000` **slot** | record layout field 1: `short` |
-| `0x0002` | 2 | read 2×7; write 2×1 | 8 | `short` **slot** | `field_0x0002` **slot** | record layout field 2: `short` |
-| `0x0004` | 2 | read 2×10; write 2×3 | 11 | `unsigned short` **slot** | `field_0x0004` **slot** | record layout field 3: `unsigned short` |
+| `0x0000` | 2 | read 2×14; write 2×7; write 4×2 | 17 | `int16_t` | `field_0x0000` **slot** | record layout field 1: `short`; EnigmaXML `fontID` |
+| `0x0002` | 2 | read 2×7; write 2×1 | 8 | `int16_t` | `field_0x0002` **slot** | record layout field 2: `short`; EnigmaXML `fontSize` |
+| `0x0004` | 2 | read 2×10; write 2×3 | 11 | `int16_t` | `field_0x0004` **slot** | record layout field 3: `unsigned short`; EnigmaXML `efx` |
 
 ## Functions
 
@@ -90,9 +99,9 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class ENIGMAFONT {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    short field_0x0000;  // +0x0, 2 bytes, record layout field 1: `short`
-    short field_0x0002;  // +0x2, 2 bytes, record layout field 2: `short`
-    unsigned short field_0x0004;  // +0x4, 2 bytes, record layout field 3: `unsigned short`
+    int16_t field_0x0000;  // +0x0, 2 bytes, record layout field 1: `short`; EnigmaXML fontID
+    int16_t field_0x0002;  // +0x2, 2 bytes, record layout field 2: `short`; EnigmaXML fontSize
+    int16_t field_0x0004;  // +0x4, 2 bytes, record layout field 3: `unsigned short`; EnigmaXML efx
     // Constructors and destructor.
     ENIGMAFONT(EFONTIDX a1);
     // Methods.

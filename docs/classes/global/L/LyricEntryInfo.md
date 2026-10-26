@@ -12,9 +12,14 @@
 | Declared in the header | 15 functions; 0 commented out with a reason | |
 | Fields | 5 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 2 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0008 type: `int16_t` — Stored by LyricEntryInfo::SetAlign, LyricEntryInfo::SetJustify; see docs/enigmaxml-fields/LyricEntryInfo.CreateMarkupMap.md
+- field 0x0008 xml: `align[0x300], justify[0x3]` — Stored by LyricEntryInfo::SetAlign, LyricEntryInfo::SetJustify; see docs/enigmaxml-fields/LyricEntryInfo.CreateMarkupMap.md
 
 ## Fields
 
@@ -23,7 +28,7 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | `0x0000` | 4 | read 2×1; read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
 | `0x0004` | 2 | read 2×1 | 1 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
 | `0x0006` | 2 | read 2×1 | 1 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×4; write 2×2 | 4 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0008` | 2 | read 2×4; write 2×2 | 4 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `align[0x300], justify[0x3]` |
 | `0x0078` | 4 | read 4×3 | 1 | `int32_t` **slot** | `field_0x0078` **slot** | observed accesses |
 
 ## Functions
@@ -74,7 +79,7 @@ public:
     int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
     int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
     int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML align[0x300], justify[0x3]
     uint8_t unknown_0x000a[110];
     int32_t field_0x0078;  // +0x78, 4 bytes, observed accesses
     // Methods.

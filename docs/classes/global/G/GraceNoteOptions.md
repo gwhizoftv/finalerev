@@ -12,17 +12,24 @@
 | Declared in the header | 21 functions; 0 commented out with a reason | |
 | Fields | 5 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 6 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 4 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0008 type: `int16_t` — Stored by GraceNoteOptions::SetSlashFlaggedGraceNotes; see docs/enigmaxml-fields/GraceNoteOptions.CreateMarkupMap.md
+- field 0x0008 xml: `slashFlaggedGraceNotes` — Stored by GraceNoteOptions::SetSlashFlaggedGraceNotes; see docs/enigmaxml-fields/GraceNoteOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by GraceNoteOptions::SetGraceSlashWidth; see docs/enigmaxml-fields/GraceNoteOptions.CreateMarkupMap.md
+- field 0x000a xml: `graceSlashWidth` — Stored by GraceNoteOptions::SetGraceSlashWidth; see docs/enigmaxml-fields/GraceNoteOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
 | `0x0000` | 8 | read 2×1; write 2×1; write 8×4 | 5 | `int64_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×4; write 4×1 | 5 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
+| `0x0008` | 2 | read 2×1; write 2×4; write 4×1 | 5 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `slashFlaggedGraceNotes` |
+| `0x000a` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `graceSlashWidth` |
 | `0x0010` | 8 | read 8×1 | 1 | `int64_t` **slot** | `field_0x0010` **slot** | observed accesses |
 | `0x001f` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x001f` **slot** | observed accesses |
 
@@ -82,8 +89,8 @@ class GraceNoteOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
     int64_t field_0x0000;  // +0x0, 8 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML slashFlaggedGraceNotes
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML graceSlashWidth
     uint8_t unknown_0x000c[4];
     int64_t field_0x0010;  // +0x10, 8 bytes, observed accesses
     uint8_t unknown_0x0018[7];

@@ -12,18 +12,27 @@
 | Declared in the header | 30 functions; 0 commented out with a reason | |
 | Fields | 6 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 3 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 6 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0008 type: `int16_t` — Stored by BeamOptions::SetBeamingStyle; see docs/enigmaxml-fields/BeamOptions.CreateMarkupMap.md
+- field 0x0008 xml: `beamingStyle` — Stored by BeamOptions::SetBeamingStyle; see docs/enigmaxml-fields/BeamOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by BeamOptions::SetBeamFourEighthsInCommonTime, BeamOptions::SetBeamThreeEighthsInCommonTime, BeamOptions::SetDoStemStubs …; see docs/enigmaxml-fields/BeamOptions.CreateMarkupMap.md
+- field 0x000a xml: `beamFourEighthsInCommonTime[0x8], beamThreeEighthsInCommonTime[0x10], doStemStubs[0x40], extendSecBeamsOverRests[0x100], incEdgeRestsInBeamGroups[0x1], incRestsInClassicBeams[0x2], oldFinaleRestBeams[0x20], spanSpace[0x80]` — Stored by BeamOptions::SetBeamFourEighthsInCommonTime, BeamOptions::SetBeamThreeEighthsInCommonTime, BeamOptions::SetDoStemStubs …; see docs/enigmaxml-fields/BeamOptions.CreateMarkupMap.md
+- field 0x000c type: `int32_t` — Stored by BeamOptions::SetBeamWidth; see docs/enigmaxml-fields/BeamOptions.CreateMarkupMap.md
+- field 0x000c xml: `beamWidth` — Stored by BeamOptions::SetBeamWidth; see docs/enigmaxml-fields/BeamOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
 | `0x0000` | 8 | read 2×1; write 2×1; write 8×3; write 16×1 | 5 | `int64_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×3; write 8×1 | 5 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×16; write 2×10 | 11 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 4 | read 4×1; write 4×3 | 4 | `int32_t` **slot** | `field_0x000c` **slot** | observed accesses |
+| `0x0008` | 2 | read 2×1; write 2×3; write 8×1 | 5 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `beamingStyle` |
+| `0x000a` | 2 | read 2×16; write 2×10 | 11 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `beamFourEighthsInCommonTime[0x8], beamThreeEighthsInCommonTime[0x10], doStemStubs[0x40], extendSecBeamsOverRests[0x100], incEdgeRestsInBeamGroups[0x1], incRestsInClassicBeams[0x2], oldFinaleRestBeams[0x20], spanSpace[0x80]` |
+| `0x000c` | 4 | read 4×1; write 4×3 | 4 | `int32_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `beamWidth` |
 | `0x0010` | 8 | read 8×1; write 8×1 | 2 | `int64_t` **slot** | `field_0x0010` **slot** | observed accesses |
 | `0x001f` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x001f` **slot** | observed accesses |
 
@@ -89,9 +98,9 @@ class BeamOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
     int64_t field_0x0000;  // +0x0, 8 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML beamingStyle
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML beamFourEighthsInCommonTime[0x8], beamThreeEighthsInCommonTime[0x10], doStemStubs[0x40], extendSecBeamsOverRests[0x100], incEdgeRestsInBeamGroups[0x1], incRestsInClassicBeams[0x2], oldFinaleRestBeams[0x20], spanSpace[0x80]
+    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses; EnigmaXML beamWidth
     int64_t field_0x0010;  // +0x10, 8 bytes, observed accesses
     uint8_t unknown_0x0018[7];
     uint8_t field_0x001f;  // +0x1f, 1 bytes, observed accesses

@@ -12,25 +12,50 @@
 | Declared in the header | 21 functions; 0 commented out with a reason | |
 | Fields | 11 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 6 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 22 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int32_t` — Stored by StaffOptions::SetStaffSeparation; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0000 xml: `staffSeparation` — Stored by StaffOptions::SetStaffSeparation; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0004 type: `int32_t` — Stored by StaffOptions::SetStaffSeparIncr; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0004 xml: `staffSeparIncr` — Stored by StaffOptions::SetStaffSeparIncr; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by StaffOptions::SetAutoAdjustStaffSepar; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0008 xml: `autoAdjustStaffSepar` — Stored by StaffOptions::SetAutoAdjustStaffSepar; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x000c type: `int32_t` — Stored by StaffOptions::SetNamePos; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x000c xml: `namePos` — Stored by StaffOptions::SetNamePos; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by StaffOptions::SetNamePos; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0010 xml: `namePos` — Stored by StaffOptions::SetNamePos; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0012 type: `int32_t` — Stored by StaffOptions::SetNamePosAbbrv; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0012 xml: `namePosAbbrv` — Stored by StaffOptions::SetNamePosAbbrv; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by StaffOptions::SetNamePosAbbrv; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0016 xml: `namePosAbbrv` — Stored by StaffOptions::SetNamePosAbbrv; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0018 type: `int32_t` — Stored by StaffOptions::SetGroupNameFullPos; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0018 xml: `groupNameFullPos` — Stored by StaffOptions::SetGroupNameFullPos; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x001c type: `int16_t` — Stored by StaffOptions::SetGroupNameFullPos; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x001c xml: `groupNameFullPos` — Stored by StaffOptions::SetGroupNameFullPos; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x001e type: `int32_t` — Stored by StaffOptions::SetGroupNameAbbrvPos; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x001e xml: `groupNameAbbrvPos` — Stored by StaffOptions::SetGroupNameAbbrvPos; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0022 type: `int16_t` — Stored by StaffOptions::SetGroupNameAbbrvPos; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
+- field 0x0022 xml: `groupNameAbbrvPos` — Stored by StaffOptions::SetGroupNameAbbrvPos; see docs/enigmaxml-fields/StaffOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 4 | read 4×1; write 4×1; write 8×2 | 4 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0004` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000c` | 4 | read 4×1; write 4×1 | 1 | `int32_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×1; read 8×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 4 | read 4×1; write 4×1 | 1 | `int32_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×1; write 2×1 | 1 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 4 | read 4×1; write 4×1 | 1 | `int32_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001c` | 2 | read 2×1; write 2×1 | 1 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
-| `0x001e` | 4 | read 4×1; write 4×1 | 1 | `int32_t` **slot** | `field_0x001e` **slot** | observed accesses |
-| `0x0022` | 2 | read 2×1; write 2×1 | 1 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
+| `0x0000` | 4 | read 4×1; write 4×1; write 8×2 | 4 | `int32_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `staffSeparation` |
+| `0x0004` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `staffSeparIncr` |
+| `0x0008` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `autoAdjustStaffSepar` |
+| `0x000c` | 4 | read 4×1; write 4×1 | 1 | `int32_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `namePos` |
+| `0x0010` | 2 | read 2×1; read 8×1; write 2×1 | 2 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `namePos` |
+| `0x0012` | 4 | read 4×1; write 4×1 | 1 | `int32_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `namePosAbbrv` |
+| `0x0016` | 2 | read 2×1; write 2×1 | 1 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `namePosAbbrv` |
+| `0x0018` | 4 | read 4×1; write 4×1 | 1 | `int32_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `groupNameFullPos` |
+| `0x001c` | 2 | read 2×1; write 2×1 | 1 | `int16_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `groupNameFullPos` |
+| `0x001e` | 4 | read 4×1; write 4×1 | 1 | `int32_t` | `field_0x001e` **slot** | observed accesses; EnigmaXML `groupNameAbbrvPos` |
+| `0x0022` | 2 | read 2×1; write 2×1 | 1 | `int16_t` | `field_0x0022` **slot** | observed accesses; EnigmaXML `groupNameAbbrvPos` |
 
 ## Functions
 
@@ -87,18 +112,18 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class StaffOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
-    int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
+    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses; EnigmaXML staffSeparation
+    int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses; EnigmaXML staffSeparIncr
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML autoAdjustStaffSepar
     uint8_t unknown_0x000a[2];
-    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int32_t field_0x0012;  // +0x12, 4 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int32_t field_0x0018;  // +0x18, 4 bytes, observed accesses
-    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
-    int32_t field_0x001e;  // +0x1e, 4 bytes, observed accesses
-    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses
+    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses; EnigmaXML namePos
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML namePos
+    int32_t field_0x0012;  // +0x12, 4 bytes, observed accesses; EnigmaXML namePosAbbrv
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML namePosAbbrv
+    int32_t field_0x0018;  // +0x18, 4 bytes, observed accesses; EnigmaXML groupNameFullPos
+    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses; EnigmaXML groupNameFullPos
+    int32_t field_0x001e;  // +0x1e, 4 bytes, observed accesses; EnigmaXML groupNameAbbrvPos
+    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses; EnigmaXML groupNameAbbrvPos
     // Constructors and destructor.
     StaffOptions();
     // Methods.

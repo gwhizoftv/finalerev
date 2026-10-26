@@ -12,26 +12,51 @@
 | Declared in the header | 37 functions; 0 commented out with a reason | |
 | Fields | 12 written in the header | record layout from Objective-C encodings |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 22 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by MULTIMEASREST::SetMeaSpace; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0000 xml: `meaSpace` — Stored by MULTIMEASREST::SetMeaSpace; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by MULTIMEASREST::SetNextMeas; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0002 xml: `nextMeas` — Stored by MULTIMEASREST::SetNextMeas; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by MULTIMEASREST::SetNumdec; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0004 xml: `numdec` — Stored by MULTIMEASREST::SetNumdec; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by MULTIMEASREST::SetShapeDef; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0006 xml: `shapeDef` — Stored by MULTIMEASREST::SetShapeDef; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by MULTIMEASREST::SetNumStart; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0008 xml: `numStart` — Stored by MULTIMEASREST::SetNumStart; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by MULTIMEASREST::SetThreshold; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x000a xml: `threshold` — Stored by MULTIMEASREST::SetThreshold; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by MULTIMEASREST::SetSpacing; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x000c xml: `spacing` — Stored by MULTIMEASREST::SetSpacing; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by MULTIMEASREST::SetNumAdjX; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x000e xml: `numAdjX` — Stored by MULTIMEASREST::SetNumAdjX; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by MULTIMEASREST::SetStartAdjust; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0010 xml: `startAdjust` — Stored by MULTIMEASREST::SetStartAdjust; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by MULTIMEASREST::SetEndAdjust; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0012 xml: `endAdjust` — Stored by MULTIMEASREST::SetEndAdjust; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by MULTIMEASREST::SetNoHorizontalStretch, MULTIMEASREST::SetUseCharRestStyle; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
+- field 0x0016 xml: `noHorizontalStretch[0x2], useCharRestStyle[0x1]` — Stored by MULTIMEASREST::SetNoHorizontalStretch, MULTIMEASREST::SetUseCharRestStyle; see docs/enigmaxml-fields/MULTIMEASREST.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×2; write 2×3; write 16×3 | 6 | `short` **slot** | `field_0x0000` **slot** | record layout field 1: `short` |
-| `0x0002` | 2 | write 2×1 | 1 | `short` **slot** | `field_0x0002` **slot** | record layout field 2: `short` |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `short` **slot** | `field_0x0004` **slot** | record layout field 3: `short` |
-| `0x0006` | 2 | write 2×1 | 1 | `short` **slot** | `field_0x0006` **slot** | record layout field 4: `short` |
-| `0x0008` | 2 | write 2×1 | 1 | `short` **slot** | `field_0x0008` **slot** | record layout field 5: `short` |
-| `0x000a` | 2 | write 2×1 | 1 | `short` **slot** | `field_0x000a` **slot** | record layout field 6: `short` |
-| `0x000c` | 2 | write 2×1 | 1 | `short` **slot** | `field_0x000c` **slot** | record layout field 7: `short` |
-| `0x000e` | 2 | write 2×1 | 1 | `short` **slot** | `field_0x000e` **slot** | record layout field 8: `short` |
-| `0x0010` | 2 | write 2×1; write 8×3 | 4 | `short` **slot** | `field_0x0010` **slot** | record layout field 9: `short` |
-| `0x0012` | 2 | write 2×1 | 1 | `short` **slot** | `field_0x0012` **slot** | record layout field 10: `short` |
+| `0x0000` | 2 | read 2×2; write 2×3; write 16×3 | 6 | `int16_t` | `field_0x0000` **slot** | record layout field 1: `short`; EnigmaXML `meaSpace` |
+| `0x0002` | 2 | write 2×1 | 1 | `int16_t` | `field_0x0002` **slot** | record layout field 2: `short`; EnigmaXML `nextMeas` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | record layout field 3: `short`; EnigmaXML `numdec` |
+| `0x0006` | 2 | write 2×1 | 1 | `int16_t` | `field_0x0006` **slot** | record layout field 4: `short`; EnigmaXML `shapeDef` |
+| `0x0008` | 2 | write 2×1 | 1 | `int16_t` | `field_0x0008` **slot** | record layout field 5: `short`; EnigmaXML `numStart` |
+| `0x000a` | 2 | write 2×1 | 1 | `int16_t` | `field_0x000a` **slot** | record layout field 6: `short`; EnigmaXML `threshold` |
+| `0x000c` | 2 | write 2×1 | 1 | `int16_t` | `field_0x000c` **slot** | record layout field 7: `short`; EnigmaXML `spacing` |
+| `0x000e` | 2 | write 2×1 | 1 | `int16_t` | `field_0x000e` **slot** | record layout field 8: `short`; EnigmaXML `numAdjX` |
+| `0x0010` | 2 | write 2×1; write 8×3 | 4 | `int16_t` | `field_0x0010` **slot** | record layout field 9: `short`; EnigmaXML `startAdjust` |
+| `0x0012` | 2 | write 2×1 | 1 | `int16_t` | `field_0x0012` **slot** | record layout field 10: `short`; EnigmaXML `endAdjust` |
 | `0x0014` | 2 |  | 0 | `short` **slot** | `field_0x0014` **slot** | record layout field 11: `short` |
-| `0x0016` | 2 | read 2×2; write 2×2 | 2 | `unsigned short` **slot** | `field_0x0016` **slot** | record layout field 12: `unsigned short` |
+| `0x0016` | 2 | read 2×2; write 2×2 | 2 | `int16_t` | `field_0x0016` **slot** | record layout field 12: `unsigned short`; EnigmaXML `noHorizontalStretch[0x2], useCharRestStyle[0x1]` |
 
 ## Functions
 
@@ -100,18 +125,18 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class MULTIMEASREST {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    short field_0x0000;  // +0x0, 2 bytes, record layout field 1: `short`
-    short field_0x0002;  // +0x2, 2 bytes, record layout field 2: `short`
-    short field_0x0004;  // +0x4, 2 bytes, record layout field 3: `short`
-    short field_0x0006;  // +0x6, 2 bytes, record layout field 4: `short`
-    short field_0x0008;  // +0x8, 2 bytes, record layout field 5: `short`
-    short field_0x000a;  // +0xa, 2 bytes, record layout field 6: `short`
-    short field_0x000c;  // +0xc, 2 bytes, record layout field 7: `short`
-    short field_0x000e;  // +0xe, 2 bytes, record layout field 8: `short`
-    short field_0x0010;  // +0x10, 2 bytes, record layout field 9: `short`
-    short field_0x0012;  // +0x12, 2 bytes, record layout field 10: `short`
+    int16_t field_0x0000;  // +0x0, 2 bytes, record layout field 1: `short`; EnigmaXML meaSpace
+    int16_t field_0x0002;  // +0x2, 2 bytes, record layout field 2: `short`; EnigmaXML nextMeas
+    int16_t field_0x0004;  // +0x4, 2 bytes, record layout field 3: `short`; EnigmaXML numdec
+    int16_t field_0x0006;  // +0x6, 2 bytes, record layout field 4: `short`; EnigmaXML shapeDef
+    int16_t field_0x0008;  // +0x8, 2 bytes, record layout field 5: `short`; EnigmaXML numStart
+    int16_t field_0x000a;  // +0xa, 2 bytes, record layout field 6: `short`; EnigmaXML threshold
+    int16_t field_0x000c;  // +0xc, 2 bytes, record layout field 7: `short`; EnigmaXML spacing
+    int16_t field_0x000e;  // +0xe, 2 bytes, record layout field 8: `short`; EnigmaXML numAdjX
+    int16_t field_0x0010;  // +0x10, 2 bytes, record layout field 9: `short`; EnigmaXML startAdjust
+    int16_t field_0x0012;  // +0x12, 2 bytes, record layout field 10: `short`; EnigmaXML endAdjust
     short field_0x0014;  // +0x14, 2 bytes, record layout field 11: `short`
-    unsigned short field_0x0016;  // +0x16, 2 bytes, record layout field 12: `unsigned short`
+    int16_t field_0x0016;  // +0x16, 2 bytes, record layout field 12: `unsigned short`; EnigmaXML noHorizontalStretch[0x2], useCharRestStyle[0x1]
     // Constructors and destructor.
     MULTIMEASREST(short a1);
     MULTIMEASREST();

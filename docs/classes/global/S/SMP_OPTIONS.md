@@ -12,23 +12,38 @@
 | Declared in the header | 29 functions; 0 commented out with a reason | |
 | Fields | 10 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 12 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0008 type: `int64_t` — Stored by SMP_OPTIONS::SetAccomp; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
+- field 0x0008 xml: `accomp` — Stored by SMP_OPTIONS::SetAccomp; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
+- field 0x0010 type: `int64_t` — Stored by SMP_OPTIONS::SetAccomp; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
+- field 0x0010 xml: `accomp` — Stored by SMP_OPTIONS::SetAccomp; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
+- field 0x0082 type: `int16_t` — Stored by SMP_OPTIONS::SetSoloStaff; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
+- field 0x0082 xml: `soloStaff` — Stored by SMP_OPTIONS::SetSoloStaff; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
+- field 0x0084 type: `int16_t` — Stored by SMP_OPTIONS::SetSoloInst; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
+- field 0x0084 xml: `soloInst` — Stored by SMP_OPTIONS::SetSoloInst; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
+- field 0x0088 type: `int16_t` — Stored by SMP_OPTIONS::SetIaEnabled; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
+- field 0x0088 xml: `iaEnabled` — Stored by SMP_OPTIONS::SetIaEnabled; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
+- field 0x008c type: `int16_t` — Stored by SMP_OPTIONS::SetIncludeMusFile; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
+- field 0x008c xml: `includeMusFile` — Stored by SMP_OPTIONS::SetIncludeMusFile; see docs/enigmaxml-fields/SMP_OPTIONS.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
 | `0x0000` | 8 | read 8×3; write 8×3; write 16×2 | 6 | `int64_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0008` | 8 | read 8×3; read 16×5 | 6 | `int64_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x0010` | 8 | read 8×1; write 8×3; write 16×2 | 4 | `int64_t` **slot** | `field_0x0010` **slot** | observed accesses |
+| `0x0008` | 8 | read 8×3; read 16×5 | 6 | `int64_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `accomp` |
+| `0x0010` | 8 | read 8×1; write 8×3; write 16×2 | 4 | `int64_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `accomp` |
 | `0x001f` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x001f` **slot** | observed accesses |
 | `0x0080` | 2 | read 2×2; write 2×3; write 4×1; write 16×2 | 5 | `int16_t` **slot** | `field_0x0080` **slot** | observed accesses |
-| `0x0082` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0082` **slot** | observed accesses |
-| `0x0084` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x0084` **slot** | observed accesses |
-| `0x0088` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x0088` **slot** | observed accesses |
-| `0x008c` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x008c` **slot** | observed accesses |
+| `0x0082` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0082` **slot** | observed accesses; EnigmaXML `soloStaff` |
+| `0x0084` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x0084` **slot** | observed accesses; EnigmaXML `soloInst` |
+| `0x0088` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x0088` **slot** | observed accesses; EnigmaXML `iaEnabled` |
+| `0x008c` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x008c` **slot** | observed accesses; EnigmaXML `includeMusFile` |
 | `0x0090` | 8 | read 2×1; write 2×1; write 8×3 | 5 | `int64_t` **slot** | `field_0x0090` **slot** | observed accesses |
 
 ## Functions
@@ -91,18 +106,18 @@ class SMP_OPTIONS {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
     int64_t field_0x0000;  // +0x0, 8 bytes, observed accesses
-    int64_t field_0x0008;  // +0x8, 8 bytes, observed accesses
-    int64_t field_0x0010;  // +0x10, 8 bytes, observed accesses
+    int64_t field_0x0008;  // +0x8, 8 bytes, observed accesses; EnigmaXML accomp
+    int64_t field_0x0010;  // +0x10, 8 bytes, observed accesses; EnigmaXML accomp
     uint8_t unknown_0x0018[7];
     uint8_t field_0x001f;  // +0x1f, 1 bytes, observed accesses
     uint8_t unknown_0x0020[96];
     int16_t field_0x0080;  // +0x80, 2 bytes, observed accesses
-    int16_t field_0x0082;  // +0x82, 2 bytes, observed accesses
-    int16_t field_0x0084;  // +0x84, 2 bytes, observed accesses
+    int16_t field_0x0082;  // +0x82, 2 bytes, observed accesses; EnigmaXML soloStaff
+    int16_t field_0x0084;  // +0x84, 2 bytes, observed accesses; EnigmaXML soloInst
     uint8_t unknown_0x0086[2];
-    int16_t field_0x0088;  // +0x88, 2 bytes, observed accesses
+    int16_t field_0x0088;  // +0x88, 2 bytes, observed accesses; EnigmaXML iaEnabled
     uint8_t unknown_0x008a[2];
-    int16_t field_0x008c;  // +0x8c, 2 bytes, observed accesses
+    int16_t field_0x008c;  // +0x8c, 2 bytes, observed accesses; EnigmaXML includeMusFile
     uint8_t unknown_0x008e[2];
     int64_t field_0x0090;  // +0x90, 8 bytes, observed accesses
     // Constructors and destructor.

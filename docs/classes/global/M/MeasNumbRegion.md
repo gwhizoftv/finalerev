@@ -12,9 +12,28 @@
 | Declared in the header | 72 functions; 0 commented out with a reason | |
 | Fields | 32 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 16 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x00bc type: `int16_t` — Stored by MeasNumbRegion::SetStartMeas; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x00bc xml: `startMeas` — Stored by MeasNumbRegion::SetStartMeas; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x00be type: `int16_t` — Stored by MeasNumbRegion::SetEndMeas; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x00be xml: `endMeas` — Stored by MeasNumbRegion::SetEndMeas; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x00c0 type: `uint32_t` — Stored by MeasNumbRegion::SetStartChar; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x00c0 xml: `startChar` — Stored by MeasNumbRegion::SetStartChar; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x00c4 type: `int16_t` — Stored by MeasNumbRegion::SetBase; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x00c4 xml: `base` — Stored by MeasNumbRegion::SetBase; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x00c6 type: `int16_t` — Stored by MeasNumbRegion::SetOffset; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x00c6 xml: `offset` — Stored by MeasNumbRegion::SetOffset; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x0188 type: `int16_t` — Stored by MeasNumbRegion::SetCountFromOne, MeasNumbRegion::SetDoubleUp, MeasNumbRegion::SetIncludeHours …; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x0188 xml: `countFromOne[0x80], doubleUp[0x20], includeHours[0x20], noZero[0x40], smpteFrames[0x40], time[0x10], useScoreInfoForPart[0x2]` — Stored by MeasNumbRegion::SetCountFromOne, MeasNumbRegion::SetDoubleUp, MeasNumbRegion::SetIncludeHours …; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x018a type: `int16_t` — Stored by MeasNumbRegion::SetRegion; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x018a xml: `region` — Stored by MeasNumbRegion::SetRegion; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x018c type: `int16_t` — Stored by MeasNumbRegion::SetHidePage, MeasNumbRegion::SetHideScroll, MeasNumbRegion::SetTimePrecision; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
+- field 0x018c xml: `hidePage[0x10], hideScroll[0x20], timePrecision[0xf00]` — Stored by MeasNumbRegion::SetHidePage, MeasNumbRegion::SetHideScroll, MeasNumbRegion::SetTimePrecision; see docs/enigmaxml-fields/MeasNumbRegion.CreateMarkupMap.md
 
 ## Fields
 
@@ -44,14 +63,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | `0x00a8` | 4 | write 4×1 | 1 | `int32_t` **slot** | `field_0x00a8` **slot** | observed accesses |
 | `0x00b8` | 2 | read 2×1; write 2×1 | 1 | `int16_t` **slot** | `field_0x00b8` **slot** | observed accesses |
 | `0x00ba` | 2 | read 2×1; write 2×1 | 1 | `int16_t` **slot** | `field_0x00ba` **slot** | observed accesses |
-| `0x00bc` | 2 | read 2×11; write 2×2; write 8×1 | 11 | `int16_t` **slot** | `field_0x00bc` **slot** | observed accesses |
-| `0x00be` | 2 | read 2×6; write 2×2 | 7 | `int16_t` **slot** | `field_0x00be` **slot** | observed accesses |
-| `0x00c0` | 4 | read 2×3; read 4×2; write 4×7; write 8×1; write 32×4 | 11 | `int32_t` **slot** | `field_0x00c0` **slot** | observed accesses |
-| `0x00c4` | 2 | read 2×3; write 2×9 | 7 | `int16_t` **slot** | `field_0x00c4` **slot** | observed accesses |
-| `0x00c6` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x00c6` **slot** | observed accesses |
-| `0x0188` | 2 | read 1×8; read 2×24; write 2×12; write 4×1 | 20 | `int16_t` **slot** | `field_0x0188` **slot** | observed accesses |
-| `0x018a` | 2 | read 2×6; write 2×2 | 6 | `int16_t` **slot** | `field_0x018a` **slot** | observed accesses |
-| `0x018c` | 2 | read 2×9; write 2×5 | 9 | `int16_t` **slot** | `field_0x018c` **slot** | observed accesses |
+| `0x00bc` | 2 | read 2×11; write 2×2; write 8×1 | 11 | `int16_t` | `field_0x00bc` **slot** | observed accesses; EnigmaXML `startMeas` |
+| `0x00be` | 2 | read 2×6; write 2×2 | 7 | `int16_t` | `field_0x00be` **slot** | observed accesses; EnigmaXML `endMeas` |
+| `0x00c0` | 4 | read 2×3; read 4×2; write 4×7; write 8×1; write 32×4 | 11 | `uint32_t` | `field_0x00c0` **slot** | observed accesses; EnigmaXML `startChar` |
+| `0x00c4` | 2 | read 2×3; write 2×9 | 7 | `int16_t` | `field_0x00c4` **slot** | observed accesses; EnigmaXML `base` |
+| `0x00c6` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x00c6` **slot** | observed accesses; EnigmaXML `offset` |
+| `0x0188` | 2 | read 1×8; read 2×24; write 2×12; write 4×1 | 20 | `int16_t` | `field_0x0188` **slot** | observed accesses; EnigmaXML `countFromOne[0x80], doubleUp[0x20], includeHours[0x20], noZero[0x40], smpteFrames[0x40], time[0x10], useScoreInfoForPart[0x2]` |
+| `0x018a` | 2 | read 2×6; write 2×2 | 6 | `int16_t` | `field_0x018a` **slot** | observed accesses; EnigmaXML `region` |
+| `0x018c` | 2 | read 2×9; write 2×5 | 9 | `int16_t` | `field_0x018c` **slot** | observed accesses; EnigmaXML `hidePage[0x10], hideScroll[0x20], timePrecision[0xf00]` |
 
 ## Functions
 
@@ -186,15 +205,15 @@ public:
     uint8_t unknown_0x00ac[12];
     int16_t field_0x00b8;  // +0xb8, 2 bytes, observed accesses
     int16_t field_0x00ba;  // +0xba, 2 bytes, observed accesses
-    int16_t field_0x00bc;  // +0xbc, 2 bytes, observed accesses
-    int16_t field_0x00be;  // +0xbe, 2 bytes, observed accesses
-    int32_t field_0x00c0;  // +0xc0, 4 bytes, observed accesses
-    int16_t field_0x00c4;  // +0xc4, 2 bytes, observed accesses
-    int16_t field_0x00c6;  // +0xc6, 2 bytes, observed accesses
+    int16_t field_0x00bc;  // +0xbc, 2 bytes, observed accesses; EnigmaXML startMeas
+    int16_t field_0x00be;  // +0xbe, 2 bytes, observed accesses; EnigmaXML endMeas
+    uint32_t field_0x00c0;  // +0xc0, 4 bytes, observed accesses; EnigmaXML startChar
+    int16_t field_0x00c4;  // +0xc4, 2 bytes, observed accesses; EnigmaXML base
+    int16_t field_0x00c6;  // +0xc6, 2 bytes, observed accesses; EnigmaXML offset
     uint8_t unknown_0x00c8[192];
-    int16_t field_0x0188;  // +0x188, 2 bytes, observed accesses
-    int16_t field_0x018a;  // +0x18a, 2 bytes, observed accesses
-    int16_t field_0x018c;  // +0x18c, 2 bytes, observed accesses
+    int16_t field_0x0188;  // +0x188, 2 bytes, observed accesses; EnigmaXML countFromOne[0x80], doubleUp[0x20], includeHours[0x20], noZero[0x40], smpteFrames[0x40], time[0x10], useScoreInfoForPart[0x2]
+    int16_t field_0x018a;  // +0x18a, 2 bytes, observed accesses; EnigmaXML region
+    int16_t field_0x018c;  // +0x18c, 2 bytes, observed accesses; EnigmaXML hidePage[0x10], hideScroll[0x20], timePrecision[0xf00]
     // Constructors and destructor.
     MeasNumbRegion();
     MeasNumbRegion(short a1);

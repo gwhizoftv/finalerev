@@ -12,29 +12,58 @@
 | Declared in the header | 102 functions; 0 commented out with a reason | |
 | Fields | 17 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 26 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by StaffGroup::SetStartInst; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0000 xml: `startInst` — Stored by StaffGroup::SetStartInst; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by StaffGroup::SetEndInst; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0002 xml: `endInst` — Stored by StaffGroup::SetEndInst; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by StaffGroup::SetFullID; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0004 xml: `fullID` — Stored by StaffGroup::SetFullID; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by StaffGroup::SetFullXadj; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0006 xml: `fullXadj` — Stored by StaffGroup::SetFullXadj; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by StaffGroup::SetFullYadj; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0008 xml: `fullYadj` — Stored by StaffGroup::SetFullYadj; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by StaffGroup::SetAbbrvIndivPos, StaffGroup::SetAbbrvJustify, StaffGroup::SetBarline …; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0014 xml: `abbrvIndivPos[0x4000], abbrvJustify[0x38], barline[0x3c0], fullIndivPos[0x2000], fullJustify[0x7], groupBarlineStyle[0xc00], hideName[0x7fff], ownBarline[0x1000]` — Stored by StaffGroup::SetAbbrvIndivPos, StaffGroup::SetAbbrvJustify, StaffGroup::SetBarline …; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by StaffGroup::SetAbbrvID; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0016 xml: `abbrvID` — Stored by StaffGroup::SetAbbrvID; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by StaffGroup::SetAbbrvXadj; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0018 xml: `abbrvXadj` — Stored by StaffGroup::SetAbbrvXadj; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by StaffGroup::SetAbbrvYadj; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x001a xml: `abbrvYadj` — Stored by StaffGroup::SetAbbrvYadj; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x001c type: `int16_t` — Stored by StaffGroup::SetAbbrvExpand, StaffGroup::SetAbbrvHAlign, StaffGroup::SetFullExpand …; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x001c xml: `abbrvExpand[0x4000], abbrvHAlign[0xc], fullExpand[0x7fff], fullHAlign[0x3], isPart[0x2000], optimize[0x1800]` — Stored by StaffGroup::SetAbbrvExpand, StaffGroup::SetAbbrvHAlign, StaffGroup::SetFullExpand …; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x001e type: `int16_t` — Stored by StaffGroup::SetCustomBarShape; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x001e xml: `customBarShape` — Stored by StaffGroup::SetCustomBarShape; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0020 type: `int16_t` — Stored by StaffGroup::SetStartMeas; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0020 xml: `startMeas` — Stored by StaffGroup::SetStartMeas; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0022 type: `int16_t` — Stored by StaffGroup::SetEndMeas; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
+- field 0x0022 xml: `endMeas` — Stored by StaffGroup::SetEndMeas; see docs/enigmaxml-fields/StaffGroup.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×8; write 2×5; write 16×2; write 32×3 | 13 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×5; write 2×2 | 5 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×3; write 2×2 | 5 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×2; write 2×2; write 16×1 | 5 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×8; write 2×5; write 16×2; write 32×3 | 13 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `startInst` |
+| `0x0002` | 2 | read 2×5; write 2×2 | 5 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `endInst` |
+| `0x0004` | 2 | read 2×3; write 2×2 | 5 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `fullID` |
+| `0x0006` | 2 | read 2×2; write 2×2; write 16×1 | 5 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `fullXadj` |
+| `0x0008` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `fullYadj` |
 | `0x000a` | 8 | read 2×1; write 8×1 | 2 | `int64_t` **slot** | `field_0x000a` **slot** | observed accesses |
 | `0x0012` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×15; write 2×9 | 15 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×2; write 2×1; write 8×1 | 4 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001c` | 2 | read 2×11; write 2×6 | 11 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
-| `0x001e` | 2 | read 2×3; write 2×2 | 5 | `int16_t` **slot** | `field_0x001e` **slot** | observed accesses |
-| `0x0020` | 2 | read 2×4; write 2×4; write 4×1; write 8×3 | 12 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
-| `0x0022` | 2 | read 2×5; write 2×4 | 8 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
+| `0x0014` | 2 | read 2×15; write 2×9 | 15 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `abbrvIndivPos[0x4000], abbrvJustify[0x38], barline[0x3c0], fullIndivPos[0x2000], fullJustify[0x7], groupBarlineStyle[0xc00], hideName[0x7fff], ownBarline[0x1000]` |
+| `0x0016` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `abbrvID` |
+| `0x0018` | 2 | read 2×2; write 2×1; write 8×1 | 4 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `abbrvXadj` |
+| `0x001a` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `abbrvYadj` |
+| `0x001c` | 2 | read 2×11; write 2×6 | 11 | `int16_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `abbrvExpand[0x4000], abbrvHAlign[0xc], fullExpand[0x7fff], fullHAlign[0x3], isPart[0x2000], optimize[0x1800]` |
+| `0x001e` | 2 | read 2×3; write 2×2 | 5 | `int16_t` | `field_0x001e` **slot** | observed accesses; EnigmaXML `customBarShape` |
+| `0x0020` | 2 | read 2×4; write 2×4; write 4×1; write 8×3 | 12 | `int16_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `startMeas` |
+| `0x0022` | 2 | read 2×5; write 2×4 | 8 | `int16_t` | `field_0x0022` **slot** | observed accesses; EnigmaXML `endMeas` |
 | `0x0024` | 4 | write 4×3 | 3 | `int32_t` **slot** | `field_0x0024` **slot** | observed accesses |
 | `0x006c` | 8 | read 8×3 | 1 | `int64_t` **slot** | `field_0x006c` **slot** | observed accesses |
 
@@ -170,21 +199,21 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class StaffGroup {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML startInst
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML endInst
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML fullID
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML fullXadj
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML fullYadj
     int64_t field_0x000a;  // +0xa, 8 bytes, observed accesses
     int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
-    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
-    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses
-    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
-    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML abbrvIndivPos[0x4000], abbrvJustify[0x38], barline[0x3c0], fullIndivPos[0x2000], fullJustify[0x7], groupBarlineStyle[0xc00], hideName[0x7fff], ownBarline[0x1000]
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML abbrvID
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML abbrvXadj
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML abbrvYadj
+    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses; EnigmaXML abbrvExpand[0x4000], abbrvHAlign[0xc], fullExpand[0x7fff], fullHAlign[0x3], isPart[0x2000], optimize[0x1800]
+    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses; EnigmaXML customBarShape
+    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses; EnigmaXML startMeas
+    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses; EnigmaXML endMeas
     int32_t field_0x0024;  // +0x24, 4 bytes, observed accesses
     uint8_t unknown_0x0028[68];
     int64_t field_0x006c;  // +0x6c, 8 bytes, observed accesses

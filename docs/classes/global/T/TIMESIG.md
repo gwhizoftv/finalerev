@@ -12,17 +12,26 @@
 | Declared in the header | 37 functions; 0 commented out with a reason | |
 | Fields | 3 written in the header | record layout from Objective-C encodings |
 | Static members | 0 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 6 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by METATIMESIG::SetBeats; see docs/enigmaxml-fields/METATIMESIG.CreateTimeSigMarkupMap.md
+- field 0x0000 xml: `beats` — Stored by METATIMESIG::SetBeats; see docs/enigmaxml-fields/METATIMESIG.CreateTimeSigMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by METATIMESIG::SetDivBeat; see docs/enigmaxml-fields/METATIMESIG.CreateTimeSigMarkupMap.md
+- field 0x0002 xml: `divbeat` — Stored by METATIMESIG::SetDivBeat; see docs/enigmaxml-fields/METATIMESIG.CreateTimeSigMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by METATIMESIG::SetAbbreviateTimeSig, METATIMESIG::SetCompositeLower, METATIMESIG::SetCompositeUpper; see docs/enigmaxml-fields/METATIMESIG.CreateTimeSigMarkupMap.md
+- field 0x0004 xml: `abbrvTime[0x2], altDenTsig[0x40], altNumTsig[0x80]` — Stored by METATIMESIG::SetAbbreviateTimeSig, METATIMESIG::SetCompositeLower, METATIMESIG::SetCompositeUpper; see docs/enigmaxml-fields/METATIMESIG.CreateTimeSigMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×8; write 2×8; write 4×10 | 17 | `short` **slot** | `field_0x0000` **slot** | record layout field 1: `short` |
-| `0x0002` | 2 | read 2×10; write 2×5; write 4×3 | 10 | `short` **slot** | `field_0x0002` **slot** | record layout field 2: `short` |
-| `0x0004` | 2 | read 1×7; read 2×10; write 2×18 | 23 | `unsigned short` **slot** | `field_0x0004` **slot** | record layout field 3: `unsigned short` |
+| `0x0000` | 2 | read 2×8; write 2×8; write 4×10 | 17 | `int16_t` | `field_0x0000` **slot** | record layout field 1: `short`; EnigmaXML `beats` |
+| `0x0002` | 2 | read 2×10; write 2×5; write 4×3 | 10 | `int16_t` | `field_0x0002` **slot** | record layout field 2: `short`; EnigmaXML `divbeat` |
+| `0x0004` | 2 | read 1×7; read 2×10; write 2×18 | 23 | `int16_t` | `field_0x0004` **slot** | record layout field 3: `unsigned short`; EnigmaXML `abbrvTime[0x2], altDenTsig[0x40], altNumTsig[0x80]` |
 
 ## Functions
 
@@ -84,9 +93,9 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class TIMESIG {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    short field_0x0000;  // +0x0, 2 bytes, record layout field 1: `short`
-    short field_0x0002;  // +0x2, 2 bytes, record layout field 2: `short`
-    unsigned short field_0x0004;  // +0x4, 2 bytes, record layout field 3: `unsigned short`
+    int16_t field_0x0000;  // +0x0, 2 bytes, record layout field 1: `short`; EnigmaXML beats
+    int16_t field_0x0002;  // +0x2, 2 bytes, record layout field 2: `short`; EnigmaXML divbeat
+    int16_t field_0x0004;  // +0x4, 2 bytes, record layout field 3: `unsigned short`; EnigmaXML abbrvTime[0x2], altDenTsig[0x40], altNumTsig[0x80]
     // Constructors and destructor.
     TIMESIG(short a1);
     TIMESIG(MSPEC const& a1);

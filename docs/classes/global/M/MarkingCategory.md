@@ -12,30 +12,51 @@
 | Declared in the header | 85 functions; 0 commented out with a reason | |
 | Fields | 17 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 18 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0028 type: `int16_t` — Stored by MarkingCategory::SetCategoryType; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x0028 xml: `categoryType` — Stored by MarkingCategory::SetCategoryType; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x003c type: `int16_t` — Stored by MarkingCategory::SetJustification; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x003c xml: `justification` — Stored by MarkingCategory::SetJustification; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x003e type: `int16_t` — Stored by MarkingCategory::SetHorzAlign; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x003e xml: `horzAlign` — Stored by MarkingCategory::SetHorzAlign; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x0040 type: `int16_t` — Stored by MarkingCategory::SetHorzOffset; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x0040 xml: `horzOffset` — Stored by MarkingCategory::SetHorzOffset; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x0042 type: `int16_t` — Stored by MarkingCategory::SetVertAlign; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x0042 xml: `vertAlign` — Stored by MarkingCategory::SetVertAlign; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x0044 type: `int16_t` — Stored by MarkingCategory::SetVertOffsetEntry; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x0044 xml: `vertOffsetEntry` — Stored by MarkingCategory::SetVertOffsetEntry; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x0046 type: `int16_t` — Stored by MarkingCategory::SetVertOffsetBaseline; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x0046 xml: `vertOffsetBaseline` — Stored by MarkingCategory::SetVertOffsetBaseline; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x0048 type: `int16_t` — Stored by MarkingCategory::SetBreakMmRest, MarkingCategory::SetUserCreated, MarkingCategory::SetUsesBreakMmRests …; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x0048 xml: `breakMmRest[0x400], userCreated[0x80], usesBreakMmRests[0x40], usesMusicFont[0x2], usesNumberFont[0x4], usesPositioning[0x8], usesStaffList[0x10], usesTextFont[0x1]` — Stored by MarkingCategory::SetBreakMmRest, MarkingCategory::SetUserCreated, MarkingCategory::SetUsesBreakMmRests …; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x004a type: `int16_t` — Stored by MarkingCategory::SetStaffList; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
+- field 0x004a xml: `staffList` — Stored by MarkingCategory::SetStaffList; see docs/enigmaxml-fields/MarkingCategory.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
 | `0x0008` | 2 | read 2×4; write 2×4 | 4 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x0028` | 2 | read 2×4; write 2×1; write 16×1 | 6 | `int16_t` **slot** | `field_0x0028` **slot** | observed accesses |
+| `0x0028` | 2 | read 2×4; write 2×1; write 16×1 | 6 | `int16_t` | `field_0x0028` **slot** | observed accesses; EnigmaXML `categoryType` |
 | `0x002a` | 4 | write 4×2 | 2 | `int32_t` **slot** | `field_0x002a` **slot** | observed accesses |
 | `0x002e` | 2 | write 2×2 | 2 | `int16_t` **slot** | `field_0x002e` **slot** | observed accesses |
 | `0x0030` | 4 | write 4×2 | 2 | `int32_t` **slot** | `field_0x0030` **slot** | observed accesses |
 | `0x0034` | 2 | write 2×2 | 2 | `int16_t` **slot** | `field_0x0034` **slot** | observed accesses |
 | `0x0036` | 4 | write 4×2; write 8×1 | 3 | `int32_t` **slot** | `field_0x0036` **slot** | observed accesses |
 | `0x003a` | 2 | write 2×2 | 2 | `int16_t` **slot** | `field_0x003a` **slot** | observed accesses |
-| `0x003c` | 2 | read 2×4; write 2×2 | 6 | `int16_t` **slot** | `field_0x003c` **slot** | observed accesses |
-| `0x003e` | 2 | read 2×4; write 2×2; write 8×1 | 7 | `int16_t` **slot** | `field_0x003e` **slot** | observed accesses |
-| `0x0040` | 2 | read 2×4; write 2×2 | 6 | `int16_t` **slot** | `field_0x0040` **slot** | observed accesses |
-| `0x0042` | 2 | read 2×4; write 2×2 | 6 | `int16_t` **slot** | `field_0x0042` **slot** | observed accesses |
-| `0x0044` | 2 | read 2×4; write 2×2 | 6 | `int16_t` **slot** | `field_0x0044` **slot** | observed accesses |
-| `0x0046` | 2 | read 2×4; write 2×2; write 4×1 | 7 | `int16_t` **slot** | `field_0x0046` **slot** | observed accesses |
-| `0x0048` | 2 | read 1×6; read 2×25; write 2×17 | 31 | `int16_t` **slot** | `field_0x0048` **slot** | observed accesses |
-| `0x004a` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x004a` **slot** | observed accesses |
+| `0x003c` | 2 | read 2×4; write 2×2 | 6 | `int16_t` | `field_0x003c` **slot** | observed accesses; EnigmaXML `justification` |
+| `0x003e` | 2 | read 2×4; write 2×2; write 8×1 | 7 | `int16_t` | `field_0x003e` **slot** | observed accesses; EnigmaXML `horzAlign` |
+| `0x0040` | 2 | read 2×4; write 2×2 | 6 | `int16_t` | `field_0x0040` **slot** | observed accesses; EnigmaXML `horzOffset` |
+| `0x0042` | 2 | read 2×4; write 2×2 | 6 | `int16_t` | `field_0x0042` **slot** | observed accesses; EnigmaXML `vertAlign` |
+| `0x0044` | 2 | read 2×4; write 2×2 | 6 | `int16_t` | `field_0x0044` **slot** | observed accesses; EnigmaXML `vertOffsetEntry` |
+| `0x0046` | 2 | read 2×4; write 2×2; write 4×1 | 7 | `int16_t` | `field_0x0046` **slot** | observed accesses; EnigmaXML `vertOffsetBaseline` |
+| `0x0048` | 2 | read 1×6; read 2×25; write 2×17 | 31 | `int16_t` | `field_0x0048` **slot** | observed accesses; EnigmaXML `breakMmRest[0x400], userCreated[0x80], usesBreakMmRests[0x40], usesMusicFont[0x2], usesNumberFont[0x4], usesPositioning[0x8], usesStaffList[0x10], usesTextFont[0x1]` |
+| `0x004a` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x004a` **slot** | observed accesses; EnigmaXML `staffList` |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Virtual functions
@@ -164,21 +185,21 @@ public:
     // Fields at their observed offsets (placeholders unless annotated).
     int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
     uint8_t unknown_0x000a[30];
-    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses
+    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses; EnigmaXML categoryType
     int32_t field_0x002a;  // +0x2a, 4 bytes, observed accesses
     int16_t field_0x002e;  // +0x2e, 2 bytes, observed accesses
     int32_t field_0x0030;  // +0x30, 4 bytes, observed accesses
     int16_t field_0x0034;  // +0x34, 2 bytes, observed accesses
     int32_t field_0x0036;  // +0x36, 4 bytes, observed accesses
     int16_t field_0x003a;  // +0x3a, 2 bytes, observed accesses
-    int16_t field_0x003c;  // +0x3c, 2 bytes, observed accesses
-    int16_t field_0x003e;  // +0x3e, 2 bytes, observed accesses
-    int16_t field_0x0040;  // +0x40, 2 bytes, observed accesses
-    int16_t field_0x0042;  // +0x42, 2 bytes, observed accesses
-    int16_t field_0x0044;  // +0x44, 2 bytes, observed accesses
-    int16_t field_0x0046;  // +0x46, 2 bytes, observed accesses
-    int16_t field_0x0048;  // +0x48, 2 bytes, observed accesses
-    int16_t field_0x004a;  // +0x4a, 2 bytes, observed accesses
+    int16_t field_0x003c;  // +0x3c, 2 bytes, observed accesses; EnigmaXML justification
+    int16_t field_0x003e;  // +0x3e, 2 bytes, observed accesses; EnigmaXML horzAlign
+    int16_t field_0x0040;  // +0x40, 2 bytes, observed accesses; EnigmaXML horzOffset
+    int16_t field_0x0042;  // +0x42, 2 bytes, observed accesses; EnigmaXML vertAlign
+    int16_t field_0x0044;  // +0x44, 2 bytes, observed accesses; EnigmaXML vertOffsetEntry
+    int16_t field_0x0046;  // +0x46, 2 bytes, observed accesses; EnigmaXML vertOffsetBaseline
+    int16_t field_0x0048;  // +0x48, 2 bytes, observed accesses; EnigmaXML breakMmRest[0x400], userCreated[0x80], usesBreakMmRests[0x40], usesMusicFont[0x2], usesNumberFont[0x4], usesPositioning[0x8], usesStaffList[0x10], usesTextFont[0x1]
+    int16_t field_0x004a;  // +0x4a, 2 bytes, observed accesses; EnigmaXML staffList
     uint8_t unknown_0x004c[28];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     // Virtual functions in vtable slot order.

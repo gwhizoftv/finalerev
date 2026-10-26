@@ -12,22 +12,41 @@
 | Declared in the header | 40 functions; 0 commented out with a reason | |
 | Fields | 9 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 16 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by EXECSHAPE::SetShapeID; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x0000 xml: `shapeID` — Stored by EXECSHAPE::SetShapeID; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x0002 type: `uint8_t` — Stored by EXECSHAPE::SetTimeRatioDenom; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x0002 xml: `timeRatioDenom` — Stored by EXECSHAPE::SetTimeRatioDenom; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x0003 type: `uint8_t` — Stored by EXECSHAPE::SetTimeRatioNumer; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x0003 xml: `timeRatioNumer` — Stored by EXECSHAPE::SetTimeRatioNumer; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x0004 type: `uint8_t` — Stored by EXECSHAPE::SetLevelRatioDenom; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x0004 xml: `levelRatioDenom` — Stored by EXECSHAPE::SetLevelRatioDenom; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x0005 type: `uint8_t` — Stored by EXECSHAPE::SetLevelRatioNumer; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x0005 xml: `levelRatioNumer` — Stored by EXECSHAPE::SetLevelRatioNumer; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by EXECSHAPE::SetSampleRate; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x0006 xml: `sampleRate` — Stored by EXECSHAPE::SetSampleRate; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by EXECSHAPE::SetNumRepeats; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x0008 xml: `numRepeats` — Stored by EXECSHAPE::SetNumRepeats; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by EXECSHAPE::SetDoSListOnly, EXECSHAPE::SetLogAll, EXECSHAPE::SetSampleIsList; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
+- field 0x000a xml: `doSListOnly[0x200], logAll[0x800], sampleIsList[0x400]` — Stored by EXECSHAPE::SetDoSListOnly, EXECSHAPE::SetLogAll, EXECSHAPE::SetSampleIsList; see docs/enigmaxml-fields/EXECSHAPE.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×4; write 2×2; write 8×1 | 6 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 1 | read 1×1; read 2×1; write 1×1 | 3 | `uint8_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0003` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0003` **slot** | observed accesses |
-| `0x0004` | 1 | read 1×1; read 2×1; write 1×1 | 3 | `uint8_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0005` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0005` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×2; write 2×1; write 4×1 | 4 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×7; write 2×3 | 5 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×4; write 2×2; write 8×1 | 6 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `shapeID` |
+| `0x0002` | 1 | read 1×1; read 2×1; write 1×1 | 3 | `uint8_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `timeRatioDenom` |
+| `0x0003` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` | `field_0x0003` **slot** | observed accesses; EnigmaXML `timeRatioNumer` |
+| `0x0004` | 1 | read 1×1; read 2×1; write 1×1 | 3 | `uint8_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `levelRatioDenom` |
+| `0x0005` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` | `field_0x0005` **slot** | observed accesses; EnigmaXML `levelRatioNumer` |
+| `0x0006` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `sampleRate` |
+| `0x0008` | 2 | read 2×2; write 2×1; write 4×1 | 4 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `numRepeats` |
+| `0x000a` | 2 | read 2×7; write 2×3 | 5 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `doSListOnly[0x200], logAll[0x800], sampleIsList[0x400]` |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Functions
@@ -100,14 +119,14 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class EXECSHAPE {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    uint8_t field_0x0002;  // +0x2, 1 bytes, observed accesses
-    uint8_t field_0x0003;  // +0x3, 1 bytes, observed accesses
-    uint8_t field_0x0004;  // +0x4, 1 bytes, observed accesses
-    uint8_t field_0x0005;  // +0x5, 1 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML shapeID
+    uint8_t field_0x0002;  // +0x2, 1 bytes, observed accesses; EnigmaXML timeRatioDenom
+    uint8_t field_0x0003;  // +0x3, 1 bytes, observed accesses; EnigmaXML timeRatioNumer
+    uint8_t field_0x0004;  // +0x4, 1 bytes, observed accesses; EnigmaXML levelRatioDenom
+    uint8_t field_0x0005;  // +0x5, 1 bytes, observed accesses; EnigmaXML levelRatioNumer
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML sampleRate
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML numRepeats
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML doSListOnly[0x200], logAll[0x800], sampleIsList[0x400]
     uint8_t unknown_0x000c[92];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     // Constructors and destructor.

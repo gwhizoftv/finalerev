@@ -10,16 +10,23 @@
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
 | Functions | 9 in 2 file ranges | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) (6), [530](../../../source-files/530-EXDATA.CPP.md) (3) |
 | Declared in the header | 9 functions; 0 commented out with a reason | |
-| Fields | 1 written in the header | loads and stores through the first argument in this class's functions |
+| Fields | 2 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 3 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0018 width: `1` — Stored by RepeatEndingText::SetRptText; see docs/enigmaxml-fields/RepeatEndingText.CreateMarkupMap.md
+- field 0x0018 type: `uint8_t` — Stored by RepeatEndingText::SetRptText; see docs/enigmaxml-fields/RepeatEndingText.CreateMarkupMap.md
+- field 0x0018 xml: `rptText` — Stored by RepeatEndingText::SetRptText; see docs/enigmaxml-fields/RepeatEndingText.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
+| `0x0018` | 1 |  | 0 | `uint8_t` | `field_0x0018` **slot** | annotation; EnigmaXML `rptText` |
 | `0x0068` | 4 | read 2×1; read 4×1 | 1 | `int32_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Functions
@@ -61,7 +68,9 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class RepeatEndingText {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    uint8_t unknown_0x0000[104];
+    uint8_t unknown_0x0000[24];
+    uint8_t field_0x0018;  // +0x18, 1 bytes, annotation; EnigmaXML rptText
+    uint8_t unknown_0x0019[79];
     int32_t field_0x0068;  // +0x68, 4 bytes, observed accesses
     // Constructors and destructor.
     RepeatEndingText(short a1);
@@ -81,6 +90,7 @@ public:
 #pragma pack(pop)
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
+static_assert(__builtin_offsetof(RepeatEndingText, field_0x0018) == 0x18, "");
 static_assert(__builtin_offsetof(RepeatEndingText, field_0x0068) == 0x68, "");
 #pragma clang diagnostic pop
 ```

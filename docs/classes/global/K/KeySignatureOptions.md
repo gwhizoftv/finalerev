@@ -12,23 +12,42 @@
 | Declared in the header | 27 functions; 0 commented out with a reason | |
 | Fields | 10 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 3 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 16 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by KeySignatureOptions::SetDoKeyCancel; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x0000 xml: `doKeyCancel` — Stored by KeySignatureOptions::SetDoKeyCancel; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by KeySignatureOptions::SetDoKeyCancelAtSysStart; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x0002 xml: `doCStart` — Stored by KeySignatureOptions::SetDoKeyCancelAtSysStart; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by KeySignatureOptions::SetDoBankDiff; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x0004 xml: `doBankDiff` — Stored by KeySignatureOptions::SetDoBankDiff; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by KeySignatureOptions::SetShowKeyFirstSystemOnly; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x000e xml: `showKeyFirstSystemOnly` — Stored by KeySignatureOptions::SetShowKeyFirstSystemOnly; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by KeySignatureOptions::SetKeyTime; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x0010 xml: `keyTime` — Stored by KeySignatureOptions::SetKeyTime; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by KeySignatureOptions::SetSimplifyKeyHoldOctave; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x0012 xml: `simplifyKeyHoldOctave` — Stored by KeySignatureOptions::SetSimplifyKeyHoldOctave; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by KeySignatureOptions::SetCautionaryKeyChanges; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x0014 xml: `cautionaryKeyChanges` — Stored by KeySignatureOptions::SetCautionaryKeyChanges; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by KeySignatureOptions::SetCancelKeySignatureWhenSwitchingBetweenSharpsAndFlats; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
+- field 0x0016 xml: `doKeyCancelBetweenSharpsFlats` — Stored by KeySignatureOptions::SetCancelKeySignatureWhenSwitchingBetweenSharpsAndFlats; see docs/enigmaxml-fields/KeySignatureOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×3; write 16×2 | 5 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×3; write 16×2 | 5 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `doKeyCancel` |
+| `0x0002` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `doCStart` |
+| `0x0004` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `doBankDiff` |
 | `0x0006` | 8 | read 2×1; write 2×1; write 8×2 | 4 | `int64_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×1; read 8×1; write 2×3; write 8×2 | 6 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
+| `0x000e` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `showKeyFirstSystemOnly` |
+| `0x0010` | 2 | read 2×1; read 8×1; write 2×3; write 8×2 | 6 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `keyTime` |
+| `0x0012` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `simplifyKeyHoldOctave` |
+| `0x0014` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `cautionaryKeyChanges` |
+| `0x0016` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `doKeyCancelBetweenSharpsFlats` |
 | `0x001f` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x001f` **slot** | observed accesses |
 
 ## Functions
@@ -89,15 +108,15 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class KeySignatureOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML doKeyCancel
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML doCStart
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML doBankDiff
     int64_t field_0x0006;  // +0x6, 8 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML showKeyFirstSystemOnly
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML keyTime
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML simplifyKeyHoldOctave
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML cautionaryKeyChanges
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML doKeyCancelBetweenSharpsFlats
     uint8_t unknown_0x0018[7];
     uint8_t field_0x001f;  // +0x1f, 1 bytes, observed accesses
     // Constructors and destructor.

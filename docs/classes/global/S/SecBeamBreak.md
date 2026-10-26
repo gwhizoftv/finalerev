@@ -12,24 +12,47 @@
 | Declared in the header | 15 functions; 0 commented out with a reason | |
 | Fields | 11 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 20 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `uint8_t` — Stored by SecBeamBreak::SetDo16th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0000 xml: `do16th` — Stored by SecBeamBreak::SetDo16th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0001 type: `uint8_t` — Stored by SecBeamBreak::SetDo32nd; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0001 xml: `do32nd` — Stored by SecBeamBreak::SetDo32nd; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0002 type: `uint8_t` — Stored by SecBeamBreak::SetDo64th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0002 xml: `do64th` — Stored by SecBeamBreak::SetDo64th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0003 type: `uint8_t` — Stored by SecBeamBreak::SetDo128th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0003 xml: `do128th` — Stored by SecBeamBreak::SetDo128th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0004 type: `uint8_t` — Stored by SecBeamBreak::SetDo256th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0004 xml: `do256th` — Stored by SecBeamBreak::SetDo256th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0005 type: `uint8_t` — Stored by SecBeamBreak::SetDo512th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0005 xml: `do512th` — Stored by SecBeamBreak::SetDo512th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0006 type: `uint8_t` — Stored by SecBeamBreak::SetDo1024th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0006 xml: `do1024th` — Stored by SecBeamBreak::SetDo1024th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0007 type: `uint8_t` — Stored by SecBeamBreak::SetDo2048th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0007 xml: `do2048th` — Stored by SecBeamBreak::SetDo2048th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0008 type: `uint8_t` — Stored by SecBeamBreak::SetDo4096th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0008 xml: `do4096th` — Stored by SecBeamBreak::SetDo4096th; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0009 type: `uint8_t` — Stored by SecBeamBreak::SetBeamThrough; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
+- field 0x0009 xml: `beamThrough` — Stored by SecBeamBreak::SetBeamThrough; see docs/enigmaxml-fields/SecBeamBreak.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0001` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0001` **slot** | observed accesses |
-| `0x0002` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0003` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0003` **slot** | observed accesses |
-| `0x0004` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0005` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0005` **slot** | observed accesses |
-| `0x0006` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0007` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0007` **slot** | observed accesses |
-| `0x0008` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x0009` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0009` **slot** | observed accesses |
+| `0x0000` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `do16th` |
+| `0x0001` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` | `field_0x0001` **slot** | observed accesses; EnigmaXML `do32nd` |
+| `0x0002` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `do64th` |
+| `0x0003` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` | `field_0x0003` **slot** | observed accesses; EnigmaXML `do128th` |
+| `0x0004` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `do256th` |
+| `0x0005` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` | `field_0x0005` **slot** | observed accesses; EnigmaXML `do512th` |
+| `0x0006` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `do1024th` |
+| `0x0007` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` | `field_0x0007` **slot** | observed accesses; EnigmaXML `do2048th` |
+| `0x0008` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `do4096th` |
+| `0x0009` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` | `field_0x0009` **slot** | observed accesses; EnigmaXML `beamThrough` |
 | `0x0078` | 4 | read 4×3 | 1 | `int32_t` **slot** | `field_0x0078` **slot** | observed accesses |
 
 ## Functions
@@ -77,16 +100,16 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class SecBeamBreak {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    uint8_t field_0x0000;  // +0x0, 1 bytes, observed accesses
-    uint8_t field_0x0001;  // +0x1, 1 bytes, observed accesses
-    uint8_t field_0x0002;  // +0x2, 1 bytes, observed accesses
-    uint8_t field_0x0003;  // +0x3, 1 bytes, observed accesses
-    uint8_t field_0x0004;  // +0x4, 1 bytes, observed accesses
-    uint8_t field_0x0005;  // +0x5, 1 bytes, observed accesses
-    uint8_t field_0x0006;  // +0x6, 1 bytes, observed accesses
-    uint8_t field_0x0007;  // +0x7, 1 bytes, observed accesses
-    uint8_t field_0x0008;  // +0x8, 1 bytes, observed accesses
-    uint8_t field_0x0009;  // +0x9, 1 bytes, observed accesses
+    uint8_t field_0x0000;  // +0x0, 1 bytes, observed accesses; EnigmaXML do16th
+    uint8_t field_0x0001;  // +0x1, 1 bytes, observed accesses; EnigmaXML do32nd
+    uint8_t field_0x0002;  // +0x2, 1 bytes, observed accesses; EnigmaXML do64th
+    uint8_t field_0x0003;  // +0x3, 1 bytes, observed accesses; EnigmaXML do128th
+    uint8_t field_0x0004;  // +0x4, 1 bytes, observed accesses; EnigmaXML do256th
+    uint8_t field_0x0005;  // +0x5, 1 bytes, observed accesses; EnigmaXML do512th
+    uint8_t field_0x0006;  // +0x6, 1 bytes, observed accesses; EnigmaXML do1024th
+    uint8_t field_0x0007;  // +0x7, 1 bytes, observed accesses; EnigmaXML do2048th
+    uint8_t field_0x0008;  // +0x8, 1 bytes, observed accesses; EnigmaXML do4096th
+    uint8_t field_0x0009;  // +0x9, 1 bytes, observed accesses; EnigmaXML beamThrough
     uint8_t unknown_0x000a[110];
     int32_t field_0x0078;  // +0x78, 4 bytes, observed accesses
     // Methods.

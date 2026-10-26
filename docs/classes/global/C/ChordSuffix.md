@@ -12,9 +12,24 @@
 | Declared in the header | 53 functions; 0 commented out with a reason | |
 | Fields | 11 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 12 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0004 type: `int16_t` — Stored by ChordSuffix::SetXdisp; see docs/enigmaxml-fields/ChordSuffix.CreateMarkupMap.md
+- field 0x0004 xml: `xdisp` — Stored by ChordSuffix::SetXdisp; see docs/enigmaxml-fields/ChordSuffix.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by ChordSuffix::SetYdisp; see docs/enigmaxml-fields/ChordSuffix.CreateMarkupMap.md
+- field 0x0006 xml: `ydisp` — Stored by ChordSuffix::SetYdisp; see docs/enigmaxml-fields/ChordSuffix.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by ChordSuffix::SetFontID; see docs/enigmaxml-fields/ChordSuffix.CreateMarkupMap.md
+- field 0x0008 xml: `fontID` — Stored by ChordSuffix::SetFontID; see docs/enigmaxml-fields/ChordSuffix.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by ChordSuffix::SetFontSize; see docs/enigmaxml-fields/ChordSuffix.CreateMarkupMap.md
+- field 0x000a xml: `fontSize` — Stored by ChordSuffix::SetFontSize; see docs/enigmaxml-fields/ChordSuffix.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by ChordSuffix::SetEfx; see docs/enigmaxml-fields/ChordSuffix.CreateMarkupMap.md
+- field 0x000c xml: `efx` — Stored by ChordSuffix::SetEfx; see docs/enigmaxml-fields/ChordSuffix.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by ChordSuffix::SetIsNumber, ChordSuffix::SetPrefix; see docs/enigmaxml-fields/ChordSuffix.CreateMarkupMap.md
+- field 0x000e xml: `isNumber[0x800], prefix[0xf0]` — Stored by ChordSuffix::SetIsNumber, ChordSuffix::SetPrefix; see docs/enigmaxml-fields/ChordSuffix.CreateMarkupMap.md
 
 ## Fields
 
@@ -22,12 +37,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | ---: | ---: | --- | ---: | --- | --- | --- |
 | `0x0000` | 2 | read 2×14; write 2×7; write 4×1; write 16×1 | 14 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
 | `0x0002` | 2 | read 2×8; write 2×2 | 7 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×3; write 2×2 | 4 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×3; write 2×2 | 4 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; read 4×1; write 2×2 | 4 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×3; write 2×2 | 4 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×10; write 2×3 | 5 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
+| `0x0004` | 2 | read 2×3; write 2×2 | 4 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `xdisp` |
+| `0x0006` | 2 | read 2×3; write 2×2 | 4 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `ydisp` |
+| `0x0008` | 2 | read 2×1; read 4×1; write 2×2 | 4 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `fontID` |
+| `0x000a` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `fontSize` |
+| `0x000c` | 2 | read 2×3; write 2×2 | 4 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `efx` |
+| `0x000e` | 2 | read 2×10; write 2×3 | 5 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `isNumber[0x800], prefix[0xf0]` |
 | `0x0010` | 8 | write 8×2 | 2 | `int64_t` **slot** | `field_0x0010` **slot** | observed accesses |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 | `0x0084` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0084` **slot** | observed accesses |
@@ -119,12 +134,12 @@ public:
     // Fields at their observed offsets (placeholders unless annotated).
     int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
     int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML xdisp
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML ydisp
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML fontID
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML fontSize
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML efx
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML isNumber[0x800], prefix[0xf0]
     int64_t field_0x0010;  // +0x10, 8 bytes, observed accesses
     uint8_t unknown_0x0018[80];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses

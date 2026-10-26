@@ -12,40 +12,95 @@
 | Declared in the header | 44 functions; 0 commented out with a reason | |
 | Fields | 27 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 30 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 52 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by TieOptions::SetFrontTieSepar; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0000 xml: `frontTieSepar` — Stored by TieOptions::SetFrontTieSepar; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by TieOptions::SetThicknessRight; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0002 xml: `thicknessRight` — Stored by TieOptions::SetThicknessRight; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by TieOptions::SetThicknessLeft; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0004 xml: `thicknessLeft` — Stored by TieOptions::SetThicknessLeft; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by TieOptions::SetBreakForTimeSigs; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0006 xml: `breakForTimeSigs` — Stored by TieOptions::SetBreakForTimeSigs; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by TieOptions::SetBreakForKeySigs; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0008 xml: `breakForKeySigs` — Stored by TieOptions::SetBreakForKeySigs; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by TieOptions::SetBreakTimeSigLeftHOffset; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x000a xml: `breakTimeSigLeftHOffset` — Stored by TieOptions::SetBreakTimeSigLeftHOffset; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by TieOptions::SetBreakTimeSigRightHOffset; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x000c xml: `breakTimeSigRightHOffset` — Stored by TieOptions::SetBreakTimeSigRightHOffset; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by TieOptions::SetBreakKeySigLeftHOffset; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x000e xml: `breakKeySigLeftHOffset` — Stored by TieOptions::SetBreakKeySigLeftHOffset; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by TieOptions::SetBreakKeySigRightHOffset; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0010 xml: `breakKeySigRightHOffset` — Stored by TieOptions::SetBreakKeySigRightHOffset; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by TieOptions::SetSysBreakLeftHAdj; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0012 xml: `sysBreakLeftHAdj` — Stored by TieOptions::SetSysBreakLeftHAdj; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by TieOptions::SetSysBreakRightHAdj; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0014 xml: `sysBreakRightHAdj` — Stored by TieOptions::SetSysBreakRightHAdj; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by TieOptions::SetUseOuterPlacement; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0016 xml: `useOuterPlacement` — Stored by TieOptions::SetUseOuterPlacement; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by TieOptions::SetSecondsPlacement; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0018 xml: `secondsPlacement` — Stored by TieOptions::SetSecondsPlacement; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by TieOptions::SetChordTieDirType; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x001a xml: `chordTieDirType` — Stored by TieOptions::SetChordTieDirType; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x001c type: `int16_t` — Stored by TieOptions::SetChordTieDirOpposingSeconds; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x001c xml: `chordTieDirOpposingSeconds` — Stored by TieOptions::SetChordTieDirOpposingSeconds; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x001e type: `int16_t` — Stored by TieOptions::SetMixedStemDirection; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x001e xml: `mixedStemDirection` — Stored by TieOptions::SetMixedStemDirection; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0020 type: `int16_t` — Stored by TieOptions::SetAfterSingleDot; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0020 xml: `afterSingleDot` — Stored by TieOptions::SetAfterSingleDot; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0022 type: `int16_t` — Stored by TieOptions::SetAfterMultipleDots; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0022 xml: `afterMultipleDots` — Stored by TieOptions::SetAfterMultipleDots; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0024 type: `int16_t` — Stored by TieOptions::SetBeforeAcciSingleNote; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0024 xml: `beforeAcciSingleNote` — Stored by TieOptions::SetBeforeAcciSingleNote; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0026 type: `int16_t` — Stored by TieOptions::SetSpecialPosMode; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0026 xml: `specialPosMode` — Stored by TieOptions::SetSpecialPosMode; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0028 type: `int16_t` — Stored by TieOptions::SetAvoidStaffLinesDistance; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0028 xml: `avoidStaffLinesDistance` — Stored by TieOptions::SetAvoidStaffLinesDistance; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x002a type: `int16_t` — Stored by TieOptions::SetInsetStyle; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x002a xml: `insetStyle` — Stored by TieOptions::SetInsetStyle; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x002c type: `int16_t` — Stored by TieOptions::SetUseInterpolation; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x002c xml: `useInterpolation` — Stored by TieOptions::SetUseInterpolation; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x002e type: `int16_t` — Stored by TieOptions::SetUseTieEndCtlStyle; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x002e xml: `useTieEndCtlStyle` — Stored by TieOptions::SetUseTieEndCtlStyle; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0030 type: `int16_t` — Stored by TieOptions::SetAvoidStaffLinesOnly; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0030 xml: `avoidStaffLinesOnly` — Stored by TieOptions::SetAvoidStaffLinesOnly; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0032 type: `int32_t` — Stored by TieOptions::SetTieTipWidth; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
+- field 0x0032 xml: `tieTipWidth` — Stored by TieOptions::SetTieTipWidth; see docs/enigmaxml-fields/TieOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1; write 32×2 | 4 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×1; read 8×1; write 2×1 | 3 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
-| `0x001e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x001e` **slot** | observed accesses |
-| `0x0020` | 2 | read 2×1; write 2×1; write 16×1; write 32×1 | 4 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
-| `0x0022` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
-| `0x0024` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0024` **slot** | observed accesses |
-| `0x0026` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0026` **slot** | observed accesses |
-| `0x0028` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0028` **slot** | observed accesses |
-| `0x002a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x002a` **slot** | observed accesses |
-| `0x002c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x002c` **slot** | observed accesses |
-| `0x002e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x002e` **slot** | observed accesses |
-| `0x0030` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x0030` **slot** | observed accesses |
-| `0x0032` | 4 | read 4×1; write 4×2 | 3 | `int32_t` **slot** | `field_0x0032` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1; write 32×2 | 4 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `frontTieSepar` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `thicknessRight` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `thicknessLeft` |
+| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `breakForTimeSigs` |
+| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `breakForKeySigs` |
+| `0x000a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `breakTimeSigLeftHOffset` |
+| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `breakTimeSigRightHOffset` |
+| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `breakKeySigLeftHOffset` |
+| `0x0010` | 2 | read 2×1; read 8×1; write 2×1 | 3 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `breakKeySigRightHOffset` |
+| `0x0012` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `sysBreakLeftHAdj` |
+| `0x0014` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `sysBreakRightHAdj` |
+| `0x0016` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `useOuterPlacement` |
+| `0x0018` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `secondsPlacement` |
+| `0x001a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `chordTieDirType` |
+| `0x001c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `chordTieDirOpposingSeconds` |
+| `0x001e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x001e` **slot** | observed accesses; EnigmaXML `mixedStemDirection` |
+| `0x0020` | 2 | read 2×1; write 2×1; write 16×1; write 32×1 | 4 | `int16_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `afterSingleDot` |
+| `0x0022` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0022` **slot** | observed accesses; EnigmaXML `afterMultipleDots` |
+| `0x0024` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0024` **slot** | observed accesses; EnigmaXML `beforeAcciSingleNote` |
+| `0x0026` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0026` **slot** | observed accesses; EnigmaXML `specialPosMode` |
+| `0x0028` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0028` **slot** | observed accesses; EnigmaXML `avoidStaffLinesDistance` |
+| `0x002a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x002a` **slot** | observed accesses; EnigmaXML `insetStyle` |
+| `0x002c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x002c` **slot** | observed accesses; EnigmaXML `useInterpolation` |
+| `0x002e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x002e` **slot** | observed accesses; EnigmaXML `useTieEndCtlStyle` |
+| `0x0030` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x0030` **slot** | observed accesses; EnigmaXML `avoidStaffLinesOnly` |
+| `0x0032` | 4 | read 4×1; write 4×2 | 3 | `int32_t` | `field_0x0032` **slot** | observed accesses; EnigmaXML `tieTipWidth` |
 | `0x009c` | 8 | write 8×1 | 1 | `int64_t` **slot** | `field_0x009c` **slot** | observed accesses |
 
 ## Functions
@@ -156,32 +211,32 @@ public:
     class SecondsShiftFlags;
     class SpecialPosMode;
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
-    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
-    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses
-    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
-    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses
-    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses
-    int16_t field_0x0026;  // +0x26, 2 bytes, observed accesses
-    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses
-    int16_t field_0x002a;  // +0x2a, 2 bytes, observed accesses
-    int16_t field_0x002c;  // +0x2c, 2 bytes, observed accesses
-    int16_t field_0x002e;  // +0x2e, 2 bytes, observed accesses
-    int16_t field_0x0030;  // +0x30, 2 bytes, observed accesses
-    int32_t field_0x0032;  // +0x32, 4 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML frontTieSepar
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML thicknessRight
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML thicknessLeft
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML breakForTimeSigs
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML breakForKeySigs
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML breakTimeSigLeftHOffset
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML breakTimeSigRightHOffset
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML breakKeySigLeftHOffset
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML breakKeySigRightHOffset
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML sysBreakLeftHAdj
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML sysBreakRightHAdj
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML useOuterPlacement
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML secondsPlacement
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML chordTieDirType
+    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses; EnigmaXML chordTieDirOpposingSeconds
+    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses; EnigmaXML mixedStemDirection
+    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses; EnigmaXML afterSingleDot
+    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses; EnigmaXML afterMultipleDots
+    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses; EnigmaXML beforeAcciSingleNote
+    int16_t field_0x0026;  // +0x26, 2 bytes, observed accesses; EnigmaXML specialPosMode
+    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses; EnigmaXML avoidStaffLinesDistance
+    int16_t field_0x002a;  // +0x2a, 2 bytes, observed accesses; EnigmaXML insetStyle
+    int16_t field_0x002c;  // +0x2c, 2 bytes, observed accesses; EnigmaXML useInterpolation
+    int16_t field_0x002e;  // +0x2e, 2 bytes, observed accesses; EnigmaXML useTieEndCtlStyle
+    int16_t field_0x0030;  // +0x30, 2 bytes, observed accesses; EnigmaXML avoidStaffLinesOnly
+    int32_t field_0x0032;  // +0x32, 4 bytes, observed accesses; EnigmaXML tieTipWidth
     uint8_t unknown_0x0036[102];
     int64_t field_0x009c;  // +0x9c, 8 bytes, observed accesses
     // Constructors and destructor.

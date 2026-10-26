@@ -12,26 +12,51 @@
 | Declared in the header | 86 functions; 0 commented out with a reason | |
 | Fields | 15 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 6 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 22 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by TieSpec::SetNoteID; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0000 xml: `noteID` — Stored by TieSpec::SetNoteID; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by TieSpec::SetXStart; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0002 xml: `xStart` — Stored by TieSpec::SetXStart; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by TieSpec::SetXEnd; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0004 xml: `xEnd` — Stored by TieSpec::SetXEnd; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by TieSpec::SetAfterMultiDotsLocal, TieSpec::SetAfterMultiDotsOn, TieSpec::SetAfterSingleDotLocal …; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0006 xml: `afterMultiDotsLocal[0x10], afterMultiDotsOn[0x20], afterSingleDotLocal[0x4], afterSingleDotOn[0x8], beforeSingleAcciLocal[0x100], beforeSingleAcciOn[0x200], outerLocal[0x1], outerOn[0x2], shiftForSecondsLocal[0x40], shiftForSecondsOn[0x80]` — Stored by TieSpec::SetAfterMultiDotsLocal, TieSpec::SetAfterMultiDotsOn, TieSpec::SetAfterSingleDotLocal …; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by TieSpec::SetBreakKeyLocal, TieSpec::SetBreakKeyOn, TieSpec::SetBreakTimeLocal …; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0008 xml: `breakKeyLocal[0x8], breakKeyOn[0x10], breakTimeLocal[0x2], breakTimeOn[0x4], down[0x1], freeze[0x800], noSpecialArc[0x1000]` — Stored by TieSpec::SetBreakKeyLocal, TieSpec::SetBreakKeyOn, TieSpec::SetBreakTimeLocal …; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by TieSpec::SetEnPtAdjOn, TieSpec::SetEnPtContext, TieSpec::SetEnPtEntCnct; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0012 xml: `enPtAdjOn[0x4000], enPtContext[0x3000], enPtEntCnct` — Stored by TieSpec::SetEnPtAdjOn, TieSpec::SetEnPtContext, TieSpec::SetEnPtEntCnct; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by TieSpec::SetInsetRatio1; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0014 xml: `insetRatio1` — Stored by TieSpec::SetInsetRatio1; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by TieSpec::SetHeight1; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0016 xml: `height1` — Stored by TieSpec::SetHeight1; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by TieSpec::SetInsetRatio2; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x0018 xml: `insetRatio2` — Stored by TieSpec::SetInsetRatio2; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by TieSpec::SetHeight2; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x001a xml: `height2` — Stored by TieSpec::SetHeight2; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x001c type: `int16_t` — Stored by TieSpec::SetCtlPtAdjOn, TieSpec::SetCtlPtFixed; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
+- field 0x001c xml: `ctlPtAdjOn[0x4000], ctlPtFixed[0x2000]` — Stored by TieSpec::SetCtlPtAdjOn, TieSpec::SetCtlPtFixed; see docs/enigmaxml-fields/TieSpec.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×5; read 4×2; write 2×2; write 4×2; write 8×1; write 16×2 | 11 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×3; write 2×1; write 4×1 | 5 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×3; write 2×1 | 4 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×27; write 2×16 | 16 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×28; write 2×11 | 17 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×5; read 4×2; write 2×2; write 4×2; write 8×1; write 16×2 | 11 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `noteID` |
+| `0x0002` | 2 | read 2×3; write 2×1; write 4×1 | 5 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `xStart` |
+| `0x0004` | 2 | read 2×3; write 2×1 | 4 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `xEnd` |
+| `0x0006` | 2 | read 2×27; write 2×16 | 16 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `afterMultiDotsLocal[0x10], afterMultiDotsOn[0x20], afterSingleDotLocal[0x4], afterSingleDotOn[0x8], beforeSingleAcciLocal[0x100], beforeSingleAcciOn[0x200], outerLocal[0x1], outerOn[0x2], shiftForSecondsLocal[0x40], shiftForSecondsOn[0x80]` |
+| `0x0008` | 2 | read 2×28; write 2×11 | 17 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `breakKeyLocal[0x8], breakKeyOn[0x10], breakTimeLocal[0x2], breakTimeOn[0x4], down[0x1], freeze[0x800], noSpecialArc[0x1000]` |
 | `0x000a` | 8 | write 8×1 | 1 | `int64_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x0012` | 2 | read 1×1; read 2×7; write 1×1; write 2×4 | 8 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×3; write 2×1; write 8×2 | 6 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×3; write 2×1; write 8×2 | 6 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×3; write 2×1 | 4 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | read 2×3; write 2×1 | 4 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001c` | 2 | read 2×7; write 2×4 | 7 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
+| `0x0012` | 2 | read 1×1; read 2×7; write 1×1; write 2×4 | 8 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `enPtAdjOn[0x4000], enPtContext[0x3000], enPtEntCnct` |
+| `0x0014` | 2 | read 2×3; write 2×1; write 8×2 | 6 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `insetRatio1` |
+| `0x0016` | 2 | read 2×3; write 2×1; write 8×2 | 6 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `height1` |
+| `0x0018` | 2 | read 2×3; write 2×1 | 4 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `insetRatio2` |
+| `0x001a` | 2 | read 2×3; write 2×1 | 4 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `height2` |
+| `0x001c` | 2 | read 2×7; write 2×4 | 7 | `int16_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `ctlPtAdjOn[0x4000], ctlPtFixed[0x2000]` |
 | `0x0020` | 4 | read 4×1; write 4×2; write 8×2 | 4 | `int32_t` **slot** | `field_0x0020` **slot** | observed accesses |
 | `0x0024` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x0024` **slot** | observed accesses |
 | `0x0026` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0026` **slot** | observed accesses |
@@ -156,18 +181,18 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class TieSpec {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML noteID
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML xStart
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML xEnd
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML afterMultiDotsLocal[0x10], afterMultiDotsOn[0x20], afterSingleDotLocal[0x4], afterSingleDotOn[0x8], beforeSingleAcciLocal[0x100], beforeSingleAcciOn[0x200], outerLocal[0x1], outerOn[0x2], shiftForSecondsLocal[0x40], shiftForSecondsOn[0x80]
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML breakKeyLocal[0x8], breakKeyOn[0x10], breakTimeLocal[0x2], breakTimeOn[0x4], down[0x1], freeze[0x800], noSpecialArc[0x1000]
     int64_t field_0x000a;  // +0xa, 8 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
-    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML enPtAdjOn[0x4000], enPtContext[0x3000], enPtEntCnct
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML insetRatio1
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML height1
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML insetRatio2
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML height2
+    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses; EnigmaXML ctlPtAdjOn[0x4000], ctlPtFixed[0x2000]
     uint8_t unknown_0x001e[2];
     int32_t field_0x0020;  // +0x20, 4 bytes, observed accesses
     int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses

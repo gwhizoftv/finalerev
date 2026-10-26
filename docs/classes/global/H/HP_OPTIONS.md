@@ -12,23 +12,44 @@
 | Declared in the header | 124 functions; 0 commented out with a reason | |
 | Fields | 19 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 3 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 18 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by HP_OPTIONS::SetInterpretAccRallTexts, HP_OPTIONS::SetInterpretFermatas, HP_OPTIONS::SetInterpretFinalBars …; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x0000 xml: `interpretAccRallTexts[0x40], interpretFermatas[0x80], interpretFinalBars[0x200], interpretGlissandiAndBends[0x20], interpretHairpins[0x10], interpretOrnaments[0x7fff], interpretSlurs[0x8], pedalMarkings[0x4]` — Stored by HP_OPTIONS::SetInterpretAccRallTexts, HP_OPTIONS::SetInterpretFermatas, HP_OPTIONS::SetInterpretFinalBars …; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by HP_OPTIONS::SetAdjustChordBalance, HP_OPTIONS::SetAdjustDottedEighth, HP_OPTIONS::SetAdjustLonger …; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x0002 xml: `adjustChordBalance[0x200], adjustDottedEighth[0x10], adjustLonger[0x20], autoDetectSolo[0x800], automaticEspressivo[0x80], automaticPanning[0x4], automaticPedaling[0x2], baroqueStyle[0x40], detectAccompaniment[0x100], emphasizeShortSyncops[0x1], exactDrumRolls[0x7fff], interpretCadences[0x2000], softenBasses[0x400], stringHarmonics[0x8], strumChords[0x4000], vienneseWaltzFeel[0x1000]` — Stored by HP_OPTIONS::SetAdjustChordBalance, HP_OPTIONS::SetAdjustDottedEighth, HP_OPTIONS::SetAdjustLonger …; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by HP_OPTIONS::SetRhythmicFeel; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x0004 xml: `rhythmicFeel` — Stored by HP_OPTIONS::SetRhythmicFeel; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by HP_OPTIONS::SetRhythmicAccents; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x0006 xml: `rhythmicAccents` — Stored by HP_OPTIONS::SetRhythmicAccents; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by HP_OPTIONS::SetRubato; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x0008 xml: `rubato` — Stored by HP_OPTIONS::SetRubato; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by HP_OPTIONS::SetReverb; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x000a xml: `reverb` — Stored by HP_OPTIONS::SetReverb; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by HP_OPTIONS::SetSelectedPreset; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x000c xml: `selectedPreset` — Stored by HP_OPTIONS::SetSelectedPreset; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by HP_OPTIONS::SetSwing; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x000e xml: `swing` — Stored by HP_OPTIONS::SetSwing; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by HP_OPTIONS::SetMood; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
+- field 0x0010 xml: `mood` — Stored by HP_OPTIONS::SetMood; see docs/enigmaxml-fields/HP_OPTIONS.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 1×6; read 2×10; write 2×9; write 16×2; write 32×1 | 20 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 1×7; read 2×19; write 2×17 | 27 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×4; write 2×3 | 7 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×2; write 2×2; write 16×2 | 6 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
+| `0x0000` | 2 | read 1×6; read 2×10; write 2×9; write 16×2; write 32×1 | 20 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `interpretAccRallTexts[0x40], interpretFermatas[0x80], interpretFinalBars[0x200], interpretGlissandiAndBends[0x20], interpretHairpins[0x10], interpretOrnaments[0x7fff], interpretSlurs[0x8], pedalMarkings[0x4]` |
+| `0x0002` | 2 | read 1×7; read 2×19; write 2×17 | 27 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `adjustChordBalance[0x200], adjustDottedEighth[0x10], adjustLonger[0x20], autoDetectSolo[0x800], automaticEspressivo[0x80], automaticPanning[0x4], automaticPedaling[0x2], baroqueStyle[0x40], detectAccompaniment[0x100], emphasizeShortSyncops[0x1], exactDrumRolls[0x7fff], interpretCadences[0x2000], softenBasses[0x400], stringHarmonics[0x8], strumChords[0x4000], vienneseWaltzFeel[0x1000]` |
+| `0x0004` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `rhythmicFeel` |
+| `0x0006` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `rhythmicAccents` |
+| `0x0008` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `rubato` |
+| `0x000a` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `reverb` |
+| `0x000c` | 2 | read 2×4; write 2×3 | 7 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `selectedPreset` |
+| `0x000e` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `swing` |
+| `0x0010` | 2 | read 2×2; write 2×2; write 16×2 | 6 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `mood` |
 | `0x0012` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
 | `0x0014` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
 | `0x0016` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
@@ -195,15 +216,15 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class HP_OPTIONS {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML interpretAccRallTexts[0x40], interpretFermatas[0x80], interpretFinalBars[0x200], interpretGlissandiAndBends[0x20], interpretHairpins[0x10], interpretOrnaments[0x7fff], interpretSlurs[0x8], pedalMarkings[0x4]
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML adjustChordBalance[0x200], adjustDottedEighth[0x10], adjustLonger[0x20], autoDetectSolo[0x800], automaticEspressivo[0x80], automaticPanning[0x4], automaticPedaling[0x2], baroqueStyle[0x40], detectAccompaniment[0x100], emphasizeShortSyncops[0x1], exactDrumRolls[0x7fff], interpretCadences[0x2000], softenBasses[0x400], stringHarmonics[0x8], strumChords[0x4000], vienneseWaltzFeel[0x1000]
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML rhythmicFeel
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML rhythmicAccents
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML rubato
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML reverb
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML selectedPreset
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML swing
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML mood
     int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
     int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
     int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses

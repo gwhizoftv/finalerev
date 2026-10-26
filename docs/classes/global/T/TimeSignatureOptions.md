@@ -12,28 +12,59 @@
 | Declared in the header | 56 functions; 0 commented out with a reason | |
 | Fields | 16 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 5 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 28 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by TimeSignatureOptions::SetTimeUpperLift; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0000 xml: `timeUpperLift` — Stored by TimeSignatureOptions::SetTimeUpperLift; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by TimeSignatureOptions::SetTimeFrontSepar; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0002 xml: `timeFront` — Stored by TimeSignatureOptions::SetTimeFrontSepar; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by TimeSignatureOptions::SetTimeBackSepar; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0004 xml: `timeBack` — Stored by TimeSignatureOptions::SetTimeBackSepar; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by TimeSignatureOptions::SetTimeFrontSeparParts; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0006 xml: `timeFrontParts` — Stored by TimeSignatureOptions::SetTimeFrontSeparParts; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by TimeSignatureOptions::SetTimeBackSeparParts; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0008 xml: `timeBackParts` — Stored by TimeSignatureOptions::SetTimeBackSeparParts; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by TimeSignatureOptions::SetTimeUpperLiftParts; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x000a xml: `timeUpperLiftParts` — Stored by TimeSignatureOptions::SetTimeUpperLiftParts; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by TimeSignatureOptions::SetTimeLowerLiftParts; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x000c xml: `timeLowerLiftParts` — Stored by TimeSignatureOptions::SetTimeLowerLiftParts; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by TimeSignatureOptions::SetTimeAbrvLiftParts; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x000e xml: `timeAbrvLiftParts` — Stored by TimeSignatureOptions::SetTimeAbrvLiftParts; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by TimeSignatureOptions::SetTimeSigDoAbrvCommon; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0010 xml: `timeSigDoAbrvCommon` — Stored by TimeSignatureOptions::SetTimeSigDoAbrvCommon; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by TimeSignatureOptions::SetTimeSigDoAbrvCut; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0012 xml: `timeSigDoAbrvCut` — Stored by TimeSignatureOptions::SetTimeSigDoAbrvCut; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by TimeSignatureOptions::SetFractionalTimeSigDecimalPlaces; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0014 xml: `defFloat` — Stored by TimeSignatureOptions::SetFractionalTimeSigDecimalPlaces; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by TimeSignatureOptions::SetCautionaryTimeChanges; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0016 xml: `cautionaryTimeChanges` — Stored by TimeSignatureOptions::SetCautionaryTimeChanges; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by TimeSignatureOptions::SetTimeLowerLift; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x0018 xml: `timeLowerLift` — Stored by TimeSignatureOptions::SetTimeLowerLift; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by TimeSignatureOptions::SetTimeAbrvLift; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
+- field 0x001a xml: `timeAbrvLift` — Stored by TimeSignatureOptions::SetTimeAbrvLift; see docs/enigmaxml-fields/TimeSignatureOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×2; write 2×2; write 8×1; write 32×1 | 6 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×2; write 2×3 | 5 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×2; write 2×2; write 8×1 | 5 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×2; read 8×1; write 2×2 | 5 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×2; write 2×2; write 8×1 | 5 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | read 2×2; write 2×3 | 5 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×2; write 2×2; write 8×1; write 32×1 | 6 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `timeUpperLift` |
+| `0x0002` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `timeFront` |
+| `0x0004` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `timeBack` |
+| `0x0006` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `timeFrontParts` |
+| `0x0008` | 2 | read 2×2; write 2×3 | 5 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `timeBackParts` |
+| `0x000a` | 2 | read 2×2; write 2×2; write 8×1 | 5 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `timeUpperLiftParts` |
+| `0x000c` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `timeLowerLiftParts` |
+| `0x000e` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `timeAbrvLiftParts` |
+| `0x0010` | 2 | read 2×2; read 8×1; write 2×2 | 5 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `timeSigDoAbrvCommon` |
+| `0x0012` | 2 | read 2×2; write 2×2; write 8×1 | 5 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `timeSigDoAbrvCut` |
+| `0x0014` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `defFloat` |
+| `0x0016` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `cautionaryTimeChanges` |
+| `0x0018` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `timeLowerLift` |
+| `0x001a` | 2 | read 2×2; write 2×3 | 5 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `timeAbrvLift` |
 | `0x001f` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x001f` **slot** | observed accesses |
 | `0x0020` | 4 | write 4×1 | 1 | `int32_t` **slot** | `field_0x0020` **slot** | observed accesses |
 
@@ -126,20 +157,20 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class TimeSignatureOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML timeUpperLift
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML timeFront
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML timeBack
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML timeFrontParts
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML timeBackParts
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML timeUpperLiftParts
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML timeLowerLiftParts
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML timeAbrvLiftParts
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML timeSigDoAbrvCommon
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML timeSigDoAbrvCut
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML defFloat
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML cautionaryTimeChanges
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML timeLowerLift
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML timeAbrvLift
     uint8_t unknown_0x001c[3];
     uint8_t field_0x001f;  // +0x1f, 1 bytes, observed accesses
     int32_t field_0x0020;  // +0x20, 4 bytes, observed accesses

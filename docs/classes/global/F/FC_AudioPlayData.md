@@ -12,17 +12,26 @@
 | Declared in the header | 9 functions; 0 commented out with a reason | |
 | Fields | 4 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 6 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by FC_AudioPlayData::SetOutputLevel; see docs/enigmaxml-fields/FC_AudioPlayData.CreateMarkupMap.md
+- field 0x0000 xml: `outputLevel` — Stored by FC_AudioPlayData::SetOutputLevel; see docs/enigmaxml-fields/FC_AudioPlayData.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by FC_AudioPlayData::SetPan; see docs/enigmaxml-fields/FC_AudioPlayData.CreateMarkupMap.md
+- field 0x0002 xml: `pan` — Stored by FC_AudioPlayData::SetPan; see docs/enigmaxml-fields/FC_AudioPlayData.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by FC_AudioPlayData::SetPlay, FC_AudioPlayData::SetSolo; see docs/enigmaxml-fields/FC_AudioPlayData.CreateMarkupMap.md
+- field 0x000a xml: `play[0x1], solo[0x2]` — Stored by FC_AudioPlayData::SetPlay, FC_AudioPlayData::SetSolo; see docs/enigmaxml-fields/FC_AudioPlayData.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×4; write 2×2 | 3 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `outputLevel` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `pan` |
+| `0x000a` | 2 | read 2×4; write 2×2 | 3 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `play[0x1], solo[0x2]` |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Functions
@@ -64,10 +73,10 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class FC_AudioPlayData {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML outputLevel
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML pan
     uint8_t unknown_0x0004[6];
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML play[0x1], solo[0x2]
     uint8_t unknown_0x000c[92];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     // Methods.

@@ -66,7 +66,7 @@
 | `TextRepeatDupData` | class | 664 |  | 2 | 1 | [TextRepeatDupData.md](TextRepeatDupData.md) |
 | `TextRepeatEnclosure` | class |  |  | 9 | 2 | [TextRepeatEnclosure.md](TextRepeatEnclosure.md) |
 | `TextRepeatStyleData` | class |  | yes | 7 | 0 | [TextRepeatStyleData.md](TextRepeatStyleData.md) |
-| `TextRepeatText` | class |  |  | 9 | 0 | [TextRepeatText.md](TextRepeatText.md) |
+| `TextRepeatText` | class |  |  | 9 | 1 | [TextRepeatText.md](TextRepeatText.md) |
 | `TextRepeatTextTags` | class or namespace |  |  | 1 | 0 | [TextRepeatTextTags.md](TextRepeatTextTags.md) |
 | `textsearchandreplace::TextSearchAndReplace` | class | 88 | yes | 13 | 2 | [textsearchandreplace.TextSearchAndReplace.md](textsearchandreplace.TextSearchAndReplace.md) |
 | `textsearchandreplace::TextSearchAndReplaceWrapper` | class | 56 | yes | 49 | 4 | [textsearchandreplace.TextSearchAndReplaceWrapper.md](textsearchandreplace.TextSearchAndReplaceWrapper.md) |
@@ -86,7 +86,7 @@
 | `TieConnectStyleIndexMarkup` | class |  |  | 2 | 0 | [TieConnectStyleIndexMarkup.md](TieConnectStyleIndexMarkup.md) |
 | `TieContextMarkup` | class |  |  | 2 | 0 | [TieContextMarkup.md](TieContextMarkup.md) |
 | `TieControlPoint` | class |  |  | 5 | 3 | [TieControlPoint.md](TieControlPoint.md) |
-| `TieControlStyle` | class |  |  | 8 | 1 | [TieControlStyle.md](TieControlStyle.md) |
+| `TieControlStyle` | class |  |  | 8 | 7 | [TieControlStyle.md](TieControlStyle.md) |
 | `TieControlStyleIndexMarkup` | class |  |  | 2 | 0 | [TieControlStyleIndexMarkup.md](TieControlStyleIndexMarkup.md) |
 | `TieDirectionMarkup` | class |  |  | 2 | 0 | [TieDirectionMarkup.md](TieDirectionMarkup.md) |
 | `TieEntryConnectionMarkup` | class |  |  | 2 | 0 | [TieEntryConnectionMarkup.md](TieEntryConnectionMarkup.md) |

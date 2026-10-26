@@ -12,18 +12,29 @@
 | Declared in the header | 49 functions; 0 commented out with a reason | |
 | Fields | 6 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 8 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by MeasTextAssign::SetBlock; see docs/enigmaxml-fields/MeasTextAssign.CreateMarkupMap.md
+- field 0x0000 xml: `block` — Stored by MeasTextAssign::SetBlock; see docs/enigmaxml-fields/MeasTextAssign.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by MeasTextAssign::SetXdispEdu, MeasTextAssign::SetXdispEvpu; see docs/enigmaxml-fields/MeasTextAssign.CreateMarkupMap.md
+- field 0x0002 xml: `xdispEdu, xdispEvpu` — Stored by MeasTextAssign::SetXdispEdu, MeasTextAssign::SetXdispEvpu; see docs/enigmaxml-fields/MeasTextAssign.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by MeasTextAssign::SetYdisp; see docs/enigmaxml-fields/MeasTextAssign.CreateMarkupMap.md
+- field 0x0004 xml: `ydisp` — Stored by MeasTextAssign::SetYdisp; see docs/enigmaxml-fields/MeasTextAssign.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by MeasTextAssign::SetHpos, MeasTextAssign::SetPostIt, MeasTextAssign::SetVpos; see docs/enigmaxml-fields/MeasTextAssign.CreateMarkupMap.md
+- field 0x0008 xml: `hpos[0x6], postIt[0x1], vpos[0x18]` — Stored by MeasTextAssign::SetHpos, MeasTextAssign::SetPostIt, MeasTextAssign::SetVpos; see docs/enigmaxml-fields/MeasTextAssign.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×10; write 2×6; write 8×2 | 14 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×11; write 2×5 | 12 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×9; write 2×5 | 11 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0008` | 2 | read 1×1; read 2×6; write 2×5 | 9 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×10; write 2×6; write 8×2 | 14 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `block` |
+| `0x0002` | 2 | read 2×11; write 2×5 | 12 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `xdispEdu, xdispEvpu` |
+| `0x0004` | 2 | read 2×9; write 2×5 | 11 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `ydisp` |
+| `0x0008` | 2 | read 1×1; read 2×6; write 2×5 | 9 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `hpos[0x6], postIt[0x1], vpos[0x18]` |
 | `0x006c` | 8 | read 8×1 | 1 | `int64_t` **slot** | `field_0x006c` **slot** | observed accesses |
 | `0x0084` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0084` **slot** | observed accesses |
 
@@ -106,11 +117,11 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class MeasTextAssign {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML block
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML xdispEdu, xdispEvpu
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML ydisp
     uint8_t unknown_0x0006[2];
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML hpos[0x6], postIt[0x1], vpos[0x18]
     uint8_t unknown_0x000a[98];
     int64_t field_0x006c;  // +0x6c, 8 bytes, observed accesses
     uint8_t unknown_0x0074[16];

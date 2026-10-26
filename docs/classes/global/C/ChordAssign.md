@@ -12,27 +12,56 @@
 | Declared in the header | 106 functions; 1 commented out with a reason | |
 | Fields | 16 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 4 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 26 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by ChordAssign::SetPlayFretboard, ChordAssign::SetPlayRoot, ChordAssign::SetPlaySuffix …; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0000 xml: `playFretboard[0x1000], playRoot[0x20], playSuffix[0x80], rootAlter[0xf00], rootLowerCase[0x8000], rootScaleNum[0x1f], showFretboard[0x4000], showRoot[0x40], showSuffix[0x2000]` — Stored by ChordAssign::SetPlayFretboard, ChordAssign::SetPlayRoot, ChordAssign::SetPlaySuffix …; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by ChordAssign::SetBassAlter, ChordAssign::SetBassLowerCase, ChordAssign::SetBassPosition …; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0002 xml: `bassAlter[0xf00], bassLowerCase[0x8000], bassPosition[0x4080], bassScaleNum[0x1f], playAltBass[0x20], showAltBass[0x40]` — Stored by ChordAssign::SetBassAlter, ChordAssign::SetBassLowerCase, ChordAssign::SetBassPosition …; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by ChordAssign::SetSuffix; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0004 xml: `suffix` — Stored by ChordAssign::SetSuffix; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by ChordAssign::SetHorzOff; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0006 xml: `horzOff` — Stored by ChordAssign::SetHorzOff; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by ChordAssign::SetVertOff; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0008 xml: `vertOff` — Stored by ChordAssign::SetVertOff; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by ChordAssign::SetCapoValue, ChordAssign::SetHidden, ChordAssign::SetNoChord …; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x000a xml: `capoValue[0x3f], hidden[0x80], noChord[0x100], useLocalCapo[0x40]` — Stored by ChordAssign::SetCapoValue, ChordAssign::SetHidden, ChordAssign::SetNoChord …; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by ChordAssign::SetFbHorzOff; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x000c xml: `fbHorzOff` — Stored by ChordAssign::SetFbHorzOff; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by ChordAssign::SetFbVertOff; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x000e xml: `fbVertOff` — Stored by ChordAssign::SetFbVertOff; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0010 type: `uint16_t` — Stored by ChordAssign::SetFbStyleID; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0010 xml: `fbStyleID` — Stored by ChordAssign::SetFbStyleID; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by ChordAssign::SetFretInci, ChordAssign::SetUseFretFont; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0012 xml: `fretInci[0x7fff], useFretFont[0x7fff]` — Stored by ChordAssign::SetFretInci, ChordAssign::SetUseFretFont; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0014 type: `int32_t` — Stored by ChordAssign::SetHorzEdu; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0014 xml: `horzEdu` — Stored by ChordAssign::SetHorzEdu; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by ChordAssign::SetChPercent; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x0018 xml: `chPercent` — Stored by ChordAssign::SetChPercent; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by ChordAssign::SetFbPercent; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
+- field 0x001a xml: `fbPercent` — Stored by ChordAssign::SetFbPercent; see docs/enigmaxml-fields/ChordAssign.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 1×1; read 2×62; read 4×2; write 2×33; write 4×1; write 16×4 | 36 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 1×2; read 2×43; write 2×22 | 26 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×16; write 2×13 | 14 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×8; write 2×2; write 4×2 | 9 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×7; write 2×2 | 7 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 1×5; read 2×18; write 2×7 | 14 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×6; write 2×2; write 4×2 | 7 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×5; write 2×2 | 5 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×3; write 2×6; write 8×1 | 9 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×7; write 2×6 | 10 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 4 | read 4×9; write 4×3; write 8×2 | 12 | `int32_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×3; write 2×4 | 7 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | read 2×2; write 2×4 | 6 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
+| `0x0000` | 2 | read 1×1; read 2×62; read 4×2; write 2×33; write 4×1; write 16×4 | 36 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `playFretboard[0x1000], playRoot[0x20], playSuffix[0x80], rootAlter[0xf00], rootLowerCase[0x8000], rootScaleNum[0x1f], showFretboard[0x4000], showRoot[0x40], showSuffix[0x2000]` |
+| `0x0002` | 2 | read 1×2; read 2×43; write 2×22 | 26 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `bassAlter[0xf00], bassLowerCase[0x8000], bassPosition[0x4080], bassScaleNum[0x1f], playAltBass[0x20], showAltBass[0x40]` |
+| `0x0004` | 2 | read 2×16; write 2×13 | 14 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `suffix` |
+| `0x0006` | 2 | read 2×8; write 2×2; write 4×2 | 9 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `horzOff` |
+| `0x0008` | 2 | read 2×7; write 2×2 | 7 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `vertOff` |
+| `0x000a` | 2 | read 1×5; read 2×18; write 2×7 | 14 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `capoValue[0x3f], hidden[0x80], noChord[0x100], useLocalCapo[0x40]` |
+| `0x000c` | 2 | read 2×6; write 2×2; write 4×2 | 7 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `fbHorzOff` |
+| `0x000e` | 2 | read 2×5; write 2×2 | 5 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `fbVertOff` |
+| `0x0010` | 2 | read 2×3; write 2×6; write 8×1 | 9 | `uint16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `fbStyleID` |
+| `0x0012` | 2 | read 2×7; write 2×6 | 10 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `fretInci[0x7fff], useFretFont[0x7fff]` |
+| `0x0014` | 4 | read 4×9; write 4×3; write 8×2 | 12 | `int32_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `horzEdu` |
+| `0x0018` | 2 | read 2×3; write 2×4 | 7 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `chPercent` |
+| `0x001a` | 2 | read 2×2; write 2×4 | 6 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `fbPercent` |
 | `0x001c` | 2 | write 2×4 | 4 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
 | `0x006c` | 8 | read 8×1 | 1 | `int64_t` **slot** | `field_0x006c` **slot** | observed accesses |
 | `0x0084` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0084` **slot** | observed accesses |
@@ -176,19 +205,19 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class ChordAssign {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML playFretboard[0x1000], playRoot[0x20], playSuffix[0x80], rootAlter[0xf00], rootLowerCase[0x8000], rootScaleNum[0x1f], showFretboard[0x4000], showRoot[0x40], showSuffix[0x2000]
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML bassAlter[0xf00], bassLowerCase[0x8000], bassPosition[0x4080], bassScaleNum[0x1f], playAltBass[0x20], showAltBass[0x40]
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML suffix
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML horzOff
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML vertOff
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML capoValue[0x3f], hidden[0x80], noChord[0x100], useLocalCapo[0x40]
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML fbHorzOff
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML fbVertOff
+    uint16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML fbStyleID
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML fretInci[0x7fff], useFretFont[0x7fff]
+    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses; EnigmaXML horzEdu
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML chPercent
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML fbPercent
     int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
     uint8_t unknown_0x001e[78];
     int64_t field_0x006c;  // +0x6c, 8 bytes, observed accesses

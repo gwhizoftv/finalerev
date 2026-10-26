@@ -5,55 +5,122 @@
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 190, constructor 4 |
-| Size | not recorded; observed fields reach 80 bytes | |
+| Size | not recorded; observed fields reach 88 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
 | Functions | 192 in 2 file ranges | [345](../../../source-files/345-StaffSpecMarkup.cpp.md) (109), [606](../../../source-files/606-TextRepeatAssign.cpp.md) (83) |
 | Declared in the header | 192 functions; 0 commented out with a reason | |
-| Fields | 34 written in the header | loads and stores through the first argument in this class's functions |
+| Fields | 35 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 4 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 63 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by StaffSpecBase::SetBottomBarlineOffset; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0000 xml: `botBarlineOffset` — Stored by StaffSpecBase::SetBottomBarlineOffset; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0002 type: `uint8_t` — Stored by StaffSpecBase::SetCapoPos; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0002 xml: `capoPos` — Stored by StaffSpecBase::SetCapoPos; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0003 type: `uint8_t` — Stored by StaffSpecBase::SetLowestFret; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0003 xml: `lowestFret` — Stored by StaffSpecBase::SetLowestFret; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by StaffSpecBase::SetAltHideArtics, StaffSpecBase::SetAltHideExpressions, StaffSpecBase::SetAltHideLyrics …; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0004 xml: `altHideArtics[0x100], altHideExpressions[0x8000], altHideLyrics[0x200], altHideOtherArtics[0x4000], altHideOtherNotes[0x2000], altHideSmartShapes[0x400], altLayer[0xf0], altNotation[0xf], altRhythmStemsUp[0x800], altSlashDots[0x1000]` — Stored by StaffSpecBase::SetAltHideArtics, StaffSpecBase::SetAltHideExpressions, StaffSpecBase::SetAltHideLyrics …; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by StaffSpecBase::SetNoteFont; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0008 xml: `noteFont[0xff00]` — Stored by StaffSpecBase::SetNoteFont; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by StaffSpecBase::SetBlankMeasure, StaffSpecBase::SetFlatBeams, StaffSpecBase::SetHasStaffStyles …; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x000a xml: `blankMeasure[0x100], flatBeams[0x4000], hasStyles[0x1000], hideFretboards[0x800], hideLyrics[0x10], hideRehearsalMark[0x400], hideRepeatBottomDot[0x8000], hideRepeatTopDot[0x40], isIuTrackAudio[0x2], noOptimize[0x1], notationStyle[0x2200], showNameParts[0x8], showNoteColors[0x4], useNoteFont[0x20], useNoteShapes[0x80]` — Stored by StaffSpecBase::SetBlankMeasure, StaffSpecBase::SetFlatBeams, StaffSpecBase::SetHasStaffStyles …; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x000c type: `int8_t` — Stored by StaffSpecBase::SetDefaultClef; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x000c xml: `defaultClef` — Stored by StaffSpecBase::SetDefaultClef; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x000d type: `int8_t` — Stored by StaffSpecBase::SetTransposeClef; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x000d xml: `transposedClef` — Stored by StaffSpecBase::SetTransposeClef; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by StaffSpecBase::SetCustomStaff, StaffSpecBase::SetStaffLine, StaffSpecBase::SetStaffLines; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x000e xml: `customStaff[0x1], customStaff[0xffe0], staffLine[0xffe0], staffLines` — Stored by StaffSpecBase::SetCustomStaff, StaffSpecBase::SetStaffLine, StaffSpecBase::SetStaffLines; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by StaffSpecBase::SetCustomStaff, StaffSpecBase::SetStaffLine, StaffSpecBase::SetStaffLines; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0010 xml: `customStaff[0xffff], staffLine, staffLines` — Stored by StaffSpecBase::SetCustomStaff, StaffSpecBase::SetStaffLine, StaffSpecBase::SetStaffLines; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by StaffSpecBase::SetTopBarlineOffset; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0012 xml: `topBarlineOffset` — Stored by StaffSpecBase::SetTopBarlineOffset; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by StaffSpecBase::SetForceClef, StaffSpecBase::SetSimplifyKey, StaffSpecBase::SetTransposeChromatic …; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0014 xml: `adjust[0x3f], alteration[0xf00], chromatic[0x2000], interval[0xfc0], noKeyOpt[0x4000], setToClef[0x8000], diatonic` — Stored by StaffSpecBase::SetForceClef, StaffSpecBase::SetSimplifyKey, StaffSpecBase::SetTransposeChromatic …; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by StaffSpecBase::SetBlineBreak, StaffSpecBase::SetFloatKeys, StaffSpecBase::SetFloatTime …; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0016 xml: `blineBreak[0x2000], floatKeys[0x8000], floatTime[0x4000], hideBarlines[0x80], hideChords[0x2], hideClefs[0x8], hideKeySigs[0x20], hideMeasNums[0x400], hideRepeats[0x200], hideRptBars[0x40], hideStaffLines[0x4], hideStfNameInScore[0x100], hideTimeSigs[0x10], noKey[0x1], rbarBreak[0x1000]` — Stored by StaffSpecBase::SetBlineBreak, StaffSpecBase::SetFloatKeys, StaffSpecBase::SetFloatTime …; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x001c type: `int16_t` — Stored by StaffSpecBase::SetStemReversal; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x001c xml: `stemReversal` — Stored by StaffSpecBase::SetStemReversal; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x001e type: `int16_t` — Stored by StaffSpecBase::SetFullName; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x001e xml: `fullName` — Stored by StaffSpecBase::SetFullName; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0020 type: `int16_t` — Stored by StaffSpecBase::SetAbbrvName; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0020 xml: `abbrvName` — Stored by StaffSpecBase::SetAbbrvName; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0024 type: `int32_t` — Stored by StaffSpecBase::SetLineSpacing; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0024 xml: `lineSpace` — Stored by StaffSpecBase::SetLineSpacing; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0028 type: `int32_t` — Stored by StaffSpecBase::SetVertTabNumOff; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0028 xml: `vertTabNumOff` — Stored by StaffSpecBase::SetVertTabNumOff; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x002c type: `int16_t` — Stored by StaffSpecBase::SetBreakTabLinesAtNotes, StaffSpecBase::SetHideBeams, StaffSpecBase::SetHideDots …; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x002c xml: `breakTabLinesAtNotes[0x800], hideBeams[0x400], hideDots[0x8], hideMode[0xc000], hideRests[0x2], hideStems[0x10], hideTies[0x4], hideTuplets[0x2000], showTabClefAllSys[0x1], stemDir[0x60], stemStartFromStaff[0x80], stemsFixedEnd[0x100], stemsFixedStart[0x1000], useTabLetters[0x200]` — Stored by StaffSpecBase::SetBreakTabLinesAtNotes, StaffSpecBase::SetHideBeams, StaffSpecBase::SetHideDots …; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x002e type: `uint16_t` — Stored by StaffSpecBase::SetFretInstID; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x002e xml: `fretInstID` — Stored by StaffSpecBase::SetFretInstID; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0030 type: `int32_t` — Stored by StaffSpecBase::SetHorzStemOffUp; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0030 xml: `horzStemOffUp` — Stored by StaffSpecBase::SetHorzStemOffUp; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0034 type: `int32_t` — Stored by StaffSpecBase::SetHorzStemOffDown; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0034 xml: `horzStemOffDown` — Stored by StaffSpecBase::SetHorzStemOffDown; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0038 type: `int32_t` — Stored by StaffSpecBase::SetVertStemStartOffUp; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0038 xml: `vertStemStartOffUp` — Stored by StaffSpecBase::SetVertStemStartOffUp; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x003c type: `int32_t` — Stored by StaffSpecBase::SetVertStemStartOffDown; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x003c xml: `vertStemStartOffDown` — Stored by StaffSpecBase::SetVertStemStartOffDown; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0040 type: `int32_t` — Stored by StaffSpecBase::SetVertStemEndOffUp; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0040 xml: `vertStemEndOffUp` — Stored by StaffSpecBase::SetVertStemEndOffUp; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0044 type: `int32_t` — Stored by StaffSpecBase::SetVertStemEndOffDown; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0044 xml: `vertStemEndOffDown` — Stored by StaffSpecBase::SetVertStemEndOffDown; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0048 type: `int16_t` — Stored by StaffSpecBase::SetAltHideOtherExpressions, StaffSpecBase::SetAltHideOtherLyrics, StaffSpecBase::SetAltHideOtherSmartShapes; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0048 xml: `altHideOtherExpressions[0x4], altHideOtherLyrics[0x1], altHideOtherSmartShapes[0x2]` — Stored by StaffSpecBase::SetAltHideOtherExpressions, StaffSpecBase::SetAltHideOtherLyrics, StaffSpecBase::SetAltHideOtherSmartShapes; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x004a type: `int16_t` — Stored by StaffSpecBase::SetAutoNum, StaffSpecBase::SetUseAutoNum; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x004a xml: `autoNum[0x7fff], useAutoNum[0x8000]` — Stored by StaffSpecBase::SetAutoNum, StaffSpecBase::SetUseAutoNum; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x004c type: `int16_t` — Stored by StaffSpecBase::SetHideKeySigsShowAccis; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x004c xml: `hideKeySigsShowAccis[0x1]` — Stored by StaffSpecBase::SetHideKeySigsShowAccis; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x004e type: `int16_t` — Stored by StaffSpecBase::SetHideTimeSigsInParts, StaffSpecBase::SetHideTimeSigsInScore, StaffSpecBase::SetRedisplayLayerAccis; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x004e xml: `hideTimeSigs[0x2], hideTimeSigsInParts[0x2], redisplayLayerAccis[0x1]` — Stored by StaffSpecBase::SetHideTimeSigsInParts, StaffSpecBase::SetHideTimeSigsInScore, StaffSpecBase::SetRedisplayLayerAccis; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0050 width: `8` — Stored by StaffSpecBase::SetInstrumentUUID; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0050 type: `int64_t` — Stored by StaffSpecBase::SetInstrumentUUID; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
+- field 0x0050 xml: `instUuid` — Stored by StaffSpecBase::SetInstrumentUUID; see docs/enigmaxml-fields/StaffSpecBase.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×6; read 32×1; write 2×6; write 4×2; write 8×1 | 13 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 1 | read 1×1; write 1×1; write 2×1 | 3 | `uint8_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0003` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0003` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×24; write 2×20 | 17 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×6; read 32×1; write 2×6; write 4×2; write 8×1 | 13 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `botBarlineOffset` |
+| `0x0002` | 1 | read 1×1; write 1×1; write 2×1 | 3 | `uint8_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `capoPos` |
+| `0x0003` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` | `field_0x0003` **slot** | observed accesses; EnigmaXML `lowestFret` |
+| `0x0004` | 2 | read 2×24; write 2×20 | 17 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `altHideArtics[0x100], altHideExpressions[0x8000], altHideLyrics[0x200], altHideOtherArtics[0x4000], altHideOtherNotes[0x2000], altHideSmartShapes[0x400], altLayer[0xf0], altNotation[0xf], altRhythmStemsUp[0x800], altSlashDots[0x1000]` |
 | `0x0006` | 2 | read 2×4; write 2×1; write 8×2 | 6 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×3; write 2×1; write 4×1 | 4 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 1×1; read 2×49; write 2×29 | 30 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 1 | read 1×2; write 1×4; write 2×2 | 6 | `uint8_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000d` | 1 | read 1×1; write 1×2 | 3 | `uint8_t` **slot** | `field_0x000d` **slot** | observed accesses |
-| `0x000e` | 2 | read 1×7; read 2×9; read 4×3; write 2×7; write 4×3; write 8×1 | 26 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×14; write 2×6 | 18 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×4; write 2×4; write 8×2 | 9 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 1×1; read 2×12; write 1×1; write 2×8 | 11 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 1×4; read 2×43; write 2×28 | 31 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
+| `0x0008` | 2 | read 2×3; write 2×1; write 4×1 | 4 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `noteFont[0xff00]` |
+| `0x000a` | 2 | read 1×1; read 2×49; write 2×29 | 30 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `blankMeasure[0x100], flatBeams[0x4000], hasStyles[0x1000], hideFretboards[0x800], hideLyrics[0x10], hideRehearsalMark[0x400], hideRepeatBottomDot[0x8000], hideRepeatTopDot[0x40], isIuTrackAudio[0x2], noOptimize[0x1], notationStyle[0x2200], showNameParts[0x8], showNoteColors[0x4], useNoteFont[0x20], useNoteShapes[0x80]` |
+| `0x000c` | 1 | read 1×2; write 1×4; write 2×2 | 6 | `int8_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `defaultClef` |
+| `0x000d` | 1 | read 1×1; write 1×2 | 3 | `int8_t` | `field_0x000d` **slot** | observed accesses; EnigmaXML `transposedClef` |
+| `0x000e` | 2 | read 1×7; read 2×9; read 4×3; write 2×7; write 4×3; write 8×1 | 26 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `customStaff[0x1], customStaff[0xffe0], staffLine[0xffe0], staffLines` |
+| `0x0010` | 2 | read 2×14; write 2×6 | 18 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `customStaff[0xffff], staffLine, staffLines` |
+| `0x0012` | 2 | read 2×4; write 2×4; write 8×2 | 9 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `topBarlineOffset` |
+| `0x0014` | 2 | read 1×1; read 2×12; write 1×1; write 2×8 | 11 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `adjust[0x3f], alteration[0xf00], chromatic[0x2000], interval[0xfc0], noKeyOpt[0x4000], setToClef[0x8000], diatonic` |
+| `0x0016` | 2 | read 1×4; read 2×43; write 2×28 | 31 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `blineBreak[0x2000], floatKeys[0x8000], floatTime[0x4000], hideBarlines[0x80], hideChords[0x2], hideClefs[0x8], hideKeySigs[0x20], hideMeasNums[0x400], hideRepeats[0x200], hideRptBars[0x40], hideStaffLines[0x4], hideStfNameInScore[0x100], hideTimeSigs[0x10], noKey[0x1], rbarBreak[0x1000]` |
 | `0x0018` | 2 | read 1×1; read 2×4; write 1×1; write 2×2; write 4×2 | 8 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
 | `0x001a` | 2 | read 1×1; read 2×4; write 1×1; write 4×2; write 8×2 | 8 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001c` | 2 | read 2×5; write 2×2; write 8×1 | 7 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
-| `0x001e` | 2 | read 2×2; write 2×3 | 3 | `int16_t` **slot** | `field_0x001e` **slot** | observed accesses |
-| `0x0020` | 2 | read 2×2; read 32×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
+| `0x001c` | 2 | read 2×5; write 2×2; write 8×1 | 7 | `int16_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `stemReversal` |
+| `0x001e` | 2 | read 2×2; write 2×3 | 3 | `int16_t` | `field_0x001e` **slot** | observed accesses; EnigmaXML `fullName` |
+| `0x0020` | 2 | read 2×2; read 32×1; write 2×3 | 4 | `int16_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `abbrvName` |
 | `0x0022` | 2 | read 1×1; read 2×3; write 1×1; write 2×5 | 8 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
-| `0x0024` | 4 | read 4×15; write 4×7; write 8×2 | 20 | `int32_t` **slot** | `field_0x0024` **slot** | observed accesses |
-| `0x0028` | 4 | read 4×1; write 4×2; write 8×1 | 4 | `int32_t` **slot** | `field_0x0028` **slot** | observed accesses |
-| `0x002c` | 2 | read 2×42; write 2×33 | 28 | `int16_t` **slot** | `field_0x002c` **slot** | observed accesses |
-| `0x002e` | 2 | read 2×2; write 2×3; write 8×2 | 6 | `int16_t` **slot** | `field_0x002e` **slot** | observed accesses |
-| `0x0030` | 4 | read 4×2; write 4×1; write 8×2; write 16×1 | 6 | `int32_t` **slot** | `field_0x0030` **slot** | observed accesses |
-| `0x0034` | 4 | read 4×2; write 4×1 | 3 | `int32_t` **slot** | `field_0x0034` **slot** | observed accesses |
-| `0x0038` | 4 | read 4×2; write 4×1; write 16×3 | 5 | `int32_t` **slot** | `field_0x0038` **slot** | observed accesses |
-| `0x003c` | 4 | read 4×2; write 4×1 | 3 | `int32_t` **slot** | `field_0x003c` **slot** | observed accesses |
-| `0x0040` | 4 | read 4×2; read 32×1; write 4×1; write 8×1 | 5 | `int32_t` **slot** | `field_0x0040` **slot** | observed accesses |
-| `0x0044` | 4 | read 4×2; write 4×1 | 3 | `int32_t` **slot** | `field_0x0044` **slot** | observed accesses |
-| `0x0048` | 2 | read 1×1; read 2×7; write 2×7; write 4×1; write 8×2 | 10 | `int16_t` **slot** | `field_0x0048` **slot** | observed accesses |
-| `0x004a` | 2 | read 2×4; write 2×2 | 3 | `int16_t` **slot** | `field_0x004a` **slot** | observed accesses |
-| `0x004c` | 2 | read 2×6; write 2×5 | 5 | `int16_t` **slot** | `field_0x004c` **slot** | observed accesses |
-| `0x004e` | 2 | read 2×12; write 2×10 | 9 | `int16_t` **slot** | `field_0x004e` **slot** | observed accesses |
+| `0x0024` | 4 | read 4×15; write 4×7; write 8×2 | 20 | `int32_t` | `field_0x0024` **slot** | observed accesses; EnigmaXML `lineSpace` |
+| `0x0028` | 4 | read 4×1; write 4×2; write 8×1 | 4 | `int32_t` | `field_0x0028` **slot** | observed accesses; EnigmaXML `vertTabNumOff` |
+| `0x002c` | 2 | read 2×42; write 2×33 | 28 | `int16_t` | `field_0x002c` **slot** | observed accesses; EnigmaXML `breakTabLinesAtNotes[0x800], hideBeams[0x400], hideDots[0x8], hideMode[0xc000], hideRests[0x2], hideStems[0x10], hideTies[0x4], hideTuplets[0x2000], showTabClefAllSys[0x1], stemDir[0x60], stemStartFromStaff[0x80], stemsFixedEnd[0x100], stemsFixedStart[0x1000], useTabLetters[0x200]` |
+| `0x002e` | 2 | read 2×2; write 2×3; write 8×2 | 6 | `uint16_t` | `field_0x002e` **slot** | observed accesses; EnigmaXML `fretInstID` |
+| `0x0030` | 4 | read 4×2; write 4×1; write 8×2; write 16×1 | 6 | `int32_t` | `field_0x0030` **slot** | observed accesses; EnigmaXML `horzStemOffUp` |
+| `0x0034` | 4 | read 4×2; write 4×1 | 3 | `int32_t` | `field_0x0034` **slot** | observed accesses; EnigmaXML `horzStemOffDown` |
+| `0x0038` | 4 | read 4×2; write 4×1; write 16×3 | 5 | `int32_t` | `field_0x0038` **slot** | observed accesses; EnigmaXML `vertStemStartOffUp` |
+| `0x003c` | 4 | read 4×2; write 4×1 | 3 | `int32_t` | `field_0x003c` **slot** | observed accesses; EnigmaXML `vertStemStartOffDown` |
+| `0x0040` | 4 | read 4×2; read 32×1; write 4×1; write 8×1 | 5 | `int32_t` | `field_0x0040` **slot** | observed accesses; EnigmaXML `vertStemEndOffUp` |
+| `0x0044` | 4 | read 4×2; write 4×1 | 3 | `int32_t` | `field_0x0044` **slot** | observed accesses; EnigmaXML `vertStemEndOffDown` |
+| `0x0048` | 2 | read 1×1; read 2×7; write 2×7; write 4×1; write 8×2 | 10 | `int16_t` | `field_0x0048` **slot** | observed accesses; EnigmaXML `altHideOtherExpressions[0x4], altHideOtherLyrics[0x1], altHideOtherSmartShapes[0x2]` |
+| `0x004a` | 2 | read 2×4; write 2×2 | 3 | `int16_t` | `field_0x004a` **slot** | observed accesses; EnigmaXML `autoNum[0x7fff], useAutoNum[0x8000]` |
+| `0x004c` | 2 | read 2×6; write 2×5 | 5 | `int16_t` | `field_0x004c` **slot** | observed accesses; EnigmaXML `hideKeySigsShowAccis[0x1]` |
+| `0x004e` | 2 | read 2×12; write 2×10 | 9 | `int16_t` | `field_0x004e` **slot** | observed accesses; EnigmaXML `hideTimeSigs[0x2], hideTimeSigsInParts[0x2], redisplayLayerAccis[0x1]` |
+| `0x0050` | 8 | read 16×5; write 16×11 | 14 | `int64_t` | `field_0x0050` **slot** | annotation; EnigmaXML `instUuid` |
 
 ## Functions
 
@@ -279,40 +346,41 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class StaffSpecBase {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    uint8_t field_0x0002;  // +0x2, 1 bytes, observed accesses
-    uint8_t field_0x0003;  // +0x3, 1 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML botBarlineOffset
+    uint8_t field_0x0002;  // +0x2, 1 bytes, observed accesses; EnigmaXML capoPos
+    uint8_t field_0x0003;  // +0x3, 1 bytes, observed accesses; EnigmaXML lowestFret
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML altHideArtics[0x100], altHideExpressions[0x8000], altHideLyrics[0x200], altHideOtherArtics[0x4000], altHideOtherNotes[0x2000], altHideSmartShapes[0x400], altLayer[0xf0], altNotation[0xf], altRhythmStemsUp[0x800], altSlashDots[0x1000]
     int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    uint8_t field_0x000c;  // +0xc, 1 bytes, observed accesses
-    uint8_t field_0x000d;  // +0xd, 1 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML noteFont[0xff00]
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML blankMeasure[0x100], flatBeams[0x4000], hasStyles[0x1000], hideFretboards[0x800], hideLyrics[0x10], hideRehearsalMark[0x400], hideRepeatBottomDot[0x8000], hideRepeatTopDot[0x40], isIuTrackAudio[0x2], noOptimize[0x1], notationStyle[0x2200], showNameParts[0x8], showNoteColors[0x4], useNoteFont[0x20], useNoteShapes[0x80]
+    int8_t field_0x000c;  // +0xc, 1 bytes, observed accesses; EnigmaXML defaultClef
+    int8_t field_0x000d;  // +0xd, 1 bytes, observed accesses; EnigmaXML transposedClef
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML customStaff[0x1], customStaff[0xffe0], staffLine[0xffe0], staffLines
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML customStaff[0xffff], staffLine, staffLines
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML topBarlineOffset
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML adjust[0x3f], alteration[0xf00], chromatic[0x2000], interval[0xfc0], noKeyOpt[0x4000], setToClef[0x8000], diatonic
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML blineBreak[0x2000], floatKeys[0x8000], floatTime[0x4000], hideBarlines[0x80], hideChords[0x2], hideClefs[0x8], hideKeySigs[0x20], hideMeasNums[0x400], hideRepeats[0x200], hideRptBars[0x40], hideStaffLines[0x4], hideStfNameInScore[0x100], hideTimeSigs[0x10], noKey[0x1], rbarBreak[0x1000]
     int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
     int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
-    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
-    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses
-    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
+    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses; EnigmaXML stemReversal
+    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses; EnigmaXML fullName
+    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses; EnigmaXML abbrvName
     int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses
-    int32_t field_0x0024;  // +0x24, 4 bytes, observed accesses
-    int32_t field_0x0028;  // +0x28, 4 bytes, observed accesses
-    int16_t field_0x002c;  // +0x2c, 2 bytes, observed accesses
-    int16_t field_0x002e;  // +0x2e, 2 bytes, observed accesses
-    int32_t field_0x0030;  // +0x30, 4 bytes, observed accesses
-    int32_t field_0x0034;  // +0x34, 4 bytes, observed accesses
-    int32_t field_0x0038;  // +0x38, 4 bytes, observed accesses
-    int32_t field_0x003c;  // +0x3c, 4 bytes, observed accesses
-    int32_t field_0x0040;  // +0x40, 4 bytes, observed accesses
-    int32_t field_0x0044;  // +0x44, 4 bytes, observed accesses
-    int16_t field_0x0048;  // +0x48, 2 bytes, observed accesses
-    int16_t field_0x004a;  // +0x4a, 2 bytes, observed accesses
-    int16_t field_0x004c;  // +0x4c, 2 bytes, observed accesses
-    int16_t field_0x004e;  // +0x4e, 2 bytes, observed accesses
+    int32_t field_0x0024;  // +0x24, 4 bytes, observed accesses; EnigmaXML lineSpace
+    int32_t field_0x0028;  // +0x28, 4 bytes, observed accesses; EnigmaXML vertTabNumOff
+    int16_t field_0x002c;  // +0x2c, 2 bytes, observed accesses; EnigmaXML breakTabLinesAtNotes[0x800], hideBeams[0x400], hideDots[0x8], hideMode[0xc000], hideRests[0x2], hideStems[0x10], hideTies[0x4], hideTuplets[0x2000], showTabClefAllSys[0x1], stemDir[0x60], stemStartFromStaff[0x80], stemsFixedEnd[0x100], stemsFixedStart[0x1000], useTabLetters[0x200]
+    uint16_t field_0x002e;  // +0x2e, 2 bytes, observed accesses; EnigmaXML fretInstID
+    int32_t field_0x0030;  // +0x30, 4 bytes, observed accesses; EnigmaXML horzStemOffUp
+    int32_t field_0x0034;  // +0x34, 4 bytes, observed accesses; EnigmaXML horzStemOffDown
+    int32_t field_0x0038;  // +0x38, 4 bytes, observed accesses; EnigmaXML vertStemStartOffUp
+    int32_t field_0x003c;  // +0x3c, 4 bytes, observed accesses; EnigmaXML vertStemStartOffDown
+    int32_t field_0x0040;  // +0x40, 4 bytes, observed accesses; EnigmaXML vertStemEndOffUp
+    int32_t field_0x0044;  // +0x44, 4 bytes, observed accesses; EnigmaXML vertStemEndOffDown
+    int16_t field_0x0048;  // +0x48, 2 bytes, observed accesses; EnigmaXML altHideOtherExpressions[0x4], altHideOtherLyrics[0x1], altHideOtherSmartShapes[0x2]
+    int16_t field_0x004a;  // +0x4a, 2 bytes, observed accesses; EnigmaXML autoNum[0x7fff], useAutoNum[0x8000]
+    int16_t field_0x004c;  // +0x4c, 2 bytes, observed accesses; EnigmaXML hideKeySigsShowAccis[0x1]
+    int16_t field_0x004e;  // +0x4e, 2 bytes, observed accesses; EnigmaXML hideTimeSigs[0x2], hideTimeSigsInParts[0x2], redisplayLayerAccis[0x1]
+    int64_t field_0x0050;  // +0x50, 8 bytes, annotation; EnigmaXML instUuid
     // Constructors and destructor.
     StaffSpecBase();
     StaffSpecBase(char const* a1);
@@ -550,5 +618,6 @@ static_assert(__builtin_offsetof(StaffSpecBase, field_0x0048) == 0x48, "");
 static_assert(__builtin_offsetof(StaffSpecBase, field_0x004a) == 0x4a, "");
 static_assert(__builtin_offsetof(StaffSpecBase, field_0x004c) == 0x4c, "");
 static_assert(__builtin_offsetof(StaffSpecBase, field_0x004e) == 0x4e, "");
+static_assert(__builtin_offsetof(StaffSpecBase, field_0x0050) == 0x50, "");
 #pragma clang diagnostic pop
 ```

@@ -12,19 +12,32 @@
 | Declared in the header | 52 functions; 1 commented out with a reason | |
 | Fields | 17 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 6 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 10 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `uint16_t` — Stored by FCFretboard::SetNumFrets; see docs/enigmaxml-fields/FCFretboard.CreateMarkupMap.md
+- field 0x0000 xml: `numFrets` — Stored by FCFretboard::SetNumFrets; see docs/enigmaxml-fields/FCFretboard.CreateMarkupMap.md
+- field 0x0002 type: `uint16_t` — Stored by FCFretboard::SetFretNum; see docs/enigmaxml-fields/FCFretboard.CreateMarkupMap.md
+- field 0x0002 xml: `fretNum` — Stored by FCFretboard::SetFretNum; see docs/enigmaxml-fields/FCFretboard.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by FCFretboard::SetLock, FCFretboard::SetSample, FCFretboard::SetShowNum; see docs/enigmaxml-fields/FCFretboard.CreateMarkupMap.md
+- field 0x0004 xml: `lock[0x1], sample[0x8], showNum[0x4]` — Stored by FCFretboard::SetLock, FCFretboard::SetSample, FCFretboard::SetShowNum; see docs/enigmaxml-fields/FCFretboard.CreateMarkupMap.md
+- field 0x0006 type: `uint16_t` — Stored by FCFretboard::SetNumFretCells; see docs/enigmaxml-fields/FCFretboard.CreateMarkupMap.md
+- field 0x0006 xml: `numFretCells` — Stored by FCFretboard::SetNumFretCells; see docs/enigmaxml-fields/FCFretboard.CreateMarkupMap.md
+- field 0x0008 type: `uint16_t` — Stored by FCFretboard::SetNumFretBarres; see docs/enigmaxml-fields/FCFretboard.CreateMarkupMap.md
+- field 0x0008 xml: `numFretBarres` — Stored by FCFretboard::SetNumFretBarres; see docs/enigmaxml-fields/FCFretboard.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×19; read 4×2; read 8×1; write 2×6; write 8×3 | 18 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×8; write 1×1; write 2×4; write 4×2 | 10 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 1×6; read 2×14; read 4×1; write 2×8 | 14 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×16; write 2×12 | 10 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×11; read 4×2; write 2×11 | 15 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×19; read 4×2; read 8×1; write 2×6; write 8×3 | 18 | `uint16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `numFrets` |
+| `0x0002` | 2 | read 2×8; write 1×1; write 2×4; write 4×2 | 10 | `uint16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `fretNum` |
+| `0x0004` | 2 | read 1×6; read 2×14; read 4×1; write 2×8 | 14 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `lock[0x1], sample[0x8], showNum[0x4]` |
+| `0x0006` | 2 | read 2×16; write 2×12 | 10 | `uint16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `numFretCells` |
+| `0x0008` | 2 | read 2×11; read 4×2; write 2×11 | 15 | `uint16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `numFretBarres` |
 | `0x000a` | 8 | write 8×5 | 3 | `int64_t` **slot** | `field_0x000a` **slot** | observed accesses |
 | `0x0012` | 8 | read 8×20; write 8×1 | 15 | `int64_t` **slot** | `field_0x0012` **slot** | observed accesses |
 | `0x001a` | 8 | read 8×17; write 8×6 | 15 | `int64_t` **slot** | `field_0x001a` **slot** | observed accesses |
@@ -125,11 +138,11 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class FCFretboard {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
+    uint16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML numFrets
+    uint16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML fretNum
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML lock[0x1], sample[0x8], showNum[0x4]
+    uint16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML numFretCells
+    uint16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML numFretBarres
     int64_t field_0x000a;  // +0xa, 8 bytes, observed accesses
     int64_t field_0x0012;  // +0x12, 8 bytes, observed accesses
     int64_t field_0x001a;  // +0x1a, 8 bytes, observed accesses

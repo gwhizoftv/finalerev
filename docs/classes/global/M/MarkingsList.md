@@ -12,9 +12,16 @@
 | Declared in the header | 17 functions; 0 commented out with a reason | |
 | Fields | 5 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 4 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0010 type: `int64_t` — Stored by MarkingsList::SetItem; see docs/enigmaxml-fields/MarkingsList.CreateMarkupMap.md
+- field 0x0010 xml: `item` — Stored by MarkingsList::SetItem; see docs/enigmaxml-fields/MarkingsList.CreateMarkupMap.md
+- field 0x0020 type: `uint8_t` — Stored by MarkingsList::SetItem; see docs/enigmaxml-fields/MarkingsList.CreateMarkupMap.md
+- field 0x0020 xml: `item` — Stored by MarkingsList::SetItem; see docs/enigmaxml-fields/MarkingsList.CreateMarkupMap.md
 
 ## Fields
 
@@ -22,9 +29,9 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | ---: | ---: | --- | ---: | --- | --- | --- |
 | `0x0000` | 8 | read 8×2 | 2 | `int64_t` **slot** | `field_0x0000` **slot** | observed accesses |
 | `0x0008` | 4 | read 4×2; read 8×1; read 16×11; write 16×1 | 8 | `int32_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x0010` | 8 | read 4×2; write 8×3 | 4 | `int64_t` **slot** | `field_0x0010` **slot** | observed accesses |
+| `0x0010` | 8 | read 4×2; write 8×3 | 4 | `int64_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `item` |
 | `0x0018` | 8 | write 8×1 | 1 | `int64_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x0020` | 1 | read 1×1; write 1×6 | 5 | `uint8_t` **slot** | `field_0x0020` **slot** | observed accesses |
+| `0x0020` | 1 | read 1×1; write 1×6 | 5 | `uint8_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `item` |
 
 ## Functions
 
@@ -76,9 +83,9 @@ public:
     int64_t field_0x0000;  // +0x0, 8 bytes, observed accesses
     int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses
     uint8_t unknown_0x000c[4];
-    int64_t field_0x0010;  // +0x10, 8 bytes, observed accesses
+    int64_t field_0x0010;  // +0x10, 8 bytes, observed accesses; EnigmaXML item
     int64_t field_0x0018;  // +0x18, 8 bytes, observed accesses
-    uint8_t field_0x0020;  // +0x20, 1 bytes, observed accesses
+    uint8_t field_0x0020;  // +0x20, 1 bytes, observed accesses; EnigmaXML item
     // Methods.
     unknown_return_t AddItem(SelectionDialogItem const& a1);
     unknown_return_t CreateMarkingsList(MarkupElement const& a1, void* a2);

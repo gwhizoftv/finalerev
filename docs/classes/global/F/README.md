@@ -39,7 +39,7 @@
 | `FCEntryCursor` | class |  |  | 30 | 31 | [FCEntryCursor.md](FCEntryCursor.md) |
 | `FCFondInfo` | class |  |  | 6 | 3 | [FCFondInfo.md](FCFondInfo.md) |
 | `FCFretboard` | class |  |  | 53 | 17 | [FCFretboard.md](FCFretboard.md) |
-| `FCFretGroup` | class |  |  | 66 | 13 | [FCFretGroup.md](FCFretGroup.md) |
+| `FCFretGroup` | class |  |  | 66 | 14 | [FCFretGroup.md](FCFretGroup.md) |
 | `FCFretGroup::FCFretGroup_FileData` | class |  |  | 2 | 1 | [FCFretGroup.FCFretGroup_FileData.md](FCFretGroup.FCFretGroup_FileData.md) |
 | `FCFretInst` | class |  |  | 54 | 16 | [FCFretInst.md](FCFretInst.md) |
 | `FCFretInst_Pre25_3` | class |  |  | 6 | 11 | [FCFretInst_Pre25_3.md](FCFretInst_Pre25_3.md) |

@@ -12,16 +12,23 @@
 | Declared in the header | 4 functions; 0 commented out with a reason | |
 | Fields | 2 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 4 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by TieConnectStyle::SetTieConnectOffsetX; see docs/enigmaxml-fields/TieConnectStyle.CreateMarkupMap.md
+- field 0x0000 xml: `offsetX` — Stored by TieConnectStyle::SetTieConnectOffsetX; see docs/enigmaxml-fields/TieConnectStyle.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by TieConnectStyle::SetTieConnectOffsetY; see docs/enigmaxml-fields/TieConnectStyle.CreateMarkupMap.md
+- field 0x0002 xml: `offsetY` — Stored by TieConnectStyle::SetTieConnectOffsetY; see docs/enigmaxml-fields/TieConnectStyle.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | write 2×1 | 1 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | write 2×1 | 1 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
+| `0x0000` | 2 | write 2×1 | 1 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `offsetX` |
+| `0x0002` | 2 | write 2×1 | 1 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `offsetY` |
 
 ## Functions
 
@@ -57,8 +64,8 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class TieConnectStyle {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML offsetX
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML offsetY
     // Methods.
     unknown_return_t CreateMarkupMap();
     unknown_return_t GetTieConnectStyleSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& a1);

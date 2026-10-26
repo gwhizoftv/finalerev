@@ -12,9 +12,16 @@
 | Declared in the header | 30 functions; 1 commented out with a reason | |
 | Fields | 8 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 4 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0006 type: `int16_t` — Stored by MidiExprs::SetData1; see docs/enigmaxml-fields/MidiExprs.CreateMarkupMap.md
+- field 0x0006 xml: `data1` — Stored by MidiExprs::SetData1; see docs/enigmaxml-fields/MidiExprs.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by MidiExprs::SetData2; see docs/enigmaxml-fields/MidiExprs.CreateMarkupMap.md
+- field 0x0008 xml: `data2` — Stored by MidiExprs::SetData2; see docs/enigmaxml-fields/MidiExprs.CreateMarkupMap.md
 
 ## Fields
 
@@ -23,8 +30,8 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | `0x0000` | 2 | read 2×7; read 4×2; write 2×4; write 4×3 | 12 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
 | `0x0002` | 2 | read 2×5; write 2×2 | 5 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
 | `0x0004` | 2 | read 1×1; read 2×6; write 1×1; write 2×5 | 10 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×3; write 2×6; write 4×1 | 7 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×2; write 2×4 | 6 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0006` | 2 | read 2×3; write 2×6; write 4×1 | 7 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `data1` |
+| `0x0008` | 2 | read 2×2; write 2×4 | 6 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `data2` |
 | `0x006c` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x006c` **slot** | observed accesses |
 | `0x0070` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0070` **slot** | observed accesses |
 | `0x0084` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0084` **slot** | observed accesses |
@@ -93,8 +100,8 @@ public:
     int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
     int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
     int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML data1
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML data2
     uint8_t unknown_0x000a[98];
     int16_t field_0x006c;  // +0x6c, 2 bytes, observed accesses
     uint8_t unknown_0x006e[2];

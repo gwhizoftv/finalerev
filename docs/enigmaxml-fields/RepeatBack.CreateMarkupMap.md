@@ -1,0 +1,23 @@
+# `RepeatBack::CreateMarkupMap()`
+
+[EnigmaXML fields](../ENIGMAXML-FIELDS.md) · [fields.tsv](fields.tsv)
+
+Map value type: `void (*)(RepeatBack&, RepeatBack&, MarkupElement const&)`. Built at `0x100564078`; stored in `0x102bc2238`.
+
+Read for: `repeatBack`.
+
+| Tag | Setter | Status | Offset | Width | Bits | Type | Conversion | Path | Writer | Evidence |
+| --- | --- | --- | ---: | ---: | --- | --- | --- | --- | --- | --- |
+| `actuate` | `RepeatBack::SetActuate`<br>`0x100563d1c` | mapped | `0xa` | 2 |  | `int16_t` | GetTwobyteContent | RepeatBack::SetActuate(short) | confirmed by RepeatBack::GetMarkupText at 0x100564860 | store at 0x100223864: GetTwobyteContent() |
+| `target` | `RepeatBack::SetTarget`<br>`0x100563d5c` | mapped | `0xc` | 2 |  | `int16_t` | GetTwobyteContent | RepeatBack::SetTarget(short, bool) | confirmed by RepeatBack::GetMarkupText at 0x10056489c | store at 0x1002238a4: GetTwobyteContent() |
+| `pos1` | `RepeatBack::SetPos1`<br>`0x100563da4` | mapped | `0xe` | 2 |  | `int16_t` | GetTwobyteContent |  | confirmed by RepeatBack::GetMarkupText at 0x1005648d8 | store at 0x100563dc8: GetTwobyteContent() |
+| `line1` | `RepeatBack::SetLine1`<br>`0x100563dd8` | mapped | `0x10` | 2 |  | `int16_t` | GetTwobyteContent |  | confirmed by RepeatBack::GetMarkupText at 0x100564914 | store at 0x100563dfc: GetTwobyteContent() |
+| `indivPlac` | `RepeatBack::SetIndivPlac`<br>`0x100563e0c` | mapped | `0x12` | 2 | `0x1` | `int16_t` | MarkupElement+0xa8 read inline; orr(and([obj+0x12]2, 0xfffe), cset(eq, cmp([element+0xa8]8, [element+0xb0]8))) | RepeatBack::SetIndividualPositioningBit(bool) | writer found; its value is not a traced field load (RepeatBack::GetMarkupText) | store at 0x100223830: orr(and([obj+0x12]2, 0xfffe), cset(eq, cmp([element+0xa8]8, [element+0xb0]8))) |
+| `topStaffOnly` | `RepeatBack::SetTopStaffOnly`<br>`0x100563e48` | mapped | `0x12` | 2 | `0x2` | `int16_t` | MarkupElement+0xa8 read inline; orr(and([obj+0x12]2, 0xfffffffd), csel(2, 0, ne, cmp(cset(eq, cmp([element+0xa8]8, [element+0xb0]8)), 0))) | RepeatBack::SetTopStaffOnly(bool) | writer found; its value is not a traced field load (RepeatBack::GetMarkupText) | store at 0x100223d50: orr(and([obj+0x12]2, 0xfffffffd), csel(2, 0, ne, cmp(cset(eq, cmp([element+0xa8]8, [element+0xb0]8)), 0))) |
+| `clrOnChange` | `RepeatBack::SetClrOnChange`<br>`0x100563e84` | mapped | `0x12` | 2 | `0x4` | `int16_t` | MarkupElement+0xa8 read inline; orr(and([obj+0x12]2, 0xfffffffb), csel(4, 0, ne, cmp(cset(eq, cmp([element+0xa8]8, [element+0xb0]8)), 0))) | RepeatBack::SetResetOnAction(bool) | writer found; its value is not a traced field load (RepeatBack::GetMarkupText) | store at 0x100223a0c: orr(and([obj+0x12]2, 0xfffffffb), csel(4, 0, ne, cmp(cset(eq, cmp([element+0xa8]8, [element+0xb0]8)), 0))) |
+| `action` | `RepeatBack::SetAction`<br>`0x100563ec0` | mapped | `0x12` | 2 | `0x70` | `int16_t` | bits from orr(and([obj+0x12]2, 0xffffff8f), GetRptActionFromMarkupText(), lsl #4) | RepeatBack::SetRepeatActionBits(RptAction) | writer found; its value is not a traced field load (RepeatBack::GetMarkupText) | store at 0x100223984: orr(and([obj+0x12]2, 0xffffff8f), GetRptActionFromMarkupText(), lsl #4) |
+| `trigger` | `RepeatBack::SetTrigger`<br>`0x100563f30` | mapped | `0x12` | 2 | `0xc00` | `int16_t` | bits from orr(and([obj+0x12]2, 0xfffff3ff), GetRptTriggerFromMarkupText(), lsl #10) | RepeatBack::SetRepeatTriggerBits(RptTrigger) | writer found; its value is not a traced field load (RepeatBack::GetMarkupText) | store at 0x100223918: orr(and([obj+0x12]2, 0xfffff3ff), GetRptTriggerFromMarkupText(), lsl #10) |
+| `hidden` | `RepeatBack::SetHidden`<br>`0x100563fa0` | mapped | `0x12` | 2 | `0x4000` | `int16_t` | MarkupElement+0xa8 read inline; orr(and([obj+0x12]2, 0xffffbfff), csel(0x4000, 0, ne, cmp(cset(eq, cmp([element+0xa8]8, [element+0xb0]8)), 0))) | RepeatBack::SetHiddenBit(bool) | writer found; its value is not a traced field load (RepeatBack::GetMarkupText) | store at 0x100223810: orr(and([obj+0x12]2, 0xffffbfff), csel(0x4000, 0, ne, cmp(cset(eq, cmp([element+0xa8]8, [element+0xb0]8)), 0))) |
+| `staffList` | `RepeatBack::SetStaffList`<br>`0x100563fdc` | mapped | `0x14` | 2 |  | `int16_t` | GetTwobyteContent |  | confirmed by RepeatBack::GetMarkupText at 0x100564b08 | store at 0x100564000: GetTwobyteContent() |
+| `pos2` | `RepeatBack::SetPos2`<br>`0x100564010` | mapped | `0x1a` | 2 |  | `int16_t` | GetTwobyteContent |  | confirmed by RepeatBack::GetMarkupText at 0x100564b44 | store at 0x100564034: GetTwobyteContent() |
+| `line2` | `RepeatBack::SetLine2`<br>`0x100564044` | mapped | `0x1c` | 2 |  | `int16_t` | GetTwobyteContent |  | confirmed by RepeatBack::GetMarkupText at 0x100564b80 | store at 0x100564068: GetTwobyteContent() |

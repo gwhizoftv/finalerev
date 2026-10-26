@@ -12,22 +12,41 @@
 | Declared in the header | 29 functions; 0 commented out with a reason | |
 | Fields | 11 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 3 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 16 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by BarlineOptions::SetDrawCloseSystemBarline; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x0000 xml: `drawCloseSystemBarline` — Stored by BarlineOptions::SetDrawCloseSystemBarline; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by BarlineOptions::SetDrawCloseFinalBarline; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x0002 xml: `drawCloseFinalBarline` — Stored by BarlineOptions::SetDrawCloseFinalBarline; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by BarlineOptions::SetDrawFinalBarlineOnLastMeas; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x0004 xml: `drawFinalBarlineOnLastMeas` — Stored by BarlineOptions::SetDrawFinalBarlineOnLastMeas; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by BarlineOptions::SetLeftBarlineUsePrevStyle; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x0006 xml: `leftBarlineUsePrevStyle` — Stored by BarlineOptions::SetLeftBarlineUsePrevStyle; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by BarlineOptions::SetDrawLeftBarlineSingleStaff; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x0008 xml: `drawLeftBarlineSingleStaff` — Stored by BarlineOptions::SetDrawLeftBarlineSingleStaff; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by BarlineOptions::SetDrawLeftBarlineMultipleStaves; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x000a xml: `drawLeftBarlineMultipleStaves` — Stored by BarlineOptions::SetDrawLeftBarlineMultipleStaves; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by BarlineOptions::SetDrawBarlines; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x000c xml: `drawBarlines` — Stored by BarlineOptions::SetDrawBarlines; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by BarlineOptions::SetDrawDoubleBarlineBeforeKeyChanges; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
+- field 0x000e xml: `drawDoubleBarlineBeforeKeyChanges` — Stored by BarlineOptions::SetDrawDoubleBarlineBeforeKeyChanges; see docs/enigmaxml-fields/BarlineOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1; write 16×3; write 32×1 | 5 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1; write 16×3; write 32×1 | 5 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `drawCloseSystemBarline` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `drawCloseFinalBarline` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `drawFinalBarlineOnLastMeas` |
+| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `leftBarlineUsePrevStyle` |
+| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `drawLeftBarlineSingleStaff` |
+| `0x000a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `drawLeftBarlineMultipleStaves` |
+| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `drawBarlines` |
+| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `drawDoubleBarlineBeforeKeyChanges` |
 | `0x0010` | 8 | read 2×1; read 8×1; write 2×1; write 8×3 | 6 | `int64_t` **slot** | `field_0x0010` **slot** | observed accesses |
 | `0x0018` | 8 | read 4×1; write 4×1; write 8×3 | 5 | `int64_t` **slot** | `field_0x0018` **slot** | observed accesses |
 | `0x0020` | 4 | write 4×1 | 1 | `int32_t` **slot** | `field_0x0020` **slot** | observed accesses |
@@ -92,14 +111,14 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class BarlineOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML drawCloseSystemBarline
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML drawCloseFinalBarline
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML drawFinalBarlineOnLastMeas
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML leftBarlineUsePrevStyle
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML drawLeftBarlineSingleStaff
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML drawLeftBarlineMultipleStaves
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML drawBarlines
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML drawDoubleBarlineBeforeKeyChanges
     int64_t field_0x0010;  // +0x10, 8 bytes, observed accesses
     int64_t field_0x0018;  // +0x18, 8 bytes, observed accesses
     int32_t field_0x0020;  // +0x20, 4 bytes, observed accesses

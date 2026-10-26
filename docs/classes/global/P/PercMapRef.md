@@ -12,15 +12,20 @@
 | Declared in the header | 19 functions; 0 commented out with a reason | |
 | Fields | 2 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 2 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `uint16_t` — Stored by PercMapRef::SetMapFileDescID; see docs/enigmaxml-fields/PercMapRef.CreateMarkupMap.md
+- field 0x0000 xml: `mapFileDescID` — Stored by PercMapRef::SetMapFileDescID; see docs/enigmaxml-fields/PercMapRef.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×4; write 2×6 | 8 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×4; write 2×6 | 8 | `uint16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `mapFileDescID` |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Functions
@@ -72,7 +77,7 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class PercMapRef {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
+    uint16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML mapFileDescID
     uint8_t unknown_0x0002[102];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     // Constructors and destructor.

@@ -12,18 +12,29 @@
 | Declared in the header | 13 functions; 0 commented out with a reason | |
 | Fields | 6 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 8 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int32_t` — Stored by AudioClip::SetAudioFileID; see docs/enigmaxml-fields/AudioClip.CreateMarkupMap.md
+- field 0x0000 xml: `audioFileID` — Stored by AudioClip::SetAudioFileID; see docs/enigmaxml-fields/AudioClip.CreateMarkupMap.md
+- field 0x000a type: `int32_t` — Stored by AudioClip::SetSampleStart; see docs/enigmaxml-fields/AudioClip.CreateMarkupMap.md
+- field 0x000a xml: `sampleStart` — Stored by AudioClip::SetSampleStart; see docs/enigmaxml-fields/AudioClip.CreateMarkupMap.md
+- field 0x0014 type: `int32_t` — Stored by AudioClip::SetSampleEnd; see docs/enigmaxml-fields/AudioClip.CreateMarkupMap.md
+- field 0x0014 xml: `sampleEnd` — Stored by AudioClip::SetSampleEnd; see docs/enigmaxml-fields/AudioClip.CreateMarkupMap.md
+- field 0x001e type: `int32_t` — Stored by AudioClip::SetSampleRate; see docs/enigmaxml-fields/AudioClip.CreateMarkupMap.md
+- field 0x001e xml: `sampleRate` — Stored by AudioClip::SetSampleRate; see docs/enigmaxml-fields/AudioClip.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 4 | read 4×1; write 4×1; write 32×1 | 3 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x000a` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x0014` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x001e` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x001e` **slot** | observed accesses |
+| `0x0000` | 4 | read 4×1; write 4×1; write 32×1 | 3 | `int32_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `audioFileID` |
+| `0x000a` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `sampleStart` |
+| `0x0014` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `sampleEnd` |
+| `0x001e` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x001e` **slot** | observed accesses; EnigmaXML `sampleRate` |
 | `0x006c` | 4 | read 2×1; read 4×1 | 1 | `int32_t` **slot** | `field_0x006c` **slot** | observed accesses |
 | `0x0070` | 2 | read 2×2 | 1 | `int16_t` **slot** | `field_0x0070` **slot** | observed accesses |
 
@@ -70,13 +81,13 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class AudioClip {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
+    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses; EnigmaXML audioFileID
     uint8_t unknown_0x0004[6];
-    int32_t field_0x000a;  // +0xa, 4 bytes, observed accesses
+    int32_t field_0x000a;  // +0xa, 4 bytes, observed accesses; EnigmaXML sampleStart
     uint8_t unknown_0x000e[6];
-    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses
+    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses; EnigmaXML sampleEnd
     uint8_t unknown_0x0018[6];
-    int32_t field_0x001e;  // +0x1e, 4 bytes, observed accesses
+    int32_t field_0x001e;  // +0x1e, 4 bytes, observed accesses; EnigmaXML sampleRate
     uint8_t unknown_0x0022[74];
     int32_t field_0x006c;  // +0x6c, 4 bytes, observed accesses
     int16_t field_0x0070;  // +0x70, 2 bytes, observed accesses

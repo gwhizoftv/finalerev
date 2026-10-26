@@ -12,31 +12,64 @@
 | Declared in the header | 89 functions; 0 commented out with a reason | |
 | Fields | 33 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 30 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by SSLINESTYLE::SetCharParams, SSLINESTYLE::SetDashedParams, SSLINESTYLE::SetLineStyle …; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0000 xml: `charParams, dashedParams, lineStyle, solidParams` — Stored by SSLINESTYLE::SetCharParams, SSLINESTYLE::SetDashedParams, SSLINESTYLE::SetLineStyle …; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0008 type: `int64_t` — Stored by SSLINESTYLE::SetDashedParams; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0008 xml: `dashedParams` — Stored by SSLINESTYLE::SetDashedParams; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by SSLINESTYLE::SetLineCapStartHookLength, SSLINESTYLE::SetLineCapStartType; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0010 xml: `lineCapStartHookLength, lineCapStartType` — Stored by SSLINESTYLE::SetLineCapStartHookLength, SSLINESTYLE::SetLineCapStartType; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by SSLINESTYLE::SetLineCapEndHookLength, SSLINESTYLE::SetLineCapEndType; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0012 xml: `lineCapEndHookLength, lineCapEndType` — Stored by SSLINESTYLE::SetLineCapEndHookLength, SSLINESTYLE::SetLineCapEndType; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by SSLINESTYLE::SetLineCapStartArrowID, SSLINESTYLE::SetLineCapStartHookLength, SSLINESTYLE::SetLineCapStartType; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0014 xml: `lineCapStartArrowID, lineCapStartHookLength, lineCapStartType` — Stored by SSLINESTYLE::SetLineCapStartArrowID, SSLINESTYLE::SetLineCapStartHookLength, SSLINESTYLE::SetLineCapStartType; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by SSLINESTYLE::SetLineCapStartArrowID, SSLINESTYLE::SetLineCapStartHookLength; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0016 xml: `lineCapStartArrowID, lineCapStartHookLength` — Stored by SSLINESTYLE::SetLineCapStartArrowID, SSLINESTYLE::SetLineCapStartHookLength; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by SSLINESTYLE::SetLineCapEndArrowID, SSLINESTYLE::SetLineCapEndHookLength, SSLINESTYLE::SetLineCapEndType; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0018 xml: `lineCapEndArrowID, lineCapEndHookLength, lineCapEndType` — Stored by SSLINESTYLE::SetLineCapEndArrowID, SSLINESTYLE::SetLineCapEndHookLength, SSLINESTYLE::SetLineCapEndType; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by SSLINESTYLE::SetLineCapEndArrowID, SSLINESTYLE::SetLineCapEndHookLength; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x001a xml: `lineCapEndArrowID, lineCapEndHookLength` — Stored by SSLINESTYLE::SetLineCapEndArrowID, SSLINESTYLE::SetLineCapEndHookLength; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x001c type: `int16_t` — Stored by SSLINESTYLE::SetLineAfterLeftContText, SSLINESTYLE::SetLineAfterLeftStartText, SSLINESTYLE::SetLineBeforeRightEndText …; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x001c xml: `lineAfterLeftContText[0x8], lineAfterLeftStartText[0x2], lineBeforeRightEndText[0x4], makeHorz[0x10], makeVert[0x1]` — Stored by SSLINESTYLE::SetLineAfterLeftContText, SSLINESTYLE::SetLineAfterLeftStartText, SSLINESTYLE::SetLineBeforeRightEndText …; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0026 type: `int16_t` — Stored by SSLINESTYLE::SetCenterAbbrRawTextID, SSLINESTYLE::SetCenterFullRawTextID, SSLINESTYLE::SetLeftContRawTextID …; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0026 xml: `centerAbbrRawTextID, centerFullRawTextID, leftContRawTextID, leftStartRawTextID, rightEndRawTextID` — Stored by SSLINESTYLE::SetCenterAbbrRawTextID, SSLINESTYLE::SetCenterFullRawTextID, SSLINESTYLE::SetLeftContRawTextID …; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x003c type: `int16_t` — Stored by SSLINESTYLE::SetLineStartX; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x003c xml: `lineStartX` — Stored by SSLINESTYLE::SetLineStartX; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x003e type: `int16_t` — Stored by SSLINESTYLE::SetLineEndY, SSLINESTYLE::SetLineStartY; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x003e xml: `lineEndY, lineStartY` — Stored by SSLINESTYLE::SetLineEndY, SSLINESTYLE::SetLineStartY; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0040 type: `int16_t` — Stored by SSLINESTYLE::SetLineEndX; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0040 xml: `lineEndX` — Stored by SSLINESTYLE::SetLineEndX; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0042 type: `int16_t` — Stored by SSLINESTYLE::SetLineEndY, SSLINESTYLE::SetLineStartY; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0042 xml: `lineEndY, lineStartY` — Stored by SSLINESTYLE::SetLineEndY, SSLINESTYLE::SetLineStartY; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0044 type: `int16_t` — Stored by SSLINESTYLE::SetLineContX; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
+- field 0x0044 xml: `lineContX` — Stored by SSLINESTYLE::SetLineContX; see docs/enigmaxml-fields/SSLINESTYLE.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×14; read 8×1; write 2×11; write 4×1 | 20 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×14; read 8×1; write 2×11; write 4×1 | 20 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `charParams, dashedParams, lineStyle, solidParams` |
 | `0x0002` | 2 | read 2×2; read 8×2; write 2×3; write 8×1 | 8 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
 | `0x0004` | 2 | read 2×1; write 2×2; write 8×2 | 5 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
 | `0x0006` | 2 | read 2×1; write 2×1; write 4×1 | 3 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 8 | read 8×2; write 8×2 | 4 | `int64_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×2; read 4×1; write 2×2; write 32×2 | 6 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×2; write 2×2 | 3 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×1; read 4×1; write 2×2; write 4×1; write 8×1 | 5 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | write 2×2 | 2 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×1; read 4×1; write 2×2; write 4×1 | 4 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | write 2×2 | 2 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001c` | 2 | read 2×11; write 2×5 | 7 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
+| `0x0008` | 8 | read 8×2; write 8×2 | 4 | `int64_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `dashedParams` |
+| `0x0010` | 2 | read 2×2; read 4×1; write 2×2; write 32×2 | 6 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `lineCapStartHookLength, lineCapStartType` |
+| `0x0012` | 2 | read 2×2; write 2×2 | 3 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `lineCapEndHookLength, lineCapEndType` |
+| `0x0014` | 2 | read 2×1; read 4×1; write 2×2; write 4×1; write 8×1 | 5 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `lineCapStartArrowID, lineCapStartHookLength, lineCapStartType` |
+| `0x0016` | 2 | write 2×2 | 2 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `lineCapStartArrowID, lineCapStartHookLength` |
+| `0x0018` | 2 | read 2×1; read 4×1; write 2×2; write 4×1 | 4 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `lineCapEndArrowID, lineCapEndHookLength, lineCapEndType` |
+| `0x001a` | 2 | write 2×2 | 2 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `lineCapEndArrowID, lineCapEndHookLength` |
+| `0x001c` | 2 | read 2×11; write 2×5 | 7 | `int16_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `lineAfterLeftContText[0x8], lineAfterLeftStartText[0x2], lineBeforeRightEndText[0x4], makeHorz[0x10], makeVert[0x1]` |
 | `0x001e` | 2 | read 2×2 | 1 | `int16_t` **slot** | `field_0x001e` **slot** | observed accesses |
 | `0x0020` | 2 | read 2×2 | 1 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
 | `0x0022` | 2 | read 2×2 | 1 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
 | `0x0024` | 2 | read 2×2 | 1 | `int16_t` **slot** | `field_0x0024` **slot** | observed accesses |
-| `0x0026` | 2 | read 2×2 | 1 | `int16_t` **slot** | `field_0x0026` **slot** | observed accesses |
+| `0x0026` | 2 | read 2×2 | 1 | `int16_t` | `field_0x0026` **slot** | observed accesses; EnigmaXML `centerAbbrRawTextID, centerFullRawTextID, leftContRawTextID, leftStartRawTextID, rightEndRawTextID` |
 | `0x0028` | 2 | read 2×2 | 2 | `int16_t` **slot** | `field_0x0028` **slot** | observed accesses |
 | `0x002a` | 2 | read 2×1 | 1 | `int16_t` **slot** | `field_0x002a` **slot** | observed accesses |
 | `0x002c` | 2 | read 2×2 | 2 | `int16_t` **slot** | `field_0x002c` **slot** | observed accesses |
@@ -47,11 +80,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | `0x0036` | 2 | read 2×1 | 1 | `int16_t` **slot** | `field_0x0036` **slot** | observed accesses |
 | `0x0038` | 2 | read 2×2 | 2 | `int16_t` **slot** | `field_0x0038` **slot** | observed accesses |
 | `0x003a` | 2 | read 2×1 | 1 | `int16_t` **slot** | `field_0x003a` **slot** | observed accesses |
-| `0x003c` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x003c` **slot** | observed accesses |
-| `0x003e` | 2 | read 2×3; write 2×2; write 8×2 | 6 | `int16_t` **slot** | `field_0x003e` **slot** | observed accesses |
-| `0x0040` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0040` **slot** | observed accesses |
-| `0x0042` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x0042` **slot** | observed accesses |
-| `0x0044` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0044` **slot** | observed accesses |
+| `0x003c` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x003c` **slot** | observed accesses; EnigmaXML `lineStartX` |
+| `0x003e` | 2 | read 2×3; write 2×2; write 8×2 | 6 | `int16_t` | `field_0x003e` **slot** | observed accesses; EnigmaXML `lineEndY, lineStartY` |
+| `0x0040` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0040` **slot** | observed accesses; EnigmaXML `lineEndX` |
+| `0x0042` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x0042` **slot** | observed accesses; EnigmaXML `lineEndY, lineStartY` |
+| `0x0044` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0044` **slot** | observed accesses; EnigmaXML `lineContX` |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Functions
@@ -173,23 +206,23 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class SSLINESTYLE {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML charParams, dashedParams, lineStyle, solidParams
     int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
     int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
     int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int64_t field_0x0008;  // +0x8, 8 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
-    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
+    int64_t field_0x0008;  // +0x8, 8 bytes, observed accesses; EnigmaXML dashedParams
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML lineCapStartHookLength, lineCapStartType
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML lineCapEndHookLength, lineCapEndType
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML lineCapStartArrowID, lineCapStartHookLength, lineCapStartType
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML lineCapStartArrowID, lineCapStartHookLength
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML lineCapEndArrowID, lineCapEndHookLength, lineCapEndType
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML lineCapEndArrowID, lineCapEndHookLength
+    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses; EnigmaXML lineAfterLeftContText[0x8], lineAfterLeftStartText[0x2], lineBeforeRightEndText[0x4], makeHorz[0x10], makeVert[0x1]
     int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses
     int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
     int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses
     int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses
-    int16_t field_0x0026;  // +0x26, 2 bytes, observed accesses
+    int16_t field_0x0026;  // +0x26, 2 bytes, observed accesses; EnigmaXML centerAbbrRawTextID, centerFullRawTextID, leftContRawTextID, leftStartRawTextID, rightEndRawTextID
     int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses
     int16_t field_0x002a;  // +0x2a, 2 bytes, observed accesses
     int16_t field_0x002c;  // +0x2c, 2 bytes, observed accesses
@@ -200,11 +233,11 @@ public:
     int16_t field_0x0036;  // +0x36, 2 bytes, observed accesses
     int16_t field_0x0038;  // +0x38, 2 bytes, observed accesses
     int16_t field_0x003a;  // +0x3a, 2 bytes, observed accesses
-    int16_t field_0x003c;  // +0x3c, 2 bytes, observed accesses
-    int16_t field_0x003e;  // +0x3e, 2 bytes, observed accesses
-    int16_t field_0x0040;  // +0x40, 2 bytes, observed accesses
-    int16_t field_0x0042;  // +0x42, 2 bytes, observed accesses
-    int16_t field_0x0044;  // +0x44, 2 bytes, observed accesses
+    int16_t field_0x003c;  // +0x3c, 2 bytes, observed accesses; EnigmaXML lineStartX
+    int16_t field_0x003e;  // +0x3e, 2 bytes, observed accesses; EnigmaXML lineEndY, lineStartY
+    int16_t field_0x0040;  // +0x40, 2 bytes, observed accesses; EnigmaXML lineEndX
+    int16_t field_0x0042;  // +0x42, 2 bytes, observed accesses; EnigmaXML lineEndY, lineStartY
+    int16_t field_0x0044;  // +0x44, 2 bytes, observed accesses; EnigmaXML lineContX
     uint8_t unknown_0x0046[34];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     // Constructors and destructor.

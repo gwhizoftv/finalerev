@@ -12,16 +12,23 @@
 | Declared in the header | 39 functions; 0 commented out with a reason | |
 | Fields | 6 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 6 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 4 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by NoteAlterBase::SetNoteID; see docs/enigmaxml-fields/NoteAlterBase.CreateMarkupMap.md
+- field 0x0000 xml: `noteID` — Stored by NoteAlterBase::SetNoteID; see docs/enigmaxml-fields/NoteAlterBase.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by NoteAlterBase::SetPercent; see docs/enigmaxml-fields/NoteAlterBase.CreateMarkupMap.md
+- field 0x0002 xml: `percent` — Stored by NoteAlterBase::SetPercent; see docs/enigmaxml-fields/NoteAlterBase.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×4; read 4×2; write 2×5; write 4×3 | 11 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×2; read 16×1; write 2×5 | 8 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×4; read 4×2; write 2×5; write 4×3 | 11 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `noteID` |
+| `0x0002` | 2 | read 2×2; read 16×1; write 2×5 | 8 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `percent` |
 | `0x0004` | 8 | read 2×2; write 2×1; write 8×5 | 8 | `int64_t` **slot** | `field_0x0004` **slot** | observed accesses |
 | `0x000c` | 8 | read 2×1; write 2×1; write 8×5 | 7 | `int64_t` **slot** | `field_0x000c` **slot** | observed accesses |
 | `0x0078` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0078` **slot** | observed accesses |
@@ -100,8 +107,8 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class NoteAlterBase {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML noteID
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML percent
     int64_t field_0x0004;  // +0x4, 8 bytes, observed accesses
     int64_t field_0x000c;  // +0xc, 8 bytes, observed accesses
     uint8_t unknown_0x0014[100];

@@ -10,20 +10,29 @@
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
 | Functions | 66 in 3 file ranges | [532](../../../source-files/532-ExtractParts.cpp.md) (58), [137](../../../source-files/137-FretGroupMarkup.cpp.md) (7), [224](../../../source-files/224-CCPIROTS.CPP.md) (1) |
 | Declared in the header | 66 functions; 0 commented out with a reason | |
-| Fields | 13 written in the header | loads and stores through the first argument in this class's functions |
+| Fields | 14 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 5 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `uint16_t` — Stored by FCFretGroup::SetFretInstID; see docs/enigmaxml-fields/FCFretGroup.CreateMarkupMap.md
+- field 0x0000 xml: `fretInstID` — Stored by FCFretGroup::SetFretInstID; see docs/enigmaxml-fields/FCFretGroup.CreateMarkupMap.md
+- field 0x006a width: `2` — Stored by FCFretGroup::SetName; see docs/enigmaxml-fields/FCFretGroup.CreateMarkupMap.md
+- field 0x006a type: `int16_t` — Stored by FCFretGroup::SetName; see docs/enigmaxml-fields/FCFretGroup.CreateMarkupMap.md
+- field 0x006a xml: `name` — Stored by FCFretGroup::SetName; see docs/enigmaxml-fields/FCFretGroup.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×14; read 4×1; write 2×8; write 16×2 | 17 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×14; read 4×1; write 2×8; write 16×2 | 17 | `uint16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `fretInstID` |
 | `0x0002` | 2 | read 2×5; write 2×3 | 5 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
 | `0x0012` | 2 | read 2×1 | 1 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
+| `0x006a` | 2 |  | 0 | `int16_t` | `field_0x006a` **slot** | annotation; EnigmaXML `name` |
 | `0x0084` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0084` **slot** | observed accesses |
 | `0x00cc` | 2 | read 2×11; write 2×2; write 4×3 | 13 | `int16_t` **slot** | `field_0x00cc` **slot** | observed accesses |
 | `0x00ce` | 2 | read 2×9; write 2×3 | 10 | `int16_t` **slot** | `field_0x00ce` **slot** | observed accesses |
@@ -132,13 +141,14 @@ public:
     // Nested types named in signatures.
     class FCFretGroup_FileData;
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
+    uint16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML fretInstID
     int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
     uint8_t unknown_0x0004[14];
     int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
     uint8_t unknown_0x0014[84];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
-    uint8_t unknown_0x006a[26];
+    int16_t field_0x006a;  // +0x6a, 2 bytes, annotation; EnigmaXML name
+    uint8_t unknown_0x006c[24];
     int16_t field_0x0084;  // +0x84, 2 bytes, observed accesses
     uint8_t unknown_0x0086[70];
     int16_t field_0x00cc;  // +0xcc, 2 bytes, observed accesses
@@ -230,6 +240,7 @@ static_assert(__builtin_offsetof(FCFretGroup, field_0x0000) == 0x0, "");
 static_assert(__builtin_offsetof(FCFretGroup, field_0x0002) == 0x2, "");
 static_assert(__builtin_offsetof(FCFretGroup, field_0x0012) == 0x12, "");
 static_assert(__builtin_offsetof(FCFretGroup, field_0x0068) == 0x68, "");
+static_assert(__builtin_offsetof(FCFretGroup, field_0x006a) == 0x6a, "");
 static_assert(__builtin_offsetof(FCFretGroup, field_0x0084) == 0x84, "");
 static_assert(__builtin_offsetof(FCFretGroup, field_0x00cc) == 0xcc, "");
 static_assert(__builtin_offsetof(FCFretGroup, field_0x00ce) == 0xce, "");
