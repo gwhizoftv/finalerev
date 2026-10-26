@@ -16,27 +16,54 @@
 | Declared in the header | 64 functions; 0 commented out with a reason | |
 | Fields | 14 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 24 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0008 type: `int16_t` — Stored by ShapeExprDef::SetShapeDef; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0008 xml: `shapeDef` — Stored by ShapeExprDef::SetShapeDef; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by ShapeExprDef::SetCategoryID; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x000a xml: `categoryID` — Stored by ShapeExprDef::SetCategoryID; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by ShapeExprDef::SetExecShape, ShapeExprDef::SetValue; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x000c xml: `execShape, value` — Stored by ShapeExprDef::SetExecShape, ShapeExprDef::SetValue; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by ShapeExprDef::SetAuxdata1; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x000e xml: `auxdata1` — Stored by ShapeExprDef::SetAuxdata1; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by ShapeExprDef::SetPlayPass; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0010 xml: `playPass` — Stored by ShapeExprDef::SetPlayPass; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by ShapeExprDef::SetBracket, ShapeExprDef::SetBreakMmRest, ShapeExprDef::SetExecShape …; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0012 xml: `bracket[0x200], breakMmRest[0x4000], execShape[0x2000], masterShape[0x800], noHorzStretch[0x100], noPrint[0x400], playType[0xff], useAuxData[0x1000]` — Stored by ShapeExprDef::SetBracket, ShapeExprDef::SetBreakMmRest, ShapeExprDef::SetExecShape …; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by ShapeExprDef::SetHorzMeasExprAlign; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0014 xml: `horzMeasExprAlign` — Stored by ShapeExprDef::SetHorzMeasExprAlign; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by ShapeExprDef::SetHorzExprAlign; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0016 xml: `horzExprAlign` — Stored by ShapeExprDef::SetHorzExprAlign; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by ShapeExprDef::SetMeasXAdjust; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0018 xml: `measXAdjust` — Stored by ShapeExprDef::SetMeasXAdjust; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0020 type: `int16_t` — Stored by ShapeExprDef::SetVertMeasExprAlign; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0020 xml: `vertMeasExprAlign` — Stored by ShapeExprDef::SetVertMeasExprAlign; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0022 type: `int16_t` — Stored by ShapeExprDef::SetCategoryID, ShapeExprDef::SetUseCategoryFonts, ShapeExprDef::SetUseCategoryPos; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0022 xml: `useCategoryFonts[0x8000], useCategoryPos[0x4000], categoryID` — Stored by ShapeExprDef::SetCategoryID, ShapeExprDef::SetUseCategoryFonts, ShapeExprDef::SetUseCategoryPos; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0028 type: `int16_t` — Stored by ShapeExprDef::SetYAdjustEntry; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
+- field 0x0028 xml: `yAdjustEntry` — Stored by ShapeExprDef::SetYAdjustEntry; see docs/enigmaxml-fields/ShapeExprDef.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0008` | 2 | read 2×3; write 2×2; write 8×1; write 16×1 | 7 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | write 2×2 | 2 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×2; write 2×3; write 8×1 | 6 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×1; write 2×2; write 4×2 | 5 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 1×2; read 2×18; write 2×10 | 13 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×3; write 2×2; write 16×3 | 8 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×2; write 2×3 | 5 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x0020` | 2 | read 2×3; write 2×2 | 5 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
-| `0x0022` | 2 | read 2×7; write 2×4 | 5 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
+| `0x0008` | 2 | read 2×3; write 2×2; write 8×1; write 16×1 | 7 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `shapeDef` |
+| `0x000a` | 2 | write 2×2 | 2 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `categoryID` |
+| `0x000c` | 2 | read 2×2; write 2×3; write 8×1 | 6 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `execShape, value` |
+| `0x000e` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `auxdata1` |
+| `0x0010` | 2 | read 2×1; write 2×2; write 4×2 | 5 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `playPass` |
+| `0x0012` | 2 | read 1×2; read 2×18; write 2×10 | 13 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `bracket[0x200], breakMmRest[0x4000], execShape[0x2000], masterShape[0x800], noHorzStretch[0x100], noPrint[0x400], playType[0xff], useAuxData[0x1000]` |
+| `0x0014` | 2 | read 2×3; write 2×2; write 16×3 | 8 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `horzMeasExprAlign` |
+| `0x0016` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `horzExprAlign` |
+| `0x0018` | 2 | read 2×2; write 2×3 | 5 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `measXAdjust` |
+| `0x0020` | 2 | read 2×3; write 2×2 | 5 | `int16_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `vertMeasExprAlign` |
+| `0x0022` | 2 | read 2×7; write 2×4 | 5 | `int16_t` | `field_0x0022` **slot** | observed accesses; EnigmaXML `useCategoryFonts[0x8000], useCategoryPos[0x4000], categoryID` |
 | `0x0024` | 4 | write 4×3 | 3 | `int32_t` **slot** | `field_0x0024` **slot** | observed accesses |
-| `0x0028` | 2 | read 2×2; write 2×5 | 7 | `int16_t` **slot** | `field_0x0028` **slot** | observed accesses |
+| `0x0028` | 2 | read 2×2; write 2×5 | 7 | `int16_t` | `field_0x0028` **slot** | observed accesses; EnigmaXML `yAdjustEntry` |
 | `0x0068` | 2 | read 2×5 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Virtual functions
@@ -143,20 +170,20 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class ShapeExprDef {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML shapeDef
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML categoryID
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML execShape, value
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML auxdata1
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML playPass
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML bracket[0x200], breakMmRest[0x4000], execShape[0x2000], masterShape[0x800], noHorzStretch[0x100], noPrint[0x400], playType[0xff], useAuxData[0x1000]
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML horzMeasExprAlign
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML horzExprAlign
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML measXAdjust
     uint8_t unknown_0x001a[6];
-    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
-    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses
+    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses; EnigmaXML vertMeasExprAlign
+    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses; EnigmaXML useCategoryFonts[0x8000], useCategoryPos[0x4000], categoryID
     int32_t field_0x0024;  // +0x24, 4 bytes, observed accesses
-    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses
+    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses; EnigmaXML yAdjustEntry
     uint8_t unknown_0x002a[62];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     // Virtual functions in vtable slot order.

@@ -16,16 +16,23 @@
 | Declared in the header | 38 functions; 0 commented out with a reason | |
 | Fields | 2 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 4 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by ENOTE::SetHarmAlt, ENOTE::SetHarmLev; see docs/enigmaxml-fields/ENOTE.CreateMarkupMap.md
+- field 0x0000 xml: `harmAlt, harmLev` — Stored by ENOTE::SetHarmAlt, ENOTE::SetHarmLev; see docs/enigmaxml-fields/ENOTE.CreateMarkupMap.md
+- field 0x0002 type: `int32_t` — Stored by ENOTE::SetCrossStaff, ENOTE::SetDownStemSecond, ENOTE::SetFreezeAcci …; see docs/enigmaxml-fields/ENOTE.CreateMarkupMap.md
+- field 0x0002 xml: `crossStaff[0x10000000], downStemSecond[0x4000000], freezeAcci[0x2], hidden[0x10], isValid[0x80000000], noPlayback[0x400000], noSpacing[0x200000], parenAcci[0x800000], playDisabledByHP[0x80], showAcci[0x1000000], tieEnd[0x20000000], tieStart[0x40000000], upSplitStem[0x2000000], upStemSecond[0x8000000]` — Stored by ENOTE::SetCrossStaff, ENOTE::SetDownStemSecond, ENOTE::SetFreezeAcci …; see docs/enigmaxml-fields/ENOTE.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 1×1; read 2×5; read 4×2; write 2×3 | 8 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 4 | read 4×38; write 4×21 | 21 | `int32_t` **slot** | `field_0x0002` **slot** | observed accesses |
+| `0x0000` | 2 | read 1×1; read 2×5; read 4×2; write 2×3 | 8 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `harmAlt, harmLev` |
+| `0x0002` | 4 | read 4×38; write 4×21 | 21 | `int32_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `crossStaff[0x10000000], downStemSecond[0x4000000], freezeAcci[0x2], hidden[0x10], isValid[0x80000000], noPlayback[0x400000], noSpacing[0x200000], parenAcci[0x800000], playDisabledByHP[0x80], showAcci[0x1000000], tieEnd[0x20000000], tieStart[0x40000000], upSplitStem[0x2000000], upStemSecond[0x8000000]` |
 
 ## Functions
 
@@ -95,8 +102,8 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class ENOTE {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int32_t field_0x0002;  // +0x2, 4 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML harmAlt, harmLev
+    int32_t field_0x0002;  // +0x2, 4 bytes, observed accesses; EnigmaXML crossStaff[0x10000000], downStemSecond[0x4000000], freezeAcci[0x2], hidden[0x10], isValid[0x80000000], noPlayback[0x400000], noSpacing[0x200000], parenAcci[0x800000], playDisabledByHP[0x80], showAcci[0x1000000], tieEnd[0x20000000], tieStart[0x40000000], upSplitStem[0x2000000], upStemSecond[0x8000000]
     // Methods.
     unknown_return_t AssembleTCD(short a1, short a2, bool a3, unsigned short* a4);
     unknown_return_t AssembleTCD(unsigned short a1);

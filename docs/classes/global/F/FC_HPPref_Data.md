@@ -16,35 +16,80 @@
 | Declared in the header | 76 functions; 0 commented out with a reason | |
 | Fields | 24 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 42 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by FC_HPPref_Data::SetVolumeType; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0000 xml: `volumeType` — Stored by FC_HPPref_Data::SetVolumeType; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by FC_HPPref_Data::SetVelocityType; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0002 xml: `velocityType` — Stored by FC_HPPref_Data::SetVelocityType; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by FC_HPPref_Data::SetTempoType; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0004 xml: `tempoType` — Stored by FC_HPPref_Data::SetTempoType; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by FC_HPPref_Data::SetStartStopType; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0006 xml: `startStopType` — Stored by FC_HPPref_Data::SetStartStopType; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by FC_HPPref_Data::SetContinuousDynamicApproach; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0008 xml: `continuousDynamicApproach` — Stored by FC_HPPref_Data::SetContinuousDynamicApproach; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x000a type: `uint16_t` — Stored by FC_HPPref_Data::SetPitchBendRange; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x000a xml: `pitchBendRange` — Stored by FC_HPPref_Data::SetPitchBendRange; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x000c type: `uint16_t` — Stored by FC_HPPref_Data::SetMidiAnticipation; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x000c xml: `midiAnticipation` — Stored by FC_HPPref_Data::SetMidiAnticipation; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x000e type: `uint16_t` — Stored by FC_HPPref_Data::SetGPOVelocityBaseAttack; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x000e xml: `GPOVelocityBaseAttack` — Stored by FC_HPPref_Data::SetGPOVelocityBaseAttack; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by FC_HPPref_Data::SetAutomaticDiminuendo, FC_HPPref_Data::SetDelayGliss, FC_HPPref_Data::SetGPOApplySpecialsToKontakt2 …; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0010 xml: `automaticDiminuendo[0x8], delayGliss[0x1000], garritanSoloStringsAutoVibrato[0x4000], garritanSoloStringsOptimize[0x800], gpoApplySpecialsToKontakt2[0x200], gpoEnhancedJazzTonguing[0x40], gpoEnhancedPercRollsUsingCC[0x80], gpoEnhancedStringWindTrillsUsingCC[0x100], humanizeRollsAndTrills[0x10], keepTimingSafe[0x400], optimizeVelocityForGarritan[0x4], ritardandoBeforeFermata[0x2000], shakesUsePitchBend[0x20]` — Stored by FC_HPPref_Data::SetAutomaticDiminuendo, FC_HPPref_Data::SetDelayGliss, FC_HPPref_Data::SetGPOApplySpecialsToKontakt2 …; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by FC_HPPref_Data::SetSetAttachedToFile, FC_HPPref_Data::SetThisPrefsSetIsLocked; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0012 xml: `setAttachedToFile[0x1], thisPrefsSetIsLocked[0x2]` — Stored by FC_HPPref_Data::SetSetAttachedToFile, FC_HPPref_Data::SetThisPrefsSetIsLocked; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by FC_HPPref_Data::SetHairpinType; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0014 xml: `hairpinType` — Stored by FC_HPPref_Data::SetHairpinType; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by FC_HPPref_Data::SetHairpinCurve; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0016 xml: `hairpinCurve` — Stored by FC_HPPref_Data::SetHairpinCurve; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by FC_HPPref_Data::SetGlissType; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0018 xml: `glissType` — Stored by FC_HPPref_Data::SetGlissType; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by FC_HPPref_Data::SetGlissCurve; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x001a xml: `glissCurve` — Stored by FC_HPPref_Data::SetGlissCurve; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x001c type: `int16_t` — Stored by FC_HPPref_Data::SetAutoExpressionEmphasis; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x001c xml: `autoExpressionEmphasis` — Stored by FC_HPPref_Data::SetAutoExpressionEmphasis; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x001e type: `int16_t` — Stored by FC_HPPref_Data::SetHairpinPairEmphasis; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x001e xml: `hairpinPairEmphasis` — Stored by FC_HPPref_Data::SetHairpinPairEmphasis; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0020 type: `int16_t` — Stored by FC_HPPref_Data::SetVolumeBaseValue; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0020 xml: `volumeBaseValue` — Stored by FC_HPPref_Data::SetVolumeBaseValue; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0022 type: `uint16_t` — Stored by FC_HPPref_Data::SetTrillCentiSpeed; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0022 xml: `trillCentiSpeed` — Stored by FC_HPPref_Data::SetTrillCentiSpeed; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0024 type: `uint16_t` — Stored by FC_HPPref_Data::SetTremoloCentiSpeed; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0024 xml: `tremoloCentiSpeed` — Stored by FC_HPPref_Data::SetTremoloCentiSpeed; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0026 type: `int16_t` — Stored by FC_HPPref_Data::SetFermataMinCentiDura; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0026 xml: `fermataMinCentiDura` — Stored by FC_HPPref_Data::SetFermataMinCentiDura; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0028 type: `int16_t` — Stored by FC_HPPref_Data::SetHpVersion; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
+- field 0x0028 xml: `hpVersion` — Stored by FC_HPPref_Data::SetHpVersion; see docs/enigmaxml-fields/FC_HPPref_Data.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1; write 8×1; write 16×1; write 32×1 | 5 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; read 16×1; write 2×1; write 16×1 | 4 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 1×6; read 2×13; write 2×13; write 4×1; write 16×1 | 21 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 1×1; read 2×3; write 2×2 | 4 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | read 2×1; write 2×1; write 16×1 | 3 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001c` | 2 | read 2×1; read 16×1; write 2×1; write 8×1; write 16×1 | 5 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
-| `0x001e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x001e` **slot** | observed accesses |
-| `0x0020` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
-| `0x0022` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
-| `0x0024` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0024` **slot** | observed accesses |
-| `0x0026` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0026` **slot** | observed accesses |
-| `0x0028` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x0028` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1; write 8×1; write 16×1; write 32×1 | 5 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `volumeType` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `velocityType` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `tempoType` |
+| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `startStopType` |
+| `0x0008` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `continuousDynamicApproach` |
+| `0x000a` | 2 | read 2×1; write 2×1 | 2 | `uint16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `pitchBendRange` |
+| `0x000c` | 2 | read 2×1; read 16×1; write 2×1; write 16×1 | 4 | `uint16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `midiAnticipation` |
+| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `uint16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `GPOVelocityBaseAttack` |
+| `0x0010` | 2 | read 1×6; read 2×13; write 2×13; write 4×1; write 16×1 | 21 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `automaticDiminuendo[0x8], delayGliss[0x1000], garritanSoloStringsAutoVibrato[0x4000], garritanSoloStringsOptimize[0x800], gpoApplySpecialsToKontakt2[0x200], gpoEnhancedJazzTonguing[0x40], gpoEnhancedPercRollsUsingCC[0x80], gpoEnhancedStringWindTrillsUsingCC[0x100], humanizeRollsAndTrills[0x10], keepTimingSafe[0x400], optimizeVelocityForGarritan[0x4], ritardandoBeforeFermata[0x2000], shakesUsePitchBend[0x20]` |
+| `0x0012` | 2 | read 1×1; read 2×3; write 2×2 | 4 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `setAttachedToFile[0x1], thisPrefsSetIsLocked[0x2]` |
+| `0x0014` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `hairpinType` |
+| `0x0016` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `hairpinCurve` |
+| `0x0018` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `glissType` |
+| `0x001a` | 2 | read 2×1; write 2×1; write 16×1 | 3 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `glissCurve` |
+| `0x001c` | 2 | read 2×1; read 16×1; write 2×1; write 8×1; write 16×1 | 5 | `int16_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `autoExpressionEmphasis` |
+| `0x001e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x001e` **slot** | observed accesses; EnigmaXML `hairpinPairEmphasis` |
+| `0x0020` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `volumeBaseValue` |
+| `0x0022` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `uint16_t` | `field_0x0022` **slot** | observed accesses; EnigmaXML `trillCentiSpeed` |
+| `0x0024` | 2 | read 2×1; write 2×1 | 2 | `uint16_t` | `field_0x0024` **slot** | observed accesses; EnigmaXML `tremoloCentiSpeed` |
+| `0x0026` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0026` **slot** | observed accesses; EnigmaXML `fermataMinCentiDura` |
+| `0x0028` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x0028` **slot** | observed accesses; EnigmaXML `hpVersion` |
 | `0x002e` | 8 | read 8×1; write 8×1 | 2 | `int64_t` **slot** | `field_0x002e` **slot** | observed accesses |
 | `0x0036` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0036` **slot** | observed accesses |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
@@ -155,27 +200,27 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class FC_HPPref_Data {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
-    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
-    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses
-    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
-    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses
-    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses
-    int16_t field_0x0026;  // +0x26, 2 bytes, observed accesses
-    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML volumeType
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML velocityType
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML tempoType
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML startStopType
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML continuousDynamicApproach
+    uint16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML pitchBendRange
+    uint16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML midiAnticipation
+    uint16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML GPOVelocityBaseAttack
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML automaticDiminuendo[0x8], delayGliss[0x1000], garritanSoloStringsAutoVibrato[0x4000], garritanSoloStringsOptimize[0x800], gpoApplySpecialsToKontakt2[0x200], gpoEnhancedJazzTonguing[0x40], gpoEnhancedPercRollsUsingCC[0x80], gpoEnhancedStringWindTrillsUsingCC[0x100], humanizeRollsAndTrills[0x10], keepTimingSafe[0x400], optimizeVelocityForGarritan[0x4], ritardandoBeforeFermata[0x2000], shakesUsePitchBend[0x20]
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML setAttachedToFile[0x1], thisPrefsSetIsLocked[0x2]
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML hairpinType
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML hairpinCurve
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML glissType
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML glissCurve
+    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses; EnigmaXML autoExpressionEmphasis
+    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses; EnigmaXML hairpinPairEmphasis
+    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses; EnigmaXML volumeBaseValue
+    uint16_t field_0x0022;  // +0x22, 2 bytes, observed accesses; EnigmaXML trillCentiSpeed
+    uint16_t field_0x0024;  // +0x24, 2 bytes, observed accesses; EnigmaXML tremoloCentiSpeed
+    int16_t field_0x0026;  // +0x26, 2 bytes, observed accesses; EnigmaXML fermataMinCentiDura
+    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses; EnigmaXML hpVersion
     uint8_t unknown_0x002a[4];
     int64_t field_0x002e;  // +0x2e, 8 bytes, observed accesses
     int16_t field_0x0036;  // +0x36, 2 bytes, observed accesses

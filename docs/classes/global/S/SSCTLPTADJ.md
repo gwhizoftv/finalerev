@@ -16,19 +16,32 @@
 | Declared in the header | 12 functions; 0 commented out with a reason | |
 | Fields | 5 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 5 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 10 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by SSCTLPTADJ::SetStartCtlPtX; see docs/enigmaxml-fields/SSCTLPTADJ.CreateMarkupMap.md
+- field 0x0000 xml: `startCtlPtX` — Stored by SSCTLPTADJ::SetStartCtlPtX; see docs/enigmaxml-fields/SSCTLPTADJ.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by SSCTLPTADJ::SetStartCtlPtY; see docs/enigmaxml-fields/SSCTLPTADJ.CreateMarkupMap.md
+- field 0x0002 xml: `startCtlPtY` — Stored by SSCTLPTADJ::SetStartCtlPtY; see docs/enigmaxml-fields/SSCTLPTADJ.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by SSCTLPTADJ::SetEndCtlPtX; see docs/enigmaxml-fields/SSCTLPTADJ.CreateMarkupMap.md
+- field 0x0004 xml: `endCtlPtX` — Stored by SSCTLPTADJ::SetEndCtlPtX; see docs/enigmaxml-fields/SSCTLPTADJ.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by SSCTLPTADJ::SetEndCtlPtY; see docs/enigmaxml-fields/SSCTLPTADJ.CreateMarkupMap.md
+- field 0x0006 xml: `endCtlPtY` — Stored by SSCTLPTADJ::SetEndCtlPtY; see docs/enigmaxml-fields/SSCTLPTADJ.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by SSCTLPTADJ::SetContextDir, SSCTLPTADJ::SetContextEntCnct; see docs/enigmaxml-fields/SSCTLPTADJ.CreateMarkupMap.md
+- field 0x0008 xml: `contextDir, contextEntCnct` — Stored by SSCTLPTADJ::SetContextDir, SSCTLPTADJ::SetContextEntCnct; see docs/enigmaxml-fields/SSCTLPTADJ.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×7; write 2×3 | 4 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `startCtlPtX` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `startCtlPtY` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `endCtlPtX` |
+| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `endCtlPtY` |
+| `0x0008` | 2 | read 2×7; write 2×3 | 4 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `contextDir, contextEntCnct` |
 
 ## Functions
 
@@ -75,11 +88,11 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class SSCTLPTADJ {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML startCtlPtX
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML startCtlPtY
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML endCtlPtX
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML endCtlPtY
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML contextDir, contextEntCnct
     // Methods.
     unknown_return_t AddToMarkup(MarkupElement& a1, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> a2, SSCTLPTADJ const& a3) const;
     unknown_return_t CreateMarkupMap();

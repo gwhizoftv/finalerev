@@ -16,34 +16,77 @@
 | Declared in the header | 76 functions; 0 commented out with a reason | |
 | Fields | 28 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 5 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 40 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by GridGuideOptions::SetGridStyle; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0000 xml: `gridStyle` — Stored by GridGuideOptions::SetGridStyle; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by GridGuideOptions::SetGuideStyle; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0002 xml: `guideStyle` — Stored by GridGuideOptions::SetGuideStyle; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by GridGuideOptions::SetShowGrid; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0004 xml: `showGrid` — Stored by GridGuideOptions::SetShowGrid; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by GridGuideOptions::SetSnapGrid; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0006 xml: `snapGrid` — Stored by GridGuideOptions::SetSnapGrid; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by GridGuideOptions::SetDrawFreqX; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0008 xml: `drawFreqX` — Stored by GridGuideOptions::SetDrawFreqX; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by GridGuideOptions::SetDrawFreqY; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x000a xml: `drawFreqY` — Stored by GridGuideOptions::SetDrawFreqY; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by GridGuideOptions::SetShowGuides; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x000c xml: `showGuides` — Stored by GridGuideOptions::SetShowGuides; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by GridGuideOptions::SetSnapGuides; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x000e xml: `snapGuides` — Stored by GridGuideOptions::SetSnapGuides; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by GridGuideOptions::SetShowGuideGravityZone; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0010 xml: `showGravityZone` — Stored by GridGuideOptions::SetShowGuideGravityZone; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0012 type: `int32_t` — Stored by GridGuideOptions::SetSnapGridArtics, GridGuideOptions::SetSnapGridBrackets, GridGuideOptions::SetSnapGridChords …; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0012 xml: `snapGridArtics[0x1], snapGridBrackets[0x2], snapGridChords[0x4], snapGridFretboards[0x8], snapGridGraphicsMove[0x20], snapGridGraphicsResize[0x10], snapGridLyrics[0x40], snapGridMeasNums[0x80], snapGridRepeats[0x100], snapGridScoreExps[0x200], snapGridSpecTools[0x400], snapGridStaffNames[0x1000], snapGridStaffs[0x2000], snapGridTextBlocksMove[0x80000], snapGridTextBlocksResize[0x4000], snapGridTuplets[0x10000]` — Stored by GridGuideOptions::SetSnapGridArtics, GridGuideOptions::SetSnapGridBrackets, GridGuideOptions::SetSnapGridChords …; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0016 type: `int32_t` — Stored by GridGuideOptions::SetSnapGuideArtics, GridGuideOptions::SetSnapGuideBrackets, GridGuideOptions::SetSnapGuideChords …; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0016 xml: `snapGuideArtics[0x1], snapGuideBrackets[0x2], snapGuideChords[0x4], snapGuideFretboards[0x8], snapGuideGraphicsMove[0x20], snapGuideGraphicsResize[0x10], snapGuideLyrics[0x40], snapGuideMeasNums[0x80], snapGuideRepeats[0x100], snapGuideScoreExps[0x200], snapGuideSpecTools[0x400], snapGuideStaffNames[0x1000], snapGuideStaffs[0x2000], snapGuideTextBlocksMove[0x80000], snapGuideTextBlocksResize[0x4000], snapGuideTuplets[0x10000]` — Stored by GridGuideOptions::SetSnapGuideArtics, GridGuideOptions::SetSnapGuideBrackets, GridGuideOptions::SetSnapGuideChords …; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x001a type: `int32_t` — Stored by GridGuideOptions::SetSnapSizeX; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x001a xml: `snapSizeX` — Stored by GridGuideOptions::SetSnapSizeX; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x001e type: `int32_t` — Stored by GridGuideOptions::SetSnapSizeY; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x001e xml: `snapSizeY` — Stored by GridGuideOptions::SetSnapSizeY; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0022 type: `int32_t` — Stored by GridGuideOptions::SetGravityZone; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0022 xml: `gravityZone` — Stored by GridGuideOptions::SetGravityZone; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0026 type: `uint16_t` — Stored by GridGuideOptions::SetGridColorRed; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0026 xml: `gridColorRed` — Stored by GridGuideOptions::SetGridColorRed; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0028 type: `uint16_t` — Stored by GridGuideOptions::SetGridColorGreen; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0028 xml: `gridColorGreen` — Stored by GridGuideOptions::SetGridColorGreen; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x002a type: `uint16_t` — Stored by GridGuideOptions::SetGridColorBlue; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x002a xml: `gridColorBlue` — Stored by GridGuideOptions::SetGridColorBlue; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x002c type: `uint16_t` — Stored by GridGuideOptions::SetGuideColorRed; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x002c xml: `guideColorRed` — Stored by GridGuideOptions::SetGuideColorRed; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x002e type: `uint16_t` — Stored by GridGuideOptions::SetGuideColorGreen; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x002e xml: `guideColorGreen` — Stored by GridGuideOptions::SetGuideColorGreen; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0030 type: `uint16_t` — Stored by GridGuideOptions::SetGuideColorBlue; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
+- field 0x0030 xml: `guideColorBlue` — Stored by GridGuideOptions::SetGuideColorBlue; see docs/enigmaxml-fields/GridGuideOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1; write 16×4; write 32×1 | 6 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×1; read 8×1; write 2×4; write 32×1 | 7 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 4 | read 4×32; write 4×16; write 16×3 | 20 | `int32_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0016` | 4 | read 4×32; write 4×16 | 17 | `int32_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x001a` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001e` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x001e` **slot** | observed accesses |
-| `0x0022` | 4 | read 4×1; write 4×4 | 5 | `int32_t` **slot** | `field_0x0022` **slot** | observed accesses |
-| `0x0026` | 2 | read 2×1; read 4×1; write 2×3; write 8×2 | 7 | `int16_t` **slot** | `field_0x0026` **slot** | observed accesses |
-| `0x0028` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0028` **slot** | observed accesses |
-| `0x002a` | 2 | read 2×2; write 2×3 | 5 | `int16_t` **slot** | `field_0x002a` **slot** | observed accesses |
-| `0x002c` | 2 | read 2×1; read 4×1; write 2×3 | 5 | `int16_t` **slot** | `field_0x002c` **slot** | observed accesses |
-| `0x002e` | 2 | read 2×1; write 2×5 | 6 | `int16_t` **slot** | `field_0x002e` **slot** | observed accesses |
-| `0x0030` | 2 | read 2×2; write 2×7 | 8 | `int16_t` **slot** | `field_0x0030` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1; write 16×4; write 32×1 | 6 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `gridStyle` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `guideStyle` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `showGrid` |
+| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `snapGrid` |
+| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `drawFreqX` |
+| `0x000a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `drawFreqY` |
+| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `showGuides` |
+| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `snapGuides` |
+| `0x0010` | 2 | read 2×1; read 8×1; write 2×4; write 32×1 | 7 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `showGravityZone` |
+| `0x0012` | 4 | read 4×32; write 4×16; write 16×3 | 20 | `int32_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `snapGridArtics[0x1], snapGridBrackets[0x2], snapGridChords[0x4], snapGridFretboards[0x8], snapGridGraphicsMove[0x20], snapGridGraphicsResize[0x10], snapGridLyrics[0x40], snapGridMeasNums[0x80], snapGridRepeats[0x100], snapGridScoreExps[0x200], snapGridSpecTools[0x400], snapGridStaffNames[0x1000], snapGridStaffs[0x2000], snapGridTextBlocksMove[0x80000], snapGridTextBlocksResize[0x4000], snapGridTuplets[0x10000]` |
+| `0x0016` | 4 | read 4×32; write 4×16 | 17 | `int32_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `snapGuideArtics[0x1], snapGuideBrackets[0x2], snapGuideChords[0x4], snapGuideFretboards[0x8], snapGuideGraphicsMove[0x20], snapGuideGraphicsResize[0x10], snapGuideLyrics[0x40], snapGuideMeasNums[0x80], snapGuideRepeats[0x100], snapGuideScoreExps[0x200], snapGuideSpecTools[0x400], snapGuideStaffNames[0x1000], snapGuideStaffs[0x2000], snapGuideTextBlocksMove[0x80000], snapGuideTextBlocksResize[0x4000], snapGuideTuplets[0x10000]` |
+| `0x001a` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `snapSizeX` |
+| `0x001e` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x001e` **slot** | observed accesses; EnigmaXML `snapSizeY` |
+| `0x0022` | 4 | read 4×1; write 4×4 | 5 | `int32_t` | `field_0x0022` **slot** | observed accesses; EnigmaXML `gravityZone` |
+| `0x0026` | 2 | read 2×1; read 4×1; write 2×3; write 8×2 | 7 | `uint16_t` | `field_0x0026` **slot** | observed accesses; EnigmaXML `gridColorRed` |
+| `0x0028` | 2 | read 2×1; write 2×3 | 4 | `uint16_t` | `field_0x0028` **slot** | observed accesses; EnigmaXML `gridColorGreen` |
+| `0x002a` | 2 | read 2×2; write 2×3 | 5 | `uint16_t` | `field_0x002a` **slot** | observed accesses; EnigmaXML `gridColorBlue` |
+| `0x002c` | 2 | read 2×1; read 4×1; write 2×3 | 5 | `uint16_t` | `field_0x002c` **slot** | observed accesses; EnigmaXML `guideColorRed` |
+| `0x002e` | 2 | read 2×1; write 2×5 | 6 | `uint16_t` | `field_0x002e` **slot** | observed accesses; EnigmaXML `guideColorGreen` |
+| `0x0030` | 2 | read 2×2; write 2×7 | 8 | `uint16_t` | `field_0x0030` **slot** | observed accesses; EnigmaXML `guideColorBlue` |
 | `0x0040` | 8 | write 8×2 | 2 | `int64_t` **slot** | `field_0x0040` **slot** | observed accesses |
 | `0x0048` | 2 | write 2×2 | 2 | `int16_t` **slot** | `field_0x0048` **slot** | observed accesses |
 | `0x0058` | 8 | write 8×2 | 2 | `int64_t` **slot** | `field_0x0058` **slot** | observed accesses |
@@ -162,26 +205,26 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class GridGuideOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int32_t field_0x0012;  // +0x12, 4 bytes, observed accesses
-    int32_t field_0x0016;  // +0x16, 4 bytes, observed accesses
-    int32_t field_0x001a;  // +0x1a, 4 bytes, observed accesses
-    int32_t field_0x001e;  // +0x1e, 4 bytes, observed accesses
-    int32_t field_0x0022;  // +0x22, 4 bytes, observed accesses
-    int16_t field_0x0026;  // +0x26, 2 bytes, observed accesses
-    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses
-    int16_t field_0x002a;  // +0x2a, 2 bytes, observed accesses
-    int16_t field_0x002c;  // +0x2c, 2 bytes, observed accesses
-    int16_t field_0x002e;  // +0x2e, 2 bytes, observed accesses
-    int16_t field_0x0030;  // +0x30, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML gridStyle
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML guideStyle
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML showGrid
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML snapGrid
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML drawFreqX
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML drawFreqY
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML showGuides
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML snapGuides
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML showGravityZone
+    int32_t field_0x0012;  // +0x12, 4 bytes, observed accesses; EnigmaXML snapGridArtics[0x1], snapGridBrackets[0x2], snapGridChords[0x4], snapGridFretboards[0x8], snapGridGraphicsMove[0x20], snapGridGraphicsResize[0x10], snapGridLyrics[0x40], snapGridMeasNums[0x80], snapGridRepeats[0x100], snapGridScoreExps[0x200], snapGridSpecTools[0x400], snapGridStaffNames[0x1000], snapGridStaffs[0x2000], snapGridTextBlocksMove[0x80000], snapGridTextBlocksResize[0x4000], snapGridTuplets[0x10000]
+    int32_t field_0x0016;  // +0x16, 4 bytes, observed accesses; EnigmaXML snapGuideArtics[0x1], snapGuideBrackets[0x2], snapGuideChords[0x4], snapGuideFretboards[0x8], snapGuideGraphicsMove[0x20], snapGuideGraphicsResize[0x10], snapGuideLyrics[0x40], snapGuideMeasNums[0x80], snapGuideRepeats[0x100], snapGuideScoreExps[0x200], snapGuideSpecTools[0x400], snapGuideStaffNames[0x1000], snapGuideStaffs[0x2000], snapGuideTextBlocksMove[0x80000], snapGuideTextBlocksResize[0x4000], snapGuideTuplets[0x10000]
+    int32_t field_0x001a;  // +0x1a, 4 bytes, observed accesses; EnigmaXML snapSizeX
+    int32_t field_0x001e;  // +0x1e, 4 bytes, observed accesses; EnigmaXML snapSizeY
+    int32_t field_0x0022;  // +0x22, 4 bytes, observed accesses; EnigmaXML gravityZone
+    uint16_t field_0x0026;  // +0x26, 2 bytes, observed accesses; EnigmaXML gridColorRed
+    uint16_t field_0x0028;  // +0x28, 2 bytes, observed accesses; EnigmaXML gridColorGreen
+    uint16_t field_0x002a;  // +0x2a, 2 bytes, observed accesses; EnigmaXML gridColorBlue
+    uint16_t field_0x002c;  // +0x2c, 2 bytes, observed accesses; EnigmaXML guideColorRed
+    uint16_t field_0x002e;  // +0x2e, 2 bytes, observed accesses; EnigmaXML guideColorGreen
+    uint16_t field_0x0030;  // +0x30, 2 bytes, observed accesses; EnigmaXML guideColorBlue
     uint8_t unknown_0x0032[14];
     int64_t field_0x0040;  // +0x40, 8 bytes, observed accesses
     int16_t field_0x0048;  // +0x48, 2 bytes, observed accesses

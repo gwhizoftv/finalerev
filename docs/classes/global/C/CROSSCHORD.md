@@ -16,15 +16,20 @@
 | Declared in the header | 7 functions; 0 commented out with a reason | |
 | Fields | 4 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 2 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by CROSSCHORD::SetFretboardSymbolID; see docs/enigmaxml-fields/CROSSCHORD.CreateMarkupMap.md
+- field 0x0000 xml: `fretboardSymbolID` — Stored by CROSSCHORD::SetFretboardSymbolID; see docs/enigmaxml-fields/CROSSCHORD.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `fretboardSymbolID` |
 | `0x006c` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x006c` **slot** | observed accesses |
 | `0x0070` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0070` **slot** | observed accesses |
 | `0x0084` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0084` **slot** | observed accesses |
@@ -66,7 +71,7 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class CROSSCHORD {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML fretboardSymbolID
     uint8_t unknown_0x0002[106];
     int16_t field_0x006c;  // +0x6c, 2 bytes, observed accesses
     uint8_t unknown_0x006e[2];

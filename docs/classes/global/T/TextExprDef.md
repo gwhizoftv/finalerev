@@ -16,30 +16,57 @@
 | Declared in the header | 56 functions; 0 commented out with a reason | |
 | Fields | 17 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 6 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 24 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0008 type: `int16_t` — Stored by TextExprDef::SetTextIDKey; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0008 xml: `textIDKey` — Stored by TextExprDef::SetTextIDKey; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by TextExprDef::SetCategoryID, TextExprDef::SetRehearsalMarkStyle; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x000a xml: `categoryID, rehearsalMarkStyle` — Stored by TextExprDef::SetCategoryID, TextExprDef::SetRehearsalMarkStyle; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by TextExprDef::SetExecShape, TextExprDef::SetValue; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x000c xml: `execShape, value` — Stored by TextExprDef::SetExecShape, TextExprDef::SetValue; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by TextExprDef::SetAuxdata1; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x000e xml: `auxdata1` — Stored by TextExprDef::SetAuxdata1; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by TextExprDef::SetPlayPass; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0010 xml: `playPass` — Stored by TextExprDef::SetPlayPass; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by TextExprDef::SetBreakMmRest, TextExprDef::SetCreatedByHp, TextExprDef::SetExecShape …; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0012 xml: `breakMmRest[0x400], createdByHp[0x100], execShape[0x2000], hideMeasureNum[0x8000], matchPlayback[0x4000], newEnclosure[0x800], playType[0xff], useAuxData[0x1000], value[0x2000]` — Stored by TextExprDef::SetBreakMmRest, TextExprDef::SetCreatedByHp, TextExprDef::SetExecShape …; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by TextExprDef::SetHorzMeasExprAlign; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0014 xml: `horzMeasExprAlign` — Stored by TextExprDef::SetHorzMeasExprAlign; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by TextExprDef::SetHorzExprAlign; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0016 xml: `horzExprAlign` — Stored by TextExprDef::SetHorzExprAlign; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by TextExprDef::SetMeasXAdjust; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0018 xml: `measXAdjust` — Stored by TextExprDef::SetMeasXAdjust; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0020 type: `int16_t` — Stored by TextExprDef::SetVertMeasExprAlign; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0020 xml: `vertMeasExprAlign` — Stored by TextExprDef::SetVertMeasExprAlign; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0022 type: `int16_t` — Stored by TextExprDef::SetCategoryID, TextExprDef::SetUseCategoryFonts, TextExprDef::SetUseCategoryPos; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0022 xml: `categoryID[0x3fff], useCategoryFonts[0x8000], useCategoryPos[0x4000], categoryID` — Stored by TextExprDef::SetCategoryID, TextExprDef::SetUseCategoryFonts, TextExprDef::SetUseCategoryPos; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0028 type: `int16_t` — Stored by TextExprDef::SetYAdjustEntry; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
+- field 0x0028 xml: `yAdjustEntry` — Stored by TextExprDef::SetYAdjustEntry; see docs/enigmaxml-fields/TextExprDef.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0008` | 2 | read 2×2; write 2×1; write 8×1; write 16×2 | 6 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×4; write 2×2 | 5 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×2; write 2×1; write 4×2; write 16×1 | 6 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 1×4; read 2×16; write 2×9 | 14 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×3; write 2×2; write 16×2 | 7 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×3; write 2×2 | 5 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×3; write 2×2; write 16×2 | 7 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
+| `0x0008` | 2 | read 2×2; write 2×1; write 8×1; write 16×2 | 6 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `textIDKey` |
+| `0x000a` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `categoryID, rehearsalMarkStyle` |
+| `0x000c` | 2 | read 2×4; write 2×2 | 5 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `execShape, value` |
+| `0x000e` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `auxdata1` |
+| `0x0010` | 2 | read 2×2; write 2×1; write 4×2; write 16×1 | 6 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `playPass` |
+| `0x0012` | 2 | read 1×4; read 2×16; write 2×9 | 14 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `breakMmRest[0x400], createdByHp[0x100], execShape[0x2000], hideMeasureNum[0x8000], matchPlayback[0x4000], newEnclosure[0x800], playType[0xff], useAuxData[0x1000], value[0x2000]` |
+| `0x0014` | 2 | read 2×3; write 2×2; write 16×2 | 7 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `horzMeasExprAlign` |
+| `0x0016` | 2 | read 2×3; write 2×2 | 5 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `horzExprAlign` |
+| `0x0018` | 2 | read 2×3; write 2×2; write 16×2 | 7 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `measXAdjust` |
 | `0x001a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
 | `0x001c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
 | `0x001e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x001e` **slot** | observed accesses |
-| `0x0020` | 2 | read 2×3; write 2×3 | 6 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
-| `0x0022` | 2 | read 2×8; write 2×4; write 8×1 | 7 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
+| `0x0020` | 2 | read 2×3; write 2×3 | 6 | `int16_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `vertMeasExprAlign` |
+| `0x0022` | 2 | read 2×8; write 2×4; write 8×1 | 7 | `int16_t` | `field_0x0022` **slot** | observed accesses; EnigmaXML `categoryID[0x3fff], useCategoryFonts[0x8000], useCategoryPos[0x4000], categoryID` |
 | `0x0024` | 4 | read 2×1; write 2×1; write 4×2 | 4 | `int32_t` **slot** | `field_0x0024` **slot** | observed accesses |
-| `0x0028` | 2 | read 2×3; write 2×7 | 10 | `int16_t` **slot** | `field_0x0028` **slot** | observed accesses |
+| `0x0028` | 2 | read 2×3; write 2×7 | 10 | `int16_t` | `field_0x0028` **slot** | observed accesses; EnigmaXML `yAdjustEntry` |
 | `0x0068` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Virtual functions
@@ -141,22 +168,22 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class TextExprDef {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML textIDKey
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML categoryID, rehearsalMarkStyle
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML execShape, value
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML auxdata1
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML playPass
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML breakMmRest[0x400], createdByHp[0x100], execShape[0x2000], hideMeasureNum[0x8000], matchPlayback[0x4000], newEnclosure[0x800], playType[0xff], useAuxData[0x1000], value[0x2000]
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML horzMeasExprAlign
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML horzExprAlign
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML measXAdjust
     int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
     int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
     int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses
-    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
-    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses
+    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses; EnigmaXML vertMeasExprAlign
+    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses; EnigmaXML categoryID[0x3fff], useCategoryFonts[0x8000], useCategoryPos[0x4000], categoryID
     int32_t field_0x0024;  // +0x24, 4 bytes, observed accesses
-    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses
+    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses; EnigmaXML yAdjustEntry
     uint8_t unknown_0x002a[62];
     int32_t field_0x0068;  // +0x68, 4 bytes, observed accesses
     // Virtual functions in vtable slot order.

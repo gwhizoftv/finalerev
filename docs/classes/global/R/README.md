@@ -31,7 +31,7 @@
 | `RepeatEndingStart` | class | 32 | yes | 61 | 0 | [RepeatEndingStart.md](RepeatEndingStart.md) |
 | `RepeatEndingStartLib` | class |  | yes | 5 | 0 | [RepeatEndingStartLib.md](RepeatEndingStartLib.md) |
 | `RepeatEndingStartTags` | class | 384 |  | 2 | 3 | [RepeatEndingStartTags.md](RepeatEndingStartTags.md) |
-| `RepeatEndingText` | class |  |  | 9 | 1 | [RepeatEndingText.md](RepeatEndingText.md) |
+| `RepeatEndingText` | class |  |  | 9 | 2 | [RepeatEndingText.md](RepeatEndingText.md) |
 | `RepeatEndingTextTags` | class or namespace |  |  | 1 | 0 | [RepeatEndingTextTags.md](RepeatEndingTextTags.md) |
 | `RepeatOptions` | class |  |  | 49 | 26 | [RepeatOptions.md](RepeatOptions.md) |
 | `RepeatOptionsTags` | class | 600 |  | 2 | 2 | [RepeatOptionsTags.md](RepeatOptionsTags.md) |

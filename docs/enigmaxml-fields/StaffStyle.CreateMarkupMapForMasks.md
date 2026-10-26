@@ -1,0 +1,52 @@
+# `StaffStyle::CreateMarkupMapForMasks()`
+
+[EnigmaXML fields](../ENIGMAXML-FIELDS.md) · [fields.tsv](fields.tsv)
+
+Map value type: `void (*)(StaffStyle&, MarkupElement const&)`. Built at `0x100261914`; stored in `0x102bbde80`.
+
+Read for: `mask (in StaffStyle::CreateMarkupMap())`.
+
+| Tag | Setter | Status | Offset | Width | Bits | Type | Conversion | Path | Writer | Evidence |
+| --- | --- | --- | ---: | ---: | --- | --- | --- | --- | --- | --- |
+| `floatNoteheadFont` | `StaffStyle::SetFloatNoteheadFont`<br>`0x100261470` | mapped | `0x60` | 2 | `0x1` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262a28 | store at 0x100261478: orr([obj+0x60]2, 1) |
+| `flatBeams` | `StaffStyle::SetFlatBeams`<br>`0x100261480` | mapped | `0x60` | 2 | `0x2` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262a58 | store at 0x100261488: orr([obj+0x60]2, 2) |
+| `notationStyle` | `StaffStyle::SetNotationStyle`<br>`0x100261490` | mapped | `0x60` | 2 | `0x4` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262a88 | store at 0x100261498: orr([obj+0x60]2, 4) |
+| `blankMeasureRest` | `StaffStyle::SetBlankMeasureRest`<br>`0x1002614a0` | mapped | `0x60` | 2 | `0x10` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262ab8 | store at 0x1002614a8: orr([obj+0x60]2, 16) |
+| `noOptimize` | `StaffStyle::SetNoOptimize`<br>`0x1002614b0` | mapped | `0x60` | 2 | `0x20` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262ae8 | store at 0x1002614b8: orr([obj+0x60]2, 32) |
+| `defaultClef` | `StaffStyle::SetDefaultClef`<br>`0x1002614c0` | mapped | `0x60` | 2 | `0x40` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262b18 | store at 0x1002614c8: orr([obj+0x60]2, 64) |
+| `staffType` | `StaffStyle::SetStaffType`<br>`0x1002614d0` | mapped | `0x60` | 2 | `0x80` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262b48 | store at 0x1002614d8: orr([obj+0x60]2, 128) |
+| `transposition` | `StaffStyle::SetTransposition`<br>`0x1002614e0` | mapped | `0x60` | 2 | `0x100` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262b78 | store at 0x1002614e8: orr([obj+0x60]2, 256) |
+| `blineBreak` | `StaffStyle::SetBlineBreak`<br>`0x1002614f0` | mapped | `0x60` | 2 | `0x200` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262ba8 | store at 0x1002614f8: orr([obj+0x60]2, 512) |
+| `rbarBreak` | `StaffStyle::SetRbarBreak`<br>`0x100261500` | mapped | `0x60` | 2 | `0x400` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262bd8 | store at 0x100261508: orr([obj+0x60]2, 0x400) |
+| `negMnumb` | `StaffStyle::SetNegMnumb`<br>`0x100261510` | mapped | `0x60` | 2 | `0x1000` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262c08 | store at 0x100261518: orr([obj+0x60]2, 0x1000) |
+| `negRepeat` | `StaffStyle::SetNegRepeat`<br>`0x100261520` | mapped | `0x60` | 2 | `0x2000` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262c38 | store at 0x100261528: orr([obj+0x60]2, 0x2000) |
+| `negNameScore` | `StaffStyle::SetNegNameScore`<br>`0x100261530` | mapped | `0x60` | 2 | `0x4000` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262c68 | store at 0x100261538: orr([obj+0x60]2, 0x4000) |
+| `hideBarlines` | `StaffStyle::SetHideBarlines`<br>`0x100261540` | mapped | `0x60` | 2 | `0x8000` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262c98 | store at 0x100261548: orr([obj+0x60]2, 0x8000) |
+| `fullName` | `StaffStyle::SetFullName`<br>`0x100261550` | mapped | `0x62` | 2 | `0x1` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262cc8 | store at 0x100261558: orr([obj+0x62]2, 1) |
+| `abrvName` | `StaffStyle::SetAbrvName`<br>`0x100261560` | mapped | `0x62` | 2 | `0x2` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262cf8 | store at 0x100261568: orr([obj+0x62]2, 2) |
+| `floatKeys` | `StaffStyle::SetFloatKeys`<br>`0x100261570` | mapped | `0x62` | 2 | `0x4` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262d28 | store at 0x100261578: orr([obj+0x62]2, 4) |
+| `floatTime` | `StaffStyle::SetFloatTime`<br>`0x100261580` | mapped | `0x62` | 2 | `0x8` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262d58 | store at 0x100261588: orr([obj+0x62]2, 8) |
+| `hideRptBars` | `StaffStyle::SetHideRptBars`<br>`0x100261590` | mapped | `0x62` | 2 | `0x10` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262d88 | store at 0x100261598: orr([obj+0x62]2, 16) |
+| `negKey` | `StaffStyle::SetNegKey`<br>`0x1002615a0` | mapped | `0x62` | 2 | `0x20` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262db8 | store at 0x1002615a8: orr([obj+0x62]2, 32) |
+| `negTime` | `StaffStyle::SetNegTimeScore`<br>`0x1002615b0` | mapped | `0x62` | 2 | `0x40` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262de8 | store at 0x1002615c8: orr([obj+0x62]2, 64) |
+| `negTime` | `StaffStyle::SetNegTimeScore`<br>`0x1002615b0` | mapped | `0x64` | 2 | `0x400` | `int16_t` | presence sets the bits |  | mismatch: StaffStyle::GetMarkupText reads +62 (2 bytes, bits 0x40) at 0x100262de8 | store at 0x1002615e0: orr([obj+0x64]2, 0x400) |
+| `negClef` | `StaffStyle::SetNegClef`<br>`0x100261600` | mapped | `0x62` | 2 | `0x80` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262e18 | store at 0x100261608: orr([obj+0x62]2, 128) |
+| `hideStaff` | `StaffStyle::SetHideStaff`<br>`0x100261610` | mapped | `0x62` | 2 | `0x100` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262e48 | store at 0x100261618: orr([obj+0x62]2, 256) |
+| `noKey` | `StaffStyle::SetNoKey`<br>`0x100261620` | mapped | `0x62` | 2 | `0x200` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262e78 | store at 0x100261628: orr([obj+0x62]2, 512) |
+| `fullNamePos` | `StaffStyle::SetFullNamePos`<br>`0x100261630` | mapped | `0x62` | 2 | `0x400` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262ea8 | store at 0x100261638: orr([obj+0x62]2, 0x400) |
+| `abrvNamePos` | `StaffStyle::SetAbrvNamePos`<br>`0x100261640` | mapped | `0x62` | 2 | `0x800` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262ed8 | store at 0x100261648: orr([obj+0x62]2, 0x800) |
+| `altNotation` | `StaffStyle::SetAltNotation`<br>`0x100261650` | mapped | `0x62` | 2 | `0x1000` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262f08 | store at 0x100261658: orr([obj+0x62]2, 0x1000) |
+| `showTies` | `StaffStyle::SetShowTies`<br>`0x100261660` | mapped | `0x62` | 2 | `0x2000` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262f38 | store at 0x100261668: orr([obj+0x62]2, 0x2000) |
+| `showDots` | `StaffStyle::SetShowDots`<br>`0x100261670` | mapped | `0x62` | 2 | `0x4000` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262f68 | store at 0x100261678: orr([obj+0x62]2, 0x4000) |
+| `showRests` | `StaffStyle::SetShowRests`<br>`0x100261680` | mapped | `0x62` | 2 | `0x8000` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262f98 | store at 0x100261688: orr([obj+0x62]2, 0x8000) |
+| `showStems` | `StaffStyle::SetShowStems`<br>`0x100261690` | mapped | `0x64` | 2 | `0x1` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262fc8 | store at 0x100261698: orr([obj+0x64]2, 1) |
+| `hideChords` | `StaffStyle::SetHideChords`<br>`0x1002616a0` | mapped | `0x64` | 2 | `0x2` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100262ff8 | store at 0x1002616a8: orr([obj+0x64]2, 2) |
+| `hideFretboards` | `StaffStyle::SetHideFretboards`<br>`0x1002616b0` | mapped | `0x64` | 2 | `0x4` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100263028 | store at 0x1002616b8: orr([obj+0x64]2, 4) |
+| `hideLyrics` | `StaffStyle::SetHideLyrics`<br>`0x1002616c0` | mapped | `0x64` | 2 | `0x8` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100263058 | store at 0x1002616c8: orr([obj+0x64]2, 8) |
+| `showNameParts` | `StaffStyle::SetShowNameParts`<br>`0x1002616d0` | mapped | `0x64` | 2 | `0x10` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100263088 | store at 0x1002616d8: orr([obj+0x64]2, 16) |
+| `showNoteColors` | `StaffStyle::SetShowNoteColors`<br>`0x1002616e0` | mapped | `0x64` | 2 | `0x20` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x1002630b8 | store at 0x1002616e8: orr([obj+0x64]2, 32) |
+| `hideStaffLines` | `StaffStyle::SetHideStaffLines`<br>`0x1002616f0` | mapped | `0x64` | 2 | `0x40` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x1002630e8 | store at 0x1002616f8: orr([obj+0x64]2, 64) |
+| `useNoteShapes` | `StaffStyle::SetUseNoteShapes`<br>`0x100261700` | mapped | `0x64` | 2 | `0x80` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100263118 | store at 0x100261708: orr([obj+0x64]2, 128) |
+| `hideKeySigsShowAccis` | `StaffStyle::SetHideKeySigsShowAccis`<br>`0x100261710` | mapped | `0x64` | 2 | `0x100` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100263148 | store at 0x100261718: orr([obj+0x64]2, 256) |
+| `redisplayLayerAccis` | `StaffStyle::SetRedisplayLayerAccis`<br>`0x100261720` | mapped | `0x64` | 2 | `0x200` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x100263178 | store at 0x100261728: orr([obj+0x64]2, 512) |
+| `negTimeParts` | `StaffStyle::SetNegTimeParts`<br>`0x1002615f0` | mapped | `0x64` | 2 | `0x400` | `int16_t` | presence sets the bits |  | confirmed by StaffStyle::GetMarkupText at 0x1002631a8 | store at 0x1002615f8: orr([obj+0x64]2, 0x400) |

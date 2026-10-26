@@ -16,9 +16,20 @@
 | Declared in the header | 179 functions; 0 commented out with a reason | |
 | Fields | 27 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 5 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 8 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0060 type: `int16_t` — Stored by StaffStyle::SetBlankMeasureRest, StaffStyle::SetBlineBreak, StaffStyle::SetDefaultClef …; see docs/enigmaxml-fields/StaffStyle.CreateMarkupMapForMasks.md
+- field 0x0060 xml: `blankMeasureRest[0x10], blineBreak[0x200], defaultClef[0x40], flatBeams[0x2], floatNoteheadFont[0x1], hideBarlines[0x8000], negMnumb[0x1000], negNameScore[0x4000], negRepeat[0x2000], noOptimize[0x20], notationStyle[0x4], rbarBreak[0x400], staffType[0x80], transposition[0x100]` — Stored by StaffStyle::SetBlankMeasureRest, StaffStyle::SetBlineBreak, StaffStyle::SetDefaultClef …; see docs/enigmaxml-fields/StaffStyle.CreateMarkupMapForMasks.md
+- field 0x0062 type: `int16_t` — Stored by StaffStyle::SetAbrvName, StaffStyle::SetAbrvNamePos, StaffStyle::SetAltNotation …; see docs/enigmaxml-fields/StaffStyle.CreateMarkupMapForMasks.md
+- field 0x0062 xml: `abrvName[0x2], abrvNamePos[0x800], altNotation[0x1000], floatKeys[0x4], floatTime[0x8], fullName[0x1], fullNamePos[0x400], hideRptBars[0x10], hideStaff[0x100], negClef[0x80], negKey[0x20], negTime[0x40], noKey[0x200], showDots[0x4000], showRests[0x8000], showTies[0x2000]` — Stored by StaffStyle::SetAbrvName, StaffStyle::SetAbrvNamePos, StaffStyle::SetAltNotation …; see docs/enigmaxml-fields/StaffStyle.CreateMarkupMapForMasks.md
+- field 0x0064 type: `int16_t` — Stored by StaffStyle::SetHideChords, StaffStyle::SetHideFretboards, StaffStyle::SetHideKeySigsShowAccis …; see docs/enigmaxml-fields/StaffStyle.CreateMarkupMapForMasks.md
+- field 0x0064 xml: `hideChords[0x2], hideFretboards[0x4], hideKeySigsShowAccis[0x100], hideLyrics[0x8], hideStaffLines[0x40], negTime[0x400], negTimeParts[0x400], redisplayLayerAccis[0x200], showNameParts[0x10], showNoteColors[0x20], showStems[0x1], useNoteShapes[0x80]` — Stored by StaffStyle::SetHideChords, StaffStyle::SetHideFretboards, StaffStyle::SetHideKeySigsShowAccis …; see docs/enigmaxml-fields/StaffStyle.CreateMarkupMapForMasks.md
+- field 0x006a type: `int16_t` — Stored by StaffStyle::SetAddToMenu, StaffStyle::SetCopyable; see docs/enigmaxml-fields/StaffStyle.CreateMarkupMap.md
+- field 0x006a xml: `addToMenu[0x4], copyable[0x2]` — Stored by StaffStyle::SetAddToMenu, StaffStyle::SetCopyable; see docs/enigmaxml-fields/StaffStyle.CreateMarkupMap.md
 
 ## Fields
 
@@ -46,11 +57,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | `0x0048` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0048` **slot** | observed accesses |
 | `0x004a` | 4 | write 4×1 | 1 | `int32_t` **slot** | `field_0x004a` **slot** | observed accesses |
 | `0x004e` | 2 | read 1×4; read 2×11; write 2×8 | 11 | `int16_t` **slot** | `field_0x004e` **slot** | observed accesses |
-| `0x0060` | 2 | read 1×8; read 2×75; write 2×40; write 4×2 | 47 | `int16_t` **slot** | `field_0x0060` **slot** | observed accesses |
-| `0x0062` | 2 | read 1×7; read 2×76; write 2×40 | 53 | `int16_t` **slot** | `field_0x0062` **slot** | observed accesses |
-| `0x0064` | 2 | read 1×8; read 2×68; write 2×37 | 49 | `int16_t` **slot** | `field_0x0064` **slot** | observed accesses |
+| `0x0060` | 2 | read 1×8; read 2×75; write 2×40; write 4×2 | 47 | `int16_t` | `field_0x0060` **slot** | observed accesses; EnigmaXML `blankMeasureRest[0x10], blineBreak[0x200], defaultClef[0x40], flatBeams[0x2], floatNoteheadFont[0x1], hideBarlines[0x8000], negMnumb[0x1000], negNameScore[0x4000], negRepeat[0x2000], noOptimize[0x20], notationStyle[0x4], rbarBreak[0x400], staffType[0x80], transposition[0x100]` |
+| `0x0062` | 2 | read 1×7; read 2×76; write 2×40 | 53 | `int16_t` | `field_0x0062` **slot** | observed accesses; EnigmaXML `abrvName[0x2], abrvNamePos[0x800], altNotation[0x1000], floatKeys[0x4], floatTime[0x8], fullName[0x1], fullNamePos[0x400], hideRptBars[0x10], hideStaff[0x100], negClef[0x80], negKey[0x20], negTime[0x40], noKey[0x200], showDots[0x4000], showRests[0x8000], showTies[0x2000]` |
+| `0x0064` | 2 | read 1×8; read 2×68; write 2×37 | 49 | `int16_t` | `field_0x0064` **slot** | observed accesses; EnigmaXML `hideChords[0x2], hideFretboards[0x4], hideKeySigsShowAccis[0x100], hideLyrics[0x8], hideStaffLines[0x40], negTime[0x400], negTimeParts[0x400], redisplayLayerAccis[0x200], showNameParts[0x10], showNoteColors[0x20], showStems[0x1], useNoteShapes[0x80]` |
 | `0x0066` | 4 | write 4×2 | 2 | `int32_t` **slot** | `field_0x0066` **slot** | observed accesses |
-| `0x006a` | 2 | read 2×10; write 2×7 | 11 | `int16_t` **slot** | `field_0x006a` **slot** | observed accesses |
+| `0x006a` | 2 | read 2×10; write 2×7 | 11 | `int16_t` | `field_0x006a` **slot** | observed accesses; EnigmaXML `addToMenu[0x4], copyable[0x2]` |
 
 ## Functions
 
@@ -292,11 +303,11 @@ public:
     int32_t field_0x004a;  // +0x4a, 4 bytes, observed accesses
     int16_t field_0x004e;  // +0x4e, 2 bytes, observed accesses
     uint8_t unknown_0x0050[16];
-    int16_t field_0x0060;  // +0x60, 2 bytes, observed accesses
-    int16_t field_0x0062;  // +0x62, 2 bytes, observed accesses
-    int16_t field_0x0064;  // +0x64, 2 bytes, observed accesses
+    int16_t field_0x0060;  // +0x60, 2 bytes, observed accesses; EnigmaXML blankMeasureRest[0x10], blineBreak[0x200], defaultClef[0x40], flatBeams[0x2], floatNoteheadFont[0x1], hideBarlines[0x8000], negMnumb[0x1000], negNameScore[0x4000], negRepeat[0x2000], noOptimize[0x20], notationStyle[0x4], rbarBreak[0x400], staffType[0x80], transposition[0x100]
+    int16_t field_0x0062;  // +0x62, 2 bytes, observed accesses; EnigmaXML abrvName[0x2], abrvNamePos[0x800], altNotation[0x1000], floatKeys[0x4], floatTime[0x8], fullName[0x1], fullNamePos[0x400], hideRptBars[0x10], hideStaff[0x100], negClef[0x80], negKey[0x20], negTime[0x40], noKey[0x200], showDots[0x4000], showRests[0x8000], showTies[0x2000]
+    int16_t field_0x0064;  // +0x64, 2 bytes, observed accesses; EnigmaXML hideChords[0x2], hideFretboards[0x4], hideKeySigsShowAccis[0x100], hideLyrics[0x8], hideStaffLines[0x40], negTime[0x400], negTimeParts[0x400], redisplayLayerAccis[0x200], showNameParts[0x10], showNoteColors[0x20], showStems[0x1], useNoteShapes[0x80]
     int32_t field_0x0066;  // +0x66, 4 bytes, observed accesses
-    int16_t field_0x006a;  // +0x6a, 2 bytes, observed accesses
+    int16_t field_0x006a;  // +0x6a, 2 bytes, observed accesses; EnigmaXML addToMenu[0x4], copyable[0x2]
     // Constructors and destructor.
     StaffStyle();
     StaffStyle(char const* a1);

@@ -36,6 +36,10 @@ KEYWORDS = {"void", "bool", "char", "short", "int", "long", "float", "double", "
             "thunk", "non", "to", "for", "covariant", "anonymous", "typeinfo", "vtable", "guard", "variable",
             "invocation", "function", "block", "in", "template", "static", "mutable", "inline", "explicit"}
 PLACEHOLDER_TYPES = {1: "uint8_t", 2: "int16_t", 4: "int32_t", 8: "int64_t"}
+PROPERTIES = {"field": ("name", "type", "width", "xml"), "method": ("returns",), "static": ("type",), "class": ("note",)}
+# An xml value lists the EnigmaXML tags stored in a field: `tag`, or `parent/tag`, each optionally with the bits it
+# sets in brackets, separated by ", ".
+XML_VALUE = r"[A-Za-z_][\w./-]*(?:\[0x[0-9a-f]+\])?(?:, [A-Za-z_][\w./-]*(?:\[0x[0-9a-f]+\])?)*"
 UNRESOLVABLE = ("(anonymous namespace)", "lambda", "{", "$_", "block_pointer", "decltype(", "'", "^", "objc_object<",
                 "(*)[", "&)[")
 
@@ -701,6 +705,9 @@ class Emitter:
                 field[row["property"]] = row["value"]
                 field["array"] = None if row["property"] == "type" else field["array"]
                 field["annotated"] = True
+                field[f"annotated_{row['property']}"] = True
+            elif field is not None and row["property"] == "xml":
+                field["xml"] = row["value"]
         fields.sort(key=lambda f: f["offset"])
         result, end = [], start
         for field in fields:
@@ -841,7 +848,8 @@ class Emitter:
                 if field["offset"] > offset:
                     lines.append(f"    uint8_t unknown_{offset:#06x}[{field['offset'] - offset}];")
                 member = f"{field['type']} {field['name']}[{field['array']}]" if field["array"] else declarator(field["type"], field["name"])
-                lines.append(f"    {member};  // +{field['offset']:#x}, {field['width']} bytes, {field['source']}")
+                xml = f"; EnigmaXML {field['xml']}" if field.get("xml") else ""
+                lines.append(f"    {member};  // +{field['offset']:#x}, {field['width']} bytes, {field['source']}{xml}")
                 offset = field["offset"] + field["width"]
             size = self.emitted_size(owner)
             if size and size[1] and size[0] > offset:
@@ -978,10 +986,11 @@ class Pages:
             for f in fields:
                 users = len(m.access_users[owner].get(f["offset"], ()))
                 type_cell = code(f["type"] + (f"[{f['array']}]" if f["array"] else "")) + \
-                    ("" if f.get("annotated") or not f["slot"] else " **slot**")
-                name_cell = code(f["name"]) + ("" if f.get("annotated") or not f["slot"] else " **slot**")
+                    ("" if f.get("annotated_type") or not f["slot"] else " **slot**")
+                name_cell = code(f["name"]) + ("" if f.get("annotated_name") or not f["slot"] else " **slot**")
+                source = f["source"] + (f"; EnigmaXML {code(f['xml'])}" if f.get("xml") else "")
                 lines.append(f"| `{f['offset']:#06x}` | {f['width']} | {accesses_text(observed.get(f['offset'], {}))} | "
-                             f"{users} | {type_cell} | {name_cell} | {f['source']} |")
+                             f"{users} | {type_cell} | {name_cell} | {source} |")
         slots = m.vtable_slots(owner) if kind != "namespace" else []
         if slots:
             lines += ["", "## Virtual functions", "", "| Slot | Target | File range |", "| ---: | --- | --- |"]
@@ -1149,6 +1158,13 @@ def check_class_files(files, readme, annotations=None):
         text = by_class.get(row["class"])
         require(text is not None, f"annotations.tsv line {row['line']}: no page for class {row['class']}")
         item = row["item"]
+        kind = item.split(" ", 1)[0]
+        allowed = PROPERTIES.get(kind, ())
+        require(row["property"] in allowed or kind == "method" and re.fullmatch(r"param \d+", row["property"]),
+                f"annotations.tsv line {row['line']}: property {row['property']} is not allowed for a {kind} item")
+        if row["property"] == "xml":
+            require(bool(re.fullmatch(XML_VALUE, row["value"])),
+                    f"annotations.tsv line {row['line']}: xml value {row['value']!r} is not a list of tags")
         if item.startswith("field "):
             require(f"| `{item[6:]}` |" in text or row["property"] == "width",
                     f"annotations.tsv line {row['line']}: {row['class']} has no {item}")
@@ -1165,9 +1181,13 @@ def check_class_files(files, readme, annotations=None):
 def check_annotation_regression(files, readme):
     """Keep the check sensitive to annotations that name something that does not exist."""
     bogus = {"class": "TENTRY", "item": "field 0xfff0", "property": "name", "value": "nothing", "evidence": "test", "line": 0}
-    try:
-        check_class_files(files, readme, read_annotations() + [bogus])
-    except ValueError as error:
-        require("has no field 0xfff0" in str(error), f"Annotation regression failed for another reason: {error}")
-    else:
-        raise ValueError("Annotation regression was accepted: an annotation for a missing field")
+    misplaced = {"class": "HENTRY", "item": "class", "property": "xml", "value": "dura", "evidence": "test", "line": 0}
+    malformed = {"class": "HENTRY", "item": "field 0x0000", "property": "xml", "value": "not a tag!", "evidence": "test", "line": 0}
+    for row, expected in ((bogus, "has no field 0xfff0"), (misplaced, "is not allowed for a class item"),
+                          (malformed, "is not a list of tags")):
+        try:
+            check_class_files(files, readme, read_annotations() + [row])
+        except ValueError as error:
+            require(expected in str(error), f"Annotation regression failed for another reason: {error}")
+        else:
+            raise ValueError(f"Annotation regression was accepted: {expected}")

@@ -16,17 +16,26 @@
 | Declared in the header | 13 functions; 0 commented out with a reason | |
 | Fields | 6 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 6 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by ActiveLyric::SetAssignmentTag; see docs/enigmaxml-fields/ActiveLyric.CreateMarkupMap.md
+- field 0x0000 xml: `assignmentTag` — Stored by ActiveLyric::SetAssignmentTag; see docs/enigmaxml-fields/ActiveLyric.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by ActiveLyric::SetLyricNumber; see docs/enigmaxml-fields/ActiveLyric.CreateMarkupMap.md
+- field 0x0002 xml: `lyricNumber` — Stored by ActiveLyric::SetLyricNumber; see docs/enigmaxml-fields/ActiveLyric.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by ActiveLyric::SetSyll; see docs/enigmaxml-fields/ActiveLyric.CreateMarkupMap.md
+- field 0x0004 xml: `syll` — Stored by ActiveLyric::SetSyll; see docs/enigmaxml-fields/ActiveLyric.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×2; write 2×1; write 4×1; write 8×1 | 5 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×2; write 2×1; write 4×1; write 8×1 | 5 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `assignmentTag` |
+| `0x0002` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `lyricNumber` |
+| `0x0004` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `syll` |
 | `0x0008` | 4 | write 4×1 | 1 | `int32_t` **slot** | `field_0x0008` **slot** | observed accesses |
 | `0x006c` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x006c` **slot** | observed accesses |
 | `0x0070` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0070` **slot** | observed accesses |
@@ -74,9 +83,9 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class ActiveLyric {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML assignmentTag
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML lyricNumber
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML syll
     uint8_t unknown_0x0006[2];
     int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses
     uint8_t unknown_0x000c[96];

@@ -16,16 +16,23 @@
 | Declared in the header | 63 functions; 0 commented out with a reason | |
 | Fields | 5 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 6 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 4 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by NAMEPOS::SetHorzOff; see docs/enigmaxml-fields/NAMEPOS.CreateMarkupMap.md
+- field 0x0000 xml: `horzOff` — Stored by NAMEPOS::SetHorzOff; see docs/enigmaxml-fields/NAMEPOS.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by NAMEPOS::SetVertOff; see docs/enigmaxml-fields/NAMEPOS.CreateMarkupMap.md
+- field 0x0002 xml: `vertOff` — Stored by NAMEPOS::SetVertOff; see docs/enigmaxml-fields/NAMEPOS.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×4; write 2×4; write 8×2; write 16×1 | 11 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×4; write 2×4 | 8 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×4; write 2×4; write 8×2; write 16×1 | 11 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `horzOff` |
+| `0x0002` | 2 | read 2×4; write 2×4 | 8 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `vertOff` |
 | `0x0008` | 4 | write 4×2 | 2 | `int32_t` **slot** | `field_0x0008` **slot** | observed accesses |
 | `0x000c` | 2 | read 2×1; write 2×8; write 4×2 | 11 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
 | `0x000e` | 2 | write 2×8 | 8 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
@@ -127,8 +134,8 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class NAMEPOS {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML horzOff
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML vertOff
     uint8_t unknown_0x0004[4];
     int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses
     int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses

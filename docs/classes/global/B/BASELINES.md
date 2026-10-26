@@ -16,16 +16,23 @@
 | Declared in the header | 46 functions; 0 commented out with a reason | |
 | Fields | 2 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 16 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 4 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int32_t` — Stored by BASELINES::SetBasedisp; see docs/enigmaxml-fields/BASELINES.CreateMarkupMap.md
+- field 0x0000 xml: `basedisp` — Stored by BASELINES::SetBasedisp; see docs/enigmaxml-fields/BASELINES.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by BASELINES::SetLyricNumber; see docs/enigmaxml-fields/BASELINES.CreateMarkupMap.md
+- field 0x0004 xml: `lyricNumber` — Stored by BASELINES::SetLyricNumber; see docs/enigmaxml-fields/BASELINES.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 4 | read 4×4; write 4×1 | 4 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×3; write 2×1 | 3 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
+| `0x0000` | 4 | read 4×4; write 4×1 | 4 | `int32_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `basedisp` |
+| `0x0004` | 2 | read 2×3; write 2×1 | 3 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `lyricNumber` |
 
 ## Functions
 
@@ -117,8 +124,8 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class BASELINES {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
+    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses; EnigmaXML basedisp
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML lyricNumber
     // Methods.
     unknown_return_t CreateBaselinesRecord(short a1, MarkupElement const& a2, void* a3);
     unknown_return_t CreateChordBaselinesRecord(MarkupElement const& a1, void* a2);

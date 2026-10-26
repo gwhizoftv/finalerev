@@ -16,19 +16,32 @@
 | Declared in the header | 32 functions; 0 commented out with a reason | |
 | Fields | 6 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 10 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by FRAMEATTS::SetTranspose; see docs/enigmaxml-fields/FRAMEATTS.CreateMarkupMap.md
+- field 0x0000 xml: `transpose` — Stored by FRAMEATTS::SetTranspose; see docs/enigmaxml-fields/FRAMEATTS.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by FRAMEATTS::SetRestLevel; see docs/enigmaxml-fields/FRAMEATTS.CreateMarkupMap.md
+- field 0x0002 xml: `restLevel` — Stored by FRAMEATTS::SetRestLevel; see docs/enigmaxml-fields/FRAMEATTS.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by FRAMEATTS::SetHhockID; see docs/enigmaxml-fields/FRAMEATTS.CreateMarkupMap.md
+- field 0x0004 xml: `hhockID` — Stored by FRAMEATTS::SetHhockID; see docs/enigmaxml-fields/FRAMEATTS.CreateMarkupMap.md
+- field 0x0006 type: `int32_t` — Stored by FRAMEATTS::SetDoMask, FRAMEATTS::SetNoArtics, FRAMEATTS::SetNoBeamExt …; see docs/enigmaxml-fields/FRAMEATTS.CreateMarkupMap.md
+- field 0x0006 xml: `noArtics[0x200000], noBeamExt[0x4000], noCrossEnt[0x40], noDblStem[0x4], noLyrics[0x100000], noNoteAlt[0x400000], noRevDownStem[0x8], noRevUpStem[0x10], noSecBeam[0x400], noSlurs[0x8000], noSplitStem[0x2], noStemAlt[0x80], doMask` — Stored by FRAMEATTS::SetDoMask, FRAMEATTS::SetNoArtics, FRAMEATTS::SetNoBeamExt …; see docs/enigmaxml-fields/FRAMEATTS.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by FRAMEATTS::SetDoHocketting, FRAMEATTS::SetDoMask, FRAMEATTS::SetDoTranspose …; see docs/enigmaxml-fields/FRAMEATTS.CreateMarkupMap.md
+- field 0x000a xml: `doHocketting[0x2000], doMask[0x8000], doTranspose[0x4000], freezeStems[0x1000], freezeToUp[0x8], hideControls[0x400], hideOthers[0x800], hockEntVsDur[0x4], realChrom[0x2], rebeam[0x80], useBeamChart[0x40], useRestLevel[0x200]` — Stored by FRAMEATTS::SetDoHocketting, FRAMEATTS::SetDoMask, FRAMEATTS::SetDoTranspose …; see docs/enigmaxml-fields/FRAMEATTS.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 4 | read 4×24; write 4×13 | 14 | `int32_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×25; write 2×12 | 13 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `transpose` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `restLevel` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `hhockID` |
+| `0x0006` | 4 | read 4×24; write 4×13 | 14 | `int32_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `noArtics[0x200000], noBeamExt[0x4000], noCrossEnt[0x40], noDblStem[0x4], noLyrics[0x100000], noNoteAlt[0x400000], noRevDownStem[0x8], noRevUpStem[0x10], noSecBeam[0x400], noSlurs[0x8000], noSplitStem[0x2], noStemAlt[0x80], doMask` |
+| `0x000a` | 2 | read 2×25; write 2×12 | 13 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `doHocketting[0x2000], doMask[0x8000], doTranspose[0x4000], freezeStems[0x1000], freezeToUp[0x8], hideControls[0x400], hideOthers[0x800], hockEntVsDur[0x4], realChrom[0x2], rebeam[0x80], useBeamChart[0x40], useRestLevel[0x200]` |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Functions
@@ -93,11 +106,11 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class FRAMEATTS {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int32_t field_0x0006;  // +0x6, 4 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML transpose
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML restLevel
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML hhockID
+    int32_t field_0x0006;  // +0x6, 4 bytes, observed accesses; EnigmaXML noArtics[0x200000], noBeamExt[0x4000], noCrossEnt[0x40], noDblStem[0x4], noLyrics[0x100000], noNoteAlt[0x400000], noRevDownStem[0x8], noRevUpStem[0x10], noSecBeam[0x400], noSlurs[0x8000], noSplitStem[0x2], noStemAlt[0x80], doMask
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML doHocketting[0x2000], doMask[0x8000], doTranspose[0x4000], freezeStems[0x1000], freezeToUp[0x8], hideControls[0x400], hideOthers[0x800], hockEntVsDur[0x4], realChrom[0x2], rebeam[0x80], useBeamChart[0x40], useRestLevel[0x200]
     uint8_t unknown_0x000c[92];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     // Methods.

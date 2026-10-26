@@ -80,6 +80,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_score_structure.py --structure-on
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/source_files.py --structure-only || fail "source-file reference checks"
 PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scripts -p 'test_source_origins.py' || fail "component origin regressions"
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/call_graph.py --structure-only || fail "call-graph readback checks"
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/markup_fields.py --structure-only || fail "EnigmaXML field-map checks"
 
 # Investigation checks use synthetic data and a fake UI; never drive the desktop.
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/finale-memory.py --help >/dev/null || fail "memory capture helper imports/CLI"

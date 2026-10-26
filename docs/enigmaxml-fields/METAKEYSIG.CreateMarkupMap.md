@@ -1,0 +1,16 @@
+# `METAKEYSIG::CreateMarkupMap()`
+
+[EnigmaXML fields](../ENIGMAXML-FIELDS.md) · [fields.tsv](fields.tsv)
+
+Map value type: `void (*)(METAKEYSIG&, MarkupElement const&)`. Built at `0x1003011d4`; stored in `0x102bbead8`.
+
+Read for: `metaKeySig`.
+
+| Tag | Setter | Status | Offset | Width | Bits | Type | Conversion | Path | Writer | Evidence |
+| --- | --- | --- | ---: | ---: | --- | --- | --- | --- | --- | --- |
+| `key` | `METAKEYSIG::SetKey`<br>`0x100301104` | mapped | `0x8` | 2 |  | `int16_t` | GetTwobyteContent |  | no writer found | store at 0x100301130: GetTwobyteContent() |
+| `key` | `METAKEYSIG::SetKey`<br>`0x100301104` | mapped | `0xa` | 2 |  | `int16_t` | presence stores 0 |  | no writer found | store at 0x100301134: 0 |
+| `keySig` | `METAKEYSIG::SetKeySig`<br>`0x100301144` | delegated |  |  |  |  | delegates to indirect call through GetSetter() with the object +0x8; delegates to void MarkupReaderForTag::LoopThroughMarkup<AccidentalOptions>(AccidentalOptions&, MarkupElement const&) with the object +0x8; writes global 0x102b74d6d (1 bytes) = 0; writes global 0x102b74d6c (1 bytes) = 0; writes global 0x102bc15c8 (1 bytes) = 0; nested element read with KeySignature::CreateMarkupMap() |  | not compared | METAKEYSIG::SetKeySig(METAKEYSIG&, MarkupElement const&) at 0x100301144: tracker found no field store |
+| `transpositionMode` | `METAKEYSIG::SetTranspositionMode`<br>`0x10030114c` | mapped | `0xe` | 2 |  | `int16_t` | via KeyChangeMode const MarkupReaderForEnum::GetEnumerationFromMarkupText<std::__1::map<FinString, KeyChangeMode, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, KeyChangeMode>>>, KeyChangeMode, FinString>(std::__1::map<FinString, KeyChangeMode, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, KeyChangeMode>>> const&, KeyChangeMode const&, FinString const&); KeyChangeMode const MarkupReaderForEnum::GetEnumerationFromMarkupText<std::__1::map<FinString, KeyChangeMode, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, KeyChangeMode>>>, KeyChangeMode, FinString>(std::__1::map<FinString, KeyChangeMode, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, KeyChangeMode>>> const&, KeyChangeMode const&, FinString const&)(); enum table KeyChangeModeMarkup::CreateMarkupMap() |  | writer found; its value is not a traced field load (METAKEYSIG::GetMarkupText) | store at 0x10030118c: KeyChangeMode const MarkupReaderForEnum::GetEnumerationFromMarkupText<std::__1::map<FinString, KeyChangeMode, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, KeyChangeMode>>>, KeyChangeMode, FinString>(std::__1::map<FinString, KeyChangeMode, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, KeyChangeMode>>> const&, KeyChangeMode const&, FinString const&)() |
+| `doRelativeChange` | `METAKEYSIG::SetDoRelativeChange`<br>`0x1003011bc` | mapped | `0x10` | 2 |  | `int16_t` | presence stores 1 |  | confirmed by METAKEYSIG::GetMarkupText at 0x100301694 | store at 0x1003011c0: 1 |
+| `doKeyWrap` | `METAKEYSIG::SetDoKeyWrap`<br>`0x1003011c8` | mapped | `0x12` | 2 |  | `int16_t` | presence stores 1 |  | confirmed by METAKEYSIG::GetMarkupText at 0x1003016c8 | store at 0x1003011cc: 1 |

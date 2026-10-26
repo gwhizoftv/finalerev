@@ -16,27 +16,56 @@
 | Declared in the header | 62 functions; 0 commented out with a reason | |
 | Fields | 15 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 26 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by StaffSystemSpec::SetTop; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0000 xml: `top` — Stored by StaffSystemSpec::SetTop; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by StaffSystemSpec::SetLeft; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0002 xml: `left` — Stored by StaffSystemSpec::SetLeft; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by StaffSystemSpec::SetRight; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0004 xml: `right` — Stored by StaffSystemSpec::SetRight; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by StaffSystemSpec::SetBottom; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0006 xml: `bottom` — Stored by StaffSystemSpec::SetBottom; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by StaffSystemSpec::SetStartMeas; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0008 xml: `startMeas` — Stored by StaffSystemSpec::SetStartMeas; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by StaffSystemSpec::SetDoFreezeSplit, StaffSystemSpec::SetHasStaffScaling, StaffSystemSpec::SetNoNames …; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x000a xml: `doFreezeSplit[0x4], hasStaffScaling[0x400], noNames[0x2000], placeEndSpaceBeforeBarline[0x10], scaleContentOnly[0x1], scaleVert[0x2]` — Stored by StaffSystemSpec::SetDoFreezeSplit, StaffSystemSpec::SetHasStaffScaling, StaffSystemSpec::SetNoNames …; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by StaffSystemSpec::SetEndMeas; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x000c xml: `endMeas` — Stored by StaffSystemSpec::SetEndMeas; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x000e type: `int32_t` — Stored by StaffSystemSpec::SetHorzPercent; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x000e xml: `horzPercent` — Stored by StaffSystemSpec::SetHorzPercent; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by StaffSystemSpec::SetSsysPercent; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0012 xml: `ssysPercent` — Stored by StaffSystemSpec::SetSsysPercent; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by StaffSystemSpec::SetDistanceToPrev; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0014 xml: `distanceToPrev` — Stored by StaffSystemSpec::SetDistanceToPrev; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by StaffSystemSpec::SetStaffHeight; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0016 xml: `staffHeight` — Stored by StaffSystemSpec::SetStaffHeight; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by StaffSystemSpec::SetExtraStartSystemSpace; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x0018 xml: `extraStartSystemSpace` — Stored by StaffSystemSpec::SetExtraStartSystemSpace; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by StaffSystemSpec::SetExtraEndSystemSpace; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
+- field 0x001a xml: `extraEndSystemSpace` — Stored by StaffSystemSpec::SetExtraEndSystemSpace; see docs/enigmaxml-fields/StaffSystemSpec.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×4; write 2×4; write 8×2; write 16×1 | 9 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×3; write 2×4 | 7 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 1×1; read 2×15; write 2×9; write 16×2 | 12 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 4 | read 2×1; write 4×2 | 3 | `int32_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×3; write 2×2 | 5 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×3; write 2×2 | 5 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | read 2×1; write 2×2; write 4×2 | 5 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×4; write 2×4; write 8×2; write 16×1 | 9 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `top` |
+| `0x0002` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `left` |
+| `0x0004` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `right` |
+| `0x0006` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `bottom` |
+| `0x0008` | 2 | read 2×3; write 2×4 | 7 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `startMeas` |
+| `0x000a` | 2 | read 1×1; read 2×15; write 2×9; write 16×2 | 12 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `doFreezeSplit[0x4], hasStaffScaling[0x400], noNames[0x2000], placeEndSpaceBeforeBarline[0x10], scaleContentOnly[0x1], scaleVert[0x2]` |
+| `0x000c` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `endMeas` |
+| `0x000e` | 4 | read 2×1; write 4×2 | 3 | `int32_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `horzPercent` |
+| `0x0012` | 2 | read 2×3; write 2×2 | 5 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `ssysPercent` |
+| `0x0014` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `distanceToPrev` |
+| `0x0016` | 2 | read 2×3; write 2×2 | 5 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `staffHeight` |
+| `0x0018` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `extraStartSystemSpace` |
+| `0x001a` | 2 | read 2×1; write 2×2; write 4×2 | 5 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `extraEndSystemSpace` |
 | `0x001c` | 2 | read 2×16; write 2×2 | 10 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
@@ -132,19 +161,19 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class StaffSystemSpec {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int32_t field_0x000e;  // +0xe, 4 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML top
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML left
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML right
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML bottom
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML startMeas
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML doFreezeSplit[0x4], hasStaffScaling[0x400], noNames[0x2000], placeEndSpaceBeforeBarline[0x10], scaleContentOnly[0x1], scaleVert[0x2]
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML endMeas
+    int32_t field_0x000e;  // +0xe, 4 bytes, observed accesses; EnigmaXML horzPercent
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML ssysPercent
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML distanceToPrev
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML staffHeight
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML extraStartSystemSpace
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML extraEndSystemSpace
     int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
     uint8_t unknown_0x001e[74];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses

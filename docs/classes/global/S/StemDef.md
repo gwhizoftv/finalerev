@@ -16,17 +16,26 @@
 | Declared in the header | 23 functions; 0 commented out with a reason | |
 | Fields | 3 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 4 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 6 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by StemDef::SetShapeDef; see docs/enigmaxml-fields/StemDef.CreateMarkupMap.md
+- field 0x0000 xml: `shapeDef` — Stored by StemDef::SetShapeDef; see docs/enigmaxml-fields/StemDef.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by StemDef::SetXdisp; see docs/enigmaxml-fields/StemDef.CreateMarkupMap.md
+- field 0x0004 xml: `xdisp` — Stored by StemDef::SetXdisp; see docs/enigmaxml-fields/StemDef.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by StemDef::SetYdisp; see docs/enigmaxml-fields/StemDef.CreateMarkupMap.md
+- field 0x0006 xml: `ydisp` — Stored by StemDef::SetYdisp; see docs/enigmaxml-fields/StemDef.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `shapeDef` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `xdisp` |
+| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `ydisp` |
 
 ## Functions
 
@@ -83,10 +92,10 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class StemDef {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML shapeDef
     uint8_t unknown_0x0002[2];
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML xdisp
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML ydisp
     // Methods.
     unknown_return_t CreateDownStemDef(MarkupElement const& a1, void* a2);
     unknown_return_t CreateMarkupMap();

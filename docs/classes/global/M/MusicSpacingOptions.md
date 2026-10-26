@@ -16,29 +16,62 @@
 | Declared in the header | 46 functions; 0 commented out with a reason | |
 | Fields | 15 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 5 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 30 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by MusicSpacingOptions::SetLayoutType; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0000 xml: `layoutType` — Stored by MusicSpacingOptions::SetLayoutType; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by MusicSpacingOptions::SetMinWidth; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0002 xml: `minWidth` — Stored by MusicSpacingOptions::SetMinWidth; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by MusicSpacingOptions::SetMaxWidth; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0004 xml: `maxWidth` — Stored by MusicSpacingOptions::SetMaxWidth; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by MusicSpacingOptions::SetMinDistance; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0006 xml: `minDistance` — Stored by MusicSpacingOptions::SetMinDistance; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by MusicSpacingOptions::SetMinDistTiedNotes; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0008 xml: `minDistTiedNotes` — Stored by MusicSpacingOptions::SetMinDistTiedNotes; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by MusicSpacingOptions::SetAvoidColArtics, MusicSpacingOptions::SetAvoidColChords, MusicSpacingOptions::SetAvoidColClefs …; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x000a xml: `avoidColArtics[0x8], avoidColChords[0x4], avoidColClefs[0x20], avoidColLedgers[0x100], avoidColLyrics[0x2], avoidColNotes[0x1], avoidColSeconds[0x40], avoidColStems[0x400], avoidColUnisons[0x280], ignoreHidden[0x800], interpolateAllotments[0x4000], manualPositioning[0xa000], usePrinter[0x1000]` — Stored by MusicSpacingOptions::SetAvoidColArtics, MusicSpacingOptions::SetAvoidColChords, MusicSpacingOptions::SetAvoidColClefs …; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x000c type: `int32_t` — Stored by MusicSpacingOptions::SetReferenceDuration; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x000c xml: `referenceDuration` — Stored by MusicSpacingOptions::SetReferenceDuration; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0010 type: `int32_t` — Stored by MusicSpacingOptions::SetReferenceWidth; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0010 xml: `referenceWidth` — Stored by MusicSpacingOptions::SetReferenceWidth; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0014 type: `int32_t` — Stored by MusicSpacingOptions::SetScalingFactor; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0014 xml: `scalingFactor` — Stored by MusicSpacingOptions::SetScalingFactor; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by MusicSpacingOptions::SetUseAllottmentTables; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0018 xml: `useAllottmentTables` — Stored by MusicSpacingOptions::SetUseAllottmentTables; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by MusicSpacingOptions::SetDefaultAllotment; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x001a xml: `defaultAllotment` — Stored by MusicSpacingOptions::SetDefaultAllotment; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x001c type: `int32_t` — Stored by MusicSpacingOptions::SetMinDistGrace; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x001c xml: `minDistGrace` — Stored by MusicSpacingOptions::SetMinDistGrace; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0020 type: `int16_t` — Stored by MusicSpacingOptions::SetGraceNoteManualPositioning; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0020 xml: `graceNoteManualPositioning` — Stored by MusicSpacingOptions::SetGraceNoteManualPositioning; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0022 type: `int16_t` — Stored by MusicSpacingOptions::SetMusFront; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0022 xml: `musFront` — Stored by MusicSpacingOptions::SetMusFront; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0024 type: `int16_t` — Stored by MusicSpacingOptions::SetMusBack; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
+- field 0x0024 xml: `musBack` — Stored by MusicSpacingOptions::SetMusBack; see docs/enigmaxml-fields/MusicSpacingOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1; write 32×2 | 4 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×26; write 2×15 | 14 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x0010` | 4 | read 4×1; read 8×1; write 4×1 | 3 | `int32_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0014` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001c` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x001c` **slot** | observed accesses |
-| `0x0020` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
-| `0x0022` | 2 | read 2×3; write 2×2; write 4×1 | 6 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
-| `0x0024` | 2 | read 2×3; write 2×2 | 5 | `int16_t` **slot** | `field_0x0024` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1; write 32×2 | 4 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `layoutType` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `minWidth` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `maxWidth` |
+| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `minDistance` |
+| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `minDistTiedNotes` |
+| `0x000a` | 2 | read 2×26; write 2×15 | 14 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `avoidColArtics[0x8], avoidColChords[0x4], avoidColClefs[0x20], avoidColLedgers[0x100], avoidColLyrics[0x2], avoidColNotes[0x1], avoidColSeconds[0x40], avoidColStems[0x400], avoidColUnisons[0x280], ignoreHidden[0x800], interpolateAllotments[0x4000], manualPositioning[0xa000], usePrinter[0x1000]` |
+| `0x000c` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `referenceDuration` |
+| `0x0010` | 4 | read 4×1; read 8×1; write 4×1 | 3 | `int32_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `referenceWidth` |
+| `0x0014` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `scalingFactor` |
+| `0x0018` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `useAllottmentTables` |
+| `0x001a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `defaultAllotment` |
+| `0x001c` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `minDistGrace` |
+| `0x0020` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `graceNoteManualPositioning` |
+| `0x0022` | 2 | read 2×3; write 2×2; write 4×1 | 6 | `int16_t` | `field_0x0022` **slot** | observed accesses; EnigmaXML `musFront` |
+| `0x0024` | 2 | read 2×3; write 2×2 | 5 | `int16_t` | `field_0x0024` **slot** | observed accesses; EnigmaXML `musBack` |
 
 ## Functions
 
@@ -119,21 +152,21 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class MusicSpacingOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses
-    int32_t field_0x0010;  // +0x10, 4 bytes, observed accesses
-    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
-    int32_t field_0x001c;  // +0x1c, 4 bytes, observed accesses
-    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
-    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses
-    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML layoutType
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML minWidth
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML maxWidth
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML minDistance
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML minDistTiedNotes
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML avoidColArtics[0x8], avoidColChords[0x4], avoidColClefs[0x20], avoidColLedgers[0x100], avoidColLyrics[0x2], avoidColNotes[0x1], avoidColSeconds[0x40], avoidColStems[0x400], avoidColUnisons[0x280], ignoreHidden[0x800], interpolateAllotments[0x4000], manualPositioning[0xa000], usePrinter[0x1000]
+    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses; EnigmaXML referenceDuration
+    int32_t field_0x0010;  // +0x10, 4 bytes, observed accesses; EnigmaXML referenceWidth
+    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses; EnigmaXML scalingFactor
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML useAllottmentTables
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML defaultAllotment
+    int32_t field_0x001c;  // +0x1c, 4 bytes, observed accesses; EnigmaXML minDistGrace
+    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses; EnigmaXML graceNoteManualPositioning
+    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses; EnigmaXML musFront
+    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses; EnigmaXML musBack
     // Constructors and destructor.
     MusicSpacingOptions(MusicSpacingOptions const& a1);
     // Methods.

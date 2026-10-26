@@ -16,17 +16,26 @@
 | Declared in the header | 10 functions; 0 commented out with a reason | |
 | Fields | 3 written in the header | record layout from Objective-C encodings |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 6 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by KeySignature::SetKey, KeySignature::SetKeyless; see docs/enigmaxml-fields/KeySignature.CreateMarkupMap.md
+- field 0x0000 xml: `key, keyless` — Stored by KeySignature::SetKey, KeySignature::SetKeyless; see docs/enigmaxml-fields/KeySignature.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by KeySignature::SetKey; see docs/enigmaxml-fields/KeySignature.CreateMarkupMap.md
+- field 0x0002 xml: `key` — Stored by KeySignature::SetKey; see docs/enigmaxml-fields/KeySignature.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by KeySignature::SetHideKeySigShowAccis, KeySignature::SetKeyless; see docs/enigmaxml-fields/KeySignature.CreateMarkupMap.md
+- field 0x0004 xml: `hideKeySigShowAccis, keyless` — Stored by KeySignature::SetHideKeySigShowAccis, KeySignature::SetKeyless; see docs/enigmaxml-fields/KeySignature.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×3; write 2×3; write 4×1 | 6 | `short` **slot** | `field_0x0000` **slot** | record layout field 1: `short` |
-| `0x0002` | 2 | read 2×2; write 2×3 | 4 | `short` **slot** | `field_0x0002` **slot** | record layout field 2: `short` |
-| `0x0004` | 2 | read 2×2; write 2×3 | 5 | `short` **slot** | `field_0x0004` **slot** | record layout field 3: `short` |
+| `0x0000` | 2 | read 2×3; write 2×3; write 4×1 | 6 | `int16_t` | `field_0x0000` **slot** | record layout field 1: `short`; EnigmaXML `key, keyless` |
+| `0x0002` | 2 | read 2×2; write 2×3 | 4 | `int16_t` | `field_0x0002` **slot** | record layout field 2: `short`; EnigmaXML `key` |
+| `0x0004` | 2 | read 2×2; write 2×3 | 5 | `int16_t` | `field_0x0004` **slot** | record layout field 3: `short`; EnigmaXML `hideKeySigShowAccis, keyless` |
 
 ## Functions
 
@@ -68,9 +77,9 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class KeySignature {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    short field_0x0000;  // +0x0, 2 bytes, record layout field 1: `short`
-    short field_0x0002;  // +0x2, 2 bytes, record layout field 2: `short`
-    short field_0x0004;  // +0x4, 2 bytes, record layout field 3: `short`
+    int16_t field_0x0000;  // +0x0, 2 bytes, record layout field 1: `short`; EnigmaXML key, keyless
+    int16_t field_0x0002;  // +0x2, 2 bytes, record layout field 2: `short`; EnigmaXML key
+    int16_t field_0x0004;  // +0x4, 2 bytes, record layout field 3: `short`; EnigmaXML hideKeySigShowAccis, keyless
     // Methods.
     unknown_return_t AddToMarkup(MarkupElement& a1, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& a2) const;
     unknown_return_t CreateMarkupMap();

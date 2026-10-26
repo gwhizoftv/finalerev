@@ -1,0 +1,1680 @@
+element	tag	record_class	type	files	values	min	max	non_integer	fits
+acciAlter	axDisp	AcciAlterBase	uint8_t[16]	5	57	-6	32	0	yes
+acciAlter	fontID	AcciAlterBase	uint8_t[16]	3	8	12	12	0	yes
+acciAlter	noteID	AcciAlterBase	int16_t	5	67	1	3	0	yes
+acciAlter	percent	AcciAlterBase	uint8_t[16]	5	67	100	100	0	yes
+accidentalOptions	acciAcciSpace	AccidentalOptions	int16_t	378	378	6	8	0	yes
+accidentalOptions	acciNoteSpace	AccidentalOptions	int16_t	378	378	6	8	0	yes
+accidentalOptions	bacciAdd	AccidentalOptions	int16_t	378	378	4	4	0	yes
+accidentalOptions	overlap	AccidentalOptions	int16_t	378	378	6	6	0	yes
+accidentalOptions	useNewAcciPositioning	AccidentalOptions	int16_t	378	378			378	yes
+activeLyric	assignmentTag	ActiveLyric	int16_t	257	257			257	yes
+activeLyric	lyricNumber	ActiveLyric	int16_t	257	257	1	2	0	yes
+activeLyric	syll	ActiveLyric	int16_t	257	257	1	56	0	yes
+alternateNotationOptions	dWholeSlashLift	AlternateNotationOptions	int16_t	359	359	-24	-24	0	yes
+alternateNotationOptions	halfSlashLift	AlternateNotationOptions	int16_t	359	359	-24	-24	0	yes
+alternateNotationOptions	quartSlashStemLift	AlternateNotationOptions	int16_t	43	43	-12	-12	0	yes
+alternateNotationOptions	wholeSlashLift	AlternateNotationOptions	int16_t	359	359	-24	-24	0	yes
+articAssign	aboveEntry	ArticAssign	int16_t	1	3			3	yes
+articAssign	articDef	ArticAssign	int16_t	39	2854	1	64	0	yes
+articAssign	avoidSlur	ArticAssign	int16_t	7	516			516	yes
+articAssign	horzOff	ArticAssign	int16_t	28	2155	-371	82	0	yes
+articAssign	neverStack	ArticAssign	int16_t	3	8			8	yes
+articAssign	numSlursAvoided	ArticAssign	int16_t	16	252	-1	1	0	yes
+articAssign	overridePlacement	ArticAssign	int16_t	2	4			4	yes
+articAssign	vertAdd	ArticAssign	int16_t	6	29	-60	-16	0	yes
+articAssign	vertOff	ArticAssign	int16_t	28	2157	-48	69	0	yes
+audioUnitInfo	pluginID	BankInfo	int32_t	280	368	1195455083	1836213622	0	yes
+audioUnitInfo	pluginIDSecondary	BankInfo	int32_t	128	151	760105261	1634758764	0	yes
+augmentationDotOptions	doDotDownAdjust	AugmentationDotOptions	int16_t	378	378			378	yes
+augmentationDotOptions	dotFirstOffset	AugmentationDotOptions	int16_t	378	378	8	12	0	yes
+augmentationDotOptions	dotLift	AugmentationDotOptions	int16_t	359	359	-3	-2	0	yes
+augmentationDotOptions	dotOffset	AugmentationDotOptions	int16_t	378	378	8	13	0	yes
+augmentationDotOptions	dotUpFlagOffset	AugmentationDotOptions	int16_t	43	43	4	10	0	yes
+barlineOptions	barlineDashOff	BarlineOptions	int32_t	378	378	7	18	0	yes
+barlineOptions	barlineDashOn	BarlineOptions	int32_t	378	378	10	18	0	yes
+barlineOptions	barlineWidth	BarlineOptions	int16_t	378	378	108	320	0	yes
+barlineOptions	doubleBarlineSpace	BarlineOptions	int16_t	378	378	768	998	0	yes
+barlineOptions	drawBarlines	BarlineOptions	int16_t	378	378			378	yes
+barlineOptions	drawDoubleBarlineBeforeKeyChanges	BarlineOptions	int16_t	215	215			215	yes
+barlineOptions	drawFinalBarlineOnLastMeas	BarlineOptions	int16_t	367	367			367	yes
+barlineOptions	drawLeftBarlineMultipleStaves	BarlineOptions	int16_t	378	378			378	yes
+barlineOptions	drawLeftBarlineSingleStaff	BarlineOptions	int16_t	11	11			11	yes
+barlineOptions	finalBarlineSpace	BarlineOptions	int16_t	378	378	768	774	0	yes
+barlineOptions	leftBarlineUsePrevStyle	BarlineOptions	int16_t	2	2			2	yes
+barlineOptions	thickBarlineWidth	BarlineOptions	int16_t	378	378	768	1152	0	yes
+barre	endString	FCFretBarre	uint8_t	377	246212	2	6	0	yes
+barre	fret	FCFretBarre	uint16_t	377	246212	0	4	0	yes
+barre	startString	FCFretBarre	uint8_t	377	246212	1	5	0	yes
+baselinesChords	basedisp	BASELINES	int32_t	378	378	84	288	0	yes
+baselinesExprAboveStaff	basedisp	BASELINES	int32_t	378	378	96	144	0	yes
+baselinesExprBelowStaff	basedisp	BASELINES	int32_t	378	379	-165	-3	0	yes
+baselinesFingerboards	basedisp	BASELINES	int32_t	256	256	112	258	0	yes
+baselinesLyricsChorus	basedisp	BASELINES	int32_t	378	3780	-576	-60	0	yes
+baselinesLyricsChorus	lyricNumber	BASELINES	int16_t	378	3780	1	10	0	yes
+baselinesLyricsSection	basedisp	BASELINES	int32_t	378	3780	-576	-60	0	yes
+baselinesLyricsSection	lyricNumber	BASELINES	int16_t	378	3780	1	10	0	yes
+baselinesLyricsVerse	basedisp	BASELINES	int32_t	378	3780	-576	-60	0	yes
+baselinesLyricsVerse	lyricNumber	BASELINES	int16_t	378	3780	1	10	0	yes
+baselinesSysChords	basedisp	BASELINES	int32_t	2	2	9	9	0	yes
+baselinesSysFingerboards	basedisp	BASELINES	int32_t	2	2	15	15	0	yes
+baselinesSysLyricsVerse	basedisp	BASELINES	int32_t	2	26	-12	19	0	yes
+baselinesSysLyricsVerse	lyricNumber	BASELINES	int16_t	2	26	1	1	0	yes
+beamAltPrimDownStem	beamWidth	BeamAlt	int16_t	9	68	-1	-1	0	yes
+beamAltPrimDownStem	context	BeamAlt	int16_t	9	68			68	yes
+beamAltPrimDownStem	syAdd	BeamAlt	int32_t	5	44	-24	29	0	yes
+beamAltPrimDownStem	yAdd	BeamAlt	int32_t	9	66	-33	261	0	yes
+beamAltPrimUpStem	beamWidth	BeamAlt	int16_t	4	87	-1	-1	0	yes
+beamAltPrimUpStem	context	BeamAlt	int16_t	4	87			87	yes
+beamAltPrimUpStem	syAdd	BeamAlt	int32_t	3	78	-91	127	0	yes
+beamAltPrimUpStem	yAdd	BeamAlt	int32_t	4	83	-182	-6	0	yes
+beamOptions	beamFourEighthsInCommonTime	BeamOptions	int16_t	363	363			363	yes
+beamOptions	beamSepar	BeamOptions	int16_t	378	378	18	28	0	yes
+beamOptions	beamStubLength	BeamOptions	int16_t	378	378	18	24	0	yes
+beamOptions	beamThreeEighthsInCommonTime	BeamOptions	int16_t	376	376			376	yes
+beamOptions	beamWidth	BeamOptions	int32_t	378	378	768	1216	0	yes
+beamOptions	beamingStyle	BeamOptions	int16_t	378	378			378	yes
+beamOptions	incRestsInClassicBeams	BeamOptions	int16_t	376	376			376	yes
+beamOptions	maxSlope	BeamOptions	int16_t	378	378	12	12	0	yes
+beamOptions	spanSpace	BeamOptions	int16_t	116	116			116	yes
+beamStemAdjust	downHorzAdjust	StemAdjust	int16_t	1	2	-2	-2	0	yes
+beamStemAdjust	downVertAdjust	StemAdjust	int16_t	1	3	-170	-154	0	yes
+beatChart	dur	BEATCHART	int32_t	167	38156	102	8192	0	yes
+beatChart	endPos	BEATCHART	int16_t	168	45298	17	832	0	yes
+beatChart	minPos	BEATCHART	int16_t	156	40016	1	1858	0	yes
+beatChart	pos	BEATCHART	int16_t	167	38022	17	780	0	yes
+bendCurveConnectStyle	connectIndex	SSENTCNCTSTYLE	int16_t	378	1134			1134	yes
+bendCurveConnectStyle	xOffset	SSENTCNCTSTYLE	int16_t	378	1134	8	36	0	yes
+bendCurveConnectStyle	yOffset	SSENTCNCTSTYLE	int16_t	378	2646	4	48	0	yes
+bookmark	nameRawTextID	BOOKMARK	int16_t	2	2	1	1	0	yes
+bookmark	pageView	BOOKMARK	int16_t	1	1			1	yes
+bookmark	scrollView	BOOKMARK	int16_t	1	1			1	yes
+bookmark	viewPerc	BOOKMARK	int16_t	2	2	100	200	0	yes
+bracket	bracBot	BRACKSPEC	int16_t	18	20	-6	8	0	yes
+bracket	bracPos	BRACKSPEC	int16_t	245	980	-10368	-8	0	yes
+bracket	bracTop	BRACKSPEC	int16_t	16	16	-6	3	0	yes
+bracket	id	BRACKSPEC	int16_t	235	913	1	8	0	yes
+bracket	onSingle	BRACKSPEC	int16_t	2	2			2	yes
+breakAdj	contextDir	SSENDPTADJ	int32_t	2	17			17	yes
+breakAdj	contextEntCnct	SSENDPTADJ	int32_t	2	3			3	yes
+breakAdj	on	SSENDPTADJ	int32_t	6	45			45	yes
+breakAdj	x	SSENDPTADJ	int32_t	4	35	-1628	142	0	yes
+breakAdj	y	SSENDPTADJ	int32_t	3	19	-71	314	0	yes
+categoryStaffListParts	inst	FinVector<short>	short	378	3024	-1	-1	0	yes
+categoryStaffListScore	inst	FinVector<short>	short	378	3139	-1	24	0	yes
+cell	fingerNum	FCFretCell	uint16_t	324	9471	3	3	0	yes
+cell	fret	FCFretCell	uint16_t	377	3209208	0	5	0	yes
+cell	shape	FCFretCell	int16_t	377	3204247			3204247	yes
+cell	string	FCFretCell	uint16_t	377	3209208	1	6	0	yes
+channelPlayData	panControlLevel	FC_ChannelPlayData	int16_t	328	2021	2	120	0	yes
+channelPlayData	panControlSaveFlags	FC_ChannelPlayData	int16_t	328	2020			2020	yes
+channelPlayData	revControlSaveFlags	FC_ChannelPlayData	int16_t	328	2021			2021	yes
+channelPlayData	volControlLevel	FC_ChannelPlayData	int16_t	328	2021	62	117	0	yes
+channelPlayData	volControlSaveFlags	FC_ChannelPlayData	int16_t	328	2020			2020	yes
+charParams	baselineShiftEms	SSLINESTYLE_CHAR_PARAMS	int32_t	378	6233	-88	-88	0	yes
+charParams	fontID	ENIGMAFONT	int16_t	361	5225	1	29	0	yes
+charParams	fontSize	ENIGMAFONT	int16_t	378	6234	24	24	0	yes
+charParams	lineChar	SSLINESTYLE_CHAR_PARAMS	uint32_t	378	6234	0	60089	0	yes
+chordAssign	bassScaleNum	ChordAssign	int16_t	36	141	2	4	0	yes
+chordAssign	chPercent	ChordAssign	int16_t	39	1146	100	100	0	yes
+chordAssign	fbHorzOff	ChordAssign	int16_t	3	3	7	7	0	yes
+chordAssign	fbPercent	ChordAssign	int16_t	39	1146	100	100	0	yes
+chordAssign	fbStyleID	ChordAssign	int16_t	39	1146	1	2	0	yes
+chordAssign	fbVertOff	ChordAssign	int16_t	3	3	74	74	0	yes
+chordAssign	horzEdu	ChordAssign	int32_t	39	504	2048	3584	0	yes
+chordAssign	horzOff	ChordAssign	int16_t	39	1146	5	12	0	yes
+chordAssign	playAltBass	ChordAssign	int16_t	36	36			36	yes
+chordAssign	playRoot	ChordAssign	int16_t	39	1146			1146	yes
+chordAssign	playSuffix	ChordAssign	int16_t	39	1146			1146	yes
+chordAssign	rootAlter	ChordAssign	int16_t	36	36	-1	-1	0	yes
+chordAssign	rootLowerCase	ChordAssign	int16_t	3	3			3	yes
+chordAssign	rootScaleNum	ChordAssign	int16_t	39	612	1	4	0	yes
+chordAssign	showAltBass	ChordAssign	int16_t	36	141			141	yes
+chordAssign	showFretboard	ChordAssign	int16_t	39	1146			1146	yes
+chordAssign	showRoot	ChordAssign	int16_t	39	1146			1146	yes
+chordAssign	showSuffix	ChordAssign	int16_t	39	468			468	yes
+chordAssign	suffix	ChordAssign	int16_t	39	396	2	91	0	yes
+chordAssign	vertOff	ChordAssign	int16_t	3	3	-74	-74	0	yes
+chordOptions	chordAlignment	ChordOptions	int16_t	375	375			375	yes
+chordOptions	chordFlatLift	ChordOptions	int16_t	378	378	10	41	0	yes
+chordOptions	chordNaturalLift	ChordOptions	int16_t	378	378	16	40	0	yes
+chordOptions	chordPlayback	ChordOptions	int16_t	378	378			378	yes
+chordOptions	chordSharpLift	ChordOptions	int16_t	378	378	16	40	0	yes
+chordOptions	fretInstID	ChordOptions	uint16_t	378	378	1	16	0	yes
+chordOptions	fretStyleID	ChordOptions	uint16_t	378	378	1	7	0	yes
+chordOptions	italicizeCapoChords	ChordOptions	int16_t	376	376			376	yes
+chordOptions	showFretboards	ChordOptions	int16_t	39	39			39	yes
+chordOptions	useSimpleChordSpelling	ChordOptions	int16_t	378	378			378	yes
+chordSuffix	efx	ChordSuffix	int16_t	21	98			98	yes
+chordSuffix	fontID	ChordSuffix	int16_t	378	362501	0	28	0	yes
+chordSuffix	fontSize	ChordSuffix	int16_t	378	362501	9	48	0	yes
+chordSuffix	isNumber	ChordSuffix	int16_t	339	7053			7053	yes
+chordSuffix	prefix	ChordSuffix	int16_t	5	248			248	yes
+chordSuffix	suffix	ChordSuffix	uint32_t	378	362501	2	63701	0	yes
+chordSuffix	xdisp	ChordSuffix	int16_t	372	361154	-6	301	0	yes
+chordSuffix	ydisp	ChordSuffix	int16_t	372	144924	-9	92	0	yes
+chords	play	FC_LayerPlayData	int16_t	378	2139			2139	yes
+chords	playbackRouteNum	FC_LayerPlayData	int16_t	204	1678	-1	33	0	yes
+chords	velControlLevel	FC_LayerPlayData	int16_t	377	2132	101	101	0	yes
+chords	velControlSaveFlags	FC_LayerPlayData	int16_t	377	2132			2132	yes
+clefDef	adjust	CLEFDEF	int16_t	378	6048	-17	9	0	yes
+clefDef	clefChar	CLEFDEF	uint32_t	378	5670	38	57450	0	yes
+clefDef	clefYDisp	CLEFDEF	int16_t	378	5670	-8	-2	0	yes
+clefDef	isShape	CLEFDEF	int16_t	378	746			746	yes
+clefDef	scaleToStaffHeight	CLEFDEF	int16_t	378	756			756	yes
+clefDef	shapeID	CLEFDEF	int16_t	378	746	2	125	0	yes
+clefDef	useOwnFont	CLEFDEF	int16_t	24	24			24	yes
+clefEnum	clef	CLEFENUM	int16_t	9	80	0	3	0	yes
+clefEnum	clefMode	CLEFENUM	int16_t	1	3			3	yes
+clefEnum	percent	CLEFENUM	int16_t	9	80	75	75	0	yes
+clefEnum	unlockVert	CLEFENUM	int16_t	1	1			1	yes
+clefEnum	xEduPos	CLEFENUM	int16_t	9	45	768	4096	0	yes
+clefEnum	xEvpuOffset	CLEFENUM	int16_t	9	43	-113	-45	0	yes
+clefOptions	cautionaryClefChanges	ClefOptions	int16_t	368	368			368	yes
+clefOptions	clefFront	ClefOptions	int16_t	378	378	24	24	0	yes
+clefOptions	endMeasClefPercent	ClefOptions	int16_t	378	378	75	75	0	yes
+clefOptions	endMeasClefPosAdd	ClefOptions	int16_t	378	378	-8	-8	0	yes
+clefOptions	showClefFirstSystemOnly	ClefOptions	int16_t	6	6			6	yes
+clickOff	data0	eplay::MIDIMESSAGE	uint8_t	378	756	37	37	0	yes
+clickOff	data1	eplay::MIDIMESSAGE	uint8_t	378	756	100	127	0	yes
+clickOff	status	eplay::MIDIMESSAGE	uint8_t	378	756	128	128	0	yes
+clickOn	data0	eplay::MIDIMESSAGE	uint8_t	378	1512	37	37	0	yes
+clickOn	data1	eplay::MIDIMESSAGE	uint8_t	378	1512	100	127	0	yes
+clickOn	status	eplay::MIDIMESSAGE	uint8_t	378	756	144	144	0	yes
+crossChord	fretboardSymbolID	CROSSCHORD	int16_t	220	42240	1	192	0	yes
+crossStaff	instrument	CROSSSTAFF	int16_t	5	358	1	2	0	yes
+crossStaff	noteID	CROSSSTAFF	int16_t	5	358	1	6	0	yes
+ctlPtAdj	contextDir	SSCTLPTADJ	int64_t	2	14			14	yes
+ctlPtAdj	endCtlPtX	SSCTLPTADJ	int64_t	2	14	-598	-156	0	yes
+ctlPtAdj	endCtlPtY	SSCTLPTADJ	int64_t	2	14	25	411	0	yes
+ctlPtAdj	on	SSCTLPTADJ	int64_t	3	20			20	yes
+ctlPtAdj	startCtlPtX	SSCTLPTADJ	int64_t	2	14	183	961	0	yes
+ctlPtAdj	startCtlPtY	SSCTLPTADJ	int64_t	3	20	25	411	0	yes
+dashedParams	dashOff	SSLINESTYLE_DASHED_PARAMS	int16_t	374	5347	829	4608	0	yes
+dashedParams	dashOn	SSLINESTYLE_DASHED_PARAMS	int16_t	374	5347	768	1843	0	yes
+dashedParams	lineWidth	SSLINESTYLE_DASHED_PARAMS	int16_t	374	5347	115	288	0	yes
+dispSig	abbrvTime	TIMESIG	int16_t	364	712			712	yes
+dispSig	altNumTsig	TIMESIG	int16_t	125	125			125	yes
+dispSig	beats	TIMESIG	int16_t	369	9068	1	12	0	yes
+dispSig	divbeat	TIMESIG	int16_t	369	9068	512	3072	0	yes
+drumStaff	whichDrumLib	DRUMSTAFF	uint16_t	105	196	0	23	0	yes
+durAllot	allotment	DURALLOT	int16_t	378	8694	18	521	0	yes
+encl	lineWidth	EnclosureSpec	int16_t	8	11	115	184	0	yes
+encl	notTall	EnclosureSpec	int16_t	8	11			11	yes
+encl	opaque	EnclosureSpec	int16_t	3	6			6	yes
+encl	sides	EnclosureSpec	int16_t	3	6	1	1	0	yes
+encl	xMargin	EnclosureSpec	int16_t	8	11	9	9	0	yes
+encl	yAdd	EnclosureSpec	int16_t	8	11	-12	-4	0	yes
+encl	yMargin	EnclosureSpec	int16_t	8	11	9	9	0	yes
+endBreakAdj	contextDir	SSENDPTADJ	int32_t	1	1			1	yes
+endBreakAdj	on	SSENDPTADJ	int32_t	13	128			128	yes
+endBreakAdj	y	SSENDPTADJ	int32_t	13	125	-336	380	0	yes
+endPt	edu	SSENDPT	int32_t	34	1322	17	6144	0	yes
+endPt	entryNum	SSENDPT	int32_t	50	7938	40	5481	0	yes
+endPt	inst	SSENDPT	int16_t	52	9664	1	26	0	yes
+endPt	meas	SSENDPT	int32_t	52	9664	1	129	0	yes
+endPtAdj	contextDir	SSENDPTADJ	int32_t	8	76			76	yes
+endPtAdj	contextEntCnct	SSENDPTADJ	int32_t	8	76			76	yes
+endPtAdj	on	SSENDPTADJ	int32_t	37	1802			1802	yes
+endPtAdj	x	SSENDPTADJ	int32_t	11	702	-2553	120	0	yes
+endPtAdj	y	SSENDPTADJ	int32_t	37	1802	-860	168	0	yes
+entry	articDetail	HENTRY	int32_t	39	2854			2854	yes
+entry	beam	HENTRY	int32_t	79	18411			18411	yes
+entry	controller	HENTRY	int32_t	2	4			4	yes
+entry	crossStaff	HENTRY	int32_t	5	284			284	yes
+entry	dotTieAlt	HENTRY	int32_t	5	28			28	yes
+entry	dummy	HENTRY	int16_t	70	633			633	yes
+entry	dura	HENTRY	int16_t	378	97289	128	4096	0	yes
+entry	flatBeam	HENTRY	int16_t	1	1			1	yes
+entry	flipTie	HENTRY	int32_t	6	61			61	yes
+entry	floatRest	HENTRY	int32_t	77	4157			4157	yes
+entry	freezeBeam	HENTRY	int16_t	41	194			194	yes
+entry	freezeStem	HENTRY	int32_t	11	221			221	yes
+entry	graceNote	HENTRY	int32_t	6	44			44	yes
+entry	ignore	HENTRY	int32_t	62	321			321	yes
+entry	isNote	HENTRY	int32_t	378	93268			93268	yes
+entry	isValid	HENTRY	int32_t	378	97289			97289	yes
+entry	lyricDetail	HENTRY	int32_t	42	2229			2229	yes
+entry	noPlayback	HENTRY	int16_t	62	269			269	yes
+entry	noteDetail	HENTRY	int32_t	8	1009			1009	yes
+entry	numNotes	HENTRY	int16_t	378	97289	0	6	0	yes
+entry	performanceData	HENTRY	int32_t	2	812			812	yes
+entry	posi	HENTRY	int16_t	11	614	-56	64	0	yes
+entry	reverseDownStem	HENTRY	int32_t	5	200			200	yes
+entry	reverseUpStem	HENTRY	int32_t	3	102			102	yes
+entry	secBeam	HENTRY	int32_t	1	1			1	yes
+entry	smartShapeDetail	HENTRY	int16_t	50	3599			3599	yes
+entry	sorted	HENTRY	int16_t	378	94903			94903	yes
+entry	stemDetail	HENTRY	int32_t	9	131			131	yes
+entry	tupletStart	HENTRY	int32_t	67	566			566	yes
+entry	upStem	HENTRY	int32_t	10	2817			2817	yes
+entry	v2	HENTRY	int32_t	1	3			3	yes
+execShape	levelRatioDenom	EXECSHAPE	uint8_t	373	8765	4	4	0	yes
+execShape	levelRatioNumer	EXECSHAPE	uint8_t	373	8765	13	13	0	yes
+execShape	sampleRate	EXECSHAPE	int16_t	373	8765	1	1	0	yes
+execShape	shapeID	EXECSHAPE	int16_t	373	8765	0	184	0	yes
+execShape	timeRatioDenom	EXECSHAPE	uint8_t	373	8765	1	1	0	yes
+execShape	timeRatioNumer	EXECSHAPE	uint8_t	373	8765	1	1	0	yes
+extractPartOptions	openPart	ExtractPartOptions	int16_t	372	372			372	yes
+fileAlias	length	FileAlias	uint32_t	1	1	392	392	0	yes
+fileDesc	pathID	FILEDESC	uint16_t	5	90	1	18	0	yes
+fileDesc	pathType	FILEDESC	int16_t	5	90			90	yes
+fileDesc	version	FILEDESC	int16_t	5	90	256	256	0	yes
+fingNumFont	fontID	ENIGMAFONT	int16_t	373	2450	1	21	0	yes
+fingNumFont	fontSize	ENIGMAFONT	int16_t	373	2450	5	6	0	yes
+finnamFileDesc	pathID	FILEDESC	uint16_t	102	235	1	14	0	yes
+finnamFileDesc	pathType	FILEDESC	int16_t	102	235			235	yes
+finnamFileDesc	version	FILEDESC	int16_t	102	235	256	256	0	yes
+flagOptions	downVAdj	FlagOptions	int16_t	361	361	-1536	64	0	yes
+flagOptions	downVAdj16	FlagOptions	int16_t	378	378	-1536	512	0	yes
+flagOptions	downVAdj2	FlagOptions	int16_t	378	378	-2176	576	0	yes
+flagOptions	eighthFlagHoist	FlagOptions	int16_t	143	143	1472	2112	0	yes
+flagOptions	extra	FlagOptions	int16_t	344	344	2	6	0	yes
+flagOptions	separ	FlagOptions	int16_t	378	378	20	24	0	yes
+flagOptions	stDownHAdj	FlagOptions	int16_t	16	16	-64	-64	0	yes
+flagOptions	stDownVAdj	FlagOptions	int16_t	341	341	-1536	768	0	yes
+flagOptions	stUpHAdj	FlagOptions	int16_t	16	16	-64	-64	0	yes
+flagOptions	stUpVAdj	FlagOptions	int16_t	341	341	1536	1536	0	yes
+flagOptions	upVAdj	FlagOptions	int16_t	361	361	-64	1536	0	yes
+flagOptions	upVAdj16	FlagOptions	int16_t	378	378	-320	1536	0	yes
+flagOptions	upVadj2	FlagOptions	int16_t	378	378	-576	1920	0	yes
+font	efx	ENIGMAFONT	int16_t	340	1127			1127	yes
+font	fontID	ENIGMAFONT	int16_t	378	15525	1	30	0	yes
+font	fontSize	ENIGMAFONT	int16_t	378	17036	8	60	0	yes
+fontName	charsetBank	EFONTINFO	int16_t	378	7397			7397	yes
+fontName	charsetVal	EFONTINFO	int16_t	378	7397	0	4095	0	yes
+fontName	family	EFONTINFO	uint16_t	378	7397	0	32	0	yes
+fontName	pitch	EFONTINFO	uint16_t	378	7397	0	7	0	yes
+frameSpec	endEntry	FRAMESPEC	int32_t	378	22623	2	5945	0	yes
+frameSpec	startEntry	FRAMESPEC	int32_t	378	22623	1	5930	0	yes
+frameSpec	startTime	FRAMESPEC	int32_t	63	125	2048	3584	0	yes
+fretGroup	fretInstID	FCFretGroup	uint16_t	377	74052	1	371	0	yes
+fretGroup	name	FCFretGroup	int16_t	377	74052	2	13	72163	yes
+fretInst	name	FCFretInst	int16_t	378	11930			11930	yes
+fretInst	numFrets	FCFretInst	uint16_t	378	11930	5	21	0	yes
+fretInst	numStrings	FCFretInst	uint16_t	378	11930	3	7	0	yes
+fretInst	speedyClef	FCFretInst	int16_t	373	7156	5	6	0	yes
+fretNumFont	fontID	ENIGMAFONT	int16_t	373	2450	1	21	0	yes
+fretNumFont	fontSize	ENIGMAFONT	int16_t	373	2450	6	9	0	yes
+fretStyle	customShapeID	FCFretStyle	int16_t	364	1439	12	106	0	yes
+fretStyle	defNumFrets	FCFretStyle	uint16_t	373	2450	4	6	0	yes
+fretStyle	fingStrShapeID	FCFretStyle	int16_t	364	1439	9	103	0	yes
+fretStyle	fretGap	FCFretStyle	int32_t	373	2450	1404	1659	0	yes
+fretStyle	fretNumText	FCFretStyle	int16_t	373	2450			2450	yes
+fretStyle	fretWidth	FCFretStyle	int32_t	373	2450	134	192	0	yes
+fretStyle	horzTextOff	FCFretStyle	int32_t	372	1688	192	384	0	yes
+fretStyle	muteStrShapeID	FCFretStyle	int16_t	364	1439	11	105	0	yes
+fretStyle	name	FCFretStyle	int16_t	373	2450			2450	yes
+fretStyle	nutWidth	FCFretStyle	int32_t	373	2450	376	768	0	yes
+fretStyle	openStrShapeID	FCFretStyle	int16_t	364	1439	10	104	0	yes
+fretStyle	showLastFret	FCFretStyle	int16_t	373	2450			2450	yes
+fretStyle	stringGap	FCFretStyle	int32_t	373	2450	899	1280	0	yes
+fretStyle	stringWidth	FCFretStyle	int32_t	373	2450	125	192	0	yes
+fretStyle	vertFingNumOff	FCFretStyle	int32_t	373	2450	-111	80	0	yes
+fretStyle	vertTextOff	FCFretStyle	int32_t	372	1686	320	320	0	yes
+fretStyle	whiteout	FCFretStyle	int32_t	373	737	166	166	0	yes
+fretboard	barre	FCFretboard		377	246212			246212	yes
+fretboard	cell	FCFretboard		377	3209208			3209208	yes
+fretboard	fretNum	FCFretboard	uint16_t	377	888600	1	14	0	yes
+fretboard	lock	FCFretboard	int16_t	377	582206			582206	yes
+fretboard	numFretBarres	FCFretboard	uint16_t	377	241185	1	2	0	yes
+fretboard	numFretCells	FCFretboard	uint16_t	377	621994	3	6	0	yes
+fretboard	numFrets	FCFretboard	uint16_t	377	888624	3	5	0	yes
+fretboard	showNum	FCFretboard	int16_t	377	370742			370742	yes
+fretboardSymbol	fontID	ENIGMAFONT	int16_t	220	42240	3	4	0	yes
+fretboardSymbol	fontSize	ENIGMAFONT	int16_t	220	42240	36	36	0	yes
+fretboardSymbol	symbol	FretboardSymbol	uint32_t	220	42240	17	64258	0	yes
+fullCtlPtAdj	contextDir	SSCTLPTADJ	int64_t	8	34			34	yes
+fullCtlPtAdj	endCtlPtX	SSCTLPTADJ	int64_t	8	34	-616	231	0	yes
+fullCtlPtAdj	endCtlPtY	SSCTLPTADJ	int64_t	8	34	-74	262	0	yes
+fullCtlPtAdj	on	SSCTLPTADJ	int64_t	8	37			37	yes
+fullCtlPtAdj	startCtlPtX	SSCTLPTADJ	int64_t	8	34	54	781	0	yes
+fullCtlPtAdj	startCtlPtY	SSCTLPTADJ	int64_t	8	37	-91	484	0	yes
+gfhold	clefID	GFHOLD	int16_t	378	22207	0	14	0	yes
+gfhold	clefListID	GFHOLD	int16_t	9	35	1	13	0	yes
+gfhold	clefPercent	GFHOLD	int16_t	378	22242	75	75	0	yes
+gfhold	frame1	GFHOLD	int16_t	378	22049	1	1466	0	yes
+gfhold	frame2	GFHOLD	int16_t	63	567	38	844	0	yes
+gfhold	frame3	GFHOLD	int16_t	4	4	39	293	0	yes
+gfhold	frame4	GFHOLD	int16_t	3	3	40	40	0	yes
+glissandoConnectStyle	connectIndex	SSENTCNCTSTYLE	int16_t	378	756			756	yes
+glissandoConnectStyle	xOffset	SSENTCNCTSTYLE	int16_t	378	756	-12	12	0	yes
+glissandoConnectStyle	yOffset	SSENTCNCTSTYLE	int16_t	356	712	-8	8	0	yes
+graceNoteOptions	graceBackup	GraceNoteOptions	int16_t	378	378	24	24	0	yes
+graceNoteOptions	gracePerc	GraceNoteOptions	int16_t	378	378	60	60	0	yes
+graceNoteOptions	graceSlashWidth	GraceNoteOptions	int16_t	378	378	144	320	0	yes
+graceNoteOptions	playbackDuration	GraceNoteOptions	int16_t	378	378	128	128	0	yes
+graceNoteOptions	slashFlaggedGraceNotes	GraceNoteOptions	int16_t	371	371			371	yes
+graceNoteOptions	tabGracePerc	GraceNoteOptions	int16_t	378	378	85	85	0	yes
+gridGuideOptions	drawFreqX	GridGuideOptions	int16_t	378	378	1	1	0	yes
+gridGuideOptions	drawFreqY	GridGuideOptions	int16_t	378	378	1	1	0	yes
+gridGuideOptions	gravityZone	GridGuideOptions	int32_t	378	378	2304	2304	0	yes
+gridGuideOptions	gridColorBlue	GridGuideOptions	uint16_t	378	378	32512	32512	0	yes
+gridGuideOptions	gridColorGreen	GridGuideOptions	uint16_t	378	378	32512	32512	0	yes
+gridGuideOptions	gridColorRed	GridGuideOptions	uint16_t	378	378	32512	32512	0	yes
+gridGuideOptions	gridStyle	GridGuideOptions	int16_t	378	378			378	yes
+gridGuideOptions	guideColorBlue	GridGuideOptions	uint16_t	375	375	65280	65280	0	yes
+gridGuideOptions	guideColorGreen	GridGuideOptions	uint16_t	375	375	65280	65280	0	yes
+gridGuideOptions	guideStyle	GridGuideOptions	int16_t	378	378			378	yes
+gridGuideOptions	showGuides	GridGuideOptions	int16_t	369	369			369	yes
+gridGuideOptions	snapGridArtics	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridBrackets	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridChords	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridFretboards	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridGraphicsMove	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridGraphicsResize	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridLyrics	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridMeasNums	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridRepeats	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridScoreExps	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridSpecTools	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridStaffNames	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridStaffs	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridTextBlocksMove	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridTextBlocksResize	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGridTuplets	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideArtics	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideBrackets	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideChords	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideFretboards	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideGraphicsMove	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideGraphicsResize	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideLyrics	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideMeasNums	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideRepeats	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideScoreExps	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideSpecTools	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideStaffNames	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideStaffs	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideTextBlocksMove	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideTextBlocksResize	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuideTuplets	GridGuideOptions	int32_t	378	378			378	yes
+gridGuideOptions	snapGuides	GridGuideOptions	int16_t	3	3			3	yes
+gridGuideOptions	snapSizeX	GridGuideOptions	int32_t	378	378	4608	4608	0	yes
+gridGuideOptions	snapSizeY	GridGuideOptions	int32_t	378	378	4608	4608	0	yes
+groupNameAbbrvPos	halign	DefStaffOrGroupNamePos	int16_t	378	378			378	yes
+groupNameAbbrvPos	horzOff	DefStaffOrGroupNamePos	int16_t	378	378	-72	-72	0	yes
+groupNameAbbrvPos	justify	DefStaffOrGroupNamePos	int16_t	378	378			378	yes
+groupNameFullPos	halign	DefStaffOrGroupNamePos	int16_t	376	376			376	yes
+groupNameFullPos	horzOff	DefStaffOrGroupNamePos	int16_t	378	378	-356	-72	0	yes
+groupNameFullPos	justify	DefStaffOrGroupNamePos	int16_t	376	376			376	yes
+groupNameFullPos	vertOff	DefStaffOrGroupNamePos	int16_t	2	2	4	4	0	yes
+headerData	textEncoding	EnigmaFileHeader	uint8_t	378	378			378	yes
+headerData	wordOrder	EnigmaFileHeader	uint8_t	378	378			378	yes
+hpOptions	adjustChordBalance	HP_OPTIONS	int16_t	6	6			6	yes
+hpOptions	adjustDottedEighth	HP_OPTIONS	int16_t	5	5			5	yes
+hpOptions	autoDetectSolo	HP_OPTIONS	int16_t	6	6			6	yes
+hpOptions	automaticEspressivo	HP_OPTIONS	int16_t	6	6			6	yes
+hpOptions	automaticPanning	HP_OPTIONS	int16_t	1	1			1	yes
+hpOptions	detectAccompaniment	HP_OPTIONS	int16_t	5	5			5	yes
+hpOptions	emphasizeShortSyncops	HP_OPTIONS	int16_t	1	1			1	yes
+hpOptions	interpretAccRallTexts	HP_OPTIONS	int16_t	6	6			6	yes
+hpOptions	interpretCadences	HP_OPTIONS	int16_t	5	5			5	yes
+hpOptions	interpretFermatas	HP_OPTIONS	int16_t	6	6			6	yes
+hpOptions	interpretGlissandiAndBends	HP_OPTIONS	int16_t	6	6			6	yes
+hpOptions	interpretHairpins	HP_OPTIONS	int16_t	6	6			6	yes
+hpOptions	interpretOrnaments	HP_OPTIONS	int16_t	6	6			6	yes
+hpOptions	interpretSlurs	HP_OPTIONS	int16_t	6	6			6	yes
+hpOptions	mood	HP_OPTIONS	int16_t	6	6	5	15	0	yes
+hpOptions	pedalMarkings	HP_OPTIONS	int16_t	5	5			5	yes
+hpOptions	reverb	HP_OPTIONS	int16_t	6	6	60	60	0	yes
+hpOptions	rhythmicAccents	HP_OPTIONS	int16_t	6	6	25	70	0	yes
+hpOptions	rhythmicFeel	HP_OPTIONS	int16_t	6	6	25	25	0	yes
+hpOptions	rubato	HP_OPTIONS	int16_t	6	6	5	5	0	yes
+hpOptions	selectedPreset	HP_OPTIONS	int16_t	378	378			378	yes
+hpOptions	softenBasses	HP_OPTIONS	int16_t	5	5			5	yes
+hpOptions	stringHarmonics	HP_OPTIONS	int16_t	5	5			5	yes
+hpOptions	swing	HP_OPTIONS	int16_t	1	1	-1	-1	0	yes
+hyperclickBarData	clickDuration	eplay::HYPERCLICK	int16_t	378	378	500	500	0	yes
+hyperclickBarData	clickOff	eplay::HYPERCLICK	int16_t	378	378			378	yes
+hyperclickBarData	clickOn	eplay::HYPERCLICK	int16_t	378	378			378	yes
+hyperclickBarData	virtChannel	eplay::HYPERCLICK	int16_t	378	378	9	9	0	yes
+hyperclickBarNote	clickDuration	eplay::HYPERCLICK	int16_t	378	378	500	500	0	yes
+hyperclickBarNote	clickOn	eplay::HYPERCLICK	int16_t	378	378			378	yes
+hyperclickBarNote	virtChannel	eplay::HYPERCLICK	int16_t	378	378	9	9	0	yes
+hyperclickBeatData	clickDuration	eplay::HYPERCLICK	int16_t	378	378	250	250	0	yes
+hyperclickBeatData	clickOff	eplay::HYPERCLICK	int16_t	378	378			378	yes
+hyperclickBeatData	clickOn	eplay::HYPERCLICK	int16_t	378	378			378	yes
+hyperclickBeatData	virtChannel	eplay::HYPERCLICK	int16_t	378	378	9	9	0	yes
+hyperclickBeatNote	clickDuration	eplay::HYPERCLICK	int16_t	378	378	250	250	0	yes
+hyperclickBeatNote	clickOn	eplay::HYPERCLICK	int16_t	378	378			378	yes
+hyperclickBeatNote	virtChannel	eplay::HYPERCLICK	int16_t	378	378	9	9	0	yes
+insertSymbolInfo	baselineShiftPerc	InsertSymbolInfo	int16_t	378	1890	19	44	0	yes
+insertSymbolInfo	symChar	InsertSymbolInfo	int32_t	378	1890	35	57956	0	yes
+insertSymbolInfo	trackingAfter	InsertSymbolInfo	int32_t	331	331	35	35	0	yes
+insertSymbolInfo	trackingBefore	InsertSymbolInfo	int32_t	378	1875	35	65	0	yes
+instUsed	distFromTop	INSTUSED	int32_t	378	59976	-13756	0	0	yes
+instUsed	inst	INSTUSED	int16_t	378	59976	1	32767	0	yes
+instUsed	trackType	INSTUSED	int16_t	378	59976			59976	yes
+keySig	hideKeySigShowAccis	KeySignature	int16_t	1	40			40	yes
+keySig	key	KeySignature	int16_t	368	13633	1	511	0	yes
+keySignatureOptions	acciAdd	KeySignatureOptions	int16_t	15	15	4	4	0	yes
+keySignatureOptions	cautionaryKeyChanges	KeySignatureOptions	int16_t	368	368			368	yes
+keySignatureOptions	doBankDiff	KeySignatureOptions	int16_t	373	373			373	yes
+keySignatureOptions	doKeyCancel	KeySignatureOptions	int16_t	347	347			347	yes
+keySignatureOptions	doKeyCancelBetweenSharpsFlats	KeySignatureOptions	int16_t	34	34			34	yes
+keySignatureOptions	keyBack	KeySignatureOptions	int16_t	378	378	12	12	0	yes
+keySignatureOptions	keyFront	KeySignatureOptions	int16_t	378	378	24	24	0	yes
+keySignatureOptions	simplifyKeyHoldOctave	KeySignatureOptions	int16_t	378	378			378	yes
+layer1	play	FC_LayerPlayData	int16_t	378	2139			2139	yes
+layer1	playbackRouteNum	FC_LayerPlayData	int16_t	204	1678	-1	33	0	yes
+layer1	velControlLevel	FC_LayerPlayData	int16_t	377	2132	101	101	0	yes
+layer1	velControlSaveFlags	FC_LayerPlayData	int16_t	377	2132			2132	yes
+layer2	play	FC_LayerPlayData	int16_t	378	2139			2139	yes
+layer2	playbackRouteNum	FC_LayerPlayData	int16_t	204	1687	-1	33	0	yes
+layer2	velControlLevel	FC_LayerPlayData	int16_t	377	2132	101	101	0	yes
+layer2	velControlSaveFlags	FC_LayerPlayData	int16_t	377	2132			2132	yes
+layer3	play	FC_LayerPlayData	int16_t	378	2139			2139	yes
+layer3	playbackRouteNum	FC_LayerPlayData	int16_t	204	1678	-1	33	0	yes
+layer3	velControlLevel	FC_LayerPlayData	int16_t	377	2132	101	101	0	yes
+layer3	velControlSaveFlags	FC_LayerPlayData	int16_t	377	2132			2132	yes
+layer4	play	FC_LayerPlayData	int16_t	378	2139			2139	yes
+layer4	playbackRouteNum	FC_LayerPlayData	int16_t	204	1687	-1	33	0	yes
+layer4	velControlLevel	FC_LayerPlayData	int16_t	377	2132	101	101	0	yes
+layer4	velControlSaveFlags	FC_LayerPlayData	int16_t	377	2132			2132	yes
+layerAtts	flipTies	LAYERATTS	int16_t	378	760			760	yes
+layerAtts	floatLayer	LAYERATTS	int16_t	378	756			756	yes
+layerAtts	freezeLayUp	LAYERATTS	int16_t	378	390			390	yes
+layerAtts	freezeLayer	LAYERATTS	int16_t	378	780			780	yes
+layerAtts	ignoreHidden	LAYERATTS	int16_t	377	776			776	yes
+layerAtts	playback	LAYERATTS	int16_t	378	1512			1512	yes
+layerAtts	restOffset	LAYERATTS	int16_t	378	760	-6	6	0	yes
+layerAtts	spacing	LAYERATTS	int16_t	378	1512			1512	yes
+layerAtts	useRestOff	LAYERATTS	int16_t	378	760			760	yes
+learnedChordDef	bassAlter	LearnedChordDef	int16_t	19	1172	1	1	0	yes
+learnedChordDef	bassPosition	LearnedChordDef	int16_t	17	2984			2984	yes
+learnedChordDef	bassScaleNum	LearnedChordDef	int16_t	58	942	1	10	0	yes
+learnedChordDef	capoValue	LearnedChordDef	int16_t	56	5692	4	63	0	yes
+learnedChordDef	fbStyleID	LearnedChordDef	uint16_t	75	2611	1	2	0	yes
+learnedChordDef	fretInci	LearnedChordDef	int16_t	58	5676	10922	32000	0	yes
+learnedChordDef	hashValue	LearnedChordDef	int16_t	75	2611	36	1098	0	yes
+learnedChordDef	hidden	LearnedChordDef	int16_t	59	5374			5374	yes
+learnedChordDef	noChord	LearnedChordDef	int16_t	40	2710			2710	yes
+learnedChordDef	playAltBass	LearnedChordDef	int16_t	75	4083			4083	yes
+learnedChordDef	playFretboard	LearnedChordDef	int16_t	18	1832			1832	yes
+learnedChordDef	playRoot	LearnedChordDef	int16_t	75	2963			2963	yes
+learnedChordDef	playSuffix	LearnedChordDef	int16_t	75	2963			2963	yes
+learnedChordDef	rootAlter	LearnedChordDef	int16_t	18	2184	-6	-3	0	yes
+learnedChordDef	rootLowerCase	LearnedChordDef	int16_t	18	2184			2184	yes
+learnedChordDef	rootScaleNum	LearnedChordDef	int16_t	75	2473	1	10	0	yes
+learnedChordDef	showAltBass	LearnedChordDef	int16_t	17	1048			1048	yes
+learnedChordDef	showFretboard	LearnedChordDef	int16_t	75	4443			4443	yes
+learnedChordDef	showRoot	LearnedChordDef	int16_t	75	2611			2611	yes
+learnedChordDef	showSuffix	LearnedChordDef	int16_t	75	4795			4795	yes
+learnedChordDef	suffix	LearnedChordDef	int16_t	75	3292	2	332	0	yes
+learnedChordDef	useFretFont	LearnedChordDef	int16_t	58	5324			5324	yes
+learnedChordDef	useLocalCapo	LearnedChordDef	int16_t	38	2796			2796	yes
+lineCurveOptions	bezierStep	LineCurveOptions	int16_t	378	378	32	64	0	yes
+lineCurveOptions	enclosureWidth	LineCurveOptions	int16_t	378	378	108	448	0	yes
+lineCurveOptions	legerBackLength	LineCurveOptions	int16_t	378	378	6	10	0	yes
+lineCurveOptions	legerFrontLength	LineCurveOptions	int16_t	378	378	6	10	0	yes
+lineCurveOptions	legerLineWidth	LineCurveOptions	int16_t	378	378	115	400	0	yes
+lineCurveOptions	pathSlurTipWidth	LineCurveOptions	int32_t	378	378			378	yes
+lineCurveOptions	psUlDepth	LineCurveOptions	int32_t	378	378			378	yes
+lineCurveOptions	psUlWidth	LineCurveOptions	int32_t	378	378			378	yes
+lineCurveOptions	restLegerBackLength	LineCurveOptions	int16_t	378	378	3	4	0	yes
+lineCurveOptions	restLegerFrontLength	LineCurveOptions	int16_t	378	378	3	4	0	yes
+lineCurveOptions	staffLineWidth	LineCurveOptions	int16_t	378	378	108	243	0	yes
+lockMeas	endMeas	LOCKMEAS	int16_t	133	8695	2	334	0	yes
+lyrDataVerse	floatingHorzOff	LYRDATA	int16_t	39	804	0	21	0	yes
+lyrDataVerse	horzOff	LYRDATA	int32_t	3	6	-4	84	0	yes
+lyrDataVerse	lyricNumber	LYRDATA	int16_t	42	3201	1	2	0	yes
+lyrDataVerse	syll	LYRDATA	int16_t	42	3201	1	95	0	yes
+lyrDataVerse	vertOff	LYRDATA	int32_t	3	3	-4	-4	0	yes
+lyrDataVerse	wext	LYRDATA	int16_t	39	492	1	1	0	yes
+lyricEntryInfo	align	LyricEntryInfo	int16_t	3	9			9	yes
+lyricEntryInfo	justify	LyricEntryInfo	int16_t	3	9			9	yes
+lyricOptions	hyphenChar	LyricOptions	uint32_t	196	196	45	45	0	yes
+lyricOptions	lyricAutoNumType	LyricOptions	int16_t	14	14			14	yes
+lyricOptions	lyricPunctuationToIgnore	LyricOptions	int16_t	296	296			296	yes
+lyricOptions	lyricUseEdgePunctuation	LyricOptions	int16_t	5	5			5	yes
+lyricOptions	maxHyphenSeparation	LyricOptions	int32_t	373	373	144	288	0	yes
+lyricOptions	showAutoNumbersOnVerses	LyricOptions	int16_t	58	58			58	yes
+lyricOptions	smartHyphenStart	LyricOptions	int16_t	378	378			378	yes
+lyricOptions	useSmartHyphens	LyricOptions	int16_t	373	373			373	yes
+lyricOptions	useSmartWordExtensions	LyricOptions	int16_t	358	358			358	yes
+lyricOptions	wordExtHorzOffset	LyricOptions	int16_t	378	378	4	8	0	yes
+lyricOptions	wordExtLineWidth	LyricOptions	int16_t	378	378	108	320	0	yes
+lyricOptions	wordExtMinLength	LyricOptions	int16_t	378	378	38	38	0	yes
+lyricOptions	wordExtOffsetToNotehead	LyricOptions	int16_t	378	378			378	yes
+lyricOptions	wordExtVertOffset	LyricOptions	int16_t	378	378	1	1	0	yes
+lyricSyllPosStyle	align	LY_SYLL_POS_STYLE	int16_t	378	1512			1512	yes
+lyricSyllPosStyle	justify	LY_SYLL_POS_STYLE	int16_t	378	1512			1512	yes
+lyricSyllPosStyle	on	LY_SYLL_POS_STYLE	int16_t	378	1474			1474	yes
+markingsCategory	breakMmRest	MarkingCategory	int16_t	378	767			767	yes
+markingsCategory	categoryType	MarkingCategory	int16_t	378	2760			2760	yes
+markingsCategory	horzAlign	MarkingCategory	int16_t	378	2370			2370	yes
+markingsCategory	horzOffset	MarkingCategory	int16_t	5	5	9	9	0	yes
+markingsCategory	justification	MarkingCategory	int16_t	378	552			552	yes
+markingsCategory	staffList	MarkingCategory	int16_t	378	2760	1	2	0	yes
+markingsCategory	userCreated	MarkingCategory	int16_t	64	114			114	yes
+markingsCategory	usesBreakMmRests	MarkingCategory	int16_t	378	1152			1152	yes
+markingsCategory	usesMusicFont	MarkingCategory	int16_t	378	2400			2400	yes
+markingsCategory	usesNumberFont	MarkingCategory	int16_t	378	406			406	yes
+markingsCategory	usesPositioning	MarkingCategory	int16_t	378	2382			2382	yes
+markingsCategory	usesStaffList	MarkingCategory	int16_t	378	1152			1152	yes
+markingsCategory	usesTextFont	MarkingCategory	int16_t	378	2400			2400	yes
+markingsCategory	vertAlign	MarkingCategory	int16_t	378	1993			1993	yes
+markingsCategory	vertOffsetBaseline	MarkingCategory	int16_t	345	1477	-48	72	0	yes
+markingsCategory	vertOffsetEntry	MarkingCategory	int16_t	378	1615	-84	68	0	yes
+markingsDialogList	item	MarkingsList	uint8_t	325	38216			38216	yes
+mask	abrvName	StaffStyle	int16_t	15	75			75	yes
+mask	abrvNamePos	StaffStyle	int16_t	52	115			115	yes
+mask	altNotation	StaffStyle	int16_t	378	4336			4336	yes
+mask	blankMeasureRest	StaffStyle	int16_t	376	1128			1128	yes
+mask	blineBreak	StaffStyle	int16_t	10	10			10	yes
+mask	floatNoteheadFont	StaffStyle	int16_t	377	1370			1370	yes
+mask	fullName	StaffStyle	int16_t	82	386			386	yes
+mask	fullNamePos	StaffStyle	int16_t	76	176			176	yes
+mask	hideBarlines	StaffStyle	int16_t	373	382			382	yes
+mask	hideChords	StaffStyle	int16_t	378	4336			4336	yes
+mask	hideFretboards	StaffStyle	int16_t	378	4336			4336	yes
+mask	hideRptBars	StaffStyle	int16_t	10	10			10	yes
+mask	hideStaff	StaffStyle	int16_t	378	739			739	yes
+mask	negClef	StaffStyle	int16_t	11	11			11	yes
+mask	negKey	StaffStyle	int16_t	10	10			10	yes
+mask	negMnumb	StaffStyle	int16_t	11	11			11	yes
+mask	negNameScore	StaffStyle	int16_t	11	11			11	yes
+mask	negRepeat	StaffStyle	int16_t	10	10			10	yes
+mask	negTime	StaffStyle	int16_t	5	5			5	yes
+mask	rbarBreak	StaffStyle	int16_t	269	277			277	yes
+mask	showStems	StaffStyle	int16_t	377	801			801	yes
+mask	staffType	StaffStyle	int16_t	378	1891			1891	yes
+mask	transposition	StaffStyle	int16_t	3	54			54	yes
+mask	useNoteShapes	StaffStyle	int16_t	377	1468			1468	yes
+measExprAssign	dontScaleWithEntry	MeasExprAssign	int16_t	5	36			36	yes
+measExprAssign	horzEduOff	MeasExprAssign	int16_t	42	360	0	4096	0	yes
+measExprAssign	horzEvpuOff	MeasExprAssign	int16_t	43	496	-388	76	0	yes
+measExprAssign	layer	MeasExprAssign	uint16_t	42	480	1	2	0	yes
+measExprAssign	playbackStart	MeasExprAssign	int16_t	43	794			794	yes
+measExprAssign	shapeExprID	MeasExprAssign	uint16_t	3	3	22	22	0	yes
+measExprAssign	staffAssign	MeasExprAssign	int16_t	43	816	-1	29	0	yes
+measExprAssign	staffGroup	MeasExprAssign	int16_t	38	187	1	2	0	yes
+measExprAssign	staffList	MeasExprAssign	int16_t	38	187	1	1	0	yes
+measExprAssign	textExprID	MeasExprAssign	uint16_t	43	813	1	173	0	yes
+measExprAssign	vertOff	MeasExprAssign	int16_t	43	512	-797	427	0	yes
+measNumbIndivPos	region	MeasNumbIndivPos	int16_t	21	42	1	1	0	yes
+measNumbIndivPos	useEncl	MeasNumbIndivPos	int16_t	8	11			11	yes
+measNumbIndivPos	x1add	MeasNumbIndivPos	int32_t	1	1	2	2	0	yes
+measNumbIndivPos	y1add	MeasNumbIndivPos	int32_t	13	31	-12	32	0	yes
+measNumbRegion	base	MeasNumbRegion	int16_t	360	369	10	10	0	yes
+measNumbRegion	countFromOne	MeasNumbRegion	int16_t	360	369			369	yes
+measNumbRegion	endMeas	MeasNumbRegion	int16_t	360	369	1000	10000	0	yes
+measNumbRegion	region	MeasNumbRegion	int16_t	360	369	1	2	0	yes
+measNumbRegion	startChar	MeasNumbRegion	uint32_t	360	369	48	48	0	yes
+measNumbRegion	startMeas	MeasNumbRegion	int16_t	360	369	1	2	0	yes
+measNumbRegion	time	MeasNumbRegion	int16_t	9	9			9	yes
+measNumbRegion	useScoreInfoForPart	MeasNumbRegion	int16_t	259	259			259	yes
+measSpec	abbrvTime	MSPEC	int16_t	4	7			7	yes
+measSpec	altDenTsig	MSPEC	int16_t	1	20			20	yes
+measSpec	altNumTsig	MSPEC	int16_t	1	20			20	yes
+measSpec	bacRepBar	MSPEC	int16_t	36	36			36	yes
+measSpec	barEnding	MSPEC	int16_t	33	99			99	yes
+measSpec	barline	MSPEC	int16_t	378	15892			15892	yes
+measSpec	beats	MSPEC	int16_t	378	15892	2	125	0	yes
+measSpec	breakRest	MSPEC	int16_t	11	93			93	yes
+measSpec	breakWordExt	MSPEC	int16_t	44	129			129	yes
+measSpec	dispBeats	MSPEC	int16_t	378	15892	2	7	0	yes
+measSpec	dispDivbeat	MSPEC	int16_t	378	15892	512	2048	0	yes
+measSpec	divbeat	MSPEC	int16_t	378	15892	1	1536	0	yes
+measSpec	forRepBar	MSPEC	int16_t	33	33			33	yes
+measSpec	frontSpaceExtra	MSPEC	int16_t	7	158	-8	26	0	yes
+measSpec	frontSpaceExtra	MeasSpecPartData	int16_t	7	158	-8	26	0	yes
+measSpec	groupBarlineOverride	MSPEC	int16_t	11	36			36	yes
+measSpec	hasChord	MSPEC	int16_t	39	645			645	yes
+measSpec	hasExpr	MSPEC	int16_t	47	450			450	yes
+measSpec	hasSmartShape	MSPEC	int16_t	138	1743			1743	yes
+measSpec	hasTextBlock	MSPEC	int16_t	8	34			34	yes
+measSpec	hideCaution	MSPEC	int16_t	10	48			48	yes
+measSpec	leftBarline	MSPEC	int16_t	378	15892			15892	yes
+measSpec	mnSepPlace	MSPEC	int16_t	21	42			42	yes
+measSpec	noMeasNum	MSPEC	int16_t	6	6			6	yes
+measSpec	pageBreak	MSPEC	int16_t	3	45			45	yes
+measSpec	pageBreak	MeasSpecPartData	int16_t	3	45			45	yes
+measSpec	posMode	MSPEC	int16_t	378	21855			21855	yes
+measSpec	posMode	MeasSpecPartData	int16_t	378	21855			21855	yes
+measSpec	showTime	MSPEC	int16_t	15	135			135	yes
+measSpec	txtRepeats	MSPEC	int16_t	3	3			3	yes
+measSpec	useDisplayTimesig	MSPEC	int16_t	5	58			58	yes
+measSpec	width	MSPEC	int16_t	378	93504	116	1800	0	yes
+measSpec	width	MeasSpecPartData	int16_t	378	93504	116	1800	0	yes
+measTextAssign	block	MeasTextAssign	int16_t	3	4	4	11	0	yes
+measTextAssign	xdispEdu	MeasTextAssign	int16_t	1	1	207	207	0	yes
+measTextAssign	xdispEvpu	MeasTextAssign	int16_t	2	3	-367	-4	0	yes
+measTextAssign	ydisp	MeasTextAssign	int16_t	3	4	-26	198	0	yes
+metaArtic	artic	METAARTIC	int16_t	378	13506	1	73	0	yes
+metaChord	bassAlter	ChordAssign	int16_t	2	2	-1	-1	0	yes
+metaChord	bassPosition	ChordAssign	int16_t	2	2			2	yes
+metaChord	bassScaleNum	ChordAssign	int16_t	2	2	6	6	0	yes
+metaChord	chPercent	ChordAssign	int16_t	151	166	100	100	0	yes
+metaChord	fbPercent	ChordAssign	int16_t	151	166	100	100	0	yes
+metaChord	fbStyleID	ChordAssign	int16_t	151	166	1	7	0	yes
+metaChord	fretInci	ChordAssign	int16_t	32	32	1	1	0	yes
+metaChord	horzEdu	ChordAssign	int32_t	55	55	512	3072	0	yes
+metaChord	horzOff	ChordAssign	int16_t	149	152	12	12	0	yes
+metaChord	playRoot	ChordAssign	int16_t	149	152			152	yes
+metaChord	playSuffix	ChordAssign	int16_t	149	152			152	yes
+metaChord	rootAlter	ChordAssign	int16_t	7	7	-1	1	0	yes
+metaChord	rootLowerCase	ChordAssign	int16_t	4	4			4	yes
+metaChord	rootScaleNum	ChordAssign	int16_t	12	16	1	6	0	yes
+metaChord	showAltBass	ChordAssign	int16_t	2	2			2	yes
+metaChord	showFretboard	ChordAssign	int16_t	145	148			148	yes
+metaChord	showRoot	ChordAssign	int16_t	151	162			162	yes
+metaChord	showSuffix	ChordAssign	int16_t	109	116			116	yes
+metaChord	suffix	ChordAssign	int16_t	16	20	1	177	0	yes
+metaChord	vertOff	ChordAssign	int16_t	42	42	144	144	0	yes
+metaClef	clef	METACLEF	int16_t	378	6891	0	17	0	yes
+metaDynam	isTextExpr	METADYNAM	int16_t	373	10376			10376	yes
+metaDynam	number	METADYNAM	uint16_t	373	10388	1	251	0	yes
+metaKeySig	doKeyWrap	METAKEYSIG	int16_t	364	11023			11023	yes
+metaKeySig	transpositionMode	METAKEYSIG	int16_t	364	10948			10948	yes
+metaRepeat	repeat	METAREPEAT	int16_t	351	3140	-5	11	0	yes
+metaShape	lineID	METASHAPE	uint16_t	369	5246	1	108	0	yes
+metaShape	toolID	METASHAPE	int16_t	369	6969			6969	yes
+metaStaffStyle	style	METASTAFFSTYLE	int16_t	376	8192	1	33	0	yes
+metaTimeSig	dispSig	METATIMESIG	int16_t	369	9068			9068	yes
+metaTimeSig	timeSig	METATIMESIG	int16_t	369	9068			9068	yes
+metaTuplet	autoBracketStyle	TupletDef	int16_t	65	67			67	yes
+metaTuplet	avoidStaff	TupletDef	int16_t	65	67			67	yes
+metaTuplet	brackStyle	TupletDef	int16_t	65	67			67	yes
+metaTuplet	breakBracket	TupletDef	int16_t	65	67			67	yes
+metaTuplet	leftHookLen	TupletDef	int16_t	65	67	-16	-12	0	yes
+metaTuplet	matchHooks	TupletDef	int16_t	65	67			67	yes
+metaTuplet	numStyle	TupletDef	int16_t	65	67			67	yes
+metaTuplet	posStyle	TupletDef	int16_t	65	67			67	yes
+metaTuplet	refDur	TupletDef	int16_t	66	68	256	1024	0	yes
+metaTuplet	refNum	TupletDef	int16_t	66	68	1	3	0	yes
+metaTuplet	rightHookLen	TupletDef	int16_t	65	67	-16	-12	0	yes
+metaTuplet	smartTuplet	TupletDef	int16_t	65	67			67	yes
+metaTuplet	symbolicDur	TupletDef	int16_t	66	68	256	1024	0	yes
+metaTuplet	symbolicNum	TupletDef	int16_t	66	68	1	4	0	yes
+metaTuplet	tupOffY	TupletDef	int16_t	65	67	24	24	0	yes
+midiExpressions	play	FC_LayerPlayData	int16_t	378	2139			2139	yes
+midiExpressions	playbackRouteNum	FC_LayerPlayData	int16_t	204	1678	-1	33	0	yes
+midiExpressions	velControlLevel	FC_LayerPlayData	int16_t	377	2132	101	101	0	yes
+midiExpressions	velControlSaveFlags	FC_LayerPlayData	int16_t	377	2132			2132	yes
+midiExprs	data1	MidiExprs	int16_t	1	183	64	64	0	yes
+midiExprs	data2	MidiExprs	int16_t	1	160	9	127	0	yes
+midiExprs	eldur	MidiExprs	int32_t	1	183	2	3998	0	yes
+midiExprs	status	MidiExprs	uint8_t	1	183	176	176	0	yes
+miscOptions	combineRestsAcrossLayers	MiscOptions	int16_t	303	303			303	yes
+miscOptions	dblWholeVertAdjust	MiscOptions	int16_t	9	9	-24	-24	0	yes
+miscOptions	drawMeasureNumbersOverBarlines	MiscOptions	int16_t	106	106			106	yes
+miscOptions	pickupValue	MiscOptions	int32_t	63	63	512	2048	0	yes
+miscOptions	restWidthAdjust	MiscOptions	int16_t	9	9	19	19	0	yes
+miscOptions	retainOctaveTransInConcertPitch	MiscOptions	int16_t	196	196			196	yes
+miscOptions	sdDashOff	MiscOptions	int32_t	378	378	18	18	0	yes
+miscOptions	sdDashOn	MiscOptions	int32_t	378	378	18	18	0	yes
+mmRest	endAdjust	MULTIMEASREST	int16_t	12	78	-30	-30	0	yes
+mmRest	meaSpace	MULTIMEASREST	int16_t	12	78	360	360	0	yes
+mmRest	nextMeas	MULTIMEASREST	int16_t	12	78	5	20	0	yes
+mmRest	numStart	MULTIMEASREST	int16_t	12	78	2	2	0	yes
+mmRest	numdec	MULTIMEASREST	int16_t	12	78	-32	-32	0	yes
+mmRest	shapeDef	MULTIMEASREST	int16_t	12	78	50	50	0	yes
+mmRest	spacing	MULTIMEASREST	int16_t	12	78	48	48	0	yes
+mmRest	startAdjust	MULTIMEASREST	int16_t	12	78	30	30	0	yes
+mmRest	threshold	MULTIMEASREST	int16_t	12	78	9	9	0	yes
+mmRestFont	efx	ENIGMAFONT	int16_t	295	605			605	yes
+mmRestFont	fontID	ENIGMAFONT	int16_t	360	738	1	28	0	yes
+mmRestFont	fontSize	ENIGMAFONT	int16_t	360	738	8	32	0	yes
+moviePlayerState	sizeState	MoviePlayerState	int16_t	378	378			378	yes
+moviePlayerState	syncState	MoviePlayerState	int16_t	1	1			1	yes
+multiStaffGroupID	staffGroupID	MultiStaffGroupID	int16_t	185	419	0	307	0	yes
+multiStaffInstGroup	staffNum1	MultiStaffInstGroup	int16_t	176	195	1	38	0	yes
+multiStaffInstGroup	staffNum2	MultiStaffInstGroup	int16_t	172	191	2	39	0	yes
+multiStaffInstGroup	staffNum3	MultiStaffInstGroup	int16_t	5	5	2	7	0	yes
+multimeasureRestOptions	autoUpdateMmRests	MultimeasureRestOptions	int16_t	378	378			378	yes
+multimeasureRestOptions	endAdjust	MULTIMEASREST	int16_t	364	364	-30	-30	0	yes
+multimeasureRestOptions	meaSpace	MULTIMEASREST	int16_t	378	378	360	600	0	yes
+multimeasureRestOptions	noHorizontalStretch	MULTIMEASREST	int16_t	6	6			6	yes
+multimeasureRestOptions	numStart	MULTIMEASREST	int16_t	378	378	2	2	0	yes
+multimeasureRestOptions	numdec	MULTIMEASREST	int16_t	378	378	-48	-12	0	yes
+multimeasureRestOptions	shapeDef	MULTIMEASREST	int16_t	371	371	1	98	0	yes
+multimeasureRestOptions	spacing	MULTIMEASREST	int16_t	378	378	48	48	0	yes
+multimeasureRestOptions	startAdjust	MULTIMEASREST	int16_t	364	364	30	30	0	yes
+multimeasureRestOptions	threshold	MULTIMEASREST	int16_t	378	378	9	9	0	yes
+multipleEnclosure	cornerRadius	EnclosureSpec	int32_t	2	2	507	507	0	yes
+multipleEnclosure	equalAspect	EnclosureSpec	int16_t	15	24			24	yes
+multipleEnclosure	fixedSize	EnclosureSpec	int16_t	1	1			1	yes
+multipleEnclosure	lineWidth	EnclosureSpec	int16_t	129	252	108	12800	0	yes
+multipleEnclosure	notTall	EnclosureSpec	int16_t	113	226			226	yes
+multipleEnclosure	opaque	EnclosureSpec	int16_t	3	3			3	yes
+multipleEnclosure	roundCorners	EnclosureSpec	int16_t	2	2			2	yes
+multipleEnclosure	sides	EnclosureSpec	int16_t	129	251	1	8	0	yes
+multipleEnclosure	xAdd	EnclosureSpec	int16_t	3	4	-4	682	0	yes
+multipleEnclosure	xMargin	EnclosureSpec	int16_t	129	251	7	21	0	yes
+multipleEnclosure	yAdd	EnclosureSpec	int16_t	114	227	-12	12800	0	yes
+multipleEnclosure	yMargin	EnclosureSpec	int16_t	129	251	8	5888	0	yes
+multipleFont	efx	ENIGMAFONT	int16_t	295	590			590	yes
+multipleFont	fontID	ENIGMAFONT	int16_t	360	738	2	21	0	yes
+multipleFont	fontSize	ENIGMAFONT	int16_t	360	738	8	32	0	yes
+musicFont	efx	ENIGMAFONT	int16_t	12	12			12	yes
+musicFont	fontID	ENIGMAFONT	int16_t	365	1180	4	29	0	yes
+musicFont	fontSize	ENIGMAFONT	int16_t	378	2382	11	28	0	yes
+musicSpacingOptions	avoidColChords	MusicSpacingOptions	int16_t	5	5			5	yes
+musicSpacingOptions	avoidColClefs	MusicSpacingOptions	int16_t	378	378			378	yes
+musicSpacingOptions	avoidColLedgers	MusicSpacingOptions	int16_t	378	378			378	yes
+musicSpacingOptions	avoidColLyrics	MusicSpacingOptions	int16_t	376	376			376	yes
+musicSpacingOptions	avoidColNotes	MusicSpacingOptions	int16_t	378	378			378	yes
+musicSpacingOptions	avoidColSeconds	MusicSpacingOptions	int16_t	378	378			378	yes
+musicSpacingOptions	avoidColStems	MusicSpacingOptions	int16_t	106	106			106	yes
+musicSpacingOptions	avoidColUnisons	MusicSpacingOptions	int16_t	370	370			370	yes
+musicSpacingOptions	defaultAllotment	MusicSpacingOptions	int16_t	378	378	84	84	0	yes
+musicSpacingOptions	graceNoteManualPositioning	MusicSpacingOptions	int16_t	378	378			378	yes
+musicSpacingOptions	ignoreHidden	MusicSpacingOptions	int16_t	2	2			2	yes
+musicSpacingOptions	interpolateAllotments	MusicSpacingOptions	int16_t	378	378			378	yes
+musicSpacingOptions	layoutType	MusicSpacingOptions	int16_t	378	378			378	yes
+musicSpacingOptions	manualPositioning	MusicSpacingOptions	int16_t	378	378			378	yes
+musicSpacingOptions	maxWidth	MusicSpacingOptions	int16_t	378	378	1800	1800	0	yes
+musicSpacingOptions	minDistGrace	MusicSpacingOptions	int32_t	378	378	4	12	0	yes
+musicSpacingOptions	minDistTiedNotes	MusicSpacingOptions	int16_t	378	378	36	48	0	yes
+musicSpacingOptions	minDistance	MusicSpacingOptions	int16_t	378	378	6	12	0	yes
+musicSpacingOptions	minWidth	MusicSpacingOptions	int16_t	7	7	125	288	0	yes
+musicSpacingOptions	musFront	MusicSpacingOptions	int16_t	378	378	24	32	0	yes
+musicSpacingOptions	referenceDuration	MusicSpacingOptions	int32_t	378	378	1024	1024	0	yes
+musicSpacingOptions	referenceWidth	MusicSpacingOptions	int32_t	378	378	84	96	0	yes
+musicSpacingOptions	scalingFactor	MusicSpacingOptions	int32_t	378	378			378	yes
+musicSymbolOptions	augDot	MusicSymbolOptions	uint32_t	378	378	46	58530	0	yes
+musicSymbolOptions	backRepeatDot	MusicSymbolOptions	uint32_t	378	378	46	58530	0	yes
+musicSymbolOptions	chordDblFlat	MusicSymbolOptions	uint32_t	378	378	186	62689	0	yes
+musicSymbolOptions	chordDblSharp	MusicSymbolOptions	uint32_t	378	378	220	62688	0	yes
+musicSymbolOptions	chordFlat	MusicSymbolOptions	uint32_t	378	378	98	62684	0	yes
+musicSymbolOptions	chordNatural	MusicSymbolOptions	uint32_t	378	378	110	62686	0	yes
+musicSymbolOptions	chordSharp	MusicSymbolOptions	uint32_t	378	378	35	62687	0	yes
+musicSymbolOptions	dblFlat	MusicSymbolOptions	uint32_t	378	378	186	57956	0	yes
+musicSymbolOptions	dblSharp	MusicSymbolOptions	uint32_t	378	378	220	57955	0	yes
+musicSymbolOptions	dblWholeSlash	MusicSymbolOptions	uint32_t	378	378	218	58832	0	yes
+musicSymbolOptions	eightVaUp	MusicSymbolOptions	uint32_t	378	378	195	58641	0	yes
+musicSymbolOptions	eightVbDown	MusicSymbolOptions	uint32_t	378	378	195	58652	0	yes
+musicSymbolOptions	fifteenMaUp	MusicSymbolOptions	uint32_t	378	378	219	58645	0	yes
+musicSymbolOptions	fifteenMbDown	MusicSymbolOptions	uint32_t	378	378	96	58653	0	yes
+musicSymbolOptions	flag16Down	MusicSymbolOptions	uint32_t	378	378	82	57923	0	yes
+musicSymbolOptions	flag16Up	MusicSymbolOptions	uint32_t	378	378	114	57922	0	yes
+musicSymbolOptions	flag2Down	MusicSymbolOptions	uint32_t	378	378	239	57937	0	yes
+musicSymbolOptions	flag2Up	MusicSymbolOptions	uint32_t	378	378	75	57936	0	yes
+musicSymbolOptions	flagDown	MusicSymbolOptions	uint32_t	378	378	74	57921	0	yes
+musicSymbolOptions	flagStraightDown	MusicSymbolOptions	uint32_t	368	368	83	62481	0	yes
+musicSymbolOptions	flagStraightUp	MusicSymbolOptions	uint32_t	368	368	106	62479	0	yes
+musicSymbolOptions	flagUp	MusicSymbolOptions	uint32_t	378	378	106	57920	0	yes
+musicSymbolOptions	flat	MusicSymbolOptions	uint32_t	378	378	98	57952	0	yes
+musicSymbolOptions	forwardRepeatDot	MusicSymbolOptions	uint32_t	378	378	46	58530	0	yes
+musicSymbolOptions	halfSlash	MusicSymbolOptions	uint32_t	378	378	124	57604	0	yes
+musicSymbolOptions	keySigDblFlat	MusicSymbolOptions	uint32_t	378	378	186	57956	0	yes
+musicSymbolOptions	keySigDblSharp	MusicSymbolOptions	uint32_t	378	378	220	57955	0	yes
+musicSymbolOptions	keySigFlat	MusicSymbolOptions	uint32_t	378	378	98	57952	0	yes
+musicSymbolOptions	keySigNatural	MusicSymbolOptions	uint32_t	378	378	110	57953	0	yes
+musicSymbolOptions	keySigSharp	MusicSymbolOptions	uint32_t	378	378	35	57954	0	yes
+musicSymbolOptions	natural	MusicSymbolOptions	uint32_t	378	378	110	57953	0	yes
+musicSymbolOptions	noteheadDblWhole	MusicSymbolOptions	uint32_t	378	378	87	57504	0	yes
+musicSymbolOptions	noteheadHalf	MusicSymbolOptions	uint32_t	378	378	250	57507	0	yes
+musicSymbolOptions	noteheadQuarter	MusicSymbolOptions	uint32_t	378	378	207	57508	0	yes
+musicSymbolOptions	noteheadWhole	MusicSymbolOptions	uint32_t	378	378	119	57506	0	yes
+musicSymbolOptions	oneBarRepeat	MusicSymbolOptions	uint32_t	378	378	212	58624	0	yes
+musicSymbolOptions	parenDblFlat	MusicSymbolOptions	uint32_t	378	378	140	62937	0	yes
+musicSymbolOptions	parenDblSharp	MusicSymbolOptions	uint32_t	378	378	129	62936	0	yes
+musicSymbolOptions	parenFlat	MusicSymbolOptions	uint32_t	378	378	65	62933	0	yes
+musicSymbolOptions	parenNatural	MusicSymbolOptions	uint32_t	378	378	78	62934	0	yes
+musicSymbolOptions	parenSharp	MusicSymbolOptions	uint32_t	378	378	97	62935	0	yes
+musicSymbolOptions	quarterSlash	MusicSymbolOptions	uint32_t	378	378	243	57605	0	yes
+musicSymbolOptions	rest128th	MusicSymbolOptions	uint32_t	378	378	229	58602	0	yes
+musicSymbolOptions	rest16th	MusicSymbolOptions	uint32_t	378	378	197	58599	0	yes
+musicSymbolOptions	rest32nd	MusicSymbolOptions	uint32_t	378	378	168	58600	0	yes
+musicSymbolOptions	rest64th	MusicSymbolOptions	uint32_t	378	378	244	58601	0	yes
+musicSymbolOptions	restDblWhole	MusicSymbolOptions	uint32_t	378	378	227	58594	0	yes
+musicSymbolOptions	restDefMeas	MusicSymbolOptions	uint32_t	378	378	183	58595	0	yes
+musicSymbolOptions	restEighth	MusicSymbolOptions	uint32_t	378	378	228	58598	0	yes
+musicSymbolOptions	restHalf	MusicSymbolOptions	uint32_t	378	378	238	58596	0	yes
+musicSymbolOptions	restLonga	MusicSymbolOptions	uint32_t	378	378	221	57505	0	yes
+musicSymbolOptions	restQuarter	MusicSymbolOptions	uint32_t	378	378	206	58597	0	yes
+musicSymbolOptions	restWhole	MusicSymbolOptions	uint32_t	378	378	183	58595	0	yes
+musicSymbolOptions	sharp	MusicSymbolOptions	uint32_t	378	378	35	57954	0	yes
+musicSymbolOptions	slashBar	MusicSymbolOptions	uint32_t	378	378	213	58628	0	yes
+musicSymbolOptions	timeSigAbrvCommon	MusicSymbolOptions	uint32_t	378	378	99	57482	0	yes
+musicSymbolOptions	timeSigAbrvCommonParts	MusicSymbolOptions	uint32_t	378	378	99	57482	0	yes
+musicSymbolOptions	timeSigAbrvCut	MusicSymbolOptions	uint32_t	378	378	67	57483	0	yes
+musicSymbolOptions	timeSigAbrvCutParts	MusicSymbolOptions	uint32_t	378	378	67	57483	0	yes
+musicSymbolOptions	timeSigPlus	MusicSymbolOptions	uint32_t	378	378	43	57485	0	yes
+musicSymbolOptions	timeSigPlusParts	MusicSymbolOptions	uint32_t	378	378	43	57485	0	yes
+musicSymbolOptions	trillChar	MusicSymbolOptions	uint32_t	378	378	217	58726	0	yes
+musicSymbolOptions	twoBarRepeat	MusicSymbolOptions	uint32_t	378	378	199	58625	0	yes
+musicSymbolOptions	wholeSlash	MusicSymbolOptions	uint32_t	378	378	124	57604	0	yes
+musicSymbolOptions	wiggleChar	MusicSymbolOptions	uint32_t	378	378	126	60068	0	yes
+namePos	halign	DefStaffOrGroupNamePos	int16_t	376	376			376	yes
+namePos	horzOff	DefStaffOrGroupNamePos	int16_t	378	378	-424	-36	0	yes
+namePos	justify	DefStaffOrGroupNamePos	int16_t	376	376			376	yes
+namePos	vertOff	DefStaffOrGroupNamePos	int16_t	378	378	-20	-10	0	yes
+namePosAbbrv	halign	DefStaffOrGroupNamePos	int16_t	376	1854			1854	yes
+namePosAbbrv	halign	NAMEPOS	int16_t	376	1854			1854	yes
+namePosAbbrv	horzOff	DefStaffOrGroupNamePos	int16_t	378	1917	-336	-68	0	yes
+namePosAbbrv	horzOff	NAMEPOS	int16_t	378	1917	-336	-68	0	yes
+namePosAbbrv	indivPos	NAMEPOS	int16_t	48	234			234	yes
+namePosAbbrv	justify	DefStaffOrGroupNamePos	int16_t	376	1854			1854	yes
+namePosAbbrv	justify	NAMEPOS	int16_t	376	1854			1854	yes
+namePosAbbrv	vertOff	DefStaffOrGroupNamePos	int16_t	378	1887	-58	74	0	yes
+namePosAbbrv	vertOff	NAMEPOS	int16_t	378	1887	-58	74	0	yes
+namePosAbbrvStyle	halign	NAMEPOS	int16_t	251	1451			1451	yes
+namePosAbbrvStyle	horzOff	NAMEPOS	int16_t	251	1451	-76	-72	0	yes
+namePosAbbrvStyle	indivPos	NAMEPOS	int16_t	15	82			82	yes
+namePosAbbrvStyle	justify	NAMEPOS	int16_t	251	1451			1451	yes
+namePosAbbrvStyle	vertOff	NAMEPOS	int16_t	251	1451	-22	16	0	yes
+namePosFull	halign	NAMEPOS	int16_t	285	1479			1479	yes
+namePosFull	horzOff	NAMEPOS	int16_t	287	1545	-627	9	0	yes
+namePosFull	indivPos	NAMEPOS	int16_t	88	330			330	yes
+namePosFull	justify	NAMEPOS	int16_t	277	1463			1463	yes
+namePosFull	vertOff	NAMEPOS	int16_t	287	1511	-58	108	0	yes
+namePosFullStyle	halign	NAMEPOS	int16_t	251	1485			1485	yes
+namePosFullStyle	horzOff	NAMEPOS	int16_t	251	1485	-72	-72	0	yes
+namePosFullStyle	indivPos	NAMEPOS	int16_t	41	149			149	yes
+namePosFullStyle	justify	NAMEPOS	int16_t	251	1485			1485	yes
+namePosFullStyle	vertOff	NAMEPOS	int16_t	251	1485	-28	16	0	yes
+note	crossStaff	ENOTE	int32_t	5	358			358	yes
+note	downStemSecond	ENOTE	int32_t	65	851			851	yes
+note	freezeAcci	ENOTE	int32_t	14	224			224	yes
+note	harmAlt	ENOTE	int16_t	378	100352	-2	2	0	yes
+note	harmLev	ENOTE	int16_t	378	100352	-26	24	0	yes
+note	isValid	ENOTE	int32_t	378	100352			100352	yes
+note	parenAcci	ENOTE	int32_t	9	160			160	yes
+note	showAcci	ENOTE	int32_t	74	5007			5007	yes
+note	tieEnd	ENOTE	int32_t	48	717			717	yes
+note	tieStart	ENOTE	int32_t	15	634			634	yes
+note	upStemSecond	ENOTE	int32_t	65	851			851	yes
+noteAlter	enharmonic	NoteAlterBase	uint8_t[16]	5	574			574	yes
+noteAlter	fontID	NoteAlterBase	uint8_t[16]	5	99	12	12	0	yes
+noteAlter	noteID	NoteAlterBase	uint8_t[16]	5	650	1	5	0	yes
+noteAlter	nxdisp	NoteAlterBase	uint8_t[16]	1	29	-32	33	0	yes
+noteAlter	percent	NoteAlterBase	uint8_t[16]	5	650	100	100	0	yes
+noteFont	efx	ENIGMAFONT	int16_t	11	11			11	yes
+noteFont	fontID	ENIGMAFONT	int16_t	377	2754	1	32	0	yes
+noteFont	fontSize	ENIGMAFONT	int16_t	377	2993	11	25	0	yes
+noteRestOptions	doCrossOver	NoteRestOptions	int16_t	378	378			378	yes
+noteRestOptions	doShapeNotes	NoteRestOptions	int16_t	15	15			15	yes
+noteRestOptions	drawOutline	NoteRestOptions	int16_t	378	378			378	yes
+noteRestOptions	drop128thRest	NoteRestOptions	int16_t	359	359	-48	-48	0	yes
+noteRestOptions	drop64thRest	NoteRestOptions	int16_t	359	359	-24	-24	0	yes
+noteShapes	d	NoteShapes	uint32_t	377	641249	32	58862	0	yes
+noteShapes	h	NoteShapes	uint32_t	377	641249	32	62934	0	yes
+noteShapes	q	NoteShapes	uint32_t	377	641249	32	63232	0	yes
+noteShapes	w	NoteShapes	uint32_t	377	641249	32	58577	0	yes
+numberFont	efx	ENIGMAFONT	int16_t	33	33			33	yes
+numberFont	fontID	ENIGMAFONT	int16_t	378	378	1	25	0	yes
+numberFont	fontSize	ENIGMAFONT	int16_t	378	458	12	18	0	yes
+pageFormatOptions	adjustPageScope	PageFormatOptions	int16_t	96	96			96	yes
+pageFormatOptions	avoidSystemMarginCollisions	PageFormatOptions	int16_t	373	373			373	yes
+pageFormatParts	differentFirstSysMargin	PageFormatOptions	int16_t	378	378			378	yes
+pageFormatParts	facingPages	PageFormatOptions	int16_t	4	4			4	yes
+pageFormatParts	firstPageMarginTop	PageFormatOptions	int16_t	370	370	-144	-108	0	yes
+pageFormatParts	firstSysMarginDistance	PageFormatOptions	int16_t	10	10	-32	-16	0	yes
+pageFormatParts	firstSysMarginLeft	PageFormatOptions	int16_t	355	355	86	288	0	yes
+pageFormatParts	firstSysMarginTop	PageFormatOptions	int16_t	378	378	-550	-216	0	yes
+pageFormatParts	leftPageMarginBottom	PageFormatOptions	int16_t	378	378	72	180	0	yes
+pageFormatParts	leftPageMarginLeft	PageFormatOptions	int16_t	378	378	72	216	0	yes
+pageFormatParts	leftPageMarginRight	PageFormatOptions	int16_t	378	378	-216	-72	0	yes
+pageFormatParts	leftPageMarginTop	PageFormatOptions	int16_t	378	378	-184	-72	0	yes
+pageFormatParts	pageHeight	PageFormatOptions	int32_t	378	378	1584	3456	0	yes
+pageFormatParts	pagePercent	PageFormatOptions	int16_t	378	378	80	100	0	yes
+pageFormatParts	pageWidth	PageFormatOptions	int32_t	378	378	2016	3024	0	yes
+pageFormatParts	rawStaffHeight	PageFormatOptions	int16_t	378	378	1232	1536	0	yes
+pageFormatParts	rightPageMarginBottom	PageFormatOptions	int16_t	378	378	72	180	0	yes
+pageFormatParts	rightPageMarginLeft	PageFormatOptions	int16_t	378	378	72	216	0	yes
+pageFormatParts	rightPageMarginRight	PageFormatOptions	int16_t	378	378	-144	-72	0	yes
+pageFormatParts	rightPageMarginTop	PageFormatOptions	int16_t	378	378	-180	-72	0	yes
+pageFormatParts	sysDistanceBetween	PageFormatOptions	int16_t	373	373	-118	-10	0	yes
+pageFormatParts	sysMarginBottom	PageFormatOptions	int16_t	378	378	-236	-170	0	yes
+pageFormatParts	sysMarginTop	PageFormatOptions	int16_t	378	378	-104	-48	0	yes
+pageFormatParts	sysPercent	PageFormatOptions	int16_t	378	378	100	100	0	yes
+pageFormatScore	differentFirstSysMargin	PageFormatOptions	int16_t	372	372			372	yes
+pageFormatScore	firstPageMarginTop	PageFormatOptions	int16_t	1	1	-144	-144	0	yes
+pageFormatScore	firstSysMarginDistance	PageFormatOptions	int16_t	53	53	-348	-12	0	yes
+pageFormatScore	firstSysMarginLeft	PageFormatOptions	int16_t	334	334	32	468	0	yes
+pageFormatScore	firstSysMarginTop	PageFormatOptions	int16_t	375	375	-630	-60	0	yes
+pageFormatScore	leftPageMarginBottom	PageFormatOptions	int16_t	378	378	72	244	0	yes
+pageFormatScore	leftPageMarginLeft	PageFormatOptions	int16_t	378	378	124	432	0	yes
+pageFormatScore	leftPageMarginRight	PageFormatOptions	int16_t	378	378	-432	-90	0	yes
+pageFormatScore	leftPageMarginTop	PageFormatOptions	int16_t	378	378	-274	-90	0	yes
+pageFormatScore	pageHeight	PageFormatOptions	int32_t	378	378	2376	4896	0	yes
+pageFormatScore	pagePercent	PageFormatOptions	int16_t	378	378	89	100	0	yes
+pageFormatScore	pageWidth	PageFormatOptions	int32_t	378	378	1656	3168	0	yes
+pageFormatScore	rawStaffHeight	PageFormatOptions	int16_t	378	378	560	2352	0	yes
+pageFormatScore	rightPageMarginBottom	PageFormatOptions	int16_t	378	378	144	180	0	yes
+pageFormatScore	rightPageMarginLeft	PageFormatOptions	int16_t	378	378	144	288	0	yes
+pageFormatScore	rightPageMarginRight	PageFormatOptions	int16_t	378	378	-216	-144	0	yes
+pageFormatScore	rightPageMarginTop	PageFormatOptions	int16_t	378	378	-267	-144	0	yes
+pageFormatScore	sysDistanceBetween	PageFormatOptions	int16_t	336	336	-232	-10	0	yes
+pageFormatScore	sysMarginBottom	PageFormatOptions	int16_t	378	378	-308	-96	0	yes
+pageFormatScore	sysMarginLeft	PageFormatOptions	int16_t	118	118	3	968	0	yes
+pageFormatScore	sysMarginRight	PageFormatOptions	int16_t	7	7	-1370	-4	0	yes
+pageFormatScore	sysMarginTop	PageFormatOptions	int16_t	371	371	-432	-14	0	yes
+pageFormatScore	sysPercent	PageFormatOptions	int16_t	378	378	60	150	0	yes
+pageSpec	firstSystem	PageSpec	int16_t	378	5026	1	41	0	yes
+pageSpec	height	PageSpec	int32_t	378	5236	1584	4896	0	yes
+pageSpec	margBottom	PageSpec	int16_t	378	5236	72	244	0	yes
+pageSpec	margLeft	PageSpec	int16_t	378	5236	72	432	0	yes
+pageSpec	margRight	PageSpec	int16_t	378	5236	-432	-72	0	yes
+pageSpec	margTop	PageSpec	int16_t	378	5236	-274	-90	0	yes
+pageSpec	percent	PageSpec	int16_t	378	5236	80	100	0	yes
+pageSpec	scaleContentOnly	PageSpec	int16_t	378	5236			5236	yes
+pageSpec	width	PageSpec	int32_t	378	5236	1656	3168	0	yes
+pageTextAssign	block	PageTextAssign	int16_t	378	2408	1	285	0	yes
+pageTextAssign	endPage	PageTextAssign	int16_t	376	1736	1	16	0	yes
+pageTextAssign	hposLp	PageTextAssign	int16_t	376	1608			1608	yes
+pageTextAssign	hposPageEdge	PageTextAssign	int16_t	2	7			7	yes
+pageTextAssign	hposRp	PageTextAssign	int16_t	378	1899			1899	yes
+pageTextAssign	indRpPos	PageTextAssign	int16_t	314	1021			1021	yes
+pageTextAssign	oddEven	PageTextAssign	int16_t	5	10			10	yes
+pageTextAssign	postIt	PageTextAssign	int16_t	15	52			52	yes
+pageTextAssign	rightPgXdisp	PageTextAssign	int16_t	34	726	-144	8	0	yes
+pageTextAssign	rightPgYdisp	PageTextAssign	int16_t	309	1013	-120	68	0	yes
+pageTextAssign	startPage	PageTextAssign	int16_t	378	2408	1	16	0	yes
+pageTextAssign	vpos	PageTextAssign	int16_t	297	306			306	yes
+pageTextAssign	vposPageEdge	PageTextAssign	int16_t	2	7			7	yes
+pageTextAssign	xdisp	PageTextAssign	int16_t	252	1420	-390	1855	0	yes
+pageTextAssign	ydisp	PageTextAssign	int16_t	378	2924	-2737	244	0	yes
+partData	exceptFirstMeas	MeasNumbScorePartData	int16_t	333	338			338	yes
+partData	excludeOthers	MeasNumbScorePartData	int16_t	40	40			40	yes
+partData	incidence	MeasNumbScorePartData	int16_t	311	320	1	4	0	yes
+partData	leftMmBracketChar	MeasNumbScorePartData	uint32_t	15	24	40	40	0	yes
+partData	mmRestAlign	MeasNumbScorePartData	int16_t	241	250			250	yes
+partData	mmRestJustify	MeasNumbScorePartData	int16_t	241	250			250	yes
+partData	mmRestRange	MeasNumbScorePartData	int16_t	38	38			38	yes
+partData	mmRestRangeForce	MeasNumbScorePartData	int16_t	9	9			9	yes
+partData	mmRestXdisp	MeasNumbScorePartData	int16_t	115	115	-7	60	0	yes
+partData	mmRestYdisp	MeasNumbScorePartData	int16_t	360	369	-180	75	0	yes
+partData	multipleAlign	MeasNumbScorePartData	int16_t	4	4			4	yes
+partData	multipleJustify	MeasNumbScorePartData	int16_t	50	55			55	yes
+partData	multipleOf	MeasNumbScorePartData	int16_t	26	26			26	yes
+partData	multipleXdisp	MeasNumbScorePartData	int16_t	176	176	-7	60	0	yes
+partData	multipleYdisp	MeasNumbScorePartData	int16_t	360	369	-180	75	0	yes
+partData	rightMmBracketChar	MeasNumbScorePartData	uint32_t	15	24	41	41	0	yes
+partData	showOnBottom	MeasNumbScorePartData	int16_t	18	18			18	yes
+partData	showOnTop	MeasNumbScorePartData	int16_t	317	317			317	yes
+partData	startAlign	MeasNumbScorePartData	int16_t	4	4			4	yes
+partData	startJustify	MeasNumbScorePartData	int16_t	4	4			4	yes
+partData	startOfLine	MeasNumbScorePartData	int16_t	327	327			327	yes
+partData	startWith	MeasNumbScorePartData	int16_t	10	10	1	1	0	yes
+partData	startXdisp	MeasNumbScorePartData	int16_t	322	322	-7	60	0	yes
+partData	startYdisp	MeasNumbScorePartData	int16_t	360	369	-188	75	0	yes
+partDef	applyFormat	FCPartDefinition	int16_t	50	492			492	yes
+partDef	copies	FCPartDefinition	int16_t	378	2162	1	1	0	yes
+partDef	defaultNameGroup	FCPartDefinition	int16_t	25	28	1	256	0	yes
+partDef	defaultNameStaff	FCPartDefinition	int16_t	81	485	1	39	0	yes
+partDef	extractPart	FCPartDefinition	int16_t	230	1784			1784	yes
+partDef	nameID	FCPartDefinition	int16_t	378	2162	0	727	0	yes
+partDef	needsRecalc	FCPartDefinition	int16_t	230	1784			1784	yes
+partDef	partOrder	FCPartDefinition	uint16_t	378	2162	0	36	0	yes
+partDef	printPart	FCPartDefinition	int16_t	366	370			370	yes
+partDef	smartMusicInst	FCPartDefinition	int16_t	230	1784	-1	-1	0	yes
+partDef	useAsSmpInst	FCPartDefinition	int16_t	230	1784			1784	yes
+partGlobals	showTransposed	PartOptions	int16_t	378	1030			1030	yes
+partGlobals	studioViewIUlist	PartOptions	uint16_t	378	1069	65400	65400	0	yes
+percMapRef	mapFileDescID	PercMapRef	uint16_t	102	235	1	14	0	yes
+percussionNoteCode	noteCode	PercussionNoteCode	uint16_t	3	645	1	28	0	yes
+percussionNoteCode	noteID	PercussionNoteCode	uint16_t	3	645	1	2	0	yes
+percussionNoteInfo	closedNotehead	PercussionNoteInfo	uint32_t	378	308731	47	62929	0	yes
+percussionNoteInfo	dwholeNotehead	PercussionNoteInfo	uint32_t	378	308731	33	62936	0	yes
+percussionNoteInfo	halfNotehead	PercussionNoteInfo	uint32_t	378	308731	33	62936	0	yes
+percussionNoteInfo	harmLev	PercussionNoteInfo	int16_t	378	291213	-3	17	0	yes
+percussionNoteInfo	percNoteType	PercussionNoteInfo	uint16_t	378	308731	1	57555	0	yes
+percussionNoteInfo	wholeNotehead	PercussionNoteInfo	uint32_t	378	308731	33	62936	0	yes
+perfData	endAdd	PERFDATA	int16_t	2	795	-3008	488	0	yes
+perfData	noteID	PERFDATA	int16_t	2	1032	1	5	0	yes
+perfData	startAdd	PERFDATA	int16_t	2	555	-325	255	0	yes
+perfData	velocity	PERFDATA	int16_t	2	991	-49	58	0	yes
+pianoBraceBracketOptions	centerThickness	PianoBraceBracketOptions	int32_t	378	378			378	yes
+pianoBraceBracketOptions	defBracketPos	PianoBraceBracketOptions	int16_t	378	378	-12	-12	0	yes
+pianoBraceBracketOptions	endThickness	PianoBraceBracketOptions	int32_t	369	369			369	yes
+pianoBraceBracketOptions	innerTipX	PianoBraceBracketOptions	int32_t	378	378			378	yes
+pianoBraceBracketOptions	innerTipY	PianoBraceBracketOptions	int32_t	346	346			346	yes
+pianoBraceBracketOptions	innerWingX	PianoBraceBracketOptions	int32_t	41	41			41	yes
+pianoBraceBracketOptions	innerWingY	PianoBraceBracketOptions	int32_t	378	378			378	yes
+pianoBraceBracketOptions	outerTipX	PianoBraceBracketOptions	int32_t	378	378			378	yes
+pianoBraceBracketOptions	outerTipY	PianoBraceBracketOptions	int32_t	378	378			378	yes
+pianoBraceBracketOptions	outerWingX	PianoBraceBracketOptions	int32_t	337	337			337	yes
+pianoBraceBracketOptions	outerWingY	PianoBraceBracketOptions	int32_t	369	369			369	yes
+pianoBraceBracketOptions	width	PianoBraceBracketOptions	int32_t	378	378			378	yes
+playDefs	keyVelocities	PLAYDEFS	int16_t	376	376			376	yes
+playDefs	midiExpressions	PLAYDEFS	int16_t	377	377			377	yes
+playDefs	noteDurations	PLAYDEFS	int16_t	377	377			377	yes
+playDefs	resetRepeats	PLAYDEFS	int16_t	378	378			378	yes
+playDefs	scrollingPlayback	PLAYDEFS	int16_t	378	378			378	yes
+playDefs	sendPatchesBeforePlay	PLAYDEFS	int16_t	378	378			378	yes
+playDefs	tempoChanges	PLAYDEFS	int16_t	377	377			377	yes
+playDumpText	dataItems	PLAYDUMP	int16_t	32	267	3	3	0	yes
+playbackOptions	beatsPerMinute	PlaybackOptions	int16_t	378	378	64	124	0	yes
+playbackOptions	clickSourceType	PlaybackOptions	int16_t	310	310			310	yes
+playbackOptions	clickWhenRecording	PlaybackOptions	int16_t	378	378			378	yes
+playbackOptions	countOffBars	PlaybackOptions	int16_t	378	378	2	2	0	yes
+playbackOptions	countOffWhenRecording	PlaybackOptions	int16_t	378	378			378	yes
+playbackOptions	doPlaybackRepeats	PlaybackOptions	int16_t	378	378			378	yes
+playbackOptions	edusPerBeat	PlaybackOptions	int32_t	378	378	512	2048	0	yes
+playbackOptions	enMeas	PlaybackOptions	int16_t	378	378	32767	32767	0	yes
+playbackOptions	endPass	PlaybackOptions	int16_t	378	378	1	1	0	yes
+playbackOptions	playVelocity	PlaybackOptions	int16_t	378	378	64	76	0	yes
+playbackOptions	sendClickOff	PlaybackOptions	int16_t	378	378			378	yes
+playbackOptions	stMeas	PlaybackOptions	int16_t	378	378	1	1	0	yes
+playbackOptions	startMode	PlaybackOptions	int16_t	11	11			11	yes
+playbackOptions	startPass	PlaybackOptions	int16_t	378	378	1	1	0	yes
+playbackOptions	swingValue	PlaybackOptions	int16_t	24	24	10	10	0	yes
+playbackRoute	percMapRefID	PlaybackRoute	uint16_t	102	191	1	14	0	yes
+playbackRoute	soundUUID	PlaybackRoute	int64_t	300	1757			1757	yes
+playbackRoute	virtChannel	PlaybackRoute	int16_t	210	1508	1	105	0	yes
+printRecordCocoa	length	PrintRecordCocoa	uint32_t	10	10	1566	4909	0	yes
+range	endEdu	INSTUSED	int32_t	378	59976	2147483647	2147483647	0	yes
+range	endMeas	INSTUSED	int16_t	378	59976	32767	32767	0	yes
+range	startEdu	INSTUSED	int32_t	378	59976	0	0	0	yes
+range	startMeas	INSTUSED	int16_t	378	59976	1	1	0	yes
+repeatBack	action	RepeatBack	int16_t	3	3			3	yes
+repeatBack	actuate	RepeatBack	int16_t	36	36	2	2	0	yes
+repeatBack	topStaffOnly	RepeatBack	int16_t	33	33			33	yes
+repeatBack	trigger	RepeatBack	int16_t	3	3			3	yes
+repeatEndingStart	action	RepeatEndingStart	int16_t	33	33			33	yes
+repeatEndingStart	nextEnd	RepeatEndingStart	int16_t	33	33	18	18	0	yes
+repeatEndingStart	textLine	RepeatEndingStart	int16_t	33	66	24	24	0	yes
+repeatEndingStart	textPos	RepeatEndingStart	int16_t	33	66	24	24	0	yes
+repeatEndingStart	topStaffOnly	RepeatEndingStart	int16_t	33	66			66	yes
+repeatEndingStart	trigger	RepeatEndingStart	int16_t	33	66			66	yes
+repeatOptions	addPeriod	RepeatOptions	int16_t	375	375			375	yes
+repeatOptions	afterClefSpace	RepeatOptions	int32_t	378	378	64	64	0	yes
+repeatOptions	afterKeySpace	RepeatOptions	int32_t	378	378	48	48	0	yes
+repeatOptions	afterTimeSpace	RepeatOptions	int32_t	378	378	48	72	0	yes
+repeatOptions	backwardDotHPos	RepeatOptions	int32_t	378	378	10	13	0	yes
+repeatOptions	bracketEndAnchorThinLine	RepeatOptions	int16_t	160	160			160	yes
+repeatOptions	bracketEndInset	RepeatOptions	int32_t	2	2	12	12	0	yes
+repeatOptions	bracketHeight	RepeatOptions	int32_t	378	378	96	108	0	yes
+repeatOptions	bracketHookLen	RepeatOptions	int32_t	378	378	72	84	0	yes
+repeatOptions	bracketLineWidth	RepeatOptions	int16_t	378	378	108	384	0	yes
+repeatOptions	bracketTextHPos	RepeatOptions	int32_t	378	378	12	36	0	yes
+repeatOptions	bracketTextVPos	RepeatOptions	int32_t	378	378	12	30	0	yes
+repeatOptions	forwardDotHPos	RepeatOptions	int32_t	378	378	10	13	0	yes
+repeatOptions	lineSpace	RepeatOptions	int16_t	378	378	384	768	0	yes
+repeatOptions	lowerDotVPos	RepeatOptions	int32_t	346	346	-2	-2	0	yes
+repeatOptions	maxPasses	RepeatOptions	int16_t	378	378	20	20	0	yes
+repeatOptions	showOnStaffListNumber	RepeatOptions	int16_t	15	15	1	6	0	yes
+repeatOptions	showOnTopStaffOnly	RepeatOptions	int16_t	128	128			128	yes
+repeatOptions	thickLineWidth	RepeatOptions	int16_t	378	378	768	768	0	yes
+repeatOptions	thinLineWidth	RepeatOptions	int16_t	378	378	108	320	0	yes
+repeatOptions	upperDotVPos	RepeatOptions	int32_t	346	346	-2	-2	0	yes
+repeatOptions	wingStyle	RepeatOptions	int16_t	38	38			38	yes
+repeatStaffListParts	inst	FinVector<short>	short	130	1247	-1	26	0	yes
+repeatStaffListPartsOverride	inst	FinVector<short>	short	28	28	-1	-1	0	yes
+repeatStaffListScore	inst	FinVector<short>	short	130	1234	-1	36	0	yes
+repeatStaffListScoreOverride	inst	FinVector<short>	short	3	3	5	32	0	yes
+scoreData	exceptFirstMeas	MeasNumbScorePartData	int16_t	296	296			296	yes
+scoreData	excludeOthers	MeasNumbScorePartData	int16_t	128	137			137	yes
+scoreData	incidence	MeasNumbScorePartData	int16_t	331	340	1	1	0	yes
+scoreData	leftMmBracketChar	MeasNumbScorePartData	uint32_t	4	4	40	91	0	yes
+scoreData	mmRestAlign	MeasNumbScorePartData	int16_t	241	250			250	yes
+scoreData	mmRestJustify	MeasNumbScorePartData	int16_t	241	250			250	yes
+scoreData	mmRestRange	MeasNumbScorePartData	int16_t	11	11			11	yes
+scoreData	mmRestRangeForce	MeasNumbScorePartData	int16_t	6	6			6	yes
+scoreData	mmRestXdisp	MeasNumbScorePartData	int16_t	112	112	-7	60	0	yes
+scoreData	mmRestYdisp	MeasNumbScorePartData	int16_t	360	369	-420	75	0	yes
+scoreData	multipleAlign	MeasNumbScorePartData	int16_t	46	46			46	yes
+scoreData	multipleJustify	MeasNumbScorePartData	int16_t	92	97			97	yes
+scoreData	multipleOf	MeasNumbScorePartData	int16_t	68	77			77	yes
+scoreData	multipleXdisp	MeasNumbScorePartData	int16_t	186	186	-24	60	0	yes
+scoreData	multipleYdisp	MeasNumbScorePartData	int16_t	360	369	-420	75	0	yes
+scoreData	rightMmBracketChar	MeasNumbScorePartData	uint32_t	4	4	41	93	0	yes
+scoreData	showOnBottom	MeasNumbScorePartData	int16_t	59	68			68	yes
+scoreData	showOnTop	MeasNumbScorePartData	int16_t	280	280			280	yes
+scoreData	startJustify	MeasNumbScorePartData	int16_t	5	5			5	yes
+scoreData	startOfLine	MeasNumbScorePartData	int16_t	277	277			277	yes
+scoreData	startWith	MeasNumbScorePartData	int16_t	16	16	1	1	0	yes
+scoreData	startXdisp	MeasNumbScorePartData	int16_t	347	356	-16	60	0	yes
+scoreData	startYdisp	MeasNumbScorePartData	int16_t	360	369	-232	75	0	yes
+scoreData	useMultipleEncl	MeasNumbScorePartData	int16_t	4	4			4	yes
+scoreData	useStartEncl	MeasNumbScorePartData	int16_t	3	3			3	yes
+scoreManagerOptions	scoreOrder	ScoreManagerOptions	int16_t	367	367	-1	2	0	yes
+secBeamBreak	beamThrough	SecBeamBreak	uint8_t	1	1			1	yes
+secBeamBreak	do1024th	SecBeamBreak	uint8_t	1	1			1	yes
+secBeamBreak	do128th	SecBeamBreak	uint8_t	1	1			1	yes
+secBeamBreak	do16th	SecBeamBreak	uint8_t	1	1			1	yes
+secBeamBreak	do2048th	SecBeamBreak	uint8_t	1	1			1	yes
+secBeamBreak	do256th	SecBeamBreak	uint8_t	1	1			1	yes
+secBeamBreak	do32nd	SecBeamBreak	uint8_t	1	1			1	yes
+secBeamBreak	do4096th	SecBeamBreak	uint8_t	1	1			1	yes
+secBeamBreak	do512th	SecBeamBreak	uint8_t	1	1			1	yes
+secBeamBreak	do64th	SecBeamBreak	uint8_t	1	1			1	yes
+separatesTextRepeat	id	SEPARATES_TextRepeat	int16_t	3	3	30	30	0	yes
+separatesTextRepeat	instno	SEPARATES_TextRepeat	int16_t	3	3	1	1	0	yes
+separatesTextRepeat	x1add	SEPARATES_TextRepeat	int32_t	3	3	-693	-673	0	yes
+separatesTextRepeat	y1add	SEPARATES_TextRepeat	int32_t	3	3	-175	-163	0	yes
+shapeData	data	SHAPEDATA	int32_t	378	3149448	-2147483648	2147483647	0	yes
+shapeDef	dataList	SHAPEDEF	int16_t	378	38704	1	443	0	yes
+shapeDef	instList	SHAPEDEF	int16_t	378	38688	1	443	0	yes
+shapeDef	shapeType	SHAPEDEF	int16_t	378	14756			14756	yes
+shapeExprDef	breakMmRest	ShapeExprDef	int16_t	44	48			48	yes
+shapeExprDef	categoryID	ShapeExprDef	int16_t	365	4544	2	25	0	yes
+shapeExprDef	execShape	ShapeExprDef	int16_t	14	28	1	22	0	yes
+shapeExprDef	horzExprAlign	ShapeExprDef	int16_t	351	1071			1071	yes
+shapeExprDef	horzMeasExprAlign	ShapeExprDef	int16_t	365	4544			4544	yes
+shapeExprDef	masterShape	ShapeExprDef	int16_t	365	4544			4544	yes
+shapeExprDef	noHorzStretch	ShapeExprDef	int16_t	363	1931			1931	yes
+shapeExprDef	playType	ShapeExprDef	int16_t	76	94			94	yes
+shapeExprDef	shapeDef	ShapeExprDef	int16_t	365	4544	0	183	0	yes
+shapeExprDef	useCategoryFonts	ShapeExprDef	int16_t	52	443			443	yes
+shapeExprDef	useCategoryPos	ShapeExprDef	int16_t	64	688			688	yes
+shapeExprDef	value	ShapeExprDef	int16_t	62	66	1024	1024	0	yes
+shapeExprDef	vertMeasExprAlign	ShapeExprDef	int16_t	363	4492			4492	yes
+shapeExprDef	yAdjustBaseline	ShapeExprDef	int16_t	64	340	-48	50	0	yes
+shapeExprDef	yAdjustEntry	ShapeExprDef	int16_t	12	288	24	38	0	yes
+shapeGraphicAssign	bottom	TGRAPHIC	int32_t	5	25	-1867	-271	0	yes
+shapeGraphicAssign	displayType	TGRAPHIC	int16_t	5	25			25	yes
+shapeGraphicAssign	fDescID	TGRAPHIC	int16_t	5	25	9	13	0	yes
+shapeGraphicAssign	fixedPerc	TGRAPHIC	int16_t	5	25			25	yes
+shapeGraphicAssign	halign	TGRAPHIC	int16_t	5	25			25	yes
+shapeGraphicAssign	height	TGRAPHIC	int32_t	5	25	22	1594	0	yes
+shapeGraphicAssign	left	TGRAPHIC	int32_t	5	25	501	723	0	yes
+shapeGraphicAssign	origHeight	TGRAPHIC	int16_t	5	25	22	1594	0	yes
+shapeGraphicAssign	origWidth	TGRAPHIC	int16_t	5	25	18	1937	0	yes
+shapeGraphicAssign	posFrom	TGRAPHIC	int16_t	5	25			25	yes
+shapeGraphicAssign	savedRecord	TGRAPHIC	int16_t	5	25			25	yes
+shapeGraphicAssign	valign	TGRAPHIC	int16_t	5	25			25	yes
+shapeGraphicAssign	version	TGRAPHIC	int16_t	5	25	256	256	0	yes
+shapeGraphicAssign	width	TGRAPHIC	int32_t	5	25	18	1937	0	yes
+shapeList	instruct	SHAPELIST	int32_t	378	945886			945886	yes
+shapeNote	arrangedByPitch	NoteShapesList	uint8_t	66	76			76	yes
+shapeNoteStyle	arrangedByPitch	NoteShapesList	uint8_t	267	4819			4819	yes
+slurConnectStyle	connectIndex	SSENTCNCTSTYLE	int16_t	378	10476			10476	yes
+slurConnectStyle	xOffset	SSENTCNCTSTYLE	int16_t	378	5292	-24	24	0	yes
+slurConnectStyle	yOffset	SSENTCNCTSTYLE	int16_t	378	10520	-48	48	0	yes
+slurControlStyle	height	SSCTLPTSTYLE	int16_t	378	1512	16	80	0	yes
+slurControlStyle	inset	SSCTLPTSTYLE	int16_t	378	1512	307	614	0	yes
+slurControlStyle	span	SSCTLPTSTYLE	int16_t	378	1512	36	1152	0	yes
+smartShape	endLyricNum	SmartShape	int16_t	42	2778	-2	2	0	yes
+smartShape	endLyricTag	SmartShape	int16_t	42	2778			2778	yes
+smartShape	entryBased	SmartShape	int32_t	41	717			717	yes
+smartShape	lineStyleID	SmartShape	int16_t	31	497	1	38	0	yes
+smartShape	makeHorz	SmartShape	int32_t	52	4087			4087	yes
+smartShape	noPushEndStart	SmartShape	int32_t	1	3			3	yes
+smartShape	rotate	SmartShape	int32_t	41	717			717	yes
+smartShape	shapeType	SmartShape	int16_t	52	4821			4821	yes
+smartShape	startLyricNum	SmartShape	int16_t	42	3252	1	2	0	yes
+smartShape	startLyricTag	SmartShape	int16_t	42	3252			3252	yes
+smartShape	yBreakType	SmartShape	int32_t	14	580			580	yes
+smartShapeEntryMark	shapeNum	SmartShapeEntryMark	uint16_t	50	7914	1	312	0	yes
+smartShapeMeasMark	centerShapeNum	SmartShapeMeasMark	uint16_t	7	107	1	17	0	yes
+smartShapeMeasMark	shapeNum	SmartShapeMeasMark	uint16_t	52	5245	1	313	0	yes
+smartShapeOptions	articAvoidSlurAmt	SmartShapeOptions	int16_t	143	143	4	8	0	yes
+smartShapeOptions	crescHeight	SmartShapeOptions	int16_t	378	378	36	36	0	yes
+smartShapeOptions	crescHorizontal	SmartShapeOptions	int16_t	378	378			378	yes
+smartShapeOptions	crescLineWidth	SmartShapeOptions	int16_t	378	378	108	256	0	yes
+smartShapeOptions	guitarBendGenText	SmartShapeOptions	int16_t	378	378			378	yes
+smartShapeOptions	guitarBendHideBendTo	SmartShapeOptions	int16_t	378	378			378	yes
+smartShapeOptions	guitarBendUseFull	SmartShapeOptions	int16_t	378	378			378	yes
+smartShapeOptions	guitarBendUseParens	SmartShapeOptions	int16_t	378	378			378	yes
+smartShapeOptions	hookLength	SmartShapeOptions	int16_t	378	378	12	18	0	yes
+smartShapeOptions	maxSlurAngle	SmartShapeOptions	int16_t	378	378	4500	4500	0	yes
+smartShapeOptions	maxSlurLift	SmartShapeOptions	int32_t	378	378	1536	2304	0	yes
+smartShapeOptions	maxSlurStretch	SmartShapeOptions	int32_t	378	378	1536	1536	0	yes
+smartShapeOptions	maxSlurStretchPercent	SmartShapeOptions	int16_t	378	378	1500	1500	0	yes
+smartShapeOptions	maximumShortHairpinLength	SmartShapeOptions	int16_t	196	196	250	250	0	yes
+smartShapeOptions	shortHairpinOpeningWidth	SmartShapeOptions	int16_t	196	196	26	36	0	yes
+smartShapeOptions	slurAcciPadding	SmartShapeOptions	int16_t	378	378	3	5	0	yes
+smartShapeOptions	slurAvoidAccidentals	SmartShapeOptions	int16_t	378	378			378	yes
+smartShapeOptions	slurAvoidStaffLines	SmartShapeOptions	int16_t	378	378			378	yes
+smartShapeOptions	slurAvoidStaffLinesAmt	SmartShapeOptions	int16_t	378	378	8	8	0	yes
+smartShapeOptions	slurBreakVertAdj	SmartShapeOptions	int16_t	378	378	6	8	0	yes
+smartShapeOptions	slurDoStretchFirst	SmartShapeOptions	int16_t	376	376			376	yes
+smartShapeOptions	slurLeftBreakHorzAdj	SmartShapeOptions	int16_t	378	378	-8	-6	0	yes
+smartShapeOptions	slurPadding	SmartShapeOptions	int16_t	378	378	18	18	0	yes
+smartShapeOptions	slurStretchByPercent	SmartShapeOptions	int16_t	378	378			378	yes
+smartShapeOptions	slurSymmetry	SmartShapeOptions	int16_t	378	378	8500	8500	0	yes
+smartShapeOptions	slurThicknessCp1Y	SmartShapeOptions	int16_t	378	378	6	14	0	yes
+smartShapeOptions	slurThicknessCp2Y	SmartShapeOptions	int16_t	378	378	6	9	0	yes
+smartShapeOptions	smartDashOff	SmartShapeOptions	int32_t	378	378	18	18	0	yes
+smartShapeOptions	smartDashOn	SmartShapeOptions	int32_t	378	378	18	18	0	yes
+smartShapeOptions	smartLineWidth	SmartShapeOptions	int16_t	378	378	115	256	0	yes
+smartShapeOptions	smartSlurTipWidth	SmartShapeOptions	int32_t	113	113			113	yes
+smartShapeOptions	ssLineStyleCmpCustom	SmartShapeOptions	uint16_t	378	378	1	79	0	yes
+smartShapeOptions	ssLineStyleCmpGlissando	SmartShapeOptions	uint16_t	378	378	1	20	0	yes
+smartShapeOptions	ssLineStyleCmpTabBendCurve	SmartShapeOptions	uint16_t	378	378	3	4	0	yes
+smartShapeOptions	ssLineStyleCmpTabSlide	SmartShapeOptions	uint16_t	378	378	2	3	0	yes
+smartShapeOptions	useEngraverSlurs	SmartShapeOptions	int16_t	378	378			378	yes
+smpOptions	includeMusFile	SMP_OPTIONS	int16_t	378	378			378	yes
+smpOptions	isAssessable	SMP_OPTIONS	int16_t	378	378			378	yes
+smpOptions	soloInst	SMP_OPTIONS	int16_t	378	378	-1	-1	0	yes
+smpOptions	soloStaff	SMP_OPTIONS	int16_t	378	378	-1	-1	0	yes
+solidParams	lineWidth	SSLINESTYLE_SOLID_PARAMS	int16_t	378	6106	108	256	0	yes
+ssLineStyle	centerAbbrRawTextID	SSLINESTYLE	int16_t	378	385	2	64	0	yes
+ssLineStyle	centerFullRawTextID	SSLINESTYLE	int16_t	378	3950	1	238	0	yes
+ssLineStyle	charParams	SSLINESTYLE	int16_t	378	6234			6234	yes
+ssLineStyle	dashedParams	SSLINESTYLE	int16_t	374	5347			5347	yes
+ssLineStyle	leftContRawTextID	SSLINESTYLE	int16_t	370	4376	10	108	0	yes
+ssLineStyle	leftStartRawTextID	SSLINESTYLE	int16_t	378	8035	3	239	0	yes
+ssLineStyle	lineAfterLeftContText	SSLINESTYLE	int16_t	371	4371			4371	yes
+ssLineStyle	lineAfterLeftStartText	SSLINESTYLE	int16_t	378	7496			7496	yes
+ssLineStyle	lineBeforeRightEndText	SSLINESTYLE	int16_t	371	4405			4405	yes
+ssLineStyle	lineCapEndArrowID	SSLINESTYLE	int16_t	378	1917	1	214	0	yes
+ssLineStyle	lineCapEndHookLength	SSLINESTYLE	int16_t	378	2635	-1536	1536	0	yes
+ssLineStyle	lineCapEndType	SSLINESTYLE	int16_t	378	4560			4560	yes
+ssLineStyle	lineCapStartArrowID	SSLINESTYLE	int16_t	378	1975	27	244	0	yes
+ssLineStyle	lineCapStartHookLength	SSLINESTYLE	int16_t	378	1482	1024	1536	0	yes
+ssLineStyle	lineCapStartType	SSLINESTYLE	int16_t	378	3706			3706	yes
+ssLineStyle	lineContX	SSLINESTYLE	int16_t	370	4369	4	5	0	yes
+ssLineStyle	lineEndX	SSLINESTYLE	int16_t	1	12	8	43	0	yes
+ssLineStyle	lineEndY	SSLINESTYLE	int16_t	3	68	-12	18	0	yes
+ssLineStyle	lineStartX	SSLINESTYLE	int16_t	373	5363	4	43	0	yes
+ssLineStyle	lineStartY	SSLINESTYLE	int16_t	3	68	-12	18	0	yes
+ssLineStyle	lineStyle	SSLINESTYLE	int16_t	378	17753			17753	yes
+ssLineStyle	makeHorz	SSLINESTYLE	int16_t	378	15700			15700	yes
+ssLineStyle	rightEndRawTextID	SSLINESTYLE	int16_t	373	4774	4	109	0	yes
+ssLineStyle	solidParams	SSLINESTYLE	int16_t	378	6106			6106	yes
+staffAssignStaffListScore	inst	FinVector<short>	short	30	120	1	6	0	yes
+staffGroup	abbrvHAlign	StaffGroup	int16_t	23	43			43	yes
+staffGroup	abbrvID	StaffGroup	int16_t	146	474	3	723	0	yes
+staffGroup	abbrvIndivPos	StaffGroup	int16_t	29	60			60	yes
+staffGroup	abbrvJustify	StaffGroup	int16_t	23	43			43	yes
+staffGroup	abbrvXadj	StaffGroup	int16_t	29	60	-343	-30	0	yes
+staffGroup	abbrvYadj	StaffGroup	int16_t	12	13	-10	6	0	yes
+staffGroup	barline	StaffGroup	int16_t	70	166			166	yes
+staffGroup	endInst	StaffGroup	int16_t	250	990	1	39	0	yes
+staffGroup	endMeas	StaffGroup	int16_t	250	990	6	32767	0	yes
+staffGroup	fullHAlign	StaffGroup	int16_t	60	115			115	yes
+staffGroup	fullID	StaffGroup	int16_t	184	753	2	722	0	yes
+staffGroup	fullIndivPos	StaffGroup	int16_t	68	140			140	yes
+staffGroup	fullJustify	StaffGroup	int16_t	60	115			115	yes
+staffGroup	fullXadj	StaffGroup	int16_t	241	898	-623	-24	0	yes
+staffGroup	fullYadj	StaffGroup	int16_t	33	56	-8	7	0	yes
+staffGroup	groupBarlineStyle	StaffGroup	int16_t	220	750			750	yes
+staffGroup	hideName	StaffGroup	int16_t	118	345			345	yes
+staffGroup	optimize	StaffGroup	int16_t	179	383			383	yes
+staffGroup	startInst	StaffGroup	int16_t	250	990	1	38	0	yes
+staffGroup	startMeas	StaffGroup	int16_t	250	990	1	1	0	yes
+staffOptions	autoAdjustStaffSepar	StaffOptions	int16_t	163	163			163	yes
+staffOptions	groupNameAbbrvPos	StaffOptions	int16_t	378	378			378	yes
+staffOptions	groupNameFullPos	StaffOptions	int16_t	378	378			378	yes
+staffOptions	namePos	StaffOptions	int16_t	378	378			378	yes
+staffOptions	namePosAbbrv	StaffOptions	int16_t	378	378			378	yes
+staffOptions	staffSeparIncr	StaffOptions	int32_t	378	378	24	72	0	yes
+staffOptions	staffSeparation	StaffOptions	int32_t	378	378	-320	-210	0	yes
+staffSize	staffPercent	StaffSize	int16_t	7	46	75	75	0	yes
+staffSpec	abbrvName	StaffSpecBase	int16_t	123	1229	3	549	0	yes
+staffSpec	altSlashDots	StaffSpecBase	int16_t	18	18			18	yes
+staffSpec	autoNum	StaffSpecBase	int16_t	14	38			38	yes
+staffSpec	blankMeasure	StaffSpecBase	int16_t	29	35			35	yes
+staffSpec	botBarlineOffset	StaffSpecBase	int16_t	378	383	-48	-24	0	yes
+staffSpec	botRepeatDotOff	StaffSpecBase	int8_t	378	2444	-7	-5	0	yes
+staffSpec	breakTabLinesAtNotes	StaffSpecBase	int16_t	99	99			99	yes
+staffSpec	customStaff	StaffSpecBase	int16_t	378	383			383	yes
+staffSpec	defaultClef	StaffSpecBase	int8_t	259	928	1	16	0	yes
+staffSpec	dwRestOffset	StaffSpecBase	int8_t	378	2444	-5	-4	0	yes
+staffSpec	fretInstID	StaffSpecBase	uint16_t	111	111	1	30	0	yes
+staffSpec	fullName	StaffSpecBase	int16_t	213	1520	2	548	0	yes
+staffSpec	hRestOffset	StaffSpecBase	int8_t	378	2444	-4	-4	0	yes
+staffSpec	hasStyles	StaffSpecBase	int16_t	169	494			494	yes
+staffSpec	hideBarlines	StaffSpecBase	int16_t	5	5			5	yes
+staffSpec	hideClefs	StaffSpecBase	int16_t	378	383			383	yes
+staffSpec	hideDots	StaffSpecBase	int16_t	13	13			13	yes
+staffSpec	hideKeySigs	StaffSpecBase	int16_t	378	532			532	yes
+staffSpec	hideMeasNums	StaffSpecBase	int16_t	378	1571			1571	yes
+staffSpec	hideRepeats	StaffSpecBase	int16_t	378	1050			1050	yes
+staffSpec	hideRests	StaffSpecBase	int16_t	8	8			8	yes
+staffSpec	hideRptBars	StaffSpecBase	int16_t	378	383			383	yes
+staffSpec	hideStems	StaffSpecBase	int16_t	13	13			13	yes
+staffSpec	hideStfNameInScore	StaffSpecBase	int16_t	35	48			48	yes
+staffSpec	hideTies	StaffSpecBase	int16_t	13	13			13	yes
+staffSpec	hideTimeSigs	StaffSpecBase	int16_t	30	271			271	yes
+staffSpec	hideTimeSigsInParts	StaffSpecBase	int16_t	2	2			2	yes
+staffSpec	hideTuplets	StaffSpecBase	int16_t	3	3			3	yes
+staffSpec	instUuid	StaffSpecBase	int64_t	378	2444			2444	yes
+staffSpec	lineSpace	StaffSpecBase	int32_t	378	2444	24	48	0	yes
+staffSpec	noKey	StaffSpecBase	int16_t	378	378			378	yes
+staffSpec	notationStyle	StaffSpecBase	int16_t	123	213			213	yes
+staffSpec	noteFont	StaffSpecBase	int16_t	287	1519			1519	yes
+staffSpec	otherRestOffset	StaffSpecBase	int8_t	378	2444	-4	-4	0	yes
+staffSpec	redisplayLayerAccis	StaffSpecBase	int16_t	50	173			173	yes
+staffSpec	showNameParts	StaffSpecBase	int16_t	3	17			17	yes
+staffSpec	showNoteColors	StaffSpecBase	int16_t	10	15			15	yes
+staffSpec	showTabClefAllSys	StaffSpecBase	int16_t	2	3			3	yes
+staffSpec	staffLines	StaffSpecBase	int16_t	373	2061	4	6	0	yes
+staffSpec	stemDir	StaffSpecBase	int16_t	378	396			396	yes
+staffSpec	stemReversal	StaffSpecBase	int16_t	378	2444	-4	-4	0	yes
+staffSpec	stemStartFromStaff	StaffSpecBase	int16_t	18	18			18	yes
+staffSpec	stemsFixedEnd	StaffSpecBase	int16_t	18	18			18	yes
+staffSpec	stemsFixedStart	StaffSpecBase	int16_t	18	18			18	yes
+staffSpec	topBarlineOffset	StaffSpecBase	int16_t	378	383	24	48	0	yes
+staffSpec	topRepeatDotOff	StaffSpecBase	int8_t	378	2444	-3	-1	0	yes
+staffSpec	transposedClef	StaffSpecBase	int8_t	231	759	1	16	0	yes
+staffSpec	useAutoNum	StaffSpecBase	int16_t	172	392			392	yes
+staffSpec	useNoteFont	StaffSpecBase	int16_t	25	35			35	yes
+staffSpec	useNoteShapes	StaffSpecBase	int16_t	10	20			20	yes
+staffSpec	useTabLetters	StaffSpecBase	int16_t	5	5			5	yes
+staffSpec	vertStemEndOffDown	StaffSpecBase	int32_t	13	13	-7360	-6144	0	yes
+staffSpec	vertStemEndOffUp	StaffSpecBase	int32_t	18	18	6144	8000	0	yes
+staffSpec	vertStemStartOffDown	StaffSpecBase	int32_t	18	18	-2240	-1536	0	yes
+staffSpec	vertStemStartOffUp	StaffSpecBase	int32_t	18	18	1536	2240	0	yes
+staffSpec	vertTabNumOff	StaffSpecBase	int32_t	378	2432	-1024	-768	0	yes
+staffSpec	wRestOffset	StaffSpecBase	int8_t	378	2444	-6	-4	0	yes
+staffStyle	abbrvName	StaffSpecBase	int16_t	15	75	83	328	0	yes
+staffStyle	addToMenu	StaffStyle	int16_t	378	8339			8339	yes
+staffStyle	altHideArtics	StaffSpecBase	int16_t	378	1923			1923	yes
+staffStyle	altHideExpressions	StaffSpecBase	int16_t	378	1260			1260	yes
+staffStyle	altHideLyrics	StaffSpecBase	int16_t	378	1876			1876	yes
+staffStyle	altHideOtherArtics	StaffSpecBase	int16_t	378	1924			1924	yes
+staffStyle	altHideOtherExpressions	StaffSpecBase	int16_t	378	1800			1800	yes
+staffStyle	altHideOtherLyrics	StaffSpecBase	int16_t	378	1924			1924	yes
+staffStyle	altHideOtherNotes	StaffSpecBase	int16_t	378	1924			1924	yes
+staffStyle	altHideOtherSmartShapes	StaffSpecBase	int16_t	378	1924			1924	yes
+staffStyle	altHideSmartShapes	StaffSpecBase	int16_t	378	3380			3380	yes
+staffStyle	altLayer	StaffSpecBase	int16_t	376	747	3	3	0	yes
+staffStyle	altNotation	StaffSpecBase	int16_t	378	3794			3794	yes
+staffStyle	altRhythmStemsUp	StaffSpecBase	int16_t	12	12			12	yes
+staffStyle	altSlashDots	StaffSpecBase	int16_t	360	740			740	yes
+staffStyle	blankMeasure	StaffSpecBase	int16_t	376	1128			1128	yes
+staffStyle	botBarlineOffset	StaffSpecBase	int16_t	378	756	-48	-24	0	yes
+staffStyle	botRepeatDotOff	StaffSpecBase	int8_t	378	8339	-5	-5	0	yes
+staffStyle	copyable	StaffStyle	int16_t	378	4195			4195	yes
+staffStyle	customStaff	StaffSpecBase	int16_t	378	756			756	yes
+staffStyle	dwRestOffset	StaffSpecBase	int8_t	378	8339	-5	-4	0	yes
+staffStyle	fullName	StaffSpecBase	int16_t	82	386	82	368	0	yes
+staffStyle	hRestOffset	StaffSpecBase	int8_t	378	8339	-4	-4	0	yes
+staffStyle	hideBarlines	StaffSpecBase	int16_t	373	382			382	yes
+staffStyle	hideChords	StaffSpecBase	int16_t	378	1136			1136	yes
+staffStyle	hideClefs	StaffSpecBase	int16_t	11	11			11	yes
+staffStyle	hideFretboards	StaffSpecBase	int16_t	378	1102			1102	yes
+staffStyle	hideKeySigs	StaffSpecBase	int16_t	10	10			10	yes
+staffStyle	hideMeasNums	StaffSpecBase	int16_t	11	11			11	yes
+staffStyle	hideMode	StaffSpecBase	int16_t	378	739			739	yes
+staffStyle	hideRepeats	StaffSpecBase	int16_t	10	10			10	yes
+staffStyle	hideRptBars	StaffSpecBase	int16_t	10	10			10	yes
+staffStyle	hideStems	StaffSpecBase	int16_t	377	377			377	yes
+staffStyle	hideStfNameInScore	StaffSpecBase	int16_t	11	11			11	yes
+staffStyle	hideTimeSigs	StaffSpecBase	int16_t	5	5			5	yes
+staffStyle	horzStemOffDown	StaffSpecBase	int32_t	12	24	-640	-640	0	yes
+staffStyle	horzStemOffUp	StaffSpecBase	int32_t	12	24	640	704	0	yes
+staffStyle	instUuid	StaffSpecBase	int64_t	378	8339			8339	yes
+staffStyle	lineSpace	StaffSpecBase	int32_t	378	8339	24	24	0	yes
+staffStyle	noKey	StaffSpecBase	int16_t	378	378			378	yes
+staffStyle	noteFont	StaffSpecBase	int16_t	377	1474			1474	yes
+staffStyle	otherRestOffset	StaffSpecBase	int8_t	378	8339	-4	-4	0	yes
+staffStyle	rbarBreak	StaffSpecBase	int16_t	201	201			201	yes
+staffStyle	showTabClefAllSys	StaffSpecBase	int16_t	13	35			35	yes
+staffStyle	staffLines	StaffSpecBase	int16_t	378	7583	0	5	0	yes
+staffStyle	stemDir	StaffSpecBase	int16_t	12	48			48	yes
+staffStyle	stemReversal	StaffSpecBase	int16_t	378	8339	-4	-4	0	yes
+staffStyle	stemStartFromStaff	StaffSpecBase	int16_t	12	12			12	yes
+staffStyle	stemsFixedEnd	StaffSpecBase	int16_t	14	50			50	yes
+staffStyle	stemsFixedStart	StaffSpecBase	int16_t	12	36			36	yes
+staffStyle	topBarlineOffset	StaffSpecBase	int16_t	378	756	24	48	0	yes
+staffStyle	topRepeatDotOff	StaffSpecBase	int8_t	378	8339	-3	-3	0	yes
+staffStyle	useNoteFont	StaffSpecBase	int16_t	378	1748			1748	yes
+staffStyle	useNoteShapes	StaffSpecBase	int16_t	377	1468			1468	yes
+staffStyle	vertStemEndOffDown	StaffSpecBase	int32_t	14	38	-7360	-3072	0	yes
+staffStyle	vertStemEndOffUp	StaffSpecBase	int32_t	12	48	6400	7360	0	yes
+staffStyle	vertStemStartOffDown	StaffSpecBase	int32_t	12	24	-1472	-1280	0	yes
+staffStyle	vertStemStartOffUp	StaffSpecBase	int32_t	12	36	1344	1600	0	yes
+staffStyle	vertTabNumOff	StaffSpecBase	int32_t	377	2717	-1024	-1024	0	yes
+staffStyle	wRestOffset	StaffSpecBase	int8_t	378	8339	-6	-4	0	yes
+staffStyleAssign	endEdu	StaffStyleAssign	int32_t	92	1160	3583	2147483647	0	yes
+staffStyleAssign	endMeas	StaffStyleAssign	int16_t	92	1160	1	128	0	yes
+staffStyleAssign	startEdu	StaffStyleAssign	int32_t	48	270	3072	3584	0	yes
+staffStyleAssign	startMeas	StaffStyleAssign	int16_t	92	1160	1	128	0	yes
+staffStyleAssign	style	StaffStyleAssign	int16_t	92	1160	2	34	0	yes
+staffSystemSpec	bottom	StaffSystemSpec	int16_t	378	28445	-378	120	0	yes
+staffSystemSpec	distanceToPrev	StaffSystemSpec	int16_t	358	23745	-1643	-2	0	yes
+staffSystemSpec	endMeas	StaffSystemSpec	int16_t	378	28445	0	131	0	yes
+staffSystemSpec	hasStaffScaling	StaffSystemSpec	int16_t	2	44			44	yes
+staffSystemSpec	horzPercent	StaffSystemSpec	int32_t	378	28445	0	104603	0	yes
+staffSystemSpec	left	StaffSystemSpec	int16_t	340	2853	3	1356	0	yes
+staffSystemSpec	right	StaffSystemSpec	int16_t	26	87	-1372	-3	0	yes
+staffSystemSpec	scaleContentOnly	StaffSystemSpec	int16_t	378	28445			28445	yes
+staffSystemSpec	scaleVert	StaffSystemSpec	int16_t	378	28445			28445	yes
+staffSystemSpec	ssysPercent	StaffSystemSpec	int16_t	378	28445	56	150	0	yes
+staffSystemSpec	staffHeight	StaffSystemSpec	int16_t	378	28445	2240	9408	0	yes
+staffSystemSpec	startMeas	StaffSystemSpec	int16_t	378	28445	0	129	0	yes
+staffSystemSpec	top	StaffSystemSpec	int16_t	378	28285	-630	-1	0	yes
+startBreakAdj	contextDir	SSENDPTADJ	int32_t	1	1			1	yes
+startBreakAdj	on	SSENDPTADJ	int32_t	13	128			128	yes
+startBreakAdj	x	SSENDPTADJ	int32_t	1	1	9	9	0	yes
+startBreakAdj	y	SSENDPTADJ	int32_t	13	125	-336	350	0	yes
+startEnclosure	equalAspect	EnclosureSpec	int16_t	15	24			24	yes
+startEnclosure	fixedSize	EnclosureSpec	int16_t	1	1			1	yes
+startEnclosure	lineWidth	EnclosureSpec	int16_t	137	260	108	19521	0	yes
+startEnclosure	notTall	EnclosureSpec	int16_t	122	232			232	yes
+startEnclosure	opaque	EnclosureSpec	int16_t	1	1			1	yes
+startEnclosure	sides	EnclosureSpec	int16_t	137	260	1	9	0	yes
+startEnclosure	xAdd	EnclosureSpec	int16_t	4	5	3	27410	0	yes
+startEnclosure	xMargin	EnclosureSpec	int16_t	137	260	8	27410	0	yes
+startEnclosure	yAdd	EnclosureSpec	int16_t	117	231	-25991	12288	0	yes
+startEnclosure	yMargin	EnclosureSpec	int16_t	137	260	-31509	23424	0	yes
+startFont	efx	ENIGMAFONT	int16_t	295	585			585	yes
+startFont	fontID	ENIGMAFONT	int16_t	360	738	1	22	0	yes
+startFont	fontSize	ENIGMAFONT	int16_t	360	738	8	18	0	yes
+stemAdjust	downVertAdjust	StemAdjust	int16_t	1	1	12	12	0	yes
+stemAdjust	upVertAdjust	StemAdjust	int16_t	1	5	-2	18	0	yes
+stemConnect	downStemHorz	STEMCONNECT	int16_t	359	6873	-18	240	0	yes
+stemConnect	downStemVert	STEMCONNECT	int16_t	359	29642	-928	1040	0	yes
+stemConnect	font	STEMCONNECT	int16_t	359	41314	4	26	0	yes
+stemConnect	symbol	STEMCONNECT	uint32_t	359	35910	33	243	0	yes
+stemConnect	upStemHorz	STEMCONNECT	int16_t	359	8807	-496	64	0	yes
+stemConnect	upStemVert	STEMCONNECT	int16_t	359	26991	-1107	935	0	yes
+stemOptions	halfStemLength	StemOptions	int16_t	378	378	18	18	0	yes
+stemOptions	revStemAdj	StemOptions	int16_t	378	378	216	216	0	yes
+stemOptions	stem2	StemOptions	int16_t	378	378	60	74	0	yes
+stemOptions	stemLength	StemOptions	int16_t	378	378	84	84	0	yes
+stemOptions	stemLift	StemOptions	int32_t	359	359	128	256	0	yes
+stemOptions	stemWidth	StemOptions	int16_t	378	378	108	256	0	yes
+stemOptions	useStemConnections	StemOptions	int16_t	378	378			378	yes
+symFont	fontID	ENIGMAFONT	int16_t	173	865	4	17	0	yes
+symFont	fontSize	ENIGMAFONT	int16_t	378	1890	90	100	0	yes
+tabSlideConnectStyle	connectIndex	SSENTCNCTSTYLE	int16_t	378	6804			6804	yes
+tabSlideConnectStyle	xOffset	SSENTCNCTSTYLE	int16_t	378	6804	-6	6	0	yes
+tempoDef	absoluteRatio	TempoDef	int32_t	1	49	54604	167700	0	yes
+tempoDef	eldur	TempoDef	int32_t	1	14	1024	3072	0	yes
+tempoDef	unit	TempoDef	int16_t	1	49	1000	1000	0	yes
+textBlock	cornerRadius	ETextBlock	int32_t	116	6637	512	512	0	yes
+textBlock	height	ETextBlock	int16_t	31	175	2	2805	0	yes
+textBlock	inset	ETextBlock	int32_t	31	31	-1184846721	1536	0	yes
+textBlock	justify	ETextBlock	int16_t	376	2112			2112	yes
+textBlock	lineSpacingPercent	ETextBlock	int16_t	378	57327	100	100	0	yes
+textBlock	newPos36	ETextBlock	int16_t	378	57327			57327	yes
+textBlock	noExpandSingleWord	ETextBlock	int16_t	378	37523			37523	yes
+textBlock	roundCorners	ETextBlock	int16_t	116	6635			6635	yes
+textBlock	shapeID	ETextBlock	int16_t	5	5	121	17152	0	yes
+textBlock	showShape	ETextBlock	int16_t	378	57330			57330	yes
+textBlock	stdLine	ETextBlock	int32_t	31	32	-1170173787	256	0	yes
+textBlock	textID	ETextBlock	int16_t	378	57338	0	12512	0	yes
+textBlock	textTag	ETextBlock	int16_t	378	57335			57335	yes
+textBlock	useRightPos	ETextBlock	int16_t	3	3			3	yes
+textBlock	width	ETextBlock	int16_t	31	181	-21310	2226	0	yes
+textBlock	wordWrap	ETextBlock	int16_t	378	57327			57327	yes
+textBlock	yAdd	ETextBlock	int16_t	3	3	28096	28096	0	yes
+textExprDef	auxdata1	TextExprDef	int16_t	361	4057	14	3072	0	yes
+textExprDef	breakMmRest	TextExprDef	int16_t	375	11306			11306	yes
+textExprDef	categoryID	TextExprDef	int16_t	378	38955	1	32	0	yes
+textExprDef	execShape	TextExprDef	int16_t	113	224	2	39	0	yes
+textExprDef	hideMeasureNum	TextExprDef	int16_t	311	857			857	yes
+textExprDef	horzExprAlign	TextExprDef	int16_t	378	8664			8664	yes
+textExprDef	horzMeasExprAlign	TextExprDef	int16_t	378	37215			37215	yes
+textExprDef	matchPlayback	TextExprDef	int16_t	112	624			624	yes
+textExprDef	measXAdjust	TextExprDef	int16_t	17	23	-48	18	0	yes
+textExprDef	newEnclosure	TextExprDef	int16_t	375	1960			1960	yes
+textExprDef	playType	TextExprDef	int16_t	378	9999			9999	yes
+textExprDef	rehearsalMarkStyle	TextExprDef	int16_t	353	971			971	yes
+textExprDef	textIDKey	TextExprDef	int16_t	378	38955	1	804	0	yes
+textExprDef	useAuxData	TextExprDef	int16_t	357	3493			3493	yes
+textExprDef	useCategoryFonts	TextExprDef	int16_t	373	36107			36107	yes
+textExprDef	useCategoryPos	TextExprDef	int16_t	373	37513			37513	yes
+textExprDef	value	TextExprDef	int16_t	378	9687	-12	1024	0	yes
+textExprDef	vertMeasExprAlign	TextExprDef	int16_t	378	27518			27518	yes
+textExprDef	yAdjustBaseline	TextExprDef	int16_t	347	26158	-96	72	0	yes
+textExprDef	yAdjustEntry	TextExprDef	int16_t	375	27294	-84	72	0	yes
+textExpressionEnclosure	cornerRadius	EnclosureSpec	int32_t	126	253	512	768	0	yes
+textExpressionEnclosure	equalAspect	EnclosureSpec	int16_t	107	157			157	yes
+textExpressionEnclosure	lineWidth	EnclosureSpec	int16_t	365	1271	108	576	0	yes
+textExpressionEnclosure	notTall	EnclosureSpec	int16_t	375	1741			1741	yes
+textExpressionEnclosure	opaque	EnclosureSpec	int16_t	372	689			689	yes
+textExpressionEnclosure	roundCorners	EnclosureSpec	int16_t	126	253			253	yes
+textExpressionEnclosure	sides	EnclosureSpec	int16_t	375	1960	1	2	0	yes
+textExpressionEnclosure	xAdd	EnclosureSpec	int16_t	37	71	-4	2	0	yes
+textExpressionEnclosure	xMargin	EnclosureSpec	int16_t	375	1960	-22	26	0	yes
+textExpressionEnclosure	yAdd	EnclosureSpec	int16_t	372	899	-4	3	0	yes
+textExpressionEnclosure	yMargin	EnclosureSpec	int16_t	375	1752	-22	18	0	yes
+textFont	efx	ENIGMAFONT	int16_t	347	1754			1754	yes
+textFont	fontID	ENIGMAFONT	int16_t	378	2382	1	26	0	yes
+textFont	fontSize	ENIGMAFONT	int16_t	378	2382	10	24	0	yes
+textOptions	tabSpaces	TextOptions	int16_t	378	378	4	4	0	yes
+textOptions	textExpandSingleWord	TextOptions	int16_t	378	378			378	yes
+textOptions	textLineSpacingPercent	TextOptions	int16_t	378	378	100	100	0	yes
+textOptions	textWordWrap	TextOptions	int16_t	378	378			378	yes
+textRepeatAssign	action	TextRepeatAssign	int16_t	3	3			3	yes
+textRepeatAssign	horzPos	TextRepeatAssign	int16_t	3	3	311	311	0	yes
+textRepeatAssign	indivPlac	TextRepeatAssign	int16_t	3	3			3	yes
+textRepeatAssign	repnum	TextRepeatAssign	int16_t	3	3	11	11	0	yes
+textRepeatAssign	vertPos	TextRepeatAssign	int16_t	3	3	14	14	0	yes
+textRepeatDef	efx	TextRepeatDef	int16_t	343	2440			2440	yes
+textRepeatDef	fontID	TextRepeatDef	int16_t	378	2742	1	21	0	yes
+textRepeatDef	fontSize	TextRepeatDef	int16_t	378	3506	8	48	0	yes
+textRepeatDef	justify	TextRepeatDef	int16_t	378	2612			2612	yes
+textRepeatDef	poundReplace	TextRepeatDef	int16_t	378	991			991	yes
+textRepeatText	rptText	TextRepeatText	uint8_t	378	3506	1	2	3486	yes
+tieAlterEnd	afterMultiDotsLocal	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	afterMultiDotsOn	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	afterSingleDotLocal	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	afterSingleDotOn	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	beforeSingleAcciLocal	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	beforeSingleAcciOn	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	ctlPtAdjOn	TieSpec	int64_t	1	1			1	yes
+tieAlterEnd	down	TieSpec	int64_t	1	1			1	yes
+tieAlterEnd	enPtAdjOn	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	enPtContext	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	enPtEntCnct	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	freeze	TieSpec	int64_t	1	1			1	yes
+tieAlterEnd	height1	TieSpec	int64_t	1	1	26	26	0	yes
+tieAlterEnd	height2	TieSpec	int64_t	1	1	26	26	0	yes
+tieAlterEnd	insetRatio1	TieSpec	int64_t	1	1	409	409	0	yes
+tieAlterEnd	insetRatio2	TieSpec	int64_t	1	1	409	409	0	yes
+tieAlterEnd	noteID	TieSpec	int64_t	2	3	1	2	0	yes
+tieAlterEnd	outerLocal	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	outerOn	TieSpec	int64_t	1	1			1	yes
+tieAlterEnd	shiftForSecondsLocal	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	shiftForSecondsOn	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	stPtAdjOn	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	stPtContext	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	stPtEntCnct	TieSpec	int64_t	2	2			2	yes
+tieAlterEnd	xEnd	TieSpec	int64_t	2	2	-8	-8	0	yes
+tieAlterEnd	xStart	TieSpec	int64_t	1	1	-18	-18	0	yes
+tieAlterEnd	yEnd	TieSpec	int64_t	2	2	-49	35	0	yes
+tieAlterEnd	yStart	TieSpec	int64_t	2	2	-49	35	0	yes
+tieAlterStart	afterMultiDotsLocal	TieSpec	int64_t	5	17			17	yes
+tieAlterStart	afterMultiDotsOn	TieSpec	int64_t	5	17			17	yes
+tieAlterStart	afterSingleDotLocal	TieSpec	int64_t	5	17			17	yes
+tieAlterStart	afterSingleDotOn	TieSpec	int64_t	5	17			17	yes
+tieAlterStart	beforeSingleAcciLocal	TieSpec	int64_t	5	17			17	yes
+tieAlterStart	beforeSingleAcciOn	TieSpec	int64_t	5	17			17	yes
+tieAlterStart	ctlPtAdjOn	TieSpec	int64_t	2	3			3	yes
+tieAlterStart	down	TieSpec	int64_t	3	11			11	yes
+tieAlterStart	enPtAdjOn	TieSpec	int64_t	5	17			17	yes
+tieAlterStart	enPtContext	TieSpec	int64_t	5	17			17	yes
+tieAlterStart	enPtEntCnct	TieSpec	int64_t	5	17			17	yes
+tieAlterStart	freeze	TieSpec	int64_t	4	18			18	yes
+tieAlterStart	height1	TieSpec	int64_t	2	3	-30	41	0	yes
+tieAlterStart	height2	TieSpec	int64_t	2	3	-30	41	0	yes
+tieAlterStart	insetRatio1	TieSpec	int64_t	2	3	409	409	0	yes
+tieAlterStart	insetRatio2	TieSpec	int64_t	2	3	409	409	0	yes
+tieAlterStart	noteID	TieSpec	int64_t	5	33	1	5	0	yes
+tieAlterStart	outerLocal	TieSpec	int64_t	5	17			17	yes
+tieAlterStart	outerOn	TieSpec	int64_t	4	10			10	yes
+tieAlterStart	shiftForSecondsLocal	TieSpec	int64_t	5	17			17	yes
+tieAlterStart	shiftForSecondsOn	TieSpec	int64_t	5	17			17	yes
+tieAlterStart	stPtAdjOn	TieSpec	int64_t	5	16			16	yes
+tieAlterStart	stPtContext	TieSpec	int64_t	5	16			16	yes
+tieAlterStart	stPtEntCnct	TieSpec	int64_t	5	16			16	yes
+tieAlterStart	xEnd	TieSpec	int64_t	5	17	-213	228	0	yes
+tieAlterStart	xStart	TieSpec	int64_t	5	16	-47	10	0	yes
+tieAlterStart	yEnd	TieSpec	int64_t	5	17	-38	57	0	yes
+tieAlterStart	yStart	TieSpec	int64_t	5	16	-38	57	0	yes
+tieConnectStyle	offsetX	TieConnectStyle	int16_t	378	4520	-8	8	0	yes
+tieConnectStyle	offsetY	TieConnectStyle	int16_t	378	4536	-12	9	0	yes
+tieControlStyle	cp1	TieControlStyle	int16_t	378	1512			1512	yes
+tieControlStyle	cp2	TieControlStyle	int16_t	378	1512			1512	yes
+tieControlStyle	span	TieControlStyle	int16_t	378	1134	48	576	0	yes
+tieOptions	afterMultipleDots	TieOptions	int16_t	378	378			378	yes
+tieOptions	afterSingleDot	TieOptions	int16_t	378	378			378	yes
+tieOptions	avoidStaffLinesDistance	TieOptions	int16_t	378	378	6	8	0	yes
+tieOptions	avoidStaffLinesOnly	TieOptions	int16_t	378	378			378	yes
+tieOptions	beforeAcciSingleNote	TieOptions	int16_t	378	378			378	yes
+tieOptions	breakForKeySigs	TieOptions	int16_t	378	378			378	yes
+tieOptions	breakForTimeSigs	TieOptions	int16_t	376	376			376	yes
+tieOptions	breakKeySigLeftHOffset	TieOptions	int16_t	378	378	6	12	0	yes
+tieOptions	breakKeySigRightHOffset	TieOptions	int16_t	376	376	12	12	0	yes
+tieOptions	breakTimeSigLeftHOffset	TieOptions	int16_t	378	378	12	12	0	yes
+tieOptions	breakTimeSigRightHOffset	TieOptions	int16_t	378	378	12	12	0	yes
+tieOptions	chordTieDirOpposingSeconds	TieOptions	int16_t	376	376			376	yes
+tieOptions	chordTieDirType	TieOptions	int16_t	378	378			378	yes
+tieOptions	frontTieSepar	TieOptions	int16_t	378	378	-8	-6	0	yes
+tieOptions	insetStyle	TieOptions	int16_t	378	378			378	yes
+tieOptions	secondsPlacement	TieOptions	int16_t	378	378			378	yes
+tieOptions	specialPosMode	TieOptions	int16_t	371	371			371	yes
+tieOptions	sysBreakLeftHAdj	TieOptions	int16_t	378	378	-8	-6	0	yes
+tieOptions	thicknessLeft	TieOptions	int16_t	378	378	6	9	0	yes
+tieOptions	thicknessRight	TieOptions	int16_t	378	378	6	9	0	yes
+tieOptions	tieTipWidth	TieOptions	int32_t	378	378			378	yes
+tieOptions	useInterpolation	TieOptions	int16_t	378	378			378	yes
+tieOptions	useOuterPlacement	TieOptions	int16_t	378	378			378	yes
+timeSig	abbrvTime	TIMESIG	int16_t	364	733			733	yes
+timeSig	altNumTsig	TIMESIG	int16_t	364	728			728	yes
+timeSig	beats	TIMESIG	int16_t	369	9068	1	12	0	yes
+timeSig	divbeat	TIMESIG	int16_t	369	9068	512	3072	0	yes
+timeSignatureOptions	cautionaryTimeChanges	TimeSignatureOptions	int16_t	373	373			373	yes
+timeSignatureOptions	defFloat	TimeSignatureOptions	int16_t	378	378	6	6	0	yes
+timeSignatureOptions	timeAbrvLift	TimeSignatureOptions	int16_t	5	5	-18	-18	0	yes
+timeSignatureOptions	timeAbrvLiftParts	TimeSignatureOptions	int16_t	5	5	-18	-18	0	yes
+timeSignatureOptions	timeBack	TimeSignatureOptions	int16_t	378	378	12	24	0	yes
+timeSignatureOptions	timeBackParts	TimeSignatureOptions	int16_t	378	378	12	24	0	yes
+timeSignatureOptions	timeFront	TimeSignatureOptions	int16_t	378	378	12	24	0	yes
+timeSignatureOptions	timeFrontParts	TimeSignatureOptions	int16_t	378	378	12	24	0	yes
+timeSignatureOptions	timeLowerLift	TimeSignatureOptions	int16_t	60	60	-524	12	0	yes
+timeSignatureOptions	timeLowerLiftParts	TimeSignatureOptions	int16_t	51	51	-52	12	0	yes
+timeSignatureOptions	timeSigDoAbrvCommon	TimeSignatureOptions	int16_t	1	1			1	yes
+timeSignatureOptions	timeSigDoAbrvCut	TimeSignatureOptions	int16_t	333	333			333	yes
+timeSignatureOptions	timeUpperLift	TimeSignatureOptions	int16_t	60	60	-40	36	0	yes
+timeSignatureOptions	timeUpperLiftParts	TimeSignatureOptions	int16_t	51	51	-26	36	0	yes
+tupletDef	allowHorz	TupletDef	int16_t	4	50			50	yes
+tupletDef	autoBracketStyle	TupletDef	int16_t	67	566			566	yes
+tupletDef	avoidStaff	TupletDef	int16_t	64	516			516	yes
+tupletDef	brackOffY	TupletDef	int16_t	5	45	6	199	0	yes
+tupletDef	brackStyle	TupletDef	int16_t	67	563			563	yes
+tupletDef	breakBracket	TupletDef	int16_t	67	566			566	yes
+tupletDef	ignoreGlOffs	TupletDef	int16_t	1	16			16	yes
+tupletDef	leftHookLen	TupletDef	int16_t	67	566	-12	18	0	yes
+tupletDef	matchHooks	TupletDef	int16_t	67	566			566	yes
+tupletDef	numStyle	TupletDef	int16_t	67	566			566	yes
+tupletDef	posStyle	TupletDef	int16_t	67	566			566	yes
+tupletDef	refDur	TupletDef	int16_t	67	566	128	1024	0	yes
+tupletDef	refNum	TupletDef	int16_t	67	566	2	4	0	yes
+tupletDef	rightHookLen	TupletDef	int16_t	67	566	-12	18	0	yes
+tupletDef	smartTuplet	TupletDef	int16_t	64	524			524	yes
+tupletDef	symbolicDur	TupletDef	int16_t	67	566	128	1024	0	yes
+tupletDef	symbolicNum	TupletDef	int16_t	67	566	2	7	0	yes
+tupletDef	tupOffX	TupletDef	int16_t	4	14	-16	15	0	yes
+tupletDef	tupOffY	TupletDef	int16_t	67	563	-296	233	0	yes
+tupletOptions	autoBracketStyle	TupletDef	int16_t	369	369			369	yes
+tupletOptions	avoidStaff	TupletDef	int16_t	378	378			378	yes
+tupletOptions	brackStyle	TupletDef	int16_t	378	378			378	yes
+tupletOptions	breakBracket	TupletDef	int16_t	378	378			378	yes
+tupletOptions	leftHookLen	TupletDef	int16_t	378	378	-16	-12	0	yes
+tupletOptions	matchHooks	TupletDef	int16_t	378	378			378	yes
+tupletOptions	numStyle	TupletDef	int16_t	378	378			378	yes
+tupletOptions	posStyle	TupletDef	int16_t	378	378			378	yes
+tupletOptions	refDur	TupletDef	int16_t	1	1	512	512	0	yes
+tupletOptions	refNum	TupletDef	int16_t	1	1	2	2	0	yes
+tupletOptions	rightHookLen	TupletDef	int16_t	378	378	-16	-12	0	yes
+tupletOptions	smartTuplet	TupletDef	int16_t	378	378			378	yes
+tupletOptions	symbolicDur	TupletDef	int16_t	1	1	512	512	0	yes
+tupletOptions	symbolicNum	TupletDef	int16_t	1	1	3	3	0	yes
+tupletOptions	tupLineWidth	TupletOptions	int16_t	378	378	108	400	0	yes
+tupletOptions	tupMaxSlope	TupletOptions	int16_t	378	378	100	100	0	yes
+tupletOptions	tupNDownstemOffset	TupletOptions	int16_t	376	376	-10	-10	0	yes
+tupletOptions	tupNUpstemOffset	TupletOptions	int16_t	378	378	10	13	0	yes
+tupletOptions	tupOffY	TupletDef	int16_t	378	378	24	24	0	yes
+viSetup	useState	VISETUP	int16_t	273	273			273	yes
+voicingDef	enabled	FCPartVoicing	int16_t	23	283			283	yes
+voicingDef	multiLayer	FCPartVoicing	int16_t	23	144	1	1	0	yes
+voicingDef	singleVoiceType	FCPartVoicing	int16_t	23	274			274	yes
+voicingDef	voicingType	FCPartVoicing	int16_t	23	284			284	yes
+volumeValue	volume	VolumeValue	float	324	2080			2080	yes
+vstInfo	pluginID	BankInfo	int32_t	179	310	1195463233	1734504035	0	yes
+wordExtConnectStyle	connectIndex	SSENTCNCTSTYLE	int16_t	378	3402			3402	yes
+wordExtConnectStyle	xOffset	SSENTCNCTSTYLE	int16_t	378	1890	-12	46	0	yes
+wordExtConnectStyle	yOffset	SSENTCNCTSTYLE	int16_t	378	2646	1	6	0	yes

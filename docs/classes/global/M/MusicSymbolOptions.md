@@ -16,79 +16,212 @@
 | Declared in the header | 209 functions; 0 commented out with a reason | |
 | Fields | 65 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 3 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 130 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `uint32_t` — Stored by MusicSymbolOptions::SetNoteheadQuarter; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0000 xml: `noteheadQuarter` — Stored by MusicSymbolOptions::SetNoteheadQuarter; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0004 type: `uint32_t` — Stored by MusicSymbolOptions::SetNoteheadHalf; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0004 xml: `noteheadHalf` — Stored by MusicSymbolOptions::SetNoteheadHalf; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0008 type: `uint32_t` — Stored by MusicSymbolOptions::SetNoteheadWhole; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0008 xml: `noteheadWhole` — Stored by MusicSymbolOptions::SetNoteheadWhole; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x000c type: `uint32_t` — Stored by MusicSymbolOptions::SetNoteheadDblWhole; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x000c xml: `noteheadDblWhole` — Stored by MusicSymbolOptions::SetNoteheadDblWhole; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0010 type: `uint32_t` — Stored by MusicSymbolOptions::SetNatural; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0010 xml: `natural` — Stored by MusicSymbolOptions::SetNatural; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0014 type: `uint32_t` — Stored by MusicSymbolOptions::SetFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0014 xml: `flat` — Stored by MusicSymbolOptions::SetFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0018 type: `uint32_t` — Stored by MusicSymbolOptions::SetSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0018 xml: `sharp` — Stored by MusicSymbolOptions::SetSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x001c type: `uint32_t` — Stored by MusicSymbolOptions::SetDblFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x001c xml: `dblFlat` — Stored by MusicSymbolOptions::SetDblFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0020 type: `uint32_t` — Stored by MusicSymbolOptions::SetDblSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0020 xml: `dblSharp` — Stored by MusicSymbolOptions::SetDblSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0024 type: `uint32_t` — Stored by MusicSymbolOptions::SetParenNatural; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0024 xml: `parenNatural` — Stored by MusicSymbolOptions::SetParenNatural; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0028 type: `uint32_t` — Stored by MusicSymbolOptions::SetParenFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0028 xml: `parenFlat` — Stored by MusicSymbolOptions::SetParenFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x002c type: `uint32_t` — Stored by MusicSymbolOptions::SetParenSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x002c xml: `parenSharp` — Stored by MusicSymbolOptions::SetParenSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0030 type: `uint32_t` — Stored by MusicSymbolOptions::SetParenDblFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0030 xml: `parenDblFlat` — Stored by MusicSymbolOptions::SetParenDblFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0034 type: `uint32_t` — Stored by MusicSymbolOptions::SetParenDblSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0034 xml: `parenDblSharp` — Stored by MusicSymbolOptions::SetParenDblSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0038 type: `uint32_t` — Stored by MusicSymbolOptions::SetChordNatural; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0038 xml: `chordNatural` — Stored by MusicSymbolOptions::SetChordNatural; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x003c type: `uint32_t` — Stored by MusicSymbolOptions::SetChordFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x003c xml: `chordFlat` — Stored by MusicSymbolOptions::SetChordFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0040 type: `uint32_t` — Stored by MusicSymbolOptions::SetChordSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0040 xml: `chordSharp` — Stored by MusicSymbolOptions::SetChordSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0044 type: `uint32_t` — Stored by MusicSymbolOptions::SetChordDblFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0044 xml: `chordDblFlat` — Stored by MusicSymbolOptions::SetChordDblFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0048 type: `uint32_t` — Stored by MusicSymbolOptions::SetChordDblSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0048 xml: `chordDblSharp` — Stored by MusicSymbolOptions::SetChordDblSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x004c type: `uint32_t` — Stored by MusicSymbolOptions::SetKeySigNatural; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x004c xml: `keySigNatural` — Stored by MusicSymbolOptions::SetKeySigNatural; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0050 type: `uint32_t` — Stored by MusicSymbolOptions::SetKeySigFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0050 xml: `keySigFlat` — Stored by MusicSymbolOptions::SetKeySigFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0054 type: `uint32_t` — Stored by MusicSymbolOptions::SetKeySigSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0054 xml: `keySigSharp` — Stored by MusicSymbolOptions::SetKeySigSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0058 type: `uint32_t` — Stored by MusicSymbolOptions::SetKeySigDblFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0058 xml: `keySigDblFlat` — Stored by MusicSymbolOptions::SetKeySigDblFlat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x005c type: `uint32_t` — Stored by MusicSymbolOptions::SetKeySigDblSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x005c xml: `keySigDblSharp` — Stored by MusicSymbolOptions::SetKeySigDblSharp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0060 type: `uint32_t` — Stored by MusicSymbolOptions::SetRestLonga; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0060 xml: `restLonga` — Stored by MusicSymbolOptions::SetRestLonga; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0064 type: `uint32_t` — Stored by MusicSymbolOptions::SetRestDblWhole; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0064 xml: `restDblWhole` — Stored by MusicSymbolOptions::SetRestDblWhole; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0068 type: `uint32_t` — Stored by MusicSymbolOptions::SetRestWhole; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0068 xml: `restWhole` — Stored by MusicSymbolOptions::SetRestWhole; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x006c type: `uint32_t` — Stored by MusicSymbolOptions::SetRestHalf; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x006c xml: `restHalf` — Stored by MusicSymbolOptions::SetRestHalf; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0070 type: `uint32_t` — Stored by MusicSymbolOptions::SetRestQuarter; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0070 xml: `restQuarter` — Stored by MusicSymbolOptions::SetRestQuarter; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0074 type: `uint32_t` — Stored by MusicSymbolOptions::SetRestEighth; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0074 xml: `restEighth` — Stored by MusicSymbolOptions::SetRestEighth; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0078 type: `uint32_t` — Stored by MusicSymbolOptions::SetRest16th; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0078 xml: `rest16th` — Stored by MusicSymbolOptions::SetRest16th; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x007c type: `uint32_t` — Stored by MusicSymbolOptions::SetRest32nd; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x007c xml: `rest32nd` — Stored by MusicSymbolOptions::SetRest32nd; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0080 type: `uint32_t` — Stored by MusicSymbolOptions::SetRest64th; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0080 xml: `rest64th` — Stored by MusicSymbolOptions::SetRest64th; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0084 type: `uint32_t` — Stored by MusicSymbolOptions::SetRest128th; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0084 xml: `rest128th` — Stored by MusicSymbolOptions::SetRest128th; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0088 type: `uint32_t` — Stored by MusicSymbolOptions::SetRestDefMeas; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0088 xml: `restDefMeas` — Stored by MusicSymbolOptions::SetRestDefMeas; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x008c type: `uint32_t` — Stored by MusicSymbolOptions::SetOneBarRepeat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x008c xml: `oneBarRepeat` — Stored by MusicSymbolOptions::SetOneBarRepeat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0090 type: `uint32_t` — Stored by MusicSymbolOptions::SetTwoBarRepeat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0090 xml: `twoBarRepeat` — Stored by MusicSymbolOptions::SetTwoBarRepeat; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0094 type: `uint32_t` — Stored by MusicSymbolOptions::SetSlashBar; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0094 xml: `slashBar` — Stored by MusicSymbolOptions::SetSlashBar; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0098 type: `uint32_t` — Stored by MusicSymbolOptions::SetQuarterSlash; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0098 xml: `quarterSlash` — Stored by MusicSymbolOptions::SetQuarterSlash; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x009c type: `uint32_t` — Stored by MusicSymbolOptions::SetHalfSlash; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x009c xml: `halfSlash` — Stored by MusicSymbolOptions::SetHalfSlash; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00a0 type: `uint32_t` — Stored by MusicSymbolOptions::SetWholeSlash; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00a0 xml: `wholeSlash` — Stored by MusicSymbolOptions::SetWholeSlash; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00a4 type: `uint32_t` — Stored by MusicSymbolOptions::SetDblWholeSlash; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00a4 xml: `dblWholeSlash` — Stored by MusicSymbolOptions::SetDblWholeSlash; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00a8 type: `uint32_t` — Stored by MusicSymbolOptions::SetTimeSigPlus; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00a8 xml: `timeSigPlus` — Stored by MusicSymbolOptions::SetTimeSigPlus; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00ac type: `uint32_t` — Stored by MusicSymbolOptions::SetTimeSigPlusParts; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00ac xml: `timeSigPlusParts` — Stored by MusicSymbolOptions::SetTimeSigPlusParts; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00b0 type: `uint32_t` — Stored by MusicSymbolOptions::SetTimeSigAbrvCommon; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00b0 xml: `timeSigAbrvCommon` — Stored by MusicSymbolOptions::SetTimeSigAbrvCommon; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00b4 type: `uint32_t` — Stored by MusicSymbolOptions::SetTimeSigAbrvCut; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00b4 xml: `timeSigAbrvCut` — Stored by MusicSymbolOptions::SetTimeSigAbrvCut; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00b8 type: `uint32_t` — Stored by MusicSymbolOptions::SetTimeSigAbrvCommonParts; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00b8 xml: `timeSigAbrvCommonParts` — Stored by MusicSymbolOptions::SetTimeSigAbrvCommonParts; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00bc type: `uint32_t` — Stored by MusicSymbolOptions::SetTimeSigAbrvCutParts; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00bc xml: `timeSigAbrvCutParts` — Stored by MusicSymbolOptions::SetTimeSigAbrvCutParts; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00c0 type: `uint32_t` — Stored by MusicSymbolOptions::SetAugDot; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00c0 xml: `augDot` — Stored by MusicSymbolOptions::SetAugDot; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00c4 type: `uint32_t` — Stored by MusicSymbolOptions::SetForwardRepeatDot; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00c4 xml: `forwardRepeatDot` — Stored by MusicSymbolOptions::SetForwardRepeatDot; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00c8 type: `uint32_t` — Stored by MusicSymbolOptions::SetBackRepeatDot; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00c8 xml: `backRepeatDot` — Stored by MusicSymbolOptions::SetBackRepeatDot; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00cc type: `uint32_t` — Stored by MusicSymbolOptions::SetEightVaUp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00cc xml: `eightVaUp` — Stored by MusicSymbolOptions::SetEightVaUp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00d0 type: `uint32_t` — Stored by MusicSymbolOptions::SetEightVbDown; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00d0 xml: `eightVbDown` — Stored by MusicSymbolOptions::SetEightVbDown; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00d4 type: `uint32_t` — Stored by MusicSymbolOptions::SetFifteenMaUp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00d4 xml: `fifteenMaUp` — Stored by MusicSymbolOptions::SetFifteenMaUp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00d8 type: `uint32_t` — Stored by MusicSymbolOptions::SetFifteenMbDown; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00d8 xml: `fifteenMbDown` — Stored by MusicSymbolOptions::SetFifteenMbDown; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00dc type: `uint32_t` — Stored by MusicSymbolOptions::SetTrillChar; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00dc xml: `trillChar` — Stored by MusicSymbolOptions::SetTrillChar; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00e0 type: `uint32_t` — Stored by MusicSymbolOptions::SetWiggleChar; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00e0 xml: `wiggleChar` — Stored by MusicSymbolOptions::SetWiggleChar; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00e4 type: `uint32_t` — Stored by MusicSymbolOptions::SetFlagUp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00e4 xml: `flagUp` — Stored by MusicSymbolOptions::SetFlagUp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00e8 type: `uint32_t` — Stored by MusicSymbolOptions::SetFlagDown; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00e8 xml: `flagDown` — Stored by MusicSymbolOptions::SetFlagDown; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00ec type: `uint32_t` — Stored by MusicSymbolOptions::SetFlag16Up; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00ec xml: `flag16Up` — Stored by MusicSymbolOptions::SetFlag16Up; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00f0 type: `uint32_t` — Stored by MusicSymbolOptions::SetFlag16Down; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00f0 xml: `flag16Down` — Stored by MusicSymbolOptions::SetFlag16Down; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00f4 type: `uint32_t` — Stored by MusicSymbolOptions::SetFlag2Up; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00f4 xml: `flag2Up` — Stored by MusicSymbolOptions::SetFlag2Up; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00f8 type: `uint32_t` — Stored by MusicSymbolOptions::SetFlag2Down; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00f8 xml: `flag2Down` — Stored by MusicSymbolOptions::SetFlag2Down; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00fc type: `uint32_t` — Stored by MusicSymbolOptions::SetFlagStraightUp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x00fc xml: `flagStraightUp` — Stored by MusicSymbolOptions::SetFlagStraightUp; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0100 type: `uint32_t` — Stored by MusicSymbolOptions::SetFlagStraightDown; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
+- field 0x0100 xml: `flagStraightDown` — Stored by MusicSymbolOptions::SetFlagStraightDown; see docs/enigmaxml-fields/MusicSymbolOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0004` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0008` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000c` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x0010` | 4 | read 4×2; read 8×1; write 4×2; write 16×2 | 7 | `int32_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0014` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0018` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001c` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x001c` **slot** | observed accesses |
-| `0x0020` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `int32_t` **slot** | `field_0x0020` **slot** | observed accesses |
-| `0x0024` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0024` **slot** | observed accesses |
-| `0x0028` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0028` **slot** | observed accesses |
-| `0x002c` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x002c` **slot** | observed accesses |
-| `0x0030` | 4 | read 4×2; write 4×2; write 16×2 | 6 | `int32_t` **slot** | `field_0x0030` **slot** | observed accesses |
-| `0x0034` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0034` **slot** | observed accesses |
-| `0x0038` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0038` **slot** | observed accesses |
-| `0x003c` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x003c` **slot** | observed accesses |
-| `0x0040` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `int32_t` **slot** | `field_0x0040` **slot** | observed accesses |
-| `0x0044` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0044` **slot** | observed accesses |
-| `0x0048` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0048` **slot** | observed accesses |
-| `0x004c` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x004c` **slot** | observed accesses |
-| `0x0050` | 4 | read 4×2; write 4×2; write 16×2 | 6 | `int32_t` **slot** | `field_0x0050` **slot** | observed accesses |
-| `0x0054` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0054` **slot** | observed accesses |
-| `0x0058` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0058` **slot** | observed accesses |
-| `0x005c` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x005c` **slot** | observed accesses |
-| `0x0060` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `int32_t` **slot** | `field_0x0060` **slot** | observed accesses |
-| `0x0064` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0064` **slot** | observed accesses |
-| `0x0068` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0068` **slot** | observed accesses |
-| `0x006c` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x006c` **slot** | observed accesses |
-| `0x0070` | 4 | read 4×2; write 4×2; write 16×2 | 6 | `int32_t` **slot** | `field_0x0070` **slot** | observed accesses |
-| `0x0074` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0074` **slot** | observed accesses |
-| `0x0078` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0078` **slot** | observed accesses |
-| `0x007c` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x007c` **slot** | observed accesses |
-| `0x0080` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `int32_t` **slot** | `field_0x0080` **slot** | observed accesses |
-| `0x0084` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0084` **slot** | observed accesses |
-| `0x0088` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0088` **slot** | observed accesses |
-| `0x008c` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x008c` **slot** | observed accesses |
-| `0x0090` | 4 | read 4×2; write 4×2; write 16×2 | 6 | `int32_t` **slot** | `field_0x0090` **slot** | observed accesses |
-| `0x0094` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0094` **slot** | observed accesses |
-| `0x0098` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x0098` **slot** | observed accesses |
-| `0x009c` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x009c` **slot** | observed accesses |
-| `0x00a0` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `int32_t` **slot** | `field_0x00a0` **slot** | observed accesses |
-| `0x00a4` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00a4` **slot** | observed accesses |
-| `0x00a8` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00a8` **slot** | observed accesses |
-| `0x00ac` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00ac` **slot** | observed accesses |
-| `0x00b0` | 4 | read 4×2; write 4×2; write 16×2 | 6 | `int32_t` **slot** | `field_0x00b0` **slot** | observed accesses |
-| `0x00b4` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00b4` **slot** | observed accesses |
-| `0x00b8` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00b8` **slot** | observed accesses |
-| `0x00bc` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00bc` **slot** | observed accesses |
-| `0x00c0` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `int32_t` **slot** | `field_0x00c0` **slot** | observed accesses |
-| `0x00c4` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00c4` **slot** | observed accesses |
-| `0x00c8` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00c8` **slot** | observed accesses |
-| `0x00cc` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00cc` **slot** | observed accesses |
-| `0x00d0` | 4 | read 4×2; write 4×2; write 16×2 | 6 | `int32_t` **slot** | `field_0x00d0` **slot** | observed accesses |
-| `0x00d4` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00d4` **slot** | observed accesses |
-| `0x00d8` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00d8` **slot** | observed accesses |
-| `0x00dc` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00dc` **slot** | observed accesses |
-| `0x00e0` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `int32_t` **slot** | `field_0x00e0` **slot** | observed accesses |
-| `0x00e4` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00e4` **slot** | observed accesses |
-| `0x00e8` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00e8` **slot** | observed accesses |
-| `0x00ec` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00ec` **slot** | observed accesses |
-| `0x00f0` | 4 | read 4×2; write 4×2; write 16×2 | 6 | `int32_t` **slot** | `field_0x00f0` **slot** | observed accesses |
-| `0x00f4` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00f4` **slot** | observed accesses |
-| `0x00f8` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00f8` **slot** | observed accesses |
-| `0x00fc` | 4 | read 4×2; write 4×2 | 4 | `int32_t` **slot** | `field_0x00fc` **slot** | observed accesses |
-| `0x0100` | 4 | read 4×2; write 4×5; write 8×1 | 7 | `int32_t` **slot** | `field_0x0100` **slot** | observed accesses |
+| `0x0000` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `uint32_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `noteheadQuarter` |
+| `0x0004` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `noteheadHalf` |
+| `0x0008` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `noteheadWhole` |
+| `0x000c` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `noteheadDblWhole` |
+| `0x0010` | 4 | read 4×2; read 8×1; write 4×2; write 16×2 | 7 | `uint32_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `natural` |
+| `0x0014` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `flat` |
+| `0x0018` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `sharp` |
+| `0x001c` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `dblFlat` |
+| `0x0020` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `uint32_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `dblSharp` |
+| `0x0024` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0024` **slot** | observed accesses; EnigmaXML `parenNatural` |
+| `0x0028` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0028` **slot** | observed accesses; EnigmaXML `parenFlat` |
+| `0x002c` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x002c` **slot** | observed accesses; EnigmaXML `parenSharp` |
+| `0x0030` | 4 | read 4×2; write 4×2; write 16×2 | 6 | `uint32_t` | `field_0x0030` **slot** | observed accesses; EnigmaXML `parenDblFlat` |
+| `0x0034` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0034` **slot** | observed accesses; EnigmaXML `parenDblSharp` |
+| `0x0038` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0038` **slot** | observed accesses; EnigmaXML `chordNatural` |
+| `0x003c` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x003c` **slot** | observed accesses; EnigmaXML `chordFlat` |
+| `0x0040` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `uint32_t` | `field_0x0040` **slot** | observed accesses; EnigmaXML `chordSharp` |
+| `0x0044` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0044` **slot** | observed accesses; EnigmaXML `chordDblFlat` |
+| `0x0048` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0048` **slot** | observed accesses; EnigmaXML `chordDblSharp` |
+| `0x004c` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x004c` **slot** | observed accesses; EnigmaXML `keySigNatural` |
+| `0x0050` | 4 | read 4×2; write 4×2; write 16×2 | 6 | `uint32_t` | `field_0x0050` **slot** | observed accesses; EnigmaXML `keySigFlat` |
+| `0x0054` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0054` **slot** | observed accesses; EnigmaXML `keySigSharp` |
+| `0x0058` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0058` **slot** | observed accesses; EnigmaXML `keySigDblFlat` |
+| `0x005c` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x005c` **slot** | observed accesses; EnigmaXML `keySigDblSharp` |
+| `0x0060` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `uint32_t` | `field_0x0060` **slot** | observed accesses; EnigmaXML `restLonga` |
+| `0x0064` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0064` **slot** | observed accesses; EnigmaXML `restDblWhole` |
+| `0x0068` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0068` **slot** | observed accesses; EnigmaXML `restWhole` |
+| `0x006c` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x006c` **slot** | observed accesses; EnigmaXML `restHalf` |
+| `0x0070` | 4 | read 4×2; write 4×2; write 16×2 | 6 | `uint32_t` | `field_0x0070` **slot** | observed accesses; EnigmaXML `restQuarter` |
+| `0x0074` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0074` **slot** | observed accesses; EnigmaXML `restEighth` |
+| `0x0078` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0078` **slot** | observed accesses; EnigmaXML `rest16th` |
+| `0x007c` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x007c` **slot** | observed accesses; EnigmaXML `rest32nd` |
+| `0x0080` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `uint32_t` | `field_0x0080` **slot** | observed accesses; EnigmaXML `rest64th` |
+| `0x0084` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0084` **slot** | observed accesses; EnigmaXML `rest128th` |
+| `0x0088` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0088` **slot** | observed accesses; EnigmaXML `restDefMeas` |
+| `0x008c` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x008c` **slot** | observed accesses; EnigmaXML `oneBarRepeat` |
+| `0x0090` | 4 | read 4×2; write 4×2; write 16×2 | 6 | `uint32_t` | `field_0x0090` **slot** | observed accesses; EnigmaXML `twoBarRepeat` |
+| `0x0094` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0094` **slot** | observed accesses; EnigmaXML `slashBar` |
+| `0x0098` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x0098` **slot** | observed accesses; EnigmaXML `quarterSlash` |
+| `0x009c` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x009c` **slot** | observed accesses; EnigmaXML `halfSlash` |
+| `0x00a0` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `uint32_t` | `field_0x00a0` **slot** | observed accesses; EnigmaXML `wholeSlash` |
+| `0x00a4` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00a4` **slot** | observed accesses; EnigmaXML `dblWholeSlash` |
+| `0x00a8` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00a8` **slot** | observed accesses; EnigmaXML `timeSigPlus` |
+| `0x00ac` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00ac` **slot** | observed accesses; EnigmaXML `timeSigPlusParts` |
+| `0x00b0` | 4 | read 4×2; write 4×2; write 16×2 | 6 | `uint32_t` | `field_0x00b0` **slot** | observed accesses; EnigmaXML `timeSigAbrvCommon` |
+| `0x00b4` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00b4` **slot** | observed accesses; EnigmaXML `timeSigAbrvCut` |
+| `0x00b8` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00b8` **slot** | observed accesses; EnigmaXML `timeSigAbrvCommonParts` |
+| `0x00bc` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00bc` **slot** | observed accesses; EnigmaXML `timeSigAbrvCutParts` |
+| `0x00c0` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `uint32_t` | `field_0x00c0` **slot** | observed accesses; EnigmaXML `augDot` |
+| `0x00c4` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00c4` **slot** | observed accesses; EnigmaXML `forwardRepeatDot` |
+| `0x00c8` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00c8` **slot** | observed accesses; EnigmaXML `backRepeatDot` |
+| `0x00cc` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00cc` **slot** | observed accesses; EnigmaXML `eightVaUp` |
+| `0x00d0` | 4 | read 4×2; write 4×2; write 16×2 | 6 | `uint32_t` | `field_0x00d0` **slot** | observed accesses; EnigmaXML `eightVbDown` |
+| `0x00d4` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00d4` **slot** | observed accesses; EnigmaXML `fifteenMaUp` |
+| `0x00d8` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00d8` **slot** | observed accesses; EnigmaXML `fifteenMbDown` |
+| `0x00dc` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00dc` **slot** | observed accesses; EnigmaXML `trillChar` |
+| `0x00e0` | 4 | read 4×2; write 4×2; write 16×2; write 32×2 | 7 | `uint32_t` | `field_0x00e0` **slot** | observed accesses; EnigmaXML `wiggleChar` |
+| `0x00e4` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00e4` **slot** | observed accesses; EnigmaXML `flagUp` |
+| `0x00e8` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00e8` **slot** | observed accesses; EnigmaXML `flagDown` |
+| `0x00ec` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00ec` **slot** | observed accesses; EnigmaXML `flag16Up` |
+| `0x00f0` | 4 | read 4×2; write 4×2; write 16×2 | 6 | `uint32_t` | `field_0x00f0` **slot** | observed accesses; EnigmaXML `flag16Down` |
+| `0x00f4` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00f4` **slot** | observed accesses; EnigmaXML `flag2Up` |
+| `0x00f8` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00f8` **slot** | observed accesses; EnigmaXML `flag2Down` |
+| `0x00fc` | 4 | read 4×2; write 4×2 | 4 | `uint32_t` | `field_0x00fc` **slot** | observed accesses; EnigmaXML `flagStraightUp` |
+| `0x0100` | 4 | read 4×2; write 4×5; write 8×1 | 7 | `uint32_t` | `field_0x0100` **slot** | observed accesses; EnigmaXML `flagStraightDown` |
 
 ## Functions
 
@@ -330,71 +463,71 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class MusicSymbolOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
-    int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses
-    int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses
-    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses
-    int32_t field_0x0010;  // +0x10, 4 bytes, observed accesses
-    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses
-    int32_t field_0x0018;  // +0x18, 4 bytes, observed accesses
-    int32_t field_0x001c;  // +0x1c, 4 bytes, observed accesses
-    int32_t field_0x0020;  // +0x20, 4 bytes, observed accesses
-    int32_t field_0x0024;  // +0x24, 4 bytes, observed accesses
-    int32_t field_0x0028;  // +0x28, 4 bytes, observed accesses
-    int32_t field_0x002c;  // +0x2c, 4 bytes, observed accesses
-    int32_t field_0x0030;  // +0x30, 4 bytes, observed accesses
-    int32_t field_0x0034;  // +0x34, 4 bytes, observed accesses
-    int32_t field_0x0038;  // +0x38, 4 bytes, observed accesses
-    int32_t field_0x003c;  // +0x3c, 4 bytes, observed accesses
-    int32_t field_0x0040;  // +0x40, 4 bytes, observed accesses
-    int32_t field_0x0044;  // +0x44, 4 bytes, observed accesses
-    int32_t field_0x0048;  // +0x48, 4 bytes, observed accesses
-    int32_t field_0x004c;  // +0x4c, 4 bytes, observed accesses
-    int32_t field_0x0050;  // +0x50, 4 bytes, observed accesses
-    int32_t field_0x0054;  // +0x54, 4 bytes, observed accesses
-    int32_t field_0x0058;  // +0x58, 4 bytes, observed accesses
-    int32_t field_0x005c;  // +0x5c, 4 bytes, observed accesses
-    int32_t field_0x0060;  // +0x60, 4 bytes, observed accesses
-    int32_t field_0x0064;  // +0x64, 4 bytes, observed accesses
-    int32_t field_0x0068;  // +0x68, 4 bytes, observed accesses
-    int32_t field_0x006c;  // +0x6c, 4 bytes, observed accesses
-    int32_t field_0x0070;  // +0x70, 4 bytes, observed accesses
-    int32_t field_0x0074;  // +0x74, 4 bytes, observed accesses
-    int32_t field_0x0078;  // +0x78, 4 bytes, observed accesses
-    int32_t field_0x007c;  // +0x7c, 4 bytes, observed accesses
-    int32_t field_0x0080;  // +0x80, 4 bytes, observed accesses
-    int32_t field_0x0084;  // +0x84, 4 bytes, observed accesses
-    int32_t field_0x0088;  // +0x88, 4 bytes, observed accesses
-    int32_t field_0x008c;  // +0x8c, 4 bytes, observed accesses
-    int32_t field_0x0090;  // +0x90, 4 bytes, observed accesses
-    int32_t field_0x0094;  // +0x94, 4 bytes, observed accesses
-    int32_t field_0x0098;  // +0x98, 4 bytes, observed accesses
-    int32_t field_0x009c;  // +0x9c, 4 bytes, observed accesses
-    int32_t field_0x00a0;  // +0xa0, 4 bytes, observed accesses
-    int32_t field_0x00a4;  // +0xa4, 4 bytes, observed accesses
-    int32_t field_0x00a8;  // +0xa8, 4 bytes, observed accesses
-    int32_t field_0x00ac;  // +0xac, 4 bytes, observed accesses
-    int32_t field_0x00b0;  // +0xb0, 4 bytes, observed accesses
-    int32_t field_0x00b4;  // +0xb4, 4 bytes, observed accesses
-    int32_t field_0x00b8;  // +0xb8, 4 bytes, observed accesses
-    int32_t field_0x00bc;  // +0xbc, 4 bytes, observed accesses
-    int32_t field_0x00c0;  // +0xc0, 4 bytes, observed accesses
-    int32_t field_0x00c4;  // +0xc4, 4 bytes, observed accesses
-    int32_t field_0x00c8;  // +0xc8, 4 bytes, observed accesses
-    int32_t field_0x00cc;  // +0xcc, 4 bytes, observed accesses
-    int32_t field_0x00d0;  // +0xd0, 4 bytes, observed accesses
-    int32_t field_0x00d4;  // +0xd4, 4 bytes, observed accesses
-    int32_t field_0x00d8;  // +0xd8, 4 bytes, observed accesses
-    int32_t field_0x00dc;  // +0xdc, 4 bytes, observed accesses
-    int32_t field_0x00e0;  // +0xe0, 4 bytes, observed accesses
-    int32_t field_0x00e4;  // +0xe4, 4 bytes, observed accesses
-    int32_t field_0x00e8;  // +0xe8, 4 bytes, observed accesses
-    int32_t field_0x00ec;  // +0xec, 4 bytes, observed accesses
-    int32_t field_0x00f0;  // +0xf0, 4 bytes, observed accesses
-    int32_t field_0x00f4;  // +0xf4, 4 bytes, observed accesses
-    int32_t field_0x00f8;  // +0xf8, 4 bytes, observed accesses
-    int32_t field_0x00fc;  // +0xfc, 4 bytes, observed accesses
-    int32_t field_0x0100;  // +0x100, 4 bytes, observed accesses
+    uint32_t field_0x0000;  // +0x0, 4 bytes, observed accesses; EnigmaXML noteheadQuarter
+    uint32_t field_0x0004;  // +0x4, 4 bytes, observed accesses; EnigmaXML noteheadHalf
+    uint32_t field_0x0008;  // +0x8, 4 bytes, observed accesses; EnigmaXML noteheadWhole
+    uint32_t field_0x000c;  // +0xc, 4 bytes, observed accesses; EnigmaXML noteheadDblWhole
+    uint32_t field_0x0010;  // +0x10, 4 bytes, observed accesses; EnigmaXML natural
+    uint32_t field_0x0014;  // +0x14, 4 bytes, observed accesses; EnigmaXML flat
+    uint32_t field_0x0018;  // +0x18, 4 bytes, observed accesses; EnigmaXML sharp
+    uint32_t field_0x001c;  // +0x1c, 4 bytes, observed accesses; EnigmaXML dblFlat
+    uint32_t field_0x0020;  // +0x20, 4 bytes, observed accesses; EnigmaXML dblSharp
+    uint32_t field_0x0024;  // +0x24, 4 bytes, observed accesses; EnigmaXML parenNatural
+    uint32_t field_0x0028;  // +0x28, 4 bytes, observed accesses; EnigmaXML parenFlat
+    uint32_t field_0x002c;  // +0x2c, 4 bytes, observed accesses; EnigmaXML parenSharp
+    uint32_t field_0x0030;  // +0x30, 4 bytes, observed accesses; EnigmaXML parenDblFlat
+    uint32_t field_0x0034;  // +0x34, 4 bytes, observed accesses; EnigmaXML parenDblSharp
+    uint32_t field_0x0038;  // +0x38, 4 bytes, observed accesses; EnigmaXML chordNatural
+    uint32_t field_0x003c;  // +0x3c, 4 bytes, observed accesses; EnigmaXML chordFlat
+    uint32_t field_0x0040;  // +0x40, 4 bytes, observed accesses; EnigmaXML chordSharp
+    uint32_t field_0x0044;  // +0x44, 4 bytes, observed accesses; EnigmaXML chordDblFlat
+    uint32_t field_0x0048;  // +0x48, 4 bytes, observed accesses; EnigmaXML chordDblSharp
+    uint32_t field_0x004c;  // +0x4c, 4 bytes, observed accesses; EnigmaXML keySigNatural
+    uint32_t field_0x0050;  // +0x50, 4 bytes, observed accesses; EnigmaXML keySigFlat
+    uint32_t field_0x0054;  // +0x54, 4 bytes, observed accesses; EnigmaXML keySigSharp
+    uint32_t field_0x0058;  // +0x58, 4 bytes, observed accesses; EnigmaXML keySigDblFlat
+    uint32_t field_0x005c;  // +0x5c, 4 bytes, observed accesses; EnigmaXML keySigDblSharp
+    uint32_t field_0x0060;  // +0x60, 4 bytes, observed accesses; EnigmaXML restLonga
+    uint32_t field_0x0064;  // +0x64, 4 bytes, observed accesses; EnigmaXML restDblWhole
+    uint32_t field_0x0068;  // +0x68, 4 bytes, observed accesses; EnigmaXML restWhole
+    uint32_t field_0x006c;  // +0x6c, 4 bytes, observed accesses; EnigmaXML restHalf
+    uint32_t field_0x0070;  // +0x70, 4 bytes, observed accesses; EnigmaXML restQuarter
+    uint32_t field_0x0074;  // +0x74, 4 bytes, observed accesses; EnigmaXML restEighth
+    uint32_t field_0x0078;  // +0x78, 4 bytes, observed accesses; EnigmaXML rest16th
+    uint32_t field_0x007c;  // +0x7c, 4 bytes, observed accesses; EnigmaXML rest32nd
+    uint32_t field_0x0080;  // +0x80, 4 bytes, observed accesses; EnigmaXML rest64th
+    uint32_t field_0x0084;  // +0x84, 4 bytes, observed accesses; EnigmaXML rest128th
+    uint32_t field_0x0088;  // +0x88, 4 bytes, observed accesses; EnigmaXML restDefMeas
+    uint32_t field_0x008c;  // +0x8c, 4 bytes, observed accesses; EnigmaXML oneBarRepeat
+    uint32_t field_0x0090;  // +0x90, 4 bytes, observed accesses; EnigmaXML twoBarRepeat
+    uint32_t field_0x0094;  // +0x94, 4 bytes, observed accesses; EnigmaXML slashBar
+    uint32_t field_0x0098;  // +0x98, 4 bytes, observed accesses; EnigmaXML quarterSlash
+    uint32_t field_0x009c;  // +0x9c, 4 bytes, observed accesses; EnigmaXML halfSlash
+    uint32_t field_0x00a0;  // +0xa0, 4 bytes, observed accesses; EnigmaXML wholeSlash
+    uint32_t field_0x00a4;  // +0xa4, 4 bytes, observed accesses; EnigmaXML dblWholeSlash
+    uint32_t field_0x00a8;  // +0xa8, 4 bytes, observed accesses; EnigmaXML timeSigPlus
+    uint32_t field_0x00ac;  // +0xac, 4 bytes, observed accesses; EnigmaXML timeSigPlusParts
+    uint32_t field_0x00b0;  // +0xb0, 4 bytes, observed accesses; EnigmaXML timeSigAbrvCommon
+    uint32_t field_0x00b4;  // +0xb4, 4 bytes, observed accesses; EnigmaXML timeSigAbrvCut
+    uint32_t field_0x00b8;  // +0xb8, 4 bytes, observed accesses; EnigmaXML timeSigAbrvCommonParts
+    uint32_t field_0x00bc;  // +0xbc, 4 bytes, observed accesses; EnigmaXML timeSigAbrvCutParts
+    uint32_t field_0x00c0;  // +0xc0, 4 bytes, observed accesses; EnigmaXML augDot
+    uint32_t field_0x00c4;  // +0xc4, 4 bytes, observed accesses; EnigmaXML forwardRepeatDot
+    uint32_t field_0x00c8;  // +0xc8, 4 bytes, observed accesses; EnigmaXML backRepeatDot
+    uint32_t field_0x00cc;  // +0xcc, 4 bytes, observed accesses; EnigmaXML eightVaUp
+    uint32_t field_0x00d0;  // +0xd0, 4 bytes, observed accesses; EnigmaXML eightVbDown
+    uint32_t field_0x00d4;  // +0xd4, 4 bytes, observed accesses; EnigmaXML fifteenMaUp
+    uint32_t field_0x00d8;  // +0xd8, 4 bytes, observed accesses; EnigmaXML fifteenMbDown
+    uint32_t field_0x00dc;  // +0xdc, 4 bytes, observed accesses; EnigmaXML trillChar
+    uint32_t field_0x00e0;  // +0xe0, 4 bytes, observed accesses; EnigmaXML wiggleChar
+    uint32_t field_0x00e4;  // +0xe4, 4 bytes, observed accesses; EnigmaXML flagUp
+    uint32_t field_0x00e8;  // +0xe8, 4 bytes, observed accesses; EnigmaXML flagDown
+    uint32_t field_0x00ec;  // +0xec, 4 bytes, observed accesses; EnigmaXML flag16Up
+    uint32_t field_0x00f0;  // +0xf0, 4 bytes, observed accesses; EnigmaXML flag16Down
+    uint32_t field_0x00f4;  // +0xf4, 4 bytes, observed accesses; EnigmaXML flag2Up
+    uint32_t field_0x00f8;  // +0xf8, 4 bytes, observed accesses; EnigmaXML flag2Down
+    uint32_t field_0x00fc;  // +0xfc, 4 bytes, observed accesses; EnigmaXML flagStraightUp
+    uint32_t field_0x0100;  // +0x100, 4 bytes, observed accesses; EnigmaXML flagStraightDown
     // Constructors and destructor.
     MusicSymbolOptions(MusicSymbolOptions const& a1);
     // Methods.

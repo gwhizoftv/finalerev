@@ -16,32 +16,71 @@
 | Declared in the header | 94 functions; 0 commented out with a reason | |
 | Fields | 21 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 6 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 36 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by TGRAPHIC::SetVersion; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0000 xml: `version` — Stored by TGRAPHIC::SetVersion; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by TGRAPHIC::SetLeft; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0002 xml: `left` — Stored by TGRAPHIC::SetLeft; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by TGRAPHIC::SetBottom; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0004 xml: `bottom` — Stored by TGRAPHIC::SetBottom; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by TGRAPHIC::SetWidth; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0006 xml: `width` — Stored by TGRAPHIC::SetWidth; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by TGRAPHIC::SetHeight; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0008 xml: `height` — Stored by TGRAPHIC::SetHeight; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by TGRAPHIC::SetFDescID; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x000a xml: `fDescID` — Stored by TGRAPHIC::SetFDescID; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by TGRAPHIC::SetAngle; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x000c xml: `angle` — Stored by TGRAPHIC::SetAngle; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by TGRAPHIC::SetDisplayHidden, TGRAPHIC::SetDisplayType; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x000e xml: `displayHidden[0x10], displayType[0xf]` — Stored by TGRAPHIC::SetDisplayHidden, TGRAPHIC::SetDisplayType; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by TGRAPHIC::SetFixedPerc, TGRAPHIC::SetHalign, TGRAPHIC::SetPosFrom …; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0010 xml: `fixedPerc[0x100], halign[0x7], posFrom[0xc0], valign[0x38]` — Stored by TGRAPHIC::SetFixedPerc, TGRAPHIC::SetHalign, TGRAPHIC::SetPosFrom …; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by TGRAPHIC::SetStartPage; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0012 xml: `startPage` — Stored by TGRAPHIC::SetStartPage; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by TGRAPHIC::SetEndPage; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0014 xml: `endPage` — Stored by TGRAPHIC::SetEndPage; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by TGRAPHIC::SetSavedRecord; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0016 xml: `savedRecord` — Stored by TGRAPHIC::SetSavedRecord; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by TGRAPHIC::SetOrigWidth; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0018 xml: `origWidth` — Stored by TGRAPHIC::SetOrigWidth; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by TGRAPHIC::SetOrigHeight; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x001a xml: `origHeight` — Stored by TGRAPHIC::SetOrigHeight; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x001c type: `int16_t` — Stored by TGRAPHIC::SetRightPgFixedPerc, TGRAPHIC::SetRightPgHAlign, TGRAPHIC::SetRightPgPosFrom …; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x001c xml: `rightPgFixedPerc[0x100], rightPgHAlign[0x7], rightPgPosFrom[0xc0], rightPgVAlign[0x38]` — Stored by TGRAPHIC::SetRightPgFixedPerc, TGRAPHIC::SetRightPgHAlign, TGRAPHIC::SetRightPgPosFrom …; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x001e type: `int16_t` — Stored by TGRAPHIC::SetRightPgLeft; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x001e xml: `rightPgLeft` — Stored by TGRAPHIC::SetRightPgLeft; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0020 type: `int16_t` — Stored by TGRAPHIC::SetRightPgBottom; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0020 xml: `rightPgBottom` — Stored by TGRAPHIC::SetRightPgBottom; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0022 type: `uint16_t` — Stored by TGRAPHIC::SetGraphicCmper; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
+- field 0x0022 xml: `graphicCmper` — Stored by TGRAPHIC::SetGraphicCmper; see docs/enigmaxml-fields/TGRAPHIC.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×7; write 2×7 | 8 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×3; write 2×1 | 4 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×3; write 2×1 | 4 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 1×2; read 2×4; write 2×2 | 5 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×8; write 2×4 | 5 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001c` | 2 | read 2×8; write 2×4 | 5 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
-| `0x001e` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x001e` **slot** | observed accesses |
-| `0x0020` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
-| `0x0022` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0022` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×7; write 2×7 | 8 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `version` |
+| `0x0002` | 2 | read 2×3; write 2×1 | 4 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `left` |
+| `0x0004` | 2 | read 2×3; write 2×1 | 4 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `bottom` |
+| `0x0006` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `width` |
+| `0x0008` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `height` |
+| `0x000a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `fDescID` |
+| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `angle` |
+| `0x000e` | 2 | read 1×2; read 2×4; write 2×2 | 5 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `displayHidden[0x10], displayType[0xf]` |
+| `0x0010` | 2 | read 2×8; write 2×4 | 5 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `fixedPerc[0x100], halign[0x7], posFrom[0xc0], valign[0x38]` |
+| `0x0012` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `startPage` |
+| `0x0014` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `endPage` |
+| `0x0016` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `savedRecord` |
+| `0x0018` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `origWidth` |
+| `0x001a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `origHeight` |
+| `0x001c` | 2 | read 2×8; write 2×4 | 5 | `int16_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `rightPgFixedPerc[0x100], rightPgHAlign[0x7], rightPgPosFrom[0xc0], rightPgVAlign[0x38]` |
+| `0x001e` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x001e` **slot** | observed accesses; EnigmaXML `rightPgLeft` |
+| `0x0020` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `rightPgBottom` |
+| `0x0022` | 2 | read 2×1; write 2×1 | 2 | `uint16_t` | `field_0x0022` **slot** | observed accesses; EnigmaXML `graphicCmper` |
 | `0x0068` | 4 | read 4×2 | 2 | `int32_t` **slot** | `field_0x0068` **slot** | observed accesses |
 | `0x006c` | 8 | read 8×1 | 1 | `int64_t` **slot** | `field_0x006c` **slot** | observed accesses |
 | `0x0084` | 4 | read 4×3 | 3 | `int32_t` **slot** | `field_0x0084` **slot** | observed accesses |
@@ -174,24 +213,24 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class TGRAPHIC {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
-    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
-    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses
-    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
-    int16_t field_0x0022;  // +0x22, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML version
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML left
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML bottom
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML width
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML height
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML fDescID
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML angle
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML displayHidden[0x10], displayType[0xf]
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML fixedPerc[0x100], halign[0x7], posFrom[0xc0], valign[0x38]
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML startPage
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML endPage
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML savedRecord
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML origWidth
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML origHeight
+    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses; EnigmaXML rightPgFixedPerc[0x100], rightPgHAlign[0x7], rightPgPosFrom[0xc0], rightPgVAlign[0x38]
+    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses; EnigmaXML rightPgLeft
+    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses; EnigmaXML rightPgBottom
+    uint16_t field_0x0022;  // +0x22, 2 bytes, observed accesses; EnigmaXML graphicCmper
     uint8_t unknown_0x0024[68];
     int32_t field_0x0068;  // +0x68, 4 bytes, observed accesses
     int64_t field_0x006c;  // +0x6c, 8 bytes, observed accesses

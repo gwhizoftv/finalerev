@@ -16,18 +16,29 @@
 | Declared in the header | 14 functions; 0 commented out with a reason | |
 | Fields | 5 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 8 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int32_t` — Stored by BEATCHARTCONTROL::SetTotalDur; see docs/enigmaxml-fields/BEATCHARTCONTROL.CreateMarkupMap.md
+- field 0x0000 xml: `totalDur` — Stored by BEATCHARTCONTROL::SetTotalDur; see docs/enigmaxml-fields/BEATCHARTCONTROL.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by BEATCHARTCONTROL::SetTotalWidth; see docs/enigmaxml-fields/BEATCHARTCONTROL.CreateMarkupMap.md
+- field 0x0004 xml: `totalWidth` — Stored by BEATCHARTCONTROL::SetTotalWidth; see docs/enigmaxml-fields/BEATCHARTCONTROL.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by BEATCHARTCONTROL::SetMinWidth; see docs/enigmaxml-fields/BEATCHARTCONTROL.CreateMarkupMap.md
+- field 0x0006 xml: `minWidth` — Stored by BEATCHARTCONTROL::SetMinWidth; see docs/enigmaxml-fields/BEATCHARTCONTROL.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by BEATCHARTCONTROL::SetAllotWidth; see docs/enigmaxml-fields/BEATCHARTCONTROL.CreateMarkupMap.md
+- field 0x0008 xml: `allotWidth` — Stored by BEATCHARTCONTROL::SetAllotWidth; see docs/enigmaxml-fields/BEATCHARTCONTROL.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 4 | read 4×1; write 4×1; write 8×2 | 4 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×1; write 4×2 | 4 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0000` | 4 | read 4×1; write 4×1; write 8×2 | 4 | `int32_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `totalDur` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `totalWidth` |
+| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `minWidth` |
+| `0x0008` | 2 | read 2×1; write 2×1; write 4×2 | 4 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `allotWidth` |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Functions
@@ -74,10 +85,10 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class BEATCHARTCONTROL {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
+    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses; EnigmaXML totalDur
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML totalWidth
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML minWidth
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML allotWidth
     uint8_t unknown_0x000a[94];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     // Methods.

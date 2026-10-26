@@ -16,16 +16,23 @@
 | Declared in the header | 4 functions; 0 commented out with a reason | |
 | Fields | 2 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 4 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `uint32_t` — Stored by SSLINESTYLE_CHAR_PARAMS::SetChar; see docs/enigmaxml-fields/SSLINESTYLE_CHAR_PARAMS.CreateMarkupMap.md
+- field 0x0000 xml: `lineChar` — Stored by SSLINESTYLE_CHAR_PARAMS::SetChar; see docs/enigmaxml-fields/SSLINESTYLE_CHAR_PARAMS.CreateMarkupMap.md
+- field 0x000c type: `int32_t` — Stored by SSLINESTYLE_CHAR_PARAMS::SetBaselineShiftEMs; see docs/enigmaxml-fields/SSLINESTYLE_CHAR_PARAMS.CreateMarkupMap.md
+- field 0x000c xml: `baselineShiftEms` — Stored by SSLINESTYLE_CHAR_PARAMS::SetBaselineShiftEMs; see docs/enigmaxml-fields/SSLINESTYLE_CHAR_PARAMS.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 4 | write 4×1 | 1 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x000c` | 4 | write 4×1 | 1 | `int32_t` **slot** | `field_0x000c` **slot** | observed accesses |
+| `0x0000` | 4 | write 4×1 | 1 | `uint32_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `lineChar` |
+| `0x000c` | 4 | write 4×1 | 1 | `int32_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `baselineShiftEms` |
 
 ## Functions
 
@@ -61,9 +68,9 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class SSLINESTYLE_CHAR_PARAMS {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
+    uint32_t field_0x0000;  // +0x0, 4 bytes, observed accesses; EnigmaXML lineChar
     uint8_t unknown_0x0004[8];
-    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses
+    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses; EnigmaXML baselineShiftEms
     // Methods.
     unknown_return_t CreateMarkupMap();
     unknown_return_t GetCharLineStyleSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& a1);

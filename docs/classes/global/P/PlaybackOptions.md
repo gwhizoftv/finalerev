@@ -16,36 +16,87 @@
 | Declared in the header | 77 functions; 0 commented out with a reason | |
 | Fields | 41 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 19 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 48 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by PlaybackOptions::SetBeatsPerMinute; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0000 xml: `beatsPerMinute` — Stored by PlaybackOptions::SetBeatsPerMinute; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0002 type: `int32_t` — Stored by PlaybackOptions::SetEdusPerBeat; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0002 xml: `edusPerBeat` — Stored by PlaybackOptions::SetEdusPerBeat; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by PlaybackOptions::SetSwingValue; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0006 xml: `swingValue` — Stored by PlaybackOptions::SetSwingValue; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by PlaybackOptions::SetBaseVelocity; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0008 xml: `playVelocity` — Stored by PlaybackOptions::SetBaseVelocity; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by PlaybackOptions::SetStartMode; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x000a xml: `startMode` — Stored by PlaybackOptions::SetStartMode; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by PlaybackOptions::SetStartMeas; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x000c xml: `stMeas` — Stored by PlaybackOptions::SetStartMeas; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x000e type: `int32_t` — Stored by PlaybackOptions::SetStartEdu; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x000e xml: `startEdu` — Stored by PlaybackOptions::SetStartEdu; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by PlaybackOptions::SetEndMeas; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0012 xml: `enMeas` — Stored by PlaybackOptions::SetEndMeas; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0014 type: `int32_t` — Stored by PlaybackOptions::SetEndEdu; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0014 xml: `endEdu` — Stored by PlaybackOptions::SetEndEdu; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by PlaybackOptions::SetStartPass; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0018 xml: `startPass` — Stored by PlaybackOptions::SetStartPass; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by PlaybackOptions::SetEndPass; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x001a xml: `endPass` — Stored by PlaybackOptions::SetEndPass; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x001c type: `int16_t` — Stored by PlaybackOptions::SetDoPlaybackRepeats; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x001c xml: `doPlaybackRepeats` — Stored by PlaybackOptions::SetDoPlaybackRepeats; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x001e type: `int16_t` — Stored by PlaybackOptions::SetSmpteTimeType; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x001e xml: `smpteTimeType` — Stored by PlaybackOptions::SetSmpteTimeType; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0020 type: `int32_t` — Stored by PlaybackOptions::SetSmpteStartTime; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0020 xml: `smpteStartTime` — Stored by PlaybackOptions::SetSmpteStartTime; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0024 type: `int16_t` — Stored by PlaybackOptions::SetCountOffBars; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0024 xml: `countOffBars` — Stored by PlaybackOptions::SetCountOffBars; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0026 type: `int16_t` — Stored by PlaybackOptions::SetCountOffWhenRecording; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0026 xml: `countOffWhenRecording` — Stored by PlaybackOptions::SetCountOffWhenRecording; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0028 type: `int16_t` — Stored by PlaybackOptions::SetCountOffWhenPlaying; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0028 xml: `countOffWhenPlaying` — Stored by PlaybackOptions::SetCountOffWhenPlaying; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x002a type: `int16_t` — Stored by PlaybackOptions::SetClickWhenRecording; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x002a xml: `clickWhenRecording` — Stored by PlaybackOptions::SetClickWhenRecording; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x002c type: `int16_t` — Stored by PlaybackOptions::SetClickWhenPlaying; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x002c xml: `clickWhenPlaying` — Stored by PlaybackOptions::SetClickWhenPlaying; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x002e type: `int16_t` — Stored by PlaybackOptions::SetClickSourceType; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x002e xml: `clickSourceType` — Stored by PlaybackOptions::SetClickSourceType; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0030 type: `int16_t` — Stored by PlaybackOptions::SetSendClickOff; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0030 xml: `sendClickOff` — Stored by PlaybackOptions::SetSendClickOff; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0032 type: `int16_t` — Stored by PlaybackOptions::SetHyperclickDataType; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0032 xml: `hyperclickDataType` — Stored by PlaybackOptions::SetHyperclickDataType; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0060 type: `int8_t` — Stored by PlaybackOptions::SetEndMeas; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0060 xml: `enMeas` — Stored by PlaybackOptions::SetEndMeas; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0061 type: `uint8_t` — Stored by PlaybackOptions::SetBeatsPerMinute, PlaybackOptions::SetDoPlaybackRepeats, PlaybackOptions::SetEdusPerBeat …; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
+- field 0x0061 xml: `beatsPerMinute, doPlaybackRepeats, edusPerBeat, smpteStartTime, smpteTimeType` — Stored by PlaybackOptions::SetBeatsPerMinute, PlaybackOptions::SetDoPlaybackRepeats, PlaybackOptions::SetEdusPerBeat …; see docs/enigmaxml-fields/PlaybackOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×3; write 1×1; write 2×4; write 4×1; write 32×1 | 8 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 4 | read 4×3; write 1×1; write 2×1; write 4×3 | 6 | `int32_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0006` | 2 | read 1×1; read 2×1; write 1×1; write 2×1; write 8×1 | 4 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×2; write 2×1 | 2 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 4 | read 4×1; write 4×2 | 3 | `int32_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×3; write 2×3; write 4×1 | 7 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 4 | read 4×2; write 4×1; write 8×1 | 4 | `int32_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001c` | 2 | read 2×5; write 2×4 | 5 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
-| `0x001e` | 2 | read 2×5; write 2×4 | 5 | `int16_t` **slot** | `field_0x001e` **slot** | observed accesses |
-| `0x0020` | 4 | read 4×5; write 4×4; write 32×1 | 6 | `int32_t` **slot** | `field_0x0020` **slot** | observed accesses |
-| `0x0024` | 2 | read 2×2; write 2×1; write 16×1 | 4 | `int16_t` **slot** | `field_0x0024` **slot** | observed accesses |
-| `0x0026` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0026` **slot** | observed accesses |
-| `0x0028` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0028` **slot** | observed accesses |
-| `0x002a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x002a` **slot** | observed accesses |
-| `0x002c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x002c` **slot** | observed accesses |
-| `0x002e` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x002e` **slot** | observed accesses |
-| `0x0030` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0030` **slot** | observed accesses |
-| `0x0032` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0032` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×3; write 1×1; write 2×4; write 4×1; write 32×1 | 8 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `beatsPerMinute` |
+| `0x0002` | 4 | read 4×3; write 1×1; write 2×1; write 4×3 | 6 | `int32_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `edusPerBeat` |
+| `0x0006` | 2 | read 1×1; read 2×1; write 1×1; write 2×1; write 8×1 | 4 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `swingValue` |
+| `0x0008` | 2 | read 2×2; write 2×1 | 2 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `playVelocity` |
+| `0x000a` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `startMode` |
+| `0x000c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `stMeas` |
+| `0x000e` | 4 | read 4×1; write 4×2 | 3 | `int32_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `startEdu` |
+| `0x0012` | 2 | read 2×3; write 2×3; write 4×1 | 7 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `enMeas` |
+| `0x0014` | 4 | read 4×2; write 4×1; write 8×1 | 4 | `int32_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `endEdu` |
+| `0x0018` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `startPass` |
+| `0x001a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `endPass` |
+| `0x001c` | 2 | read 2×5; write 2×4 | 5 | `int16_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `doPlaybackRepeats` |
+| `0x001e` | 2 | read 2×5; write 2×4 | 5 | `int16_t` | `field_0x001e` **slot** | observed accesses; EnigmaXML `smpteTimeType` |
+| `0x0020` | 4 | read 4×5; write 4×4; write 32×1 | 6 | `int32_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `smpteStartTime` |
+| `0x0024` | 2 | read 2×2; write 2×1; write 16×1 | 4 | `int16_t` | `field_0x0024` **slot** | observed accesses; EnigmaXML `countOffBars` |
+| `0x0026` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0026` **slot** | observed accesses; EnigmaXML `countOffWhenRecording` |
+| `0x0028` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0028` **slot** | observed accesses; EnigmaXML `countOffWhenPlaying` |
+| `0x002a` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x002a` **slot** | observed accesses; EnigmaXML `clickWhenRecording` |
+| `0x002c` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x002c` **slot** | observed accesses; EnigmaXML `clickWhenPlaying` |
+| `0x002e` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x002e` **slot** | observed accesses; EnigmaXML `clickSourceType` |
+| `0x0030` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0030` **slot** | observed accesses; EnigmaXML `sendClickOff` |
+| `0x0032` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0032` **slot** | observed accesses; EnigmaXML `hyperclickDataType` |
 | `0x0034` | 4 | write 4×1 | 1 | `int32_t` **slot** | `field_0x0034` **slot** | observed accesses |
 | `0x0038` | 1 | write 1×1; write 2×1 | 2 | `uint8_t` **slot** | `field_0x0038` **slot** | observed accesses |
 | `0x0039` | 2 | write 2×1 | 1 | `int16_t` **slot** | `field_0x0039` **slot** | observed accesses |
@@ -62,8 +113,8 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | `0x0051` | 1 | write 1×2 | 2 | `uint8_t` **slot** | `field_0x0051` **slot** | observed accesses |
 | `0x0052` | 8 | write 8×1 | 1 | `int64_t` **slot** | `field_0x0052` **slot** | observed accesses |
 | `0x005a` | 2 | write 2×1 | 1 | `int16_t` **slot** | `field_0x005a` **slot** | observed accesses |
-| `0x0060` | 1 | read 1×2; write 1×5; write 2×1 | 8 | `uint8_t` **slot** | `field_0x0060` **slot** | observed accesses |
-| `0x0061` | 1 | read 1×1; write 1×21 | 16 | `uint8_t` **slot** | `field_0x0061` **slot** | observed accesses |
+| `0x0060` | 1 | read 1×2; write 1×5; write 2×1 | 8 | `int8_t` | `field_0x0060` **slot** | observed accesses; EnigmaXML `enMeas` |
+| `0x0061` | 1 | read 1×1; write 1×21 | 16 | `uint8_t` | `field_0x0061` **slot** | observed accesses; EnigmaXML `beatsPerMinute, doPlaybackRepeats, edusPerBeat, smpteStartTime, smpteTimeType` |
 | `0x0062` | 1 | read 1×1; write 1×5 | 4 | `uint8_t` **slot** | `field_0x0062` **slot** | observed accesses |
 
 ## Functions
@@ -191,28 +242,28 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class PlaybackOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int32_t field_0x0002;  // +0x2, 4 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int32_t field_0x000e;  // +0xe, 4 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
-    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
-    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses
-    int32_t field_0x0020;  // +0x20, 4 bytes, observed accesses
-    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses
-    int16_t field_0x0026;  // +0x26, 2 bytes, observed accesses
-    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses
-    int16_t field_0x002a;  // +0x2a, 2 bytes, observed accesses
-    int16_t field_0x002c;  // +0x2c, 2 bytes, observed accesses
-    int16_t field_0x002e;  // +0x2e, 2 bytes, observed accesses
-    int16_t field_0x0030;  // +0x30, 2 bytes, observed accesses
-    int16_t field_0x0032;  // +0x32, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML beatsPerMinute
+    int32_t field_0x0002;  // +0x2, 4 bytes, observed accesses; EnigmaXML edusPerBeat
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML swingValue
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML playVelocity
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML startMode
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML stMeas
+    int32_t field_0x000e;  // +0xe, 4 bytes, observed accesses; EnigmaXML startEdu
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML enMeas
+    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses; EnigmaXML endEdu
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML startPass
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML endPass
+    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses; EnigmaXML doPlaybackRepeats
+    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses; EnigmaXML smpteTimeType
+    int32_t field_0x0020;  // +0x20, 4 bytes, observed accesses; EnigmaXML smpteStartTime
+    int16_t field_0x0024;  // +0x24, 2 bytes, observed accesses; EnigmaXML countOffBars
+    int16_t field_0x0026;  // +0x26, 2 bytes, observed accesses; EnigmaXML countOffWhenRecording
+    int16_t field_0x0028;  // +0x28, 2 bytes, observed accesses; EnigmaXML countOffWhenPlaying
+    int16_t field_0x002a;  // +0x2a, 2 bytes, observed accesses; EnigmaXML clickWhenRecording
+    int16_t field_0x002c;  // +0x2c, 2 bytes, observed accesses; EnigmaXML clickWhenPlaying
+    int16_t field_0x002e;  // +0x2e, 2 bytes, observed accesses; EnigmaXML clickSourceType
+    int16_t field_0x0030;  // +0x30, 2 bytes, observed accesses; EnigmaXML sendClickOff
+    int16_t field_0x0032;  // +0x32, 2 bytes, observed accesses; EnigmaXML hyperclickDataType
     int32_t field_0x0034;  // +0x34, 4 bytes, observed accesses
     uint8_t field_0x0038;  // +0x38, 1 bytes, observed accesses
     int16_t field_0x0039;  // +0x39, 2 bytes, observed accesses
@@ -230,8 +281,8 @@ public:
     int64_t field_0x0052;  // +0x52, 8 bytes, observed accesses
     int16_t field_0x005a;  // +0x5a, 2 bytes, observed accesses
     uint8_t unknown_0x005c[4];
-    uint8_t field_0x0060;  // +0x60, 1 bytes, observed accesses
-    uint8_t field_0x0061;  // +0x61, 1 bytes, observed accesses
+    int8_t field_0x0060;  // +0x60, 1 bytes, observed accesses; EnigmaXML enMeas
+    uint8_t field_0x0061;  // +0x61, 1 bytes, observed accesses; EnigmaXML beatsPerMinute, doPlaybackRepeats, edusPerBeat, smpteStartTime, smpteTimeType
     uint8_t field_0x0062;  // +0x62, 1 bytes, observed accesses
     // Constructors and destructor.
     PlaybackOptions();

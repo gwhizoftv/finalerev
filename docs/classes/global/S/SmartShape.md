@@ -16,16 +16,39 @@
 | Declared in the header | 133 functions; 12 commented out with a reason | |
 | Fields | 42 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 3 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 20 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by SmartShape::SetShapeType; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x0000 xml: `shapeType` — Stored by SmartShape::SetShapeType; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x0002 type: `int32_t` — Stored by SmartShape::SetEngraverSlurState, SmartShape::SetEntryBased, SmartShape::SetMakeHorz …; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x0002 xml: `engraverSlurState[0x30], entryBased[0x40000000], makeHorz[0x400], makeVert[0x100], noPresetShape[0x8000], noPushEndStart[0x200], rotate[0x20000000], slurAvoidAcciState[0xc], yBreakType[0x3]` — Stored by SmartShape::SetEngraverSlurState, SmartShape::SetEntryBased, SmartShape::SetMakeHorz …; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x004c type: `int16_t` — Stored by SmartShape::SetStartNoteID; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x004c xml: `startNoteID` — Stored by SmartShape::SetStartNoteID; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x004e type: `int16_t` — Stored by SmartShape::SetEndNoteID; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x004e xml: `endNoteID` — Stored by SmartShape::SetEndNoteID; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x0050 type: `uint16_t` — Stored by SmartShape::SetLineStyleID; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x0050 xml: `lineStyleID` — Stored by SmartShape::SetLineStyleID; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x0052 type: `int16_t` — Stored by SmartShape::SetDir, SmartShape::SetHidden; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x0052 xml: `dir[0x3000], hidden[0x1], dir` — Stored by SmartShape::SetDir, SmartShape::SetHidden; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x0054 type: `int16_t` — Stored by SmartShape::SetStartLyricNum; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x0054 xml: `startLyricNum` — Stored by SmartShape::SetStartLyricNum; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x0056 type: `int16_t` — Stored by SmartShape::SetEndLyricNum; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x0056 xml: `endLyricNum` — Stored by SmartShape::SetEndLyricNum; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x0058 type: `int16_t` — Stored by SmartShape::SetStartLyricTag; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x0058 xml: `startLyricTag` — Stored by SmartShape::SetStartLyricTag; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x005a type: `int16_t` — Stored by SmartShape::SetEndLyricTag; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
+- field 0x005a xml: `endLyricTag` — Stored by SmartShape::SetEndLyricTag; see docs/enigmaxml-fields/SmartShape.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×68; read 4×1; write 2×10; write 16×1; write 32×2 | 48 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 4 | read 2×4; read 4×55; write 4×26 | 48 | `int32_t` **slot** | `field_0x0002` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×68; read 4×1; write 2×10; write 16×1; write 32×2 | 48 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `shapeType` |
+| `0x0002` | 4 | read 2×4; read 4×55; write 4×26 | 48 | `int32_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `engraverSlurState[0x30], entryBased[0x40000000], makeHorz[0x400], makeVert[0x100], noPresetShape[0x8000], noPushEndStart[0x200], rotate[0x20000000], slurAvoidAcciState[0xc], yBreakType[0x3]` |
 | `0x0006` | 2 | read 2×22; read 4×1; read 8×1; write 2×2; write 8×1; write 16×1 | 24 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
 | `0x0008` | 2 | read 2×15; write 2×4 | 15 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
 | `0x000a` | 4 | read 4×20; write 4×4 | 20 | `int32_t` **slot** | `field_0x000a` **slot** | observed accesses |
@@ -56,14 +79,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | `0x0040` | 2 | read 2×2; write 2×1; write 16×2 | 4 | `int16_t` **slot** | `field_0x0040` **slot** | observed accesses |
 | `0x0042` | 8 | read 2×2; read 8×1; write 8×2 | 3 | `int64_t` **slot** | `field_0x0042` **slot** | observed accesses |
 | `0x004a` | 2 | read 2×3; write 2×2 | 3 | `int16_t` **slot** | `field_0x004a` **slot** | observed accesses |
-| `0x004c` | 2 | read 2×6; read 16×1; write 2×3; write 4×1 | 10 | `int16_t` **slot** | `field_0x004c` **slot** | observed accesses |
-| `0x004e` | 2 | read 2×6; write 2×3 | 9 | `int16_t` **slot** | `field_0x004e` **slot** | observed accesses |
-| `0x0050` | 2 | read 2×4; write 2×4; write 4×1 | 6 | `int16_t` **slot** | `field_0x0050` **slot** | observed accesses |
-| `0x0052` | 2 | read 1×3; read 2×15; write 2×5 | 18 | `int16_t` **slot** | `field_0x0052` **slot** | observed accesses |
-| `0x0054` | 2 | read 2×8; write 2×1 | 8 | `int16_t` **slot** | `field_0x0054` **slot** | observed accesses |
-| `0x0056` | 2 | read 2×9; write 2×1 | 9 | `int16_t` **slot** | `field_0x0056` **slot** | observed accesses |
-| `0x0058` | 2 | read 2×5; write 2×1 | 6 | `int16_t` **slot** | `field_0x0058` **slot** | observed accesses |
-| `0x005a` | 2 | read 2×4; write 2×1 | 4 | `int16_t` **slot** | `field_0x005a` **slot** | observed accesses |
+| `0x004c` | 2 | read 2×6; read 16×1; write 2×3; write 4×1 | 10 | `int16_t` | `field_0x004c` **slot** | observed accesses; EnigmaXML `startNoteID` |
+| `0x004e` | 2 | read 2×6; write 2×3 | 9 | `int16_t` | `field_0x004e` **slot** | observed accesses; EnigmaXML `endNoteID` |
+| `0x0050` | 2 | read 2×4; write 2×4; write 4×1 | 6 | `uint16_t` | `field_0x0050` **slot** | observed accesses; EnigmaXML `lineStyleID` |
+| `0x0052` | 2 | read 1×3; read 2×15; write 2×5 | 18 | `int16_t` | `field_0x0052` **slot** | observed accesses; EnigmaXML `dir[0x3000], hidden[0x1], dir` |
+| `0x0054` | 2 | read 2×8; write 2×1 | 8 | `int16_t` | `field_0x0054` **slot** | observed accesses; EnigmaXML `startLyricNum` |
+| `0x0056` | 2 | read 2×9; write 2×1 | 9 | `int16_t` | `field_0x0056` **slot** | observed accesses; EnigmaXML `endLyricNum` |
+| `0x0058` | 2 | read 2×5; write 2×1 | 6 | `int16_t` | `field_0x0058` **slot** | observed accesses; EnigmaXML `startLyricTag` |
+| `0x005a` | 2 | read 2×4; write 2×1 | 4 | `int16_t` | `field_0x005a` **slot** | observed accesses; EnigmaXML `endLyricTag` |
 | `0x005c` | 4 | read 4×1; write 1×1 | 2 | `int32_t` **slot** | `field_0x005c` **slot** | observed accesses |
 | `0x0068` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
@@ -246,8 +269,8 @@ public:
     class BendTextAlign;
     class SmartShapeData;
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int32_t field_0x0002;  // +0x2, 4 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML shapeType
+    int32_t field_0x0002;  // +0x2, 4 bytes, observed accesses; EnigmaXML engraverSlurState[0x30], entryBased[0x40000000], makeHorz[0x400], makeVert[0x100], noPresetShape[0x8000], noPushEndStart[0x200], rotate[0x20000000], slurAvoidAcciState[0xc], yBreakType[0x3]
     int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
     int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
     int32_t field_0x000a;  // +0xa, 4 bytes, observed accesses
@@ -278,14 +301,14 @@ public:
     int16_t field_0x0040;  // +0x40, 2 bytes, observed accesses
     int64_t field_0x0042;  // +0x42, 8 bytes, observed accesses
     int16_t field_0x004a;  // +0x4a, 2 bytes, observed accesses
-    int16_t field_0x004c;  // +0x4c, 2 bytes, observed accesses
-    int16_t field_0x004e;  // +0x4e, 2 bytes, observed accesses
-    int16_t field_0x0050;  // +0x50, 2 bytes, observed accesses
-    int16_t field_0x0052;  // +0x52, 2 bytes, observed accesses
-    int16_t field_0x0054;  // +0x54, 2 bytes, observed accesses
-    int16_t field_0x0056;  // +0x56, 2 bytes, observed accesses
-    int16_t field_0x0058;  // +0x58, 2 bytes, observed accesses
-    int16_t field_0x005a;  // +0x5a, 2 bytes, observed accesses
+    int16_t field_0x004c;  // +0x4c, 2 bytes, observed accesses; EnigmaXML startNoteID
+    int16_t field_0x004e;  // +0x4e, 2 bytes, observed accesses; EnigmaXML endNoteID
+    uint16_t field_0x0050;  // +0x50, 2 bytes, observed accesses; EnigmaXML lineStyleID
+    int16_t field_0x0052;  // +0x52, 2 bytes, observed accesses; EnigmaXML dir[0x3000], hidden[0x1], dir
+    int16_t field_0x0054;  // +0x54, 2 bytes, observed accesses; EnigmaXML startLyricNum
+    int16_t field_0x0056;  // +0x56, 2 bytes, observed accesses; EnigmaXML endLyricNum
+    int16_t field_0x0058;  // +0x58, 2 bytes, observed accesses; EnigmaXML startLyricTag
+    int16_t field_0x005a;  // +0x5a, 2 bytes, observed accesses; EnigmaXML endLyricTag
     int32_t field_0x005c;  // +0x5c, 4 bytes, observed accesses
     uint8_t unknown_0x0060[8];
     int32_t field_0x0068;  // +0x68, 4 bytes, observed accesses

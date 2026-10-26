@@ -16,25 +16,50 @@
 | Declared in the header | 69 functions; 0 commented out with a reason | |
 | Fields | 13 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 9 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 22 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `uint16_t` — Stored by MeasExprAssign::SetShapeExprID, MeasExprAssign::SetTextExprID; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0000 xml: `shapeExprID, textExprID` — Stored by MeasExprAssign::SetShapeExprID, MeasExprAssign::SetTextExprID; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by MeasExprAssign::SetHorzEduOff; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0002 xml: `horzEduOff` — Stored by MeasExprAssign::SetHorzEduOff; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by MeasExprAssign::SetHorzEvpuOff; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0004 xml: `horzEvpuOff` — Stored by MeasExprAssign::SetHorzEvpuOff; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by MeasExprAssign::SetVertOff; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0006 xml: `vertOff` — Stored by MeasExprAssign::SetVertOff; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by MeasExprAssign::SetStaffAssign; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0008 xml: `staffAssign` — Stored by MeasExprAssign::SetStaffAssign; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by MeasExprAssign::SetChannelSwitch, MeasExprAssign::SetCreatedByHp, MeasExprAssign::SetDontScaleWithEntry …; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md; width-based: setters disagree on sign
+- field 0x000a xml: `channelSwitch[0x70], createdByHp[0x8000], dontScaleWithEntry[0x100], hidden[0x4000], layer[0x7], playbackStart[0x600], shapeExprID[0x2000], showStaffList[0x1800], textExprID[0x2000], v2[0x8]` — Stored by MeasExprAssign::SetChannelSwitch, MeasExprAssign::SetCreatedByHp, MeasExprAssign::SetDontScaleWithEntry …; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by MeasExprAssign::SetStaffGroup; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x000c xml: `staffGroup` — Stored by MeasExprAssign::SetStaffGroup; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by MeasExprAssign::SetStaffList; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x000e xml: `staffList` — Stored by MeasExprAssign::SetStaffList; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by MeasExprAssign::SetHorzEduOff; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0010 xml: `horzEduOff` — Stored by MeasExprAssign::SetHorzEduOff; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0012 type: `uint16_t` — Stored by MeasExprAssign::SetGraceNoteIndex; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0012 xml: `graceNoteIndex` — Stored by MeasExprAssign::SetGraceNoteIndex; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0014 type: `uint16_t` — Stored by MeasExprAssign::SetRehearsalMarkOffset; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
+- field 0x0014 xml: `rehearsalMarkOffset` — Stored by MeasExprAssign::SetRehearsalMarkOffset; see docs/enigmaxml-fields/MeasExprAssign.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×23; write 2×5 | 17 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×15; write 2×5 | 12 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×5; read 4×1; write 2×1 | 5 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×4; write 2×1 | 5 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×6; write 2×1 | 5 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×31; write 2×11 | 17 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×6; write 2×1 | 3 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×9; write 2×2 | 7 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×5; write 2×1 | 4 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×23; write 2×5 | 17 | `uint16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `shapeExprID, textExprID` |
+| `0x0002` | 2 | read 2×15; write 2×5 | 12 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `horzEduOff` |
+| `0x0004` | 2 | read 2×5; read 4×1; write 2×1 | 5 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `horzEvpuOff` |
+| `0x0006` | 2 | read 2×4; write 2×1 | 5 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `vertOff` |
+| `0x0008` | 2 | read 2×6; write 2×1 | 5 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `staffAssign` |
+| `0x000a` | 2 | read 2×31; write 2×11 | 17 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `channelSwitch[0x70], createdByHp[0x8000], dontScaleWithEntry[0x100], hidden[0x4000], layer[0x7], playbackStart[0x600], shapeExprID[0x2000], showStaffList[0x1800], textExprID[0x2000], v2[0x8]` |
+| `0x000c` | 2 | read 2×6; write 2×1 | 3 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `staffGroup` |
+| `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `staffList` |
+| `0x0010` | 2 | read 2×9; write 2×2 | 7 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `horzEduOff` |
+| `0x0012` | 2 | read 2×5; write 2×1 | 4 | `uint16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `graceNoteIndex` |
+| `0x0014` | 2 | read 2×1; write 2×1 | 2 | `uint16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `rehearsalMarkOffset` |
 | `0x0068` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0068` **slot** | observed accesses |
 | `0x0084` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0084` **slot** | observed accesses |
 
@@ -144,17 +169,17 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class MeasExprAssign {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
+    uint16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML shapeExprID, textExprID
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML horzEduOff
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML horzEvpuOff
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML vertOff
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML staffAssign
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML channelSwitch[0x70], createdByHp[0x8000], dontScaleWithEntry[0x100], hidden[0x4000], layer[0x7], playbackStart[0x600], shapeExprID[0x2000], showStaffList[0x1800], textExprID[0x2000], v2[0x8]
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML staffGroup
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML staffList
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML horzEduOff
+    uint16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML graceNoteIndex
+    uint16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML rehearsalMarkOffset
     uint8_t unknown_0x0016[82];
     int32_t field_0x0068;  // +0x68, 4 bytes, observed accesses
     uint8_t unknown_0x006c[24];

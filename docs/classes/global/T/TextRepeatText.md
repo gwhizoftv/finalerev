@@ -9,16 +9,28 @@
 | Kind | class | method 8, constructor 2 |
 | Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
 | Origin evidence | member origins below; corroboration and inference limits in the component reference | |
-| Size | not recorded; observed fields reach 0 bytes | |
+| Size | not recorded; observed fields reach 25 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
 | Functions | 9 in 2 file ranges | [73](../../../source-files/073-TextRepeatTextMarkup.cpp.md) (6), [530](../../../source-files/530-EXDATA.CPP.md) (3) |
 | Declared in the header | 9 functions; 0 commented out with a reason | |
-| Fields | 0 written in the header | loads and stores through the first argument in this class's functions |
+| Fields | 1 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 3 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0018 width: `1` — Stored by TextRepeatText::SetRptText; see docs/enigmaxml-fields/TextRepeatText.CreateMarkupMap.md
+- field 0x0018 type: `uint8_t` — Stored by TextRepeatText::SetRptText; see docs/enigmaxml-fields/TextRepeatText.CreateMarkupMap.md
+- field 0x0018 xml: `rptText` — Stored by TextRepeatText::SetRptText; see docs/enigmaxml-fields/TextRepeatText.CreateMarkupMap.md
+
+## Fields
+
+| Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
+| ---: | ---: | --- | ---: | --- | --- | --- |
+| `0x0018` | 1 |  | 0 | `uint8_t` | `field_0x0018` **slot** | annotation; EnigmaXML `rptText` |
 
 ## Functions
 
@@ -59,6 +71,8 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class TextRepeatText {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
+    uint8_t unknown_0x0000[24];
+    uint8_t field_0x0018;  // +0x18, 1 bytes, annotation; EnigmaXML rptText
     // Constructors and destructor.
     TextRepeatText(short a1);
     // Methods.
@@ -75,4 +89,8 @@ public:
     static uint8_t m_markupMap[24];  // 24 bytes at most, at `0x102bbc3c8`
 };
 #pragma pack(pop)
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+static_assert(__builtin_offsetof(TextRepeatText, field_0x0018) == 0x18, "");
+#pragma clang diagnostic pop
 ```

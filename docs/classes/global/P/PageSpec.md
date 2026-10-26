@@ -16,23 +16,44 @@
 | Declared in the header | 38 functions; 0 commented out with a reason | |
 | Fields | 10 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 18 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int32_t` — Stored by PageSpec::SetHeight; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x0000 xml: `height` — Stored by PageSpec::SetHeight; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x0004 type: `int32_t` — Stored by PageSpec::SetWidth; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x0004 xml: `width` — Stored by PageSpec::SetWidth; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by PageSpec::SetFirstSystem; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x0008 xml: `firstSystem` — Stored by PageSpec::SetFirstSystem; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by PageSpec::SetScaleContentOnly; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x000a xml: `scaleContentOnly[0x2]` — Stored by PageSpec::SetScaleContentOnly; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by PageSpec::SetMargTop; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x000c xml: `margTop` — Stored by PageSpec::SetMargTop; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by PageSpec::SetMargLeft; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x000e xml: `margLeft` — Stored by PageSpec::SetMargLeft; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by PageSpec::SetMargBottom; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x0010 xml: `margBottom` — Stored by PageSpec::SetMargBottom; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by PageSpec::SetMargRight; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x0012 xml: `margRight` — Stored by PageSpec::SetMargRight; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by PageSpec::SetPercent; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
+- field 0x0014 xml: `percent` — Stored by PageSpec::SetPercent; see docs/enigmaxml-fields/PageSpec.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 4 | read 2×1; read 4×3; read 8×1; write 2×2; write 4×1; write 8×1; write 16×2 | 9 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0004` | 4 | read 4×2; write 4×1 | 3 | `int32_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×3; write 2×2 | 5 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 1×1; read 2×3; write 2×2 | 5 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×4; write 2×3 | 5 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×4; write 2×2; write 8×2 | 7 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×4; write 2×2 | 6 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
+| `0x0000` | 4 | read 2×1; read 4×3; read 8×1; write 2×2; write 4×1; write 8×1; write 16×2 | 9 | `int32_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `height` |
+| `0x0004` | 4 | read 4×2; write 4×1 | 3 | `int32_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `width` |
+| `0x0008` | 2 | read 2×3; write 2×2 | 5 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `firstSystem` |
+| `0x000a` | 2 | read 1×1; read 2×3; write 2×2 | 5 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `scaleContentOnly[0x2]` |
+| `0x000c` | 2 | read 2×4; write 2×3 | 5 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `margTop` |
+| `0x000e` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `margLeft` |
+| `0x0010` | 2 | read 2×4; write 2×2; write 8×2 | 7 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `margBottom` |
+| `0x0012` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `margRight` |
+| `0x0014` | 2 | read 2×4; write 2×2 | 6 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `percent` |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Functions
@@ -103,15 +124,15 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class PageSpec {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
-    int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
+    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses; EnigmaXML height
+    int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses; EnigmaXML width
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML firstSystem
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML scaleContentOnly[0x2]
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML margTop
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML margLeft
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML margBottom
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML margRight
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML percent
     uint8_t unknown_0x0016[82];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     // Constructors and destructor.

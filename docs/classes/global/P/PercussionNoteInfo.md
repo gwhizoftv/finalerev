@@ -16,20 +16,35 @@
 | Declared in the header | 40 functions; 0 commented out with a reason | |
 | Fields | 9 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 12 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `uint16_t` — Stored by PercussionNoteInfo::SetPercNoteType; see docs/enigmaxml-fields/PercussionNoteInfo.CreateMarkupMap.md
+- field 0x0000 xml: `percNoteType` — Stored by PercussionNoteInfo::SetPercNoteType; see docs/enigmaxml-fields/PercussionNoteInfo.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by PercussionNoteInfo::SetHarmLev; see docs/enigmaxml-fields/PercussionNoteInfo.CreateMarkupMap.md
+- field 0x0002 xml: `harmLev` — Stored by PercussionNoteInfo::SetHarmLev; see docs/enigmaxml-fields/PercussionNoteInfo.CreateMarkupMap.md
+- field 0x0004 type: `uint32_t` — Stored by PercussionNoteInfo::SetClosedNotehead; see docs/enigmaxml-fields/PercussionNoteInfo.CreateMarkupMap.md
+- field 0x0004 xml: `closedNotehead` — Stored by PercussionNoteInfo::SetClosedNotehead; see docs/enigmaxml-fields/PercussionNoteInfo.CreateMarkupMap.md
+- field 0x0008 type: `uint32_t` — Stored by PercussionNoteInfo::SetHalfNotehead; see docs/enigmaxml-fields/PercussionNoteInfo.CreateMarkupMap.md
+- field 0x0008 xml: `halfNotehead` — Stored by PercussionNoteInfo::SetHalfNotehead; see docs/enigmaxml-fields/PercussionNoteInfo.CreateMarkupMap.md
+- field 0x000c type: `uint32_t` — Stored by PercussionNoteInfo::SetWholeNotehead; see docs/enigmaxml-fields/PercussionNoteInfo.CreateMarkupMap.md
+- field 0x000c xml: `wholeNotehead` — Stored by PercussionNoteInfo::SetWholeNotehead; see docs/enigmaxml-fields/PercussionNoteInfo.CreateMarkupMap.md
+- field 0x0010 type: `uint32_t` — Stored by PercussionNoteInfo::SetDwholeNotehead; see docs/enigmaxml-fields/PercussionNoteInfo.CreateMarkupMap.md
+- field 0x0010 xml: `dwholeNotehead` — Stored by PercussionNoteInfo::SetDwholeNotehead; see docs/enigmaxml-fields/PercussionNoteInfo.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×11; write 2×7; write 16×5 | 17 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×7; write 2×6 | 11 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 4 | read 2×1; read 4×2; write 2×1; write 4×3; write 8×1 | 7 | `int32_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0008` | 4 | read 2×1; read 4×2; write 2×1; write 4×3 | 7 | `int32_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000c` | 4 | read 2×1; read 4×2; write 2×1; write 4×3; write 8×1 | 7 | `int32_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x0010` | 4 | read 2×1; read 4×2; write 2×5; write 4×4 | 11 | `int32_t` **slot** | `field_0x0010` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×11; write 2×7; write 16×5 | 17 | `uint16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `percNoteType` |
+| `0x0002` | 2 | read 2×7; write 2×6 | 11 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `harmLev` |
+| `0x0004` | 4 | read 2×1; read 4×2; write 2×1; write 4×3; write 8×1 | 7 | `uint32_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `closedNotehead` |
+| `0x0008` | 4 | read 2×1; read 4×2; write 2×1; write 4×3 | 7 | `uint32_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `halfNotehead` |
+| `0x000c` | 4 | read 2×1; read 4×2; write 2×1; write 4×3; write 8×1 | 7 | `uint32_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `wholeNotehead` |
+| `0x0010` | 4 | read 2×1; read 4×2; write 2×5; write 4×4 | 11 | `uint32_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `dwholeNotehead` |
 | `0x0014` | 4 | write 4×3 | 3 | `int32_t` **slot** | `field_0x0014` **slot** | observed accesses |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 | `0x0084` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0084` **slot** | observed accesses |
@@ -104,12 +119,12 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class PercussionNoteInfo {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses
-    int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses
-    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses
-    int32_t field_0x0010;  // +0x10, 4 bytes, observed accesses
+    uint16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML percNoteType
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML harmLev
+    uint32_t field_0x0004;  // +0x4, 4 bytes, observed accesses; EnigmaXML closedNotehead
+    uint32_t field_0x0008;  // +0x8, 4 bytes, observed accesses; EnigmaXML halfNotehead
+    uint32_t field_0x000c;  // +0xc, 4 bytes, observed accesses; EnigmaXML wholeNotehead
+    uint32_t field_0x0010;  // +0x10, 4 bytes, observed accesses; EnigmaXML dwholeNotehead
     int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses
     uint8_t unknown_0x0018[80];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses

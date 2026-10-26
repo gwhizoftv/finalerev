@@ -16,17 +16,26 @@
 | Declared in the header | 19 functions; 0 commented out with a reason | |
 | Fields | 3 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 6 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by DefStaffOrGroupNamePos::SetHorzOff; see docs/enigmaxml-fields/DefStaffOrGroupNamePos.CreateMarkupMap.md
+- field 0x0000 xml: `horzOff` — Stored by DefStaffOrGroupNamePos::SetHorzOff; see docs/enigmaxml-fields/DefStaffOrGroupNamePos.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by DefStaffOrGroupNamePos::SetVertOff; see docs/enigmaxml-fields/DefStaffOrGroupNamePos.CreateMarkupMap.md
+- field 0x0002 xml: `vertOff` — Stored by DefStaffOrGroupNamePos::SetVertOff; see docs/enigmaxml-fields/DefStaffOrGroupNamePos.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by DefStaffOrGroupNamePos::SetExpand, DefStaffOrGroupNamePos::SetHalign, DefStaffOrGroupNamePos::SetJustify; see docs/enigmaxml-fields/DefStaffOrGroupNamePos.CreateMarkupMap.md
+- field 0x0004 xml: `expand[0x7fff], halign[0x18], justify[0x7]` — Stored by DefStaffOrGroupNamePos::SetExpand, DefStaffOrGroupNamePos::SetHalign, DefStaffOrGroupNamePos::SetJustify; see docs/enigmaxml-fields/DefStaffOrGroupNamePos.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×2; write 2×2; write 4×2 | 6 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×9; write 2×9 | 9 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×2; write 2×2; write 4×2 | 6 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `horzOff` |
+| `0x0002` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `vertOff` |
+| `0x0004` | 2 | read 2×9; write 2×9 | 9 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `expand[0x7fff], halign[0x18], justify[0x7]` |
 
 ## Functions
 
@@ -77,9 +86,9 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class DefStaffOrGroupNamePos {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML horzOff
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML vertOff
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML expand[0x7fff], halign[0x18], justify[0x7]
     // Constructors and destructor.
     DefStaffOrGroupNamePos();
     DefStaffOrGroupNamePos(NAMEPOS const& a1);

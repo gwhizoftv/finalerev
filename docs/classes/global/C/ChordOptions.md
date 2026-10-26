@@ -16,9 +16,38 @@
 | Declared in the header | 34 functions; 0 commented out with a reason | |
 | Fields | 15 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 5 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 26 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0008 type: `int16_t` — Stored by ChordOptions::SetChordSharpLift; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x0008 xml: `chordSharpLift` — Stored by ChordOptions::SetChordSharpLift; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by ChordOptions::SetChordFlatLift; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x000a xml: `chordFlatLift` — Stored by ChordOptions::SetChordFlatLift; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by ChordOptions::SetChordNaturalLift; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x000c xml: `chordNaturalLift` — Stored by ChordOptions::SetChordNaturalLift; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by ChordOptions::SetShowFretboards; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x000e xml: `showFretboards` — Stored by ChordOptions::SetShowFretboards; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x0010 type: `uint16_t` — Stored by ChordOptions::SetFretStyleID; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x0010 xml: `fretStyleID` — Stored by ChordOptions::SetFretStyleID; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x0012 type: `uint16_t` — Stored by ChordOptions::SetFretInstID; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x0012 xml: `fretInstID` — Stored by ChordOptions::SetFretInstID; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by ChordOptions::SetUseFretFont; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x0014 xml: `useFretFont` — Stored by ChordOptions::SetUseFretFont; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by ChordOptions::SetMultiFretItemsPerStr; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x0016 xml: `multiFretItemsPerStr` — Stored by ChordOptions::SetMultiFretItemsPerStr; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by ChordOptions::SetItalicizeCapoChords; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x0018 xml: `italicizeCapoChords` — Stored by ChordOptions::SetItalicizeCapoChords; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by ChordOptions::SetChordAlignment; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x001a xml: `chordAlignment` — Stored by ChordOptions::SetChordAlignment; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x001c type: `int16_t` — Stored by ChordOptions::SetChordStyle; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x001c xml: `chordStyle` — Stored by ChordOptions::SetChordStyle; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x001e type: `int16_t` — Stored by ChordOptions::SetUseSimpleChordSpelling; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x001e xml: `useSimpleChordSpelling` — Stored by ChordOptions::SetUseSimpleChordSpelling; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x0020 type: `int16_t` — Stored by ChordOptions::SetChordPlayback; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
+- field 0x0020 xml: `chordPlayback` — Stored by ChordOptions::SetChordPlayback; see docs/enigmaxml-fields/ChordOptions.CreateMarkupMap.md
 
 ## Fields
 
@@ -26,19 +55,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | ---: | ---: | --- | ---: | --- | --- | --- |
 | `0x0000` | 4 | read 4×2; write 4×4; write 8×1; write 32×1 | 7 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
 | `0x0004` | 4 | read 4×2; write 4×4 | 6 | `int32_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×3; write 16×1 | 5 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×1; read 8×1; write 2×3 | 5 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×1; write 2×3; write 8×1 | 5 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001c` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
-| `0x001e` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x001e` **slot** | observed accesses |
-| `0x0020` | 2 | read 2×1; write 2×4; write 4×1 | 5 | `int16_t` **slot** | `field_0x0020` **slot** | observed accesses |
+| `0x0008` | 2 | read 2×1; write 2×3; write 16×1 | 5 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `chordSharpLift` |
+| `0x000a` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `chordFlatLift` |
+| `0x000c` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `chordNaturalLift` |
+| `0x000e` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `showFretboards` |
+| `0x0010` | 2 | read 2×1; read 8×1; write 2×3 | 5 | `uint16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `fretStyleID` |
+| `0x0012` | 2 | read 2×1; write 2×3 | 4 | `uint16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `fretInstID` |
+| `0x0014` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `useFretFont` |
+| `0x0016` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `multiFretItemsPerStr` |
+| `0x0018` | 2 | read 2×1; write 2×3; write 8×1 | 5 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `italicizeCapoChords` |
+| `0x001a` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `chordAlignment` |
+| `0x001c` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `chordStyle` |
+| `0x001e` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x001e` **slot** | observed accesses; EnigmaXML `useSimpleChordSpelling` |
+| `0x0020` | 2 | read 2×1; write 2×4; write 4×1 | 5 | `int16_t` | `field_0x0020` **slot** | observed accesses; EnigmaXML `chordPlayback` |
 
 ## Functions
 
@@ -109,19 +138,19 @@ public:
     // Fields at their observed offsets (placeholders unless annotated).
     int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
     int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
-    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
-    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses
-    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML chordSharpLift
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML chordFlatLift
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML chordNaturalLift
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML showFretboards
+    uint16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML fretStyleID
+    uint16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML fretInstID
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML useFretFont
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML multiFretItemsPerStr
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML italicizeCapoChords
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML chordAlignment
+    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses; EnigmaXML chordStyle
+    int16_t field_0x001e;  // +0x1e, 2 bytes, observed accesses; EnigmaXML useSimpleChordSpelling
+    int16_t field_0x0020;  // +0x20, 2 bytes, observed accesses; EnigmaXML chordPlayback
     // Constructors and destructor.
     ChordOptions(ChordOptions const& a1);
     // Methods.

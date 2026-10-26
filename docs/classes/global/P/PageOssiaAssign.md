@@ -16,19 +16,32 @@
 | Declared in the header | 20 functions; 0 commented out with a reason | |
 | Fields | 7 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 3 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 10 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by PageOssiaAssign::SetArbnum; see docs/enigmaxml-fields/PageOssiaAssign.CreateMarkupMap.md
+- field 0x0000 xml: `arbnum` — Stored by PageOssiaAssign::SetArbnum; see docs/enigmaxml-fields/PageOssiaAssign.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by PageOssiaAssign::SetTopAdd; see docs/enigmaxml-fields/PageOssiaAssign.CreateMarkupMap.md
+- field 0x0002 xml: `topAdd` — Stored by PageOssiaAssign::SetTopAdd; see docs/enigmaxml-fields/PageOssiaAssign.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by PageOssiaAssign::SetLeftAdd; see docs/enigmaxml-fields/PageOssiaAssign.CreateMarkupMap.md
+- field 0x0004 xml: `leftAdd` — Stored by PageOssiaAssign::SetLeftAdd; see docs/enigmaxml-fields/PageOssiaAssign.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by PageOssiaAssign::SetMwidth; see docs/enigmaxml-fields/PageOssiaAssign.CreateMarkupMap.md
+- field 0x0006 xml: `mwidth` — Stored by PageOssiaAssign::SetMwidth; see docs/enigmaxml-fields/PageOssiaAssign.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by PageOssiaAssign::SetHidden; see docs/enigmaxml-fields/PageOssiaAssign.CreateMarkupMap.md
+- field 0x0008 xml: `hidden[0x1]` — Stored by PageOssiaAssign::SetHidden; see docs/enigmaxml-fields/PageOssiaAssign.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×2; write 2×2 | 3 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 1×1; read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×2; write 2×2 | 3 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `arbnum` |
+| `0x0002` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `topAdd` |
+| `0x0004` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `leftAdd` |
+| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `mwidth` |
+| `0x0008` | 2 | read 1×1; read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `hidden[0x1]` |
 | `0x0068` | 2 | read 2×3; read 4×1 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 | `0x0084` | 2 | read 2×4 | 1 | `int16_t` **slot** | `field_0x0084` **slot** | observed accesses |
 
@@ -83,11 +96,11 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class PageOssiaAssign {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML arbnum
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML topAdd
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML leftAdd
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML mwidth
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML hidden[0x1]
     uint8_t unknown_0x000a[94];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     uint8_t unknown_0x006a[26];

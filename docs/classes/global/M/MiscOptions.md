@@ -16,20 +16,31 @@
 | Declared in the header | 27 functions; 0 commented out with a reason | |
 | Fields | 7 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 21 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 8 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int32_t` — Stored by MiscOptions::SetPickupValue; see docs/enigmaxml-fields/MiscOptions.CreateMarkupMap.md
+- field 0x0000 xml: `pickupValue` — Stored by MiscOptions::SetPickupValue; see docs/enigmaxml-fields/MiscOptions.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by MiscOptions::SetRestWidthAdjust; see docs/enigmaxml-fields/MiscOptions.CreateMarkupMap.md
+- field 0x0014 xml: `restWidthAdjust` — Stored by MiscOptions::SetRestWidthAdjust; see docs/enigmaxml-fields/MiscOptions.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by MiscOptions::SetDblWholeVertAdjust; see docs/enigmaxml-fields/MiscOptions.CreateMarkupMap.md
+- field 0x0016 xml: `dblWholeVertAdjust` — Stored by MiscOptions::SetDblWholeVertAdjust; see docs/enigmaxml-fields/MiscOptions.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by MiscOptions::SetDrawMeasureNumbersOverBarlines; see docs/enigmaxml-fields/MiscOptions.CreateMarkupMap.md
+- field 0x0018 xml: `drawMeasureNumbersOverBarlines` — Stored by MiscOptions::SetDrawMeasureNumbersOverBarlines; see docs/enigmaxml-fields/MiscOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 4 | read 4×1; write 4×5; write 16×1 | 6 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
+| `0x0000` | 4 | read 4×1; write 4×5; write 16×1 | 6 | `int32_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `pickupValue` |
 | `0x0004` | 8 | read 2×1; write 2×1; write 8×3 | 5 | `int64_t` **slot** | `field_0x0004` **slot** | observed accesses |
 | `0x000c` | 8 | read 4×1; write 4×1; write 8×3 | 5 | `int64_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×1; write 2×4 | 5 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×1; write 2×5 | 5 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
+| `0x0014` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `restWidthAdjust` |
+| `0x0016` | 2 | read 2×1; write 2×4 | 5 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `dblWholeVertAdjust` |
+| `0x0018` | 2 | read 2×1; write 2×5 | 5 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `drawMeasureNumbersOverBarlines` |
 | `0x001f` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x001f` **slot** | observed accesses |
 
 ## Functions
@@ -108,12 +119,12 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class MiscOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
+    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses; EnigmaXML pickupValue
     int64_t field_0x0004;  // +0x4, 8 bytes, observed accesses
     int64_t field_0x000c;  // +0xc, 8 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML restWidthAdjust
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML dblWholeVertAdjust
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML drawMeasureNumbersOverBarlines
     uint8_t unknown_0x001a[5];
     uint8_t field_0x001f;  // +0x1f, 1 bytes, observed accesses
     // Constructors and destructor.

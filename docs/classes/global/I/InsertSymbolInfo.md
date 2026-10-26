@@ -16,9 +16,14 @@
 | Declared in the header | 12 functions; 0 commented out with a reason | |
 | Fields | 11 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 2 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0008 type: `int16_t` — Stored by InsertSymbolInfo::SetBaselineShiftPerc; see docs/enigmaxml-fields/InsertSymbolInfo.CreateInsertSymbolInfoMarkupMap.md
+- field 0x0008 xml: `baselineShiftPerc` — Stored by InsertSymbolInfo::SetBaselineShiftPerc; see docs/enigmaxml-fields/InsertSymbolInfo.CreateInsertSymbolInfoMarkupMap.md
 
 ## Fields
 
@@ -28,7 +33,7 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | `0x0002` | 2 | read 2×1 | 1 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
 | `0x0004` | 2 | read 2×1; write 4×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
 | `0x0006` | 2 | read 2×1 | 1 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `baselineShiftPerc` |
 | `0x000a` | 2 | read 2×1; write 4×1 | 2 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
 | `0x000c` | 2 | read 2×1 | 1 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
 | `0x000e` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
@@ -82,7 +87,7 @@ public:
     int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
     int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
     int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML baselineShiftPerc
     int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
     int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
     int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses

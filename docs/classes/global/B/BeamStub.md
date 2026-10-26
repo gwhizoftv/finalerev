@@ -16,15 +16,20 @@
 | Declared in the header | 15 functions; 0 commented out with a reason | |
 | Fields | 2 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 2 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0008 type: `int16_t` — Stored by BeamStub::SetDo1024th, BeamStub::SetDo128th, BeamStub::SetDo16th …; see docs/enigmaxml-fields/BeamStub.CreateMarkupMap.md
+- field 0x0008 xml: `do1024th[0x4], do128th[0x20], do16th[0x100], do2048th[0x2], do256th[0x10], do32nd[0x80], do4096th[0x1], do512th[0x8], do64th[0x40], do8th[0x200]` — Stored by BeamStub::SetDo1024th, BeamStub::SetDo128th, BeamStub::SetDo16th …; see docs/enigmaxml-fields/BeamStub.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0008` | 2 | read 2×20; write 2×10 | 11 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0008` | 2 | read 2×20; write 2×10 | 11 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `do1024th[0x4], do128th[0x20], do16th[0x100], do2048th[0x2], do256th[0x10], do32nd[0x80], do4096th[0x1], do512th[0x8], do64th[0x40], do8th[0x200]` |
 | `0x0078` | 4 | read 4×3 | 1 | `int32_t` **slot** | `field_0x0078` **slot** | observed accesses |
 
 ## Functions
@@ -73,7 +78,7 @@ class BeamStub {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
     uint8_t unknown_0x0000[8];
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML do1024th[0x4], do128th[0x20], do16th[0x100], do2048th[0x2], do256th[0x10], do32nd[0x80], do4096th[0x1], do512th[0x8], do64th[0x40], do8th[0x200]
     uint8_t unknown_0x000a[110];
     int32_t field_0x0078;  // +0x78, 4 bytes, observed accesses
     // Methods.

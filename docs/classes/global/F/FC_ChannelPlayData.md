@@ -16,20 +16,35 @@
 | Declared in the header | 11 functions; 0 commented out with a reason | |
 | Fields | 7 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 12 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by FC_ChannelPlayData::SetVolControlLevel; see docs/enigmaxml-fields/FC_ChannelPlayData.CreateMarkupMap.md
+- field 0x0000 xml: `volControlLevel` — Stored by FC_ChannelPlayData::SetVolControlLevel; see docs/enigmaxml-fields/FC_ChannelPlayData.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by FC_ChannelPlayData::SetVolControlSaveFlags; see docs/enigmaxml-fields/FC_ChannelPlayData.CreateMarkupMap.md
+- field 0x0002 xml: `volControlSaveFlags` — Stored by FC_ChannelPlayData::SetVolControlSaveFlags; see docs/enigmaxml-fields/FC_ChannelPlayData.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by FC_ChannelPlayData::SetPanControlLevel; see docs/enigmaxml-fields/FC_ChannelPlayData.CreateMarkupMap.md
+- field 0x0004 xml: `panControlLevel` — Stored by FC_ChannelPlayData::SetPanControlLevel; see docs/enigmaxml-fields/FC_ChannelPlayData.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by FC_ChannelPlayData::SetPanControlSaveFlags; see docs/enigmaxml-fields/FC_ChannelPlayData.CreateMarkupMap.md
+- field 0x0006 xml: `panControlSaveFlags` — Stored by FC_ChannelPlayData::SetPanControlSaveFlags; see docs/enigmaxml-fields/FC_ChannelPlayData.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by FC_ChannelPlayData::SetRevControlLevel; see docs/enigmaxml-fields/FC_ChannelPlayData.CreateMarkupMap.md
+- field 0x0008 xml: `revControlLevel` — Stored by FC_ChannelPlayData::SetRevControlLevel; see docs/enigmaxml-fields/FC_ChannelPlayData.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by FC_ChannelPlayData::SetRevControlSaveFlags; see docs/enigmaxml-fields/FC_ChannelPlayData.CreateMarkupMap.md
+- field 0x000a xml: `revControlSaveFlags` — Stored by FC_ChannelPlayData::SetRevControlSaveFlags; see docs/enigmaxml-fields/FC_ChannelPlayData.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×2; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×2; write 2×1 | 2 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×2; write 2×1 | 2 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `volControlLevel` |
+| `0x0002` | 2 | read 2×2; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `volControlSaveFlags` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `panControlLevel` |
+| `0x0006` | 2 | read 2×2; write 2×1 | 2 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `panControlSaveFlags` |
+| `0x0008` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `revControlLevel` |
+| `0x000a` | 2 | read 2×2; write 2×1 | 2 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `revControlSaveFlags` |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Functions
@@ -73,12 +88,12 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class FC_ChannelPlayData {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML volControlLevel
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML volControlSaveFlags
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML panControlLevel
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML panControlSaveFlags
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML revControlLevel
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML revControlSaveFlags
     uint8_t unknown_0x000c[92];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     // Methods.

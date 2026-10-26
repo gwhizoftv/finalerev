@@ -16,21 +16,38 @@
 | Declared in the header | 37 functions; 0 commented out with a reason | |
 | Fields | 9 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 11 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 14 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by AlternateNotationOptions::SetQuartSlashLift; see docs/enigmaxml-fields/AlternateNotationOptions.CreateMarkupMap.md
+- field 0x0000 xml: `quartSlashLift` — Stored by AlternateNotationOptions::SetQuartSlashLift; see docs/enigmaxml-fields/AlternateNotationOptions.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by AlternateNotationOptions::SetHalfSlashLift; see docs/enigmaxml-fields/AlternateNotationOptions.CreateMarkupMap.md
+- field 0x0002 xml: `halfSlashLift` — Stored by AlternateNotationOptions::SetHalfSlashLift; see docs/enigmaxml-fields/AlternateNotationOptions.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by AlternateNotationOptions::SetWholeSlashLift; see docs/enigmaxml-fields/AlternateNotationOptions.CreateMarkupMap.md
+- field 0x0004 xml: `wholeSlashLift` — Stored by AlternateNotationOptions::SetWholeSlashLift; see docs/enigmaxml-fields/AlternateNotationOptions.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by AlternateNotationOptions::SetDblWholeSlashLift; see docs/enigmaxml-fields/AlternateNotationOptions.CreateMarkupMap.md
+- field 0x0006 xml: `dWholeSlashLift` — Stored by AlternateNotationOptions::SetDblWholeSlashLift; see docs/enigmaxml-fields/AlternateNotationOptions.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by AlternateNotationOptions::SetHalfSlashStemLift; see docs/enigmaxml-fields/AlternateNotationOptions.CreateMarkupMap.md
+- field 0x0008 xml: `halfSlashStemLift` — Stored by AlternateNotationOptions::SetHalfSlashStemLift; see docs/enigmaxml-fields/AlternateNotationOptions.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by AlternateNotationOptions::SetQuartSlashStemLift; see docs/enigmaxml-fields/AlternateNotationOptions.CreateMarkupMap.md
+- field 0x000a xml: `quartSlashStemLift` — Stored by AlternateNotationOptions::SetQuartSlashStemLift; see docs/enigmaxml-fields/AlternateNotationOptions.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by AlternateNotationOptions::SetTwoMeasNumLift; see docs/enigmaxml-fields/AlternateNotationOptions.CreateMarkupMap.md
+- field 0x000c xml: `twoMeasNumLift` — Stored by AlternateNotationOptions::SetTwoMeasNumLift; see docs/enigmaxml-fields/AlternateNotationOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×2; write 2×2; write 8×3; write 16×1 | 8 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×2; write 2×4; write 4×1 | 7 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×2; write 2×4 | 6 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×2; write 2×5 | 7 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×2; write 2×2; write 8×3; write 16×1 | 8 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `quartSlashLift` |
+| `0x0002` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `halfSlashLift` |
+| `0x0004` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `wholeSlashLift` |
+| `0x0006` | 2 | read 2×2; write 2×2 | 4 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `dWholeSlashLift` |
+| `0x0008` | 2 | read 2×2; write 2×4; write 4×1 | 7 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `halfSlashStemLift` |
+| `0x000a` | 2 | read 2×2; write 2×4 | 6 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `quartSlashStemLift` |
+| `0x000c` | 2 | read 2×2; write 2×5 | 7 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `twoMeasNumLift` |
 | `0x0010` | 8 | read 8×1; write 8×1 | 2 | `int64_t` **slot** | `field_0x0010` **slot** | observed accesses |
 | `0x001f` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x001f` **slot** | observed accesses |
 
@@ -110,13 +127,13 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class AlternateNotationOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML quartSlashLift
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML halfSlashLift
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML wholeSlashLift
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML dWholeSlashLift
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML halfSlashStemLift
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML quartSlashStemLift
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML twoMeasNumLift
     uint8_t unknown_0x000e[2];
     int64_t field_0x0010;  // +0x10, 8 bytes, observed accesses
     uint8_t unknown_0x0018[7];

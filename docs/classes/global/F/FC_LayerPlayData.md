@@ -16,18 +16,29 @@
 | Declared in the header | 9 functions; 0 commented out with a reason | |
 | Fields | 4 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 3 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 8 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by FC_LayerPlayData::SetPlaybackRouteNum; see docs/enigmaxml-fields/FC_LayerPlayData.CreateMarkupMap.md
+- field 0x0000 xml: `playbackRouteNum` — Stored by FC_LayerPlayData::SetPlaybackRouteNum; see docs/enigmaxml-fields/FC_LayerPlayData.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by FC_LayerPlayData::SetVelControlLevel; see docs/enigmaxml-fields/FC_LayerPlayData.CreateMarkupMap.md
+- field 0x0002 xml: `velControlLevel` — Stored by FC_LayerPlayData::SetVelControlLevel; see docs/enigmaxml-fields/FC_LayerPlayData.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by FC_LayerPlayData::SetVelControlSaveFlags; see docs/enigmaxml-fields/FC_LayerPlayData.CreateMarkupMap.md
+- field 0x0004 xml: `velControlSaveFlags` — Stored by FC_LayerPlayData::SetVelControlSaveFlags; see docs/enigmaxml-fields/FC_LayerPlayData.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by FC_LayerPlayData::SetPlay, FC_LayerPlayData::SetSolo; see docs/enigmaxml-fields/FC_LayerPlayData.CreateMarkupMap.md
+- field 0x0006 xml: `play[0x1], solo[0x2]` — Stored by FC_LayerPlayData::SetPlay, FC_LayerPlayData::SetSolo; see docs/enigmaxml-fields/FC_LayerPlayData.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×2; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×4; write 2×2 | 3 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `playbackRouteNum` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `velControlLevel` |
+| `0x0004` | 2 | read 2×2; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `velControlSaveFlags` |
+| `0x0006` | 2 | read 2×4; write 2×2 | 3 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `play[0x1], solo[0x2]` |
 
 ## Functions
 
@@ -69,10 +80,10 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class FC_LayerPlayData {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML playbackRouteNum
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML velControlLevel
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML velControlSaveFlags
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML play[0x1], solo[0x2]
     // Methods.
     unknown_return_t AddToMarkup(MarkupElement& a1, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> a2) const;
     unknown_return_t CreateMarkupMap();

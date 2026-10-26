@@ -1,0 +1,13 @@
+# `SSENTCNCTSTYLE::CreateMarkupMap()`
+
+[EnigmaXML fields](../ENIGMAXML-FIELDS.md) · [fields.tsv](fields.tsv)
+
+Map value type: `void (*)(SSENTCNCTSTYLE&, MarkupElement const&)`. Built at `0x1008d8098`; stored in `0x102bc62d8`.
+
+Read for: `slurConnectStyle (in SmartShapeOptions::CreateMarkupMap())`, `tabSlideConnectStyle (in SmartShapeOptions::CreateMarkupMap())`, `glissandoConnectStyle (in SmartShapeOptions::CreateMarkupMap())`, `bendCurveConnectStyle (in SmartShapeOptions::CreateMarkupMap())`, `wordExtConnectStyle (in LyricOptions::CreateMarkupMap())`.
+
+| Tag | Setter | Status | Offset | Width | Bits | Type | Conversion | Path | Writer | Evidence |
+| --- | --- | --- | ---: | ---: | --- | --- | --- | --- | --- | --- |
+| `connectIndex` | `SSENTCNCTSTYLE::SetConnectIndex`<br>`0x1008d8028` | mapped | `0x0` | 2 |  | `int16_t` | via SSENTCNCT_INDEX const MarkupReaderForEnum::GetEnumerationFromMarkupText<std::__1::map<FinString, SSENTCNCT_INDEX, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, SSENTCNCT_INDEX>>>, SSENTCNCT_INDEX, FinString>(std::__1::map<FinString, SSENTCNCT_INDEX, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, SSENTCNCT_INDEX>>> const&, SSENTCNCT_INDEX const&, FinString const&); SSENTCNCT_INDEX const MarkupReaderForEnum::GetEnumerationFromMarkupText<std::__1::map<FinString, SSENTCNCT_INDEX, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, SSENTCNCT_INDEX>>>, SSENTCNCT_INDEX, FinString>(std::__1::map<FinString, SSENTCNCT_INDEX, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, SSENTCNCT_INDEX>>> const&, SSENTCNCT_INDEX const&, FinString const&)(); enum table SsEntCnctIdxMarkup::CreateMarkupMap() |  | writer found; its value is not a traced field load (SSENTCNCTSTYLE::AddToMarkup) | store at 0x1008d8068: SSENTCNCT_INDEX const MarkupReaderForEnum::GetEnumerationFromMarkupText<std::__1::map<FinString, SSENTCNCT_INDEX, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, SSENTCNCT_INDEX>>>, SSENTCNCT_INDEX, FinString>(std::__1::map<FinString, SSENTCNCT_INDEX, std::__1::less<FinString>, std::__1::allocator<std::__1::pair<FinString const, SSENTCNCT_INDEX>>> const&, SSENTCNCT_INDEX const&, FinString const&)() |
+| `xOffset` | `SSENTCNCTSTYLE::SetXOffset`<br>`0x1008d7fd0` | mapped | `0x2` | 2 |  | `int16_t` | GetTwobyteContent |  | confirmed by SSENTCNCTSTYLE::AddToMarkup at 0x1008d8334 | store at 0x1008d7fec: GetTwobyteContent() |
+| `yOffset` | `SSENTCNCTSTYLE::SetYOffset`<br>`0x1008d7ffc` | mapped | `0x4` | 2 |  | `int16_t` | GetTwobyteContent |  | confirmed by SSENTCNCTSTYLE::AddToMarkup at 0x1008d8360 | store at 0x1008d8018: GetTwobyteContent() |

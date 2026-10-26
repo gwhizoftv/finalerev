@@ -16,16 +16,23 @@
 | Declared in the header | 17 functions; 0 commented out with a reason | |
 | Fields | 5 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 3 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 4 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by ExtractPartOptions::SetAskForFileName; see docs/enigmaxml-fields/ExtractPartOptions.CreateMarkupMap.md
+- field 0x0000 xml: `askForFileName` — Stored by ExtractPartOptions::SetAskForFileName; see docs/enigmaxml-fields/ExtractPartOptions.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by ExtractPartOptions::SetOpenPart; see docs/enigmaxml-fields/ExtractPartOptions.CreateMarkupMap.md
+- field 0x0002 xml: `openPart` — Stored by ExtractPartOptions::SetOpenPart; see docs/enigmaxml-fields/ExtractPartOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×3; write 4×1; write 8×1 | 5 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×3 | 4 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×3; write 4×1; write 8×1 | 5 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `askForFileName` |
+| `0x0002` | 2 | read 2×1; write 2×3 | 4 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `openPart` |
 | `0x0008` | 4 | write 4×1 | 1 | `int32_t` **slot** | `field_0x0008` **slot** | observed accesses |
 | `0x0010` | 8 | read 8×1 | 1 | `int64_t` **slot** | `field_0x0010` **slot** | observed accesses |
 | `0x001f` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x001f` **slot** | observed accesses |
@@ -78,8 +85,8 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class ExtractPartOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML askForFileName
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML openPart
     uint8_t unknown_0x0004[4];
     int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses
     uint8_t unknown_0x000c[4];

@@ -16,7 +16,7 @@
 | Declared in the header | 103 functions; 0 commented out with a reason | |
 | Fields | 10 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 3 | data placement |
-| Annotations applied | 2 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 12 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
 
@@ -24,6 +24,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 - field 0x0000 name: `entnum` — HENTRY::ConvertFinEntry stores its int (entry number) argument at offset 0; see SCORE-MEMORY-GRAPH.md
 - field 0x0000 type: `int32_t` — The same store writes 4 bytes
+- field 0x000c type: `int16_t` — Stored by HENTRY::SetDura; see docs/enigmaxml-fields/HENTRY.CreateMarkupMap.md
+- field 0x000c xml: `dura` — Stored by HENTRY::SetDura; see docs/enigmaxml-fields/HENTRY.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by HENTRY::SetPosi; see docs/enigmaxml-fields/HENTRY.CreateMarkupMap.md
+- field 0x000e xml: `posi` — Stored by HENTRY::SetPosi; see docs/enigmaxml-fields/HENTRY.CreateMarkupMap.md
+- field 0x0010 type: `int32_t` — Stored by HENTRY::SetArticDetail, HENTRY::SetBeam, HENTRY::SetBeamExt …; see docs/enigmaxml-fields/HENTRY.CreateMarkupMap.md
+- field 0x0010 xml: `articDetail[0x200000], beam[0x800], beamExt[0x4000], controller[0x20000000], createdByHP[0x8000000], crossStaff[0x40], dotTieAlt[0x1000], doubleStem[0x4], flipTie[0x2000], floatRest[0x1000000], freezeStem[0x100], graceNote[0x800000], ignore[0x8000], isNote[0x40000000], isValid[0x80000000], lyricDetail[0x100000], noteDetail[0x400000], performanceData[0x20000], playDisabledByHP[0x2000000], reverseDownStem[0x8], reverseUpStem[0x10], secBeam[0x400], splitRest[0x40000], splitStem[0x2], stemDetail[0x80], tupletStart[0x80000], upStem[0x1], v2[0x10000000]` — Stored by HENTRY::SetArticDetail, HENTRY::SetBeam, HENTRY::SetBeamExt …; see docs/enigmaxml-fields/HENTRY.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by HENTRY::SetCheckAccisForConverter, HENTRY::SetDummy, HENTRY::SetFlatBeam …; see docs/enigmaxml-fields/HENTRY.CreateMarkupMap.md
+- field 0x0014 xml: `checkAccis[0x4], dummy[0x10], flatBeam[0x200], freezeBeam[0x1000], noLeger[0x40], noPlayback[0x400], noSpacing[0x800], slashGrace[0x100], smartShapeDetail[0x20], sorted[0x80]` — Stored by HENTRY::SetCheckAccisForConverter, HENTRY::SetDummy, HENTRY::SetFlatBeam …; see docs/enigmaxml-fields/HENTRY.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by HENTRY::SetNumNotes; see docs/enigmaxml-fields/HENTRY.CreateMarkupMap.md
+- field 0x0016 xml: `numNotes` — Stored by HENTRY::SetNumNotes; see docs/enigmaxml-fields/HENTRY.CreateMarkupMap.md
 
 ## Fields
 
@@ -31,11 +41,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 | ---: | ---: | --- | ---: | --- | --- | --- |
 | `0x0000` | 4 | read 4×1; read 32×2; write 4×1 | 4 | `int32_t` | `entnum` | observed accesses |
 | `0x0004` | 8 | read 8×2; write 8×2 | 3 | `int64_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 4 | read 1×6; read 4×32; write 4×31 | 39 | `int32_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0014` | 2 | read 1×4; read 2×10; write 2×11 | 15 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×7; write 2×4 | 8 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
+| `0x000c` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `dura` |
+| `0x000e` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `posi` |
+| `0x0010` | 4 | read 1×6; read 4×32; write 4×31 | 39 | `int32_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `articDetail[0x200000], beam[0x800], beamExt[0x4000], controller[0x20000000], createdByHP[0x8000000], crossStaff[0x40], dotTieAlt[0x1000], doubleStem[0x4], flipTie[0x2000], floatRest[0x1000000], freezeStem[0x100], graceNote[0x800000], ignore[0x8000], isNote[0x40000000], isValid[0x80000000], lyricDetail[0x100000], noteDetail[0x400000], performanceData[0x20000], playDisabledByHP[0x2000000], reverseDownStem[0x8], reverseUpStem[0x10], secBeam[0x400], splitRest[0x40000], splitStem[0x2], stemDetail[0x80], tupletStart[0x80000], upStem[0x1], v2[0x10000000]` |
+| `0x0014` | 2 | read 1×4; read 2×10; write 2×11 | 15 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `checkAccis[0x4], dummy[0x10], flatBeam[0x200], freezeBeam[0x1000], noLeger[0x40], noPlayback[0x400], noSpacing[0x800], slashGrace[0x100], smartShapeDetail[0x20], sorted[0x80]` |
+| `0x0016` | 2 | read 2×7; write 2×4 | 8 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `numNotes` |
 | `0x001a` | 4 | read 4×1; write 4×1 | 1 | `int32_t` **slot** | `field_0x001a` **slot** | observed accesses |
 | `0x0078` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0078` **slot** | observed accesses |
 | `0x007c` | 8 | read 8×1 | 1 | `int64_t` **slot** | `field_0x007c` **slot** | observed accesses |
@@ -176,11 +186,11 @@ public:
     // Fields at their observed offsets (placeholders unless annotated).
     int32_t entnum;  // +0x0, 4 bytes, observed accesses
     int64_t field_0x0004;  // +0x4, 8 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int32_t field_0x0010;  // +0x10, 4 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML dura
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML posi
+    int32_t field_0x0010;  // +0x10, 4 bytes, observed accesses; EnigmaXML articDetail[0x200000], beam[0x800], beamExt[0x4000], controller[0x20000000], createdByHP[0x8000000], crossStaff[0x40], dotTieAlt[0x1000], doubleStem[0x4], flipTie[0x2000], floatRest[0x1000000], freezeStem[0x100], graceNote[0x800000], ignore[0x8000], isNote[0x40000000], isValid[0x80000000], lyricDetail[0x100000], noteDetail[0x400000], performanceData[0x20000], playDisabledByHP[0x2000000], reverseDownStem[0x8], reverseUpStem[0x10], secBeam[0x400], splitRest[0x40000], splitStem[0x2], stemDetail[0x80], tupletStart[0x80000], upStem[0x1], v2[0x10000000]
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML checkAccis[0x4], dummy[0x10], flatBeam[0x200], freezeBeam[0x1000], noLeger[0x40], noPlayback[0x400], noSpacing[0x800], slashGrace[0x100], smartShapeDetail[0x20], sorted[0x80]
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML numNotes
     uint8_t unknown_0x0018[2];
     int32_t field_0x001a;  // +0x1a, 4 bytes, observed accesses
     uint8_t unknown_0x001e[90];

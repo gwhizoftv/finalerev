@@ -16,17 +16,26 @@
 | Declared in the header | 33 functions; 0 commented out with a reason | |
 | Fields | 4 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 6 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by SHAPEDEF::SetInstList; see docs/enigmaxml-fields/SHAPEDEF.CreateMarkupMap.md
+- field 0x0000 xml: `instList` — Stored by SHAPEDEF::SetInstList; see docs/enigmaxml-fields/SHAPEDEF.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by SHAPEDEF::SetDataList; see docs/enigmaxml-fields/SHAPEDEF.CreateMarkupMap.md
+- field 0x0002 xml: `dataList` — Stored by SHAPEDEF::SetDataList; see docs/enigmaxml-fields/SHAPEDEF.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by SHAPEDEF::SetShapeType; see docs/enigmaxml-fields/SHAPEDEF.CreateMarkupMap.md
+- field 0x0004 xml: `shapeType` — Stored by SHAPEDEF::SetShapeType; see docs/enigmaxml-fields/SHAPEDEF.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×5; write 2×3 | 5 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×3; write 2×1 | 4 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×5; write 2×3 | 5 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `instList` |
+| `0x0002` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `dataList` |
+| `0x0004` | 2 | read 2×3; write 2×1 | 4 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `shapeType` |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Functions
@@ -92,9 +101,9 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class SHAPEDEF {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML instList
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML dataList
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML shapeType
     uint8_t unknown_0x0006[98];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses
     // Methods.

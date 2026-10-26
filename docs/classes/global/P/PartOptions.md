@@ -16,18 +16,29 @@
 | Declared in the header | 20 functions; 0 commented out with a reason | |
 | Fields | 4 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 8 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by PartOptions::SetShowTransposed; see docs/enigmaxml-fields/PartOptions.CreateMarkupMap.md
+- field 0x0000 xml: `showTransposed` — Stored by PartOptions::SetShowTransposed; see docs/enigmaxml-fields/PartOptions.CreateMarkupMap.md
+- field 0x0002 type: `uint16_t` — Stored by PartOptions::SetScrollViewStyleIUList; see docs/enigmaxml-fields/PartOptions.CreateMarkupMap.md
+- field 0x0002 xml: `scrollViewIUlist` — Stored by PartOptions::SetScrollViewStyleIUList; see docs/enigmaxml-fields/PartOptions.CreateMarkupMap.md
+- field 0x0004 type: `uint16_t` — Stored by PartOptions::SetStudioViewStyleIUList; see docs/enigmaxml-fields/PartOptions.CreateMarkupMap.md
+- field 0x0004 xml: `studioViewIUlist` — Stored by PartOptions::SetStudioViewStyleIUList; see docs/enigmaxml-fields/PartOptions.CreateMarkupMap.md
+- field 0x0006 type: `uint16_t` — Stored by PartOptions::SetPageViewStyleIUList; see docs/enigmaxml-fields/PartOptions.CreateMarkupMap.md
+- field 0x0006 xml: `pageViewIUlist` — Stored by PartOptions::SetPageViewStyleIUList; see docs/enigmaxml-fields/PartOptions.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×2; write 2×2 | 4 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1; write 8×1 | 3 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `showTransposed` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `uint16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `scrollViewIUlist` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `uint16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `studioViewIUlist` |
+| `0x0006` | 2 | read 2×2; write 2×2 | 4 | `uint16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `pageViewIUlist` |
 
 ## Functions
 
@@ -79,10 +90,10 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class PartOptions {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML showTransposed
+    uint16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML scrollViewIUlist
+    uint16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML studioViewIUlist
+    uint16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML pageViewIUlist
     // Methods.
     unknown_return_t CreateMarkupMap();
     unknown_return_t CreatePartOptions(MarkupElement const& a1, void* a2);

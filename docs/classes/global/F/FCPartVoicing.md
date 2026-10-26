@@ -16,17 +16,26 @@
 | Declared in the header | 38 functions; 0 commented out with a reason | |
 | Fields | 5 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 6 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by FCPartVoicing::SetEnabled, FCPartVoicing::SetSelect1st, FCPartVoicing::SetSelect2nd …; see docs/enigmaxml-fields/FCPartVoicing.CreateMarkupMap.md
+- field 0x0000 xml: `enabled[0x4], select1st[0x7c0], select2nd[0x7c0], select3rd[0x7c0], select4th[0x7c0], select5th[0x7c0], selectFromBottom[0x2000], selectSingleNote[0x1000], singleVoiceType[0x38], voicingType[0x3]` — Stored by FCPartVoicing::SetEnabled, FCPartVoicing::SetSelect1st, FCPartVoicing::SetSelect2nd …; see docs/enigmaxml-fields/FCPartVoicing.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by FCPartVoicing::SetSingleLayer; see docs/enigmaxml-fields/FCPartVoicing.CreateMarkupMap.md
+- field 0x0002 xml: `singleLayer` — Stored by FCPartVoicing::SetSingleLayer; see docs/enigmaxml-fields/FCPartVoicing.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by FCPartVoicing::SetMultiLayer; see docs/enigmaxml-fields/FCPartVoicing.CreateMarkupMap.md
+- field 0x0004 xml: `multiLayer` — Stored by FCPartVoicing::SetMultiLayer; see docs/enigmaxml-fields/FCPartVoicing.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 1×1; read 2×12; write 2×7; write 8×5 | 13 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
+| `0x0000` | 2 | read 1×1; read 2×12; write 2×7; write 8×5 | 13 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `enabled[0x4], select1st[0x7c0], select2nd[0x7c0], select3rd[0x7c0], select4th[0x7c0], select5th[0x7c0], selectFromBottom[0x2000], selectSingleNote[0x1000], singleVoiceType[0x38], voicingType[0x3]` |
+| `0x0002` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `singleLayer` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `multiLayer` |
 | `0x0006` | 8 | write 8×5 | 4 | `int64_t` **slot** | `field_0x0006` **slot** | observed accesses |
 | `0x0068` | 2 | read 2×3 | 1 | `int16_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
@@ -101,9 +110,9 @@ public:
     class SINGLEVOICE_TYPE;
     class VOICING_TYPE;
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML enabled[0x4], select1st[0x7c0], select2nd[0x7c0], select3rd[0x7c0], select4th[0x7c0], select5th[0x7c0], selectFromBottom[0x2000], selectSingleNote[0x1000], singleVoiceType[0x38], voicingType[0x3]
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML singleLayer
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML multiLayer
     int64_t field_0x0006;  // +0x6, 8 bytes, observed accesses
     uint8_t unknown_0x000e[90];
     int16_t field_0x0068;  // +0x68, 2 bytes, observed accesses

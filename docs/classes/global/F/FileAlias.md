@@ -16,15 +16,20 @@
 | Declared in the header | 13 functions; 0 commented out with a reason | |
 | Fields | 2 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 5 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 2 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `uint32_t` — Stored by FileAlias::SetLength; see docs/enigmaxml-fields/FileAlias.CreateMarkupMap.md
+- field 0x0000 xml: `length` — Stored by FileAlias::SetLength; see docs/enigmaxml-fields/FileAlias.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 4 | read 4×5; write 4×2 | 4 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
+| `0x0000` | 4 | read 4×5; write 4×2 | 4 | `uint32_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `length` |
 | `0x0020` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0020` **slot** | observed accesses |
 
 ## Functions
@@ -73,7 +78,7 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class FileAlias {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
+    uint32_t field_0x0000;  // +0x0, 4 bytes, observed accesses; EnigmaXML length
     uint8_t unknown_0x0004[28];
     int32_t field_0x0020;  // +0x20, 4 bytes, observed accesses
     // Methods.

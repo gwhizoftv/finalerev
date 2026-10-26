@@ -16,28 +16,57 @@
 | Declared in the header | 70 functions; 0 commented out with a reason | |
 | Fields | 16 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 7 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 26 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0004 type: `int16_t` — Stored by TupletDef::SetReferenceNumber; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0004 xml: `refNum` — Stored by TupletDef::SetReferenceNumber; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by TupletDef::SetReferenceDuration; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0006 xml: `refDur` — Stored by TupletDef::SetReferenceDuration; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by TupletDef::SetAutoBracketStyle, TupletDef::SetAvoidStaff, TupletDef::SetFlat …; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0008 xml: `autoBracketStyle[0x10], avoidStaff[0x8], flat[0x1], fullDura[0x2], hidden[0x20], metricCenter[0x4]` — Stored by TupletDef::SetAutoBracketStyle, TupletDef::SetAvoidStaff, TupletDef::SetFlat …; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by TupletDef::SetTupOffsetX; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x000a xml: `tupOffX` — Stored by TupletDef::SetTupOffsetX; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by TupletDef::SetTupOffsetY; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x000c xml: `tupOffY` — Stored by TupletDef::SetTupOffsetY; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x000e type: `int16_t` — Stored by TupletDef::SetBracketOffsetX; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x000e xml: `brackOffX` — Stored by TupletDef::SetBracketOffsetX; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0010 type: `int16_t` — Stored by TupletDef::SetBracketOffsetY; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0010 xml: `brackOffY` — Stored by TupletDef::SetBracketOffsetY; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0012 type: `int16_t` — Stored by TupletDef::SetAllowHorz, TupletDef::SetAutoBracketStyle, TupletDef::SetBrackStyle …; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0012 xml: `allowHorz[0x80], autoBracketStyle[0x8000], brackStyle[0x3000], breakBracket[0x200], ignoreGlOffs[0x100], matchHooks[0x400], noteBelow[0x800], numStyle[0xf], posStyle[0x70], smartTuplet[0x4000]` — Stored by TupletDef::SetAllowHorz, TupletDef::SetAutoBracketStyle, TupletDef::SetBrackStyle …; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0014 type: `int16_t` — Stored by TupletDef::SetLeftHookLen; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0014 xml: `leftHookLen` — Stored by TupletDef::SetLeftHookLen; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0016 type: `int16_t` — Stored by TupletDef::SetLeftHookExt; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0016 xml: `leftHookExt` — Stored by TupletDef::SetLeftHookExt; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0018 type: `int16_t` — Stored by TupletDef::SetRightHookLen; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x0018 xml: `rightHookLen` — Stored by TupletDef::SetRightHookLen; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x001a type: `int16_t` — Stored by TupletDef::SetRightHookExt; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x001a xml: `rightHookExt` — Stored by TupletDef::SetRightHookExt; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x001c type: `int16_t` — Stored by TupletDef::SetSlope; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
+- field 0x001c xml: `slope` — Stored by TupletDef::SetSlope; see docs/enigmaxml-fields/TupletDef.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
 | `0x0000` | 4 | read 1×1; read 2×7; read 4×8; read 16×2; write 2×2; write 4×4; write 8×1 | 14 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×8; write 2×6 | 10 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×7; write 2×3 | 5 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 1×9; read 2×18; write 2×7; write 16×1 | 11 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×5; write 2×1; write 16×1 | 5 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×14; write 2×1 | 4 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
-| `0x000e` | 2 | read 2×3; read 16×1; write 2×1 | 5 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
-| `0x0010` | 2 | read 2×9; read 8×1; write 2×1 | 5 | `int16_t` **slot** | `field_0x0010` **slot** | observed accesses |
-| `0x0012` | 2 | read 2×30; write 2×14; write 8×1 | 15 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
-| `0x0014` | 2 | read 2×5; write 2×1 | 4 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
-| `0x0016` | 2 | read 2×3; write 2×1 | 4 | `int16_t` **slot** | `field_0x0016` **slot** | observed accesses |
-| `0x0018` | 2 | read 2×7; write 2×1; write 4×1 | 6 | `int16_t` **slot** | `field_0x0018` **slot** | observed accesses |
-| `0x001a` | 2 | read 2×4; write 2×3 | 7 | `int16_t` **slot** | `field_0x001a` **slot** | observed accesses |
-| `0x001c` | 2 | read 2×8; write 2×4 | 8 | `int16_t` **slot** | `field_0x001c` **slot** | observed accesses |
+| `0x0004` | 2 | read 2×8; write 2×6 | 10 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `refNum` |
+| `0x0006` | 2 | read 2×7; write 2×3 | 5 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `refDur` |
+| `0x0008` | 2 | read 1×9; read 2×18; write 2×7; write 16×1 | 11 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `autoBracketStyle[0x10], avoidStaff[0x8], flat[0x1], fullDura[0x2], hidden[0x20], metricCenter[0x4]` |
+| `0x000a` | 2 | read 2×5; write 2×1; write 16×1 | 5 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `tupOffX` |
+| `0x000c` | 2 | read 2×14; write 2×1 | 4 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `tupOffY` |
+| `0x000e` | 2 | read 2×3; read 16×1; write 2×1 | 5 | `int16_t` | `field_0x000e` **slot** | observed accesses; EnigmaXML `brackOffX` |
+| `0x0010` | 2 | read 2×9; read 8×1; write 2×1 | 5 | `int16_t` | `field_0x0010` **slot** | observed accesses; EnigmaXML `brackOffY` |
+| `0x0012` | 2 | read 2×30; write 2×14; write 8×1 | 15 | `int16_t` | `field_0x0012` **slot** | observed accesses; EnigmaXML `allowHorz[0x80], autoBracketStyle[0x8000], brackStyle[0x3000], breakBracket[0x200], ignoreGlOffs[0x100], matchHooks[0x400], noteBelow[0x800], numStyle[0xf], posStyle[0x70], smartTuplet[0x4000]` |
+| `0x0014` | 2 | read 2×5; write 2×1 | 4 | `int16_t` | `field_0x0014` **slot** | observed accesses; EnigmaXML `leftHookLen` |
+| `0x0016` | 2 | read 2×3; write 2×1 | 4 | `int16_t` | `field_0x0016` **slot** | observed accesses; EnigmaXML `leftHookExt` |
+| `0x0018` | 2 | read 2×7; write 2×1; write 4×1 | 6 | `int16_t` | `field_0x0018` **slot** | observed accesses; EnigmaXML `rightHookLen` |
+| `0x001a` | 2 | read 2×4; write 2×3 | 7 | `int16_t` | `field_0x001a` **slot** | observed accesses; EnigmaXML `rightHookExt` |
+| `0x001c` | 2 | read 2×8; write 2×4 | 8 | `int16_t` | `field_0x001c` **slot** | observed accesses; EnigmaXML `slope` |
 | `0x0078` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0078` **slot** | observed accesses |
 | `0x0084` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0084` **slot** | observed accesses |
 
@@ -147,19 +176,19 @@ class TupletDef {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
     int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
-    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses
-    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses
-    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
-    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses
-    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses
-    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses
-    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses
-    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML refNum
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML refDur
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML autoBracketStyle[0x10], avoidStaff[0x8], flat[0x1], fullDura[0x2], hidden[0x20], metricCenter[0x4]
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML tupOffX
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML tupOffY
+    int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses; EnigmaXML brackOffX
+    int16_t field_0x0010;  // +0x10, 2 bytes, observed accesses; EnigmaXML brackOffY
+    int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses; EnigmaXML allowHorz[0x80], autoBracketStyle[0x8000], brackStyle[0x3000], breakBracket[0x200], ignoreGlOffs[0x100], matchHooks[0x400], noteBelow[0x800], numStyle[0xf], posStyle[0x70], smartTuplet[0x4000]
+    int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses; EnigmaXML leftHookLen
+    int16_t field_0x0016;  // +0x16, 2 bytes, observed accesses; EnigmaXML leftHookExt
+    int16_t field_0x0018;  // +0x18, 2 bytes, observed accesses; EnigmaXML rightHookLen
+    int16_t field_0x001a;  // +0x1a, 2 bytes, observed accesses; EnigmaXML rightHookExt
+    int16_t field_0x001c;  // +0x1c, 2 bytes, observed accesses; EnigmaXML slope
     uint8_t unknown_0x001e[90];
     int32_t field_0x0078;  // +0x78, 4 bytes, observed accesses
     uint8_t unknown_0x007c[8];

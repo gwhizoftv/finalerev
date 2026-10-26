@@ -16,18 +16,29 @@
 | Declared in the header | 25 functions; 0 commented out with a reason | |
 | Fields | 5 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 8 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by PLAYDEFS::SetExprState; see docs/enigmaxml-fields/PLAYDEFS.CreateMarkupMap.md
+- field 0x0000 xml: `exprState` — Stored by PLAYDEFS::SetExprState; see docs/enigmaxml-fields/PLAYDEFS.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by PLAYDEFS::SetKeyVelocities, PLAYDEFS::SetMidiExpressions, PLAYDEFS::SetNoteDurations …; see docs/enigmaxml-fields/PLAYDEFS.CreateMarkupMap.md
+- field 0x0002 xml: `keyVelocities[0x2], midiExpressions[0x80], noteDurations[0x1], pbcTimeFormat[0x8], playSyncMode[0xc000], resetRepeats[0x800], scrollingPlayback[0x400], sendMidiSyncContinuousData[0x1000], sendMidiSyncPatchChanges[0x2000], sendPatchesBeforePlay[0x10], tempoChanges[0x20], playSyncMode` — Stored by PLAYDEFS::SetKeyVelocities, PLAYDEFS::SetMidiExpressions, PLAYDEFS::SetNoteDurations …; see docs/enigmaxml-fields/PLAYDEFS.CreateMarkupMap.md
+- field 0x0004 type: `int32_t` — Stored by PLAYDEFS::SetMovieStartTimeInMovie; see docs/enigmaxml-fields/PLAYDEFS.CreateMarkupMap.md
+- field 0x0004 xml: `movieStartTimeInMovie` — Stored by PLAYDEFS::SetMovieStartTimeInMovie; see docs/enigmaxml-fields/PLAYDEFS.CreateMarkupMap.md
+- field 0x0008 type: `int32_t` — Stored by PLAYDEFS::SetMovieStartTimeInDoc; see docs/enigmaxml-fields/PLAYDEFS.CreateMarkupMap.md
+- field 0x0008 xml: `movieStartTimeInDoc` — Stored by PLAYDEFS::SetMovieStartTimeInDoc; see docs/enigmaxml-fields/PLAYDEFS.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×22; write 2×13 | 14 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 4 | read 4×1; write 4×1; write 8×1 | 3 | `int32_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0008` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `exprState` |
+| `0x0002` | 2 | read 2×22; write 2×13 | 14 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `keyVelocities[0x2], midiExpressions[0x80], noteDurations[0x1], pbcTimeFormat[0x8], playSyncMode[0xc000], resetRepeats[0x800], scrollingPlayback[0x400], sendMidiSyncContinuousData[0x1000], sendMidiSyncPatchChanges[0x2000], sendPatchesBeforePlay[0x10], tempoChanges[0x20], playSyncMode` |
+| `0x0004` | 4 | read 4×1; write 4×1; write 8×1 | 3 | `int32_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `movieStartTimeInMovie` |
+| `0x0008` | 4 | read 4×1; write 4×1 | 2 | `int32_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `movieStartTimeInDoc` |
 | `0x0068` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0068` **slot** | observed accesses |
 
 ## Functions
@@ -85,10 +96,10 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class PLAYDEFS {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses
-    int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML exprState
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML keyVelocities[0x2], midiExpressions[0x80], noteDurations[0x1], pbcTimeFormat[0x8], playSyncMode[0xc000], resetRepeats[0x800], scrollingPlayback[0x400], sendMidiSyncContinuousData[0x1000], sendMidiSyncPatchChanges[0x2000], sendPatchesBeforePlay[0x10], tempoChanges[0x20], playSyncMode
+    int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses; EnigmaXML movieStartTimeInMovie
+    int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses; EnigmaXML movieStartTimeInDoc
     uint8_t unknown_0x000c[92];
     int32_t field_0x0068;  // +0x68, 4 bytes, observed accesses
     // Methods.

@@ -16,16 +16,23 @@
 | Declared in the header | 66 functions; 0 commented out with a reason | |
 | Fields | 8 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 4 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0060 type: `uint8_t` — Stored by EnigmaFileHeader::SetEncoding, EnigmaFileHeader::SetWordOrder; see docs/enigmaxml-fields/EnigmaFileHeader.CreateMarkupMap.md
+- field 0x0060 xml: `textEncoding[0x4], wordOrder[0x1]` — Stored by EnigmaFileHeader::SetEncoding, EnigmaFileHeader::SetWordOrder; see docs/enigmaxml-fields/EnigmaFileHeader.CreateMarkupMap.md
+- field 0x0061 type: `uint8_t` — Stored by EnigmaFileHeader::SetEncoding; see docs/enigmaxml-fields/EnigmaFileHeader.CreateMarkupMap.md
+- field 0x0061 xml: `textEncoding[0x1]` — Stored by EnigmaFileHeader::SetEncoding; see docs/enigmaxml-fields/EnigmaFileHeader.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0060` | 1 | read 1×8; read 4×3; read 32×1; write 1×5; write 2×1; write 4×5 | 15 | `uint8_t` **slot** | `field_0x0060` **slot** | observed accesses |
-| `0x0061` | 1 | read 1×3; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0061` **slot** | observed accesses |
+| `0x0060` | 1 | read 1×8; read 4×3; read 32×1; write 1×5; write 2×1; write 4×5 | 15 | `uint8_t` | `field_0x0060` **slot** | observed accesses; EnigmaXML `textEncoding[0x4], wordOrder[0x1]` |
+| `0x0061` | 1 | read 1×3; write 1×1 | 2 | `uint8_t` | `field_0x0061` **slot** | observed accesses; EnigmaXML `textEncoding[0x1]` |
 | `0x0064` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x0064` **slot** | observed accesses |
 | `0x00bc` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x00bc` **slot** | observed accesses |
 | `0x00fd` | 8 | write 8×1 | 1 | `int64_t` **slot** | `field_0x00fd` **slot** | observed accesses |
@@ -130,8 +137,8 @@ class EnigmaFileHeader {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
     uint8_t unknown_0x0000[96];
-    uint8_t field_0x0060;  // +0x60, 1 bytes, observed accesses
-    uint8_t field_0x0061;  // +0x61, 1 bytes, observed accesses
+    uint8_t field_0x0060;  // +0x60, 1 bytes, observed accesses; EnigmaXML textEncoding[0x4], wordOrder[0x1]
+    uint8_t field_0x0061;  // +0x61, 1 bytes, observed accesses; EnigmaXML textEncoding[0x1]
     uint8_t unknown_0x0062[2];
     uint8_t field_0x0064;  // +0x64, 1 bytes, observed accesses
     uint8_t unknown_0x0065[87];

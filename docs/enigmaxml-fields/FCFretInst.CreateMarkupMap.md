@@ -1,0 +1,24 @@
+# `FCFretInst::CreateMarkupMap()`
+
+[EnigmaXML fields](../ENIGMAXML-FIELDS.md) · [fields.tsv](fields.tsv)
+
+Map value type: `void (*)(FCFretInst&, MarkupElement const&)`. Built at `0x10042e994`; stored in `0x102bc0878`.
+
+Read for: `fretInst`.
+
+| Tag | Setter | Status | Offset | Width | Bits | Type | Conversion | Path | Writer | Evidence |
+| --- | --- | --- | ---: | ---: | --- | --- | --- | --- | --- | --- |
+| `numFrets` | `FCFretInst::SetNumFrets`<br>`0x10042e730` | mapped | `0x4` | 2 |  | `uint16_t` | GetUtwobyteContent; csel(sxth(GetUtwobyteContent()), 63, lt, cmp(sxth(GetUtwobyteContent()), 63)) | FCFretInst::SetNumFrets(short) | confirmed by FCFretInst::GetMarkupText at 0x10042f044 | store at 0x100914ab8: csel(sxth(GetUtwobyteContent()), 63, lt, cmp(sxth(GetUtwobyteContent()), 63)) |
+| `numStrings` | `FCFretInst::SetNumStrings`<br>`0x10042e770` | partial | `0x6` | 2 |  | `uint16_t` | GetUtwobyteContent; csel(GetUtwobyteContent(), 24, lo, cmp(GetUtwobyteContent(), 24)) | FCFretInst::SetNumStrings(unsigned short) | confirmed by FCFretInst::GetMarkupText at 0x10042f070 | store at 0x100914ae0: csel(GetUtwobyteContent(), 24, lo, cmp(GetUtwobyteContent(), 24)) |
+| `numStrings` | `FCFretInst::SetNumStrings`<br>`0x10042e770` | partial | `0xee` | 2 |  | `int16_t` | value not traced to the element: lsr(umull(add(lsl([obj+0x6]2, 1), 11), 0xaaaaaaab), 35) | FCFretInst::SetNumStrings(unsigned short) | mismatch: FCFretInst::GetMarkupText reads +6 (2 bytes) at 0x10042f070 | store at 0x100914b4c: lsr(umull(add(lsl([obj+0x6]2, 1), 11), 0xaaaaaaab), 35) |
+| `numStrings` | `FCFretInst::SetNumStrings`<br>`0x10042e770` | partial | `0xd4` |  |  |  | delegated to std::__1::vector<FCStringData, std::__1::allocator<FCStringData>>::resize(unsigned long) with the object +0xd4 | FCFretInst::SetNumStrings(unsigned short) | not compared | call at 0x100914b14 |
+| `numStrings` | `FCFretInst::SetNumStrings`<br>`0x10042e770` | partial | `0xd4` |  |  |  | delegated to std::__1::vector<FCStringData, std::__1::allocator<FCStringData>>::erase(std::__1::__wrap_iter<FCStringData const*>, std::__1::__wrap_iter<FCStringData const*>) with the object +0xd4 | FCFretInst::SetNumStrings(unsigned short) > FinVector<FCStringData>::DeleteItems(int, int) | not compared | call at 0x100914b98 |
+| `name` | `FCFretInst::SetName`<br>`0x10042e7b0` | partial | `0xc8` | 2 |  | `int16_t` | presence stores 0 | FCFretInst::SetName(FinUString const&) > FCFretInst::SetName(unsigned short const*) | writer found; its value is not a traced field load (FCFretInst::GetMarkupText) | store at 0x100914bf4: 0 |
+| `name` | `FCFretInst::SetName`<br>`0x10042e7b0` | partial | `0xc` |  |  |  | delegated to estrncpy(unsigned short*, unsigned long, unsigned short const*, unsigned long) with the object +0xc | FCFretInst::SetName(FinUString const&) > FCFretInst::SetName(unsigned short const*) | not compared | call at 0x100914bf0 |
+| `string` | `FCFretInst::SetString`<br>`0x10042e814` | not decoded |  |  |  |  | writes global 0x102b72a88 (4 bytes) = add([global+0x102b72a88]4, 1); writes global 0x102bc0868 (1 bytes) = 1; writes global 0x102b72a8c (1 bytes) = 1 |  | not compared | FCFretInst::SetString(FCFretInst&, MarkupElement const&) at 0x10042e814: tracker found no field store |
+| `pitch` | `FCFretInst::SetPitch`<br>`0x10042e83c` | not decoded |  |  |  |  | writes global 0x102b72a8d (1 bytes) = 1 |  | not compared | FCFretInst::SetPitch(FCFretInst&, MarkupElement const&) at 0x10042e83c: tracker found no field store |
+| `nutOffset` | `FCFretInst::SetNutOffset`<br>`0x10042e888` | not decoded |  |  |  |  | writes global 0x102959c60 (2 bytes) = 0; writes global 0x102959c60 (2 bytes) = 0 |  | not compared | FCFretInst::SetNutOffset(FCFretInst&, MarkupElement const&) at 0x10042e888: tracker found no field store |
+| `diatonic` | `FCFretInst::SetDiatonic`<br>`0x10042e8c4` | not decoded |  |  |  |  | writes global 0x102bc0868 (1 bytes) = 1 |  | not compared | FCFretInst::SetDiatonic(FCFretInst&, MarkupElement const&) at 0x10042e8c4: tracker found no field store |
+| `fret` | `FCFretInst::SetFret`<br>`0x10042e8d4` | mapped | `0x0` | 2 |  | `int16_t` | presence copies 2 bytes from the global at 0x102b72a8e |  | writer found; its value is not a traced field load (FCFretInst::GenerateDiatonicMarkup) | store at 0x10042e948: [global+0x102b72a8e]2 |
+| `fret` | `FCFretInst::SetFret`<br>`0x10042e8d4` | mapped | `0x2` | 2 |  | `int16_t` | presence copies 2 bytes from the global at 0x102b72a90 |  | writer found; its value is not a traced field load (FCFretInst::GenerateDiatonicMarkup) | store at 0x10042e94c: [global+0x102b72a90]2 |
+| `speedyClef` | `FCFretInst::SetSpeedyClef`<br>`0x10042e95c` | mapped | `0x8` | 2 |  | `int16_t` | GetTwobyteContent |  | confirmed by FCFretInst::GetMarkupText at 0x10042f1d0 | store at 0x10042e984: GetTwobyteContent() |

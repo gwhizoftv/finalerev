@@ -16,21 +16,36 @@
 | Declared in the header | 56 functions; 0 commented out with a reason | |
 | Fields | 7 written in the header | record layout from Objective-C encodings |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 12 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0002 type: `int16_t` — Stored by FCPartDefinition::SetPartNameID; see docs/enigmaxml-fields/FCPartDefinition.CreateMarkupMap.md
+- field 0x0002 xml: `nameID` — Stored by FCPartDefinition::SetPartNameID; see docs/enigmaxml-fields/FCPartDefinition.CreateMarkupMap.md
+- field 0x0004 type: `uint16_t` — Stored by FCPartDefinition::SetPartOrder; see docs/enigmaxml-fields/FCPartDefinition.CreateMarkupMap.md
+- field 0x0004 xml: `partOrder` — Stored by FCPartDefinition::SetPartOrder; see docs/enigmaxml-fields/FCPartDefinition.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by FCPartDefinition::SetNumCopies; see docs/enigmaxml-fields/FCPartDefinition.CreateMarkupMap.md
+- field 0x0006 xml: `copies` — Stored by FCPartDefinition::SetNumCopies; see docs/enigmaxml-fields/FCPartDefinition.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by FCPartDefinition::SetApplyFormat, FCPartDefinition::SetDoExtract, FCPartDefinition::SetDoPrint …; see docs/enigmaxml-fields/FCPartDefinition.CreateMarkupMap.md
+- field 0x0008 xml: `applyFormat[0x4], extractPart[0x2], isModified[0x40], isNew[0x20], nameIsDefault[0x80], needsRecalc[0x8], needsSpacing[0x10], printPart[0x1], unlinkInsts[0x200], useAsSmpInst[0x100]` — Stored by FCPartDefinition::SetApplyFormat, FCPartDefinition::SetDoExtract, FCPartDefinition::SetDoPrint …; see docs/enigmaxml-fields/FCPartDefinition.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by FCPartDefinition::SetSmartMusicInst; see docs/enigmaxml-fields/FCPartDefinition.CreateMarkupMap.md
+- field 0x000a xml: `smartMusicInst` — Stored by FCPartDefinition::SetSmartMusicInst; see docs/enigmaxml-fields/FCPartDefinition.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by FCPartDefinition::SetDefaultNameGroup, FCPartDefinition::SetDefaultNameStaff; see docs/enigmaxml-fields/FCPartDefinition.CreateMarkupMap.md
+- field 0x000c xml: `defaultNameGroup, defaultNameStaff` — Stored by FCPartDefinition::SetDefaultNameGroup, FCPartDefinition::SetDefaultNameStaff; see docs/enigmaxml-fields/FCPartDefinition.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
 | `0x0000` | 2 | read 2×7; write 2×10; write 8×2 | 12 | `short` **slot** | `field_0x0000` **slot** | record layout field 1: `short` |
-| `0x0002` | 2 | read 2×6; write 2×1 | 5 | `short` **slot** | `field_0x0002` **slot** | record layout field 2: `short` |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `unsigned short` **slot** | `field_0x0004` **slot** | record layout field 3: `unsigned short` |
-| `0x0006` | 2 | read 2×1; write 2×1; write 4×1 | 3 | `short` **slot** | `field_0x0006` **slot** | record layout field 4: `short` |
-| `0x0008` | 2 | read 2×22; read 16×1; write 2×13; write 4×1 | 16 | `unsigned short` **slot** | `field_0x0008` **slot** | record layout field 5: `unsigned short` |
-| `0x000a` | 2 | read 2×1; write 2×2 | 3 | `short` **slot** | `field_0x000a` **slot** | record layout field 6: `short` |
-| `0x000c` | 2 | read 2×6; write 2×4 | 9 | `short` **slot** | `field_0x000c` **slot** | record layout field 7: `short` |
+| `0x0002` | 2 | read 2×6; write 2×1 | 5 | `int16_t` | `field_0x0002` **slot** | record layout field 2: `short`; EnigmaXML `nameID` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `uint16_t` | `field_0x0004` **slot** | record layout field 3: `unsigned short`; EnigmaXML `partOrder` |
+| `0x0006` | 2 | read 2×1; write 2×1; write 4×1 | 3 | `int16_t` | `field_0x0006` **slot** | record layout field 4: `short`; EnigmaXML `copies` |
+| `0x0008` | 2 | read 2×22; read 16×1; write 2×13; write 4×1 | 16 | `int16_t` | `field_0x0008` **slot** | record layout field 5: `unsigned short`; EnigmaXML `applyFormat[0x4], extractPart[0x2], isModified[0x40], isNew[0x20], nameIsDefault[0x80], needsRecalc[0x8], needsSpacing[0x10], printPart[0x1], unlinkInsts[0x200], useAsSmpInst[0x100]` |
+| `0x000a` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x000a` **slot** | record layout field 6: `short`; EnigmaXML `smartMusicInst` |
+| `0x000c` | 2 | read 2×6; write 2×4 | 9 | `int16_t` | `field_0x000c` **slot** | record layout field 7: `short`; EnigmaXML `defaultNameGroup, defaultNameStaff` |
 
 ## Functions
 
@@ -119,12 +134,12 @@ class FCPartDefinition {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
     short field_0x0000;  // +0x0, 2 bytes, record layout field 1: `short`
-    short field_0x0002;  // +0x2, 2 bytes, record layout field 2: `short`
-    unsigned short field_0x0004;  // +0x4, 2 bytes, record layout field 3: `unsigned short`
-    short field_0x0006;  // +0x6, 2 bytes, record layout field 4: `short`
-    unsigned short field_0x0008;  // +0x8, 2 bytes, record layout field 5: `unsigned short`
-    short field_0x000a;  // +0xa, 2 bytes, record layout field 6: `short`
-    short field_0x000c;  // +0xc, 2 bytes, record layout field 7: `short`
+    int16_t field_0x0002;  // +0x2, 2 bytes, record layout field 2: `short`; EnigmaXML nameID
+    uint16_t field_0x0004;  // +0x4, 2 bytes, record layout field 3: `unsigned short`; EnigmaXML partOrder
+    int16_t field_0x0006;  // +0x6, 2 bytes, record layout field 4: `short`; EnigmaXML copies
+    int16_t field_0x0008;  // +0x8, 2 bytes, record layout field 5: `unsigned short`; EnigmaXML applyFormat[0x4], extractPart[0x2], isModified[0x40], isNew[0x20], nameIsDefault[0x80], needsRecalc[0x8], needsSpacing[0x10], printPart[0x1], unlinkInsts[0x200], useAsSmpInst[0x100]
+    int16_t field_0x000a;  // +0xa, 2 bytes, record layout field 6: `short`; EnigmaXML smartMusicInst
+    int16_t field_0x000c;  // +0xc, 2 bytes, record layout field 7: `short`; EnigmaXML defaultNameGroup, defaultNameStaff
     // Constructors and destructor.
     FCPartDefinition(short a1);
     // Methods.

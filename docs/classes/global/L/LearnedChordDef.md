@@ -16,21 +16,38 @@
 | Declared in the header | 40 functions; 0 commented out with a reason | |
 | Fields | 15 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 14 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by LearnedChordDef::SetPlayFretboard, LearnedChordDef::SetPlayRoot, LearnedChordDef::SetPlaySuffix …; see docs/enigmaxml-fields/LearnedChordDef.CreateMarkupMap.md
+- field 0x0000 xml: `playFretboard[0x1000], playRoot[0x20], playSuffix[0x80], rootAlter[0xf00], rootLowerCase[0x8000], rootScaleNum[0x1f], showFretboard[0x4000], showRoot[0x40], showSuffix[0x2000]` — Stored by LearnedChordDef::SetPlayFretboard, LearnedChordDef::SetPlayRoot, LearnedChordDef::SetPlaySuffix …; see docs/enigmaxml-fields/LearnedChordDef.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by LearnedChordDef::SetBassAlter, LearnedChordDef::SetBassLowerCase, LearnedChordDef::SetBassPosition …; see docs/enigmaxml-fields/LearnedChordDef.CreateMarkupMap.md
+- field 0x0002 xml: `bassAlter[0xf00], bassLowerCase[0x8000], bassPosition[0x4080], bassScaleNum[0x1f], playAltBass[0x20], showAltBass[0x40]` — Stored by LearnedChordDef::SetBassAlter, LearnedChordDef::SetBassLowerCase, LearnedChordDef::SetBassPosition …; see docs/enigmaxml-fields/LearnedChordDef.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by LearnedChordDef::SetSuffix; see docs/enigmaxml-fields/LearnedChordDef.CreateMarkupMap.md
+- field 0x0004 xml: `suffix` — Stored by LearnedChordDef::SetSuffix; see docs/enigmaxml-fields/LearnedChordDef.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by LearnedChordDef::SetHashValue; see docs/enigmaxml-fields/LearnedChordDef.CreateMarkupMap.md
+- field 0x0006 xml: `hashValue` — Stored by LearnedChordDef::SetHashValue; see docs/enigmaxml-fields/LearnedChordDef.CreateMarkupMap.md
+- field 0x0008 type: `uint16_t` — Stored by LearnedChordDef::SetFbStyleID; see docs/enigmaxml-fields/LearnedChordDef.CreateMarkupMap.md
+- field 0x0008 xml: `fbStyleID` — Stored by LearnedChordDef::SetFbStyleID; see docs/enigmaxml-fields/LearnedChordDef.CreateMarkupMap.md
+- field 0x000a type: `int16_t` — Stored by LearnedChordDef::SetFretInci, LearnedChordDef::SetUseFretFont; see docs/enigmaxml-fields/LearnedChordDef.CreateMarkupMap.md
+- field 0x000a xml: `fretInci[0x7fff], useFretFont[0x8000]` — Stored by LearnedChordDef::SetFretInci, LearnedChordDef::SetUseFretFont; see docs/enigmaxml-fields/LearnedChordDef.CreateMarkupMap.md
+- field 0x000c type: `int16_t` — Stored by LearnedChordDef::SetCapoValue, LearnedChordDef::SetHidden, LearnedChordDef::SetNoChord …; see docs/enigmaxml-fields/LearnedChordDef.CreateMarkupMap.md
+- field 0x000c xml: `capoValue[0x3f], hidden[0x80], noChord[0x100], useLocalCapo[0x40]` — Stored by LearnedChordDef::SetCapoValue, LearnedChordDef::SetHidden, LearnedChordDef::SetNoChord …; see docs/enigmaxml-fields/LearnedChordDef.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×17; write 2×10; write 8×2; write 16×1 | 14 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×11; write 2×7; write 8×1 | 8 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 2×3; write 2×5 | 5 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
-| `0x000a` | 2 | read 2×4; write 2×4; write 8×1 | 6 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
-| `0x000c` | 2 | read 2×8; write 2×6 | 7 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×17; write 2×10; write 8×2; write 16×1 | 14 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `playFretboard[0x1000], playRoot[0x20], playSuffix[0x80], rootAlter[0xf00], rootLowerCase[0x8000], rootScaleNum[0x1f], showFretboard[0x4000], showRoot[0x40], showSuffix[0x2000]` |
+| `0x0002` | 2 | read 2×11; write 2×7; write 8×1 | 8 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `bassAlter[0xf00], bassLowerCase[0x8000], bassPosition[0x4080], bassScaleNum[0x1f], playAltBass[0x20], showAltBass[0x40]` |
+| `0x0004` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `suffix` |
+| `0x0006` | 2 | read 2×1; write 2×1 | 2 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `hashValue` |
+| `0x0008` | 2 | read 2×3; write 2×5 | 5 | `uint16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `fbStyleID` |
+| `0x000a` | 2 | read 2×4; write 2×4; write 8×1 | 6 | `int16_t` | `field_0x000a` **slot** | observed accesses; EnigmaXML `fretInci[0x7fff], useFretFont[0x8000]` |
+| `0x000c` | 2 | read 2×8; write 2×6 | 7 | `int16_t` | `field_0x000c` **slot** | observed accesses; EnigmaXML `capoValue[0x3f], hidden[0x80], noChord[0x100], useLocalCapo[0x40]` |
 | `0x000e` | 4 | write 4×1 | 1 | `int32_t` **slot** | `field_0x000e` **slot** | observed accesses |
 | `0x0012` | 2 | write 2×1 | 1 | `int16_t` **slot** | `field_0x0012` **slot** | observed accesses |
 | `0x0014` | 2 | write 2×4 | 4 | `int16_t` **slot** | `field_0x0014` **slot** | observed accesses |
@@ -110,13 +127,13 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class LearnedChordDef {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
-    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
-    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML playFretboard[0x1000], playRoot[0x20], playSuffix[0x80], rootAlter[0xf00], rootLowerCase[0x8000], rootScaleNum[0x1f], showFretboard[0x4000], showRoot[0x40], showSuffix[0x2000]
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML bassAlter[0xf00], bassLowerCase[0x8000], bassPosition[0x4080], bassScaleNum[0x1f], playAltBass[0x20], showAltBass[0x40]
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML suffix
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML hashValue
+    uint16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML fbStyleID
+    int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses; EnigmaXML fretInci[0x7fff], useFretFont[0x8000]
+    int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses; EnigmaXML capoValue[0x3f], hidden[0x80], noChord[0x100], useLocalCapo[0x40]
     int32_t field_0x000e;  // +0xe, 4 bytes, observed accesses
     int16_t field_0x0012;  // +0x12, 2 bytes, observed accesses
     int16_t field_0x0014;  // +0x14, 2 bytes, observed accesses

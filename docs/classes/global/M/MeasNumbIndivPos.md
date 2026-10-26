@@ -16,19 +16,32 @@
 | Declared in the header | 39 functions; 0 commented out with a reason | |
 | Fields | 8 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 4 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 10 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int16_t` — Stored by MeasNumbIndivPos::SetRegion; see docs/enigmaxml-fields/MeasNumbIndivPos.CreateMarkupMap.md
+- field 0x0000 xml: `region` — Stored by MeasNumbIndivPos::SetRegion; see docs/enigmaxml-fields/MeasNumbIndivPos.CreateMarkupMap.md
+- field 0x0002 type: `int16_t` — Stored by MeasNumbIndivPos::SetX1add; see docs/enigmaxml-fields/MeasNumbIndivPos.CreateMarkupMap.md
+- field 0x0002 xml: `x1add` — Stored by MeasNumbIndivPos::SetX1add; see docs/enigmaxml-fields/MeasNumbIndivPos.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by MeasNumbIndivPos::SetY1add; see docs/enigmaxml-fields/MeasNumbIndivPos.CreateMarkupMap.md
+- field 0x0004 xml: `y1add` — Stored by MeasNumbIndivPos::SetY1add; see docs/enigmaxml-fields/MeasNumbIndivPos.CreateMarkupMap.md
+- field 0x0006 type: `int16_t` — Stored by MeasNumbIndivPos::SetX2add; see docs/enigmaxml-fields/MeasNumbIndivPos.CreateMarkupMap.md
+- field 0x0006 xml: `x2add` — Stored by MeasNumbIndivPos::SetX2add; see docs/enigmaxml-fields/MeasNumbIndivPos.CreateMarkupMap.md
+- field 0x0008 type: `int16_t` — Stored by MeasNumbIndivPos::SetForceHide, MeasNumbIndivPos::SetIsAltNum, MeasNumbIndivPos::SetUseEncl; see docs/enigmaxml-fields/MeasNumbIndivPos.CreateMarkupMap.md
+- field 0x0008 xml: `forceHide[0x3], isAltNum[0x8], useEncl[0x4]` — Stored by MeasNumbIndivPos::SetForceHide, MeasNumbIndivPos::SetIsAltNum, MeasNumbIndivPos::SetUseEncl; see docs/enigmaxml-fields/MeasNumbIndivPos.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 2 | read 2×15; write 2×6; write 32×3 | 14 | `int16_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0002` | 2 | read 2×12; write 2×3 | 9 | `int16_t` **slot** | `field_0x0002` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×10; write 2×4 | 9 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 2 | read 2×2; write 2×1 | 3 | `int16_t` **slot** | `field_0x0006` **slot** | observed accesses |
-| `0x0008` | 2 | read 1×1; read 2×10; write 2×5 | 7 | `int16_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0000` | 2 | read 2×15; write 2×6; write 32×3 | 14 | `int16_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `region` |
+| `0x0002` | 2 | read 2×12; write 2×3 | 9 | `int16_t` | `field_0x0002` **slot** | observed accesses; EnigmaXML `x1add` |
+| `0x0004` | 2 | read 2×10; write 2×4 | 9 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `y1add` |
+| `0x0006` | 2 | read 2×2; write 2×1 | 3 | `int16_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `x2add` |
+| `0x0008` | 2 | read 1×1; read 2×10; write 2×5 | 7 | `int16_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `forceHide[0x3], isAltNum[0x8], useEncl[0x4]` |
 | `0x0020` | 8 | write 2×1; write 8×2 | 3 | `int64_t` **slot** | `field_0x0020` **slot** | observed accesses |
 | `0x006c` | 8 | read 8×1 | 1 | `int64_t` **slot** | `field_0x006c` **slot** | observed accesses |
 | `0x0084` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0084` **slot** | observed accesses |
@@ -104,11 +117,11 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class MeasNumbIndivPos {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses
-    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses
-    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses
+    int16_t field_0x0000;  // +0x0, 2 bytes, observed accesses; EnigmaXML region
+    int16_t field_0x0002;  // +0x2, 2 bytes, observed accesses; EnigmaXML x1add
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML y1add
+    int16_t field_0x0006;  // +0x6, 2 bytes, observed accesses; EnigmaXML x2add
+    int16_t field_0x0008;  // +0x8, 2 bytes, observed accesses; EnigmaXML forceHide[0x3], isAltNum[0x8], useEncl[0x4]
     uint8_t unknown_0x000a[22];
     int64_t field_0x0020;  // +0x20, 8 bytes, observed accesses
     uint8_t unknown_0x0028[68];

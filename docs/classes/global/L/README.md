@@ -44,7 +44,7 @@
 | `LyricEntryInfo` | class |  |  | 15 | 5 | [LyricEntryInfo.md](LyricEntryInfo.md) |
 | `LyricEntryInfoLib` | class |  | yes | 5 | 0 | [LyricEntryInfoLib.md](LyricEntryInfoLib.md) |
 | `LyricJustifyMarkup` | class |  |  | 3 | 0 | [LyricJustifyMarkup.md](LyricJustifyMarkup.md) |
-| `LyricOptions` | class |  |  | 39 | 22 | [LyricOptions.md](LyricOptions.md) |
+| `LyricOptions` | class |  |  | 39 | 23 | [LyricOptions.md](LyricOptions.md) |
 | `LyricOptionsTags` | class | 576 |  | 2 | 2 | [LyricOptionsTags.md](LyricOptionsTags.md) |
 | `LYRICS` | class or namespace |  |  | 2 | 3 | [LYRICS.md](LYRICS.md) |
 | `LyricSmartShapeRec` | class or namespace | 36 |  | 1 | 11 | [LyricSmartShapeRec.md](LyricSmartShapeRec.md) |

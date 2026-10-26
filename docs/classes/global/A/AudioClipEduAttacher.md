@@ -16,17 +16,26 @@
 | Declared in the header | 18 functions; 0 commented out with a reason | |
 | Fields | 12 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 6 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int32_t` — Stored by AudioClipEduAttacher::SetEldur; see docs/enigmaxml-fields/AudioClipEduAttacher.CreateMarkupMap.md
+- field 0x0000 xml: `eldur` — Stored by AudioClipEduAttacher::SetEldur; see docs/enigmaxml-fields/AudioClipEduAttacher.CreateMarkupMap.md
+- field 0x0004 type: `int16_t` — Stored by AudioClipEduAttacher::SetRepeatPass; see docs/enigmaxml-fields/AudioClipEduAttacher.CreateMarkupMap.md
+- field 0x0004 xml: `repeatPass` — Stored by AudioClipEduAttacher::SetRepeatPass; see docs/enigmaxml-fields/AudioClipEduAttacher.CreateMarkupMap.md
+- field 0x0006 type: `int32_t` — Stored by AudioClipEduAttacher::SetAudioClipID; see docs/enigmaxml-fields/AudioClipEduAttacher.CreateMarkupMap.md
+- field 0x0006 xml: `audioClipID` — Stored by AudioClipEduAttacher::SetAudioClipID; see docs/enigmaxml-fields/AudioClipEduAttacher.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 4 | read 2×1; read 4×2; write 2×1; write 4×3 | 6 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0004` | 2 | read 2×1; write 2×2 | 3 | `int16_t` **slot** | `field_0x0004` **slot** | observed accesses |
-| `0x0006` | 4 | read 4×1; write 4×2 | 3 | `int32_t` **slot** | `field_0x0006` **slot** | observed accesses |
+| `0x0000` | 4 | read 2×1; read 4×2; write 2×1; write 4×3 | 6 | `int32_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `eldur` |
+| `0x0004` | 2 | read 2×1; write 2×2 | 3 | `int16_t` | `field_0x0004` **slot** | observed accesses; EnigmaXML `repeatPass` |
+| `0x0006` | 4 | read 4×1; write 4×2 | 3 | `int32_t` | `field_0x0006` **slot** | observed accesses; EnigmaXML `audioClipID` |
 | `0x000a` | 2 | read 2×1; write 2×2; write 8×1 | 3 | `int16_t` **slot** | `field_0x000a` **slot** | observed accesses |
 | `0x000c` | 2 | read 2×1; write 2×2 | 2 | `int16_t` **slot** | `field_0x000c` **slot** | observed accesses |
 | `0x000e` | 2 | read 2×1; write 2×2 | 2 | `int16_t` **slot** | `field_0x000e` **slot** | observed accesses |
@@ -85,9 +94,9 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class AudioClipEduAttacher {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
-    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses
-    int32_t field_0x0006;  // +0x6, 4 bytes, observed accesses
+    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses; EnigmaXML eldur
+    int16_t field_0x0004;  // +0x4, 2 bytes, observed accesses; EnigmaXML repeatPass
+    int32_t field_0x0006;  // +0x6, 4 bytes, observed accesses; EnigmaXML audioClipID
     int16_t field_0x000a;  // +0xa, 2 bytes, observed accesses
     int16_t field_0x000c;  // +0xc, 2 bytes, observed accesses
     int16_t field_0x000e;  // +0xe, 2 bytes, observed accesses

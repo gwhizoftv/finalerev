@@ -16,16 +16,23 @@
 | Declared in the header | 7 functions; 0 commented out with a reason | |
 | Fields | 4 written in the header | loads and stores through the first argument in this class's functions |
 | Static members | 2 | data placement |
-| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+| Annotations applied | 4 | [annotations.tsv](../../../classes/annotations.tsv) |
 
 Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+**Notes from annotations.**
+
+- field 0x0000 type: `int64_t` — Stored by SHAPEDATA::SetData; see docs/enigmaxml-fields/SHAPEDATA.CreateMarkupMap.md
+- field 0x0000 xml: `data` — Stored by SHAPEDATA::SetData; see docs/enigmaxml-fields/SHAPEDATA.CreateMarkupMap.md
+- field 0x0008 type: `int32_t` — Stored by SHAPEDATA::SetData; see docs/enigmaxml-fields/SHAPEDATA.CreateMarkupMap.md
+- field 0x0008 xml: `data` — Stored by SHAPEDATA::SetData; see docs/enigmaxml-fields/SHAPEDATA.CreateMarkupMap.md
 
 ## Fields
 
 | Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
 | ---: | ---: | --- | ---: | --- | --- | --- |
-| `0x0000` | 8 | read 8×1; write 8×1 | 1 | `int64_t` **slot** | `field_0x0000` **slot** | observed accesses |
-| `0x0008` | 4 | read 4×1; write 4×1 | 1 | `int32_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0000` | 8 | read 8×1; write 8×1 | 1 | `int64_t` | `field_0x0000` **slot** | observed accesses; EnigmaXML `data` |
+| `0x0008` | 4 | read 4×1; write 4×1 | 1 | `int32_t` | `field_0x0008` **slot** | observed accesses; EnigmaXML `data` |
 | `0x0068` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0068` **slot** | observed accesses |
 | `0x0084` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0084` **slot** | observed accesses |
 
@@ -66,8 +73,8 @@ Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block beco
 class SHAPEDATA {
 public:
     // Fields at their observed offsets (placeholders unless annotated).
-    int64_t field_0x0000;  // +0x0, 8 bytes, observed accesses
-    int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses
+    int64_t field_0x0000;  // +0x0, 8 bytes, observed accesses; EnigmaXML data
+    int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses; EnigmaXML data
     uint8_t unknown_0x000c[92];
     int32_t field_0x0068;  // +0x68, 4 bytes, observed accesses
     uint8_t unknown_0x006c[24];
