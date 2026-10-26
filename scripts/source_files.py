@@ -393,6 +393,12 @@ def render_index(prose, functions, ranges, units, stabs="", analysis=None, signa
 
 
 def generate():
+    context = build_all()
+    return context["index"], context["pages"], context["class_files"]
+
+
+def build_all():
+    """Every model and page built from the pinned binary, for this module and scripts/call_graph.py."""
     from source_data import Analysis, disassemble  # these import this module's helpers
     from source_signatures import CLASSES, LAYOUTS, Signatures
     text_start, text_end, starts, symbols, stabs, path = read_binary()
@@ -415,9 +421,12 @@ def generate():
     pages.update(paginate(CLASSES, "Objective-C classes", head, [("Classes", [], [], signatures.classes_blocks())]))
     from source_classes import CLASS_INDEX, Classes, Emitter, Pages
     model = Classes(functions, ranges, analysis, signatures, disassembly, path)
+    emitter = Emitter(model)
     class_prose = CLASS_INDEX.read_text().split(MARKER_CLASSES, 1)[0] if CLASS_INDEX.is_file() else "# Classes\n"
-    class_files = Pages(model, Emitter(model)).files(class_prose)
-    return index, pages, class_files
+    class_files = Pages(model, emitter).files(class_prose)
+    return {"index": index, "pages": pages, "class_files": class_files, "functions": functions, "ranges": ranges,
+            "symbols": symbols, "analysis": analysis, "signatures": signatures, "model": model, "emitter": emitter,
+            "disassembly": disassembly, "path": path, "text": (text_start, text_end)}
 
 
 def table_rows(text, header, required=True):

@@ -1,0 +1,148 @@
+{
+ "binary": {
+  "description": "Finale 27.4.1.146 arm64 analysis copy",
+  "location": "$FINALE_ANALYSIS_EXECUTABLE",
+  "sha256": "ae22f1b3604de365256a2e932a3309a06216421ac7975906facc48da952aec8c",
+  "sha256_verified_before_extraction": true
+ },
+ "commands": [
+  "scripts/finale-env.sh python3 scripts/call_graph.py --write",
+  "otool -l <binary>",
+  "dyld_info -function_starts <binary>",
+  "nm -mU <binary> | xcrun llvm-cxxfilt",
+  "nm -ap <binary>",
+  "xcrun llvm-objdump -d --no-show-raw-insn <binary>",
+  "xcrun llvm-objdump --macho --rebase|--bind|--weak-bind|--lazy-bind|--unwind-info <binary>",
+  "otool -oV <binary>",
+  "dot -Tsvg examples/<view>.dot"
+ ],
+ "counts": {
+  "distinct_resolved_pairs": 182271,
+  "edges": 372098,
+  "edges_by_kind": {
+   "candidate": 31320,
+   "direct-call": 305997,
+   "provider-untyped": 0,
+   "resolved-indirect-call": 220,
+   "tail-call": 12952,
+   "unresolved": 21609
+  },
+  "functions": 50177,
+  "import_stubs": 915,
+  "jump_table_branches_excluded": 1167,
+  "self_call_sites": 290
+ },
+ "coverage": {
+  "analyzed": 50177,
+  "failed": 0,
+  "limits": [
+   "Calls through registers are resolved only for constants and loaded pointers traced within one function; vtable and other computed calls stay unresolved.",
+   "Calls from import stubs and dyld are not analyzed; imports are leaf targets.",
+   "Objective-C message sends are calls to the objc_msgSend import; selectors are not turned into target methods."
+  ],
+  "unanalyzed": 0,
+  "unmatched": 0,
+  "unresolved_call_sites": 21609
+ },
+ "docs_baseline": "f799e14a80c0b26f578e554945c9aebe1392ec53",
+ "evidence": [
+  {
+   "bytes": 148308227,
+   "command": "xcrun llvm-objdump -d --no-show-raw-insn <binary>",
+   "path": "evidence/issue-33/llvm-objdump-disassembly.txt",
+   "root": "$FINALEREV_WORK",
+   "sha256": "4c1a9f95378a21ac8f647abd9af2f1bd16ca16f7fa19f7dac59ddcece660ac5d"
+  },
+  {
+   "bytes": 41856,
+   "path": "evidence/issue-33/graphml-xsd/graphml.xsd",
+   "root": "$FINALEREV_WORK",
+   "sha256": "a8b45325e88a6e62070c7b454124e3a440ed66a85ee9f07bdfb874c98420ba94",
+   "source": "https://github.com/jgrapht/jgrapht/tree/e35872f77d6372356ffcf59430e1a36c3a8e7466/jgrapht-io/src/main/resources (graphml.graphdrawing.org served an out-of-service page on 2026-10-26)"
+  },
+  {
+   "bytes": 1467,
+   "path": "evidence/issue-33/graphml-xsd/xlink.xsd",
+   "root": "$FINALEREV_WORK",
+   "sha256": "c88c96b21a2f22450618a98f1f6e84b7c7740a54aff83f287958d03bec16431e",
+   "source": "https://github.com/jgrapht/jgrapht/tree/e35872f77d6372356ffcf59430e1a36c3a8e7466/jgrapht-io/src/main/resources (graphml.graphdrawing.org served an out-of-service page on 2026-10-26)"
+  },
+  {
+   "bytes": 70077170,
+   "note": "uncompressed copy used for validation",
+   "path": "evidence/issue-33/finale.graphml",
+   "root": "$FINALEREV_WORK",
+   "sha256": "71d611665dd95abb5e8c00e97434fb61c152721a974e62f50273ccfda91d1e22"
+  }
+ ],
+ "generated_at": "2026-10-26T19:31:24Z",
+ "generated_from_commit": "f799e14a80c0b26f578e554945c9aebe1392ec53",
+ "issue": "https://github.com/gwhizoftv/finalerev/issues/33",
+ "outputs": {
+  "README.md": {
+   "bytes": 17146,
+   "sha256": "c775b711c68c7af3e77102c4237bd06f882a2f3b0ad92e5745febc46bd244658"
+  },
+  "class-records.json": {
+   "bytes": 4895729,
+   "sha256": "fc02810c1e57e411f9b2b27361e693da18f6b8185fd563f8ed383f307a12a1e8"
+  },
+  "edges.tsv": {
+   "bytes": 28064972,
+   "sha256": "2df2cf1398b43cdcbb952da5ca180f528dd85b95a3e7fc06bfa45f0d55115191"
+  },
+  "examples/entry-load-and-save.dot": {
+   "bytes": 1587,
+   "sha256": "61d92f1aefc57f106e840d11ae90c6b8876cf1921df947b94872cc95f0dc218d"
+  },
+  "examples/entry-load-and-save.svg": {
+   "bytes": 9445,
+   "sha256": "2d3a1340eed80f042121cd345a934b9be26950dc05ff6ad8ebf78be15405f057"
+  },
+  "examples/midiqueue.dot": {
+   "bytes": 2573,
+   "sha256": "4dd80aad9c12290934146da18e018287589895a3eb68ea35ce19a3fa2144fa9a"
+  },
+  "examples/midiqueue.svg": {
+   "bytes": 15348,
+   "sha256": "32e23da0997328493527c414e2cae1ffe960bf9593a00556dc7e8f92f1debbf2"
+  },
+  "finale.graphml.gz": {
+   "bytes": 3958962,
+   "sha256": "31a165e6e75510d3390805296ee81d248c55f49d7142c6963bf81904d99c606e",
+   "uncompressed_bytes": 70077170,
+   "uncompressed_sha256": "71d611665dd95abb5e8c00e97434fb61c152721a974e62f50273ccfda91d1e22"
+  },
+  "functions.tsv": {
+   "bytes": 11954828,
+   "sha256": "aa1e69558ac3b9b9b4f08c0f8a97226d9b6c4e2e151aa51804fae75c2bbfc87a"
+  }
+ },
+ "tools": {
+  "clang": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "dyld_info": "macOS dyld_info",
+  "graphviz": "dot - graphviz version 16.1.0 (20260904.0139)",
+  "llvm-objdump": "Apple LLVM version 21.0.0",
+  "nm": "llvm-nm, compatible with GNU nm",
+  "otool": "Xcode otool (xcrun --find otool)",
+  "python": "3.13.7",
+  "xmllint": "xmllint: using libxml version 20913"
+ },
+ "validation": {
+  "networkx": {
+   "command": "read_graphml(force_multigraph=True) in $FINALEREV_TOOLS/callgraph-venv",
+   "edges": 372098,
+   "error": null,
+   "exit_status": 0,
+   "nodes": 51093,
+   "refreshMarkers_aliases": 2,
+   "setPlaybackLatency_to_refreshMarkers_edges": 2,
+   "version": "3.4.2"
+  },
+  "xmllint": {
+   "command": "xmllint --noout --huge --schema $FINALEREV_WORK/evidence/issue-33/graphml-xsd/graphml.xsd finale.graphml",
+   "exit_status": 0,
+   "result": "$FINALEREV_WORK/evidence/issue-33/finale.graphml validates"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+digraph "MIDIQUEUE" {
+  rankdir=LR;
+  node [shape=box, fontname="Helvetica", fontsize=10];
+  edge [fontname="Helvetica", fontsize=9];
+  "0x1000d2fd8" [label="SetPlaybackLatency(float)\n0x1000d2fd8"];
+  "0x1002713f4" [label="emidi::MIDIQUEUE::setPlaybackLatency(double)\n0x1002713f4\nclass emidi::MIDIQUEUE\nstores its argument: the double argument is stored at this+0xa0; the member name and the latency units are unknown\nmutex member: a std::mutex at this+0x48; the member name is unknown", style=filled, fillcolor="#e8f0fe"];
+  "0x10027145c" [label="void emidi::MIDIQUEUE::refreshMarkers<std::map<int, emidi::… (+1 alias)\n0x10027145c\nclass emidi::MIDIQUEUE", style=filled, fillcolor="#e8f0fe"];
+  "0x1002715c8" [label="emidi::MIDIQUEUE::addMeasureMarkerFromPacket(emidi::MIDIPAC…\n0x1002715c8\nclass emidi::MIDIQUEUE"];
+  "0x100271688" [label="emidi::MIDIQUEUE::addTempoChangeFromPacket(emidi::MIDIPACKE…\n0x100271688\nclass emidi::MIDIQUEUE"];
+  "0x10027199c" [label="std::map<int, emidi::MIDIPACKET, std::less<int>, std::alloc… (+1 alias)\n0x10027199c\nclass emidi::MIDIQUEUE"];
+  "0x100271ae4" [label="std::__tree<ProcessObserver*, std::less<ProcessObserver*>, … (+8 aliases)\n0x100271ae4"];
+  "0x100b26ee0" [label="import __Unwind_Resume\n0x100b26ee0", style=dashed];
+  "0x100b27360" [label="import __ZNSt3__15mutex4lockEv\n0x100b27360", style=dashed];
+  "0x100b2736c" [label="import __ZNSt3__15mutex6unlockEv\n0x100b2736c", style=dashed];
+  "0x1000d2fd8" -> "0x1002713f4" [label="0x1000d3008 direct-call"];
+  "0x1000d2fd8" -> "0x1002713f4" [label="0x1000d3014 direct-call"];
+  "0x1000d2fd8" -> "0x1002713f4" [label="0x1000d3020 direct-call"];
+  "0x1000d2fd8" -> "0x1002713f4" [label="0x1000d302c direct-call"];
+  "0x1000d2fd8" -> "0x1002713f4" [label="0x1000d3038 direct-call"];
+  "0x1000d2fd8" -> "0x1002713f4" [label="0x1000d3050 tail-call", style=dashed];
+  "0x1002713f4" -> "0x100b27360" [label="0x100271414 direct-call"];
+  "0x1002713f4" -> "0x10027145c" [label="0x100271424 direct-call"];
+  "0x1002713f4" -> "0x10027145c" [label="0x100271430 direct-call"];
+  "0x1002713f4" -> "0x100b2736c" [label="0x100271444 tail-call", style=dashed];
+  "0x1002713f4" -> "0x100b2736c" [label="0x100271450 direct-call"];
+  "0x1002713f4" -> "0x100b26ee0" [label="0x100271458 direct-call"];
+  "0x10027145c" -> "0x10027199c" [label="0x10027146c direct-call"];
+  "0x10027145c" -> "0x100271ae4" [label="0x100271484 direct-call"];
+  "0x1002715c8" -> "0x10027145c" [label="0x100271654 direct-call"];
+  "0x100271688" -> "0x10027145c" [label="0x1002716ec direct-call"];
+}
