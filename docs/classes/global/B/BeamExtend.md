@@ -1,10 +1,14 @@
 # `BeamExtend`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 36 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 124 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,44 +31,44 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001eab7c` | `BeamExtend::LoadMask(BeamExtend&, short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001eac2c` | `BeamExtend::GetBeamExtendSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001eac98` | `BeamExtend::SetX3Disp(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001eaccc` | `BeamExtend::SetX4Disp(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001ead00` | `BeamExtend::SetDo8th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001ead2c` | `BeamExtend::SetDo16th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001ead58` | `BeamExtend::SetDo32nd(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001ead84` | `BeamExtend::SetDo64th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001eadb0` | `BeamExtend::SetDo128th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001eaddc` | `BeamExtend::SetDo256th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001eae08` | `BeamExtend::SetDo512th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001eae34` | `BeamExtend::SetDo1024th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001eae60` | `BeamExtend::SetDo2048th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001eae8c` | `BeamExtend::SetDo4096th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001eaeb8` | `BeamExtend::SetExtBeyond8th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001eaee4` | `BeamExtend::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001eb3bc` | `BeamExtend::CreateBeamExtend(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001eb568` | `BeamExtend::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x1001eb5d4` | `BeamExtend::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) |
-| `0x100647998` | `BeamExtend::LoadBeamExtend(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x1006479d8` | `BeamExtend::LoadBeamExtendPart(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647a0c` | `BeamExtend::IsValidTag(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647a1c` | `BeamExtend::SaveBeamExtend(short, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647a30` | `BeamExtend::SaveBeamExtendPart(short, int, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647bf8` | `BeamExtend::SetLinkState(short, int, SET_LINK_STATE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647d10` | `BeamExtend::GetLinkState(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647dbc` | `BeamExtend::Sweep(short, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647e38` | `BeamExtend::SweepBack(short, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647eb4` | `BeamExtend::Exists(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647ed4` | `BeamExtend::Delete(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647ef8` | `BeamExtend::FX_LoadEData(unsigned int, EDataID const&, void*, int const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100647fec` | `BeamExtend::FX_SaveEData(unsigned int, EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x10064808c` | `BeamExtend::FX_CreateEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x1006480f0` | `BeamExtend::FX_DeleteEData(unsigned int, EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x10064816c` | `BeamExtend::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x1006481f0` | `BeamExtend::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001eab7c` | `BeamExtend::LoadMask(BeamExtend&, short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001eac2c` | `BeamExtend::GetBeamExtendSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001eac98` | `BeamExtend::SetX3Disp(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001eaccc` | `BeamExtend::SetX4Disp(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001ead00` | `BeamExtend::SetDo8th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001ead2c` | `BeamExtend::SetDo16th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001ead58` | `BeamExtend::SetDo32nd(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001ead84` | `BeamExtend::SetDo64th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001eadb0` | `BeamExtend::SetDo128th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001eaddc` | `BeamExtend::SetDo256th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001eae08` | `BeamExtend::SetDo512th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001eae34` | `BeamExtend::SetDo1024th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001eae60` | `BeamExtend::SetDo2048th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001eae8c` | `BeamExtend::SetDo4096th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001eaeb8` | `BeamExtend::SetExtBeyond8th(BeamExtend&, BeamExtend&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001eaee4` | `BeamExtend::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001eb3bc` | `BeamExtend::CreateBeamExtend(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001eb568` | `BeamExtend::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x1001eb5d4` | `BeamExtend::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [111](../../../source-files/111-BeamMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:111` |
+| `0x100647998` | `BeamExtend::LoadBeamExtend(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x1006479d8` | `BeamExtend::LoadBeamExtendPart(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647a0c` | `BeamExtend::IsValidTag(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647a1c` | `BeamExtend::SaveBeamExtend(short, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647a30` | `BeamExtend::SaveBeamExtendPart(short, int, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647bf8` | `BeamExtend::SetLinkState(short, int, SET_LINK_STATE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647d10` | `BeamExtend::GetLinkState(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647dbc` | `BeamExtend::Sweep(short, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647e38` | `BeamExtend::SweepBack(short, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647eb4` | `BeamExtend::Exists(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647ed4` | `BeamExtend::Delete(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647ef8` | `BeamExtend::FX_LoadEData(unsigned int, EDataID const&, void*, int const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100647fec` | `BeamExtend::FX_SaveEData(unsigned int, EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x10064808c` | `BeamExtend::FX_CreateEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x1006480f0` | `BeamExtend::FX_DeleteEData(unsigned int, EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x10064816c` | `BeamExtend::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x1006481f0` | `BeamExtend::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
 
 ## Static members
 

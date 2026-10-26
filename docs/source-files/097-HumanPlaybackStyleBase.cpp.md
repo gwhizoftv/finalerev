@@ -1,5 +1,7 @@
 # HumanPlaybackStyleBase.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 97 of 635 · previous: [StaffOptions.cpp](096-StaffOptions.cpp.md) · next: [IGRSMACH.CPP](098-IGRSMACH.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 14 (14 names) |
 | Static initializer | `__GLOBAL__sub_I_HumanPlaybackStyleBase.cpp` at `0x1001c0540`, 1,692 bytes |
 | Types | static initializer 1, constructor 1, destructor 3, method 8, C function 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 14 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 12, file-local 2 |
 | Main owners | `fcdlg::HumanPlaybackStyleBase` 12, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,22 +26,22 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1001bf844` | 96 | constructor | hidden | `fcdlg::HumanPlaybackStyleBase::HumanPlaybackStyleBase(unsigned int, EWND)` | none (constructor) | 1. `unsigned int`<br>2. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x1001bf8a4` | 48 | destructor | hidden | `fcdlg::HumanPlaybackStyleBase::~HumanPlaybackStyleBase()` | none (destructor) | none |
-| `0x1001bf8d4` | 48 | destructor | hidden | `fcdlg::HumanPlaybackStyleBase::~HumanPlaybackStyleBase()` | none (destructor) | none |
-| `0x1001bf904` | 52 | destructor | hidden | `fcdlg::HumanPlaybackStyleBase::~HumanPlaybackStyleBase()` | none (destructor) | none |
-| `0x1001bf938` | 152 | method | hidden | `fcdlg::HumanPlaybackStyleBase::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x1001bf9d0` | 172 | method | hidden | `fcdlg::HumanPlaybackStyleBase::SetupLongShortRadios()` | — | none |
-| `0x1001bfa7c` | 112 | method | hidden | `fcdlg::HumanPlaybackStyleBase::UpdateSliderValues(short, short)` | — | 1. `short`<br>2. `short` |
-| `0x1001bfaec` | 8 | method | hidden | `fcdlg::HumanPlaybackStyleBase::OnInitDialog()` | — | none |
-| `0x1001bfaf4` | 100 | method | hidden | `fcdlg::HumanPlaybackStyleBase::OnOK()` | — | none |
-| `0x1001bfb58` | 100 | method | hidden | `fcdlg::HumanPlaybackStyleBase::OnCancel()` | — | none |
-| `0x1001bfbbc` | 1,344 | method | hidden | `fcdlg::HumanPlaybackStyleBase::SetupDialog()` | — | none |
-| `0x1001c00fc` | 1,036 | method | hidden | `fcdlg::HumanPlaybackStyleBase::UpdateCustomHP()` | — | none |
-| `0x1001c0508` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — |
-| `0x1001c0540` | 1,692 | static initializer | file-local | `__GLOBAL__sub_I_HumanPlaybackStyleBase.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001bf844` | 96 | constructor | hidden | `fcdlg::HumanPlaybackStyleBase::HumanPlaybackStyleBase(unsigned int, EWND)` | none (constructor) | 1. `unsigned int`<br>2. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bf8a4` | 48 | destructor | hidden | `fcdlg::HumanPlaybackStyleBase::~HumanPlaybackStyleBase()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bf8d4` | 48 | destructor | hidden | `fcdlg::HumanPlaybackStyleBase::~HumanPlaybackStyleBase()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bf904` | 52 | destructor | hidden | `fcdlg::HumanPlaybackStyleBase::~HumanPlaybackStyleBase()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bf938` | 152 | method | hidden | `fcdlg::HumanPlaybackStyleBase::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bf9d0` | 172 | method | hidden | `fcdlg::HumanPlaybackStyleBase::SetupLongShortRadios()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bfa7c` | 112 | method | hidden | `fcdlg::HumanPlaybackStyleBase::UpdateSliderValues(short, short)` | — | 1. `short`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bfaec` | 8 | method | hidden | `fcdlg::HumanPlaybackStyleBase::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bfaf4` | 100 | method | hidden | `fcdlg::HumanPlaybackStyleBase::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bfb58` | 100 | method | hidden | `fcdlg::HumanPlaybackStyleBase::OnCancel()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001bfbbc` | 1,344 | method | hidden | `fcdlg::HumanPlaybackStyleBase::SetupDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001c00fc` | 1,036 | method | hidden | `fcdlg::HumanPlaybackStyleBase::UpdateCustomHP()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001c0508` | 56 | C function | file-local | `___cxx_global_array_dtor` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:97` |
+| `0x1001c0540` | 1,692 | static initializer | file-local | `__GLOBAL__sub_I_HumanPlaybackStyleBase.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:97` |
 
 ## Data in binary order
 

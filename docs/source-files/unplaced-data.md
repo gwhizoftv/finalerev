@@ -1,5 +1,7 @@
 # Data not placed in a file
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md#data)
 
 993 named data objects could not be placed: each lies between data of two different ranges, or beyond the last placed data of its section. 942 Objective-C metadata symbols whose class has no methods in the binary are counted only.

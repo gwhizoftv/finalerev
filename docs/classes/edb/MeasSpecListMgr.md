@@ -1,10 +1,14 @@
 # `edb::MeasSpecListMgr`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 34, destructor 2, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028dcbb0`, 26 slots in its first group | decoded vtable |
 | Base classes | `edb::OtherRecMgr` (public) | typeinfo |
@@ -49,44 +53,44 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10028ca58` | `edb::MeasSpecListMgr::GetOtherRecMgrName() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028ca6c` | `edb::MeasSpecListMgr::GetOtherRecMgrID() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028ca74` | `edb::MeasSpecListMgr::finishCmpProc(edb::OtherUndoRecord const&, edb::OtherUndoRecord const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028ca94` | `edb::MeasSpecListMgr::CountMeasures() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028cacc` | `edb::MeasSpecListMgr::GetBase()` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028cadc` | `edb::MeasSpecListMgr::GetBase() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028caec` | `edb::MeasSpecListMgr::operator=(edb::MeasSpecListMgr const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028cb48` | `edb::MeasSpecListMgr::NextOtherPre2007(edb::OtherRecPre2007&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028cc30` | `edb::MeasSpecListMgr::NextOther(edb::OtherRec&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028cd6c` | `edb::MeasSpecListMgr::NextOtherKey(edb::eOtherKey&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028ce58` | `edb::MeasSpecListMgr::PrevOther(edb::OtherRec&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028cf90` | `edb::MeasSpecListMgr::LoadOtherRec(edb::OtherRec&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028d050` | `edb::MeasSpecListMgr::HasData() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028d084` | `edb::MeasSpecListMgr::ConvertOtherWordOrder(edb::OtherRec&, FinVersion const&, FinVersion const&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028d170` | `edb::MeasSpecListMgr::SweepOthers(unsigned short, short, edb::eOtherKey&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028d1d4` | `edb::MeasSpecListMgr::SweepOthersBack(unsigned short, short, edb::eOtherKey&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028d20c` | `edb::MeasSpecListMgr::UndoSystem_CreateOther(edb::eOtherKey const&, bool, edb::UndoBuffer const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028d344` | `edb::MeasSpecListMgr::UndoSystem_SaveOther(edb::eOtherKey const&, bool, edb::UndoBuffer const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028d3b4` | `edb::MeasSpecListMgr::UndoSystem_DeleteOther(edb::eOtherKey const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028d450` | `edb::MeasSpecListMgr::GetDataPtr(unsigned short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028d49c` | `edb::MeasSpecListMgr::GetDataPtr(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028d624` | `edb::MeasSpecListMgr::LoadMeasSpec(short, MeasSpecData&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028d638` | `edb::MeasSpecListMgr::LoadMeasSpec(short, short, MeasSpecData&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028d7f8` | `edb::MeasSpecListMgr::SaveMeasSpec(short, short, MeasSpecData const&, edb::UndoTransactionList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028dbb0` | `edb::MeasSpecListMgr::doSaveMeasSpec(short, short, MeasSpecData const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028ddd4` | `edb::MeasSpecListMgr::CreateMeasSpec(MeasSpecData const&, short, edb::UndoTransactionList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028dfc0` | `edb::MeasSpecListMgr::InsertMeasSpec(short, MeasSpecData const*, edb::UndoTransactionList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028e50c` | `edb::MeasSpecListMgr::DeleteMeasSpec(short, edb::UndoTransactionList*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028e8d8` | `edb::MeasSpecListMgr::CopyMeasSpec(short, short, edb::UndoTransactionList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028ea98` | `edb::MeasSpecListMgr::ExtractOthersToPart(short, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028ec1c` | `edb::MeasSpecListMgr::GetSize() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028ec3c` | `edb::MeasSpecListMgr::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028ec44` | `edb::MeasSpecListMgr::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028ec4c` | `edb::MeasSpecListMgr::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028ec54` | `edb::MeasSpecListMgr::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x10028f30c` | `edb::MeasSpecListMgr::~MeasSpecListMgr()` | destructor | none | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10028ca58` | `edb::MeasSpecListMgr::GetOtherRecMgrName() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028ca6c` | `edb::MeasSpecListMgr::GetOtherRecMgrID() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028ca74` | `edb::MeasSpecListMgr::finishCmpProc(edb::OtherUndoRecord const&, edb::OtherUndoRecord const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028ca94` | `edb::MeasSpecListMgr::CountMeasures() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028cacc` | `edb::MeasSpecListMgr::GetBase()` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028cadc` | `edb::MeasSpecListMgr::GetBase() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028caec` | `edb::MeasSpecListMgr::operator=(edb::MeasSpecListMgr const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028cb48` | `edb::MeasSpecListMgr::NextOtherPre2007(edb::OtherRecPre2007&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028cc30` | `edb::MeasSpecListMgr::NextOther(edb::OtherRec&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028cd6c` | `edb::MeasSpecListMgr::NextOtherKey(edb::eOtherKey&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028ce58` | `edb::MeasSpecListMgr::PrevOther(edb::OtherRec&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028cf90` | `edb::MeasSpecListMgr::LoadOtherRec(edb::OtherRec&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028d050` | `edb::MeasSpecListMgr::HasData() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028d084` | `edb::MeasSpecListMgr::ConvertOtherWordOrder(edb::OtherRec&, FinVersion const&, FinVersion const&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028d170` | `edb::MeasSpecListMgr::SweepOthers(unsigned short, short, edb::eOtherKey&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028d1d4` | `edb::MeasSpecListMgr::SweepOthersBack(unsigned short, short, edb::eOtherKey&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028d20c` | `edb::MeasSpecListMgr::UndoSystem_CreateOther(edb::eOtherKey const&, bool, edb::UndoBuffer const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028d344` | `edb::MeasSpecListMgr::UndoSystem_SaveOther(edb::eOtherKey const&, bool, edb::UndoBuffer const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028d3b4` | `edb::MeasSpecListMgr::UndoSystem_DeleteOther(edb::eOtherKey const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028d450` | `edb::MeasSpecListMgr::GetDataPtr(unsigned short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028d49c` | `edb::MeasSpecListMgr::GetDataPtr(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028d624` | `edb::MeasSpecListMgr::LoadMeasSpec(short, MeasSpecData&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028d638` | `edb::MeasSpecListMgr::LoadMeasSpec(short, short, MeasSpecData&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028d7f8` | `edb::MeasSpecListMgr::SaveMeasSpec(short, short, MeasSpecData const&, edb::UndoTransactionList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028dbb0` | `edb::MeasSpecListMgr::doSaveMeasSpec(short, short, MeasSpecData const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028ddd4` | `edb::MeasSpecListMgr::CreateMeasSpec(MeasSpecData const&, short, edb::UndoTransactionList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028dfc0` | `edb::MeasSpecListMgr::InsertMeasSpec(short, MeasSpecData const*, edb::UndoTransactionList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028e50c` | `edb::MeasSpecListMgr::DeleteMeasSpec(short, edb::UndoTransactionList*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028e8d8` | `edb::MeasSpecListMgr::CopyMeasSpec(short, short, edb::UndoTransactionList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028ea98` | `edb::MeasSpecListMgr::ExtractOthersToPart(short, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028ec1c` | `edb::MeasSpecListMgr::GetSize() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028ec3c` | `edb::MeasSpecListMgr::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028ec44` | `edb::MeasSpecListMgr::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028ec4c` | `edb::MeasSpecListMgr::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028ec54` | `edb::MeasSpecListMgr::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x10028f30c` | `edb::MeasSpecListMgr::~MeasSpecListMgr()` | destructor | none | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
 
 <a id="header"></a>
 

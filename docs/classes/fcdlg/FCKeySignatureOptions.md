@@ -1,10 +1,14 @@
 # `fcdlg::FCKeySignatureOptions`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 128 bytes | |
 | Polymorphic | yes: vtable `0x1028f9bb8`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -128,20 +132,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006b58d0` | `fcdlg::FCKeySignatureOptions::FCKeySignatureOptions()` | constructor | none | none | [395](../../source-files/395-keysigoptions.cpp.md) |
-| `0x1006b5950` | `fcdlg::FCKeySignatureOptions::LoadKeySigSettings()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) |
-| `0x1006b5cc0` | `fcdlg::FCKeySignatureOptions::~FCKeySignatureOptions()` | destructor | none | none | [395](../../source-files/395-keysigoptions.cpp.md) |
-| `0x1006b5d2c` | `fcdlg::FCKeySignatureOptions::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [395](../../source-files/395-keysigoptions.cpp.md) |
-| `0x1006b5d30` | `fcdlg::FCKeySignatureOptions::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [395](../../source-files/395-keysigoptions.cpp.md) |
-| `0x1006b5d9c` | `fcdlg::FCKeySignatureOptions::OnSelectMusicCharacter()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) |
-| `0x1006b5eec` | `fcdlg::FCKeySignatureOptions::OnKillActive()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) |
-| `0x1006b607c` | `fcdlg::FCKeySignatureOptions::OnOK()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) |
-| `0x1006b647c` | `fcdlg::FCKeySignatureOptions::OnSetActive()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) |
-| `0x1006b664c` | `fcdlg::FCKeySignatureOptions::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) |
-| `0x1006b6654` | `fcdlg::FCKeySignatureOptions::OnValueModified()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) |
-| `0x1006b6708` | `fcdlg::FCKeySignatureOptions::LoadSettings()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006b58d0` | `fcdlg::FCKeySignatureOptions::FCKeySignatureOptions()` | constructor | none | none | [395](../../source-files/395-keysigoptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:395` |
+| `0x1006b5950` | `fcdlg::FCKeySignatureOptions::LoadKeySigSettings()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:395` |
+| `0x1006b5cc0` | `fcdlg::FCKeySignatureOptions::~FCKeySignatureOptions()` | destructor | none | none | [395](../../source-files/395-keysigoptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:395` |
+| `0x1006b5d2c` | `fcdlg::FCKeySignatureOptions::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [395](../../source-files/395-keysigoptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:395` |
+| `0x1006b5d30` | `fcdlg::FCKeySignatureOptions::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [395](../../source-files/395-keysigoptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:395` |
+| `0x1006b5d9c` | `fcdlg::FCKeySignatureOptions::OnSelectMusicCharacter()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:395` |
+| `0x1006b5eec` | `fcdlg::FCKeySignatureOptions::OnKillActive()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:395` |
+| `0x1006b607c` | `fcdlg::FCKeySignatureOptions::OnOK()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:395` |
+| `0x1006b647c` | `fcdlg::FCKeySignatureOptions::OnSetActive()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:395` |
+| `0x1006b664c` | `fcdlg::FCKeySignatureOptions::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:395` |
+| `0x1006b6654` | `fcdlg::FCKeySignatureOptions::OnValueModified()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:395` |
+| `0x1006b6708` | `fcdlg::FCKeySignatureOptions::LoadSettings()` | method | `unknown_return_t` **slot** | none | [395](../../source-files/395-keysigoptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:395` |
 
 <a id="header"></a>
 

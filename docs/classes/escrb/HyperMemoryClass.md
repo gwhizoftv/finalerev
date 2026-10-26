@@ -1,10 +1,14 @@
 # `escrb::HyperMemoryClass`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 64 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,12 +33,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100204e40` | `escrb::HyperMemoryClass::~HyperMemoryClass()` | destructor | none | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100207d28` | `escrb::HyperMemoryClass::InitHyperRecordChannels()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100208894` | `escrb::HyperMemoryClass::AllocHyperMemory()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100208960` | `escrb::HyperMemoryClass::ReleaseHyperMemory()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100204e40` | `escrb::HyperMemoryClass::~HyperMemoryClass()` | destructor | none | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100207d28` | `escrb::HyperMemoryClass::InitHyperRecordChannels()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100208894` | `escrb::HyperMemoryClass::AllocHyperMemory()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100208960` | `escrb::HyperMemoryClass::ReleaseHyperMemory()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
 
 <a id="header"></a>
 

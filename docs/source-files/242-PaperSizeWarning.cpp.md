@@ -1,5 +1,7 @@
 # PaperSizeWarning.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 242 of 635 · previous: [LAYERS.CPP](241-LAYERS.CPP.md) · next: [FretInstMarkup.cpp](243-FretInstMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 8 (8 names) |
 | Static initializer | `__GLOBAL__sub_I_PaperSizeWarning.cpp` at `0x10042cee4`, 536 bytes |
 | Types | static initializer 1, constructor 1, method 1, namespace function 1, C++ function 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 8 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 5, file-local 3 |
 | Main owners | (unqualified) 5, `FinalePaperSizeWarningTest` 2, `edlg` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,16 +26,16 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10042c594` | 12 | C++ function | hidden | `GetShowPaperSizeWarning()` | — | none |
-| `0x10042c5a0` | 12 | C++ function | hidden | `SetShowPaperSizeWarning(bool)` | — | 1. `bool` |
-| `0x10042c5ac` | 216 | C++ function | hidden | `DoPaperSizeWarning(PrinterPaperDims const&)` | — | 1. `PrinterPaperDims const&` (layout: [PrinterPaperDims](record-layouts.md#layout-PrinterPaperDims)) |
-| `0x10042c684` | 236 | C++ function | file-local | `PageMatchesPaperSize(double, double, PrinterPaperDims const&, bool*)` | — | 1. `double`<br>2. `double`<br>3. `PrinterPaperDims const&` (layout: [PrinterPaperDims](record-layouts.md#layout-PrinterPaperDims))<br>4. `bool*` |
-| `0x10042c770` | 1,576 | method | hidden | `FinalePaperSizeWarningTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x10042cd98` | 108 | constructor | hidden | `FinalePaperSizeWarningTest::FinalePaperSizeWarningTest()` | none (constructor) | none |
-| `0x10042ce04` | 224 | namespace function | file-local | `edlg::PaperSizeWarningProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x10042cee4` | 536 | static initializer | file-local | `__GLOBAL__sub_I_PaperSizeWarning.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10042c594` | 12 | C++ function | hidden | `GetShowPaperSizeWarning()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:242` |
+| `0x10042c5a0` | 12 | C++ function | hidden | `SetShowPaperSizeWarning(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:242` |
+| `0x10042c5ac` | 216 | C++ function | hidden | `DoPaperSizeWarning(PrinterPaperDims const&)` | — | 1. `PrinterPaperDims const&` (layout: [PrinterPaperDims](record-layouts.md#layout-PrinterPaperDims)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:242` |
+| `0x10042c684` | 236 | C++ function | file-local | `PageMatchesPaperSize(double, double, PrinterPaperDims const&, bool*)` | — | 1. `double`<br>2. `double`<br>3. `PrinterPaperDims const&` (layout: [PrinterPaperDims](record-layouts.md#layout-PrinterPaperDims))<br>4. `bool*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:242` |
+| `0x10042c770` | 1,576 | method | hidden | `FinalePaperSizeWarningTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:242` |
+| `0x10042cd98` | 108 | constructor | hidden | `FinalePaperSizeWarningTest::FinalePaperSizeWarningTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:242` |
+| `0x10042ce04` | 224 | namespace function | file-local | `edlg::PaperSizeWarningProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:242` |
+| `0x10042cee4` | 536 | static initializer | file-local | `__GLOBAL__sub_I_PaperSizeWarning.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:242` |
 
 ## Data in binary order
 

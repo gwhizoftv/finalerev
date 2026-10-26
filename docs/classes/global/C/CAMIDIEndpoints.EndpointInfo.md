@@ -1,10 +1,14 @@
 # `CAMIDIEndpoints::EndpointInfo`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 28 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,10 +31,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10004e3e8` | `CAMIDIEndpoints::EndpointInfo::~EndpointInfo()` | destructor | none | none | [18](../../../source-files/018-CMSERVC.cpp.md) |
-| `0x10010812c` | `CAMIDIEndpoints::EndpointInfo::operator=(CAMIDIEndpoints::EndpointInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [63](../../../source-files/063-MusicDocument.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10004e3e8` | `CAMIDIEndpoints::EndpointInfo::~EndpointInfo()` | destructor | none | none | [18](../../../source-files/018-CMSERVC.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:18` |
+| `0x10010812c` | `CAMIDIEndpoints::EndpointInfo::operator=(CAMIDIEndpoints::EndpointInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [63](../../../source-files/063-MusicDocument.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:63` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `HPTechniqueFilter`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 114 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,16 +29,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10024d758` | `HPTechniqueFilter::HPTechniqueFilter(unsigned short, unsigned short)` | constructor | none | `a1`, `a2` **slots** | [130](../../../source-files/130-Technique.cpp.md) |
-| `0x10024d7bc` | `HPTechniqueFilter::SaveHPTechniqueFilter(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [130](../../../source-files/130-Technique.cpp.md) |
-| `0x10066cbac` | `HPTechniqueFilter::GetHPTechniqueFilterSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [377](../../../source-files/377-HPTechniqueFilterMarkup.cpp.md) |
-| `0x10066cbf0` | `HPTechniqueFilter::SetFilter(HPTechniqueFilter&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [377](../../../source-files/377-HPTechniqueFilterMarkup.cpp.md) |
-| `0x10066cc54` | `HPTechniqueFilter::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [377](../../../source-files/377-HPTechniqueFilterMarkup.cpp.md) |
-| `0x10066cd30` | `HPTechniqueFilter::CreateHPTechniqueFilter(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [377](../../../source-files/377-HPTechniqueFilterMarkup.cpp.md) |
-| `0x10066ce2c` | `HPTechniqueFilter::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [377](../../../source-files/377-HPTechniqueFilterMarkup.cpp.md) |
-| `0x10066ce94` | `HPTechniqueFilter::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [377](../../../source-files/377-HPTechniqueFilterMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10024d758` | `HPTechniqueFilter::HPTechniqueFilter(unsigned short, unsigned short)` | constructor | none | `a1`, `a2` **slots** | [130](../../../source-files/130-Technique.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d7bc` | `HPTechniqueFilter::SaveHPTechniqueFilter(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [130](../../../source-files/130-Technique.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10066cbac` | `HPTechniqueFilter::GetHPTechniqueFilterSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [377](../../../source-files/377-HPTechniqueFilterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:377` |
+| `0x10066cbf0` | `HPTechniqueFilter::SetFilter(HPTechniqueFilter&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [377](../../../source-files/377-HPTechniqueFilterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:377` |
+| `0x10066cc54` | `HPTechniqueFilter::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [377](../../../source-files/377-HPTechniqueFilterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:377` |
+| `0x10066cd30` | `HPTechniqueFilter::CreateHPTechniqueFilter(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [377](../../../source-files/377-HPTechniqueFilterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:377` |
+| `0x10066ce2c` | `HPTechniqueFilter::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [377](../../../source-files/377-HPTechniqueFilterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:377` |
+| `0x10066ce94` | `HPTechniqueFilter::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [377](../../../source-files/377-HPTechniqueFilterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:377` |
 
 ## Static members
 

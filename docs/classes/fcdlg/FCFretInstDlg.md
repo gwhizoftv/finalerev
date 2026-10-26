@@ -1,10 +1,14 @@
 # `fcdlg::FCFretInstDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 24, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 528 bytes | |
 | Polymorphic | yes: vtable `0x1028ecb38`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -115,34 +119,34 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004d97cc` | `fcdlg::FCFretInstDlg::FCFretInstDlg(EWND)` | constructor | none | `a1` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004d98ac` | `fcdlg::FCFretInstDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004d9a60` | `fcdlg::FCFretInstDlg::OnDelete()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004d9b64` | `fcdlg::FCFretInstDlg::OnDuplicate()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004d9cf0` | `fcdlg::FCFretInstDlg::OnListen()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004d9ddc` | `fcdlg::FCFretInstDlg::OnNew()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004d9f14` | `fcdlg::FCFretInstDlg::OnSetAsDefault()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004da0fc` | `fcdlg::FCFretInstDlg::OnDefineDiatonic()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004da20c` | `fcdlg::FCFretInstDlg::OnPlay()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004da3c0` | `fcdlg::FCFretInstDlg::OnSelectSpeedyClef()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004da438` | `fcdlg::FCFretInstDlg::OnCheckDiatonic()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004da578` | `fcdlg::FCFretInstDlg::OnSelchangeName()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004da63c` | `fcdlg::FCFretInstDlg::OnEditchangeName()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004da6dc` | `fcdlg::FCFretInstDlg::OnStringClick(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004da860` | `fcdlg::FCFretInstDlg::OnStringFocus(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004da8dc` | `fcdlg::FCFretInstDlg::OnChangeNumStrings()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004da954` | `fcdlg::FCFretInstDlg::OnStringEdit(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004daa44` | `fcdlg::FCFretInstDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004dab94` | `fcdlg::FCFretInstDlg::BuildNamePopup()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004dad7c` | `fcdlg::FCFretInstDlg::LoadInst()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004daeac` | `fcdlg::FCFretInstDlg::SetStringFocus(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004db004` | `fcdlg::FCFretInstDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004db0d4` | `fcdlg::FCFretInstDlg::CaptureEditControls()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004db190` | `fcdlg::FCFretInstDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004db24c` | `fcdlg::FCFretInstDlg::ChangeNumStrings(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004db914` | `fcdlg::FCFretInstDlg::~FCFretInstDlg()` | destructor | none | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004d97cc` | `fcdlg::FCFretInstDlg::FCFretInstDlg(EWND)` | constructor | none | `a1` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004d98ac` | `fcdlg::FCFretInstDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004d9a60` | `fcdlg::FCFretInstDlg::OnDelete()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004d9b64` | `fcdlg::FCFretInstDlg::OnDuplicate()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004d9cf0` | `fcdlg::FCFretInstDlg::OnListen()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004d9ddc` | `fcdlg::FCFretInstDlg::OnNew()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004d9f14` | `fcdlg::FCFretInstDlg::OnSetAsDefault()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004da0fc` | `fcdlg::FCFretInstDlg::OnDefineDiatonic()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004da20c` | `fcdlg::FCFretInstDlg::OnPlay()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004da3c0` | `fcdlg::FCFretInstDlg::OnSelectSpeedyClef()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004da438` | `fcdlg::FCFretInstDlg::OnCheckDiatonic()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004da578` | `fcdlg::FCFretInstDlg::OnSelchangeName()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004da63c` | `fcdlg::FCFretInstDlg::OnEditchangeName()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004da6dc` | `fcdlg::FCFretInstDlg::OnStringClick(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004da860` | `fcdlg::FCFretInstDlg::OnStringFocus(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004da8dc` | `fcdlg::FCFretInstDlg::OnChangeNumStrings()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004da954` | `fcdlg::FCFretInstDlg::OnStringEdit(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004daa44` | `fcdlg::FCFretInstDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004dab94` | `fcdlg::FCFretInstDlg::BuildNamePopup()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004dad7c` | `fcdlg::FCFretInstDlg::LoadInst()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004daeac` | `fcdlg::FCFretInstDlg::SetStringFocus(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004db004` | `fcdlg::FCFretInstDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004db0d4` | `fcdlg::FCFretInstDlg::CaptureEditControls()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004db190` | `fcdlg::FCFretInstDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004db24c` | `fcdlg::FCFretInstDlg::ChangeNumStrings(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004db914` | `fcdlg::FCFretInstDlg::~FCFretInstDlg()` | destructor | none | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
 
 ## Static members
 

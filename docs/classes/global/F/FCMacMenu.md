@@ -1,10 +1,14 @@
 # `FCMacMenu`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 36, destructor 5, constructor 5 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 48 bytes (allocation) | `operator new(48)` before its constructor |
 | Polymorphic | yes: vtable `0x1028da580`, 31 slots in its first group | decoded vtable |
 | Base classes | `FCMenuInterface` (public) | typeinfo |
@@ -54,50 +58,50 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `FCMacMenu::DrawItem(DrawItemInfo&)` | destructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `FCMacMenu::MeasureItem(MeasureItemInfo&)` | destructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100230fb8` | `FCMacMenu::SetFont(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231138` | `FCMacMenu::IsValid() const` | method | `unknown_return_t` **slot** | none | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x10023116c` | `FCMacMenu::FCMacMenu(bool, short, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x1002311d4` | `FCMacMenu::FCMacMenu(OpaqueCocoaMenu*, bool)` | constructor | none | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x1002311fc` | `FCMacMenu::FCMacMenu(EMENU, bool)` | constructor | none | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231264` | `FCMacMenu::~FCMacMenu()` | destructor | none | none | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x1002312fc` | `FCMacMenu::SetEMENU(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231374` | `FCMacMenu::CreateForContextMenu()` | method | `unknown_return_t` **slot** | none | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231414` | `FCMacMenu::AppendItem(int, char const* const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x10023148c` | `FCMacMenu::AppendItem(int, __CFString const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231508` | `FCMacMenu::AppendItem(int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x1002315b4` | `FCMacMenu::AppendItem(int, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231620` | `FCMacMenu::InsertItem(int, int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x1002316d0` | `FCMacMenu::RemoveItemByPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231718` | `FCMacMenu::AppendSubMenu(EMENU, char const* const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x10023171c` | `FCMacMenu::AppendSubMenu(EMENU, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x1002317e0` | `FCMacMenu::AppendSeparator()` | method | `unknown_return_t` **slot** | none | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231858` | `FCMacMenu::CheckItem(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x1002318d0` | `FCMacMenu::CheckItemByPos(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231974` | `FCMacMenu::GetItemText(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231a4c` | `FCMacMenu::GetItemTextByPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231b24` | `FCMacMenu::GetItemTextA(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231bd4` | `FCMacMenu::GetItemTextByPosA(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231c84` | `FCMacMenu::CopyItemTextByPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231cfc` | `FCMacMenu::SetItemText(int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231dd0` | `FCMacMenu::SetItemText(int, __CFString const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231e48` | `FCMacMenu::SetItemTextByPos(int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231f1c` | `FCMacMenu::SetItemTextByPos(int, __CFString const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231f94` | `FCMacMenu::SetItemText(int, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100231fd4` | `FCMacMenu::SetItemTextByPos(int, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100232014` | `FCMacMenu::SetItemText(int, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100232080` | `FCMacMenu::SetItemTextByPos(int, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x1002320ec` | `FCMacMenu::CheckItemHierarchically(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100232168` | `FCMacMenu::GetItemCount() const` | method | `unknown_return_t` **slot** | none | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x1002321bc` | `FCMacMenu::GetEMENUID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100232224` | `FCMacMenu::GetMenuMetric(FCMenuInterface::FCMENU_METRIC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100232264` | `FCMacMenu::DrawCheckMark(EDRECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x10029f5b8` | `FCMacMenu::AppendItem(int, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002add7c` | `FCMacMenu::GetEMENU()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002b17bc` | `FCMacMenu::RelinquishOwnership()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `FCMacMenu::DrawItem(DrawItemInfo&)` | destructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `FCMacMenu::MeasureItem(MeasureItemInfo&)` | destructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100230fb8` | `FCMacMenu::SetFont(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231138` | `FCMacMenu::IsValid() const` | method | `unknown_return_t` **slot** | none | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x10023116c` | `FCMacMenu::FCMacMenu(bool, short, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x1002311d4` | `FCMacMenu::FCMacMenu(OpaqueCocoaMenu*, bool)` | constructor | none | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x1002311fc` | `FCMacMenu::FCMacMenu(EMENU, bool)` | constructor | none | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231264` | `FCMacMenu::~FCMacMenu()` | destructor | none | none | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x1002312fc` | `FCMacMenu::SetEMENU(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231374` | `FCMacMenu::CreateForContextMenu()` | method | `unknown_return_t` **slot** | none | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231414` | `FCMacMenu::AppendItem(int, char const* const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x10023148c` | `FCMacMenu::AppendItem(int, __CFString const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231508` | `FCMacMenu::AppendItem(int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x1002315b4` | `FCMacMenu::AppendItem(int, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231620` | `FCMacMenu::InsertItem(int, int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x1002316d0` | `FCMacMenu::RemoveItemByPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231718` | `FCMacMenu::AppendSubMenu(EMENU, char const* const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x10023171c` | `FCMacMenu::AppendSubMenu(EMENU, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x1002317e0` | `FCMacMenu::AppendSeparator()` | method | `unknown_return_t` **slot** | none | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231858` | `FCMacMenu::CheckItem(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x1002318d0` | `FCMacMenu::CheckItemByPos(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231974` | `FCMacMenu::GetItemText(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231a4c` | `FCMacMenu::GetItemTextByPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231b24` | `FCMacMenu::GetItemTextA(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231bd4` | `FCMacMenu::GetItemTextByPosA(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231c84` | `FCMacMenu::CopyItemTextByPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231cfc` | `FCMacMenu::SetItemText(int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231dd0` | `FCMacMenu::SetItemText(int, __CFString const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231e48` | `FCMacMenu::SetItemTextByPos(int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231f1c` | `FCMacMenu::SetItemTextByPos(int, __CFString const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231f94` | `FCMacMenu::SetItemText(int, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100231fd4` | `FCMacMenu::SetItemTextByPos(int, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100232014` | `FCMacMenu::SetItemText(int, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100232080` | `FCMacMenu::SetItemTextByPos(int, icu::UnicodeString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x1002320ec` | `FCMacMenu::CheckItemHierarchically(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100232168` | `FCMacMenu::GetItemCount() const` | method | `unknown_return_t` **slot** | none | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x1002321bc` | `FCMacMenu::GetEMENUID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100232224` | `FCMacMenu::GetMenuMetric(FCMenuInterface::FCMENU_METRIC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100232264` | `FCMacMenu::DrawCheckMark(EDRECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [128](../../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x10029f5b8` | `FCMacMenu::AppendItem(int, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002add7c` | `FCMacMenu::GetEMENU()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002b17bc` | `FCMacMenu::RelinquishOwnership()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `fcdlg::FCTimeSignature`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 148 bytes | |
 | Polymorphic | yes: vtable `0x102904e80`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -132,21 +136,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10088d840` | `fcdlg::FCTimeSignature::FCTimeSignature()` | constructor | none | none | [529](../../source-files/529-timesignature.cpp.md) |
-| `0x10088d890` | `fcdlg::FCTimeSignature::LoadTimeSigSettings()` | method | `unknown_return_t` **slot** | none | [529](../../source-files/529-timesignature.cpp.md) |
-| `0x10088db08` | `fcdlg::FCTimeSignature::~FCTimeSignature()` | destructor | none | none | [529](../../source-files/529-timesignature.cpp.md) |
-| `0x10088db20` | `fcdlg::FCTimeSignature::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [529](../../source-files/529-timesignature.cpp.md) |
-| `0x10088db24` | `fcdlg::FCTimeSignature::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [529](../../source-files/529-timesignature.cpp.md) |
-| `0x10088dbe0` | `fcdlg::FCTimeSignature::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [529](../../source-files/529-timesignature.cpp.md) |
-| `0x10088dbe8` | `fcdlg::FCTimeSignature::OnKillActive()` | method | `unknown_return_t` **slot** | none | [529](../../source-files/529-timesignature.cpp.md) |
-| `0x10088de08` | `fcdlg::FCTimeSignature::OnSetActive()` | method | `unknown_return_t` **slot** | none | [529](../../source-files/529-timesignature.cpp.md) |
-| `0x10088e034` | `fcdlg::FCTimeSignature::OnOK()` | method | `unknown_return_t` **slot** | none | [529](../../source-files/529-timesignature.cpp.md) |
-| `0x10088e328` | `fcdlg::FCTimeSignature::OnSelectCommonTimeChar(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [529](../../source-files/529-timesignature.cpp.md) |
-| `0x10088e408` | `fcdlg::FCTimeSignature::OnSelectCutTimeChar(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [529](../../source-files/529-timesignature.cpp.md) |
-| `0x10088e4e8` | `fcdlg::FCTimeSignature::OnPlusCharSelect(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [529](../../source-files/529-timesignature.cpp.md) |
-| `0x10088e5b8` | `fcdlg::FCTimeSignature::LoadSettings()` | method | `unknown_return_t` **slot** | none | [529](../../source-files/529-timesignature.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10088d840` | `fcdlg::FCTimeSignature::FCTimeSignature()` | constructor | none | none | [529](../../source-files/529-timesignature.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:529` |
+| `0x10088d890` | `fcdlg::FCTimeSignature::LoadTimeSigSettings()` | method | `unknown_return_t` **slot** | none | [529](../../source-files/529-timesignature.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:529` |
+| `0x10088db08` | `fcdlg::FCTimeSignature::~FCTimeSignature()` | destructor | none | none | [529](../../source-files/529-timesignature.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:529` |
+| `0x10088db20` | `fcdlg::FCTimeSignature::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [529](../../source-files/529-timesignature.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:529` |
+| `0x10088db24` | `fcdlg::FCTimeSignature::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [529](../../source-files/529-timesignature.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:529` |
+| `0x10088dbe0` | `fcdlg::FCTimeSignature::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [529](../../source-files/529-timesignature.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:529` |
+| `0x10088dbe8` | `fcdlg::FCTimeSignature::OnKillActive()` | method | `unknown_return_t` **slot** | none | [529](../../source-files/529-timesignature.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:529` |
+| `0x10088de08` | `fcdlg::FCTimeSignature::OnSetActive()` | method | `unknown_return_t` **slot** | none | [529](../../source-files/529-timesignature.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:529` |
+| `0x10088e034` | `fcdlg::FCTimeSignature::OnOK()` | method | `unknown_return_t` **slot** | none | [529](../../source-files/529-timesignature.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:529` |
+| `0x10088e328` | `fcdlg::FCTimeSignature::OnSelectCommonTimeChar(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [529](../../source-files/529-timesignature.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:529` |
+| `0x10088e408` | `fcdlg::FCTimeSignature::OnSelectCutTimeChar(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [529](../../source-files/529-timesignature.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:529` |
+| `0x10088e4e8` | `fcdlg::FCTimeSignature::OnPlusCharSelect(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [529](../../source-files/529-timesignature.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:529` |
+| `0x10088e5b8` | `fcdlg::FCTimeSignature::LoadSettings()` | method | `unknown_return_t` **slot** | none | [529](../../source-files/529-timesignature.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:529` |
 
 <a id="header"></a>
 

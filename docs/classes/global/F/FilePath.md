@@ -1,10 +1,14 @@
 # `FilePath`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -18,18 +22,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001fab0c` | `FilePath::GetFilePathSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [116](../../../source-files/116-FilePath.cpp.md) |
-| `0x1001fab50` | `FilePath::SetPath(FilePath&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [116](../../../source-files/116-FilePath.cpp.md) |
-| `0x1001fac8c` | `FilePath::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [116](../../../source-files/116-FilePath.cpp.md) |
-| `0x1001fad68` | `FilePath::CreateAudioFilePath(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [116](../../../source-files/116-FilePath.cpp.md) |
-| `0x1001fae08` | `FilePath::CreateFilePath(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [116](../../../source-files/116-FilePath.cpp.md) |
-| `0x1001fafb8` | `FilePath::CreateMidiDeviceFilePath(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [116](../../../source-files/116-FilePath.cpp.md) |
-| `0x1001fb058` | `FilePath::CreateGraphicsFilePath(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [116](../../../source-files/116-FilePath.cpp.md) |
-| `0x1001fb0f8` | `FilePath::CreateMovieFilePath(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [116](../../../source-files/116-FilePath.cpp.md) |
-| `0x1001fb198` | `FilePath::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [116](../../../source-files/116-FilePath.cpp.md) |
-| `0x1001fb28c` | `FilePath::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [116](../../../source-files/116-FilePath.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001fab0c` | `FilePath::GetFilePathSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [116](../../../source-files/116-FilePath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:116` |
+| `0x1001fab50` | `FilePath::SetPath(FilePath&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [116](../../../source-files/116-FilePath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:116` |
+| `0x1001fac8c` | `FilePath::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [116](../../../source-files/116-FilePath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:116` |
+| `0x1001fad68` | `FilePath::CreateAudioFilePath(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [116](../../../source-files/116-FilePath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:116` |
+| `0x1001fae08` | `FilePath::CreateFilePath(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [116](../../../source-files/116-FilePath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:116` |
+| `0x1001fafb8` | `FilePath::CreateMidiDeviceFilePath(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [116](../../../source-files/116-FilePath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:116` |
+| `0x1001fb058` | `FilePath::CreateGraphicsFilePath(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [116](../../../source-files/116-FilePath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:116` |
+| `0x1001fb0f8` | `FilePath::CreateMovieFilePath(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [116](../../../source-files/116-FilePath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:116` |
+| `0x1001fb198` | `FilePath::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [116](../../../source-files/116-FilePath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:116` |
+| `0x1001fb28c` | `FilePath::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [116](../../../source-files/116-FilePath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:116` |
 
 ## Static members
 

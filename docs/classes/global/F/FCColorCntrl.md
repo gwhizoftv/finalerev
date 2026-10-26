@@ -1,10 +1,14 @@
 # `FCColorCntrl`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 2, method 2, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 56 bytes (allocation) | `operator new(56)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,12 +34,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100641cec` | `FCColorCntrl::FCColorCntrl(EDLG, short, short, ECOLOR const&)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641dd8` | `FCColorCntrl::~FCColorCntrl()` | destructor | none | none | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641df8` | `FCColorCntrl::SetColor(ECOLOR)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100641ec0` | `FCColorCntrl::GetColor() const` | method | `unknown_return_t` **slot** | none | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100641cec` | `FCColorCntrl::FCColorCntrl(EDLG, short, short, ECOLOR const&)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641dd8` | `FCColorCntrl::~FCColorCntrl()` | destructor | none | none | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641df8` | `FCColorCntrl::SetColor(ECOLOR)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100641ec0` | `FCColorCntrl::GetColor() const` | method | `unknown_return_t` **slot** | none | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:365` |
 
 <a id="header"></a>
 

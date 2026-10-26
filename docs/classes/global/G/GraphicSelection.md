@@ -1,10 +1,14 @@
 # `GraphicSelection`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 22, constructor 3, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 120 bytes (allocation) | `operator new(120)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -32,33 +36,33 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a73ba8` | `GraphicSelection::GraphicSelection(XGraphic*)` | constructor | none | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a73c18` | `GraphicSelection::GraphicSelection(EHRECT const&)` | constructor | none | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a73c5c` | `GraphicSelection::~GraphicSelection()` | destructor | none | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a73c60` | `GraphicSelection::AddHandle(int, int, GraphicHandleType, EOBJID)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a73ce0` | `GraphicSelection::AddHandles(EOBJID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a73e54` | `GraphicSelection::GetBoundRect(EHRECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a73e70` | `GraphicSelection::GetCursorRegion(EHPOINT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a73f58` | `GraphicSelection::AdjustCursor(EHPOINT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a73f88` | `GraphicSelection::SetCursor(GraphicHandleType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a73fd8` | `GraphicSelection::Draw(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a74140` | `GraphicSelection::IsVisible(XGraphic const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a7424c` | `GraphicSelection::IsSelectable(XGraphic const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a74268` | `GraphicSelection::DrawHandlesAndRect()` | method | `unknown_return_t` **slot** | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a74304` | `GraphicSelection::DrawHandlesForOverlay(CQuartzContext*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a74308` | `GraphicSelection::EraseHandles()` | method | `unknown_return_t` **slot** | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a74368` | `GraphicSelection::BeginDrag()` | method | `unknown_return_t` **slot** | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a74438` | `GraphicSelection::Drag(int, int, UpdateRectList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a74824` | `GraphicSelection::EndDrag(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a748bc` | `GraphicSelection::Move(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a74940` | `GraphicSelection::HandleClick(EHPOINT const&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a749ec` | `GraphicSelection::DoubleClick(EHPOINT const&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a74a18` | `GraphicSelection::DoAttributes(bool&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a74a48` | `GraphicSelection::Erase(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a754f8` | `GraphicSelection::Hit(EHRECT const&, XGraphic const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a75554` | `GraphicSelection::Hit(ERECT const&, XGraphic const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a73ba8` | `GraphicSelection::GraphicSelection(XGraphic*)` | constructor | none | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a73c18` | `GraphicSelection::GraphicSelection(EHRECT const&)` | constructor | none | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a73c5c` | `GraphicSelection::~GraphicSelection()` | destructor | none | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a73c60` | `GraphicSelection::AddHandle(int, int, GraphicHandleType, EOBJID)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a73ce0` | `GraphicSelection::AddHandles(EOBJID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a73e54` | `GraphicSelection::GetBoundRect(EHRECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a73e70` | `GraphicSelection::GetCursorRegion(EHPOINT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a73f58` | `GraphicSelection::AdjustCursor(EHPOINT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a73f88` | `GraphicSelection::SetCursor(GraphicHandleType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a73fd8` | `GraphicSelection::Draw(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a74140` | `GraphicSelection::IsVisible(XGraphic const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a7424c` | `GraphicSelection::IsSelectable(XGraphic const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a74268` | `GraphicSelection::DrawHandlesAndRect()` | method | `unknown_return_t` **slot** | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a74304` | `GraphicSelection::DrawHandlesForOverlay(CQuartzContext*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a74308` | `GraphicSelection::EraseHandles()` | method | `unknown_return_t` **slot** | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a74368` | `GraphicSelection::BeginDrag()` | method | `unknown_return_t` **slot** | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a74438` | `GraphicSelection::Drag(int, int, UpdateRectList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a74824` | `GraphicSelection::EndDrag(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a748bc` | `GraphicSelection::Move(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a74940` | `GraphicSelection::HandleClick(EHPOINT const&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a749ec` | `GraphicSelection::DoubleClick(EHPOINT const&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a74a18` | `GraphicSelection::DoAttributes(bool&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a74a48` | `GraphicSelection::Erase(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a754f8` | `GraphicSelection::Hit(EHRECT const&, XGraphic const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a75554` | `GraphicSelection::Hit(ERECT const&, XGraphic const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `FCFretStyle`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 70, constructor 6, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 376 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -56,83 +60,83 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003b07d8` | `FCFretStyle::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x1003b1094` | `FCFretStyle::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x1003b16c8` | `FCFretStyle::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x100ac250c` | `FCFretStyle::GetFretStyleSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2550` | `FCFretStyle::SetShowLastFret(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac255c` | `FCFretStyle::SetRotate(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2568` | `FCFretStyle::SetFingNumWhite(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2574` | `FCFretStyle::SetFingStrShapeID(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac25a0` | `FCFretStyle::SetOpenStrShapeID(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac25cc` | `FCFretStyle::SetMuteStrShapeID(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac25f8` | `FCFretStyle::SetBarreShapeID(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2624` | `FCFretStyle::SetCustomShapeID(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2650` | `FCFretStyle::SetDefNumFrets(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2680` | `FCFretStyle::SetStringGap(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac26b0` | `FCFretStyle::SetFretGap(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac26e0` | `FCFretStyle::SetStringWidth(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2710` | `FCFretStyle::SetFretWidth(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2740` | `FCFretStyle::SetNutWidth(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2770` | `FCFretStyle::SetVertTextOff(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac27a0` | `FCFretStyle::SetHorzTextOff(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac27d0` | `FCFretStyle::SetHorzHandleOff(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2800` | `FCFretStyle::SetVertHandleOff(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2830` | `FCFretStyle::SetWhiteout(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2860` | `FCFretStyle::SetFretNumFont(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac28ac` | `FCFretStyle::SetFingNumFont(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac28f8` | `FCFretStyle::SetHorzFingNumOff(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2928` | `FCFretStyle::SetVertFingNumOff(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2958` | `FCFretStyle::SetName(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac29bc` | `FCFretStyle::SetFretNumText(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac2a14` | `FCFretStyle::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac32dc` | `FCFretStyle::CreateFretStyle(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac33d0` | `FCFretStyle::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac341c` | `FCFretStyle::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac9e84` | `FCFretStyle::Init()` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100ac9f98` | `FCFretStyle::FCFretStyle(bool)` | constructor | none | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca004` | `FCFretStyle::LoadFretStyle(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca098` | `FCFretStyle::FCFretStyle(unsigned short)` | constructor | none | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca100` | `FCFretStyle::FCFretStyle(FCFretStyle const&)` | constructor | none | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca1fc` | `FCFretStyle::SetFretNumFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca218` | `FCFretStyle::GetFretNumFont() const` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca22c` | `FCFretStyle::SetFingNumFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca248` | `FCFretStyle::GetFingNumFont() const` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca260` | `FCFretStyle::FCFretStyle(FCFretStyle_Pre25_3 const&)` | constructor | none | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca414` | `FCFretStyle::operator=(FCFretStyle const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca4ac` | `FCFretStyle::SetDefNumFrets(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca4e8` | `FCFretStyle::SetName(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca548` | `FCFretStyle::SetFretNumText(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca8bc` | `FCFretStyle::SaveFretStyle(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca8c8` | `FCFretStyle::SaveFretStyle(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca970` | `FCFretStyle::GetNewFretStyleCmper()` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca984` | `FCFretStyle::ExistFretStyle(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca994` | `FCFretStyle::DeleteFretStyle(unsigned short, unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acabd8` | `FCFretStyle::StripDupAddedFretStyles(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acad34` | `FCFretStyle::SweepFretStyles(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acad90` | `FCFretStyle::BuildStylePopup(UPopupValueMenu&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acaedc` | `FCFretStyle::GetName(unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acaef0` | `FCFretStyle::GetName() const` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acaefc` | `FCFretStyle::GetFretNumText() const` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acaf08` | `FCFretStyle::GetFretNumText(unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acaf1c` | `FCFretStyle::SetFretNumText(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acaf4c` | `FCFretStyle::ReplaceLibAssign(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acb000` | `FCFretStyle::SearchLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acb06c` | `FCFretStyle::CanDeleteLibAssign()` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acb074` | `FCFretStyle::DeleteLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acb11c` | `FCFretStyle::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acb26c` | `FCFretStyle::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acb35c` | `FCFretStyle::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acb4b8` | `FCFretStyle::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acb5fc` | `FCFretStyle::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acb704` | `FCFretStyle::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acb7c4` | `FCFretStyle::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acb884` | `FCFretStyle::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acb984` | `FCFretStyle::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acbae0` | `FCFretStyle::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acbc54` | `FCFretStyle::IsEquivalent(FCFretStyle const&, FCFretStyle const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003b07d8` | `FCFretStyle::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x1003b1094` | `FCFretStyle::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x1003b16c8` | `FCFretStyle::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x100ac250c` | `FCFretStyle::GetFretStyleSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2550` | `FCFretStyle::SetShowLastFret(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac255c` | `FCFretStyle::SetRotate(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2568` | `FCFretStyle::SetFingNumWhite(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2574` | `FCFretStyle::SetFingStrShapeID(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac25a0` | `FCFretStyle::SetOpenStrShapeID(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac25cc` | `FCFretStyle::SetMuteStrShapeID(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac25f8` | `FCFretStyle::SetBarreShapeID(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2624` | `FCFretStyle::SetCustomShapeID(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2650` | `FCFretStyle::SetDefNumFrets(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2680` | `FCFretStyle::SetStringGap(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac26b0` | `FCFretStyle::SetFretGap(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac26e0` | `FCFretStyle::SetStringWidth(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2710` | `FCFretStyle::SetFretWidth(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2740` | `FCFretStyle::SetNutWidth(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2770` | `FCFretStyle::SetVertTextOff(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac27a0` | `FCFretStyle::SetHorzTextOff(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac27d0` | `FCFretStyle::SetHorzHandleOff(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2800` | `FCFretStyle::SetVertHandleOff(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2830` | `FCFretStyle::SetWhiteout(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2860` | `FCFretStyle::SetFretNumFont(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac28ac` | `FCFretStyle::SetFingNumFont(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac28f8` | `FCFretStyle::SetHorzFingNumOff(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2928` | `FCFretStyle::SetVertFingNumOff(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2958` | `FCFretStyle::SetName(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac29bc` | `FCFretStyle::SetFretNumText(FCFretStyle&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac2a14` | `FCFretStyle::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac32dc` | `FCFretStyle::CreateFretStyle(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac33d0` | `FCFretStyle::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac341c` | `FCFretStyle::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [626](../../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac9e84` | `FCFretStyle::Init()` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100ac9f98` | `FCFretStyle::FCFretStyle(bool)` | constructor | none | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca004` | `FCFretStyle::LoadFretStyle(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca098` | `FCFretStyle::FCFretStyle(unsigned short)` | constructor | none | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca100` | `FCFretStyle::FCFretStyle(FCFretStyle const&)` | constructor | none | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca1fc` | `FCFretStyle::SetFretNumFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca218` | `FCFretStyle::GetFretNumFont() const` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca22c` | `FCFretStyle::SetFingNumFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca248` | `FCFretStyle::GetFingNumFont() const` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca260` | `FCFretStyle::FCFretStyle(FCFretStyle_Pre25_3 const&)` | constructor | none | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca414` | `FCFretStyle::operator=(FCFretStyle const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca4ac` | `FCFretStyle::SetDefNumFrets(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca4e8` | `FCFretStyle::SetName(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca548` | `FCFretStyle::SetFretNumText(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca8bc` | `FCFretStyle::SaveFretStyle(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca8c8` | `FCFretStyle::SaveFretStyle(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca970` | `FCFretStyle::GetNewFretStyleCmper()` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca984` | `FCFretStyle::ExistFretStyle(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca994` | `FCFretStyle::DeleteFretStyle(unsigned short, unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acabd8` | `FCFretStyle::StripDupAddedFretStyles(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acad34` | `FCFretStyle::SweepFretStyles(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acad90` | `FCFretStyle::BuildStylePopup(UPopupValueMenu&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acaedc` | `FCFretStyle::GetName(unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acaef0` | `FCFretStyle::GetName() const` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acaefc` | `FCFretStyle::GetFretNumText() const` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acaf08` | `FCFretStyle::GetFretNumText(unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acaf1c` | `FCFretStyle::SetFretNumText(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acaf4c` | `FCFretStyle::ReplaceLibAssign(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acb000` | `FCFretStyle::SearchLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acb06c` | `FCFretStyle::CanDeleteLibAssign()` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acb074` | `FCFretStyle::DeleteLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acb11c` | `FCFretStyle::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acb26c` | `FCFretStyle::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acb35c` | `FCFretStyle::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acb4b8` | `FCFretStyle::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acb5fc` | `FCFretStyle::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acb704` | `FCFretStyle::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acb7c4` | `FCFretStyle::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acb884` | `FCFretStyle::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acb984` | `FCFretStyle::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acbae0` | `FCFretStyle::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acbc54` | `FCFretStyle::IsEquivalent(FCFretStyle const&, FCFretStyle const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
 
 ## Static members
 

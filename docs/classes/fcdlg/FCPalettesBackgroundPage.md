@@ -1,10 +1,14 @@
 # `fcdlg::FCPalettesBackgroundPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 120 bytes | |
 | Polymorphic | yes: vtable `0x1028dc128`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -120,27 +124,27 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10026fefc` | `fcdlg::FCPalettesBackgroundPage::FCPalettesBackgroundPage()` | constructor | none | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x10026ff84` | `fcdlg::FCPalettesBackgroundPage::~FCPalettesBackgroundPage()` | destructor | none | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x100270008` | `fcdlg::FCPalettesBackgroundPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x10027000c` | `fcdlg::FCPalettesBackgroundPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x1002700f8` | `fcdlg::FCPalettesBackgroundPage::OnSelectBackBitmap()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x100270248` | `fcdlg::FCPalettesBackgroundPage::OnSelectPaperBitmap()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x100270398` | `fcdlg::FCPalettesBackgroundPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x1002703b0` | `fcdlg::FCPalettesBackgroundPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x1002705c8` | `fcdlg::FCPalettesBackgroundPage::OnOK()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x1002705cc` | `fcdlg::FCPalettesBackgroundPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x100270690` | `fcdlg::FCPalettesBackgroundPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x1002706bc` | `fcdlg::FCPalettesBackgroundPage::DoInitDialog()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x1002707e8` | `fcdlg::FCPalettesBackgroundPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x100270968` | `fcdlg::FCPalettesBackgroundPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x100270b5c` | `fcdlg::FCPalettesBackgroundPage::LoadPaletteSettings()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x100270bcc` | `fcdlg::FCPalettesBackgroundPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x100270bd0` | `fcdlg::FCPalettesBackgroundPage::EnableBackgroundOptions()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x10027116c` | `fcdlg::FCPalettesBackgroundPage::OnValueModified()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
-| `0x10027120c` | `fcdlg::FCPalettesBackgroundPage::GetResourcesFolder(FolderSpec&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10026fefc` | `fcdlg::FCPalettesBackgroundPage::FCPalettesBackgroundPage()` | constructor | none | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x10026ff84` | `fcdlg::FCPalettesBackgroundPage::~FCPalettesBackgroundPage()` | destructor | none | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x100270008` | `fcdlg::FCPalettesBackgroundPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x10027000c` | `fcdlg::FCPalettesBackgroundPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x1002700f8` | `fcdlg::FCPalettesBackgroundPage::OnSelectBackBitmap()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x100270248` | `fcdlg::FCPalettesBackgroundPage::OnSelectPaperBitmap()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x100270398` | `fcdlg::FCPalettesBackgroundPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x1002703b0` | `fcdlg::FCPalettesBackgroundPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x1002705c8` | `fcdlg::FCPalettesBackgroundPage::OnOK()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x1002705cc` | `fcdlg::FCPalettesBackgroundPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x100270690` | `fcdlg::FCPalettesBackgroundPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x1002706bc` | `fcdlg::FCPalettesBackgroundPage::DoInitDialog()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x1002707e8` | `fcdlg::FCPalettesBackgroundPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x100270968` | `fcdlg::FCPalettesBackgroundPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x100270b5c` | `fcdlg::FCPalettesBackgroundPage::LoadPaletteSettings()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x100270bcc` | `fcdlg::FCPalettesBackgroundPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x100270bd0` | `fcdlg::FCPalettesBackgroundPage::EnableBackgroundOptions()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x10027116c` | `fcdlg::FCPalettesBackgroundPage::OnValueModified()` | method | `unknown_return_t` **slot** | none | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
+| `0x10027120c` | `fcdlg::FCPalettesBackgroundPage::GetResourcesFolder(FolderSpec&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [145](../../source-files/145-MultiStaffGroupIDMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:145` |
 
 <a id="header"></a>
 

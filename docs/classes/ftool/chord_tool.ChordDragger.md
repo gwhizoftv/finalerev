@@ -1,10 +1,14 @@
 # `ftool::chord_tool::ChordDragger`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 273 bytes | |
 | Polymorphic | yes: vtable `0x1028eb428`, 13 slots in its first group | decoded vtable |
 | Base classes | `FinObjectDragger` (public) | typeinfo |
@@ -44,13 +48,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10048d758` | `ftool::chord_tool::ChordDragger::~ChordDragger()` | destructor | none | none | [271](../../source-files/271-ChordMouse.cpp.md) |
-| `0x10048d78c` | `ftool::chord_tool::ChordDragger::ChordDragger()` | constructor | none | none | [271](../../source-files/271-ChordMouse.cpp.md) |
-| `0x10048d830` | `ftool::chord_tool::ChordDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [271](../../source-files/271-ChordMouse.cpp.md) |
-| `0x10048d878` | `ftool::chord_tool::ChordDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [271](../../source-files/271-ChordMouse.cpp.md) |
-| `0x10048d8d0` | `ftool::chord_tool::ChordDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [271](../../source-files/271-ChordMouse.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10048d758` | `ftool::chord_tool::ChordDragger::~ChordDragger()` | destructor | none | none | [271](../../source-files/271-ChordMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:271` |
+| `0x10048d78c` | `ftool::chord_tool::ChordDragger::ChordDragger()` | constructor | none | none | [271](../../source-files/271-ChordMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:271` |
+| `0x10048d830` | `ftool::chord_tool::ChordDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [271](../../source-files/271-ChordMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:271` |
+| `0x10048d878` | `ftool::chord_tool::ChordDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [271](../../source-files/271-ChordMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:271` |
+| `0x10048d8d0` | `ftool::chord_tool::ChordDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [271](../../source-files/271-ChordMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:271` |
 
 <a id="header"></a>
 

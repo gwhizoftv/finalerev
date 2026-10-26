@@ -1,10 +1,14 @@
 # `ACCIORDER`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -18,17 +22,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004c3bf0` | `ACCIORDER::GetAcciOrderSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) |
-| `0x1004c3c34` | `ACCIORDER::SetAcci(short*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) |
-| `0x1004c3c7c` | `ACCIORDER::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) |
-| `0x1004c3d58` | `ACCIORDER::CreateFlatsAcciOrder(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) |
-| `0x1004c3df8` | `ACCIORDER::CreateAcciOrder(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) |
-| `0x1004c3ef4` | `ACCIORDER::CreateSharpsAcciOrder(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) |
-| `0x1004c3f94` | `ACCIORDER::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) |
-| `0x1004c3fd0` | `ACCIORDER::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) |
-| `0x1004c4160` | `ACCIORDER::GetMarkupTextForInci(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004c3bf0` | `ACCIORDER::GetAcciOrderSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:280` |
+| `0x1004c3c34` | `ACCIORDER::SetAcci(short*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:280` |
+| `0x1004c3c7c` | `ACCIORDER::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:280` |
+| `0x1004c3d58` | `ACCIORDER::CreateFlatsAcciOrder(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:280` |
+| `0x1004c3df8` | `ACCIORDER::CreateAcciOrder(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:280` |
+| `0x1004c3ef4` | `ACCIORDER::CreateSharpsAcciOrder(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:280` |
+| `0x1004c3f94` | `ACCIORDER::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:280` |
+| `0x1004c3fd0` | `ACCIORDER::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:280` |
+| `0x1004c4160` | `ACCIORDER::GetMarkupTextForInci(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [280](../../../source-files/280-AcciOrderMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:280` |
 
 ## Static members
 

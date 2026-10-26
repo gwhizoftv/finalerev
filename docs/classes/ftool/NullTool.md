@@ -1,10 +1,14 @@
 # `ftool::NullTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028c2aa0`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::FinaleTool` (public) | typeinfo |
@@ -96,10 +100,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10000f31c` | `ftool::NullTool::~NullTool()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x10000f320` | `ftool::NullTool::SendMessage(FINTOOLMSG, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10000f31c` | `ftool::NullTool::~NullTool()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000f320` | `ftool::NullTool::SendMessage(FINTOOLMSG, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
 
 <a id="header"></a>
 

@@ -1,5 +1,7 @@
 # UFloatingWindow.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 71 of 635 · previous: [MENUHANDLER.CPP](070-MENUHANDLER.CPP.md) · next: [UsageTrackingPref.cpp](072-UsageTrackingPref.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 87 (87 names) |
 | Static initializer | `__GLOBAL__sub_I_UFloatingWindow.cpp` at `0x1001281f8`, 592 bytes |
 | Types | static initializer 1, constructor 2, destructor 6, method 28, C++ function 4, C function 1, library 45 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 91 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 84, file-local 3 |
 | Main owners | `std::__1::__function` 36, `UMacFloatingWindow` 21, `std::__1` 8, `UPortableFloatingWindow` 8, `AliasDeprecationManager` 7 |
 | Cold parts at the end of the code | 4 (96 bytes) |
@@ -22,106 +26,106 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100126c5c` | 120 | method | hidden | `AliasDeprecationManager::GetFSNewAliasFPtr()` | — | none |
-| `0x100126cd4` | 172 | library | hidden | `std::__1::function<short (FSRef const*, FSRef const*, AliasRecord***)>& std::__1::function<short (FSRef const*, FSRef const*, AliasRecord***)>::operator=<short (*)(FSRef const*, FSRef const*, AliasRecord***), void>(short (*&&)(FSRef const*, FSRef const*, AliasRecord***))` | — | — |
-| `0x100126d80` | 120 | method | hidden | `AliasDeprecationManager::GetHandleSizeFPtr()` | — | none |
-| `0x100126df8` | 172 | library | hidden | `std::__1::function<long (char**)>& std::__1::function<long (char**)>::operator=<long (*)(char**), void>(long (*&&)(char**))` | — | — |
-| `0x100126ea4` | 120 | method | hidden | `AliasDeprecationManager::GetDisposeHandleFPtr()` | — | none |
-| `0x100126f1c` | 172 | library | hidden | `std::__1::function<void (char**)>& std::__1::function<void (char**)>::operator=<void (*)(char**), void>(void (*&&)(char**))` | — | — |
-| `0x100126fc8` | 120 | method | hidden | `AliasDeprecationManager::GetNewHandleFPtr()` | — | none |
-| `0x100127040` | 172 | library | hidden | `std::__1::function<char** (long)>& std::__1::function<char** (long)>::operator=<char** (*)(long), void>(char** (*&&)(long))` | — | — |
-| `0x1001270ec` | 88 | method | hidden | `AliasDeprecationManager::instance()` | — | none |
-| `0x100127144` | 44 | method | hidden | `AliasDeprecationManager::uninitializeInstance()` | — | none |
-| `0x100127170` | 68 | method | hidden | `AliasDeprecationManager::loadFrameworkBundle(__CFString const*)` | — | 1. `__CFString const*` |
-| `0x1001271b4` | 364 | library | hidden | `std::__1::function<short (FSRef const*, FSRef const*, AliasRecord***)>::swap(std::__1::function<short (FSRef const*, FSRef const*, AliasRecord***)>&)` | — | — |
-| `0x100127320` | 4 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::~__func()` | — | — |
-| `0x100127324` | 4 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::~__func()` | — | — |
-| `0x100127328` | 52 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::__clone() const` | — | — |
-| `0x10012735c` | 24 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::__clone(std::__1::__function::__base<short (FSRef const*, FSRef const*, AliasRecord***)>*) const` | — | — |
-| `0x100127374` | 4 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::destroy()` | — | — |
-| `0x100127378` | 4 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::destroy_deallocate()` | — | — |
-| `0x10012737c` | 20 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::operator()(FSRef const*&&, FSRef const*&&, AliasRecord***&&)` | — | — |
-| `0x100127390` | 60 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::target(std::type_info const&) const` | — | — |
-| `0x1001273cc` | 12 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::target_type() const` | — | — |
-| `0x1001273d8` | 76 | library | file-local | `std::type_info::operator==(std::type_info const&) const` | — | 1. `std::type_info const&`<br>qualifier `const` |
-| `0x100127424` | 364 | library | hidden | `std::__1::function<long (char**)>::swap(std::__1::function<long (char**)>&)` | — | — |
-| `0x100127590` | 4 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::~__func()` | — | — |
-| `0x100127594` | 4 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::~__func()` | — | — |
-| `0x100127598` | 52 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::__clone() const` | — | — |
-| `0x1001275cc` | 24 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::__clone(std::__1::__function::__base<long (char**)>*) const` | — | — |
-| `0x1001275e4` | 4 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::destroy()` | — | — |
-| `0x1001275e8` | 4 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::destroy_deallocate()` | — | — |
-| `0x1001275ec` | 12 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::operator()(char**&&)` | — | — |
-| `0x1001275f8` | 60 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::target(std::type_info const&) const` | — | — |
-| `0x100127634` | 12 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::target_type() const` | — | — |
-| `0x100127640` | 364 | library | hidden | `std::__1::function<void (char**)>::swap(std::__1::function<void (char**)>&)` | — | — |
-| `0x1001277ac` | 4 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::~__func()` | — | — |
-| `0x1001277b0` | 4 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::~__func()` | — | — |
-| `0x1001277b4` | 52 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::__clone() const` | — | — |
-| `0x1001277e8` | 24 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::__clone(std::__1::__function::__base<void (char**)>*) const` | — | — |
-| `0x100127800` | 4 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::destroy()` | — | — |
-| `0x100127804` | 4 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::destroy_deallocate()` | — | — |
-| `0x100127808` | 12 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::operator()(char**&&)` | — | — |
-| `0x100127814` | 60 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::target(std::type_info const&) const` | — | — |
-| `0x100127850` | 12 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::target_type() const` | — | — |
-| `0x10012785c` | 364 | library | hidden | `std::__1::function<char** (long)>::swap(std::__1::function<char** (long)>&)` | — | — |
-| `0x1001279c8` | 4 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::~__func()` | — | — |
-| `0x1001279cc` | 4 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::~__func()` | — | — |
-| `0x1001279d0` | 52 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::__clone() const` | — | — |
-| `0x100127a04` | 24 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::__clone(std::__1::__function::__base<char** (long)>*) const` | — | — |
-| `0x100127a1c` | 4 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::destroy()` | — | — |
-| `0x100127a20` | 4 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::destroy_deallocate()` | — | — |
-| `0x100127a24` | 12 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::operator()(long&&)` | — | — |
-| `0x100127a30` | 60 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::target(std::type_info const&) const` | — | — |
-| `0x100127a6c` | 12 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::target_type() const` | — | — |
-| `0x100127a78` | 12 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x100127a84` | 4 | destructor | hidden | `UMacFloatingWindow::~UMacFloatingWindow()` | none (destructor) | none |
-| `0x100127a88` | 412 | constructor | hidden | `UMacFloatingWindow::UMacFloatingWindow(short, AppWindowKind, bool, bool, bool)` | none (constructor) | 1. `short`<br>2. `AppWindowKind`<br>3. `bool`<br>4. `bool`<br>5. `bool` |
-| `0x100127c24` | 32 | method | hidden | `UMacFloatingWindow::GetMacDialogPtr()` | — | none |
-| `0x100127c44` | 144 | destructor | hidden | `UMacFloatingWindow::~UMacFloatingWindow()` | none (destructor) | none |
-| `0x100127cd4` | 20 | destructor | hidden | `UMacFloatingWindow::~UMacFloatingWindow()` | none (destructor) | none |
-| `0x100127ce8` | 40 | method | hidden | `UMacFloatingWindow::IsVisible()` | — | none |
-| `0x100127d10` | 52 | method | hidden | `UMacFloatingWindow::GetMacWindowPtr()` | — | none |
-| `0x100127d44` | 24 | method | hidden | `UMacFloatingWindow::Close()` | — | none |
-| `0x100127d5c` | 200 | method | hidden | `UMacFloatingWindow::Show(bool)` | — | 1. `bool` |
-| `0x100127e24` | 4 | method | hidden | `UMacFloatingWindow::PrepareToShow()` | — | none |
-| `0x100127e28` | 4 | method | hidden | `UMacFloatingWindow::PrepareToHide()` | — | none |
-| `0x100127e2c` | 4 | method | hidden | `UMacFloatingWindow::AdjustContent()` | — | none |
-| `0x100127e30` | 4 | method | hidden | `UMacFloatingWindow::ResizeContent()` | — | none |
-| `0x100127e34` | 4 | method | hidden | `UMacFloatingWindow::DoContentClick(short)` | — | 1. `short` |
-| `0x100127e38` | 8 | method | hidden | `UMacFloatingWindow::DoKeyDownEvent(OpaqueCocoaEvent*)` | — | 1. `OpaqueCocoaEvent*` |
-| `0x100127e40` | 32 | constructor | hidden | `UPortableFloatingWindow::UPortableFloatingWindow(short, AppWindowKind, bool, bool, bool)` | none (constructor) | 1. `short`<br>2. `AppWindowKind`<br>3. `bool`<br>4. `bool`<br>5. `bool` |
-| `0x100127e60` | 4 | destructor | hidden | `UPortableFloatingWindow::~UPortableFloatingWindow()` | none (destructor) | none |
-| `0x100127e64` | 4 | destructor | hidden | `UPortableFloatingWindow::~UPortableFloatingWindow()` | none (destructor) | none |
-| `0x100127e68` | 4 | destructor | hidden | `UPortableFloatingWindow::~UPortableFloatingWindow()` | none (destructor) | none |
-| `0x100127e6c` | 164 | method | hidden | `UPortableFloatingWindow::AppendXPFloatingWindowToChain()` | — | none |
-| `0x100127f10` | 92 | method | hidden | `UPortableFloatingWindow::DoContentClick(short)` | — | 1. `short` |
-| `0x100127f6c` | 152 | method | hidden | `UPortableFloatingWindow::GetConfiguration(Point*)` | — | 1. `Point*` |
-| `0x100128004` | 156 | C++ function | hidden | `GetMacFloatingWindow(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x1001280a0` | 52 | C++ function | hidden | `GetMacFloatingWindow(short)` | — | 1. `short` |
-| `0x1001280d4` | 108 | C++ function | hidden | `GetMacDialogPtr(short)` | — | 1. `short` |
-| `0x100128140` | 136 | C++ function | hidden | `GetMacWindowPtr(short)` | — | 1. `short` |
-| `0x1001281c8` | 8 | method | hidden | `UMacFloatingWindow::GetFinaleCallBack()` | — | none |
-| `0x1001281d0` | 8 | method | hidden | `UMacFloatingWindow::BoundsChanging(EHRECT*)` | — | 1. `EHRECT*` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
-| `0x1001281d8` | 4 | method | hidden | `UMacFloatingWindow::BoundsChanged(unsigned int, Rect const&, Rect const&)` | — | 1. `unsigned int`<br>2. `Rect const&` (layout: [Rect](record-layouts.md#layout-Rect))<br>3. `Rect const&` (layout: [Rect](record-layouts.md#layout-Rect)) |
-| `0x1001281dc` | 8 | method | hidden | `UMacFloatingWindow::GetMinimumSize()` | — | none |
-| `0x1001281e4` | 8 | method | hidden | `UMacFloatingWindow::GetMaximumSize()` | — | none |
-| `0x1001281ec` | 4 | method | hidden | `UMacFloatingWindow::SyncWithCurrentDocument()` | — | none |
-| `0x1001281f0` | 8 | method | hidden | `UPortableFloatingWindow::DoKeyDownEvent(OpaqueCocoaEvent*)` | — | 1. `OpaqueCocoaEvent*` |
-| `0x1001281f8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_UFloatingWindow.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100126c5c` | 120 | method | hidden | `AliasDeprecationManager::GetFSNewAliasFPtr()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100126cd4` | 172 | library | hidden | `std::__1::function<short (FSRef const*, FSRef const*, AliasRecord***)>& std::__1::function<short (FSRef const*, FSRef const*, AliasRecord***)>::operator=<short (*)(FSRef const*, FSRef const*, AliasRecord***), void>(short (*&&)(FSRef const*, FSRef const*, AliasRecord***))` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100126d80` | 120 | method | hidden | `AliasDeprecationManager::GetHandleSizeFPtr()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100126df8` | 172 | library | hidden | `std::__1::function<long (char**)>& std::__1::function<long (char**)>::operator=<long (*)(char**), void>(long (*&&)(char**))` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100126ea4` | 120 | method | hidden | `AliasDeprecationManager::GetDisposeHandleFPtr()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100126f1c` | 172 | library | hidden | `std::__1::function<void (char**)>& std::__1::function<void (char**)>::operator=<void (*)(char**), void>(void (*&&)(char**))` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100126fc8` | 120 | method | hidden | `AliasDeprecationManager::GetNewHandleFPtr()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127040` | 172 | library | hidden | `std::__1::function<char** (long)>& std::__1::function<char** (long)>::operator=<char** (*)(long), void>(char** (*&&)(long))` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001270ec` | 88 | method | hidden | `AliasDeprecationManager::instance()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127144` | 44 | method | hidden | `AliasDeprecationManager::uninitializeInstance()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127170` | 68 | method | hidden | `AliasDeprecationManager::loadFrameworkBundle(__CFString const*)` | — | 1. `__CFString const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001271b4` | 364 | library | hidden | `std::__1::function<short (FSRef const*, FSRef const*, AliasRecord***)>::swap(std::__1::function<short (FSRef const*, FSRef const*, AliasRecord***)>&)` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127320` | 4 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::~__func()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127324` | 4 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::~__func()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127328` | 52 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::__clone() const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10012735c` | 24 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::__clone(std::__1::__function::__base<short (FSRef const*, FSRef const*, AliasRecord***)>*) const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127374` | 4 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::destroy()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127378` | 4 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::destroy_deallocate()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10012737c` | 20 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::operator()(FSRef const*&&, FSRef const*&&, AliasRecord***&&)` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127390` | 60 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::target(std::type_info const&) const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001273cc` | 12 | library | hidden | `std::__1::__function::__func<short (*)(FSRef const*, FSRef const*, AliasRecord***), std::__1::allocator<short (*)(FSRef const*, FSRef const*, AliasRecord***)>, short (FSRef const*, FSRef const*, AliasRecord***)>::target_type() const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001273d8` | 76 | library | file-local | `std::type_info::operator==(std::type_info const&) const` | — | 1. `std::type_info const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127424` | 364 | library | hidden | `std::__1::function<long (char**)>::swap(std::__1::function<long (char**)>&)` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127590` | 4 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::~__func()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127594` | 4 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::~__func()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127598` | 52 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::__clone() const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001275cc` | 24 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::__clone(std::__1::__function::__base<long (char**)>*) const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001275e4` | 4 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::destroy()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001275e8` | 4 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::destroy_deallocate()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001275ec` | 12 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::operator()(char**&&)` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001275f8` | 60 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::target(std::type_info const&) const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127634` | 12 | library | hidden | `std::__1::__function::__func<long (*)(char**), std::__1::allocator<long (*)(char**)>, long (char**)>::target_type() const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127640` | 364 | library | hidden | `std::__1::function<void (char**)>::swap(std::__1::function<void (char**)>&)` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001277ac` | 4 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::~__func()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001277b0` | 4 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::~__func()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001277b4` | 52 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::__clone() const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001277e8` | 24 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::__clone(std::__1::__function::__base<void (char**)>*) const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127800` | 4 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::destroy()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127804` | 4 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::destroy_deallocate()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127808` | 12 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::operator()(char**&&)` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127814` | 60 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::target(std::type_info const&) const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127850` | 12 | library | hidden | `std::__1::__function::__func<void (*)(char**), std::__1::allocator<void (*)(char**)>, void (char**)>::target_type() const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10012785c` | 364 | library | hidden | `std::__1::function<char** (long)>::swap(std::__1::function<char** (long)>&)` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001279c8` | 4 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::~__func()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001279cc` | 4 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::~__func()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1001279d0` | 52 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::__clone() const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127a04` | 24 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::__clone(std::__1::__function::__base<char** (long)>*) const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127a1c` | 4 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::destroy()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127a20` | 4 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::destroy_deallocate()` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127a24` | 12 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::operator()(long&&)` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127a30` | 60 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::target(std::type_info const&) const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127a6c` | 12 | library | hidden | `std::__1::__function::__func<char** (*)(long), std::__1::allocator<char** (*)(long)>, char** (long)>::target_type() const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100127a78` | 12 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127a84` | 4 | destructor | hidden | `UMacFloatingWindow::~UMacFloatingWindow()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127a88` | 412 | constructor | hidden | `UMacFloatingWindow::UMacFloatingWindow(short, AppWindowKind, bool, bool, bool)` | none (constructor) | 1. `short`<br>2. `AppWindowKind`<br>3. `bool`<br>4. `bool`<br>5. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127c24` | 32 | method | hidden | `UMacFloatingWindow::GetMacDialogPtr()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127c44` | 144 | destructor | hidden | `UMacFloatingWindow::~UMacFloatingWindow()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127cd4` | 20 | destructor | hidden | `UMacFloatingWindow::~UMacFloatingWindow()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127ce8` | 40 | method | hidden | `UMacFloatingWindow::IsVisible()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127d10` | 52 | method | hidden | `UMacFloatingWindow::GetMacWindowPtr()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127d44` | 24 | method | hidden | `UMacFloatingWindow::Close()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127d5c` | 200 | method | hidden | `UMacFloatingWindow::Show(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e24` | 4 | method | hidden | `UMacFloatingWindow::PrepareToShow()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e28` | 4 | method | hidden | `UMacFloatingWindow::PrepareToHide()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e2c` | 4 | method | hidden | `UMacFloatingWindow::AdjustContent()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e30` | 4 | method | hidden | `UMacFloatingWindow::ResizeContent()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e34` | 4 | method | hidden | `UMacFloatingWindow::DoContentClick(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e38` | 8 | method | hidden | `UMacFloatingWindow::DoKeyDownEvent(OpaqueCocoaEvent*)` | — | 1. `OpaqueCocoaEvent*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e40` | 32 | constructor | hidden | `UPortableFloatingWindow::UPortableFloatingWindow(short, AppWindowKind, bool, bool, bool)` | none (constructor) | 1. `short`<br>2. `AppWindowKind`<br>3. `bool`<br>4. `bool`<br>5. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e60` | 4 | destructor | hidden | `UPortableFloatingWindow::~UPortableFloatingWindow()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e64` | 4 | destructor | hidden | `UPortableFloatingWindow::~UPortableFloatingWindow()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e68` | 4 | destructor | hidden | `UPortableFloatingWindow::~UPortableFloatingWindow()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127e6c` | 164 | method | hidden | `UPortableFloatingWindow::AppendXPFloatingWindowToChain()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127f10` | 92 | method | hidden | `UPortableFloatingWindow::DoContentClick(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100127f6c` | 152 | method | hidden | `UPortableFloatingWindow::GetConfiguration(Point*)` | — | 1. `Point*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100128004` | 156 | C++ function | hidden | `GetMacFloatingWindow(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001280a0` | 52 | C++ function | hidden | `GetMacFloatingWindow(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001280d4` | 108 | C++ function | hidden | `GetMacDialogPtr(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x100128140` | 136 | C++ function | hidden | `GetMacWindowPtr(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001281c8` | 8 | method | hidden | `UMacFloatingWindow::GetFinaleCallBack()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001281d0` | 8 | method | hidden | `UMacFloatingWindow::BoundsChanging(EHRECT*)` | — | 1. `EHRECT*` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001281d8` | 4 | method | hidden | `UMacFloatingWindow::BoundsChanged(unsigned int, Rect const&, Rect const&)` | — | 1. `unsigned int`<br>2. `Rect const&` (layout: [Rect](record-layouts.md#layout-Rect))<br>3. `Rect const&` (layout: [Rect](record-layouts.md#layout-Rect)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001281dc` | 8 | method | hidden | `UMacFloatingWindow::GetMinimumSize()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001281e4` | 8 | method | hidden | `UMacFloatingWindow::GetMaximumSize()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001281ec` | 4 | method | hidden | `UMacFloatingWindow::SyncWithCurrentDocument()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001281f0` | 8 | method | hidden | `UPortableFloatingWindow::DoKeyDownEvent(OpaqueCocoaEvent*)` | — | 1. `OpaqueCocoaEvent*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
+| `0x1001281f8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_UFloatingWindow.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:71` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b0919c` | 24 | cold clone | file-local | `AliasDeprecationManager::GetFSNewAliasFPtr() (.cold.1)`<br>part of `0x100126c5c` |
-| `0x100b091b4` | 24 | cold clone | file-local | `AliasDeprecationManager::GetHandleSizeFPtr() (.cold.1)`<br>part of `0x100126d80` |
-| `0x100b091cc` | 24 | cold clone | file-local | `AliasDeprecationManager::GetDisposeHandleFPtr() (.cold.1)`<br>part of `0x100126ea4` |
-| `0x100b091e4` | 24 | cold clone | file-local | `AliasDeprecationManager::GetNewHandleFPtr() (.cold.1)`<br>part of `0x100126fc8` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b0919c` | 24 | cold clone | file-local | `AliasDeprecationManager::GetFSNewAliasFPtr() (.cold.1)`<br>part of `0x100126c5c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100126c5c; range-inference:71` |
+| `0x100b091b4` | 24 | cold clone | file-local | `AliasDeprecationManager::GetHandleSizeFPtr() (.cold.1)`<br>part of `0x100126d80` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100126d80; range-inference:71` |
+| `0x100b091cc` | 24 | cold clone | file-local | `AliasDeprecationManager::GetDisposeHandleFPtr() (.cold.1)`<br>part of `0x100126ea4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100126ea4; range-inference:71` |
+| `0x100b091e4` | 24 | cold clone | file-local | `AliasDeprecationManager::GetNewHandleFPtr() (.cold.1)`<br>part of `0x100126fc8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100126fc8; range-inference:71` |
 
 ## Data in binary order
 

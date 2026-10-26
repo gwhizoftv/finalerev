@@ -1,10 +1,14 @@
 # `AudioFileSchema`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 22, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290e778`, 7 slots in its first group | decoded vtable |
 | Base classes | `VolumeBehavior` (public, offset 0); `PanBehavior` (public, offset 32) | typeinfo |
@@ -30,32 +34,32 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009d7410` | `AudioFileSchema::SetCurrentAudioFileSchema(AudioFileSchema*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d7440` | `AudioFileSchema::GetCurrentAudioFileSchema()` | method | `unknown_return_t` **slot** | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d744c` | `AudioFileSchema::CullingAudioFileSchema(AudioFileSchema const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d748c` | `AudioFileSchema::StartAudioFileSchema()` | method | `unknown_return_t` **slot** | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d74a4` | `AudioFileSchema::PauseAudioFileSchema()` | method | `unknown_return_t` **slot** | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d7f88` | `AudioFileSchema::ValidateAudioFileFormat(ahLibFConv::ahFile const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d8020` | `AudioFileSchema::AudioFileSchema(float)` | constructor | none | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d809c` | `AudioFileSchema::~AudioFileSchema()` | destructor | none | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d8400` | `AudioFileSchema::AddClip(unsigned int, ahLibFConv::ahFile const&, unsigned int, unsigned int, unsigned int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d85a0` | `AudioFileSchema::DeleteClip(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d86f0` | `AudioFileSchema::ClearClips()` | method | `unknown_return_t` **slot** | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d8700` | `AudioFileSchema::UpdateClipSchemaStartTime(unsigned int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d878c` | `AudioFileSchema::UpdateClipSchemaStartTime_ms(unsigned int, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d87b4` | `AudioFileSchema::Prime(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d8824` | `AudioFileSchema::Prime_ms(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d884c` | `AudioFileSchema::ReadNextSamples(juce::AudioBuffer<float>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d89a0` | `AudioFileSchema::GetSampleOverviewNumberOfChannels(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d8a48` | `AudioFileSchema::GetSampleOverview_ClipRelative(unsigned int, std::__1::valarray<float>&, std::__1::valarray<float>&, std::__1::valarray<float>&, int, unsigned int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d8b24` | `AudioFileSchema::GetSampleOverview_ClipRelative_ms(unsigned int, std::__1::valarray<float>&, std::__1::valarray<float>&, std::__1::valarray<float>&, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d8b60` | `AudioFileSchema::SetClipActive(unsigned int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d8bec` | `AudioFileSchema::SetAllClipsActive(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d8c4c` | `AudioFileSchema::SetGroupPan(int, float)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d8ce0` | `AudioFileSchema::SetGroupVolume(int, float)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
-| `0x1009d8d74` | `AudioFileSchema::GetLevel(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009d7410` | `AudioFileSchema::SetCurrentAudioFileSchema(AudioFileSchema*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d7440` | `AudioFileSchema::GetCurrentAudioFileSchema()` | method | `unknown_return_t` **slot** | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d744c` | `AudioFileSchema::CullingAudioFileSchema(AudioFileSchema const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d748c` | `AudioFileSchema::StartAudioFileSchema()` | method | `unknown_return_t` **slot** | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d74a4` | `AudioFileSchema::PauseAudioFileSchema()` | method | `unknown_return_t` **slot** | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d7f88` | `AudioFileSchema::ValidateAudioFileFormat(ahLibFConv::ahFile const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d8020` | `AudioFileSchema::AudioFileSchema(float)` | constructor | none | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d809c` | `AudioFileSchema::~AudioFileSchema()` | destructor | none | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d8400` | `AudioFileSchema::AddClip(unsigned int, ahLibFConv::ahFile const&, unsigned int, unsigned int, unsigned int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d85a0` | `AudioFileSchema::DeleteClip(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d86f0` | `AudioFileSchema::ClearClips()` | method | `unknown_return_t` **slot** | none | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d8700` | `AudioFileSchema::UpdateClipSchemaStartTime(unsigned int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d878c` | `AudioFileSchema::UpdateClipSchemaStartTime_ms(unsigned int, long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d87b4` | `AudioFileSchema::Prime(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d8824` | `AudioFileSchema::Prime_ms(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d884c` | `AudioFileSchema::ReadNextSamples(juce::AudioBuffer<float>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d89a0` | `AudioFileSchema::GetSampleOverviewNumberOfChannels(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d8a48` | `AudioFileSchema::GetSampleOverview_ClipRelative(unsigned int, std::__1::valarray<float>&, std::__1::valarray<float>&, std::__1::valarray<float>&, int, unsigned int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d8b24` | `AudioFileSchema::GetSampleOverview_ClipRelative_ms(unsigned int, std::__1::valarray<float>&, std::__1::valarray<float>&, std::__1::valarray<float>&, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d8b60` | `AudioFileSchema::SetClipActive(unsigned int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d8bec` | `AudioFileSchema::SetAllClipsActive(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d8c4c` | `AudioFileSchema::SetGroupPan(int, float)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d8ce0` | `AudioFileSchema::SetGroupVolume(int, float)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
+| `0x1009d8d74` | `AudioFileSchema::GetLevel(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [587](../../../source-files/587-AudioFileSchema.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:587` |
 
 <a id="header"></a>
 

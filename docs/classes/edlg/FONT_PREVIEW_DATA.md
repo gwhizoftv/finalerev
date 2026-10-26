@@ -1,10 +1,14 @@
 # `edlg::FONT_PREVIEW_DATA`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 56 bytes (allocation) | `operator new(56)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,9 +29,9 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007252a8` | `edlg::FONT_PREVIEW_DATA::FONT_PREVIEW_DATA()` | constructor | none | none | [427](../../source-files/427-FDLGUTIL.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007252a8` | `edlg::FONT_PREVIEW_DATA::FONT_PREVIEW_DATA()` | constructor | none | none | [427](../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:427` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `UMidiPatchGroup`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 428 bytes | |
 | Polymorphic | yes: vtable `0x1028fbfb8`, 6 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -57,21 +61,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10003f608` | `UMidiPatchGroup::UMidiPatchGroup()` | constructor | none | none | [15](../../../source-files/015-FCMixerWindowController.mm.md) |
-| `0x10071d7c8` | `UMidiPatchGroup::Init(EDLG, fcdlg::FCFinaleDialog*, short, short, short, short, short, short, short, short, short, short, short, short, short, short, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13`, `a14`, `a15`, `a16`, `a17`, `a18`, `a19` **slots** | [427](../../../source-files/427-FDLGUTIL.CPP.md) |
-| `0x10071db9c` | `UMidiPatchGroup::SetFinPatch(FIN_PATCH const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [427](../../../source-files/427-FDLGUTIL.CPP.md) |
-| `0x10071dc48` | `UMidiPatchGroup::SetGMPopup(FIN_PATCH const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [427](../../../source-files/427-FDLGUTIL.CPP.md) |
-| `0x10071dcf8` | `UMidiPatchGroup::GetFinPatch(FIN_PATCH&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [427](../../../source-files/427-FDLGUTIL.CPP.md) |
-| `0x10071dd78` | `UMidiPatchGroup::SyncCoreMIDIPatchPopup()` | method | `unknown_return_t` **slot** | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) |
-| `0x10071ddb4` | `UMidiPatchGroup::EnableDlgItems() const` | method | `unknown_return_t` **slot** | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) |
-| `0x10071e18c` | `UMidiPatchGroup::DisableDlgItems() const` | method | `unknown_return_t` **slot** | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) |
-| `0x10071e4a4` | `UMidiPatchGroup::ShowDlgItems() const` | method | `unknown_return_t` **slot** | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) |
-| `0x10071e7bc` | `UMidiPatchGroup::HideDlgItems() const` | method | `unknown_return_t` **slot** | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) |
-| `0x10071ead4` | `UMidiPatchGroup::SetEDLGItemVirtualChannel(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [427](../../../source-files/427-FDLGUTIL.CPP.md) |
-| `0x10071eb20` | `UMidiPatchGroup::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [427](../../../source-files/427-FDLGUTIL.CPP.md) |
-| `0x1007251bc` | `UMidiPatchGroup::~UMidiPatchGroup()` | destructor | none | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10003f608` | `UMidiPatchGroup::UMidiPatchGroup()` | constructor | none | none | [15](../../../source-files/015-FCMixerWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:15` |
+| `0x10071d7c8` | `UMidiPatchGroup::Init(EDLG, fcdlg::FCFinaleDialog*, short, short, short, short, short, short, short, short, short, short, short, short, short, short, short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13`, `a14`, `a15`, `a16`, `a17`, `a18`, `a19` **slots** | [427](../../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:427` |
+| `0x10071db9c` | `UMidiPatchGroup::SetFinPatch(FIN_PATCH const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [427](../../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:427` |
+| `0x10071dc48` | `UMidiPatchGroup::SetGMPopup(FIN_PATCH const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [427](../../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:427` |
+| `0x10071dcf8` | `UMidiPatchGroup::GetFinPatch(FIN_PATCH&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [427](../../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:427` |
+| `0x10071dd78` | `UMidiPatchGroup::SyncCoreMIDIPatchPopup()` | method | `unknown_return_t` **slot** | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:427` |
+| `0x10071ddb4` | `UMidiPatchGroup::EnableDlgItems() const` | method | `unknown_return_t` **slot** | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:427` |
+| `0x10071e18c` | `UMidiPatchGroup::DisableDlgItems() const` | method | `unknown_return_t` **slot** | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:427` |
+| `0x10071e4a4` | `UMidiPatchGroup::ShowDlgItems() const` | method | `unknown_return_t` **slot** | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:427` |
+| `0x10071e7bc` | `UMidiPatchGroup::HideDlgItems() const` | method | `unknown_return_t` **slot** | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:427` |
+| `0x10071ead4` | `UMidiPatchGroup::SetEDLGItemVirtualChannel(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [427](../../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:427` |
+| `0x10071eb20` | `UMidiPatchGroup::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [427](../../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:427` |
+| `0x1007251bc` | `UMidiPatchGroup::~UMidiPatchGroup()` | destructor | none | none | [427](../../../source-files/427-FDLGUTIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:427` |
 
 <a id="header"></a>
 

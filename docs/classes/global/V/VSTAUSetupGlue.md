@@ -1,10 +1,14 @@
 # `VSTAUSetupGlue`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 16 bytes (allocation) | `operator new(16)` before its constructor |
 | Polymorphic | yes: vtable `0x1028fbcb0`, 13 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -42,23 +46,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007123b4` | `VSTAUSetupGlue::VSTAUSetupGlue()` | constructor | none | none | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007123e8` | `VSTAUSetupGlue::~VSTAUSetupGlue()` | destructor | none | none | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007123fc` | `VSTAUSetupGlue::BankHoldsSMSS(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100712404` | `VSTAUSetupGlue::OnBankInstPopup(short, int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100712590` | `VSTAUSetupGlue::UnloadPlayerFromBank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007125d4` | `VSTAUSetupGlue::OnBankInstEdit(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007125dc` | `VSTAUSetupGlue::OnBankFxPopup(short, int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007126ac` | `VSTAUSetupGlue::OnBankFxEdit(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x10071271c` | `VSTAUSetupGlue::OnFinalFxPopup(int, int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x1007127ec` | `VSTAUSetupGlue::OnFinalFxEdit(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100712854` | `VSTAUSetupGlue::OnBankVolume(short, float)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100712864` | `VSTAUSetupGlue::OnFinalMixVolume(float)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100712874` | `VSTAUSetupGlue::OnBankFxBypass(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100712884` | `VSTAUSetupGlue::OnFinalFxBypass(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
-| `0x100712894` | `VSTAUSetupGlue::SynchSetupStateToHost(VSTAUSetupState*, UPopupMenu*, UPopupMenu*, std::__1::shared_ptr<FxInfoSet>)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007123b4` | `VSTAUSetupGlue::VSTAUSetupGlue()` | constructor | none | none | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007123e8` | `VSTAUSetupGlue::~VSTAUSetupGlue()` | destructor | none | none | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007123fc` | `VSTAUSetupGlue::BankHoldsSMSS(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100712404` | `VSTAUSetupGlue::OnBankInstPopup(short, int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100712590` | `VSTAUSetupGlue::UnloadPlayerFromBank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007125d4` | `VSTAUSetupGlue::OnBankInstEdit(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007125dc` | `VSTAUSetupGlue::OnBankFxPopup(short, int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007126ac` | `VSTAUSetupGlue::OnBankFxEdit(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x10071271c` | `VSTAUSetupGlue::OnFinalFxPopup(int, int, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x1007127ec` | `VSTAUSetupGlue::OnFinalFxEdit(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100712854` | `VSTAUSetupGlue::OnBankVolume(short, float)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100712864` | `VSTAUSetupGlue::OnFinalMixVolume(float)` | method | `unknown_return_t` **slot** | `a1` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100712874` | `VSTAUSetupGlue::OnBankFxBypass(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100712884` | `VSTAUSetupGlue::OnFinalFxBypass(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
+| `0x100712894` | `VSTAUSetupGlue::SynchSetupStateToHost(VSTAUSetupState*, UPopupMenu*, UPopupMenu*, std::__1::shared_ptr<FxInfoSet>)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [425](../../../source-files/425-VSTAUSetupDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:425` |
 
 <a id="header"></a>
 

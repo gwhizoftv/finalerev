@@ -1,10 +1,14 @@
 # `MarkingsList`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 33 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,25 +32,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003a55a8` | `MarkingsList::GetMarkingsListSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) |
-| `0x1003a55ec` | `MarkingsList::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) |
-| `0x1003a5754` | `MarkingsList::SetItem(MarkingsList&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) |
-| `0x1003a57b4` | `MarkingsList::SetCmper(MarkingsList&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) |
-| `0x1003a57e4` | `MarkingsList::SetTag(MarkingsList&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) |
-| `0x1003a589c` | `MarkingsList::CreateMarkingsList(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) |
-| `0x1003a5a0c` | `MarkingsList::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) |
-| `0x1003a5aac` | `MarkingsList::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) |
-| `0x100841d00` | `MarkingsList::SaveMarkingsList(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [501](../../../source-files/501-ExprAssigns.cpp.md) |
-| `0x100841dc8` | `MarkingsList::LoadMarkingsListSub()` | method | `unknown_return_t` **slot** | none | [501](../../../source-files/501-ExprAssigns.cpp.md) |
-| `0x100841e74` | `MarkingsList::LoadMarkingsList()` | method | `unknown_return_t` **slot** | none | [501](../../../source-files/501-ExprAssigns.cpp.md) |
-| `0x100842290` | `MarkingsList::AddItem(SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [501](../../../source-files/501-ExprAssigns.cpp.md) |
-| `0x10084239c` | `MarkingsList::InsertItem(int, SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [501](../../../source-files/501-ExprAssigns.cpp.md) |
-| `0x1008423a8` | `MarkingsList::FindItem(SelectionDialogItem const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [501](../../../source-files/501-ExprAssigns.cpp.md) |
-| `0x100842404` | `MarkingsList::DeleteItem(SelectionDialogItem const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [501](../../../source-files/501-ExprAssigns.cpp.md) |
-| `0x1008424e4` | `MarkingsList::SwapItems(SelectionDialogItem const&, SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [501](../../../source-files/501-ExprAssigns.cpp.md) |
-| `0x100842618` | `MarkingsList::IsMarkingsListItem(SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [501](../../../source-files/501-ExprAssigns.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003a55a8` | `MarkingsList::GetMarkingsListSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:215` |
+| `0x1003a55ec` | `MarkingsList::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:215` |
+| `0x1003a5754` | `MarkingsList::SetItem(MarkingsList&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:215` |
+| `0x1003a57b4` | `MarkingsList::SetCmper(MarkingsList&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:215` |
+| `0x1003a57e4` | `MarkingsList::SetTag(MarkingsList&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:215` |
+| `0x1003a589c` | `MarkingsList::CreateMarkingsList(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:215` |
+| `0x1003a5a0c` | `MarkingsList::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:215` |
+| `0x1003a5aac` | `MarkingsList::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [215](../../../source-files/215-MarkingsListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:215` |
+| `0x100841d00` | `MarkingsList::SaveMarkingsList(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [501](../../../source-files/501-ExprAssigns.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:501` |
+| `0x100841dc8` | `MarkingsList::LoadMarkingsListSub()` | method | `unknown_return_t` **slot** | none | [501](../../../source-files/501-ExprAssigns.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:501` |
+| `0x100841e74` | `MarkingsList::LoadMarkingsList()` | method | `unknown_return_t` **slot** | none | [501](../../../source-files/501-ExprAssigns.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:501` |
+| `0x100842290` | `MarkingsList::AddItem(SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [501](../../../source-files/501-ExprAssigns.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:501` |
+| `0x10084239c` | `MarkingsList::InsertItem(int, SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [501](../../../source-files/501-ExprAssigns.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:501` |
+| `0x1008423a8` | `MarkingsList::FindItem(SelectionDialogItem const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [501](../../../source-files/501-ExprAssigns.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:501` |
+| `0x100842404` | `MarkingsList::DeleteItem(SelectionDialogItem const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [501](../../../source-files/501-ExprAssigns.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:501` |
+| `0x1008424e4` | `MarkingsList::SwapItems(SelectionDialogItem const&, SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [501](../../../source-files/501-ExprAssigns.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:501` |
+| `0x100842618` | `MarkingsList::IsMarkingsListItem(SelectionDialogItem const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [501](../../../source-files/501-ExprAssigns.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:501` |
 
 ## Static members
 

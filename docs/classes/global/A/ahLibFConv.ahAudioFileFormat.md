@@ -1,10 +1,14 @@
 # `ahLibFConv::ahAudioFileFormat`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 23, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 4,312 bytes (at most) | `operator new(4312)` before its constructor (smallest of 4312, 4448: larger ones allocate derived objects) |
 | Polymorphic | yes: vtable `0x1028fe508`, 23 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -60,33 +64,33 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001758f0` | `ahLibFConv::ahAudioFileFormat::GetFormatType() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x100789a48` | `ahLibFConv::ahAudioFileFormat::ahAudioFileFormat()` | constructor | none | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x100789ae8` | `ahLibFConv::ahAudioFileFormat::~ahAudioFileFormat()` | destructor | none | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078a2dc` | `ahLibFConv::ahAudioFileFormat::Create(ahLibFConv::ahFile&, int, float, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078a770` | `ahLibFConv::ahAudioFileFormat::Close()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078c290` | `ahLibFConv::ahAudioFileFormat::CreateFormatObjectFromFile(ahLibFConv::ahFile&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078c43c` | `ahLibFConv::ahAudioFileFormat::CreateFormatObjectFromType(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078c564` | `ahLibFConv::ahAudioFileFormat::FormatIsSupported(ahLibFConv::ahFile&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078c5e8` | `ahLibFConv::ahAudioFileFormat::Open(ahLibFConv::ahFile&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078c6e8` | `ahLibFConv::ahAudioFileFormat::Read(ahLibFConv::ahAudioBuffer&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078c7f0` | `ahLibFConv::ahAudioFileFormat::Write(ahLibFConv::ahAudioBuffer&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078c8f8` | `ahLibFConv::ahAudioFileFormat::Skip(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078c970` | `ahLibFConv::ahAudioFileFormat::Seek(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078c9ec` | `ahLibFConv::ahAudioFileFormat::SetEndOfFile(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078ca64` | `ahLibFConv::ahAudioFileFormat::OpenRaw(ahLibFConv::ahFile&, int, float, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078cb68` | `ahLibFConv::ahAudioFileFormat::ReadRaw(unsigned char*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078cc0c` | `ahLibFConv::ahAudioFileFormat::WriteRaw(unsigned char*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078ccac` | `ahLibFConv::ahAudioFileFormat::SetASyncWrite(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078cd1c` | `ahLibFConv::ahAudioFileFormat::SetASyncRead(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078cda4` | `ahLibFConv::ahAudioFileFormat::IsOpen() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078cdd4` | `ahLibFConv::ahAudioFileFormat::GetNumberOfChannels() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078cddc` | `ahLibFConv::ahAudioFileFormat::GetSampleRate() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078cde4` | `ahLibFConv::ahAudioFileFormat::GetSampleType() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078cdec` | `ahLibFConv::ahAudioFileFormat::GetFrameSize() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
-| `0x10078cdf4` | `ahLibFConv::ahAudioFileFormat::GetNumberOfFrames() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001758f0` | `ahLibFConv::ahAudioFileFormat::GetFormatType() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x100789a48` | `ahLibFConv::ahAudioFileFormat::ahAudioFileFormat()` | constructor | none | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x100789ae8` | `ahLibFConv::ahAudioFileFormat::~ahAudioFileFormat()` | destructor | none | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078a2dc` | `ahLibFConv::ahAudioFileFormat::Create(ahLibFConv::ahFile&, int, float, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078a770` | `ahLibFConv::ahAudioFileFormat::Close()` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078c290` | `ahLibFConv::ahAudioFileFormat::CreateFormatObjectFromFile(ahLibFConv::ahFile&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078c43c` | `ahLibFConv::ahAudioFileFormat::CreateFormatObjectFromType(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078c564` | `ahLibFConv::ahAudioFileFormat::FormatIsSupported(ahLibFConv::ahFile&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078c5e8` | `ahLibFConv::ahAudioFileFormat::Open(ahLibFConv::ahFile&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078c6e8` | `ahLibFConv::ahAudioFileFormat::Read(ahLibFConv::ahAudioBuffer&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078c7f0` | `ahLibFConv::ahAudioFileFormat::Write(ahLibFConv::ahAudioBuffer&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078c8f8` | `ahLibFConv::ahAudioFileFormat::Skip(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078c970` | `ahLibFConv::ahAudioFileFormat::Seek(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078c9ec` | `ahLibFConv::ahAudioFileFormat::SetEndOfFile(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078ca64` | `ahLibFConv::ahAudioFileFormat::OpenRaw(ahLibFConv::ahFile&, int, float, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078cb68` | `ahLibFConv::ahAudioFileFormat::ReadRaw(unsigned char*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078cc0c` | `ahLibFConv::ahAudioFileFormat::WriteRaw(unsigned char*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078ccac` | `ahLibFConv::ahAudioFileFormat::SetASyncWrite(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078cd1c` | `ahLibFConv::ahAudioFileFormat::SetASyncRead(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078cda4` | `ahLibFConv::ahAudioFileFormat::IsOpen() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078cdd4` | `ahLibFConv::ahAudioFileFormat::GetNumberOfChannels() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078cddc` | `ahLibFConv::ahAudioFileFormat::GetSampleRate() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078cde4` | `ahLibFConv::ahAudioFileFormat::GetSampleType() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078cdec` | `ahLibFConv::ahAudioFileFormat::GetFrameSize() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
+| `0x10078cdf4` | `ahLibFConv::ahAudioFileFormat::GetNumberOfFrames() const` | method | `unknown_return_t` **slot** | none | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
 
 <a id="header"></a>
 

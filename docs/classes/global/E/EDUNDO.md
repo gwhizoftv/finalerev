@@ -1,10 +1,14 @@
 # `EDUNDO`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 34 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,18 +29,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10070203c` | `EDUNDO::~EDUNDO()` | destructor | none | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x100702070` | `EDUNDO::Undo(EDIT_TEXT_BLOCK&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x100702170` | `EDUNDO::Redo(EDIT_TEXT_BLOCK&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1007022b0` | `EDUNDO::UndoIsAvailable() const` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1007022c0` | `EDUNDO::RedoIsAvailable() const` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1007022ec` | `EDUNDO::StartEdit(EDIT_TEXT_BLOCK const&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x100702340` | `EDUNDO::Mark(EDIT_TEXT_BLOCK const&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1007023d0` | `EDUNDO::EndEdit(EDIT_TEXT_BLOCK const&, unsigned int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x100702424` | `EDUNDO::GetFirstTransaction() const` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x100702460` | `EDUNDO::GetLastTransaction() const` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10070203c` | `EDUNDO::~EDUNDO()` | destructor | none | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x100702070` | `EDUNDO::Undo(EDIT_TEXT_BLOCK&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x100702170` | `EDUNDO::Redo(EDIT_TEXT_BLOCK&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1007022b0` | `EDUNDO::UndoIsAvailable() const` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1007022c0` | `EDUNDO::RedoIsAvailable() const` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1007022ec` | `EDUNDO::StartEdit(EDIT_TEXT_BLOCK const&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x100702340` | `EDUNDO::Mark(EDIT_TEXT_BLOCK const&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1007023d0` | `EDUNDO::EndEdit(EDIT_TEXT_BLOCK const&, unsigned int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x100702424` | `EDUNDO::GetFirstTransaction() const` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x100702460` | `EDUNDO::GetLastTransaction() const` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
 
 <a id="header"></a>
 

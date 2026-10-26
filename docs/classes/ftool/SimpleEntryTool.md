@@ -1,10 +1,14 @@
 # `ftool::SimpleEntryTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 36, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290b600`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::FinaleTool` (public) | typeinfo |
@@ -96,45 +100,45 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::SimpleEntryTool::~SimpleEntryTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100949abc` | `ftool::SimpleEntryTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x100949da0` | `ftool::SimpleEntryTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094a010` | `ftool::SimpleEntryTool::DoAltToolInitHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094a024` | `ftool::SimpleEntryTool::DoAltToolExitHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094a034` | `ftool::SimpleEntryTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094a86c` | `ftool::SimpleEntryTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094aafc` | `ftool::SimpleEntryTool::DoUpdateBeginHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094ab14` | `ftool::SimpleEntryTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094abf4` | `ftool::SimpleEntryTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094b148` | `ftool::SimpleEntryTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094b414` | `ftool::SimpleEntryTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094b434` | `ftool::SimpleEntryTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094b43c` | `ftool::SimpleEntryTool::DoLayerChangePrepareHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094b478` | `ftool::SimpleEntryTool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094bb60` | `ftool::SimpleEntryTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094bb84` | `ftool::SimpleEntryTool::DoChangeViewStyleHandler(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094bb98` | `ftool::SimpleEntryTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094be2c` | `ftool::SimpleEntryTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094d6a8` | `ftool::SimpleEntryTool::DoViewPercChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094d6bc` | `ftool::SimpleEntryTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094d900` | `ftool::SimpleEntryTool::DoSelectToolSwitchHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094d914` | `ftool::SimpleEntryTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094ed58` | `ftool::SimpleEntryTool::DoKeyDownCommandHandler(unsigned int const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094ed64` | `ftool::SimpleEntryTool::DoClickPlayPrepareHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094edd8` | `ftool::SimpleEntryTool::DoClickPlayDoneHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094ee4c` | `ftool::SimpleEntryTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094ee8c` | `ftool::SimpleEntryTool::DoMouseEnteredWindowHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094eea0` | `ftool::SimpleEntryTool::DoMouseExitedWindowHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x10094eed8` | `ftool::SimpleEntryTool::DoTimerEventHandler(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x100950050` | `ftool::SimpleEntryTool::DoActivateAppHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x100950088` | `ftool::SimpleEntryTool::DoDeactivateAppHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x1009500b4` | `ftool::SimpleEntryTool::DoSelectAllHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x1009521b4` | `ftool::SimpleEntryTool::DoPaletteClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x1009521bc` | `ftool::SimpleEntryTool::DoInitMidiHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x1009521dc` | `ftool::SimpleEntryTool::DoExitMidiHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) |
-| `0x1009521fc` | `ftool::SimpleEntryTool::DoMenuDoneHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::SimpleEntryTool::~SimpleEntryTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100949abc` | `ftool::SimpleEntryTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x100949da0` | `ftool::SimpleEntryTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094a010` | `ftool::SimpleEntryTool::DoAltToolInitHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094a024` | `ftool::SimpleEntryTool::DoAltToolExitHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094a034` | `ftool::SimpleEntryTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094a86c` | `ftool::SimpleEntryTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094aafc` | `ftool::SimpleEntryTool::DoUpdateBeginHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094ab14` | `ftool::SimpleEntryTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094abf4` | `ftool::SimpleEntryTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094b148` | `ftool::SimpleEntryTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094b414` | `ftool::SimpleEntryTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094b434` | `ftool::SimpleEntryTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094b43c` | `ftool::SimpleEntryTool::DoLayerChangePrepareHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094b478` | `ftool::SimpleEntryTool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094bb60` | `ftool::SimpleEntryTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094bb84` | `ftool::SimpleEntryTool::DoChangeViewStyleHandler(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094bb98` | `ftool::SimpleEntryTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094be2c` | `ftool::SimpleEntryTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094d6a8` | `ftool::SimpleEntryTool::DoViewPercChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094d6bc` | `ftool::SimpleEntryTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094d900` | `ftool::SimpleEntryTool::DoSelectToolSwitchHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094d914` | `ftool::SimpleEntryTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094ed58` | `ftool::SimpleEntryTool::DoKeyDownCommandHandler(unsigned int const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094ed64` | `ftool::SimpleEntryTool::DoClickPlayPrepareHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094edd8` | `ftool::SimpleEntryTool::DoClickPlayDoneHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094ee4c` | `ftool::SimpleEntryTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094ee8c` | `ftool::SimpleEntryTool::DoMouseEnteredWindowHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094eea0` | `ftool::SimpleEntryTool::DoMouseExitedWindowHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x10094eed8` | `ftool::SimpleEntryTool::DoTimerEventHandler(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x100950050` | `ftool::SimpleEntryTool::DoActivateAppHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x100950088` | `ftool::SimpleEntryTool::DoDeactivateAppHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x1009500b4` | `ftool::SimpleEntryTool::DoSelectAllHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x1009521b4` | `ftool::SimpleEntryTool::DoPaletteClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x1009521bc` | `ftool::SimpleEntryTool::DoInitMidiHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x1009521dc` | `ftool::SimpleEntryTool::DoExitMidiHandler()` | method | `unknown_return_t` **slot** | none | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
+| `0x1009521fc` | `ftool::SimpleEntryTool::DoMenuDoneHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [561](../../source-files/561-SEROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:561` |
 
 <a id="header"></a>
 

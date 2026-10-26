@@ -1,5 +1,7 @@
 # HP_Options_Ornaments.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 200 of 635 · previous: [DurAllotMarkup.cpp](199-DurAllotMarkup.cpp.md) · next: [FrozenSplitMarkup.cpp](201-FrozenSplitMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 15 (15 names) |
 | Static initializer | `__GLOBAL__sub_I_HP_Options_Ornaments.cpp` at `0x10036558c`, 536 bytes |
 | Types | static initializer 1, qualified function 1, Objective-C method 13 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 15 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 1, file-local 14 |
 | Main owners | `HP_Ornaments_Tab_Controller` 13, `FinaleStartupSettings` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -24,23 +28,23 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100365114` | 88 | qualified function | hidden | `FinaleStartupSettings::setToDefault()` | — | none |
-| `0x10036516c` | 64 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller init]` | `id` | none |
-| `0x1003651ac` | 144 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller dealloc]` | `void` | none |
-| `0x10036523c` | 268 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller SetPrefs:]` | `void` | SetPrefs: `void *` |
-| `0x100365348` | 136 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller LockPref:]` | `void` | LockPref: `bool` |
-| `0x1003653d0` | 332 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller UpdatePref]` | `void` | none |
-| `0x10036551c` | 16 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller trillSpeedText]` | `id` | none |
-| `0x10036552c` | 12 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller setTrillSpeedText:]` | `void` | setTrillSpeedText: `id` |
-| `0x100365538` | 16 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller tremSpeedText]` | `id` | none |
-| `0x100365548` | 12 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller setTremSpeedText:]` | `void` | setTremSpeedText: `id` |
-| `0x100365554` | 16 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller humanTrillCheck]` | `id` | none |
-| `0x100365564` | 12 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller setHumanTrillCheck:]` | `void` | setHumanTrillCheck: `id` |
-| `0x100365570` | 16 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller pitchBendShakeCheck]` | `id` | none |
-| `0x100365580` | 12 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller setPitchBendShakeCheck:]` | `void` | setPitchBendShakeCheck: `id` |
-| `0x10036558c` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Ornaments.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100365114` | 88 | qualified function | hidden | `FinaleStartupSettings::setToDefault()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
+| `0x10036516c` | 64 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller init]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
+| `0x1003651ac` | 144 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller dealloc]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
+| `0x10036523c` | 268 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller SetPrefs:]` | `void` | SetPrefs: `void *` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
+| `0x100365348` | 136 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller LockPref:]` | `void` | LockPref: `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
+| `0x1003653d0` | 332 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller UpdatePref]` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
+| `0x10036551c` | 16 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller trillSpeedText]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
+| `0x10036552c` | 12 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller setTrillSpeedText:]` | `void` | setTrillSpeedText: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
+| `0x100365538` | 16 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller tremSpeedText]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
+| `0x100365548` | 12 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller setTremSpeedText:]` | `void` | setTremSpeedText: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
+| `0x100365554` | 16 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller humanTrillCheck]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
+| `0x100365564` | 12 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller setHumanTrillCheck:]` | `void` | setHumanTrillCheck: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
+| `0x100365570` | 16 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller pitchBendShakeCheck]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
+| `0x100365580` | 12 | Objective-C method | file-local | `-[HP_Ornaments_Tab_Controller setPitchBendShakeCheck:]` | `void` | setPitchBendShakeCheck: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
+| `0x10036558c` | 536 | static initializer | file-local | `__GLOBAL__sub_I_HP_Options_Ornaments.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:200` |
 
 ## Data in binary order
 

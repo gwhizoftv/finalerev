@@ -1,10 +1,14 @@
 # `fcdlg::EditJunctionDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 184 bytes (allocation) | `operator new(184)` before its constructor |
 | Polymorphic | yes: vtable `0x10290f8a0`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -105,22 +109,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a3f508` | `fcdlg::EditJunctionDialog::EditJunctionDialog(EWND, short, scoremerger::MergerLibrary&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [601](../../source-files/601-EditJunctionDialog.cpp.md) |
-| `0x100a3f59c` | `fcdlg::EditJunctionDialog::~EditJunctionDialog()` | destructor | none | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) |
-| `0x100a3f600` | `fcdlg::EditJunctionDialog::Open(EWND, short, scoremerger::MergerLibrary&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [601](../../source-files/601-EditJunctionDialog.cpp.md) |
-| `0x100a3f68c` | `fcdlg::EditJunctionDialog::GetInstance(EWND, short, scoremerger::MergerLibrary&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [601](../../source-files/601-EditJunctionDialog.cpp.md) |
-| `0x100a3f714` | `fcdlg::EditJunctionDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) |
-| `0x100a3fb3c` | `fcdlg::EditJunctionDialog::UpdateJunctionEditList()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) |
-| `0x100a3ffc0` | `fcdlg::EditJunctionDialog::UpdateControlState()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) |
-| `0x100a400e4` | `fcdlg::EditJunctionDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) |
-| `0x100a40148` | `fcdlg::EditJunctionDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) |
-| `0x100a401ac` | `fcdlg::EditJunctionDialog::OnJoin()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) |
-| `0x100a40510` | `fcdlg::EditJunctionDialog::OnSeparate()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) |
-| `0x100a405fc` | `fcdlg::EditJunctionDialog::OnInsertAbove()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) |
-| `0x100a40704` | `fcdlg::EditJunctionDialog::OnInsertBelow()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) |
-| `0x100a4080c` | `fcdlg::EditJunctionDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [601](../../source-files/601-EditJunctionDialog.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a3f508` | `fcdlg::EditJunctionDialog::EditJunctionDialog(EWND, short, scoremerger::MergerLibrary&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [601](../../source-files/601-EditJunctionDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3f59c` | `fcdlg::EditJunctionDialog::~EditJunctionDialog()` | destructor | none | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3f600` | `fcdlg::EditJunctionDialog::Open(EWND, short, scoremerger::MergerLibrary&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [601](../../source-files/601-EditJunctionDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3f68c` | `fcdlg::EditJunctionDialog::GetInstance(EWND, short, scoremerger::MergerLibrary&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [601](../../source-files/601-EditJunctionDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3f714` | `fcdlg::EditJunctionDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3fb3c` | `fcdlg::EditJunctionDialog::UpdateJunctionEditList()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3ffc0` | `fcdlg::EditJunctionDialog::UpdateControlState()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a400e4` | `fcdlg::EditJunctionDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a40148` | `fcdlg::EditJunctionDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a401ac` | `fcdlg::EditJunctionDialog::OnJoin()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a40510` | `fcdlg::EditJunctionDialog::OnSeparate()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a405fc` | `fcdlg::EditJunctionDialog::OnInsertAbove()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a40704` | `fcdlg::EditJunctionDialog::OnInsertBelow()` | method | `unknown_return_t` **slot** | none | [601](../../source-files/601-EditJunctionDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a4080c` | `fcdlg::EditJunctionDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [601](../../source-files/601-EditJunctionDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:601` |
 
 ## Static members
 

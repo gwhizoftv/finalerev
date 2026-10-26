@@ -1,10 +1,14 @@
 # `PAGEFORMATLIB2_Pre_26_2`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028fae30`, 6 slots in its first group | decoded vtable |
 | Base classes | `LIBPACKET` (public) | typeinfo |
@@ -29,13 +33,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `PAGEFORMATLIB2_Pre_26_2::~PAGEFORMATLIB2_Pre_26_2()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1006e7f70` | `PAGEFORMATLIB2_Pre_26_2::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) |
-| `0x1006e8010` | `PAGEFORMATLIB2_Pre_26_2::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) |
-| `0x1006e8018` | `PAGEFORMATLIB2_Pre_26_2::CloneLibPacket() const` | method | `unknown_return_t` **slot** | none | [410](../../../source-files/410-DRAWSTAV.CPP.md) |
-| `0x1006e8064` | `PAGEFORMATLIB2_Pre_26_2::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [410](../../../source-files/410-DRAWSTAV.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `PAGEFORMATLIB2_Pre_26_2::~PAGEFORMATLIB2_Pre_26_2()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1006e7f70` | `PAGEFORMATLIB2_Pre_26_2::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:410` |
+| `0x1006e8010` | `PAGEFORMATLIB2_Pre_26_2::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [410](../../../source-files/410-DRAWSTAV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:410` |
+| `0x1006e8018` | `PAGEFORMATLIB2_Pre_26_2::CloneLibPacket() const` | method | `unknown_return_t` **slot** | none | [410](../../../source-files/410-DRAWSTAV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:410` |
+| `0x1006e8064` | `PAGEFORMATLIB2_Pre_26_2::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [410](../../../source-files/410-DRAWSTAV.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:410` |
 
 <a id="header"></a>
 

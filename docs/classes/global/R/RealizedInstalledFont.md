@@ -1,10 +1,14 @@
 # `RealizedInstalledFont`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1029101e0`, 7 slots in its first group | decoded vtable |
 | Base classes | `std::__1::enable_shared_from_this<RealizedInstalledFont>` (public, offset 8) | typeinfo |
@@ -30,18 +34,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100330e74` | `RealizedInstalledFont::~RealizedInstalledFont()` | destructor | none | none | [181](../../../source-files/181-RealizedInstalledFontSMuFL.cpp.md) |
-| `0x100a6d23c` | `RealizedInstalledFont::RealizedInstalledFont(RealizedInstalledFont::ProtectedConstructionParams const&)` | constructor | none | `a1` **slots** | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) |
-| `0x100a6d438` | `RealizedInstalledFont::init()` | method | `unknown_return_t` **slot** | none | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) |
-| `0x100a6d4dc` | `RealizedInstalledFont::getInstalledFontForEnigmaFont()` | method | `unknown_return_t` **slot** | none | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) |
-| `0x100a6d584` | `RealizedInstalledFont::getRawCharGlyphInfo(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) |
-| `0x100a6d774` | `RealizedInstalledFont::setEnigmaFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) |
-| `0x100a6d82c` | `RealizedInstalledFont::isEnigmaFontHidden() const` | method | `unknown_return_t` **slot** | none | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) |
-| `0x100a6d838` | `RealizedInstalledFont::createNewRawCharGlyphInfo(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) |
-| `0x100a6d974` | `RealizedInstalledFont::getIntialRawCharGlyphInfoRawWidth(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) |
-| `0x100a6d97c` | `RealizedInstalledFont::getIntialRawCharGlyphInfoIdealBaselineAdjustment(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100330e74` | `RealizedInstalledFont::~RealizedInstalledFont()` | destructor | none | none | [181](../../../source-files/181-RealizedInstalledFontSMuFL.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:181` |
+| `0x100a6d23c` | `RealizedInstalledFont::RealizedInstalledFont(RealizedInstalledFont::ProtectedConstructionParams const&)` | constructor | none | `a1` **slots** | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:608` |
+| `0x100a6d438` | `RealizedInstalledFont::init()` | method | `unknown_return_t` **slot** | none | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:608` |
+| `0x100a6d4dc` | `RealizedInstalledFont::getInstalledFontForEnigmaFont()` | method | `unknown_return_t` **slot** | none | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:608` |
+| `0x100a6d584` | `RealizedInstalledFont::getRawCharGlyphInfo(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:608` |
+| `0x100a6d774` | `RealizedInstalledFont::setEnigmaFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:608` |
+| `0x100a6d82c` | `RealizedInstalledFont::isEnigmaFontHidden() const` | method | `unknown_return_t` **slot** | none | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:608` |
+| `0x100a6d838` | `RealizedInstalledFont::createNewRawCharGlyphInfo(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:608` |
+| `0x100a6d974` | `RealizedInstalledFont::getIntialRawCharGlyphInfoRawWidth(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:608` |
+| `0x100a6d97c` | `RealizedInstalledFont::getIntialRawCharGlyphInfoIdealBaselineAdjustment(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [608](../../../source-files/608-MusicSymbolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:608` |
 
 <a id="header"></a>
 

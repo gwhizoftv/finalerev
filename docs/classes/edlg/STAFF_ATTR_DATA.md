@@ -1,10 +1,14 @@
 # `edlg::STAFF_ATTR_DATA`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15, constructor 1, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 432 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -46,25 +50,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008e22d8` | `edlg::STAFF_ATTR_DATA::StaffAttributesBoxProc(EDLG, unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e26b0` | `edlg::STAFF_ATTR_DATA::InitStaffAttributesDialog()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e2768` | `edlg::STAFF_ATTR_DATA::LoadStaffAttributes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e2998` | `edlg::STAFF_ATTR_DATA::SaveStaffAttributes()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e2a88` | `edlg::STAFF_ATTR_DATA::SwitchStaff(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e2acc` | `edlg::STAFF_ATTR_DATA::DoPositionButton(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e2ba4` | `edlg::STAFF_ATTR_DATA::DoFloatMusicFontButton()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e2c74` | `edlg::STAFF_ATTR_DATA::DoFloatShapeButton()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e2d3c` | `edlg::STAFF_ATTR_DATA::ExtractHideModeSettings()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e2e6c` | `edlg::STAFF_ATTR_DATA::UpdateStaffPopupItem()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e2ee4` | `edlg::STAFF_ATTR_DATA::DoStaffSpin(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e2f40` | `edlg::STAFF_ATTR_DATA::ExtractStaffAttributes()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e37b0` | `edlg::STAFF_ATTR_DATA::StaffIndexToNumber(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e3840` | `edlg::STAFF_ATTR_DATA::InstallStaffAttributes()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e3f0c` | `edlg::STAFF_ATTR_DATA::InstallHideModeSettings()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e6a70` | `edlg::STAFF_ATTR_DATA::STAFF_ATTR_DATA()` | constructor | none | none | [542](../../source-files/542-SADLG.CPP.md) |
-| `0x1008e6b28` | `edlg::STAFF_ATTR_DATA::~STAFF_ATTR_DATA()` | destructor | none | none | [542](../../source-files/542-SADLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008e22d8` | `edlg::STAFF_ATTR_DATA::StaffAttributesBoxProc(EDLG, unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e26b0` | `edlg::STAFF_ATTR_DATA::InitStaffAttributesDialog()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e2768` | `edlg::STAFF_ATTR_DATA::LoadStaffAttributes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e2998` | `edlg::STAFF_ATTR_DATA::SaveStaffAttributes()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e2a88` | `edlg::STAFF_ATTR_DATA::SwitchStaff(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e2acc` | `edlg::STAFF_ATTR_DATA::DoPositionButton(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e2ba4` | `edlg::STAFF_ATTR_DATA::DoFloatMusicFontButton()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e2c74` | `edlg::STAFF_ATTR_DATA::DoFloatShapeButton()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e2d3c` | `edlg::STAFF_ATTR_DATA::ExtractHideModeSettings()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e2e6c` | `edlg::STAFF_ATTR_DATA::UpdateStaffPopupItem()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e2ee4` | `edlg::STAFF_ATTR_DATA::DoStaffSpin(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e2f40` | `edlg::STAFF_ATTR_DATA::ExtractStaffAttributes()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e37b0` | `edlg::STAFF_ATTR_DATA::StaffIndexToNumber(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e3840` | `edlg::STAFF_ATTR_DATA::InstallStaffAttributes()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e3f0c` | `edlg::STAFF_ATTR_DATA::InstallHideModeSettings()` | method | `unknown_return_t` **slot** | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e6a70` | `edlg::STAFF_ATTR_DATA::STAFF_ATTR_DATA()` | constructor | none | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
+| `0x1008e6b28` | `edlg::STAFF_ATTR_DATA::~STAFF_ATTR_DATA()` | destructor | none | none | [542](../../source-files/542-SADLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:542` |
 
 <a id="header"></a>
 

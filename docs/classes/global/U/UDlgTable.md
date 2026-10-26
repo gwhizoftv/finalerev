@@ -1,10 +1,14 @@
 # `UDlgTable`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 39, destructor 9, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 128 bytes (allocation) | `operator new(128)` before its constructor |
 | Polymorphic | yes: vtable `0x1028eeaf8`, 21 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -62,55 +66,55 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `UDlgTable::BeginEditSubItem(int, int)` | destructor | none | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `UDlgTable::EndEditSubItem(int, int, FinString const&)` | destructor | none | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `UDlgTable::SetInitialCellSizes()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `UDlgTable::SetInitialCells()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `UDlgTable::SetInitialOptions()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `UDlgTable::SetInitialTitles()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1001758f0` | `UDlgTable::AllowMultipleSelection() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758f0` | `UDlgTable::UserIsEditableCell(UTableCell)` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../../source-files/082-PartFormatting.cpp.md) |
-| `0x10017a180` | `UDlgTable::GetColumnType(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x1002b180c` | `UDlgTable::ColumnIsHierarchical(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1004fd70c` | `UDlgTable::SetAllCheckboxes(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fd7e0` | `UDlgTable::GetCellChecked(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fd838` | `UDlgTable::UpdateCheckAllCB(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fd92c` | `UDlgTable::UDlgTable()` | constructor | none | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fd9e4` | `UDlgTable::~UDlgTable()` | destructor | none | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fd9f0` | `UDlgTable::SetResizeColumns(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fd9f4` | `UDlgTable::SetEditCells(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fda4c` | `UDlgTable::OnInitDialog(EDLG, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fdc38` | `UDlgTable::GetRowCount() const` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fdc74` | `UDlgTable::GetCellText(UTableCell const&, FinString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fdcbc` | `UDlgTable::GetCellText(UTableCell const&, FinUString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fdd7c` | `UDlgTable::GetCellText(UTableCell const&, icu::UnicodeString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fde50` | `UDlgTable::SetCellText(UTableCell const&, FinString const&, bool, bool, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fdf3c` | `UDlgTable::SetCellText(UTableCell const&, FinUString const&, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fdfd4` | `UDlgTable::SetCellText(UTableCell const&, char const*, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe06c` | `UDlgTable::SetCellText(UTableCell const&, icu::UnicodeString const&, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe104` | `UDlgTable::SetCellText(UTableCell const&, __CFString const*, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe1c4` | `UDlgTable::SetCellItalic(UTableCell const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe21c` | `UDlgTable::SetCellCheckbox(int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe288` | `UDlgTable::AddAllCheckbox(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe36c` | `UDlgTable::AppendRow(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe3fc` | `UDlgTable::SetColumnWidth(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe454` | `UDlgTable::SetColumnTitleText(short, char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe4d0` | `UDlgTable::SetHeaderRowHeight(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe510` | `UDlgTable::SetColumnTitleText(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe5a0` | `UDlgTable::SetRowHeight(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe5f0` | `UDlgTable::DeleteRow(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe634` | `UDlgTable::DeleteAllRows()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe664` | `UDlgTable::GetSelectionCount() const` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe6a4` | `UDlgTable::GetSelection() const` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe6e8` | `UDlgTable::SetSelection(short, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe728` | `UDlgTable::SetSelectRows()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe764` | `UDlgTable::SetHaveCheckboxes()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe768` | `UDlgTable::SetCellUserData(UTableCell const&, void*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe7c0` | `UDlgTable::GetCellUserData(UTableCell const&, void*, int*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe818` | `UDlgTable::CalcInitialSize(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
-| `0x1004fe828` | `UDlgTable::CanEditSubItem(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `UDlgTable::BeginEditSubItem(int, int)` | destructor | none | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `UDlgTable::EndEditSubItem(int, int, FinString const&)` | destructor | none | `a1`, `a2`, `a3` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `UDlgTable::SetInitialCellSizes()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `UDlgTable::SetInitialCells()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `UDlgTable::SetInitialOptions()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `UDlgTable::SetInitialTitles()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1001758f0` | `UDlgTable::AllowMultipleSelection() const` | method | `unknown_return_t` **slot** | none | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x1001758f0` | `UDlgTable::UserIsEditableCell(UTableCell)` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../../source-files/082-PartFormatting.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
+| `0x10017a180` | `UDlgTable::GetColumnType(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:84; folded/shared-origins` |
+| `0x1002b180c` | `UDlgTable::ColumnIsHierarchical(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1004fd70c` | `UDlgTable::SetAllCheckboxes(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd7e0` | `UDlgTable::GetCellChecked(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd838` | `UDlgTable::UpdateCheckAllCB(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd92c` | `UDlgTable::UDlgTable()` | constructor | none | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd9e4` | `UDlgTable::~UDlgTable()` | destructor | none | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd9f0` | `UDlgTable::SetResizeColumns(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fd9f4` | `UDlgTable::SetEditCells(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fda4c` | `UDlgTable::OnInitDialog(EDLG, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fdc38` | `UDlgTable::GetRowCount() const` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fdc74` | `UDlgTable::GetCellText(UTableCell const&, FinString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fdcbc` | `UDlgTable::GetCellText(UTableCell const&, FinUString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fdd7c` | `UDlgTable::GetCellText(UTableCell const&, icu::UnicodeString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fde50` | `UDlgTable::SetCellText(UTableCell const&, FinString const&, bool, bool, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fdf3c` | `UDlgTable::SetCellText(UTableCell const&, FinUString const&, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fdfd4` | `UDlgTable::SetCellText(UTableCell const&, char const*, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe06c` | `UDlgTable::SetCellText(UTableCell const&, icu::UnicodeString const&, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe104` | `UDlgTable::SetCellText(UTableCell const&, __CFString const*, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe1c4` | `UDlgTable::SetCellItalic(UTableCell const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe21c` | `UDlgTable::SetCellCheckbox(int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe288` | `UDlgTable::AddAllCheckbox(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe36c` | `UDlgTable::AppendRow(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe3fc` | `UDlgTable::SetColumnWidth(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe454` | `UDlgTable::SetColumnTitleText(short, char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe4d0` | `UDlgTable::SetHeaderRowHeight(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe510` | `UDlgTable::SetColumnTitleText(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe5a0` | `UDlgTable::SetRowHeight(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe5f0` | `UDlgTable::DeleteRow(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe634` | `UDlgTable::DeleteAllRows()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe664` | `UDlgTable::GetSelectionCount() const` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe6a4` | `UDlgTable::GetSelection() const` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe6e8` | `UDlgTable::SetSelection(short, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe728` | `UDlgTable::SetSelectRows()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe764` | `UDlgTable::SetHaveCheckboxes()` | method | `unknown_return_t` **slot** | none | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe768` | `UDlgTable::SetCellUserData(UTableCell const&, void*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe7c0` | `UDlgTable::GetCellUserData(UTableCell const&, void*, int*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe818` | `UDlgTable::CalcInitialSize(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
+| `0x1004fe828` | `UDlgTable::CanEditSubItem(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [296](../../../source-files/296-DRAWPAGE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:296` |
 
 <a id="header"></a>
 

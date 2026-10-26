@@ -1,5 +1,7 @@
 # MergerLibrary.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 591 of 635 · previous: [EXUTILS.CPP](590-EXUTILS.CPP.md) · next: [NamePosMarkup.cpp](592-NamePosMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 68 (68 names) |
 | Static initializer | `__GLOBAL__sub_I_MergerLibrary.cpp` at `0x1009fa53c`, 632 bytes |
 | Types | static initializer 1, constructor 6, destructor 3, method 46, operator 1, library 11 |
+| Origins (including cold parts) | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) 4, [Finale](../THIRD-PARTY.md#finale) 65 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 65, file-local 3 |
 | Main owners | `scoremerger::MergerLibrary` 52, `std::__1::vector<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>>` 6, `Failure` 4, `std::__1::vector<scoremerger::MergerLibraryItem, std::__1::allocator<scoremerger::MergerLibraryItem>>` 2, `std::__1` 1 |
 | Cold parts at the end of the code | 1 (64 bytes) |
@@ -22,84 +26,84 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1009f49ac` | 136 | constructor | hidden | `Failure::Failure(SimpleString const&, SimpleString const&, long, SimpleString const&)` | none (constructor) | 1. `SimpleString const&`<br>2. `SimpleString const&`<br>3. `long`<br>4. `SimpleString const&` |
-| `0x1009f4a34` | 4 | constructor | hidden | `Failure::Failure(SimpleString const&, SimpleString const&, long, SimpleString const&)` | none (constructor) | 1. `SimpleString const&`<br>2. `SimpleString const&`<br>3. `long`<br>4. `SimpleString const&` |
-| `0x1009f4a38` | 336 | constructor | hidden | `Failure::Failure(SimpleString const&, SimpleString const&, long, SimpleString const&, SimpleString const&)` | none (constructor) | 1. `SimpleString const&`<br>2. `SimpleString const&`<br>3. `long`<br>4. `SimpleString const&`<br>5. `SimpleString const&` |
-| `0x1009f4b88` | 4 | constructor | hidden | `Failure::Failure(SimpleString const&, SimpleString const&, long, SimpleString const&, SimpleString const&)` | none (constructor) | 1. `SimpleString const&`<br>2. `SimpleString const&`<br>3. `long`<br>4. `SimpleString const&`<br>5. `SimpleString const&` |
-| `0x1009f4b8c` | 156 | constructor | hidden | `scoremerger::MergerLibrary::MergerLibrary(scoremerger::ScoreMergerWrapper const&)` | none (constructor) | 1. `scoremerger::ScoreMergerWrapper const&` |
-| `0x1009f4c28` | 4 | constructor | hidden | `scoremerger::MergerLibrary::MergerLibrary(scoremerger::ScoreMergerWrapper const&)` | none (constructor) | 1. `scoremerger::ScoreMergerWrapper const&` |
-| `0x1009f4c2c` | 72 | destructor | hidden | `scoremerger::MergerLibrary::~MergerLibrary()` | none (destructor) | none |
-| `0x1009f4c74` | 4 | destructor | hidden | `scoremerger::MergerLibrary::~MergerLibrary()` | none (destructor) | none |
-| `0x1009f4c78` | 20 | destructor | hidden | `scoremerger::MergerLibrary::~MergerLibrary()` | none (destructor) | none |
-| `0x1009f4c8c` | 284 | operator | hidden | `scoremerger::MergerLibrary::operator=(scoremerger::MergerLibrary const&)` | — | 1. `scoremerger::MergerLibrary const&` |
-| `0x1009f4da8` | 168 | method | hidden | `scoremerger::MergerLibrary::reinitArray()` | — | none |
-| `0x1009f4e50` | 116 | method | hidden | `scoremerger::MergerLibrary::getTargetSlotFromSourceSlot(short)` | — | 1. `short` |
-| `0x1009f4ec4` | 112 | method | hidden | `scoremerger::MergerLibrary::getTargetStaffFromSourceStaff(short)` | — | 1. `short` |
-| `0x1009f4f34` | 112 | method | hidden | `scoremerger::MergerLibrary::getTargetStaffFromSourceSlot(short)` | — | 1. `short` |
-| `0x1009f4fa4` | 140 | method | hidden | `scoremerger::MergerLibrary::getSlotFromStaff(short, bool)` | — | 1. `short`<br>2. `bool` |
-| `0x1009f5030` | 140 | method | hidden | `scoremerger::MergerLibrary::getStaffFromSlot(short, bool)` | — | 1. `short`<br>2. `bool` |
-| `0x1009f50bc` | 112 | method | hidden | `scoremerger::MergerLibrary::shiftTargetSlots(short)` | — | 1. `short` |
-| `0x1009f512c` | 360 | method | hidden | `scoremerger::MergerLibrary::updateSourceStaffInDataBase(int, int, int)` | — | 1. `int`<br>2. `int`<br>3. `int` |
-| `0x1009f5294` | 276 | method | hidden | `scoremerger::MergerLibrary::updateTargetEnclosingGlobalGroups(UniversalInstrumentProperty*)` | — | 1. `UniversalInstrumentProperty*` |
-| `0x1009f53a8` | 460 | method | hidden | `scoremerger::MergerLibrary::updateTargetNextGlobalGroupsOfSameFamily(UniversalInstrumentProperty*)` | — | 1. `UniversalInstrumentProperty*` |
-| `0x1009f5574` | 1,380 | method | hidden | `scoremerger::MergerLibrary::insertSlotFromSourceToMerger(int, int, bool, scoremerger::MergerLibraryItem*&)` | — | 1. `int`<br>2. `int`<br>3. `bool`<br>4. `scoremerger::MergerLibraryItem*&` |
-| `0x1009f5ad8` | 296 | method | hidden | `scoremerger::MergerLibrary::appendLibraryItem(scoremerger::MergerLibraryItem const&)` | — | 1. `scoremerger::MergerLibraryItem const&` |
-| `0x1009f5c00` | 524 | library | hidden | `std::__1::vector<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>>::insert(std::__1::__wrap_iter<UniversalInstrumentProperty const*>, UniversalInstrumentProperty const&)` | — | 1. `std::__1::__wrap_iter<UniversalInstrumentProperty const*>`<br>2. `UniversalInstrumentProperty const&` |
-| `0x1009f5e0c` | 60 | method | hidden | `scoremerger::MergerLibrary::getSourceMeasNum() const` | — | none<br>qualifier `const` |
-| `0x1009f5e48` | 60 | method | hidden | `scoremerger::MergerLibrary::getTargetMeasNum() const` | — | none<br>qualifier `const` |
-| `0x1009f5e84` | 120 | method | hidden | `scoremerger::MergerLibrary::getSourceFirstMeasureInMerger() const` | — | none<br>qualifier `const` |
-| `0x1009f5efc` | 156 | method | hidden | `scoremerger::MergerLibrary::getSourceLastMeasureInMerger() const` | — | none<br>qualifier `const` |
-| `0x1009f5f98` | 44 | method | hidden | `scoremerger::MergerLibrary::getSourceMeasureFromMerger(short)` | — | 1. `short` |
-| `0x1009f5fc4` | 104 | method | hidden | `scoremerger::MergerLibrary::getMergerMeasureNum()` | — | none |
-| `0x1009f602c` | 56 | method | hidden | `scoremerger::MergerLibrary::getMergerMeasureFromSource(short)` | — | 1. `short` |
-| `0x1009f6064` | 200 | method | hidden | `scoremerger::MergerLibrary::getMergerMeasureFromTarget(short)` | — | 1. `short` |
-| `0x1009f612c` | 28 | method | hidden | `scoremerger::MergerLibrary::getMergerSystemIDfromSource(short)` | — | 1. `short` |
-| `0x1009f6148` | 120 | method | hidden | `scoremerger::MergerLibrary::getFirstMeasFromMergerSystem(short) const` | — | 1. `short`<br>qualifier `const` |
-| `0x1009f61c0` | 80 | method | hidden | `scoremerger::MergerLibrary::getSourceRegionInMerger() const` | — | none<br>qualifier `const` |
-| `0x1009f6210` | 112 | method | hidden | `scoremerger::MergerLibrary::getSourceRegionUntilEndInMerger() const` | — | none<br>qualifier `const` |
-| `0x1009f6280` | 208 | method | hidden | `scoremerger::MergerLibrary::getMergerSystemFromMeas(short)` | — | 1. `short` |
-| `0x1009f6350` | 16 | method | hidden | `scoremerger::MergerLibrary::getSourceFirstPageInMerger()` | — | none |
-| `0x1009f6360` | 32 | method | hidden | `scoremerger::MergerLibrary::getMergerPageFromSource(short)` | — | 1. `short` |
-| `0x1009f6380` | 56 | method | hidden | `scoremerger::MergerLibrary::getMergerPageFromTarget(short)` | — | 1. `short` |
-| `0x1009f63b8` | 28 | method | hidden | `scoremerger::MergerLibrary::getItemLibrarySize()` | — | none |
-| `0x1009f63d4` | 16 | method | hidden | `scoremerger::MergerLibrary::getLibraryItem(int)` | — | 1. `int` |
-| `0x1009f63e4` | 80 | method | hidden | `scoremerger::MergerLibrary::getLibraryItemFromSourceID(int, unsigned int)` | — | 1. `int`<br>2. `unsigned int` |
-| `0x1009f6434` | 100 | method | hidden | `scoremerger::MergerLibrary::getLibraryItemFromSourceID(int, unsigned int, bool)` | — | 1. `int`<br>2. `unsigned int`<br>3. `bool` |
-| `0x1009f6498` | 80 | method | hidden | `scoremerger::MergerLibrary::getLibraryItemFromUniqueIDandType(long long, unsigned int)` | — | 1. `long long`<br>2. `unsigned int` |
-| `0x1009f64e8` | 100 | method | hidden | `scoremerger::MergerLibrary::getLibraryItemFromTargetID(int, unsigned int, bool)` | — | 1. `int`<br>2. `unsigned int`<br>3. `bool` |
-| `0x1009f654c` | 564 | method | hidden | `scoremerger::MergerLibrary::compareSourceAndTargetLibrary(unsigned int)` | — | 1. `unsigned int` |
-| `0x1009f6780` | 120 | method | hidden | `scoremerger::MergerLibrary::getTargetIDfromSourceID(int, unsigned int, int*)` | — | 1. `int`<br>2. `unsigned int`<br>3. `int*` |
-| `0x1009f67f8` | 432 | method | hidden | `scoremerger::MergerLibrary::retrieveAllMeasAssignmentsFromSource(short, short)` | — | 1. `short`<br>2. `short` |
-| `0x1009f69a8` | 2,000 | method | hidden | `scoremerger::MergerLibrary::retrieveMultipleInciRecordsFromSource(long long, int, int, unsigned int, short)` | — | 1. `long long`<br>2. `int`<br>3. `int`<br>4. `unsigned int`<br>5. `short` |
-| `0x1009f7178` | 408 | method | hidden | `scoremerger::MergerLibrary::retrieveExprStaffLists(short, bool)` | — | 1. `short`<br>2. `bool` |
-| `0x1009f7310` | 672 | method | hidden | `scoremerger::MergerLibrary::retrieveAllMultipleInciRecords(short, unsigned int, bool)` | — | 1. `short`<br>2. `unsigned int`<br>3. `bool` |
-| `0x1009f75b0` | 1,008 | method | hidden | `scoremerger::MergerLibrary::linkSourceAndTargetItem(scoremerger::MergerLibraryItem*, short, bool, unsigned int, short*)` | — | 1. `scoremerger::MergerLibraryItem*`<br>2. `short`<br>3. `bool`<br>4. `unsigned int`<br>5. `short*` |
-| `0x1009f79a0` | 508 | method | hidden | `scoremerger::MergerLibrary::retrievePercussionMap(scoremerger::MergerLibraryItem&, bool)` | — | 1. `scoremerger::MergerLibraryItem&`<br>2. `bool` |
-| `0x1009f7b9c` | 380 | method | hidden | `scoremerger::MergerLibrary::retrieveRepeatTextAndEnclosure(scoremerger::MergerLibraryItem&, bool)` | — | 1. `scoremerger::MergerLibraryItem&`<br>2. `bool` |
-| `0x1009f7d18` | 7,448 | method | hidden | `scoremerger::MergerLibrary::retrieveScoreLibrary(short, unsigned int, bool)` | — | 1. `short`<br>2. `unsigned int`<br>3. `bool` |
-| `0x1009f9a30` | 284 | method | hidden | `scoremerger::MergerLibrary::retrieveFullTextBlock(short, unsigned int)` | — | 1. `short`<br>2. `unsigned int` |
-| `0x1009f9b4c` | 804 | method | hidden | `scoremerger::MergerLibrary::guessInstrumentLinkage(bool)` | — | 1. `bool` |
-| `0x1009f9e70` | 68 | library | hidden | `std::__1::vector<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>>::__vallocate(unsigned long)` | — | 1. `unsigned long` |
-| `0x1009f9eb4` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
-| `0x1009f9efc` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
-| `0x1009f9f28` | 368 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<UniversalInstrumentProperty*>::value && is_constructible<UniversalInstrumentProperty, std::__1::iterator_traits<UniversalInstrumentProperty*>::reference>::value, void>::type std::__1::vector<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>>::assign<UniversalInstrumentProperty*>(UniversalInstrumentProperty*, UniversalInstrumentProperty*)` | `std::__1::enable_if<__is_cpp17_forward_iterator<UniversalInstrumentProperty*>::value && is_constructible<UniversalInstrumentProperty, std::__1::iterator_traits<UniversalInstrumentProperty*>::reference>::value, void>::type` | 1. `UniversalInstrumentProperty*`<br>2. `UniversalInstrumentProperty*` |
-| `0x1009fa098` | 108 | library | hidden | `std::__1::vector<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>>::__vdeallocate()` | — | none |
-| `0x1009fa104` | 416 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<scoremerger::MergerLibraryItem*>::value && is_constructible<scoremerger::MergerLibraryItem, std::__1::iterator_traits<scoremerger::MergerLibraryItem*>::reference>::value, void>::type std::__1::vector<scoremerger::MergerLibraryItem, std::__1::allocator<scoremerger::MergerLibraryItem>>::assign<scoremerger::MergerLibraryItem*>(scoremerger::MergerLibraryItem*, scoremerger::MergerLibraryItem*)` | `std::__1::enable_if<__is_cpp17_forward_iterator<scoremerger::MergerLibraryItem*>::value && is_constructible<scoremerger::MergerLibraryItem, std::__1::iterator_traits<scoremerger::MergerLibraryItem*>::reference>::value, void>::type` | 1. `scoremerger::MergerLibraryItem*`<br>2. `scoremerger::MergerLibraryItem*` |
-| `0x1009fa2a4` | 176 | library | hidden | `std::__1::vector<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>>::__move_range(UniversalInstrumentProperty*, UniversalInstrumentProperty*, UniversalInstrumentProperty*)` | — | 1. `UniversalInstrumentProperty*`<br>2. `UniversalInstrumentProperty*`<br>3. `UniversalInstrumentProperty*` |
-| `0x1009fa354` | 224 | library | hidden | `std::__1::vector<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>>::__swap_out_circular_buffer(std::__1::__split_buffer<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>&>&, UniversalInstrumentProperty*)` | — | 1. `std::__1::__split_buffer<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>&>&`<br>2. `UniversalInstrumentProperty*` |
-| `0x1009fa434` | 144 | library | hidden | `std::__1::vector<scoremerger::MergerLibraryItem, std::__1::allocator<scoremerger::MergerLibraryItem>>::__swap_out_circular_buffer(std::__1::__split_buffer<scoremerger::MergerLibraryItem, std::__1::allocator<scoremerger::MergerLibraryItem>&>&)` | — | 1. `std::__1::__split_buffer<scoremerger::MergerLibraryItem, std::__1::allocator<scoremerger::MergerLibraryItem>&>&` |
-| `0x1009fa4c4` | 120 | library | hidden | `std::__1::__split_buffer<scoremerger::MergerLibraryItem, std::__1::allocator<scoremerger::MergerLibraryItem>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<scoremerger::MergerLibraryItem>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<scoremerger::MergerLibraryItem>&` |
-| `0x1009fa53c` | 632 | static initializer | file-local | `__GLOBAL__sub_I_MergerLibrary.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009f49ac` | 136 | constructor | hidden | `Failure::Failure(SimpleString const&, SimpleString const&, long, SimpleString const&)` | none (constructor) | 1. `SimpleString const&`<br>2. `SimpleString const&`<br>3. `long`<br>4. `SimpleString const&` | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x1009f4a34` | 4 | constructor | hidden | `Failure::Failure(SimpleString const&, SimpleString const&, long, SimpleString const&)` | none (constructor) | 1. `SimpleString const&`<br>2. `SimpleString const&`<br>3. `long`<br>4. `SimpleString const&` | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x1009f4a38` | 336 | constructor | hidden | `Failure::Failure(SimpleString const&, SimpleString const&, long, SimpleString const&, SimpleString const&)` | none (constructor) | 1. `SimpleString const&`<br>2. `SimpleString const&`<br>3. `long`<br>4. `SimpleString const&`<br>5. `SimpleString const&` | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x1009f4b88` | 4 | constructor | hidden | `Failure::Failure(SimpleString const&, SimpleString const&, long, SimpleString const&, SimpleString const&)` | none (constructor) | 1. `SimpleString const&`<br>2. `SimpleString const&`<br>3. `long`<br>4. `SimpleString const&`<br>5. `SimpleString const&` | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x1009f4b8c` | 156 | constructor | hidden | `scoremerger::MergerLibrary::MergerLibrary(scoremerger::ScoreMergerWrapper const&)` | none (constructor) | 1. `scoremerger::ScoreMergerWrapper const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4c28` | 4 | constructor | hidden | `scoremerger::MergerLibrary::MergerLibrary(scoremerger::ScoreMergerWrapper const&)` | none (constructor) | 1. `scoremerger::ScoreMergerWrapper const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4c2c` | 72 | destructor | hidden | `scoremerger::MergerLibrary::~MergerLibrary()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4c74` | 4 | destructor | hidden | `scoremerger::MergerLibrary::~MergerLibrary()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4c78` | 20 | destructor | hidden | `scoremerger::MergerLibrary::~MergerLibrary()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4c8c` | 284 | operator | hidden | `scoremerger::MergerLibrary::operator=(scoremerger::MergerLibrary const&)` | — | 1. `scoremerger::MergerLibrary const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4da8` | 168 | method | hidden | `scoremerger::MergerLibrary::reinitArray()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4e50` | 116 | method | hidden | `scoremerger::MergerLibrary::getTargetSlotFromSourceSlot(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4ec4` | 112 | method | hidden | `scoremerger::MergerLibrary::getTargetStaffFromSourceStaff(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4f34` | 112 | method | hidden | `scoremerger::MergerLibrary::getTargetStaffFromSourceSlot(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f4fa4` | 140 | method | hidden | `scoremerger::MergerLibrary::getSlotFromStaff(short, bool)` | — | 1. `short`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5030` | 140 | method | hidden | `scoremerger::MergerLibrary::getStaffFromSlot(short, bool)` | — | 1. `short`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f50bc` | 112 | method | hidden | `scoremerger::MergerLibrary::shiftTargetSlots(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f512c` | 360 | method | hidden | `scoremerger::MergerLibrary::updateSourceStaffInDataBase(int, int, int)` | — | 1. `int`<br>2. `int`<br>3. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5294` | 276 | method | hidden | `scoremerger::MergerLibrary::updateTargetEnclosingGlobalGroups(UniversalInstrumentProperty*)` | — | 1. `UniversalInstrumentProperty*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f53a8` | 460 | method | hidden | `scoremerger::MergerLibrary::updateTargetNextGlobalGroupsOfSameFamily(UniversalInstrumentProperty*)` | — | 1. `UniversalInstrumentProperty*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5574` | 1,380 | method | hidden | `scoremerger::MergerLibrary::insertSlotFromSourceToMerger(int, int, bool, scoremerger::MergerLibraryItem*&)` | — | 1. `int`<br>2. `int`<br>3. `bool`<br>4. `scoremerger::MergerLibraryItem*&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5ad8` | 296 | method | hidden | `scoremerger::MergerLibrary::appendLibraryItem(scoremerger::MergerLibraryItem const&)` | — | 1. `scoremerger::MergerLibraryItem const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5c00` | 524 | library | hidden | `std::__1::vector<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>>::insert(std::__1::__wrap_iter<UniversalInstrumentProperty const*>, UniversalInstrumentProperty const&)` | — | 1. `std::__1::__wrap_iter<UniversalInstrumentProperty const*>`<br>2. `UniversalInstrumentProperty const&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1009f5e0c` | 60 | method | hidden | `scoremerger::MergerLibrary::getSourceMeasNum() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5e48` | 60 | method | hidden | `scoremerger::MergerLibrary::getTargetMeasNum() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5e84` | 120 | method | hidden | `scoremerger::MergerLibrary::getSourceFirstMeasureInMerger() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5efc` | 156 | method | hidden | `scoremerger::MergerLibrary::getSourceLastMeasureInMerger() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5f98` | 44 | method | hidden | `scoremerger::MergerLibrary::getSourceMeasureFromMerger(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f5fc4` | 104 | method | hidden | `scoremerger::MergerLibrary::getMergerMeasureNum()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f602c` | 56 | method | hidden | `scoremerger::MergerLibrary::getMergerMeasureFromSource(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6064` | 200 | method | hidden | `scoremerger::MergerLibrary::getMergerMeasureFromTarget(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f612c` | 28 | method | hidden | `scoremerger::MergerLibrary::getMergerSystemIDfromSource(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6148` | 120 | method | hidden | `scoremerger::MergerLibrary::getFirstMeasFromMergerSystem(short) const` | — | 1. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f61c0` | 80 | method | hidden | `scoremerger::MergerLibrary::getSourceRegionInMerger() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6210` | 112 | method | hidden | `scoremerger::MergerLibrary::getSourceRegionUntilEndInMerger() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6280` | 208 | method | hidden | `scoremerger::MergerLibrary::getMergerSystemFromMeas(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6350` | 16 | method | hidden | `scoremerger::MergerLibrary::getSourceFirstPageInMerger()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6360` | 32 | method | hidden | `scoremerger::MergerLibrary::getMergerPageFromSource(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6380` | 56 | method | hidden | `scoremerger::MergerLibrary::getMergerPageFromTarget(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f63b8` | 28 | method | hidden | `scoremerger::MergerLibrary::getItemLibrarySize()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f63d4` | 16 | method | hidden | `scoremerger::MergerLibrary::getLibraryItem(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f63e4` | 80 | method | hidden | `scoremerger::MergerLibrary::getLibraryItemFromSourceID(int, unsigned int)` | — | 1. `int`<br>2. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6434` | 100 | method | hidden | `scoremerger::MergerLibrary::getLibraryItemFromSourceID(int, unsigned int, bool)` | — | 1. `int`<br>2. `unsigned int`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6498` | 80 | method | hidden | `scoremerger::MergerLibrary::getLibraryItemFromUniqueIDandType(long long, unsigned int)` | — | 1. `long long`<br>2. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f64e8` | 100 | method | hidden | `scoremerger::MergerLibrary::getLibraryItemFromTargetID(int, unsigned int, bool)` | — | 1. `int`<br>2. `unsigned int`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f654c` | 564 | method | hidden | `scoremerger::MergerLibrary::compareSourceAndTargetLibrary(unsigned int)` | — | 1. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f6780` | 120 | method | hidden | `scoremerger::MergerLibrary::getTargetIDfromSourceID(int, unsigned int, int*)` | — | 1. `int`<br>2. `unsigned int`<br>3. `int*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f67f8` | 432 | method | hidden | `scoremerger::MergerLibrary::retrieveAllMeasAssignmentsFromSource(short, short)` | — | 1. `short`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f69a8` | 2,000 | method | hidden | `scoremerger::MergerLibrary::retrieveMultipleInciRecordsFromSource(long long, int, int, unsigned int, short)` | — | 1. `long long`<br>2. `int`<br>3. `int`<br>4. `unsigned int`<br>5. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f7178` | 408 | method | hidden | `scoremerger::MergerLibrary::retrieveExprStaffLists(short, bool)` | — | 1. `short`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f7310` | 672 | method | hidden | `scoremerger::MergerLibrary::retrieveAllMultipleInciRecords(short, unsigned int, bool)` | — | 1. `short`<br>2. `unsigned int`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f75b0` | 1,008 | method | hidden | `scoremerger::MergerLibrary::linkSourceAndTargetItem(scoremerger::MergerLibraryItem*, short, bool, unsigned int, short*)` | — | 1. `scoremerger::MergerLibraryItem*`<br>2. `short`<br>3. `bool`<br>4. `unsigned int`<br>5. `short*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f79a0` | 508 | method | hidden | `scoremerger::MergerLibrary::retrievePercussionMap(scoremerger::MergerLibraryItem&, bool)` | — | 1. `scoremerger::MergerLibraryItem&`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f7b9c` | 380 | method | hidden | `scoremerger::MergerLibrary::retrieveRepeatTextAndEnclosure(scoremerger::MergerLibraryItem&, bool)` | — | 1. `scoremerger::MergerLibraryItem&`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f7d18` | 7,448 | method | hidden | `scoremerger::MergerLibrary::retrieveScoreLibrary(short, unsigned int, bool)` | — | 1. `short`<br>2. `unsigned int`<br>3. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f9a30` | 284 | method | hidden | `scoremerger::MergerLibrary::retrieveFullTextBlock(short, unsigned int)` | — | 1. `short`<br>2. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f9b4c` | 804 | method | hidden | `scoremerger::MergerLibrary::guessInstrumentLinkage(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
+| `0x1009f9e70` | 68 | library | hidden | `std::__1::vector<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>>::__vallocate(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1009f9eb4` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1009f9efc` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1009f9f28` | 368 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<UniversalInstrumentProperty*>::value && is_constructible<UniversalInstrumentProperty, std::__1::iterator_traits<UniversalInstrumentProperty*>::reference>::value, void>::type std::__1::vector<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>>::assign<UniversalInstrumentProperty*>(UniversalInstrumentProperty*, UniversalInstrumentProperty*)` | `std::__1::enable_if<__is_cpp17_forward_iterator<UniversalInstrumentProperty*>::value && is_constructible<UniversalInstrumentProperty, std::__1::iterator_traits<UniversalInstrumentProperty*>::reference>::value, void>::type` | 1. `UniversalInstrumentProperty*`<br>2. `UniversalInstrumentProperty*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1009fa098` | 108 | library | hidden | `std::__1::vector<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>>::__vdeallocate()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1009fa104` | 416 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<scoremerger::MergerLibraryItem*>::value && is_constructible<scoremerger::MergerLibraryItem, std::__1::iterator_traits<scoremerger::MergerLibraryItem*>::reference>::value, void>::type std::__1::vector<scoremerger::MergerLibraryItem, std::__1::allocator<scoremerger::MergerLibraryItem>>::assign<scoremerger::MergerLibraryItem*>(scoremerger::MergerLibraryItem*, scoremerger::MergerLibraryItem*)` | `std::__1::enable_if<__is_cpp17_forward_iterator<scoremerger::MergerLibraryItem*>::value && is_constructible<scoremerger::MergerLibraryItem, std::__1::iterator_traits<scoremerger::MergerLibraryItem*>::reference>::value, void>::type` | 1. `scoremerger::MergerLibraryItem*`<br>2. `scoremerger::MergerLibraryItem*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1009fa2a4` | 176 | library | hidden | `std::__1::vector<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>>::__move_range(UniversalInstrumentProperty*, UniversalInstrumentProperty*, UniversalInstrumentProperty*)` | — | 1. `UniversalInstrumentProperty*`<br>2. `UniversalInstrumentProperty*`<br>3. `UniversalInstrumentProperty*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1009fa354` | 224 | library | hidden | `std::__1::vector<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>>::__swap_out_circular_buffer(std::__1::__split_buffer<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>&>&, UniversalInstrumentProperty*)` | — | 1. `std::__1::__split_buffer<UniversalInstrumentProperty, std::__1::allocator<UniversalInstrumentProperty>&>&`<br>2. `UniversalInstrumentProperty*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1009fa434` | 144 | library | hidden | `std::__1::vector<scoremerger::MergerLibraryItem, std::__1::allocator<scoremerger::MergerLibraryItem>>::__swap_out_circular_buffer(std::__1::__split_buffer<scoremerger::MergerLibraryItem, std::__1::allocator<scoremerger::MergerLibraryItem>&>&)` | — | 1. `std::__1::__split_buffer<scoremerger::MergerLibraryItem, std::__1::allocator<scoremerger::MergerLibraryItem>&>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1009fa4c4` | 120 | library | hidden | `std::__1::__split_buffer<scoremerger::MergerLibraryItem, std::__1::allocator<scoremerger::MergerLibraryItem>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<scoremerger::MergerLibraryItem>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<scoremerger::MergerLibraryItem>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1009fa53c` | 632 | static initializer | file-local | `__GLOBAL__sub_I_MergerLibrary.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:591` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b1ea24` | 64 | cold clone | file-local | `scoremerger::MergerLibrary::retrieveScoreLibrary(short, unsigned int, bool) (.cold.1)`<br>part of `0x1009f7d18` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b1ea24` | 64 | cold clone | file-local | `scoremerger::MergerLibrary::retrieveScoreLibrary(short, unsigned int, bool) (.cold.1)`<br>part of `0x1009f7d18` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1009f7d18; range-inference:591` |
 
 ## Data in binary order
 

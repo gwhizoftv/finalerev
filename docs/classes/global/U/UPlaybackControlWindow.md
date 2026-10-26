@@ -1,10 +1,14 @@
 # `UPlaybackControlWindow`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 17, constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 64 bytes (allocation) | `operator new(64)` before its constructor |
 | Polymorphic | yes: vtable `0x102904af8`, 18 slots in its first group | decoded vtable |
 | Base classes | `UPortableFloatingWindow` (public) | typeinfo |
@@ -47,27 +51,27 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100889394` | `UPlaybackControlWindow::SyncWithCurrentDocument()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x1008893e4` | `UPlaybackControlWindow::AdjustContent()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x10088941c` | `UPlaybackControlWindow::IPlaybackControlWindow()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x100889490` | `UPlaybackControlWindow::UPlaybackControlWindow()` | constructor | none | none | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x1008895b0` | `UPlaybackControlWindow::~UPlaybackControlWindow()` | destructor | none | none | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x100889634` | `UPlaybackControlWindow::DrawContent()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x1008896ac` | `UPlaybackControlWindow::MagicStartPlay()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x100889744` | `UPlaybackControlWindow::GetPlaybackControls()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x10088974c` | `UPlaybackControlWindow::MagicStopPlay(void (*)(), void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x1008897fc` | `UPlaybackControlWindow::DoKeyDownEvent(OpaqueCocoaEvent*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x1008898a4` | `UPlaybackControlWindow::Close()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x1008898cc` | `UPlaybackControlWindow::Show(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x1008899d4` | `UPlaybackControlWindow::Zoom(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x100889b34` | `UPlaybackControlWindow::GetZoomState()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x100889ba8` | `UPlaybackControlWindow::GetPlaybackControls(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x100889bf4` | `UPlaybackControlWindow::InitPrefConfig(Point*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x100889c10` | `UPlaybackControlWindow::GetFinaleCallBack()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x100889c1c` | `UPlaybackControlWindow::GetPrefConfigInited() const` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) |
-| `0x100889c28` | `UPlaybackControlWindow::GetPrefConfigTopLeft() const` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100889394` | `UPlaybackControlWindow::SyncWithCurrentDocument()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008893e4` | `UPlaybackControlWindow::AdjustContent()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x10088941c` | `UPlaybackControlWindow::IPlaybackControlWindow()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889490` | `UPlaybackControlWindow::UPlaybackControlWindow()` | constructor | none | none | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008895b0` | `UPlaybackControlWindow::~UPlaybackControlWindow()` | destructor | none | none | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889634` | `UPlaybackControlWindow::DrawContent()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008896ac` | `UPlaybackControlWindow::MagicStartPlay()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889744` | `UPlaybackControlWindow::GetPlaybackControls()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x10088974c` | `UPlaybackControlWindow::MagicStopPlay(void (*)(), void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008897fc` | `UPlaybackControlWindow::DoKeyDownEvent(OpaqueCocoaEvent*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008898a4` | `UPlaybackControlWindow::Close()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008898cc` | `UPlaybackControlWindow::Show(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x1008899d4` | `UPlaybackControlWindow::Zoom(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889b34` | `UPlaybackControlWindow::GetZoomState()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889ba8` | `UPlaybackControlWindow::GetPlaybackControls(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889bf4` | `UPlaybackControlWindow::InitPrefConfig(Point*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889c10` | `UPlaybackControlWindow::GetFinaleCallBack()` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889c1c` | `UPlaybackControlWindow::GetPrefConfigInited() const` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
+| `0x100889c28` | `UPlaybackControlWindow::GetPrefConfigTopLeft() const` | method | `unknown_return_t` **slot** | none | [526](../../../source-files/526-PBCTLWND.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:526` |
 
 ## Static members
 

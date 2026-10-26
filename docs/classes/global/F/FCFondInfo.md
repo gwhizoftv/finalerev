@@ -1,10 +1,14 @@
 # `FCFondInfo`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 20 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,14 +30,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10008b7f4` | `FCFondInfo::FCFondInfo(FinUString const&, bool)` | constructor | none | `a1`, `a2` **slots** | [31](../../../source-files/031-FCFondInfo.cpp.md) |
-| `0x10008b908` | `FCFondInfo::LoadOsXFond(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [31](../../../source-files/031-FCFondInfo.cpp.md) |
-| `0x10008bb9c` | `FCFondInfo::~FCFondInfo()` | destructor | none | none | [31](../../../source-files/031-FCFondInfo.cpp.md) |
-| `0x10008bbd4` | `FCFondInfo::GetFondKernTable(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [31](../../../source-files/031-FCFondInfo.cpp.md) |
-| `0x10008bdc8` | `FCFondInfo::GetFondPSFontName(FinUString&, bool&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [31](../../../source-files/031-FCFondInfo.cpp.md) |
-| `0x10008bf14` | `FCFondInfo::GetFondPSFontFileName(FinUString const&, FinUString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [31](../../../source-files/031-FCFondInfo.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10008b7f4` | `FCFondInfo::FCFondInfo(FinUString const&, bool)` | constructor | none | `a1`, `a2` **slots** | [31](../../../source-files/031-FCFondInfo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:31` |
+| `0x10008b908` | `FCFondInfo::LoadOsXFond(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [31](../../../source-files/031-FCFondInfo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:31` |
+| `0x10008bb9c` | `FCFondInfo::~FCFondInfo()` | destructor | none | none | [31](../../../source-files/031-FCFondInfo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:31` |
+| `0x10008bbd4` | `FCFondInfo::GetFondKernTable(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [31](../../../source-files/031-FCFondInfo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:31` |
+| `0x10008bdc8` | `FCFondInfo::GetFondPSFontName(FinUString&, bool&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [31](../../../source-files/031-FCFondInfo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:31` |
+| `0x10008bf14` | `FCFondInfo::GetFondPSFontFileName(FinUString const&, FinUString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [31](../../../source-files/031-FCFondInfo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:31` |
 
 <a id="header"></a>
 

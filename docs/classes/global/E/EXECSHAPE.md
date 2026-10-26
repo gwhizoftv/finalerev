@@ -1,10 +1,14 @@
 # `EXECSHAPE`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 38, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -32,48 +36,48 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100376688` | `EXECSHAPE::GetExecShapeSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x1003766cc` | `EXECSHAPE::SetShapeID(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x100376704` | `EXECSHAPE::SetTimeRatioNumer(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x100376730` | `EXECSHAPE::SetTimeRatioDenom(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x10037675c` | `EXECSHAPE::SetLevelRatioNumer(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x100376788` | `EXECSHAPE::SetLevelRatioDenom(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x1003767b4` | `EXECSHAPE::SetSampleRate(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x1003767e0` | `EXECSHAPE::SetNumRepeats(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x10037680c` | `EXECSHAPE::SetLogAll(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x10037681c` | `EXECSHAPE::SetSampleIsList(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x10037682c` | `EXECSHAPE::SetDoSListOnly(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x10037683c` | `EXECSHAPE::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x100376c18` | `EXECSHAPE::CreateExecShape(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x100376d2c` | `EXECSHAPE::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x100376d70` | `EXECSHAPE::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) |
-| `0x1004a1ef8` | `EXECSHAPE::EXECSHAPE(char const*)` | constructor | none | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a1f04` | `EXECSHAPE::LoadExecShape(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a1f1c` | `EXECSHAPE::EXECSHAPE(short)` | constructor | none | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a1f54` | `EXECSHAPE::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a1f98` | `EXECSHAPE::SaveExecShape(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a1fac` | `EXECSHAPE::ExistExecShape(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a1fbc` | `EXECSHAPE::DeleteExecShape(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a1fd0` | `EXECSHAPE::SweepExecShape(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a202c` | `EXECSHAPE::GetNewExecShapeCmper()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a2054` | `EXECSHAPE::DuplicateExecShape(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a212c` | `EXECSHAPE::IsEquivalent(EXECSHAPE const&, EXECSHAPE const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a22a4` | `EXECSHAPE::DeleteLibraryElementAndClose(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a2348` | `EXECSHAPE::ModifyLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a2428` | `EXECSHAPE::ReplaceLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a2500` | `EXECSHAPE::SearchLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a25bc` | `EXECSHAPE::CanDeleteLibAssign()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a25c4` | `EXECSHAPE::DeleteLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a2694` | `EXECSHAPE::SwapExecutableShape(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a2b94` | `EXECSHAPE::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a2c40` | `EXECSHAPE::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a2cac` | `EXECSHAPE::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a2d58` | `EXECSHAPE::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1009bda0c` | `EXECSHAPE::WriteLibRecord(short, LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bdba4` | `EXECSHAPE::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bdcec` | `EXECSHAPE::ReadLibDependencies(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100376688` | `EXECSHAPE::GetExecShapeSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x1003766cc` | `EXECSHAPE::SetShapeID(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x100376704` | `EXECSHAPE::SetTimeRatioNumer(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x100376730` | `EXECSHAPE::SetTimeRatioDenom(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x10037675c` | `EXECSHAPE::SetLevelRatioNumer(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x100376788` | `EXECSHAPE::SetLevelRatioDenom(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x1003767b4` | `EXECSHAPE::SetSampleRate(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x1003767e0` | `EXECSHAPE::SetNumRepeats(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x10037680c` | `EXECSHAPE::SetLogAll(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x10037681c` | `EXECSHAPE::SetSampleIsList(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x10037682c` | `EXECSHAPE::SetDoSListOnly(EXECSHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x10037683c` | `EXECSHAPE::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x100376c18` | `EXECSHAPE::CreateExecShape(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x100376d2c` | `EXECSHAPE::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x100376d70` | `EXECSHAPE::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [207](../../../source-files/207-ExecShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:207` |
+| `0x1004a1ef8` | `EXECSHAPE::EXECSHAPE(char const*)` | constructor | none | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a1f04` | `EXECSHAPE::LoadExecShape(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a1f1c` | `EXECSHAPE::EXECSHAPE(short)` | constructor | none | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a1f54` | `EXECSHAPE::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a1f98` | `EXECSHAPE::SaveExecShape(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a1fac` | `EXECSHAPE::ExistExecShape(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a1fbc` | `EXECSHAPE::DeleteExecShape(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a1fd0` | `EXECSHAPE::SweepExecShape(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a202c` | `EXECSHAPE::GetNewExecShapeCmper()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a2054` | `EXECSHAPE::DuplicateExecShape(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a212c` | `EXECSHAPE::IsEquivalent(EXECSHAPE const&, EXECSHAPE const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a22a4` | `EXECSHAPE::DeleteLibraryElementAndClose(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a2348` | `EXECSHAPE::ModifyLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a2428` | `EXECSHAPE::ReplaceLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a2500` | `EXECSHAPE::SearchLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a25bc` | `EXECSHAPE::CanDeleteLibAssign()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a25c4` | `EXECSHAPE::DeleteLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a2694` | `EXECSHAPE::SwapExecutableShape(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a2b94` | `EXECSHAPE::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a2c40` | `EXECSHAPE::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a2cac` | `EXECSHAPE::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a2d58` | `EXECSHAPE::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1009bda0c` | `EXECSHAPE::WriteLibRecord(short, LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bdba4` | `EXECSHAPE::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bdcec` | `EXECSHAPE::ReadLibDependencies(LIBFILE&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
 
 ## Static members
 

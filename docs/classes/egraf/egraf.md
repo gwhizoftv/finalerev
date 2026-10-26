@@ -1,10 +1,14 @@
 # `egraf`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | namespace | namespace function 36 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Functions | 36 in 6 file ranges | [66](../../source-files/066-HardwareRoutines.mm.md) (14), [308](../../source-files/308-DELTGFEN.CPP.md) (11), [460](../../source-files/460-PLROTS.CPP.md) (6), [107](../../source-files/107-FINEXMAN.CPP.md) (2), [370](../../source-files/370-EGraphicsContext.CPP.md) (2), [68](../../source-files/068-GRAPHICS.CPP.md) (1) |
 | Declared in the header | 34 functions; 2 commented out with a reason | |
 | Static members | 20 | data placement |
@@ -14,44 +18,44 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100114a60` | `egraf::doHardCharHNATIVE(unsigned int, int, int, EROTATION const&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100115cb8` | `egraf::GetLeadingTrailingSpaceUTF16(unsigned short const*, int, int&, int&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100117910` | `egraf::UpdateEnigmaObjectForString(FinUString const&, int, DPOINT const&, EROTATION const&, double, ACTIVEFONT&, egraf::EGraphicsContext*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011a3e8` | `egraf::doMeasureStringCoreText(CUnicode&, FixedPoint&, EROTATION const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011a450` | `egraf::CreateCTLineRef(CUnicode&, bool*, bool*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011a488` | `egraf::CreateCFMutableAttributedStringRef(CUnicode&, bool*, bool*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011a9f4` | `egraf::CTFontGetWithActiveFont(ACTIVEFONT const&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011ac44` | `egraf::drawSingleCharByGlyph(unsigned int, EROTATION const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011ac90` | `egraf::drawSingleChar(char, EROTATION const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011ad28` | `egraf::drawSingleCharByGlyph(char, EROTATION const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011ad78` | `egraf::drawSingleChar(int, EROTATION const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011aeac` | `egraf::doDrawStringCoreText(CUnicode&, EROTATION const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011b5e0` | `egraf::drawSingleGlyph(unsigned short, EROTATION const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011bcc0` | `egraf::SetTextPositionHunitDouble(CQuartzContext&, DPOINT const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x1001251c0` | `egraf::PushDC(EDC)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [68](../../source-files/068-GRAPHICS.CPP.md) |
-| `0x1001d946c` | `egraf::(anonymous namespace)::BuildFontStyleString(unsigned short)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** (not declared: it is local to another function or in an anonymous namespace) | [107](../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001d9f14` | `egraf::(anonymous namespace)::FinCGPathApplierFunc(void*, CGPathElement const*)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** (not declared: it is local to another function or in an anonymous namespace) | [107](../../source-files/107-FINEXMAN.CPP.md) |
-| `0x100559310` | `egraf::ShowBoundRectsDebug(eDoubleBoundRect const&, bool, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100559b00` | `egraf::UpdateEnigmaObjectBezier(FBezier const&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100559b08` | `egraf::UpdateEnigmaObjectBezier(DPOINT const*)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100559b4c` | `egraf::UpdateEnigmaObjectEfix32(int, int, int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100559c0c` | `egraf::UpdateEnigmaObjectEvpuDouble(double, double, double, double)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100559ca4` | `egraf::UpdateEnigmaObjectVisBoundsEvpuDouble(double, double, double, double)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100559d3c` | `egraf::UpdateEnigmaObject(int, int, int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100559de4` | `egraf::UpdateEnigmaObjectNative(int, int, int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055a054` | `egraf::SuspendEnigmaObject()` | namespace function | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055a068` | `egraf::ResumeEnigmaObject()` | namespace function | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055a07c` | `egraf::IsEnigmaObjectUpdateable()` | namespace function | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10064ed44` | `egraf::HardContext()` | namespace function | `unknown_return_t` **slot** | none | [370](../../source-files/370-EGraphicsContext.CPP.md) |
-| `0x10064eda0` | `egraf::QuartzContext()` | namespace function | `unknown_return_t` **slot** | none | [370](../../source-files/370-EGraphicsContext.CPP.md) |
-| `0x100798cf0` | `egraf::GetDisplayListDebugDrawMode()` | namespace function | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100798cfc` | `egraf::GetLogDisplayList()` | namespace function | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x100799210` | `egraf::ItemBoundsInCurrentClip(Efix32BoundRect const&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079dd3c` | `egraf::SetLogDisplayList(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079dd48` | `egraf::DumpDisplayListLog(char const*)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079ddd0` | `egraf::SetDisplayListDebugDrawMode(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100114a60` | `egraf::doHardCharHNATIVE(unsigned int, int, int, EROTATION const&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100115cb8` | `egraf::GetLeadingTrailingSpaceUTF16(unsigned short const*, int, int&, int&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100117910` | `egraf::UpdateEnigmaObjectForString(FinUString const&, int, DPOINT const&, EROTATION const&, double, ACTIVEFONT&, egraf::EGraphicsContext*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011a3e8` | `egraf::doMeasureStringCoreText(CUnicode&, FixedPoint&, EROTATION const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011a450` | `egraf::CreateCTLineRef(CUnicode&, bool*, bool*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011a488` | `egraf::CreateCFMutableAttributedStringRef(CUnicode&, bool*, bool*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011a9f4` | `egraf::CTFontGetWithActiveFont(ACTIVEFONT const&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011ac44` | `egraf::drawSingleCharByGlyph(unsigned int, EROTATION const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011ac90` | `egraf::drawSingleChar(char, EROTATION const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011ad28` | `egraf::drawSingleCharByGlyph(char, EROTATION const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011ad78` | `egraf::drawSingleChar(int, EROTATION const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011aeac` | `egraf::doDrawStringCoreText(CUnicode&, EROTATION const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011b5e0` | `egraf::drawSingleGlyph(unsigned short, EROTATION const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011bcc0` | `egraf::SetTextPositionHunitDouble(CQuartzContext&, DPOINT const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x1001251c0` | `egraf::PushDC(EDC)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [68](../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x1001d946c` | `egraf::(anonymous namespace)::BuildFontStyleString(unsigned short)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** (not declared: it is local to another function or in an anonymous namespace) | [107](../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001d9f14` | `egraf::(anonymous namespace)::FinCGPathApplierFunc(void*, CGPathElement const*)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** (not declared: it is local to another function or in an anonymous namespace) | [107](../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x100559310` | `egraf::ShowBoundRectsDebug(eDoubleBoundRect const&, bool, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100559b00` | `egraf::UpdateEnigmaObjectBezier(FBezier const&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100559b08` | `egraf::UpdateEnigmaObjectBezier(DPOINT const*)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100559b4c` | `egraf::UpdateEnigmaObjectEfix32(int, int, int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100559c0c` | `egraf::UpdateEnigmaObjectEvpuDouble(double, double, double, double)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100559ca4` | `egraf::UpdateEnigmaObjectVisBoundsEvpuDouble(double, double, double, double)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100559d3c` | `egraf::UpdateEnigmaObject(int, int, int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100559de4` | `egraf::UpdateEnigmaObjectNative(int, int, int, int)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055a054` | `egraf::SuspendEnigmaObject()` | namespace function | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055a068` | `egraf::ResumeEnigmaObject()` | namespace function | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055a07c` | `egraf::IsEnigmaObjectUpdateable()` | namespace function | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10064ed44` | `egraf::HardContext()` | namespace function | `unknown_return_t` **slot** | none | [370](../../source-files/370-EGraphicsContext.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:370` |
+| `0x10064eda0` | `egraf::QuartzContext()` | namespace function | `unknown_return_t` **slot** | none | [370](../../source-files/370-EGraphicsContext.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:370` |
+| `0x100798cf0` | `egraf::GetDisplayListDebugDrawMode()` | namespace function | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100798cfc` | `egraf::GetLogDisplayList()` | namespace function | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x100799210` | `egraf::ItemBoundsInCurrentClip(Efix32BoundRect const&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079dd3c` | `egraf::SetLogDisplayList(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079dd48` | `egraf::DumpDisplayListLog(char const*)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079ddd0` | `egraf::SetDisplayListDebugDrawMode(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
 
 ## Static members
 

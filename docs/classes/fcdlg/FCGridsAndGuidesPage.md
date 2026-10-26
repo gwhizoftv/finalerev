@@ -1,10 +1,14 @@
 # `fcdlg::FCGridsAndGuidesPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 168 bytes | |
 | Polymorphic | yes: vtable `0x1028d69d8`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -129,24 +133,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017a274` | `fcdlg::FCGridsAndGuidesPage::FCGridsAndGuidesPage()` | constructor | none | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017a2cc` | `fcdlg::FCGridsAndGuidesPage::LoadGridGuideSettings()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017a458` | `fcdlg::FCGridsAndGuidesPage::~FCGridsAndGuidesPage()` | destructor | none | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017a470` | `fcdlg::FCGridsAndGuidesPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017a474` | `fcdlg::FCGridsAndGuidesPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017a51c` | `fcdlg::FCGridsAndGuidesPage::OnChangeGridStyle()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017a590` | `fcdlg::FCGridsAndGuidesPage::OnChangeGuideStyle()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017a604` | `fcdlg::FCGridsAndGuidesPage::OnGridSelectItems()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017a87c` | `fcdlg::FCGridsAndGuidesPage::OnGuideSelectItems()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017aaf4` | `fcdlg::FCGridsAndGuidesPage::OnGridColorChanged()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017ab88` | `fcdlg::FCGridsAndGuidesPage::OnGuideColorChanged()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017ac1c` | `fcdlg::FCGridsAndGuidesPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017ac24` | `fcdlg::FCGridsAndGuidesPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017ada0` | `fcdlg::FCGridsAndGuidesPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017afd8` | `fcdlg::FCGridsAndGuidesPage::OnOK()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017b1f0` | `fcdlg::FCGridsAndGuidesPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017a274` | `fcdlg::FCGridsAndGuidesPage::FCGridsAndGuidesPage()` | constructor | none | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017a2cc` | `fcdlg::FCGridsAndGuidesPage::LoadGridGuideSettings()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017a458` | `fcdlg::FCGridsAndGuidesPage::~FCGridsAndGuidesPage()` | destructor | none | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017a470` | `fcdlg::FCGridsAndGuidesPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017a474` | `fcdlg::FCGridsAndGuidesPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017a51c` | `fcdlg::FCGridsAndGuidesPage::OnChangeGridStyle()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017a590` | `fcdlg::FCGridsAndGuidesPage::OnChangeGuideStyle()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017a604` | `fcdlg::FCGridsAndGuidesPage::OnGridSelectItems()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017a87c` | `fcdlg::FCGridsAndGuidesPage::OnGuideSelectItems()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017aaf4` | `fcdlg::FCGridsAndGuidesPage::OnGridColorChanged()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017ab88` | `fcdlg::FCGridsAndGuidesPage::OnGuideColorChanged()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017ac1c` | `fcdlg::FCGridsAndGuidesPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017ac24` | `fcdlg::FCGridsAndGuidesPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017ada0` | `fcdlg::FCGridsAndGuidesPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017afd8` | `fcdlg::FCGridsAndGuidesPage::OnOK()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017b1f0` | `fcdlg::FCGridsAndGuidesPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:84` |
 
 <a id="header"></a>
 

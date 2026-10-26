@@ -1,10 +1,14 @@
 # `fcdlg::FCTiesOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 19, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x1029135b8`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -115,29 +119,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100ac0ba8` | `fcdlg::FCTiesOptionsPage::FCTiesOptionsPage()` | constructor | none | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac0cc4` | `fcdlg::FCTiesOptionsPage::LoadTieSettings()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac0ed8` | `fcdlg::FCTiesOptionsPage::~FCTiesOptionsPage()` | destructor | none | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac0f68` | `fcdlg::FCTiesOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac0f6c` | `fcdlg::FCTiesOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac103c` | `fcdlg::FCTiesOptionsPage::OnTieContourDialog()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac1130` | `fcdlg::FCTiesOptionsPage::OnChangeKeyBreak()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac11b0` | `fcdlg::FCTiesOptionsPage::OnChangeTimeBreak()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac1230` | `fcdlg::FCTiesOptionsPage::OnChangePlacementPopup()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac1308` | `fcdlg::FCTiesOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac130c` | `fcdlg::FCTiesOptionsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac1524` | `fcdlg::FCTiesOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac1548` | `fcdlg::FCTiesOptionsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac1894` | `fcdlg::FCTiesOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac18ac` | `fcdlg::FCTiesOptionsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac1a80` | `fcdlg::FCTiesOptionsPage::SetPlacementDlgItems()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac1b34` | `fcdlg::FCTiesOptionsPage::SetPlacementPictureItem(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac1d0c` | `fcdlg::FCTiesOptionsPage::GetPlacementDlgItems()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac1dc4` | `fcdlg::FCTiesOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac1dc8` | `fcdlg::FCTiesOptionsPage::ResetSettings()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac1ef8` | `fcdlg::FCTiesOptionsPage::OnReset()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100ac0ba8` | `fcdlg::FCTiesOptionsPage::FCTiesOptionsPage()` | constructor | none | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0cc4` | `fcdlg::FCTiesOptionsPage::LoadTieSettings()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0ed8` | `fcdlg::FCTiesOptionsPage::~FCTiesOptionsPage()` | destructor | none | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0f68` | `fcdlg::FCTiesOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0f6c` | `fcdlg::FCTiesOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac103c` | `fcdlg::FCTiesOptionsPage::OnTieContourDialog()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1130` | `fcdlg::FCTiesOptionsPage::OnChangeKeyBreak()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac11b0` | `fcdlg::FCTiesOptionsPage::OnChangeTimeBreak()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1230` | `fcdlg::FCTiesOptionsPage::OnChangePlacementPopup()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1308` | `fcdlg::FCTiesOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac130c` | `fcdlg::FCTiesOptionsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1524` | `fcdlg::FCTiesOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1548` | `fcdlg::FCTiesOptionsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1894` | `fcdlg::FCTiesOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac18ac` | `fcdlg::FCTiesOptionsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1a80` | `fcdlg::FCTiesOptionsPage::SetPlacementDlgItems()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1b34` | `fcdlg::FCTiesOptionsPage::SetPlacementPictureItem(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1d0c` | `fcdlg::FCTiesOptionsPage::GetPlacementDlgItems()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1dc4` | `fcdlg::FCTiesOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1dc8` | `fcdlg::FCTiesOptionsPage::ResetSettings()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac1ef8` | `fcdlg::FCTiesOptionsPage::OnReset()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
 
 <a id="header"></a>
 

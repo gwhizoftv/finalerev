@@ -1,5 +1,7 @@
 # REGDATA.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 295 of 635 · previous: [TupletOptions.cpp](294-TupletOptions.cpp.md) · next: [DRAWPAGE.CPP](296-DRAWPAGE.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 44 (44 names) |
 | Static initializer | `__GLOBAL__sub_I_REGDATA.cpp` at `0x1004fc9cc`, 892 bytes |
 | Types | static initializer 1, constructor 3, destructor 11, method 21, namespace function 6, library 2 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 45 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 40, file-local 4 |
 | Main owners | `freg::RegistrationData` 21, `freg::AuthCodeGenerator` 9, `freg` 6, `ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>` 3, `std::__1::__shared_ptr_emplace<MachineIDServer, std::__1::allocator<MachineIDServer>>` 2 |
 | Cold parts at the end of the code | 1 (64 bytes) |
@@ -22,60 +26,60 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1004f9254` | 308 | namespace function | hidden | `freg::RegisteredOrInGracePeriod()` | — | none |
-| `0x1004f9388` | 312 | method | hidden | `freg::RegistrationData::IsInGracePeriod(int*)` | — | 1. `int*` |
-| `0x1004f94c0` | 472 | method | hidden | `freg::RegistrationData::IsRegistered(bool)` | — | 1. `bool` |
-| `0x1004f9698` | 132 | namespace function | hidden | `freg::RegisteredOrInGracePeriodMsg()` | — | none |
-| `0x1004f971c` | 356 | constructor | hidden | `freg::RegistrationData::RegistrationData()` | none (constructor) | none |
-| `0x1004f9880` | 4 | constructor | hidden | `freg::RegistrationData::RegistrationData()` | none (constructor) | none |
-| `0x1004f9884` | 92 | method | hidden | `freg::RegistrationData::Release() const` | — | none<br>qualifier `const` |
-| `0x1004f98e0` | 2,036 | namespace function | file-local | `freg::SiteLicenseMonitor(bool)` | — | 1. `bool` |
-| `0x1004fa0d4` | 68 | method | hidden | `freg::RegistrationData::UsingSiteLicense()` | — | none |
-| `0x1004fa118` | 628 | method | hidden | `freg::RegistrationData::IsRegisteredToIndividual()` | — | none |
-| `0x1004fa38c` | 228 | method | hidden | `freg::RegistrationData::GetSerialNumberSuffix(FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
-| `0x1004fa470` | 116 | method | hidden | `freg::RegistrationData::MachineIDToFinString(std::__1::shared_ptr<MachineID>, FinString&) const` | — | 1. `std::__1::shared_ptr<MachineID>`<br>2. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString))<br>qualifier `const` |
-| `0x1004fa4e4` | 80 | method | hidden | `freg::AuthCodeGenerator::GetInstance()` | — | none |
-| `0x1004fa534` | 1,136 | method | hidden | `freg::AuthCodeGenerator::ComputeAuthCode(FinString const&, FinString const&) const` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>qualifier `const` |
-| `0x1004fa9a4` | 16 | method | hidden | `freg::RegistrationData::IsValid() const` | — | none<br>qualifier `const` |
-| `0x1004fa9b4` | 320 | method | hidden | `freg::RegistrationData::GetMachineIDForRegistration()` | — | none |
-| `0x1004faaf4` | 44 | method | hidden | `freg::RegistrationData::SetSerialNumber(FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
-| `0x1004fab20` | 44 | method | hidden | `freg::RegistrationData::SetAuthorizationCode(FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
-| `0x1004fab4c` | 388 | method | hidden | `freg::RegistrationData::CreateData(bool)` | — | 1. `bool` |
-| `0x1004facd0` | 2,104 | method | hidden | `freg::RegistrationData::LoadStoredData()` | — | none |
-| `0x1004fb508` | 400 | namespace function | file-local | `freg::GetRegDataHFile()` | — | none |
-| `0x1004fb698` | 1,460 | method | hidden | `freg::RegistrationData::SaveStoredData()` | — | none |
-| `0x1004fbc4c` | 4 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>::~ahList()` | none (destructor) | none |
-| `0x1004fbc50` | 516 | method | hidden | `freg::RegistrationData::GetReliableMACAddress() const` | — | none<br>qualifier `const` |
-| `0x1004fbe54` | 168 | method | hidden | `freg::RegistrationData::Unregister()` | — | none |
-| `0x1004fbefc` | 260 | namespace function | hidden | `freg::UserCanModifyRegistry()` | — | none |
-| `0x1004fc000` | 556 | constructor | hidden | `freg::AuthCodeGenerator::AuthCodeGenerator()` | none (constructor) | none |
-| `0x1004fc22c` | 204 | method | hidden | `freg::AuthCodeGenerator::GetTableIndexForMachineID(FinString const&) const` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>qualifier `const` |
-| `0x1004fc2f8` | 608 | method | hidden | `freg::AuthCodeGenerator::StringToInt(FinString const&, int, FinString const&) const` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `int`<br>3. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>qualifier `const` |
-| `0x1004fc558` | 408 | method | hidden | `freg::AuthCodeGenerator::IntToString(unsigned long long, int, FinString const&) const` | — | 1. `unsigned long long`<br>2. `int`<br>3. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>qualifier `const` |
-| `0x1004fc6f0` | 4 | destructor | hidden | `freg::RegistrationData::~RegistrationData()` | none (destructor) | none |
-| `0x1004fc6f4` | 20 | destructor | hidden | `freg::RegistrationData::~RegistrationData()` | none (destructor) | none |
-| `0x1004fc708` | 4 | destructor | hidden | `freg::AuthCodeGenerator::~AuthCodeGenerator()` | none (destructor) | none |
-| `0x1004fc70c` | 20 | destructor | hidden | `freg::AuthCodeGenerator::~AuthCodeGenerator()` | none (destructor) | none |
-| `0x1004fc720` | 136 | namespace function | file-local | `freg::SLMTimerProc(__EventLoopTimer*, void*)` | — | 1. `__EventLoopTimer*`<br>2. `void*` |
-| `0x1004fc7a8` | 20 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>::~ahList()` | none (destructor) | none |
-| `0x1004fc7bc` | 144 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>::~ahList()` | none (destructor) | none |
-| `0x1004fc84c` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<MachineIDServer, std::__1::allocator<MachineIDServer>>::~__shared_ptr_emplace()` | — | none |
-| `0x1004fc860` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<MachineIDServer, std::__1::allocator<MachineIDServer>>::~__shared_ptr_emplace()` | — | none |
-| `0x1004fc884` | 52 | destructor | hidden | `MachineIDServer::~MachineIDServer()` | none (destructor) | none |
-| `0x1004fc8b8` | 52 | destructor | hidden | `MachineIDServer::~MachineIDServer()` | none (destructor) | none |
-| `0x1004fc8ec` | 84 | destructor | hidden | `freg::RegistrationData::~RegistrationData()` | none (destructor) | none |
-| `0x1004fc940` | 140 | destructor | hidden | `freg::AuthCodeGenerator::~AuthCodeGenerator()` | none (destructor) | none |
-| `0x1004fc9cc` | 892 | static initializer | file-local | `__GLOBAL__sub_I_REGDATA.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004f9254` | 308 | namespace function | hidden | `freg::RegisteredOrInGracePeriod()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004f9388` | 312 | method | hidden | `freg::RegistrationData::IsInGracePeriod(int*)` | — | 1. `int*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004f94c0` | 472 | method | hidden | `freg::RegistrationData::IsRegistered(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004f9698` | 132 | namespace function | hidden | `freg::RegisteredOrInGracePeriodMsg()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004f971c` | 356 | constructor | hidden | `freg::RegistrationData::RegistrationData()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004f9880` | 4 | constructor | hidden | `freg::RegistrationData::RegistrationData()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004f9884` | 92 | method | hidden | `freg::RegistrationData::Release() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004f98e0` | 2,036 | namespace function | file-local | `freg::SiteLicenseMonitor(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fa0d4` | 68 | method | hidden | `freg::RegistrationData::UsingSiteLicense()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fa118` | 628 | method | hidden | `freg::RegistrationData::IsRegisteredToIndividual()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fa38c` | 228 | method | hidden | `freg::RegistrationData::GetSerialNumberSuffix(FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fa470` | 116 | method | hidden | `freg::RegistrationData::MachineIDToFinString(std::__1::shared_ptr<MachineID>, FinString&) const` | — | 1. `std::__1::shared_ptr<MachineID>`<br>2. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fa4e4` | 80 | method | hidden | `freg::AuthCodeGenerator::GetInstance()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fa534` | 1,136 | method | hidden | `freg::AuthCodeGenerator::ComputeAuthCode(FinString const&, FinString const&) const` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fa9a4` | 16 | method | hidden | `freg::RegistrationData::IsValid() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fa9b4` | 320 | method | hidden | `freg::RegistrationData::GetMachineIDForRegistration()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004faaf4` | 44 | method | hidden | `freg::RegistrationData::SetSerialNumber(FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fab20` | 44 | method | hidden | `freg::RegistrationData::SetAuthorizationCode(FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fab4c` | 388 | method | hidden | `freg::RegistrationData::CreateData(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004facd0` | 2,104 | method | hidden | `freg::RegistrationData::LoadStoredData()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fb508` | 400 | namespace function | file-local | `freg::GetRegDataHFile()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fb698` | 1,460 | method | hidden | `freg::RegistrationData::SaveStoredData()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fbc4c` | 4 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>::~ahList()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fbc50` | 516 | method | hidden | `freg::RegistrationData::GetReliableMACAddress() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fbe54` | 168 | method | hidden | `freg::RegistrationData::Unregister()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fbefc` | 260 | namespace function | hidden | `freg::UserCanModifyRegistry()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc000` | 556 | constructor | hidden | `freg::AuthCodeGenerator::AuthCodeGenerator()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc22c` | 204 | method | hidden | `freg::AuthCodeGenerator::GetTableIndexForMachineID(FinString const&) const` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc2f8` | 608 | method | hidden | `freg::AuthCodeGenerator::StringToInt(FinString const&, int, FinString const&) const` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `int`<br>3. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc558` | 408 | method | hidden | `freg::AuthCodeGenerator::IntToString(unsigned long long, int, FinString const&) const` | — | 1. `unsigned long long`<br>2. `int`<br>3. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc6f0` | 4 | destructor | hidden | `freg::RegistrationData::~RegistrationData()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc6f4` | 20 | destructor | hidden | `freg::RegistrationData::~RegistrationData()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc708` | 4 | destructor | hidden | `freg::AuthCodeGenerator::~AuthCodeGenerator()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc70c` | 20 | destructor | hidden | `freg::AuthCodeGenerator::~AuthCodeGenerator()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc720` | 136 | namespace function | file-local | `freg::SLMTimerProc(__EventLoopTimer*, void*)` | — | 1. `__EventLoopTimer*`<br>2. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc7a8` | 20 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>::~ahList()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc7bc` | 144 | destructor | hidden | `ahLibFConv::ahList<ahLibFConv::TKeyValuePair*, 16>::~ahList()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc84c` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<MachineIDServer, std::__1::allocator<MachineIDServer>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1004fc860` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<MachineIDServer, std::__1::allocator<MachineIDServer>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1004fc884` | 52 | destructor | hidden | `MachineIDServer::~MachineIDServer()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc8b8` | 52 | destructor | hidden | `MachineIDServer::~MachineIDServer()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc8ec` | 84 | destructor | hidden | `freg::RegistrationData::~RegistrationData()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc940` | 140 | destructor | hidden | `freg::AuthCodeGenerator::~AuthCodeGenerator()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc9cc` | 892 | static initializer | file-local | `__GLOBAL__sub_I_REGDATA.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:295` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b127d0` | 64 | cold clone | file-local | `freg::SLMTimerProc(__EventLoopTimer*, void*) (.cold.1)`<br>part of `0x1004fc720` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b127d0` | 64 | cold clone | file-local | `freg::SLMTimerProc(__EventLoopTimer*, void*) (.cold.1)`<br>part of `0x1004fc720` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1004fc720; range-inference:295` |
 
 ## Data in binary order
 

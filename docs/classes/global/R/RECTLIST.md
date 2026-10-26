@@ -1,10 +1,14 @@
 # `RECTLIST`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e06f0`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<ERECT>` (public) | typeinfo |
@@ -26,13 +30,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002ed53c` | `RECTLIST::RECTLIST()` | constructor | none | none | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002ed550` | `RECTLIST::~RECTLIST()` | destructor | none | none | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002ed5d0` | `RECTLIST::SectRect(ERECT const&, ERECT*, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002ed700` | `RECTLIST::DrawRectList(EDIT_TEXT_BLOCK const&, int, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) |
-| `0x1002ed864` | `RECTLIST::GetRectXRange(int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002ed53c` | `RECTLIST::RECTLIST()` | constructor | none | none | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002ed550` | `RECTLIST::~RECTLIST()` | destructor | none | none | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002ed5d0` | `RECTLIST::SectRect(ERECT const&, ERECT*, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002ed700` | `RECTLIST::DrawRectList(EDIT_TEXT_BLOCK const&, int, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
+| `0x1002ed864` | `RECTLIST::GetRectXRange(int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [162](../../../source-files/162-AudioClip.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:162` |
 
 <a id="header"></a>
 

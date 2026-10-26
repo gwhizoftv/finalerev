@@ -1,10 +1,14 @@
 # `NAMESTUFF`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 2, destructor 2, operator 2, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 200 bytes (allocation) | `operator new(200)` before its constructor |
 | Polymorphic | yes: vtable `0x1028e8820`, 5 slots in its first group | decoded vtable |
 | Base classes | `SelectionHandleAuxData` (public) | typeinfo |
@@ -28,14 +32,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10040dab8` | `NAMESTUFF::NAMESTUFF(NAMESTUFF const&)` | constructor | none | `a1` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040dbd4` | `NAMESTUFF::~NAMESTUFF()` | destructor | none | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040dc64` | `NAMESTUFF::operator=(SelectionHandleAuxData const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040dd90` | `NAMESTUFF::operator=(NAMESTUFF const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x1004215c0` | `NAMESTUFF::Clone() const` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x100421ee0` | `NAMESTUFF::NAMESTUFF()` | constructor | none | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10040dab8` | `NAMESTUFF::NAMESTUFF(NAMESTUFF const&)` | constructor | none | `a1` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040dbd4` | `NAMESTUFF::~NAMESTUFF()` | destructor | none | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040dc64` | `NAMESTUFF::operator=(SelectionHandleAuxData const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040dd90` | `NAMESTUFF::operator=(NAMESTUFF const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x1004215c0` | `NAMESTUFF::Clone() const` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x100421ee0` | `NAMESTUFF::NAMESTUFF()` | constructor | none | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
 
 <a id="header"></a>
 

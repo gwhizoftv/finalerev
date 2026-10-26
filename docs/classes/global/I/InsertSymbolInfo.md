@@ -1,10 +1,14 @@
 # `InsertSymbolInfo`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 100 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -34,20 +38,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017fa24` | `InsertSymbolInfo::operator!=(InsertSymbolInfo const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [88](../../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x1006b7654` | `InsertSymbolInfo::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [397](../../../source-files/397-Inserts.cpp.md) |
-| `0x1006b76a8` | `InsertSymbolInfo::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [397](../../../source-files/397-Inserts.cpp.md) |
-| `0x1006b780c` | `InsertSymbolInfo::ResetTextInserts(InsertSymbolInfo*, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [397](../../../source-files/397-Inserts.cpp.md) |
-| `0x1006b7854` | `InsertSymbolInfo::SetTrackingBefore(InsertSymbolInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [397](../../../source-files/397-Inserts.cpp.md) |
-| `0x1006b7884` | `InsertSymbolInfo::SetTrackingAfter(InsertSymbolInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [397](../../../source-files/397-Inserts.cpp.md) |
-| `0x1006b78b4` | `InsertSymbolInfo::SetBaselineShiftPerc(InsertSymbolInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [397](../../../source-files/397-Inserts.cpp.md) |
-| `0x1006b78e0` | `InsertSymbolInfo::SetSymbolFont(InsertSymbolInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [397](../../../source-files/397-Inserts.cpp.md) |
-| `0x1006b7928` | `InsertSymbolInfo::SetInsertChar(InsertSymbolInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [397](../../../source-files/397-Inserts.cpp.md) |
-| `0x1006b7954` | `InsertSymbolInfo::CreateInsertSymbolInfoMarkupMap()` | method | `unknown_return_t` **slot** | none | [397](../../../source-files/397-Inserts.cpp.md) |
-| `0x1006b7b8c` | `InsertSymbolInfo::GetInsertSymbolInfoSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [397](../../../source-files/397-Inserts.cpp.md) |
-| `0x1006b7bd0` | `InsertSymbolInfo::PopulateFromMarkup(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [397](../../../source-files/397-Inserts.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017fa24` | `InsertSymbolInfo::operator!=(InsertSymbolInfo const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [88](../../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x1006b7654` | `InsertSymbolInfo::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [397](../../../source-files/397-Inserts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:397` |
+| `0x1006b76a8` | `InsertSymbolInfo::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [397](../../../source-files/397-Inserts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:397` |
+| `0x1006b780c` | `InsertSymbolInfo::ResetTextInserts(InsertSymbolInfo*, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [397](../../../source-files/397-Inserts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:397` |
+| `0x1006b7854` | `InsertSymbolInfo::SetTrackingBefore(InsertSymbolInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [397](../../../source-files/397-Inserts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:397` |
+| `0x1006b7884` | `InsertSymbolInfo::SetTrackingAfter(InsertSymbolInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [397](../../../source-files/397-Inserts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:397` |
+| `0x1006b78b4` | `InsertSymbolInfo::SetBaselineShiftPerc(InsertSymbolInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [397](../../../source-files/397-Inserts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:397` |
+| `0x1006b78e0` | `InsertSymbolInfo::SetSymbolFont(InsertSymbolInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [397](../../../source-files/397-Inserts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:397` |
+| `0x1006b7928` | `InsertSymbolInfo::SetInsertChar(InsertSymbolInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [397](../../../source-files/397-Inserts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:397` |
+| `0x1006b7954` | `InsertSymbolInfo::CreateInsertSymbolInfoMarkupMap()` | method | `unknown_return_t` **slot** | none | [397](../../../source-files/397-Inserts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:397` |
+| `0x1006b7b8c` | `InsertSymbolInfo::GetInsertSymbolInfoSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [397](../../../source-files/397-Inserts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:397` |
+| `0x1006b7bd0` | `InsertSymbolInfo::PopulateFromMarkup(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [397](../../../source-files/397-Inserts.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:397` |
 
 ## Static members
 

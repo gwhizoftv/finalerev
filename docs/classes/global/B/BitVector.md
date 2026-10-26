@@ -1,10 +1,14 @@
 # `BitVector`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, constructor 4, destructor 3, operator 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 24 bytes (allocation) | `operator new(24)` before its constructor |
 | Polymorphic | yes: vtable `0x1028e39d0`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -33,23 +37,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10034739c` | `BitVector::BitVector(int, bool)` | constructor | none | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x1003473d0` | `BitVector::Setup(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x1003474dc` | `BitVector::BitVector(BitVector const&)` | constructor | none | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x100347564` | `BitVector::~BitVector()` | destructor | none | none | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034760c` | `BitVector::Reset(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x100347678` | `BitVector::operator=(BitVector const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x100347708` | `BitVector::SetBit(int, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034777c` | `BitVector::Resize(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034791c` | `BitVector::ResetBit(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x100347954` | `BitVector::operator&(BitVector const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x100347a60` | `BitVector::TestBit(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x100347a94` | `BitVector::AnyBitSet(int, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x100347b18` | `BitVector::AddOneBit(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x100347b28` | `BitVector::PackToArray(unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x100347b68` | `BitVector::SetFromArray(unsigned short const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10034739c` | `BitVector::BitVector(int, bool)` | constructor | none | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x1003473d0` | `BitVector::Setup(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x1003474dc` | `BitVector::BitVector(BitVector const&)` | constructor | none | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x100347564` | `BitVector::~BitVector()` | destructor | none | none | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034760c` | `BitVector::Reset(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x100347678` | `BitVector::operator=(BitVector const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x100347708` | `BitVector::SetBit(int, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034777c` | `BitVector::Resize(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034791c` | `BitVector::ResetBit(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x100347954` | `BitVector::operator&(BitVector const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x100347a60` | `BitVector::TestBit(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x100347a94` | `BitVector::AnyBitSet(int, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x100347b18` | `BitVector::AddOneBit(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x100347b28` | `BitVector::PackToArray(unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x100347b68` | `BitVector::SetFromArray(unsigned short const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
 
 <a id="header"></a>
 

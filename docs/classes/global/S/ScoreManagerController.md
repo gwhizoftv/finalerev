@@ -1,10 +1,14 @@
 # `ScoreManagerController`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 33, destructor 7, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 40 bytes (allocation) | `operator new(40)` before its constructor |
 | Polymorphic | yes: vtable `0x1028f2950`, 22 slots in its first group | decoded vtable |
 | Base classes | `MVCControllerBase<ScoreManagerController, ScoreManagerView, true>` (public, offset 8); `FC_PlaySpecHandlerListener` (public, offset 0) | typeinfo |
@@ -45,47 +49,47 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ScoreManagerController::UpdateChangeMasterMute()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `ScoreManagerController::UpdateChangeMasterReverb()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `ScoreManagerController::UpdateChangeMasterSolo()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `ScoreManagerController::UpdateChangeMasterVolume()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1005c04e0` | `ScoreManagerController::GetInstance()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c0568` | `ScoreManagerController::SetView(ScoreManagerView*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c0600` | `ScoreManagerController::DeleteInstance()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c0634` | `ScoreManagerController::ScoreManagerController()` | constructor | none | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c07a8` | `ScoreManagerController::~ScoreManagerController()` | destructor | none | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c085c` | `ScoreManagerController::IsVisibleWhenDocumentsOpen() const` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c0864` | `ScoreManagerController::SetVisibleWhenDocumentsOpen(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c086c` | `ScoreManagerController::SetPlayingFlag(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c08c0` | `ScoreManagerController::SelectStaff(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c0908` | `ScoreManagerController::SetVisible(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c09b8` | `ScoreManagerController::IsVisible() const` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c09e0` | `ScoreManagerController::RebuildScoreManager(PlaybackSoundsUpdateType, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c0ab4` | `ScoreManagerController::ToggleVisibility()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c0d60` | `ScoreManagerController::RefreshScoreManager(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c0df8` | `ScoreManagerController::RefreshScoreManagerClefs()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c0e64` | `ScoreManagerController::RefreshForMIDIOutputDevicesChange()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c0edc` | `ScoreManagerController::SaveColumnPreferences()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c0f04` | `ScoreManagerController::RefreshScoreManagerInstrumentList()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c0f60` | `ScoreManagerController::SetupPlaybackRoute(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c0fec` | `ScoreManagerController::ListenToMessage(BroadcastType, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c1028` | `ScoreManagerController::UpdateChangeStaffVirtChannel(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c1030` | `ScoreManagerController::UpdateChangeStaffPatch(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c1034` | `ScoreManagerController::UpdateChangeChannelSpec(short, short, unsigned char)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c10d8` | `ScoreManagerController::UpdateChangeMute(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c113c` | `ScoreManagerController::UpdateChangeSolo(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c11a0` | `ScoreManagerController::UpdateChangeRecord(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c1204` | `ScoreManagerController::UpdateChangeRecordChan(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c120c` | `ScoreManagerController::UpdateChangeStaffInst(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c1214` | `ScoreManagerController::UpdateChangeVelocity(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c121c` | `ScoreManagerController::UpdateChangeSplitType()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c1244` | `ScoreManagerController::UpdateChangePan(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c1248` | `ScoreManagerController::UpdateChangeInstVirtChannel()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c1250` | `ScoreManagerController::UpdateChangeInstPatch()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c1258` | `ScoreManagerController::UpdateChangeInstPercMap()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c1260` | `ScoreManagerController::UpdateChangeStaffPercMap(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ScoreManagerController::UpdateChangeMasterMute()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `ScoreManagerController::UpdateChangeMasterReverb()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `ScoreManagerController::UpdateChangeMasterSolo()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `ScoreManagerController::UpdateChangeMasterVolume()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1005c04e0` | `ScoreManagerController::GetInstance()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c0568` | `ScoreManagerController::SetView(ScoreManagerView*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c0600` | `ScoreManagerController::DeleteInstance()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c0634` | `ScoreManagerController::ScoreManagerController()` | constructor | none | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c07a8` | `ScoreManagerController::~ScoreManagerController()` | destructor | none | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c085c` | `ScoreManagerController::IsVisibleWhenDocumentsOpen() const` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c0864` | `ScoreManagerController::SetVisibleWhenDocumentsOpen(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c086c` | `ScoreManagerController::SetPlayingFlag(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c08c0` | `ScoreManagerController::SelectStaff(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c0908` | `ScoreManagerController::SetVisible(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c09b8` | `ScoreManagerController::IsVisible() const` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c09e0` | `ScoreManagerController::RebuildScoreManager(PlaybackSoundsUpdateType, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c0ab4` | `ScoreManagerController::ToggleVisibility()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c0d60` | `ScoreManagerController::RefreshScoreManager(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c0df8` | `ScoreManagerController::RefreshScoreManagerClefs()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c0e64` | `ScoreManagerController::RefreshForMIDIOutputDevicesChange()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c0edc` | `ScoreManagerController::SaveColumnPreferences()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c0f04` | `ScoreManagerController::RefreshScoreManagerInstrumentList()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c0f60` | `ScoreManagerController::SetupPlaybackRoute(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c0fec` | `ScoreManagerController::ListenToMessage(BroadcastType, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c1028` | `ScoreManagerController::UpdateChangeStaffVirtChannel(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c1030` | `ScoreManagerController::UpdateChangeStaffPatch(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c1034` | `ScoreManagerController::UpdateChangeChannelSpec(short, short, unsigned char)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c10d8` | `ScoreManagerController::UpdateChangeMute(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c113c` | `ScoreManagerController::UpdateChangeSolo(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c11a0` | `ScoreManagerController::UpdateChangeRecord(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c1204` | `ScoreManagerController::UpdateChangeRecordChan(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c120c` | `ScoreManagerController::UpdateChangeStaffInst(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c1214` | `ScoreManagerController::UpdateChangeVelocity(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c121c` | `ScoreManagerController::UpdateChangeSplitType()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c1244` | `ScoreManagerController::UpdateChangePan(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c1248` | `ScoreManagerController::UpdateChangeInstVirtChannel()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c1250` | `ScoreManagerController::UpdateChangeInstPatch()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c1258` | `ScoreManagerController::UpdateChangeInstPercMap()` | method | `unknown_return_t` **slot** | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c1260` | `ScoreManagerController::UpdateChangeStaffPercMap(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
 
 ## Static members
 

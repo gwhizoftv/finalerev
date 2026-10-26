@@ -1,10 +1,14 @@
 # `edraw::ENTRYRPTTABLE`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, constructor 2, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 34 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,19 +29,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100652d0c` | `edraw::ENTRYRPTTABLE::ENTRYRPTTABLE()` | constructor | none | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652d28` | `edraw::ENTRYRPTTABLE::ENTRYRPTTABLE(edraw::ENTRYRPTTABLE const&)` | constructor | none | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652d6c` | `edraw::ENTRYRPTTABLE::~ENTRYRPTTABLE()` | destructor | none | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652da0` | `edraw::ENTRYRPTTABLE::DeleteAllEntryReports()` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652db0` | `edraw::ENTRYRPTTABLE::FindEntryReportOffset(int, edraw::ENTREPORT*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652e38` | `edraw::ENTRYRPTTABLE::SearchEntryReportTable(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652e98` | `edraw::ENTRYRPTTABLE::SearchEntryReportTable(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652ef8` | `edraw::ENTRYRPTTABLE::AddEntryReport(edraw::ENTREPORT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652f78` | `edraw::ENTRYRPTTABLE::Iterate(edraw::IMTRACKER const*, bool (*)(edraw::IMTRACKER const*, edraw::ENTREPORT const*, void*), void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652ff0` | `edraw::ENTRYRPTTABLE::FindEntryReport(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006533a4` | `edraw::ENTRYRPTTABLE::HitTest(ERECT const&, unsigned int, short, short, unsigned short, int, FinVector<edraw::HitList_Item>&, edraw::ENTREPORT*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100652d0c` | `edraw::ENTRYRPTTABLE::ENTRYRPTTABLE()` | constructor | none | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652d28` | `edraw::ENTRYRPTTABLE::ENTRYRPTTABLE(edraw::ENTRYRPTTABLE const&)` | constructor | none | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652d6c` | `edraw::ENTRYRPTTABLE::~ENTRYRPTTABLE()` | destructor | none | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652da0` | `edraw::ENTRYRPTTABLE::DeleteAllEntryReports()` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652db0` | `edraw::ENTRYRPTTABLE::FindEntryReportOffset(int, edraw::ENTREPORT*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652e38` | `edraw::ENTRYRPTTABLE::SearchEntryReportTable(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652e98` | `edraw::ENTRYRPTTABLE::SearchEntryReportTable(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652ef8` | `edraw::ENTRYRPTTABLE::AddEntryReport(edraw::ENTREPORT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652f78` | `edraw::ENTRYRPTTABLE::Iterate(edraw::IMTRACKER const*, bool (*)(edraw::IMTRACKER const*, edraw::ENTREPORT const*, void*), void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652ff0` | `edraw::ENTRYRPTTABLE::FindEntryReport(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006533a4` | `edraw::ENTRYRPTTABLE::HitTest(ERECT const&, unsigned int, short, short, unsigned short, int, FinVector<edraw::HitList_Item>&, edraw::ENTREPORT*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
 
 <a id="header"></a>
 

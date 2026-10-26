@@ -1,10 +1,14 @@
 # `freg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | namespace | namespace function 26 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Functions | 26 in 6 file ranges | [458](../../source-files/458-DRWRPTXT.CPP.md) (14), [295](../../source-files/295-REGDATA.cpp.md) (6), [81](../../source-files/081-MergerCore.cpp.md) (2), [128](../../source-files/128-OPNPLAMB.CPP.md) (2), [19](../../source-files/019-DOMENUCOMMAND.CPP.md) (1), [438](../../source-files/438-IMDLG.CPP.md) (1) |
 | Declared in the header | 26 functions; 0 commented out with a reason | |
 | Static members | 29 | data placement |
@@ -14,34 +18,34 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100054be8` | `freg::GetRegData()` | namespace function | `unknown_return_t` **slot** | none | [19](../../source-files/019-DOMENUCOMMAND.CPP.md) |
-| `0x10016bacc` | `freg::DoUnregisterDialog()` | namespace function | `unknown_return_t` **slot** | none | [81](../../source-files/081-MergerCore.cpp.md) |
-| `0x10016bbb4` | `freg::DeauthorizeApplication()` | namespace function | `unknown_return_t` **slot** | none | [81](../../source-files/081-MergerCore.cpp.md) |
-| `0x1002300a0` | `freg::DoRegistrationWizard()` | namespace function | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x100230878` | `freg::MakeINIFileLineFinUString(FinString const&, FinUString const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../source-files/128-OPNPLAMB.CPP.md) |
-| `0x1004f9254` | `freg::RegisteredOrInGracePeriod()` | namespace function | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004f9698` | `freg::RegisteredOrInGracePeriodMsg()` | namespace function | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004f98e0` | `freg::SiteLicenseMonitor(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fb508` | `freg::GetRegDataHFile()` | namespace function | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fbefc` | `freg::UserCanModifyRegistry()` | namespace function | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fc720` | `freg::SLMTimerProc(__EventLoopTimer*, void*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1007479d0` | `freg::RegisterFinaleDialog()` | namespace function | `unknown_return_t` **slot** | none | [438](../../source-files/438-IMDLG.CPP.md) |
-| `0x10078f3d4` | `freg::GetDemDataHFile()` | namespace function | `unknown_return_t` **slot** | none | [458](../../source-files/458-DRWRPTXT.CPP.md) |
-| `0x10078f534` | `freg::SetRegistrationData(FinString const&, FinUString const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) |
-| `0x10078f660` | `freg::PopNetworkAuthorizationErrorMessage(freg::NetRegError, FinString const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) |
-| `0x10078f768` | `freg::DoFinishAuthorizationWizard(fcdlg::FCWizardPage&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) |
-| `0x10078f828` | `freg::WantRetryInternetConnection(EWND, int, unsigned short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) |
-| `0x10078f864` | `freg::DoInternetAuthorization(EWND)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) |
-| `0x10078fa80` | `freg::RequestDealerURL(FinString&, FinString&, FinString&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) |
-| `0x10078fce8` | `freg::TransmitAuthorizationQueryToServer(FinString&, FinString&, FinString&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) |
-| `0x100790504` | `freg::MakeURLQueryKeyValuePair(FinString const&, FinString const&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) |
-| `0x1007906e0` | `freg::DownloadDataFromURL(FinString const&, unsigned char*, int, CFStreamError&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) |
-| `0x1007908ac` | `freg::ParseRequestDealerURLResponse(FinString const&, FinString&, FinString&, FinString&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) |
-| `0x100790bd4` | `freg::MakeURLQueryKeyValuePair(FinString const&, FinUString const&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) |
-| `0x100790c48` | `freg::ParseAuthorizationResponseFromServer(char const*, FinString&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) |
-| `0x100790ee8` | `freg::GetXMLTagContents(FinString const&, FinString const&, FinString const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100054be8` | `freg::GetRegData()` | namespace function | `unknown_return_t` **slot** | none | [19](../../source-files/019-DOMENUCOMMAND.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:19` |
+| `0x10016bacc` | `freg::DoUnregisterDialog()` | namespace function | `unknown_return_t` **slot** | none | [81](../../source-files/081-MergerCore.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:81` |
+| `0x10016bbb4` | `freg::DeauthorizeApplication()` | namespace function | `unknown_return_t` **slot** | none | [81](../../source-files/081-MergerCore.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:81` |
+| `0x1002300a0` | `freg::DoRegistrationWizard()` | namespace function | `unknown_return_t` **slot** | none | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x100230878` | `freg::MakeINIFileLineFinUString(FinString const&, FinUString const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [128](../../source-files/128-OPNPLAMB.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:128` |
+| `0x1004f9254` | `freg::RegisteredOrInGracePeriod()` | namespace function | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004f9698` | `freg::RegisteredOrInGracePeriodMsg()` | namespace function | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004f98e0` | `freg::SiteLicenseMonitor(bool)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fb508` | `freg::GetRegDataHFile()` | namespace function | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fbefc` | `freg::UserCanModifyRegistry()` | namespace function | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc720` | `freg::SLMTimerProc(__EventLoopTimer*, void*)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1007479d0` | `freg::RegisterFinaleDialog()` | namespace function | `unknown_return_t` **slot** | none | [438](../../source-files/438-IMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:438` |
+| `0x10078f3d4` | `freg::GetDemDataHFile()` | namespace function | `unknown_return_t` **slot** | none | [458](../../source-files/458-DRWRPTXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:458` |
+| `0x10078f534` | `freg::SetRegistrationData(FinString const&, FinUString const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:458` |
+| `0x10078f660` | `freg::PopNetworkAuthorizationErrorMessage(freg::NetRegError, FinString const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:458` |
+| `0x10078f768` | `freg::DoFinishAuthorizationWizard(fcdlg::FCWizardPage&)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:458` |
+| `0x10078f828` | `freg::WantRetryInternetConnection(EWND, int, unsigned short)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:458` |
+| `0x10078f864` | `freg::DoInternetAuthorization(EWND)` | namespace function | `unknown_return_t` **slot** | `a1` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:458` |
+| `0x10078fa80` | `freg::RequestDealerURL(FinString&, FinString&, FinString&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:458` |
+| `0x10078fce8` | `freg::TransmitAuthorizationQueryToServer(FinString&, FinString&, FinString&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:458` |
+| `0x100790504` | `freg::MakeURLQueryKeyValuePair(FinString const&, FinString const&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:458` |
+| `0x1007906e0` | `freg::DownloadDataFromURL(FinString const&, unsigned char*, int, CFStreamError&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:458` |
+| `0x1007908ac` | `freg::ParseRequestDealerURLResponse(FinString const&, FinString&, FinString&, FinString&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:458` |
+| `0x100790bd4` | `freg::MakeURLQueryKeyValuePair(FinString const&, FinUString const&, bool)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:458` |
+| `0x100790c48` | `freg::ParseAuthorizationResponseFromServer(char const*, FinString&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:458` |
+| `0x100790ee8` | `freg::GetXMLTagContents(FinString const&, FinString const&, FinString const&)` | namespace function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [458](../../source-files/458-DRWRPTXT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:458` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `CHSUFFIXPLAY`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 136 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,15 +28,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009aaf94` | `CHSUFFIXPLAY::GetChordSuffixPlaySetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009aafd8` | `CHSUFFIXPLAY::SetPlayData(short*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009ab020` | `CHSUFFIXPLAY::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009ab0fc` | `CHSUFFIXPLAY::CreateChordSuffixPlay(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009ab23c` | `CHSUFFIXPLAY::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009ab27c` | `CHSUFFIXPLAY::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
-| `0x1009ab3a4` | `CHSUFFIXPLAY::GetMarkupTextForInci(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009aaf94` | `CHSUFFIXPLAY::GetChordSuffixPlaySetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009aafd8` | `CHSUFFIXPLAY::SetPlayData(short*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009ab020` | `CHSUFFIXPLAY::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009ab0fc` | `CHSUFFIXPLAY::CreateChordSuffixPlay(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009ab23c` | `CHSUFFIXPLAY::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009ab27c` | `CHSUFFIXPLAY::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
+| `0x1009ab3a4` | `CHSUFFIXPLAY::GetMarkupTextForInci(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [581](../../../source-files/581-ChordSuffixPlayMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:581` |
 
 ## Static members
 

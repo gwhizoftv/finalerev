@@ -1,10 +1,14 @@
 # `ahLibFConv::ahAudioFile`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 32 bytes (allocation) | `operator new(32)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,20 +28,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10070cf94` | `ahLibFConv::ahAudioFile::ahAudioFile(ahLibFConv::ahFile const&)` | constructor | none | `a1` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070cfac` | `ahLibFConv::ahAudioFile::~ahAudioFile()` | destructor | none | none | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070cfe4` | `ahLibFConv::ahAudioFile::Close()` | method | `unknown_return_t` **slot** | none | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d048` | `ahLibFConv::ahAudioFile::GetNumberOfFrames(float) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d0bc` | `ahLibFConv::ahAudioFile::Open(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d13c` | `ahLibFConv::ahAudioFile::OpenRaw(int, float, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d1e4` | `ahLibFConv::ahAudioFile::Create(int, int, float, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d274` | `ahLibFConv::ahAudioFile::Delete()` | method | `unknown_return_t` **slot** | none | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d298` | `ahLibFConv::ahAudioFile::Read(ahLibFConv::ahAudioBuffer&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d2b0` | `ahLibFConv::ahAudioFile::Write(ahLibFConv::ahAudioBuffer&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d2c8` | `ahLibFConv::ahAudioFile::Seek(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d2e0` | `ahLibFConv::ahAudioFile::SetASyncRead(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10070cf94` | `ahLibFConv::ahAudioFile::ahAudioFile(ahLibFConv::ahFile const&)` | constructor | none | `a1` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070cfac` | `ahLibFConv::ahAudioFile::~ahAudioFile()` | destructor | none | none | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070cfe4` | `ahLibFConv::ahAudioFile::Close()` | method | `unknown_return_t` **slot** | none | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d048` | `ahLibFConv::ahAudioFile::GetNumberOfFrames(float) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d0bc` | `ahLibFConv::ahAudioFile::Open(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d13c` | `ahLibFConv::ahAudioFile::OpenRaw(int, float, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d1e4` | `ahLibFConv::ahAudioFile::Create(int, int, float, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d274` | `ahLibFConv::ahAudioFile::Delete()` | method | `unknown_return_t` **slot** | none | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d298` | `ahLibFConv::ahAudioFile::Read(ahLibFConv::ahAudioBuffer&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d2b0` | `ahLibFConv::ahAudioFile::Write(ahLibFConv::ahAudioBuffer&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d2c8` | `ahLibFConv::ahAudioFile::Seek(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d2e0` | `ahLibFConv::ahAudioFile::SetASyncRead(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [422](../../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:422` |
 
 <a id="header"></a>
 

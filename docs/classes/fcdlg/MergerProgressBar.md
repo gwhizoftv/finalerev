@@ -1,10 +1,14 @@
 # `fcdlg::MergerProgressBar`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 80 bytes (allocation) | `operator new(80)` before its constructor |
 | Polymorphic | yes: vtable `0x1028e64d0`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -98,22 +102,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003a62e8` | `fcdlg::MergerProgressBar::MergerProgressBar(EWND)` | constructor | none | `a1` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) |
-| `0x1003a6350` | `fcdlg::MergerProgressBar::GetInstance(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) |
-| `0x1003a63c0` | `fcdlg::MergerProgressBar::DestroyInstance()` | method | `unknown_return_t` **slot** | none | [216](../../source-files/216-MergerProgressBar.cpp.md) |
-| `0x1003a63f4` | `fcdlg::MergerProgressBar::~MergerProgressBar()` | destructor | none | none | [216](../../source-files/216-MergerProgressBar.cpp.md) |
-| `0x1003a649c` | `fcdlg::MergerProgressBar::DoModeless(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) |
-| `0x1003a64c4` | `fcdlg::MergerProgressBar::EndModeless()` | method | `unknown_return_t` **slot** | none | [216](../../source-files/216-MergerProgressBar.cpp.md) |
-| `0x1003a64c8` | `fcdlg::MergerProgressBar::SetProgress(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) |
-| `0x1003a6528` | `fcdlg::MergerProgressBar::AddValue(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) |
-| `0x1003a6670` | `fcdlg::MergerProgressBar::SetProgressTextPart(UniversalString const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) |
-| `0x1003a66e8` | `fcdlg::MergerProgressBar::ShowHide(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) |
-| `0x1003a6734` | `fcdlg::MergerProgressBar::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [216](../../source-files/216-MergerProgressBar.cpp.md) |
-| `0x1003a674c` | `fcdlg::MergerProgressBar::Setup()` | method | `unknown_return_t` **slot** | none | [216](../../source-files/216-MergerProgressBar.cpp.md) |
-| `0x1003a67a8` | `fcdlg::MergerProgressBar::OnCancel()` | method | `unknown_return_t` **slot** | none | [216](../../source-files/216-MergerProgressBar.cpp.md) |
-| `0x1003a680c` | `fcdlg::MergerProgressBar::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003a62e8` | `fcdlg::MergerProgressBar::MergerProgressBar(EWND)` | constructor | none | `a1` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:216` |
+| `0x1003a6350` | `fcdlg::MergerProgressBar::GetInstance(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:216` |
+| `0x1003a63c0` | `fcdlg::MergerProgressBar::DestroyInstance()` | method | `unknown_return_t` **slot** | none | [216](../../source-files/216-MergerProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:216` |
+| `0x1003a63f4` | `fcdlg::MergerProgressBar::~MergerProgressBar()` | destructor | none | none | [216](../../source-files/216-MergerProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:216` |
+| `0x1003a649c` | `fcdlg::MergerProgressBar::DoModeless(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:216` |
+| `0x1003a64c4` | `fcdlg::MergerProgressBar::EndModeless()` | method | `unknown_return_t` **slot** | none | [216](../../source-files/216-MergerProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:216` |
+| `0x1003a64c8` | `fcdlg::MergerProgressBar::SetProgress(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:216` |
+| `0x1003a6528` | `fcdlg::MergerProgressBar::AddValue(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:216` |
+| `0x1003a6670` | `fcdlg::MergerProgressBar::SetProgressTextPart(UniversalString const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:216` |
+| `0x1003a66e8` | `fcdlg::MergerProgressBar::ShowHide(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:216` |
+| `0x1003a6734` | `fcdlg::MergerProgressBar::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [216](../../source-files/216-MergerProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:216` |
+| `0x1003a674c` | `fcdlg::MergerProgressBar::Setup()` | method | `unknown_return_t` **slot** | none | [216](../../source-files/216-MergerProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:216` |
+| `0x1003a67a8` | `fcdlg::MergerProgressBar::OnCancel()` | method | `unknown_return_t` **slot** | none | [216](../../source-files/216-MergerProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:216` |
+| `0x1003a680c` | `fcdlg::MergerProgressBar::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [216](../../source-files/216-MergerProgressBar.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:216` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `ftool::GraphicsTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f6298`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::FinaleTool` (public) | typeinfo |
@@ -96,27 +100,27 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::GraphicsTool::~GraphicsTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10064a83c` | `ftool::GraphicsTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064a874` | `ftool::GraphicsTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064a920` | `ftool::GraphicsTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064a984` | `ftool::GraphicsTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064a9cc` | `ftool::GraphicsTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064a9f0` | `ftool::GraphicsTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064aa2c` | `ftool::GraphicsTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064aa50` | `ftool::GraphicsTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064aa74` | `ftool::GraphicsTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064aab8` | `ftool::GraphicsTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064aaf8` | `ftool::GraphicsTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064abb8` | `ftool::GraphicsTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064acc8` | `ftool::GraphicsTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064ad08` | `ftool::GraphicsTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064ad58` | `ftool::GraphicsTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064adf0` | `ftool::GraphicsTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064ae18` | `ftool::GraphicsTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064ae70` | `ftool::GraphicsTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::GraphicsTool::~GraphicsTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10064a83c` | `ftool::GraphicsTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064a874` | `ftool::GraphicsTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064a920` | `ftool::GraphicsTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064a984` | `ftool::GraphicsTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064a9cc` | `ftool::GraphicsTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064a9f0` | `ftool::GraphicsTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064aa2c` | `ftool::GraphicsTool::DoSetCursorHandler(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064aa50` | `ftool::GraphicsTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064aa74` | `ftool::GraphicsTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064aab8` | `ftool::GraphicsTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064aaf8` | `ftool::GraphicsTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064abb8` | `ftool::GraphicsTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064acc8` | `ftool::GraphicsTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064ad08` | `ftool::GraphicsTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064ad58` | `ftool::GraphicsTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064adf0` | `ftool::GraphicsTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064ae18` | `ftool::GraphicsTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064ae70` | `ftool::GraphicsTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
 
 <a id="header"></a>
 

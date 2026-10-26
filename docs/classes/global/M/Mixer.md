@@ -1,10 +1,14 @@
 # `Mixer`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 35, destructor 7 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028ee0e0`, 22 slots in its first group | decoded vtable |
 | Base classes | `FC_PlaySpecHandlerListener` (public) | typeinfo |
@@ -45,48 +49,48 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `Mixer::UpdateChangeInstPatch()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `Mixer::UpdateChangeInstPercMap()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `Mixer::UpdateChangeInstVirtChannel()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `Mixer::UpdateChangeStaffPercMap(short, short)` | destructor | none | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1004f2a5c` | `Mixer::Create()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f2cb4` | `Mixer::Destroy()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f2d14` | `Mixer::InitData(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f3610` | `Mixer::Startup()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f36b8` | `Mixer::Shutdown()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f36fc` | `Mixer::Show(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f3a54` | `Mixer::IsVisible()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f3a60` | `Mixer::GetPatchNameForStaff(int, FIN_PATCH&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f3c40` | `Mixer::GetReverbPanAngleFromValue(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f3c88` | `Mixer::GetReverbPanValueFromXYPos(float, float)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f3d5c` | `Mixer::CountInstruments()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f3da4` | `Mixer::GetMixerTrack(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f3fdc` | `Mixer::GetStaffIndexFromChildControl(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f4044` | `Mixer::ListenToMessage(BroadcastType, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f4070` | `Mixer::AdjustSize()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f4358` | `Mixer::InstallGlobals(int, bool, CGPoint&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f43d4` | `Mixer::ArchiveGlobals(int&, bool&, CGPoint&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f449c` | `Mixer::UpdateChangeStaffVirtChannel(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f48b0` | `Mixer::UpdateChangeStaffPatch(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f48e4` | `Mixer::UpdateChangeChannelSpec(short, short, unsigned char)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f4d34` | `Mixer::UpdateChangeMute(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f4eb4` | `Mixer::UpdateChangeMasterMute()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f4f00` | `Mixer::UpdateChangeSolo(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f5060` | `Mixer::UpdateChangeMasterSolo()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f50ac` | `Mixer::UpdateChangeRecord(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f5250` | `Mixer::UpdateChangeRecordChan(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f53a4` | `Mixer::UpdateChangeStaffInst(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f5be0` | `Mixer::UpdateChangeVelocity(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f5be4` | `Mixer::UpdateChangePan(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f5be8` | `Mixer::UpdateChangeSplitType()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f5bf8` | `Mixer::SetMasterVolumeSliderPosition(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f5c38` | `Mixer::UpdateChangeMasterVolume()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f5ca4` | `Mixer::UpdateChangeMasterReverb()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f5f44` | `Mixer::SetPlayingFlag(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f62b4` | `Mixer::GetEWND()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) |
-| `0x1004f7250` | `Mixer::~Mixer()` | destructor | none | none | [293](../../../source-files/293-Mixer.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `Mixer::UpdateChangeInstPatch()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `Mixer::UpdateChangeInstPercMap()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `Mixer::UpdateChangeInstVirtChannel()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `Mixer::UpdateChangeStaffPercMap(short, short)` | destructor | none | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1004f2a5c` | `Mixer::Create()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f2cb4` | `Mixer::Destroy()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f2d14` | `Mixer::InitData(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f3610` | `Mixer::Startup()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f36b8` | `Mixer::Shutdown()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f36fc` | `Mixer::Show(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f3a54` | `Mixer::IsVisible()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f3a60` | `Mixer::GetPatchNameForStaff(int, FIN_PATCH&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f3c40` | `Mixer::GetReverbPanAngleFromValue(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f3c88` | `Mixer::GetReverbPanValueFromXYPos(float, float)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f3d5c` | `Mixer::CountInstruments()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f3da4` | `Mixer::GetMixerTrack(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f3fdc` | `Mixer::GetStaffIndexFromChildControl(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f4044` | `Mixer::ListenToMessage(BroadcastType, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f4070` | `Mixer::AdjustSize()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f4358` | `Mixer::InstallGlobals(int, bool, CGPoint&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f43d4` | `Mixer::ArchiveGlobals(int&, bool&, CGPoint&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f449c` | `Mixer::UpdateChangeStaffVirtChannel(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f48b0` | `Mixer::UpdateChangeStaffPatch(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f48e4` | `Mixer::UpdateChangeChannelSpec(short, short, unsigned char)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f4d34` | `Mixer::UpdateChangeMute(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f4eb4` | `Mixer::UpdateChangeMasterMute()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f4f00` | `Mixer::UpdateChangeSolo(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f5060` | `Mixer::UpdateChangeMasterSolo()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f50ac` | `Mixer::UpdateChangeRecord(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f5250` | `Mixer::UpdateChangeRecordChan(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f53a4` | `Mixer::UpdateChangeStaffInst(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f5be0` | `Mixer::UpdateChangeVelocity(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f5be4` | `Mixer::UpdateChangePan(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f5be8` | `Mixer::UpdateChangeSplitType()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f5bf8` | `Mixer::SetMasterVolumeSliderPosition(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f5c38` | `Mixer::UpdateChangeMasterVolume()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f5ca4` | `Mixer::UpdateChangeMasterReverb()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f5f44` | `Mixer::SetPlayingFlag(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f62b4` | `Mixer::GetEWND()` | method | `unknown_return_t` **slot** | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
+| `0x1004f7250` | `Mixer::~Mixer()` | destructor | none | none | [293](../../../source-files/293-Mixer.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:293` |
 
 ## Static members
 

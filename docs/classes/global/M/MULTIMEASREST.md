@@ -1,10 +1,14 @@
 # `MULTIMEASREST`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 34, constructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 24 bytes (layout) | Objective-C type encoding ([record layout](../../../source-files/record-layouts.md#layout-MULTIMEASREST)) |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -35,45 +39,45 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10087bb60` | `MULTIMEASREST::Save(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087bf80` | `MULTIMEASREST::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087bfdc` | `MULTIMEASREST::MULTIMEASREST(short)` | constructor | none | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087c00c` | `MULTIMEASREST::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087c5b0` | `MULTIMEASREST::MULTIMEASREST()` | constructor | none | none | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087c5cc` | `MULTIMEASREST::MULTIMEASREST(char const*)` | constructor | none | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087c5d8` | `MULTIMEASREST::Load(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087c5e8` | `MULTIMEASREST::Load(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087c648` | `MULTIMEASREST::Save(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087c69c` | `MULTIMEASREST::SweepBack(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087c6f8` | `MULTIMEASREST::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087c708` | `MULTIMEASREST::ExistPart(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087c71c` | `MULTIMEASREST::IsMeasureInAnyRest(short, MULTIMEASREST&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087c7a8` | `MULTIMEASREST::IsMusicPointInAnyRest(FINMUSICPOINT const&, MULTIMEASREST&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087c7b0` | `MULTIMEASREST::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087c994` | `MULTIMEASREST::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087ca9c` | `MULTIMEASREST::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087cc88` | `MULTIMEASREST::SetStretchHorzForShape(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087ce74` | `MULTIMEASREST::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10095accc` | `MULTIMEASREST::GetMultimeasRestSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095ad10` | `MULTIMEASREST::SetMeaSpace(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095ad3c` | `MULTIMEASREST::SetNextMeas(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095ad68` | `MULTIMEASREST::SetNumdec(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095ad94` | `MULTIMEASREST::SetShapeDef(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095adc0` | `MULTIMEASREST::SetNumStart(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095adec` | `MULTIMEASREST::SetThreshold(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095ae18` | `MULTIMEASREST::SetSpacing(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095ae44` | `MULTIMEASREST::SetNumAdjX(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095ae70` | `MULTIMEASREST::SetStartAdjust(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095ae9c` | `MULTIMEASREST::SetEndAdjust(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095aec8` | `MULTIMEASREST::SetUseCharRestStyle(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095aed8` | `MULTIMEASREST::SetNoHorizontalStretch(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095aee8` | `MULTIMEASREST::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095b36c` | `MULTIMEASREST::CreateMultimeasRest(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095b494` | `MULTIMEASREST::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095b4e8` | `MULTIMEASREST::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095b5c0` | `MULTIMEASREST::AddMarkupTextForData(MarkupElement&, MULTIMEASREST const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10087bb60` | `MULTIMEASREST::Save(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087bf80` | `MULTIMEASREST::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087bfdc` | `MULTIMEASREST::MULTIMEASREST(short)` | constructor | none | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087c00c` | `MULTIMEASREST::Delete(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087c5b0` | `MULTIMEASREST::MULTIMEASREST()` | constructor | none | none | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087c5cc` | `MULTIMEASREST::MULTIMEASREST(char const*)` | constructor | none | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087c5d8` | `MULTIMEASREST::Load(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087c5e8` | `MULTIMEASREST::Load(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087c648` | `MULTIMEASREST::Save(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087c69c` | `MULTIMEASREST::SweepBack(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087c6f8` | `MULTIMEASREST::Exist(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087c708` | `MULTIMEASREST::ExistPart(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087c71c` | `MULTIMEASREST::IsMeasureInAnyRest(short, MULTIMEASREST&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087c7a8` | `MULTIMEASREST::IsMusicPointInAnyRest(FINMUSICPOINT const&, MULTIMEASREST&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087c7b0` | `MULTIMEASREST::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087c994` | `MULTIMEASREST::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087ca9c` | `MULTIMEASREST::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087cc88` | `MULTIMEASREST::SetStretchHorzForShape(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087ce74` | `MULTIMEASREST::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10095accc` | `MULTIMEASREST::GetMultimeasRestSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095ad10` | `MULTIMEASREST::SetMeaSpace(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095ad3c` | `MULTIMEASREST::SetNextMeas(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095ad68` | `MULTIMEASREST::SetNumdec(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095ad94` | `MULTIMEASREST::SetShapeDef(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095adc0` | `MULTIMEASREST::SetNumStart(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095adec` | `MULTIMEASREST::SetThreshold(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095ae18` | `MULTIMEASREST::SetSpacing(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095ae44` | `MULTIMEASREST::SetNumAdjX(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095ae70` | `MULTIMEASREST::SetStartAdjust(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095ae9c` | `MULTIMEASREST::SetEndAdjust(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095aec8` | `MULTIMEASREST::SetUseCharRestStyle(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095aed8` | `MULTIMEASREST::SetNoHorizontalStretch(MULTIMEASREST&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095aee8` | `MULTIMEASREST::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095b36c` | `MULTIMEASREST::CreateMultimeasRest(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095b494` | `MULTIMEASREST::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095b4e8` | `MULTIMEASREST::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095b5c0` | `MULTIMEASREST::AddMarkupTextForData(MarkupElement&, MULTIMEASREST const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
 
 ## Static members
 

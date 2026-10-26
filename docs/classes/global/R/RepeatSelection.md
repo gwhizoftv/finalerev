@@ -1,10 +1,14 @@
 # `RepeatSelection`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 34 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,17 +34,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a90908` | `RepeatSelection::RP_ContextMenu(EWND, EHPOINT const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [618](../../../source-files/618-RPROTS.CPP.md) |
-| `0x100a90cec` | `RepeatSelection::DoRPSelection_ContextMenuCommand(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [618](../../../source-files/618-RPROTS.CPP.md) |
-| `0x100a91984` | `RepeatSelection::CalcRepeatSelectPos(edraw::IMTRACKER const&, int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [618](../../../source-files/618-RPROTS.CPP.md) |
-| `0x100a91ae8` | `RepeatSelection::doCalcRepeatSelectPos(edraw::IMTRACKER const&, int, int, int, int, int, int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [618](../../../source-files/618-RPROTS.CPP.md) |
-| `0x100a92b84` | `RepeatSelection::EditRepeat(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [618](../../../source-files/618-RPROTS.CPP.md) |
-| `0x100a95f90` | `RepeatSelection::CheckIndivPos() const` | method | `unknown_return_t` **slot** | none | [618](../../../source-files/618-RPROTS.CPP.md) |
-| `0x100a96048` | `RepeatSelection::CheckHidden() const` | method | `unknown_return_t` **slot** | none | [618](../../../source-files/618-RPROTS.CPP.md) |
-| `0x100a96134` | `RepeatSelection::HasBracket() const` | method | `unknown_return_t` **slot** | none | [618](../../../source-files/618-RPROTS.CPP.md) |
-| `0x100a9619c` | `RepeatSelection::ResetBracket(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [618](../../../source-files/618-RPROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a90908` | `RepeatSelection::RP_ContextMenu(EWND, EHPOINT const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [618](../../../source-files/618-RPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:618` |
+| `0x100a90cec` | `RepeatSelection::DoRPSelection_ContextMenuCommand(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [618](../../../source-files/618-RPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:618` |
+| `0x100a91984` | `RepeatSelection::CalcRepeatSelectPos(edraw::IMTRACKER const&, int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [618](../../../source-files/618-RPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:618` |
+| `0x100a91ae8` | `RepeatSelection::doCalcRepeatSelectPos(edraw::IMTRACKER const&, int, int, int, int, int, int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [618](../../../source-files/618-RPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:618` |
+| `0x100a92b84` | `RepeatSelection::EditRepeat(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [618](../../../source-files/618-RPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:618` |
+| `0x100a95f90` | `RepeatSelection::CheckIndivPos() const` | method | `unknown_return_t` **slot** | none | [618](../../../source-files/618-RPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:618` |
+| `0x100a96048` | `RepeatSelection::CheckHidden() const` | method | `unknown_return_t` **slot** | none | [618](../../../source-files/618-RPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:618` |
+| `0x100a96134` | `RepeatSelection::HasBracket() const` | method | `unknown_return_t` **slot** | none | [618](../../../source-files/618-RPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:618` |
+| `0x100a9619c` | `RepeatSelection::ResetBracket(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [618](../../../source-files/618-RPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:618` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `edraw::Entry_Attached_Table`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, constructor 2, destructor 1, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 128 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -31,18 +35,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001e0d0c` | `edraw::Entry_Attached_Table::~Entry_Attached_Table()` | destructor | none | none | [107](../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1006517d8` | `edraw::Entry_Attached_Table::Entry_Attached_Table()` | constructor | none | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651ba4` | `edraw::Entry_Attached_Table::operator=(edraw::Entry_Attached_Table const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006528e4` | `edraw::Entry_Attached_Table::FindReportObjectConst(edraw::Entry_Attached_Report_Obj const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652ae4` | `edraw::Entry_Attached_Table::FindReportObject(edraw::Entry_Attached_Report_Obj const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006530b0` | `edraw::Entry_Attached_Table::DeleteReportObject(edraw::Entry_Attached_Report_Obj const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100653798` | `edraw::Entry_Attached_Table::HitTest(ERECT const&, unsigned int, unsigned short, int, edraw::ENTREPORT const&, FinVector<edraw::HitList_Item>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006545f4` | `edraw::Entry_Attached_Table::Entry_Attached_Table(edraw::Entry_Attached_Table const&)` | constructor | none | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100654cc8` | `edraw::Entry_Attached_Table::AddReportObject(edraw::Entry_Attached_Report_Obj*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006554bc` | `edraw::Entry_Attached_Table::AddTable(edraw::Entry_Attached_Table const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001e0d0c` | `edraw::Entry_Attached_Table::~Entry_Attached_Table()` | destructor | none | none | [107](../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1006517d8` | `edraw::Entry_Attached_Table::Entry_Attached_Table()` | constructor | none | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651ba4` | `edraw::Entry_Attached_Table::operator=(edraw::Entry_Attached_Table const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006528e4` | `edraw::Entry_Attached_Table::FindReportObjectConst(edraw::Entry_Attached_Report_Obj const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652ae4` | `edraw::Entry_Attached_Table::FindReportObject(edraw::Entry_Attached_Report_Obj const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006530b0` | `edraw::Entry_Attached_Table::DeleteReportObject(edraw::Entry_Attached_Report_Obj const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100653798` | `edraw::Entry_Attached_Table::HitTest(ERECT const&, unsigned int, unsigned short, int, edraw::ENTREPORT const&, FinVector<edraw::HitList_Item>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006545f4` | `edraw::Entry_Attached_Table::Entry_Attached_Table(edraw::Entry_Attached_Table const&)` | constructor | none | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100654cc8` | `edraw::Entry_Attached_Table::AddReportObject(edraw::Entry_Attached_Report_Obj*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006554bc` | `edraw::Entry_Attached_Table::AddTable(edraw::Entry_Attached_Table const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `StaffSpecList`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 4, method 3, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290ff00`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<StaffSpec>` (public) | typeinfo |
@@ -26,14 +30,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a6281c` | `StaffSpecList::StaffSpecList(IULIST const&, short, int)` | constructor | none | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a62880` | `StaffSpecList::LoadStaffSpecList(IULIST const&, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a629a4` | `StaffSpecList::StaffSpecList(StaffSpecList const&, short, int)` | constructor | none | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a62a2c` | `StaffSpecList::ReloadStaffSpecList(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a62aa4` | `StaffSpecList::CloneStaffSpecList(StaffSpecList const&, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a62d60` | `StaffSpecList::~StaffSpecList()` | destructor | none | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a6281c` | `StaffSpecList::StaffSpecList(IULIST const&, short, int)` | constructor | none | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a62880` | `StaffSpecList::LoadStaffSpecList(IULIST const&, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a629a4` | `StaffSpecList::StaffSpecList(StaffSpecList const&, short, int)` | constructor | none | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a62a2c` | `StaffSpecList::ReloadStaffSpecList(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a62aa4` | `StaffSpecList::CloneStaffSpecList(StaffSpecList const&, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a62d60` | `StaffSpecList::~StaffSpecList()` | destructor | none | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
 
 <a id="header"></a>
 

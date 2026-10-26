@@ -1,10 +1,14 @@
 # `FretboardSymbol`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 16, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,25 +32,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10044957c` | `FretboardSymbol::DrawFretboardSymbol(int, int, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) |
-| `0x10074732c` | `FretboardSymbol::GetFretboardSymbolSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [437](../../../source-files/437-FretboardSymbolMarkup.cpp.md) |
-| `0x100747370` | `FretboardSymbol::SetSymbol(FretboardSymbol&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [437](../../../source-files/437-FretboardSymbolMarkup.cpp.md) |
-| `0x1007473a8` | `FretboardSymbol::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [437](../../../source-files/437-FretboardSymbolMarkup.cpp.md) |
-| `0x100747484` | `FretboardSymbol::CreateFretboardSymbol(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [437](../../../source-files/437-FretboardSymbolMarkup.cpp.md) |
-| `0x1007475d8` | `FretboardSymbol::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [437](../../../source-files/437-FretboardSymbolMarkup.cpp.md) |
-| `0x10074761c` | `FretboardSymbol::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [437](../../../source-files/437-FretboardSymbolMarkup.cpp.md) |
-| `0x100ad2114` | `FretboardSymbol::LoadFretboardSymbol(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad212c` | `FretboardSymbol::FretboardSymbol(short)` | constructor | none | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad216c` | `FretboardSymbol::SaveFretboardSymbol(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad2180` | `FretboardSymbol::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad2234` | `FretboardSymbol::SweepFretboardSymbol(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad2290` | `FretboardSymbol::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad22f8` | `FretboardSymbol::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad236c` | `FretboardSymbol::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad2418` | `FretboardSymbol::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad24f8` | `FretboardSymbol::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10044957c` | `FretboardSymbol::DrawFretboardSymbol(int, int, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
+| `0x10074732c` | `FretboardSymbol::GetFretboardSymbolSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [437](../../../source-files/437-FretboardSymbolMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:437` |
+| `0x100747370` | `FretboardSymbol::SetSymbol(FretboardSymbol&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [437](../../../source-files/437-FretboardSymbolMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:437` |
+| `0x1007473a8` | `FretboardSymbol::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [437](../../../source-files/437-FretboardSymbolMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:437` |
+| `0x100747484` | `FretboardSymbol::CreateFretboardSymbol(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [437](../../../source-files/437-FretboardSymbolMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:437` |
+| `0x1007475d8` | `FretboardSymbol::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [437](../../../source-files/437-FretboardSymbolMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:437` |
+| `0x10074761c` | `FretboardSymbol::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [437](../../../source-files/437-FretboardSymbolMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:437` |
+| `0x100ad2114` | `FretboardSymbol::LoadFretboardSymbol(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad212c` | `FretboardSymbol::FretboardSymbol(short)` | constructor | none | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad216c` | `FretboardSymbol::SaveFretboardSymbol(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad2180` | `FretboardSymbol::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad2234` | `FretboardSymbol::SweepFretboardSymbol(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad2290` | `FretboardSymbol::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad22f8` | `FretboardSymbol::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad236c` | `FretboardSymbol::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad2418` | `FretboardSymbol::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad24f8` | `FretboardSymbol::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
 
 ## Static members
 

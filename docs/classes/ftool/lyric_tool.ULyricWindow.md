@@ -1,10 +1,14 @@
 # `ftool::lyric_tool::ULyricWindow`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 30, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 288 bytes (allocation) | `operator new(288)` before its constructor |
 | Polymorphic | yes: vtable `0x102901af8`, 18 slots in its first group | decoded vtable |
 | Base classes | `UPortableFloatingWindow` (public) | typeinfo |
@@ -55,40 +59,40 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007fa608` | `ftool::lyric_tool::ULyricWindow::UpdateLyricWindowModeButtons()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fa61c` | `ftool::lyric_tool::ULyricWindow::UpdateLyricModeButtons()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fa6b0` | `ftool::lyric_tool::ULyricWindow::GetLyricWindowRect()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fa6c4` | `ftool::lyric_tool::ULyricWindow::SetLyricWindowRect(EHRECT&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fa6d8` | `ftool::lyric_tool::ULyricWindow::SetLyricWindowAutoOpen(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fa704` | `ftool::lyric_tool::ULyricWindow::GetLyricWindowAutoOpen()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fa740` | `ftool::lyric_tool::ULyricWindow::SaveWindowPos()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fa798` | `ftool::lyric_tool::ULyricWindow::SetWindowPos()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fa828` | `ftool::lyric_tool::ULyricWindow::OpenLyricWindow(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fa898` | `ftool::lyric_tool::ULyricWindow::ShowWindow(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007faa24` | `ftool::lyric_tool::ULyricWindow::CloseLyricWindow()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007faa80` | `ftool::lyric_tool::ULyricWindow::IsVisible() const` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fab04` | `ftool::lyric_tool::ULyricWindow::RefreshLyricWindow(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fab24` | `ftool::lyric_tool::ULyricWindow::UpdateLyricWindowSyllable()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fab48` | `ftool::lyric_tool::ULyricWindow::SaveChanges(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fac54` | `ftool::lyric_tool::ULyricWindow::DeactivateLyricWindow()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fac70` | `ftool::lyric_tool::ULyricWindow::ActivateLyricWindow(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fad60` | `ftool::lyric_tool::ULyricWindow::IsLyricWindowActive()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fad84` | `ftool::lyric_tool::ULyricWindow::DoLyricWindowTimer()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fad98` | `ftool::lyric_tool::ULyricWindow::DoTimer()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fae4c` | `ftool::lyric_tool::ULyricWindow::DoLyricWindowMenuCommand(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fae78` | `ftool::lyric_tool::ULyricWindow::LyricWindowBoxProc(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fb08c` | `ftool::lyric_tool::ULyricWindow::ULyricWindow()` | constructor | none | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fb604` | `ftool::lyric_tool::ULyricWindow::InitPrefConfig(Point*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fb620` | `ftool::lyric_tool::ULyricWindow::GetFinaleCallBack()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fb640` | `ftool::lyric_tool::ULyricWindow::~ULyricWindow()` | destructor | none | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fb97c` | `ftool::lyric_tool::ULyricWindow::Show(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fbc28` | `ftool::lyric_tool::ULyricWindow::GetEditTextBlockSession()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fbc58` | `ftool::lyric_tool::ULyricWindow::new_LyricWindow()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fbcb8` | `ftool::lyric_tool::ULyricWindow::delete_LyricWindow()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fbea8` | `ftool::lyric_tool::ULyricWindow::GetPrefConfigInited() const` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
-| `0x1007fbeb4` | `ftool::lyric_tool::ULyricWindow::GetPrefConfigTopLeft() const` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007fa608` | `ftool::lyric_tool::ULyricWindow::UpdateLyricWindowModeButtons()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fa61c` | `ftool::lyric_tool::ULyricWindow::UpdateLyricModeButtons()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fa6b0` | `ftool::lyric_tool::ULyricWindow::GetLyricWindowRect()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fa6c4` | `ftool::lyric_tool::ULyricWindow::SetLyricWindowRect(EHRECT&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fa6d8` | `ftool::lyric_tool::ULyricWindow::SetLyricWindowAutoOpen(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fa704` | `ftool::lyric_tool::ULyricWindow::GetLyricWindowAutoOpen()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fa740` | `ftool::lyric_tool::ULyricWindow::SaveWindowPos()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fa798` | `ftool::lyric_tool::ULyricWindow::SetWindowPos()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fa828` | `ftool::lyric_tool::ULyricWindow::OpenLyricWindow(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fa898` | `ftool::lyric_tool::ULyricWindow::ShowWindow(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007faa24` | `ftool::lyric_tool::ULyricWindow::CloseLyricWindow()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007faa80` | `ftool::lyric_tool::ULyricWindow::IsVisible() const` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fab04` | `ftool::lyric_tool::ULyricWindow::RefreshLyricWindow(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fab24` | `ftool::lyric_tool::ULyricWindow::UpdateLyricWindowSyllable()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fab48` | `ftool::lyric_tool::ULyricWindow::SaveChanges(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fac54` | `ftool::lyric_tool::ULyricWindow::DeactivateLyricWindow()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fac70` | `ftool::lyric_tool::ULyricWindow::ActivateLyricWindow(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fad60` | `ftool::lyric_tool::ULyricWindow::IsLyricWindowActive()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fad84` | `ftool::lyric_tool::ULyricWindow::DoLyricWindowTimer()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fad98` | `ftool::lyric_tool::ULyricWindow::DoTimer()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fae4c` | `ftool::lyric_tool::ULyricWindow::DoLyricWindowMenuCommand(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fae78` | `ftool::lyric_tool::ULyricWindow::LyricWindowBoxProc(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fb08c` | `ftool::lyric_tool::ULyricWindow::ULyricWindow()` | constructor | none | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fb604` | `ftool::lyric_tool::ULyricWindow::InitPrefConfig(Point*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fb620` | `ftool::lyric_tool::ULyricWindow::GetFinaleCallBack()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fb640` | `ftool::lyric_tool::ULyricWindow::~ULyricWindow()` | destructor | none | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fb97c` | `ftool::lyric_tool::ULyricWindow::Show(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fbc28` | `ftool::lyric_tool::ULyricWindow::GetEditTextBlockSession()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fbc58` | `ftool::lyric_tool::ULyricWindow::new_LyricWindow()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fbcb8` | `ftool::lyric_tool::ULyricWindow::delete_LyricWindow()` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fbea8` | `ftool::lyric_tool::ULyricWindow::GetPrefConfigInited() const` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
+| `0x1007fbeb4` | `ftool::lyric_tool::ULyricWindow::GetPrefConfigTopLeft() const` | method | `unknown_return_t` **slot** | none | [484](../../source-files/484-HhockSpecMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:484` |
 
 ## Static members
 

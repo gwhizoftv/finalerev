@@ -1,5 +1,7 @@
 # Record layouts from Objective-C type encodings
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md#signatures-and-layouts) · [Objective-C classes](objective-c-classes.md)
 
 The Objective-C runtime keeps a type encoding for each method, instance variable and property. When an encoding mentions a struct, it usually spells out the struct's field types in order. This page decodes the 101 named structs and unions defined that way. Field names appear only where an instance variable or property encoding included them; method encodings never do. Opaque structs, encoded without fields, are left out.

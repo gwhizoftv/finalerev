@@ -1,10 +1,14 @@
 # `USpinControl`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 2, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 80 bytes | |
 | Polymorphic | yes: vtable `0x1028f2190`, 5 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -40,16 +44,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `USpinControl::~USpinControl()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100586f70` | `USpinControl::USpinControl()` | constructor | none | none | [316](../../../source-files/316-othertag.cpp.md) |
-| `0x100586ff8` | `USpinControl::Init(EDLG, short, int, int, int, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [316](../../../source-files/316-othertag.cpp.md) |
-| `0x1005870a4` | `USpinControl::DoSpin(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [316](../../../source-files/316-othertag.cpp.md) |
-| `0x1005870dc` | `USpinControl::SetValue(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [316](../../../source-files/316-othertag.cpp.md) |
-| `0x100587158` | `USpinControl::GetValue() const` | method | `unknown_return_t` **slot** | none | [316](../../../source-files/316-othertag.cpp.md) |
-| `0x100587160` | `USpinControl::CalcNextValue(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [316](../../../source-files/316-othertag.cpp.md) |
-| `0x100587168` | `USpinControl::ProcessMessage(EWND, unsigned int, long, long, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [316](../../../source-files/316-othertag.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `USpinControl::~USpinControl()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100586f70` | `USpinControl::USpinControl()` | constructor | none | none | [316](../../../source-files/316-othertag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100586ff8` | `USpinControl::Init(EDLG, short, int, int, int, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [316](../../../source-files/316-othertag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005870a4` | `USpinControl::DoSpin(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [316](../../../source-files/316-othertag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x1005870dc` | `USpinControl::SetValue(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [316](../../../source-files/316-othertag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587158` | `USpinControl::GetValue() const` | method | `unknown_return_t` **slot** | none | [316](../../../source-files/316-othertag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587160` | `USpinControl::CalcNextValue(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [316](../../../source-files/316-othertag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:316` |
+| `0x100587168` | `USpinControl::ProcessMessage(EWND, unsigned int, long, long, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [316](../../../source-files/316-othertag.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:316` |
 
 <a id="header"></a>
 

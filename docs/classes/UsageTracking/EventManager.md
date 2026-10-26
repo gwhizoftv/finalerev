@@ -1,10 +1,14 @@
 # `UsageTracking::EventManager`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d38f8`, 10 slots in its first group | decoded vtable |
 | Base classes | `UsageTracking::IEventPublisher` (public) | typeinfo |
@@ -33,19 +37,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013b7dc` | `UsageTracking::EventManager::EventManager(std::__1::shared_ptr<UsageTracking::IEventPublisher>)` | constructor | none | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013b830` | `UsageTracking::EventManager::PublishEvent(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013b8f4` | `UsageTracking::EventManager::PublishEventValue(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013b9b8` | `UsageTracking::EventManager::PublishEventStart(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013ba7c` | `UsageTracking::EventManager::PublishEventStop(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013bb40` | `UsageTracking::EventManager::PublishEventCancel(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013bc04` | `UsageTracking::EventManager::PublishException(UsageTracking::UsageTrackingException const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013bcc8` | `UsageTracking::EventManager::Initialize(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013bda0` | `UsageTracking::EventManager::Teardown()` | method | `unknown_return_t` **slot** | none | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013be5c` | `UsageTracking::EventManager::Instance()` | method | `unknown_return_t` **slot** | none | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10013bf94` | `UsageTracking::EventManager::~EventManager()` | destructor | none | none | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013b7dc` | `UsageTracking::EventManager::EventManager(std::__1::shared_ptr<UsageTracking::IEventPublisher>)` | constructor | none | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:EventManager.cpp; range-inference:73` |
+| `0x10013b830` | `UsageTracking::EventManager::PublishEvent(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:EventManager.cpp; range-inference:73` |
+| `0x10013b8f4` | `UsageTracking::EventManager::PublishEventValue(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:EventManager.cpp; range-inference:73` |
+| `0x10013b9b8` | `UsageTracking::EventManager::PublishEventStart(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:EventManager.cpp; range-inference:73` |
+| `0x10013ba7c` | `UsageTracking::EventManager::PublishEventStop(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:EventManager.cpp; range-inference:73` |
+| `0x10013bb40` | `UsageTracking::EventManager::PublishEventCancel(UsageTracking::Event const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:EventManager.cpp; range-inference:73` |
+| `0x10013bc04` | `UsageTracking::EventManager::PublishException(UsageTracking::UsageTrackingException const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:EventManager.cpp; range-inference:73` |
+| `0x10013bcc8` | `UsageTracking::EventManager::Initialize(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:EventManager.cpp; range-inference:73` |
+| `0x10013bda0` | `UsageTracking::EventManager::Teardown()` | method | `unknown_return_t` **slot** | none | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:EventManager.cpp; range-inference:73` |
+| `0x10013be5c` | `UsageTracking::EventManager::Instance()` | method | `unknown_return_t` **slot** | none | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:EventManager.cpp; range-inference:73` |
+| `0x10013bf94` | `UsageTracking::EventManager::~EventManager()` | destructor | none | none | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `debug-map:EventManager.cpp; range-inference:73` |
 
 <a id="header"></a>
 

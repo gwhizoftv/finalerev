@@ -1,10 +1,14 @@
 # `edb::TextNumberRecord`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 2, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 48 bytes (exact) | `std::vector<edb::TextNumberRecord>` holds `SIZE_MAX / 48` |
 | Polymorphic | yes: vtable `0x1028f1138`, 6 slots in its first group | decoded vtable |
 | Base classes | `edb::eDatabaseObject` (public) | typeinfo |
@@ -29,16 +33,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10056b52c` | `edb::TextNumberRecord::~TextNumberRecord()` | destructor | none | none | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056b614` | `edb::TextNumberRecord::append_text(short, short, char const*, int, edb::UndoTransactionList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056b860` | `edb::TextNumberRecord::put_text(short, short, char const*, edb::UndoTransactionList*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056baa4` | `edb::TextNumberRecord::operator=(edb::TextNumberRecord const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056bae0` | `edb::TextNumberRecord::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056bae8` | `edb::TextNumberRecord::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056baf0` | `edb::TextNumberRecord::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) |
-| `0x10056baf8` | `edb::TextNumberRecord::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10056b52c` | `edb::TextNumberRecord::~TextNumberRecord()` | destructor | none | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056b614` | `edb::TextNumberRecord::append_text(short, short, char const*, int, edb::UndoTransactionList*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056b860` | `edb::TextNumberRecord::put_text(short, short, char const*, edb::UndoTransactionList*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056baa4` | `edb::TextNumberRecord::operator=(edb::TextNumberRecord const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056bae0` | `edb::TextNumberRecord::GetObjectSize() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056bae8` | `edb::TextNumberRecord::GetObjectSlack() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056baf0` | `edb::TextNumberRecord::GetObjectCount() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
+| `0x10056baf8` | `edb::TextNumberRecord::GetRecordCount() const` | method | `unknown_return_t` **slot** | none | [313](../../source-files/313-LyricMouse.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:313` |
 
 <a id="header"></a>
 

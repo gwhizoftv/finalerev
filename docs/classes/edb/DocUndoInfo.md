@@ -1,10 +1,14 @@
 # `edb::DocUndoInfo`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 2, constructor 1, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 68 bytes | |
 | Polymorphic | yes: vtable `0x1028eb048`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -35,16 +39,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000240d4` | `edb::DocUndoInfo::DocUndoInfo(unsigned int)` | constructor | none | `a1` **slots** | [13](../../source-files/013-MusicWindowController.mm.md) |
-| `0x10047d9d4` | `edb::DocUndoInfo::~DocUndoInfo()` | destructor | none | none | [265](../../source-files/265-DOCUMENT.CPP.md) |
-| `0x10047da34` | `edb::DocUndoInfo::operator=(edb::DocUndoInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [265](../../source-files/265-DOCUMENT.CPP.md) |
-| `0x10047da74` | `edb::DocUndoInfo::GetCurrentUndoInfo(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [265](../../source-files/265-DOCUMENT.CPP.md) |
-| `0x10047dbf0` | `edb::DocUndoInfo::IsSystemTransaction() const` | method | `unknown_return_t` **slot** | none | [265](../../source-files/265-DOCUMENT.CPP.md) |
-| `0x10047dbf8` | `edb::DocUndoInfo::GetCurrentRedoInfo(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [265](../../source-files/265-DOCUMENT.CPP.md) |
-| `0x10047dd60` | `edb::DocUndoInfo::GetString(unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [265](../../source-files/265-DOCUMENT.CPP.md) |
-| `0x1006902a0` | `edb::DocUndoInfo::GetUndoInfo(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [388](../../source-files/388-edbDocList.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000240d4` | `edb::DocUndoInfo::DocUndoInfo(unsigned int)` | constructor | none | `a1` **slots** | [13](../../source-files/013-MusicWindowController.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x10047d9d4` | `edb::DocUndoInfo::~DocUndoInfo()` | destructor | none | none | [265](../../source-files/265-DOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:265` |
+| `0x10047da34` | `edb::DocUndoInfo::operator=(edb::DocUndoInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [265](../../source-files/265-DOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:265` |
+| `0x10047da74` | `edb::DocUndoInfo::GetCurrentUndoInfo(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [265](../../source-files/265-DOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:265` |
+| `0x10047dbf0` | `edb::DocUndoInfo::IsSystemTransaction() const` | method | `unknown_return_t` **slot** | none | [265](../../source-files/265-DOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:265` |
+| `0x10047dbf8` | `edb::DocUndoInfo::GetCurrentRedoInfo(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [265](../../source-files/265-DOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:265` |
+| `0x10047dd60` | `edb::DocUndoInfo::GetString(unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [265](../../source-files/265-DOCUMENT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:265` |
+| `0x1006902a0` | `edb::DocUndoInfo::GetUndoInfo(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [388](../../source-files/388-edbDocList.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:388` |
 
 <a id="header"></a>
 

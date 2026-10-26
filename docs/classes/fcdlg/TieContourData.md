@@ -1,10 +1,14 @@
 # `fcdlg::TieContourData`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 2, method 2, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 80 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -33,13 +37,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10081d8f8` | `fcdlg::TieContourData::TieContourData()` | constructor | none | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081d918` | `fcdlg::TieContourData::operator=(fcdlg::TieContourData const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081d9e0` | `fcdlg::TieContourData::TieContourData(fcdlg::TieContourData const&)` | constructor | none | `a1` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081ea3c` | `fcdlg::TieContourData::LoadFromTieOptions()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081ebfc` | `fcdlg::TieContourData::SaveToTieOptions()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10081d8f8` | `fcdlg::TieContourData::TieContourData()` | constructor | none | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081d918` | `fcdlg::TieContourData::operator=(fcdlg::TieContourData const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081d9e0` | `fcdlg::TieContourData::TieContourData(fcdlg::TieContourData const&)` | constructor | none | `a1` **slots** | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081ea3c` | `fcdlg::TieContourData::LoadFromTieOptions()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081ebfc` | `fcdlg::TieContourData::SaveToTieOptions()` | method | `unknown_return_t` **slot** | none | [494](../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:494` |
 
 <a id="header"></a>
 

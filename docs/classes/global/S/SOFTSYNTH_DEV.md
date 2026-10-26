@@ -1,10 +1,14 @@
 # `SOFTSYNTH_DEV`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, destructor 3, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 8 bytes (allocation) | `operator new(8)` before its constructor |
 | Polymorphic | yes: vtable `0x1028cd060`, 2 slots in its first group | decoded vtable |
 | Base classes | `SmartMusic::AIOLIB` (non-public, offset 0) | typeinfo |
@@ -25,24 +29,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100011728` | `SOFTSYNTH_DEV::SOFTSYNTH_DEV()` | constructor | none | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x100011788` | `SOFTSYNTH_DEV::~SOFTSYNTH_DEV()` | destructor | none | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x100011808` | `SOFTSYNTH_DEV::ISOFTSYNTH_DEV()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x10001183c` | `SOFTSYNTH_DEV::SetSoundFont()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x10001187c` | `SOFTSYNTH_DEV::Enable()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x1000118ac` | `SOFTSYNTH_DEV::Disable()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x1000118c8` | `SOFTSYNTH_DEV::SetSourceVolume(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x1000118f8` | `SOFTSYNTH_DEV::SetOutputSource(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x100011928` | `SOFTSYNTH_DEV::GetSourceVolume()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x100011970` | `SOFTSYNTH_DEV::GetOutputSource()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x1000119b8` | `SOFTSYNTH_DEV::GetLatency()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x100011a00` | `SOFTSYNTH_DEV::GetOutputSources(ahLibFConv::ahList<ahLibFConv::CharString*, 16>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x100011b1c` | `SOFTSYNTH_DEV::GetMidnamNameDoc(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x100011bdc` | `SOFTSYNTH_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x100011cdc` | `SOFTSYNTH_DEV::GetExtraLatency()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
-| `0x100011ce8` | `SOFTSYNTH_DEV::SetExtraLatency(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [3](../../../source-files/003-SSDRVROUT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100011728` | `SOFTSYNTH_DEV::SOFTSYNTH_DEV()` | constructor | none | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011788` | `SOFTSYNTH_DEV::~SOFTSYNTH_DEV()` | destructor | none | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011808` | `SOFTSYNTH_DEV::ISOFTSYNTH_DEV()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x10001183c` | `SOFTSYNTH_DEV::SetSoundFont()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x10001187c` | `SOFTSYNTH_DEV::Enable()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x1000118ac` | `SOFTSYNTH_DEV::Disable()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x1000118c8` | `SOFTSYNTH_DEV::SetSourceVolume(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x1000118f8` | `SOFTSYNTH_DEV::SetOutputSource(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011928` | `SOFTSYNTH_DEV::GetSourceVolume()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011970` | `SOFTSYNTH_DEV::GetOutputSource()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x1000119b8` | `SOFTSYNTH_DEV::GetLatency()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011a00` | `SOFTSYNTH_DEV::GetOutputSources(ahLibFConv::ahList<ahLibFConv::CharString*, 16>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011b1c` | `SOFTSYNTH_DEV::GetMidnamNameDoc(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011bdc` | `SOFTSYNTH_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011cdc` | `SOFTSYNTH_DEV::GetExtraLatency()` | method | `unknown_return_t` **slot** | none | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
+| `0x100011ce8` | `SOFTSYNTH_DEV::SetExtraLatency(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [3](../../../source-files/003-SSDRVROUT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:3` |
 
 ## Static members
 

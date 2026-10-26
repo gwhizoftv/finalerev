@@ -1,10 +1,14 @@
 # `MIDI_TRKSLOT_DATA`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, operator 1, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 396 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,13 +30,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10050d624` | `MIDI_TRKSLOT_DATA::operator=(MIDI_TRKSLOT_DATA const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x1006734b8` | `MIDI_TRKSLOT_DATA::MIDI_TRKSLOT_DATA()` | constructor | none | none | [381](../../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x10067353c` | `MIDI_TRKSLOT_DATA::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [381](../../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x1006735cc` | `MIDI_TRKSLOT_DATA::EncodeText(TEXT_ENCODING, ENCODETEXT_DATA&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [381](../../../source-files/381-TMIDIDLG.CPP.md) |
-| `0x100673924` | `MIDI_TRKSLOT_DATA::Read(ENIGMAFILE&, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [381](../../../source-files/381-TMIDIDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10050d624` | `MIDI_TRKSLOT_DATA::operator=(MIDI_TRKSLOT_DATA const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x1006734b8` | `MIDI_TRKSLOT_DATA::MIDI_TRKSLOT_DATA()` | constructor | none | none | [381](../../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x10067353c` | `MIDI_TRKSLOT_DATA::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [381](../../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x1006735cc` | `MIDI_TRKSLOT_DATA::EncodeText(TEXT_ENCODING, ENCODETEXT_DATA&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [381](../../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:381` |
+| `0x100673924` | `MIDI_TRKSLOT_DATA::Read(ENIGMAFILE&, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [381](../../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:381` |
 
 <a id="header"></a>
 

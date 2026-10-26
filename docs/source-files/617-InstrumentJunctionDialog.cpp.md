@@ -1,5 +1,7 @@
 # InstrumentJunctionDialog.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 617 of 635 · previous: [USTROTS.CPP](616-USTROTS.CPP.md) · next: [RPROTS.CPP](618-RPROTS.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 19 (19 names) |
 | Static initializer | `__GLOBAL__sub_I_InstrumentJunctionDialog.cpp` at `0x100a8d9e8`, 536 bytes |
 | Types | static initializer 1, constructor 1, destructor 3, method 8, C++ function 5, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 19 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 12, file-local 7 |
 | Main owners | `fcdlg::InstrumentJunctionDialog` 12, (unqualified) 6, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,27 +26,27 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100a8cca0` | 212 | constructor | hidden | `fcdlg::InstrumentJunctionDialog::InstrumentJunctionDialog(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x100a8cd74` | 4 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::~ScoreMergerJunctionList()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::~ScoreMergerJunctionList()` |
-| `0x100a8cd78` | 72 | destructor | hidden | `fcdlg::InstrumentJunctionDialog::~InstrumentJunctionDialog()` | none (destructor) | none |
-| `0x100a8cdc0` | 4 | destructor | hidden | `fcdlg::InstrumentJunctionDialog::~InstrumentJunctionDialog()` | none (destructor) | none |
-| `0x100a8cdc4` | 20 | destructor | hidden | `fcdlg::InstrumentJunctionDialog::~InstrumentJunctionDialog()` | none (destructor) | none |
-| `0x100a8cdd8` | 100 | method | hidden | `fcdlg::InstrumentJunctionDialog::Open(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x100a8ce3c` | 112 | method | hidden | `fcdlg::InstrumentJunctionDialog::GetInstance(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x100a8ceac` | 156 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnInitDialog()` | — | none |
-| `0x100a8cf48` | 40 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::SetInitialOptions()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::SetInitialOptions()` |
-| `0x100a8cf70` | 1,868 | method | hidden | `fcdlg::InstrumentJunctionDialog::UpdateJunctionList()` | — | none |
-| `0x100a8d6bc` | 148 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnOK()` | — | none |
-| `0x100a8d750` | 100 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnCancel()` | — | none |
-| `0x100a8d7b4` | 116 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x100a8d828` | 240 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnCurrentLineEdit()` | — | none |
-| `0x100a8d918` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
-| `0x100a8d9b4` | 20 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::~ScoreMergerJunctionList()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::~ScoreMergerJunctionList()` |
-| `0x100a8d9c8` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::CalcInitialSize(short&, short&) const` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::CalcInitialSize(short&, short&) const` |
-| `0x100a8d9d8` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::SetInitialTitles()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::SetInitialTitles()` |
-| `0x100a8d9e8` | 536 | static initializer | file-local | `__GLOBAL__sub_I_InstrumentJunctionDialog.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a8cca0` | 212 | constructor | hidden | `fcdlg::InstrumentJunctionDialog::InstrumentJunctionDialog(EWND)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8cd74` | 4 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::~ScoreMergerJunctionList()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::~ScoreMergerJunctionList()` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8cd78` | 72 | destructor | hidden | `fcdlg::InstrumentJunctionDialog::~InstrumentJunctionDialog()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8cdc0` | 4 | destructor | hidden | `fcdlg::InstrumentJunctionDialog::~InstrumentJunctionDialog()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8cdc4` | 20 | destructor | hidden | `fcdlg::InstrumentJunctionDialog::~InstrumentJunctionDialog()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8cdd8` | 100 | method | hidden | `fcdlg::InstrumentJunctionDialog::Open(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8ce3c` | 112 | method | hidden | `fcdlg::InstrumentJunctionDialog::GetInstance(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8ceac` | 156 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8cf48` | 40 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::SetInitialOptions()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::SetInitialOptions()` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8cf70` | 1,868 | method | hidden | `fcdlg::InstrumentJunctionDialog::UpdateJunctionList()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8d6bc` | 148 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8d750` | 100 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnCancel()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8d7b4` | 116 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8d828` | 240 | method | hidden | `fcdlg::InstrumentJunctionDialog::OnCurrentLineEdit()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8d918` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100a8d9b4` | 20 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::~ScoreMergerJunctionList()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::~ScoreMergerJunctionList()` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8d9c8` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::CalcInitialSize(short&, short&) const` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::CalcInitialSize(short&, short&) const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8d9d8` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerJunctionList::SetInitialTitles()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerJunctionList::SetInitialTitles()` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
+| `0x100a8d9e8` | 536 | static initializer | file-local | `__GLOBAL__sub_I_InstrumentJunctionDialog.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:617` |
 
 ## Data in binary order
 

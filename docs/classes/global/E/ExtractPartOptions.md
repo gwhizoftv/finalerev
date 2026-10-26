@@ -1,10 +1,14 @@
 # `ExtractPartOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15, constructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,25 +32,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001e631c` | `ExtractPartOptions::ExtractPartOptions(ExtractPartOptions const&)` | constructor | none | `a1` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e6348` | `ExtractPartOptions::operator=(ExtractPartOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e636c` | `ExtractPartOptions::GetExtractPartOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e63b0` | `ExtractPartOptions::SetAskForFileName(ExtractPartOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e63bc` | `ExtractPartOptions::SetOpenPart(ExtractPartOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e63c8` | `ExtractPartOptions::Load()` | method | `unknown_return_t` **slot** | none | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e640c` | `ExtractPartOptions::Reset()` | method | `unknown_return_t` **slot** | none | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e6460` | `ExtractPartOptions::Save() const` | method | `unknown_return_t` **slot** | none | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e64ac` | `ExtractPartOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e659c` | `ExtractPartOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e6628` | `ExtractPartOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e66b4` | `ExtractPartOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e67a0` | `ExtractPartOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e68c8` | `ExtractPartOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e6a04` | `ExtractPartOptions::CreateExtractPartOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e6be0` | `ExtractPartOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
-| `0x1001e6cb0` | `ExtractPartOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001e631c` | `ExtractPartOptions::ExtractPartOptions(ExtractPartOptions const&)` | constructor | none | `a1` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e6348` | `ExtractPartOptions::operator=(ExtractPartOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e636c` | `ExtractPartOptions::GetExtractPartOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e63b0` | `ExtractPartOptions::SetAskForFileName(ExtractPartOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e63bc` | `ExtractPartOptions::SetOpenPart(ExtractPartOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e63c8` | `ExtractPartOptions::Load()` | method | `unknown_return_t` **slot** | none | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e640c` | `ExtractPartOptions::Reset()` | method | `unknown_return_t` **slot** | none | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e6460` | `ExtractPartOptions::Save() const` | method | `unknown_return_t` **slot** | none | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e64ac` | `ExtractPartOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e659c` | `ExtractPartOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e6628` | `ExtractPartOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e66b4` | `ExtractPartOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e67a0` | `ExtractPartOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e68c8` | `ExtractPartOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e6a04` | `ExtractPartOptions::CreateExtractPartOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e6be0` | `ExtractPartOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
+| `0x1001e6cb0` | `ExtractPartOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [109](../../../source-files/109-ExtractPartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:109` |
 
 ## Static members
 

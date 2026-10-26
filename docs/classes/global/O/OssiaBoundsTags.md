@@ -1,10 +1,14 @@
 # `OssiaBoundsTags`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 96 bytes (allocation) | `operator new(96)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,10 +29,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100377490` | `OssiaBoundsTags::OssiaBoundsTags()` | constructor | none | none | [208](../../../source-files/208-OssiaBoundsMarkup.cpp.md) |
-| `0x1003775ec` | `OssiaBoundsTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [208](../../../source-files/208-OssiaBoundsMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100377490` | `OssiaBoundsTags::OssiaBoundsTags()` | constructor | none | none | [208](../../../source-files/208-OssiaBoundsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:208` |
+| `0x1003775ec` | `OssiaBoundsTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [208](../../../source-files/208-OssiaBoundsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:208` |
 
 ## Static members
 

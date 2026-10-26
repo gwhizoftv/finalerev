@@ -1,5 +1,7 @@
 # AudioClipDlg.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 205 of 635 · previous: [ARBMUSIC.CPP](204-ARBMUSIC.CPP.md) · next: [HPPreferences.cpp](206-HPPreferences.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 18 (18 names) |
 | Static initializer | `__GLOBAL__sub_I_AudioClipDlg.cpp` at `0x100372540`, 560 bytes |
 | Types | static initializer 1, namespace function 2, C++ function 15 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 18 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 12, file-local 6 |
 | Main owners | (unqualified) 16, `edlg` 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,26 +26,26 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100370264` | 20 | C++ function | hidden | `GetAudioPlayThru()` | — | none |
-| `0x100370278` | 12 | C++ function | hidden | `SetAudioPlayThru(PLAYTHRU_TYPE)` | — | 1. `PLAYTHRU_TYPE` |
-| `0x100370284` | 12 | C++ function | hidden | `GetAudioRecordingLatency()` | — | none |
-| `0x100370290` | 12 | C++ function | hidden | `SetAudioRecordingLatency(int)` | — | 1. `int` |
-| `0x10037029c` | 12 | C++ function | hidden | `GetAudioInputReverbType()` | — | none |
-| `0x1003702a8` | 12 | C++ function | hidden | `SetAudioInputReverbType(short)` | — | 1. `short` |
-| `0x1003702b4` | 12 | C++ function | hidden | `GetAudioInputReverbLevel()` | — | none |
-| `0x1003702c0` | 12 | C++ function | hidden | `SetAudioInputReverbLevel(short)` | — | 1. `short` |
-| `0x1003702cc` | 164 | C++ function | hidden | `AudioClipAttributes()` | — | none |
-| `0x100370370` | 712 | namespace function | hidden | `edlg::AudioClipAttributesDialog(EWND, short, short, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `short`<br>4. `short` |
-| `0x100370638` | 108 | C++ function | hidden | `ReplaceSingleAudioClipWarning(short)` | — | 1. `short` |
-| `0x1003706a4` | 6,220 | namespace function | file-local | `edlg::AudioClipAttributesBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x100371ef0` | 48 | C++ function | hidden | `MillisecondsToSamples(int, float)` | — | 1. `int`<br>2. `float` |
-| `0x100371f20` | 296 | C++ function | file-local | `GetAudioFileInfo(XFile&, float&, int&, int&, int&, int&)` | — | 1. `XFile&`<br>2. `float&`<br>3. `int&`<br>4. `int&`<br>5. `int&`<br>6. `int&` |
-| `0x100372048` | 284 | C++ function | file-local | `SetDlgItemAudioFileType(EDLG, short, int)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `int` |
-| `0x100372164` | 816 | C++ function | file-local | `SetDlgItemAudioFileFormat(EDLG, short, int, int, float, int)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `int`<br>4. `int`<br>5. `float`<br>6. `int` |
-| `0x100372494` | 172 | C++ function | file-local | `GetDlgItemMeasPoint(EDLG, short, MeasPoint&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `MeasPoint&` |
-| `0x100372540` | 560 | static initializer | file-local | `__GLOBAL__sub_I_AudioClipDlg.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100370264` | 20 | C++ function | hidden | `GetAudioPlayThru()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x100370278` | 12 | C++ function | hidden | `SetAudioPlayThru(PLAYTHRU_TYPE)` | — | 1. `PLAYTHRU_TYPE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x100370284` | 12 | C++ function | hidden | `GetAudioRecordingLatency()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x100370290` | 12 | C++ function | hidden | `SetAudioRecordingLatency(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x10037029c` | 12 | C++ function | hidden | `GetAudioInputReverbType()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x1003702a8` | 12 | C++ function | hidden | `SetAudioInputReverbType(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x1003702b4` | 12 | C++ function | hidden | `GetAudioInputReverbLevel()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x1003702c0` | 12 | C++ function | hidden | `SetAudioInputReverbLevel(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x1003702cc` | 164 | C++ function | hidden | `AudioClipAttributes()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x100370370` | 712 | namespace function | hidden | `edlg::AudioClipAttributesDialog(EWND, short, short, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `short`<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x100370638` | 108 | C++ function | hidden | `ReplaceSingleAudioClipWarning(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x1003706a4` | 6,220 | namespace function | file-local | `edlg::AudioClipAttributesBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x100371ef0` | 48 | C++ function | hidden | `MillisecondsToSamples(int, float)` | — | 1. `int`<br>2. `float` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x100371f20` | 296 | C++ function | file-local | `GetAudioFileInfo(XFile&, float&, int&, int&, int&, int&)` | — | 1. `XFile&`<br>2. `float&`<br>3. `int&`<br>4. `int&`<br>5. `int&`<br>6. `int&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x100372048` | 284 | C++ function | file-local | `SetDlgItemAudioFileType(EDLG, short, int)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x100372164` | 816 | C++ function | file-local | `SetDlgItemAudioFileFormat(EDLG, short, int, int, float, int)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `int`<br>4. `int`<br>5. `float`<br>6. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x100372494` | 172 | C++ function | file-local | `GetDlgItemMeasPoint(EDLG, short, MeasPoint&)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `MeasPoint&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
+| `0x100372540` | 560 | static initializer | file-local | `__GLOBAL__sub_I_AudioClipDlg.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:205` |
 
 ## Data in binary order
 

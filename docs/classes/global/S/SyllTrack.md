@@ -1,10 +1,14 @@
 # `SyllTrack`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 10 bytes (exact) | `std::vector<SyllTrack>` holds `SIZE_MAX / 10` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,9 +30,9 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007b5878` | `SyllTrack::SyllTrackCmpProc(SyllTrack const*, SyllTrack const*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007b5878` | `SyllTrack::SyllTrackCmpProc(SyllTrack const*, SyllTrack const*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [465](../../../source-files/465-WordExtensions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:465` |
 
 <a id="header"></a>
 

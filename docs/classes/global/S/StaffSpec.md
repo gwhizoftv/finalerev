@@ -1,10 +1,14 @@
 # `StaffSpec`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 46, constructor 14 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 132 bytes (exact) | `std::vector<StaffSpec>` holds `SIZE_MAX / 132` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -59,63 +63,63 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100602f5c` | `StaffSpec::CreateStaffSpec(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [345](../../../source-files/345-StaffSpecMarkup.cpp.md) |
-| `0x1006030c8` | `StaffSpec::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [345](../../../source-files/345-StaffSpecMarkup.cpp.md) |
-| `0x10060313c` | `StaffSpec::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [345](../../../source-files/345-StaffSpecMarkup.cpp.md) |
-| `0x10089522c` | `StaffSpec::FX_LoadEData(EDataID const&, short, int, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100899860` | `StaffSpec::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089c2b8` | `StaffSpec::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089d8d4` | `StaffSpec::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089f0a0` | `StaffSpec::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a0da8` | `StaffSpec::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a174c` | `StaffSpec::ConvertToEDTStaffSpec2003(EDTStaffSpec2003&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a1a1c` | `StaffSpec::ConvertToEDTStaffSpec2010(EDTStaffSpec2010&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a1bf0` | `StaffSpec::ConvertToEDTStaffSpec2014(EDTStaffSpec2014&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a1c58` | `StaffSpec::ConvertToEDTStaffSpec25(EDTStaffSpec2014&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a1ea4` | `StaffSpec::ConvertFromEDTStaffSpec2003(EDTStaffSpec2003 const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a208c` | `StaffSpec::ConvertFromEDTStaffSpec2010(EDTStaffSpec2010 const&, short, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a2374` | `StaffSpec::ConvertFromEDTStaffSpec2012(EDTStaffSpec2012 const&, short, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a24a4` | `StaffSpec::ConvertFromEDTStaffSpec2014(EDTStaffSpec2014 const&, short, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100a5c30c` | `StaffSpec::StaffSpec()` | constructor | none | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5c33c` | `StaffSpec::CreateStaffSpecFromData(short, short const*, short const*, STAFF_TRANSPOSITION const*, unsigned short const*, unsigned short const*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5c498` | `StaffSpec::SaveStaffSpec(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5cafc` | `StaffSpec::StaffSpec(short, short, int)` | constructor | none | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5e8ac` | `StaffSpec::StaffSpec(short)` | constructor | none | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a5f0f0` | `StaffSpec::StaffSpec(StaffSpecBase const&)` | constructor | none | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60324` | `StaffSpec::StaffSpec(char const*)` | constructor | none | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a603d8` | `StaffSpec::LoadStaffSpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60430` | `StaffSpec::StaffSpec(short, short)` | constructor | none | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a604b8` | `StaffSpec::LoadStaffSpec(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a6056c` | `StaffSpec::LoadStaffSpec(short, short, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60598` | `StaffSpec::LoadStaffSpec(short, MeasPoint const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60648` | `StaffSpec::StaffSpec(short, MeasPoint const&)` | constructor | none | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60698` | `StaffSpec::StaffSpec(INSTUSED const&)` | constructor | none | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60778` | `StaffSpec::StaffSpec(IU_TRACK_TYPE)` | constructor | none | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a607dc` | `StaffSpec::ApplyStyles(short, MeasPoint const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60af4` | `StaffSpec::ApplyInstrumentChangeStyle(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60bf0` | `StaffSpec::LoadNextStaffSpec()` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60c58` | `StaffSpec::LoadPrevStaffSpec()` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60cc0` | `StaffSpec::ReloadStaffSpec(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60d18` | `StaffSpec::ReloadStaffSpec(MeasPoint const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a60e40` | `StaffSpec::GetStafflineRange(short, MeasRange const&, STAFFLINES&, MeasRange&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a61018` | `StaffSpec::GetAlternateNotationRange(short, short, int, ALTNOTSTUFF&, MeasRange&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a61048` | `StaffSpec::GetAlternateNotationRange(short, MeasPoint const&, ALTNOTSTUFF&, MeasRange&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a613ec` | `StaffSpec::GetStaffSpecInstUUID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a61440` | `StaffSpec::GetInstUUIDAtMeas(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a614d4` | `StaffSpec::SaveStaffSpec(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a616ec` | `StaffSpec::LoadShapeNoteList() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a617e0` | `StaffSpec::GetStaffNamePosition(bool, NAMEPOS&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a619c8` | `StaffSpec::SweepDeleteStaffStyle(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a61b48` | `StaffSpec::CreateTapTempoStaff()` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a61c44` | `StaffSpec::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a61d20` | `StaffSpec::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a61da0` | `StaffSpec::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a61e2c` | `StaffSpec::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a61ef8` | `StaffSpec::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a62014` | `StaffSpec::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
-| `0x100a62148` | `StaffSpec::IsTextInUse(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100602f5c` | `StaffSpec::CreateStaffSpec(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [345](../../../source-files/345-StaffSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:345` |
+| `0x1006030c8` | `StaffSpec::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [345](../../../source-files/345-StaffSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:345` |
+| `0x10060313c` | `StaffSpec::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [345](../../../source-files/345-StaffSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:345` |
+| `0x10089522c` | `StaffSpec::FX_LoadEData(EDataID const&, short, int, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100899860` | `StaffSpec::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089c2b8` | `StaffSpec::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089d8d4` | `StaffSpec::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089f0a0` | `StaffSpec::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a0da8` | `StaffSpec::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a174c` | `StaffSpec::ConvertToEDTStaffSpec2003(EDTStaffSpec2003&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a1a1c` | `StaffSpec::ConvertToEDTStaffSpec2010(EDTStaffSpec2010&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a1bf0` | `StaffSpec::ConvertToEDTStaffSpec2014(EDTStaffSpec2014&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a1c58` | `StaffSpec::ConvertToEDTStaffSpec25(EDTStaffSpec2014&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a1ea4` | `StaffSpec::ConvertFromEDTStaffSpec2003(EDTStaffSpec2003 const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a208c` | `StaffSpec::ConvertFromEDTStaffSpec2010(EDTStaffSpec2010 const&, short, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a2374` | `StaffSpec::ConvertFromEDTStaffSpec2012(EDTStaffSpec2012 const&, short, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a24a4` | `StaffSpec::ConvertFromEDTStaffSpec2014(EDTStaffSpec2014 const&, short, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100a5c30c` | `StaffSpec::StaffSpec()` | constructor | none | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5c33c` | `StaffSpec::CreateStaffSpecFromData(short, short const*, short const*, STAFF_TRANSPOSITION const*, unsigned short const*, unsigned short const*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5c498` | `StaffSpec::SaveStaffSpec(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5cafc` | `StaffSpec::StaffSpec(short, short, int)` | constructor | none | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5e8ac` | `StaffSpec::StaffSpec(short)` | constructor | none | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a5f0f0` | `StaffSpec::StaffSpec(StaffSpecBase const&)` | constructor | none | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60324` | `StaffSpec::StaffSpec(char const*)` | constructor | none | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a603d8` | `StaffSpec::LoadStaffSpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60430` | `StaffSpec::StaffSpec(short, short)` | constructor | none | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a604b8` | `StaffSpec::LoadStaffSpec(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a6056c` | `StaffSpec::LoadStaffSpec(short, short, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60598` | `StaffSpec::LoadStaffSpec(short, MeasPoint const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60648` | `StaffSpec::StaffSpec(short, MeasPoint const&)` | constructor | none | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60698` | `StaffSpec::StaffSpec(INSTUSED const&)` | constructor | none | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60778` | `StaffSpec::StaffSpec(IU_TRACK_TYPE)` | constructor | none | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a607dc` | `StaffSpec::ApplyStyles(short, MeasPoint const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60af4` | `StaffSpec::ApplyInstrumentChangeStyle(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60bf0` | `StaffSpec::LoadNextStaffSpec()` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60c58` | `StaffSpec::LoadPrevStaffSpec()` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60cc0` | `StaffSpec::ReloadStaffSpec(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60d18` | `StaffSpec::ReloadStaffSpec(MeasPoint const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a60e40` | `StaffSpec::GetStafflineRange(short, MeasRange const&, STAFFLINES&, MeasRange&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a61018` | `StaffSpec::GetAlternateNotationRange(short, short, int, ALTNOTSTUFF&, MeasRange&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a61048` | `StaffSpec::GetAlternateNotationRange(short, MeasPoint const&, ALTNOTSTUFF&, MeasRange&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a613ec` | `StaffSpec::GetStaffSpecInstUUID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a61440` | `StaffSpec::GetInstUUIDAtMeas(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a614d4` | `StaffSpec::SaveStaffSpec(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a616ec` | `StaffSpec::LoadShapeNoteList() const` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a617e0` | `StaffSpec::GetStaffNamePosition(bool, NAMEPOS&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a619c8` | `StaffSpec::SweepDeleteStaffStyle(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a61b48` | `StaffSpec::CreateTapTempoStaff()` | method | `unknown_return_t` **slot** | none | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a61c44` | `StaffSpec::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a61d20` | `StaffSpec::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a61da0` | `StaffSpec::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a61e2c` | `StaffSpec::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a61ef8` | `StaffSpec::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a62014` | `StaffSpec::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
+| `0x100a62148` | `StaffSpec::IsTextInUse(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [606](../../../source-files/606-TextRepeatAssign.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:606` |
 
 <a id="header"></a>
 

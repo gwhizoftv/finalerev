@@ -1,10 +1,14 @@
 # `BankInfo`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 16 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 8 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,24 +29,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100684e68` | `BankInfo::GetVSTMarkupTagName()` | method | `unknown_return_t` **slot** | none | [386](../../../source-files/386-BankInfoMarkup.cpp.md) |
-| `0x100684e78` | `BankInfo::GetBankInfoSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) |
-| `0x100684ebc` | `BankInfo::GetAudioUnitMarkupTagName()` | method | `unknown_return_t` **slot** | none | [386](../../../source-files/386-BankInfoMarkup.cpp.md) |
-| `0x100684ecc` | `BankInfo::SetPluginID_Primary(BankInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) |
-| `0x100684ef8` | `BankInfo::SetPluginID_Secondary(BankInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) |
-| `0x100684f24` | `BankInfo::SetPluginName(BankInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) |
-| `0x100684f7c` | `BankInfo::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [386](../../../source-files/386-BankInfoMarkup.cpp.md) |
-| `0x10068510c` | `BankInfo::CreateVSTBankInfo(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) |
-| `0x10068511c` | `BankInfo::CreateBankInfo(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) |
-| `0x100685260` | `BankInfo::CreateAudioUnitBankInfo(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) |
-| `0x100685270` | `BankInfo::LoadBankInfo(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) |
-| `0x100685330` | `BankInfo::SaveBankInfo(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) |
-| `0x1006853ac` | `BankInfo::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) |
-| `0x100685410` | `BankInfo::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) |
-| `0x10088eee4` | `BankInfo::GetPluginName() const` | method | `unknown_return_t` **slot** | none | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10088eef4` | `BankInfo::SetPluginName(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100684e68` | `BankInfo::GetVSTMarkupTagName()` | method | `unknown_return_t` **slot** | none | [386](../../../source-files/386-BankInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684e78` | `BankInfo::GetBankInfoSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684ebc` | `BankInfo::GetAudioUnitMarkupTagName()` | method | `unknown_return_t` **slot** | none | [386](../../../source-files/386-BankInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684ecc` | `BankInfo::SetPluginID_Primary(BankInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684ef8` | `BankInfo::SetPluginID_Secondary(BankInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684f24` | `BankInfo::SetPluginName(BankInfo&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100684f7c` | `BankInfo::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [386](../../../source-files/386-BankInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x10068510c` | `BankInfo::CreateVSTBankInfo(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x10068511c` | `BankInfo::CreateBankInfo(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100685260` | `BankInfo::CreateAudioUnitBankInfo(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100685270` | `BankInfo::LoadBankInfo(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100685330` | `BankInfo::SaveBankInfo(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x1006853ac` | `BankInfo::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x100685410` | `BankInfo::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [386](../../../source-files/386-BankInfoMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:386` |
+| `0x10088eee4` | `BankInfo::GetPluginName() const` | method | `unknown_return_t` **slot** | none | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10088eef4` | `BankInfo::SetPluginName(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
 
 ## Static members
 

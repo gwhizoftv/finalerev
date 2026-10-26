@@ -939,6 +939,9 @@ class Pages:
                  f"[Class index]({depth}CLASSES.md) · [folder](README.md) · [annotations]({depth}classes/annotations.tsv) · "
                  f"[header](#header)", "", "| Property | Value | Evidence |", "| --- | --- | --- |",
                  f"| Kind | {kind} | {self.kind_evidence(owner)} |"]
+        origins = m.origins
+        lines += [f"| Origin | {origins.class_origin(owner, [d['function'] for d in decls], depth)} | defining aliases, not parameter types |",
+                  "| Origin evidence | member origins below; corroboration and inference limits in the component reference | |"]
         if kind != "namespace":
             if size:
                 lines.append(f"| Size | {size[0]:,} bytes ({size[1]}) | {size[2]} |")
@@ -985,8 +988,8 @@ class Pages:
             for n, target in enumerate(slots):
                 where = self.range_link(target[1], owner) if target[0] == "internal" else ""
                 lines.append(f"| {n} | {m.analysis.describe(target)} | {where} |")
-        lines += ["", "## Functions", "", "| Address | Symbol | Kind | Return type | Parameter names | File range |",
-                  "| --- | --- | --- | --- | --- | --- |"]
+        lines += ["", "## Functions", "", "| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |",
+                  "| --- | --- | --- | --- | --- | --- | --- | --- |"]
         for d in decls:
             f, sig = d["function"], d["signature"]
             note = m.annotation(owner, f"method {d['display']}", "returns")
@@ -1005,8 +1008,9 @@ class Pages:
             params_cell = (", ".join(params) + (" **slots**" if any("`a" in p for p in params) else "")) if params else "none"
             if d["reason"]:
                 params_cell += f" (not declared: {d['reason']})"
+            origin, evidence = origins.columns(f, depth)
             lines.append(f"| `0x{f['address']:x}` | {code(d['display'])} | {f['type']} | {returns} | {params_cell} | "
-                         f"{self.range_link(f['address'], owner)} |")
+                         f"{self.range_link(f['address'], owner)} | {origin} | {evidence} |")
         if statics:
             lines += ["", "## Static members", "", "| Address | Member | Size | Section |", "| --- | --- | ---: | --- |"]
             for s in statics:

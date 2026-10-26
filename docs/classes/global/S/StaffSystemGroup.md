@@ -1,10 +1,14 @@
 # `StaffSystemGroup`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, constructor 2, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 150 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -45,16 +49,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007cee14` | `StaffSystemGroup::StaffSystemGroup()` | constructor | none | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ceea0` | `StaffSystemGroup::~StaffSystemGroup()` | destructor | none | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007ceed4` | `StaffSystemGroup::LoadStaffSystemGroup(unsigned short, short, short, int, int, StaffSystemSpec const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cf1b0` | `StaffSystemGroup::LoadStaffSystemGroup(edraw::StaffSystemInfo const&, short, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cf36c` | `StaffSystemGroup::LoadGroupName()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cf48c` | `StaffSystemGroup::DrawGroupName(EOBJID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cf65c` | `StaffSystemGroup::DrawGroupBracket(EOBJID) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) |
-| `0x1007cf8b0` | `StaffSystemGroup::DoGroupBracket() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007cee14` | `StaffSystemGroup::StaffSystemGroup()` | constructor | none | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ceea0` | `StaffSystemGroup::~StaffSystemGroup()` | destructor | none | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007ceed4` | `StaffSystemGroup::LoadStaffSystemGroup(unsigned short, short, short, int, int, StaffSystemSpec const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cf1b0` | `StaffSystemGroup::LoadStaffSystemGroup(edraw::StaffSystemInfo const&, short, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cf36c` | `StaffSystemGroup::LoadGroupName()` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cf48c` | `StaffSystemGroup::DrawGroupName(EOBJID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cf65c` | `StaffSystemGroup::DrawGroupBracket(EOBJID) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
+| `0x1007cf8b0` | `StaffSystemGroup::DoGroupBracket() const` | method | `unknown_return_t` **slot** | none | [474](../../../source-files/474-StaffGroup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:474` |
 
 <a id="header"></a>
 

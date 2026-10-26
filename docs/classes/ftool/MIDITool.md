@@ -1,10 +1,14 @@
 # `ftool::MIDITool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028cee30`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::EditSelectTool` (public) | typeinfo |
@@ -96,18 +100,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10005c128` | `ftool::MIDITool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [25](../../source-files/025-midi_rots.cpp.md) |
-| `0x10005c290` | `ftool::MIDITool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [25](../../source-files/025-midi_rots.cpp.md) |
-| `0x10005c2e8` | `ftool::MIDITool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [25](../../source-files/025-midi_rots.cpp.md) |
-| `0x10005caa4` | `ftool::MIDITool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [25](../../source-files/025-midi_rots.cpp.md) |
-| `0x10005cc1c` | `ftool::MIDITool::DoSelectAllHandler()` | method | `unknown_return_t` **slot** | none | [25](../../source-files/025-midi_rots.cpp.md) |
-| `0x10005cc34` | `ftool::MIDITool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [25](../../source-files/025-midi_rots.cpp.md) |
-| `0x10005e03c` | `ftool::MIDITool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [25](../../source-files/025-midi_rots.cpp.md) |
-| `0x10005e5b0` | `ftool::MIDITool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [25](../../source-files/025-midi_rots.cpp.md) |
-| `0x10005e5c8` | `ftool::MIDITool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [25](../../source-files/025-midi_rots.cpp.md) |
-| `0x100062a28` | `ftool::MIDITool::~MIDITool()` | destructor | none | none | [25](../../source-files/025-midi_rots.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10005c128` | `ftool::MIDITool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [25](../../source-files/025-midi_rots.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005c290` | `ftool::MIDITool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [25](../../source-files/025-midi_rots.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005c2e8` | `ftool::MIDITool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [25](../../source-files/025-midi_rots.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005caa4` | `ftool::MIDITool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [25](../../source-files/025-midi_rots.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005cc1c` | `ftool::MIDITool::DoSelectAllHandler()` | method | `unknown_return_t` **slot** | none | [25](../../source-files/025-midi_rots.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005cc34` | `ftool::MIDITool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [25](../../source-files/025-midi_rots.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005e03c` | `ftool::MIDITool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [25](../../source-files/025-midi_rots.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005e5b0` | `ftool::MIDITool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [25](../../source-files/025-midi_rots.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x10005e5c8` | `ftool::MIDITool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [25](../../source-files/025-midi_rots.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100062a28` | `ftool::MIDITool::~MIDITool()` | destructor | none | none | [25](../../source-files/025-midi_rots.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:25` |
 
 <a id="header"></a>
 

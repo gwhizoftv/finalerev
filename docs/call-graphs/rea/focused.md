@@ -1,5 +1,7 @@
 # Focused REA call relationships
 
+[Component origins](../../THIRD-PARTY.md) · [Origin sidecar](../origins.tsv)
+
 Generated from native REA evidence. Calls describe static relationships, not runtime execution order.
 
 The evidence column resolves through [evidence-index.tsv](evidence-index.tsv) to an exact response line in the capture manifest.

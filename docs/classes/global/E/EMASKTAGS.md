@@ -1,10 +1,14 @@
 # `EMASKTAGS`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 7 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 26 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,15 +30,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008110bc` | `EMASKTAGS::EMASKTAGS()` | constructor | none | none | [489](../../../source-files/489-MASSEDIT.CPP.md) |
-| `0x1008110cc` | `EMASKTAGS::EMASKTAGS(unsigned int, unsigned short)` | constructor | none | `a1`, `a2` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) |
-| `0x1008110e4` | `EMASKTAGS::EMASKTAGS(unsigned int, unsigned short, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) |
-| `0x1008110fc` | `EMASKTAGS::EMASKTAGS(unsigned int, unsigned short, short, short)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) |
-| `0x100811118` | `EMASKTAGS::EMASKTAGS(unsigned int, unsigned short, short, short, short, short)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) |
-| `0x10081113c` | `EMASKTAGS::EMASKTAGS(unsigned int, unsigned short, short, short, short, short, short)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) |
-| `0x100811164` | `EMASKTAGS::EMASKTAGS(unsigned int, unsigned short, short, short, short, short, short, short, short, short, short)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008110bc` | `EMASKTAGS::EMASKTAGS()` | constructor | none | none | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
+| `0x1008110cc` | `EMASKTAGS::EMASKTAGS(unsigned int, unsigned short)` | constructor | none | `a1`, `a2` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
+| `0x1008110e4` | `EMASKTAGS::EMASKTAGS(unsigned int, unsigned short, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
+| `0x1008110fc` | `EMASKTAGS::EMASKTAGS(unsigned int, unsigned short, short, short)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
+| `0x100811118` | `EMASKTAGS::EMASKTAGS(unsigned int, unsigned short, short, short, short, short)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
+| `0x10081113c` | `EMASKTAGS::EMASKTAGS(unsigned int, unsigned short, short, short, short, short, short)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
+| `0x100811164` | `EMASKTAGS::EMASKTAGS(unsigned int, unsigned short, short, short, short, short, short, short, short, short, short)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
 
 <a id="header"></a>
 

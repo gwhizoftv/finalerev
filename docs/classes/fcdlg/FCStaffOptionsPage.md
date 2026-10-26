@@ -1,10 +1,14 @@
 # `fcdlg::FCStaffOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x102911ce8`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -115,20 +119,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a9f77c` | `fcdlg::FCStaffOptionsPage::FCStaffOptionsPage()` | constructor | none | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9f7f4` | `fcdlg::FCStaffOptionsPage::LoadStaffSettings()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9f8d0` | `fcdlg::FCStaffOptionsPage::~FCStaffOptionsPage()` | destructor | none | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9f920` | `fcdlg::FCStaffOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9f924` | `fcdlg::FCStaffOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9f98c` | `fcdlg::FCStaffOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9f9a4` | `fcdlg::FCStaffOptionsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fa18` | `fcdlg::FCStaffOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fa3c` | `fcdlg::FCStaffOptionsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9facc` | `fcdlg::FCStaffOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fad0` | `fcdlg::FCStaffOptionsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) |
-| `0x100a9fbf4` | `fcdlg::FCStaffOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a9f77c` | `fcdlg::FCStaffOptionsPage::FCStaffOptionsPage()` | constructor | none | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9f7f4` | `fcdlg::FCStaffOptionsPage::LoadStaffSettings()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9f8d0` | `fcdlg::FCStaffOptionsPage::~FCStaffOptionsPage()` | destructor | none | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9f920` | `fcdlg::FCStaffOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9f924` | `fcdlg::FCStaffOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9f98c` | `fcdlg::FCStaffOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9f9a4` | `fcdlg::FCStaffOptionsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fa18` | `fcdlg::FCStaffOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fa3c` | `fcdlg::FCStaffOptionsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9facc` | `fcdlg::FCStaffOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fad0` | `fcdlg::FCStaffOptionsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:619` |
+| `0x100a9fbf4` | `fcdlg::FCStaffOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [619](../../source-files/619-LearnedChordDefMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:619` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `ExportSelectionDragger`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 224 bytes | |
 | Polymorphic | yes: vtable `0x102910660`, 13 slots in its first group | decoded vtable |
 | Base classes | `FinDragger` (public) | typeinfo |
@@ -42,13 +46,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100161b00` | `ExportSelectionDragger::~ExportSelectionDragger()` | destructor | none | none | [78](../../../source-files/078-IMRKROTS.CPP.md) |
-| `0x100a755b0` | `ExportSelectionDragger::ExportSelectionDragger(ECNTL, GraphicSelection&)` | constructor | none | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a7566c` | `ExportSelectionDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a75690` | `ExportSelectionDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a75724` | `ExportSelectionDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100161b00` | `ExportSelectionDragger::~ExportSelectionDragger()` | destructor | none | none | [78](../../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x100a755b0` | `ExportSelectionDragger::ExportSelectionDragger(ECNTL, GraphicSelection&)` | constructor | none | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a7566c` | `ExportSelectionDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a75690` | `ExportSelectionDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a75724` | `ExportSelectionDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
 
 <a id="header"></a>
 

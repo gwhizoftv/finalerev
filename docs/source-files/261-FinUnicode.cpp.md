@@ -1,5 +1,7 @@
 # FinUnicode.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 261 of 635 · previous: [PercLayoutDesigner.cpp](260-PercLayoutDesigner.cpp.md) · next: [STRPSMPL.CPP](262-STRPSMPL.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 18 (18 names) |
 | Static initializer | `__GLOBAL__sub_I_FinUnicode.cpp` at `0x100464720`, 100 bytes |
 | Types | static initializer 1, constructor 2, method 2, C++ function 9, library 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 18 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 13, file-local 5 |
 | Main owners | (unqualified) 10, `FinaleCheckUnicodeTest` 2, `std::__1::vector<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>>` 2, `FinaleTestUnicodeStringSplitTest` 2, `std::__1` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,26 +26,26 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100463098` | 104 | C++ function | hidden | `UnicodeString_to_CFString(icu::UnicodeString const&)` | — | 1. `icu::UnicodeString const&` |
-| `0x100463100` | 472 | C++ function | hidden | `FinString_to_UnicodeString(FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) |
-| `0x1004632d8` | 208 | C++ function | hidden | `UnicodeString_to_FinStringEncoded(icu::UnicodeString const&, TEXT_ENCODING)` | — | 1. `icu::UnicodeString const&`<br>2. `TEXT_ENCODING` |
-| `0x1004633a8` | 388 | C++ function | file-local | `UnicodeString_to_FinStringUTF8(icu::UnicodeString const&)` | — | 1. `icu::UnicodeString const&` |
-| `0x10046352c` | 148 | C++ function | hidden | `UnicodeString_to_FinString(icu::UnicodeString const&, bool)` | — | 1. `icu::UnicodeString const&`<br>2. `bool` |
-| `0x1004635c0` | 44 | C++ function | hidden | `FinUString_to_UnicodeString(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
-| `0x1004635ec` | 140 | C++ function | hidden | `UnicodeString_to_FinUString(icu::UnicodeString const&)` | — | 1. `icu::UnicodeString const&` |
-| `0x100463678` | 284 | C++ function | hidden | `CFString_to_UnicodeString(__CFString const* const&)` | — | 1. `__CFString const* const&` |
-| `0x100463794` | 784 | method | hidden | `FinaleCheckUnicodeTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x100463aa4` | 520 | C++ function | hidden | `SplitUnicodeStringList(std::__1::vector<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>>&, icu::UnicodeString const&, icu::UnicodeString const&)` | — | 1. `std::__1::vector<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>>&`<br>2. `icu::UnicodeString const&`<br>3. `icu::UnicodeString const&` |
-| `0x100463cac` | 276 | library | file-local | `std::__1::vector<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>>::push_back(icu::UnicodeString const&)` | — | 1. `icu::UnicodeString const&` |
-| `0x100463dc0` | 1,924 | method | hidden | `FinaleTestUnicodeStringSplitTest::run(TestResult&)` | — | 1. `TestResult&` |
-| `0x100464544` | 108 | constructor | hidden | `FinaleCheckUnicodeTest::FinaleCheckUnicodeTest()` | none (constructor) | none |
-| `0x1004645b0` | 108 | constructor | hidden | `FinaleTestUnicodeStringSplitTest::FinaleTestUnicodeStringSplitTest()` | none (constructor) | none |
-| `0x10046461c` | 144 | library | hidden | `std::__1::vector<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>>::__swap_out_circular_buffer(std::__1::__split_buffer<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>&>&)` | — | 1. `std::__1::__split_buffer<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>&>&` |
-| `0x1004646ac` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
-| `0x1004646f4` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
-| `0x100464720` | 100 | static initializer | file-local | `__GLOBAL__sub_I_FinUnicode.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100463098` | 104 | C++ function | hidden | `UnicodeString_to_CFString(icu::UnicodeString const&)` | — | 1. `icu::UnicodeString const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:261` |
+| `0x100463100` | 472 | C++ function | hidden | `FinString_to_UnicodeString(FinString const&)` | — | 1. `FinString const&` (layout: [FinString](record-layouts.md#layout-FinString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:261` |
+| `0x1004632d8` | 208 | C++ function | hidden | `UnicodeString_to_FinStringEncoded(icu::UnicodeString const&, TEXT_ENCODING)` | — | 1. `icu::UnicodeString const&`<br>2. `TEXT_ENCODING` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:261` |
+| `0x1004633a8` | 388 | C++ function | file-local | `UnicodeString_to_FinStringUTF8(icu::UnicodeString const&)` | — | 1. `icu::UnicodeString const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:261` |
+| `0x10046352c` | 148 | C++ function | hidden | `UnicodeString_to_FinString(icu::UnicodeString const&, bool)` | — | 1. `icu::UnicodeString const&`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:261` |
+| `0x1004635c0` | 44 | C++ function | hidden | `FinUString_to_UnicodeString(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:261` |
+| `0x1004635ec` | 140 | C++ function | hidden | `UnicodeString_to_FinUString(icu::UnicodeString const&)` | — | 1. `icu::UnicodeString const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:261` |
+| `0x100463678` | 284 | C++ function | hidden | `CFString_to_UnicodeString(__CFString const* const&)` | — | 1. `__CFString const* const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:261` |
+| `0x100463794` | 784 | method | hidden | `FinaleCheckUnicodeTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:261` |
+| `0x100463aa4` | 520 | C++ function | hidden | `SplitUnicodeStringList(std::__1::vector<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>>&, icu::UnicodeString const&, icu::UnicodeString const&)` | — | 1. `std::__1::vector<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>>&`<br>2. `icu::UnicodeString const&`<br>3. `icu::UnicodeString const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:261` |
+| `0x100463cac` | 276 | library | file-local | `std::__1::vector<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>>::push_back(icu::UnicodeString const&)` | — | 1. `icu::UnicodeString const&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100463dc0` | 1,924 | method | hidden | `FinaleTestUnicodeStringSplitTest::run(TestResult&)` | — | 1. `TestResult&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:261` |
+| `0x100464544` | 108 | constructor | hidden | `FinaleCheckUnicodeTest::FinaleCheckUnicodeTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:261` |
+| `0x1004645b0` | 108 | constructor | hidden | `FinaleTestUnicodeStringSplitTest::FinaleTestUnicodeStringSplitTest()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:261` |
+| `0x10046461c` | 144 | library | hidden | `std::__1::vector<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>>::__swap_out_circular_buffer(std::__1::__split_buffer<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>&>&)` | — | 1. `std::__1::__split_buffer<icu::UnicodeString, std::__1::allocator<icu::UnicodeString>&>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1004646ac` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1004646f4` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100464720` | 100 | static initializer | file-local | `__GLOBAL__sub_I_FinUnicode.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:261` |
 
 ## Data in binary order
 

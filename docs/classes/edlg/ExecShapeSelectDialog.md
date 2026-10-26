@@ -1,10 +1,14 @@
 # `edlg::ExecShapeSelectDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e96f0`, 44 slots in its first group | decoded vtable |
 | Base classes | `edlg::SelectDialog` (public) | typeinfo |
@@ -67,17 +71,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100248e3c` | `edlg::ExecShapeSelectDialog::~ExecShapeSelectDialog()` | destructor | none | none | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100430674` | `edlg::ExecShapeSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [245](../../source-files/245-CREATESD.CPP.md) |
-| `0x100430764` | `edlg::ExecShapeSelectDialog::SetWindowZoom(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [245](../../source-files/245-CREATESD.CPP.md) |
-| `0x100430774` | `edlg::ExecShapeSelectDialog::GetWindowZoom() const` | method | `unknown_return_t` **slot** | none | [245](../../source-files/245-CREATESD.CPP.md) |
-| `0x10057bc38` | `edlg::ExecShapeSelectDialog::DrawObjectInRect(int, SelectionDialogItem const&, EHRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057d90c` | `edlg::ExecShapeSelectDialog::InitZoomSettings()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057e548` | `edlg::ExecShapeSelectDialog::GetTag() const` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057e6e8` | `edlg::ExecShapeSelectDialog::SaveWindowPos()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057e6f4` | `edlg::ExecShapeSelectDialog::SetWindowPos()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100248e3c` | `edlg::ExecShapeSelectDialog::~ExecShapeSelectDialog()` | destructor | none | none | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100430674` | `edlg::ExecShapeSelectDialog::HandleCreateEdit(SelectionDialogItem&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [245](../../source-files/245-CREATESD.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:245` |
+| `0x100430764` | `edlg::ExecShapeSelectDialog::SetWindowZoom(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [245](../../source-files/245-CREATESD.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:245` |
+| `0x100430774` | `edlg::ExecShapeSelectDialog::GetWindowZoom() const` | method | `unknown_return_t` **slot** | none | [245](../../source-files/245-CREATESD.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:245` |
+| `0x10057bc38` | `edlg::ExecShapeSelectDialog::DrawObjectInRect(int, SelectionDialogItem const&, EHRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057d90c` | `edlg::ExecShapeSelectDialog::InitZoomSettings()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057e548` | `edlg::ExecShapeSelectDialog::GetTag() const` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057e6e8` | `edlg::ExecShapeSelectDialog::SaveWindowPos()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057e6f4` | `edlg::ExecShapeSelectDialog::SetWindowPos()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
 
 ## Static members
 

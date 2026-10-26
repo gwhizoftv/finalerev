@@ -1,5 +1,7 @@
 # DOOPEN.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 61 of 635 · previous: [GlobalDocState.cpp](060-GlobalDocState.cpp.md) · next: [INITAPP.CPP](062-INITAPP.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 6 (6 names) |
 | Static initializer | `__GLOBAL__sub_I_DOOPEN.CPP` at `0x1000fc3f4`, 552 bytes |
 | Types | static initializer 1, C++ function 1, Objective-C method 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 6 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 1, file-local 5 |
 | Main owners | `FinCocoaPartsCopiesTableCellView` 4, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -24,14 +28,14 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1000fc2b4` | 52 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView drawRect:]` | `void` | drawRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect)) |
-| `0x1000fc2e8` | 52 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView setObjectValue:]` | `void` | setObjectValue: `id` |
-| `0x1000fc31c` | 52 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView objectValue]` | `id` | none |
-| `0x1000fc350` | 8 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView validateProposedFirstResponder:forEvent:]` | `bool` | validateProposedFirstResponder: `id`<br>forEvent: `id` |
-| `0x1000fc358` | 156 | C++ function | hidden | `DoOpen(unsigned char)` | — | 1. `unsigned char` |
-| `0x1000fc3f4` | 552 | static initializer | file-local | `__GLOBAL__sub_I_DOOPEN.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000fc2b4` | 52 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView drawRect:]` | `void` | drawRect: `struct CGRect` (layout: [CGRect](record-layouts.md#layout-CGRect)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:61` |
+| `0x1000fc2e8` | 52 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView setObjectValue:]` | `void` | setObjectValue: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:61` |
+| `0x1000fc31c` | 52 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView objectValue]` | `id` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:61` |
+| `0x1000fc350` | 8 | Objective-C method | file-local | `-[FinCocoaPartsCopiesTableCellView validateProposedFirstResponder:forEvent:]` | `bool` | validateProposedFirstResponder: `id`<br>forEvent: `id` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:61` |
+| `0x1000fc358` | 156 | C++ function | hidden | `DoOpen(unsigned char)` | — | 1. `unsigned char` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:61` |
+| `0x1000fc3f4` | 552 | static initializer | file-local | `__GLOBAL__sub_I_DOOPEN.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:61` |
 
 ## Data in binary order
 

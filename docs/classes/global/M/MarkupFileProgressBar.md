@@ -1,10 +1,14 @@
 # `MarkupFileProgressBar`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 694 bytes | |
 | Polymorphic | yes: vtable `0x1029084f8`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -39,17 +43,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10033dd54` | `MarkupFileProgressBar::Init(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
-| `0x10033dda0` | `MarkupFileProgressBar::Start(long, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
-| `0x10033de38` | `MarkupFileProgressBar::UpdateMessageBar(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
-| `0x10033dec0` | `MarkupFileProgressBar::End()` | method | `unknown_return_t` **slot** | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
-| `0x10033dec8` | `MarkupFileProgressBar::SetNumDataItemsProcessed(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
-| `0x10033dee0` | `MarkupFileProgressBar::RecalculateScoreFileItemsMeterPoints()` | method | `unknown_return_t` **slot** | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
-| `0x10033df80` | `MarkupFileProgressBar::IncrementNumDataItemsProcessed(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
-| `0x10033df90` | `MarkupFileProgressBar::UpdateMessageBarText() const` | method | `unknown_return_t` **slot** | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) |
-| `0x100919af0` | `MarkupFileProgressBar::~MarkupFileProgressBar()` | destructor | none | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10033dd54` | `MarkupFileProgressBar::Init(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
+| `0x10033dda0` | `MarkupFileProgressBar::Start(long, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
+| `0x10033de38` | `MarkupFileProgressBar::UpdateMessageBar(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
+| `0x10033dec0` | `MarkupFileProgressBar::End()` | method | `unknown_return_t` **slot** | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
+| `0x10033dec8` | `MarkupFileProgressBar::SetNumDataItemsProcessed(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
+| `0x10033dee0` | `MarkupFileProgressBar::RecalculateScoreFileItemsMeterPoints()` | method | `unknown_return_t` **slot** | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
+| `0x10033df80` | `MarkupFileProgressBar::IncrementNumDataItemsProcessed(long)` | method | `unknown_return_t` **slot** | `a1` **slots** | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
+| `0x10033df90` | `MarkupFileProgressBar::UpdateMessageBarText() const` | method | `unknown_return_t` **slot** | none | [186](../../../source-files/186-PlogueEngineMidiOutDevice.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:186` |
+| `0x100919af0` | `MarkupFileProgressBar::~MarkupFileProgressBar()` | destructor | none | none | [553](../../../source-files/553-MarkupFileRead.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:553` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `edraw::NOTERPTTABLE`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f6ee0`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<edraw::NOTEREPORT>` (public) | typeinfo |
@@ -26,12 +30,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001e1cb4` | `edraw::NOTERPTTABLE::~NOTERPTTABLE()` | destructor | none | none | [107](../../source-files/107-FINEXMAN.CPP.md) |
-| `0x100651858` | `edraw::NOTERPTTABLE::AddReport(short, edraw::NOTEREPORT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006539b4` | `edraw::NOTERPTTABLE::HitTest(D32RECT const&, unsigned short, int, edraw::ENTREPORT const&, FinVector<edraw::HitList_Item>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100653b28` | `edraw::NOTERPTTABLE::HitTest(ERECT const&, unsigned short, int, edraw::ENTREPORT const&, FinVector<edraw::HitList_Item>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001e1cb4` | `edraw::NOTERPTTABLE::~NOTERPTTABLE()` | destructor | none | none | [107](../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x100651858` | `edraw::NOTERPTTABLE::AddReport(short, edraw::NOTEREPORT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006539b4` | `edraw::NOTERPTTABLE::HitTest(D32RECT const&, unsigned short, int, edraw::ENTREPORT const&, FinVector<edraw::HitList_Item>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100653b28` | `edraw::NOTERPTTABLE::HitTest(ERECT const&, unsigned short, int, edraw::ENTREPORT const&, FinVector<edraw::HitList_Item>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
 
 <a id="header"></a>
 

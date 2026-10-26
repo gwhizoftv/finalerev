@@ -1,10 +1,14 @@
 # `RealTextEdit`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x1028ce4a8`, 7 slots in its first group | decoded vtable |
 | Base classes | `TextEdit` (public) | typeinfo |
@@ -37,17 +41,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10003ffcc` | `RealTextEdit::RealTextEdit(ECNTL, bool, long, long, long)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x10004005c` | `RealTextEdit::ValueToTERec(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x1000400f8` | `RealTextEdit::IsValid(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x1000401f4` | `RealTextEdit::RangeCheck()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x100040238` | `RealTextEdit::TERecToValue()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x1000402a0` | `RealTextEdit::InvalidAlert()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x1000402d4` | `RealTextEdit::GetValue()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x1000402d8` | `RealTextEdit::SetValue(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) |
-| `0x100040370` | `RealTextEdit::~RealTextEdit()` | destructor | none | none | [16](../../../source-files/016-StudioView.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10003ffcc` | `RealTextEdit::RealTextEdit(ECNTL, bool, long, long, long)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x10004005c` | `RealTextEdit::ValueToTERec(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x1000400f8` | `RealTextEdit::IsValid(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x1000401f4` | `RealTextEdit::RangeCheck()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x100040238` | `RealTextEdit::TERecToValue()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x1000402a0` | `RealTextEdit::InvalidAlert()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x1000402d4` | `RealTextEdit::GetValue()` | method | `unknown_return_t` **slot** | none | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x1000402d8` | `RealTextEdit::SetValue(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
+| `0x100040370` | `RealTextEdit::~RealTextEdit()` | destructor | none | none | [16](../../../source-files/016-StudioView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:16` |
 
 <a id="header"></a>
 

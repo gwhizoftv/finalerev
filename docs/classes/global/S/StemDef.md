@@ -1,10 +1,14 @@
 # `StemDef`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 23 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 8 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,31 +30,31 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003ea0f0` | `StemDef::LoadStemDef(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) |
-| `0x1003ea12c` | `StemDef::LoadStemDefForPart(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) |
-| `0x1003ea15c` | `StemDef::IsValidTag(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) |
-| `0x1003ea16c` | `StemDef::SaveStemDef(short, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) |
-| `0x1003ea194` | `StemDef::SaveStemDefForPart(short, int, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) |
-| `0x1003ea1bc` | `StemDef::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) |
-| `0x1003ea308` | `StemDef::Sweep(short, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) |
-| `0x1003ea384` | `StemDef::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) |
-| `0x1003ea450` | `StemDef::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) |
-| `0x1003ea5a0` | `StemDef::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) |
-| `0x1003ea6dc` | `StemDef::Exist(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) |
-| `0x1003ea6f0` | `StemDef::Delete(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) |
-| `0x1003ea73c` | `StemDef::Delete(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) |
-| `0x10042fa54` | `StemDef::GetStemDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) |
-| `0x10042fac0` | `StemDef::SetShapeDef(StemDef&, StemDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) |
-| `0x10042fb04` | `StemDef::SetXdisp(StemDef&, StemDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) |
-| `0x10042fb48` | `StemDef::SetYdisp(StemDef&, StemDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) |
-| `0x10042fb8c` | `StemDef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [244](../../../source-files/244-StemDefMarkup.cpp.md) |
-| `0x10042fd1c` | `StemDef::CreateUpStemDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) |
-| `0x10042fdb8` | `StemDef::CreateStemDef(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) |
-| `0x10042fea8` | `StemDef::CreateDownStemDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) |
-| `0x10042ff44` | `StemDef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) |
-| `0x10042ffb0` | `StemDef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003ea0f0` | `StemDef::LoadStemDef(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:225` |
+| `0x1003ea12c` | `StemDef::LoadStemDefForPart(short, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:225` |
+| `0x1003ea15c` | `StemDef::IsValidTag(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:225` |
+| `0x1003ea16c` | `StemDef::SaveStemDef(short, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:225` |
+| `0x1003ea194` | `StemDef::SaveStemDefForPart(short, int, short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:225` |
+| `0x1003ea1bc` | `StemDef::ReplaceShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:225` |
+| `0x1003ea308` | `StemDef::Sweep(short, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:225` |
+| `0x1003ea384` | `StemDef::SearchShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:225` |
+| `0x1003ea450` | `StemDef::ModifyShapes(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:225` |
+| `0x1003ea5a0` | `StemDef::DeleteShapes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:225` |
+| `0x1003ea6dc` | `StemDef::Exist(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:225` |
+| `0x1003ea6f0` | `StemDef::Delete(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:225` |
+| `0x1003ea73c` | `StemDef::Delete(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:225` |
+| `0x10042fa54` | `StemDef::GetStemDefSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:244` |
+| `0x10042fac0` | `StemDef::SetShapeDef(StemDef&, StemDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:244` |
+| `0x10042fb04` | `StemDef::SetXdisp(StemDef&, StemDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:244` |
+| `0x10042fb48` | `StemDef::SetYdisp(StemDef&, StemDef&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:244` |
+| `0x10042fb8c` | `StemDef::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [244](../../../source-files/244-StemDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:244` |
+| `0x10042fd1c` | `StemDef::CreateUpStemDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:244` |
+| `0x10042fdb8` | `StemDef::CreateStemDef(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:244` |
+| `0x10042fea8` | `StemDef::CreateDownStemDef(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:244` |
+| `0x10042ff44` | `StemDef::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:244` |
+| `0x10042ffb0` | `StemDef::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [244](../../../source-files/244-StemDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:244` |
 
 ## Static members
 

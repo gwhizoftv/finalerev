@@ -1,10 +1,14 @@
 # `LAYOUT_OPTIONS`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 2, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 422 bytes (allocation) | `operator new(422)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -36,11 +40,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001a57fc` | `LAYOUT_OPTIONS::DoCollisionAvoidance() const` | method | `unknown_return_t` **slot** | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x100a2a6c0` | `LAYOUT_OPTIONS::LAYOUT_OPTIONS()` | constructor | none | none | [597](../../../source-files/597-BeatAttachment.cpp.md) |
-| `0x100a2a704` | `LAYOUT_OPTIONS::LAYOUT_OPTIONS(char const*)` | constructor | none | `a1` **slots** | [597](../../../source-files/597-BeatAttachment.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001a57fc` | `LAYOUT_OPTIONS::DoCollisionAvoidance() const` | method | `unknown_return_t` **slot** | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x100a2a6c0` | `LAYOUT_OPTIONS::LAYOUT_OPTIONS()` | constructor | none | none | [597](../../../source-files/597-BeatAttachment.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:597` |
+| `0x100a2a704` | `LAYOUT_OPTIONS::LAYOUT_OPTIONS(char const*)` | constructor | none | `a1` **slots** | [597](../../../source-files/597-BeatAttachment.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:597` |
 
 <a id="header"></a>
 

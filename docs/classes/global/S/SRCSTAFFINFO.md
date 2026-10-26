@@ -1,10 +1,14 @@
 # `SRCSTAFFINFO`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 448 bytes (exact) | `std::vector<SRCSTAFFINFO>` holds `SIZE_MAX / 448` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,11 +31,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003e1f0c` | `SRCSTAFFINFO::~SRCSTAFFINFO()` | destructor | none | none | [224](../../../source-files/224-CCPIROTS.CPP.md) |
-| `0x1003e1f10` | `SRCSTAFFINFO::SRCSTAFFINFO()` | constructor | none | none | [224](../../../source-files/224-CCPIROTS.CPP.md) |
-| `0x1003e2a88` | `SRCSTAFFINFO::SRCSTAFFINFO(NOTATIONSTYLE)` | constructor | none | `a1` **slots** | [224](../../../source-files/224-CCPIROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003e1f0c` | `SRCSTAFFINFO::~SRCSTAFFINFO()` | destructor | none | none | [224](../../../source-files/224-CCPIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:224` |
+| `0x1003e1f10` | `SRCSTAFFINFO::SRCSTAFFINFO()` | constructor | none | none | [224](../../../source-files/224-CCPIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:224` |
+| `0x1003e2a88` | `SRCSTAFFINFO::SRCSTAFFINFO(NOTATIONSTYLE)` | constructor | none | `a1` **slots** | [224](../../../source-files/224-CCPIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:224` |
 
 <a id="header"></a>
 

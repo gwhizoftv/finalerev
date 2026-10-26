@@ -1,10 +1,14 @@
 # `fcdlg::FCHyperLastTempoDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d94d0`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -98,13 +102,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017eaf8` | `fcdlg::FCHyperLastTempoDlg::~FCHyperLastTempoDlg()` | destructor | none | none | [87](../../source-files/087-FRETITEMSDIALOG.CPP.md) |
-| `0x100207bd0` | `fcdlg::FCHyperLastTempoDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100207bd8` | `fcdlg::FCHyperLastTempoDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100207c34` | `fcdlg::FCHyperLastTempoDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100207cc4` | `fcdlg::FCHyperLastTempoDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017eaf8` | `fcdlg::FCHyperLastTempoDlg::~FCHyperLastTempoDlg()` | destructor | none | none | [87](../../source-files/087-FRETITEMSDIALOG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:87` |
+| `0x100207bd0` | `fcdlg::FCHyperLastTempoDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100207bd8` | `fcdlg::FCHyperLastTempoDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100207c34` | `fcdlg::FCHyperLastTempoDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100207cc4` | `fcdlg::FCHyperLastTempoDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
 
 <a id="header"></a>
 

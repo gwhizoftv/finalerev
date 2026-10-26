@@ -1,10 +1,14 @@
 # `fcdlg::FCTextOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x1028d7090`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -115,25 +119,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017ed34` | `fcdlg::FCTextOptionsPage::FCTextOptionsPage()` | constructor | none | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017edb0` | `fcdlg::FCTextOptionsPage::LoadTextSettings()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017eec0` | `fcdlg::FCTextOptionsPage::~FCTextOptionsPage()` | destructor | none | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017ef10` | `fcdlg::FCTextOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017ef14` | `fcdlg::FCTextOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017efdc` | `fcdlg::FCTextOptionsPage::OnChangeDate()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017f09c` | `fcdlg::FCTextOptionsPage::OnSelectClicked()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017f17c` | `fcdlg::FCTextOptionsPage::OnSetFontClicked()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017f308` | `fcdlg::FCTextOptionsPage::OnApplySettingsClicked()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017f380` | `fcdlg::FCTextOptionsPage::OnResetClicked()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017f454` | `fcdlg::FCTextOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017f4f8` | `fcdlg::FCTextOptionsPage::ExtractSymbolSettings()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017f5b0` | `fcdlg::FCTextOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017f710` | `fcdlg::FCTextOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017f8d8` | `fcdlg::FCTextOptionsPage::UpdateSymbolData()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017fa18` | `fcdlg::FCTextOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
-| `0x10017fa20` | `fcdlg::FCTextOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017ed34` | `fcdlg::FCTextOptionsPage::FCTextOptionsPage()` | constructor | none | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017edb0` | `fcdlg::FCTextOptionsPage::LoadTextSettings()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017eec0` | `fcdlg::FCTextOptionsPage::~FCTextOptionsPage()` | destructor | none | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017ef10` | `fcdlg::FCTextOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017ef14` | `fcdlg::FCTextOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017efdc` | `fcdlg::FCTextOptionsPage::OnChangeDate()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f09c` | `fcdlg::FCTextOptionsPage::OnSelectClicked()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f17c` | `fcdlg::FCTextOptionsPage::OnSetFontClicked()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f308` | `fcdlg::FCTextOptionsPage::OnApplySettingsClicked()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f380` | `fcdlg::FCTextOptionsPage::OnResetClicked()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f454` | `fcdlg::FCTextOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f4f8` | `fcdlg::FCTextOptionsPage::ExtractSymbolSettings()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f5b0` | `fcdlg::FCTextOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f710` | `fcdlg::FCTextOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017f8d8` | `fcdlg::FCTextOptionsPage::UpdateSymbolData()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017fa18` | `fcdlg::FCTextOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
+| `0x10017fa20` | `fcdlg::FCTextOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [88](../../source-files/088-TextOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:88` |
 
 ## Static members
 

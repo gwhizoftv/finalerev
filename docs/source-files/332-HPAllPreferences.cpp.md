@@ -1,5 +1,7 @@
 # HPAllPreferences.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 332 of 635 · previous: [EDTXMENU.CPP](331-EDTXMENU.CPP.md) · next: [MMUTIL.CPP](333-MMUTIL.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 30 (32 names) |
 | Static initializer | `__GLOBAL__sub_I_HPAllPreferences.cpp` at `0x1005d1a28`, 60 bytes |
 | Types | static initializer 1, constructor 1, destructor 2, method 17, library 9 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 30 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 27, file-local 3 |
 | Main owners | `humanplayback::AllPreferences` 20, `std::__1::vector<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>>` 4, `std::__1::__vector_base<edraw::Meas_Att_Smartshape_Object, std::__1::allocator<edraw::Meas_Att_Smartshape_Object>>` 1, `std::__1::__split_buffer<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>&>` 1, `std::__1` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,38 +26,38 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1005d0620` | 28 | constructor | hidden | `humanplayback::AllPreferences::AllPreferences()` | none (constructor) | none |
-| `0x1005d063c` | 48 | destructor | hidden | `humanplayback::AllPreferences::~AllPreferences()` | none (destructor) | none |
-| `0x1005d066c` | 48 | destructor | hidden | `humanplayback::AllPreferences::~AllPreferences()` | none (destructor) | none |
-| `0x1005d069c` | 1,116 | method | hidden | `humanplayback::AllPreferences::load()` | — | none |
-| `0x1005d0af8` | 32 | method | hidden | `humanplayback::AllPreferences::setAllowTempScoreAdjustments(bool)` | — | 1. `bool` |
-| `0x1005d0b18` | 288 | method | hidden | `humanplayback::AllPreferences::appendPrefSet(humanplayback::Preferences&)` | — | 1. `humanplayback::Preferences&` |
-| `0x1005d0c38` | 344 | method | hidden | `humanplayback::AllPreferences::setupDefaultPrefs()` | — | none |
-| `0x1005d0d90` | 692 | method | hidden | `humanplayback::AllPreferences::save()` | — | none |
-| `0x1005d1044` | 12 | method | hidden | `humanplayback::AllPreferences::isAllowTempScoreAdjustments() const` | — | none<br>qualifier `const` |
-| `0x1005d1050` | 84 | method | hidden | `humanplayback::AllPreferences::reinitPrefSets()` | — | none |
-| `0x1005d10a4` | 8 | method | hidden | `humanplayback::AllPreferences::setCurrentPrefID(short)` | — | 1. `short` |
-| `0x1005d10ac` | 36 | method | hidden | `humanplayback::AllPreferences::getPrefSetCount() const` | — | none<br>qualifier `const` |
-| `0x1005d10d0` | 8 | method | hidden | `humanplayback::AllPreferences::getCurrentPrefID() const` | — | none<br>qualifier `const` |
-| `0x1005d10d8` | 8 | method | hidden | `humanplayback::AllPreferences::getFlag()` | — | none |
-| `0x1005d10e0` | 140 | method | hidden | `humanplayback::AllPreferences::duplicatePrefSet(short)` | — | 1. `short` |
-| `0x1005d116c` | 720 | library | hidden | `std::__1::vector<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>>::insert(std::__1::__wrap_iter<humanplayback::Preferences const*>, humanplayback::Preferences const&)` | — | 1. `std::__1::__wrap_iter<humanplayback::Preferences const*>`<br>2. `humanplayback::Preferences const&` |
-| `0x1005d143c` | 192 | method | hidden | `humanplayback::AllPreferences::deleteCurrentPrefSet()` | — | none |
-| `0x1005d14fc` | 20 | method | hidden | `humanplayback::AllPreferences::getCurrentPrefSet()` | — | none |
-| `0x1005d1510` | 76 | method | hidden | `humanplayback::AllPreferences::getPrefSetName(FinUString&, short) const` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `short`<br>qualifier `const` |
-| `0x1005d155c` | 136 | method | hidden | `humanplayback::AllPreferences::getPrefSetName(FinString&, short) const` | — | 1. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `short`<br>qualifier `const` |
-| `0x1005d15e4` | 108 | method | hidden | `humanplayback::AllPreferences::cleanPrefSets()` | — | none |
-| `0x1005d1650` | 104 | library | hidden | `std::__1::__vector_base<edraw::Meas_Att_Smartshape_Object, std::__1::allocator<edraw::Meas_Att_Smartshape_Object>>::~__vector_base()`<br>also `std::__1::__vector_base<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>>::~__vector_base()` | — | none |
-| `0x1005d16b8` | 192 | library | hidden | `std::__1::vector<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>>::__move_range(humanplayback::Preferences*, humanplayback::Preferences*, humanplayback::Preferences*)` | — | 1. `humanplayback::Preferences*`<br>2. `humanplayback::Preferences*`<br>3. `humanplayback::Preferences*` |
-| `0x1005d1778` | 224 | library | hidden | `std::__1::vector<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>>::__swap_out_circular_buffer(std::__1::__split_buffer<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>&>&, humanplayback::Preferences*)` | — | 1. `std::__1::__split_buffer<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>&>&`<br>2. `humanplayback::Preferences*` |
-| `0x1005d1858` | 120 | library | hidden | `std::__1::__split_buffer<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<humanplayback::Preferences>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<humanplayback::Preferences>&` |
-| `0x1005d18d0` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
-| `0x1005d1918` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
-| `0x1005d1944` | 84 | library | hidden | `std::__1::__split_buffer<edraw::Meas_Att_Smartshape_Object, std::__1::allocator<edraw::Meas_Att_Smartshape_Object>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>&>::~__split_buffer()` | — | none |
-| `0x1005d1998` | 144 | library | hidden | `std::__1::vector<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>>::__swap_out_circular_buffer(std::__1::__split_buffer<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>&>&)` | — | 1. `std::__1::__split_buffer<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>&>&` |
-| `0x1005d1a28` | 60 | static initializer | file-local | `__GLOBAL__sub_I_HPAllPreferences.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005d0620` | 28 | constructor | hidden | `humanplayback::AllPreferences::AllPreferences()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d063c` | 48 | destructor | hidden | `humanplayback::AllPreferences::~AllPreferences()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d066c` | 48 | destructor | hidden | `humanplayback::AllPreferences::~AllPreferences()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d069c` | 1,116 | method | hidden | `humanplayback::AllPreferences::load()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d0af8` | 32 | method | hidden | `humanplayback::AllPreferences::setAllowTempScoreAdjustments(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d0b18` | 288 | method | hidden | `humanplayback::AllPreferences::appendPrefSet(humanplayback::Preferences&)` | — | 1. `humanplayback::Preferences&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d0c38` | 344 | method | hidden | `humanplayback::AllPreferences::setupDefaultPrefs()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d0d90` | 692 | method | hidden | `humanplayback::AllPreferences::save()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d1044` | 12 | method | hidden | `humanplayback::AllPreferences::isAllowTempScoreAdjustments() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d1050` | 84 | method | hidden | `humanplayback::AllPreferences::reinitPrefSets()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d10a4` | 8 | method | hidden | `humanplayback::AllPreferences::setCurrentPrefID(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d10ac` | 36 | method | hidden | `humanplayback::AllPreferences::getPrefSetCount() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d10d0` | 8 | method | hidden | `humanplayback::AllPreferences::getCurrentPrefID() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d10d8` | 8 | method | hidden | `humanplayback::AllPreferences::getFlag()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d10e0` | 140 | method | hidden | `humanplayback::AllPreferences::duplicatePrefSet(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d116c` | 720 | library | hidden | `std::__1::vector<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>>::insert(std::__1::__wrap_iter<humanplayback::Preferences const*>, humanplayback::Preferences const&)` | — | 1. `std::__1::__wrap_iter<humanplayback::Preferences const*>`<br>2. `humanplayback::Preferences const&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005d143c` | 192 | method | hidden | `humanplayback::AllPreferences::deleteCurrentPrefSet()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d14fc` | 20 | method | hidden | `humanplayback::AllPreferences::getCurrentPrefSet()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d1510` | 76 | method | hidden | `humanplayback::AllPreferences::getPrefSetName(FinUString&, short) const` | — | 1. `FinUString&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>2. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d155c` | 136 | method | hidden | `humanplayback::AllPreferences::getPrefSetName(FinString&, short) const` | — | 1. `FinString&` (layout: [FinString](record-layouts.md#layout-FinString))<br>2. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d15e4` | 108 | method | hidden | `humanplayback::AllPreferences::cleanPrefSets()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
+| `0x1005d1650` | 104 | library | hidden | `std::__1::__vector_base<edraw::Meas_Att_Smartshape_Object, std::__1::allocator<edraw::Meas_Att_Smartshape_Object>>::~__vector_base()`<br>also `std::__1::__vector_base<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>>::~__vector_base()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005d16b8` | 192 | library | hidden | `std::__1::vector<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>>::__move_range(humanplayback::Preferences*, humanplayback::Preferences*, humanplayback::Preferences*)` | — | 1. `humanplayback::Preferences*`<br>2. `humanplayback::Preferences*`<br>3. `humanplayback::Preferences*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005d1778` | 224 | library | hidden | `std::__1::vector<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>>::__swap_out_circular_buffer(std::__1::__split_buffer<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>&>&, humanplayback::Preferences*)` | — | 1. `std::__1::__split_buffer<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>&>&`<br>2. `humanplayback::Preferences*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005d1858` | 120 | library | hidden | `std::__1::__split_buffer<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<humanplayback::Preferences>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<humanplayback::Preferences>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005d18d0` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005d1918` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005d1944` | 84 | library | hidden | `std::__1::__split_buffer<edraw::Meas_Att_Smartshape_Object, std::__1::allocator<edraw::Meas_Att_Smartshape_Object>&>::~__split_buffer()`<br>also `std::__1::__split_buffer<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>&>::~__split_buffer()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005d1998` | 144 | library | hidden | `std::__1::vector<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>>::__swap_out_circular_buffer(std::__1::__split_buffer<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>&>&)` | — | 1. `std::__1::__split_buffer<humanplayback::Preferences, std::__1::allocator<humanplayback::Preferences>&>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1005d1a28` | 60 | static initializer | file-local | `__GLOBAL__sub_I_HPAllPreferences.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:332` |
 
 ## Data in binary order
 

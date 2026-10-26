@@ -1,10 +1,14 @@
 # `FontOptionsTags`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -18,9 +22,9 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008d2c14` | `FontOptionsTags::GetInstance()` | qualified function | `unknown_return_t` **slot** | none | [540](../../../source-files/540-FontOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008d2c14` | `FontOptionsTags::GetInstance()` | qualified function | `unknown_return_t` **slot** | none | [540](../../../source-files/540-FontOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:540` |
 
 ## Static members
 

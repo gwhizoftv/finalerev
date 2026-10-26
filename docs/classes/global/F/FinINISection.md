@@ -1,10 +1,14 @@
 # `FinINISection`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 48 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,16 +30,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100754264` | `FinINISection::FindIteratorByKey(FinUString const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) |
-| `0x100754368` | `FinINISection::AddPair(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) |
-| `0x100754580` | `FinINISection::AddPair(FinUString const&, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) |
-| `0x1007546e0` | `FinINISection::IsKeyInList(FinUString const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) |
-| `0x100754a70` | `FinINISection::FindIteratorByKey(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) |
-| `0x100754b34` | `FinINISection::ReadSection(std::__1::deque<std::__1::pair<FinUString, FinUString>, std::__1::allocator<std::__1::pair<FinUString, FinUString>>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) |
-| `0x100754cec` | `FinINISection::GetFormattedString(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) |
-| `0x100754de4` | `FinINISection::IsKeyInList(FinUString const&, std::__1::pair<FinUString, FinUString>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100754264` | `FinINISection::FindIteratorByKey(FinUString const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:441` |
+| `0x100754368` | `FinINISection::AddPair(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:441` |
+| `0x100754580` | `FinINISection::AddPair(FinUString const&, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:441` |
+| `0x1007546e0` | `FinINISection::IsKeyInList(FinUString const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:441` |
+| `0x100754a70` | `FinINISection::FindIteratorByKey(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:441` |
+| `0x100754b34` | `FinINISection::ReadSection(std::__1::deque<std::__1::pair<FinUString, FinUString>, std::__1::allocator<std::__1::pair<FinUString, FinUString>>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:441` |
+| `0x100754cec` | `FinINISection::GetFormattedString(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:441` |
+| `0x100754de4` | `FinINISection::IsKeyInList(FinUString const&, std::__1::pair<FinUString, FinUString>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [441](../../../source-files/441-PrintRecordMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:441` |
 
 <a id="header"></a>
 

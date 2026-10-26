@@ -1,10 +1,14 @@
 # `edlg::ReceiveSyncData`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, constructor 1, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 216 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -34,13 +38,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001f0d30` | `edlg::ReceiveSyncData::CheckDependencies() const` | method | `unknown_return_t` **slot** | none | [113](../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001f0ddc` | `edlg::ReceiveSyncData::InstallSettings()` | method | `unknown_return_t` **slot** | none | [113](../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001f1160` | `edlg::ReceiveSyncData::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [113](../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001f1474` | `edlg::ReceiveSyncData::ReceiveSyncData()` | constructor | none | none | [113](../../source-files/113-PLOPTDLG.CPP.md) |
-| `0x1001f1500` | `edlg::ReceiveSyncData::~ReceiveSyncData()` | destructor | none | none | [113](../../source-files/113-PLOPTDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001f0d30` | `edlg::ReceiveSyncData::CheckDependencies() const` | method | `unknown_return_t` **slot** | none | [113](../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001f0ddc` | `edlg::ReceiveSyncData::InstallSettings()` | method | `unknown_return_t` **slot** | none | [113](../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001f1160` | `edlg::ReceiveSyncData::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [113](../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001f1474` | `edlg::ReceiveSyncData::ReceiveSyncData()` | constructor | none | none | [113](../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:113` |
+| `0x1001f1500` | `edlg::ReceiveSyncData::~ReceiveSyncData()` | destructor | none | none | [113](../../source-files/113-PLOPTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:113` |
 
 <a id="header"></a>
 

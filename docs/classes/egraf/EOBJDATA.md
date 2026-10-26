@@ -1,10 +1,14 @@
 # `egraf::EOBJDATA`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13, constructor 1, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 120 bytes (exact) | `std::vector<egraf::EOBJDATA>` holds `SIZE_MAX / 120` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,23 +34,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100559064` | `egraf::EOBJDATA::EOBJDATA()` | constructor | none | none | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055909c` | `egraf::EOBJDATA::~EOBJDATA()` | destructor | none | none | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x1005590a4` | `egraf::EOBJDATA::StartEnigmaObject(egraf::EOBJTYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x1005590e4` | `egraf::EOBJDATA::EndEnigmaObject(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100559288` | `egraf::EOBJDATA::DScaleBoundRectTo100WithInitChecks(eDoubleBoundRect&, double, double) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100559584` | `egraf::EOBJDATA::doUpdateMainBoundRectEDOUBLE(eDoubleBoundRect const&, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100559634` | `egraf::EOBJDATA::doUpdateVisBoundRectEDOUBLE(eDoubleBoundRect const&, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x1005596fc` | `egraf::EOBJDATA::doGetBoundRect(eDoubleBoundRect const&, eDoubleBoundRect const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100559924` | `egraf::EOBJDATA::doGetDoubleBoundRect(eDoubleBoundRect const&, eDoubleBoundRect const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x10055999c` | `egraf::EOBJDATA::GetBoundRect() const` | method | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x1005599b8` | `egraf::EOBJDATA::GetDoubleBoundRect() const` | method | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x1005599d4` | `egraf::EOBJDATA::GetVisBoundRect() const` | method | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100559a5c` | `egraf::EOBJDATA::GetERECT() const` | method | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100559af0` | `egraf::EOBJDATA::GetEDRECT() const` | method | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100559efc` | `egraf::EOBJDATA::doUpdateBoundRect(eDoubleBoundRect const&, double, double, eDoubleBoundRect&, double&, double&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100559064` | `egraf::EOBJDATA::EOBJDATA()` | constructor | none | none | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055909c` | `egraf::EOBJDATA::~EOBJDATA()` | destructor | none | none | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x1005590a4` | `egraf::EOBJDATA::StartEnigmaObject(egraf::EOBJTYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x1005590e4` | `egraf::EOBJDATA::EndEnigmaObject(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100559288` | `egraf::EOBJDATA::DScaleBoundRectTo100WithInitChecks(eDoubleBoundRect&, double, double) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100559584` | `egraf::EOBJDATA::doUpdateMainBoundRectEDOUBLE(eDoubleBoundRect const&, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100559634` | `egraf::EOBJDATA::doUpdateVisBoundRectEDOUBLE(eDoubleBoundRect const&, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x1005596fc` | `egraf::EOBJDATA::doGetBoundRect(eDoubleBoundRect const&, eDoubleBoundRect const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100559924` | `egraf::EOBJDATA::doGetDoubleBoundRect(eDoubleBoundRect const&, eDoubleBoundRect const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x10055999c` | `egraf::EOBJDATA::GetBoundRect() const` | method | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x1005599b8` | `egraf::EOBJDATA::GetDoubleBoundRect() const` | method | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x1005599d4` | `egraf::EOBJDATA::GetVisBoundRect() const` | method | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100559a5c` | `egraf::EOBJDATA::GetERECT() const` | method | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100559af0` | `egraf::EOBJDATA::GetEDRECT() const` | method | `unknown_return_t` **slot** | none | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100559efc` | `egraf::EOBJDATA::doUpdateBoundRect(eDoubleBoundRect const&, double, double, eDoubleBoundRect&, double&, double&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [308](../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:308` |
 
 <a id="header"></a>
 

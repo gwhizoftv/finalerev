@@ -1,10 +1,14 @@
 # `edlg::ARTICSTUFF`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 210 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -54,15 +58,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100748e04` | `edlg::ARTICSTUFF::InitArticDefDialog(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [438](../../source-files/438-IMDLG.CPP.md) |
-| `0x1007493a8` | `edlg::ARTICSTUFF::LoadArtic(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [438](../../source-files/438-IMDLG.CPP.md) |
-| `0x100749c84` | `edlg::ARTICSTUFF::GetInitialPlaybackItem() const` | method | `unknown_return_t` **slot** | none | [438](../../source-files/438-IMDLG.CPP.md) |
-| `0x100749d2c` | `edlg::ARTICSTUFF::LoadPlayPopupValues(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [438](../../source-files/438-IMDLG.CPP.md) |
-| `0x10074a478` | `edlg::ARTICSTUFF::SaveArtic(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [438](../../source-files/438-IMDLG.CPP.md) |
-| `0x10074acf0` | `edlg::ARTICSTUFF::StorePlayPopupValues(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [438](../../source-files/438-IMDLG.CPP.md) |
-| `0x10074aec0` | `edlg::ARTICSTUFF::ARTICSTUFF()` | constructor | none | none | [438](../../source-files/438-IMDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100748e04` | `edlg::ARTICSTUFF::InitArticDefDialog(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [438](../../source-files/438-IMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:438` |
+| `0x1007493a8` | `edlg::ARTICSTUFF::LoadArtic(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [438](../../source-files/438-IMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:438` |
+| `0x100749c84` | `edlg::ARTICSTUFF::GetInitialPlaybackItem() const` | method | `unknown_return_t` **slot** | none | [438](../../source-files/438-IMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:438` |
+| `0x100749d2c` | `edlg::ARTICSTUFF::LoadPlayPopupValues(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [438](../../source-files/438-IMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:438` |
+| `0x10074a478` | `edlg::ARTICSTUFF::SaveArtic(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [438](../../source-files/438-IMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:438` |
+| `0x10074acf0` | `edlg::ARTICSTUFF::StorePlayPopupValues(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [438](../../source-files/438-IMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:438` |
+| `0x10074aec0` | `edlg::ARTICSTUFF::ARTICSTUFF()` | constructor | none | none | [438](../../source-files/438-IMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:438` |
 
 <a id="header"></a>
 

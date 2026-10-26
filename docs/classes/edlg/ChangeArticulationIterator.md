@@ -1,10 +1,14 @@
 # `edlg::ChangeArticulationIterator`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 172 bytes | |
 | Polymorphic | yes: vtable `0x1028fa350`, 6 slots in its first group | decoded vtable |
 | Base classes | `IterateEntries` (public) | typeinfo |
@@ -37,10 +41,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006c693c` | `edlg::ChangeArticulationIterator::~ChangeArticulationIterator()` | destructor | none | none | [403](../../source-files/403-MMBOXES.CPP.md) |
-| `0x1006c7230` | `edlg::ChangeArticulationIterator::ForEachEntry()` | method | `unknown_return_t` **slot** | none | [403](../../source-files/403-MMBOXES.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006c693c` | `edlg::ChangeArticulationIterator::~ChangeArticulationIterator()` | destructor | none | none | [403](../../source-files/403-MMBOXES.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x1006c7230` | `edlg::ChangeArticulationIterator::ForEachEntry()` | method | `unknown_return_t` **slot** | none | [403](../../source-files/403-MMBOXES.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:403` |
 
 <a id="header"></a>
 

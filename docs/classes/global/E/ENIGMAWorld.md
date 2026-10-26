@@ -1,10 +1,14 @@
 # `ENIGMAWorld`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 1, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 1,688 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -42,19 +46,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100008e2c` | `ENIGMAWorld::~ENIGMAWorld()` | destructor | none | none | [2](../../../source-files/002-findata.cpp.md) |
-| `0x100009390` | `ENIGMAWorld::ENIGMAWorld()` | constructor | none | none | [2](../../../source-files/002-findata.cpp.md) |
-| `0x100091a98` | `ENIGMAWorld::GetSystemVersion()` | method | `unknown_return_t` **slot** | none | [33](../../../source-files/033-MMClefObject.mm.md) |
-| `0x100091b10` | `ENIGMAWorld::SetFolderSpec(FolderSpec const&, EFOLDER)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) |
-| `0x100091b5c` | `ENIGMAWorld::SetFolderSpec(FolderSpec const&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) |
-| `0x100091bbc` | `ENIGMAWorld::GetFolderSpec(FolderSpec&, EFOLDER) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) |
-| `0x100091c48` | `ENIGMAWorld::EnsureFolderExists(FolderSpec&, std::__1::function<bool ()>)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) |
-| `0x100091cc4` | `ENIGMAWorld::GetFolderSpec(FolderSpec&, unsigned int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) |
-| `0x100091d64` | `ENIGMAWorld::GetValidatedFolderSpec(FolderSpec&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) |
-| `0x10009251c` | `ENIGMAWorld::SetDefaultAudioInputDevice(__CFString const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) |
-| `0x100092550` | `ENIGMAWorld::SetDefaultAudioOutputDevice(__CFString const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100008e2c` | `ENIGMAWorld::~ENIGMAWorld()` | destructor | none | none | [2](../../../source-files/002-findata.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100009390` | `ENIGMAWorld::ENIGMAWorld()` | constructor | none | none | [2](../../../source-files/002-findata.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x100091a98` | `ENIGMAWorld::GetSystemVersion()` | method | `unknown_return_t` **slot** | none | [33](../../../source-files/033-MMClefObject.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:33` |
+| `0x100091b10` | `ENIGMAWorld::SetFolderSpec(FolderSpec const&, EFOLDER)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:33` |
+| `0x100091b5c` | `ENIGMAWorld::SetFolderSpec(FolderSpec const&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:33` |
+| `0x100091bbc` | `ENIGMAWorld::GetFolderSpec(FolderSpec&, EFOLDER) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:33` |
+| `0x100091c48` | `ENIGMAWorld::EnsureFolderExists(FolderSpec&, std::__1::function<bool ()>)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:33` |
+| `0x100091cc4` | `ENIGMAWorld::GetFolderSpec(FolderSpec&, unsigned int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:33` |
+| `0x100091d64` | `ENIGMAWorld::GetValidatedFolderSpec(FolderSpec&, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:33` |
+| `0x10009251c` | `ENIGMAWorld::SetDefaultAudioInputDevice(__CFString const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:33` |
+| `0x100092550` | `ENIGMAWorld::SetDefaultAudioOutputDevice(__CFString const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [33](../../../source-files/033-MMClefObject.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:33` |
 
 <a id="header"></a>
 

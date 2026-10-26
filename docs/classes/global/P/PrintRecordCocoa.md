@@ -1,10 +1,14 @@
 # `PrintRecordCocoa`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 36 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,17 +29,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006b6c10` | `PrintRecordCocoa::GetPrintRecordCocoaSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) |
-| `0x1006b6c54` | `PrintRecordCocoa::SetLength(PrintRecordCocoa&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) |
-| `0x1006b6c8c` | `PrintRecordCocoa::SetData(PrintRecordCocoa&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) |
-| `0x1006b6cf0` | `PrintRecordCocoa::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) |
-| `0x1006b6e2c` | `PrintRecordCocoa::CreatePrintRecordCocoa(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) |
-| `0x1006b6f70` | `PrintRecordCocoa::SavePrintRecordCocoa()` | method | `unknown_return_t` **slot** | none | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) |
-| `0x1006b70a4` | `PrintRecordCocoa::LoadPrintRecordCocoa()` | method | `unknown_return_t` **slot** | none | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) |
-| `0x1006b71f0` | `PrintRecordCocoa::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) |
-| `0x1006b7268` | `PrintRecordCocoa::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006b6c10` | `PrintRecordCocoa::GetPrintRecordCocoaSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:396` |
+| `0x1006b6c54` | `PrintRecordCocoa::SetLength(PrintRecordCocoa&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:396` |
+| `0x1006b6c8c` | `PrintRecordCocoa::SetData(PrintRecordCocoa&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:396` |
+| `0x1006b6cf0` | `PrintRecordCocoa::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:396` |
+| `0x1006b6e2c` | `PrintRecordCocoa::CreatePrintRecordCocoa(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:396` |
+| `0x1006b6f70` | `PrintRecordCocoa::SavePrintRecordCocoa()` | method | `unknown_return_t` **slot** | none | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:396` |
+| `0x1006b70a4` | `PrintRecordCocoa::LoadPrintRecordCocoa()` | method | `unknown_return_t` **slot** | none | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:396` |
+| `0x1006b71f0` | `PrintRecordCocoa::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:396` |
+| `0x1006b7268` | `PrintRecordCocoa::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [396](../../../source-files/396-PrintRecordCocoaMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:396` |
 
 ## Static members
 

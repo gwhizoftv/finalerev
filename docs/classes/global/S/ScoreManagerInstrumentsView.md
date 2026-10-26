@@ -1,10 +1,14 @@
 # `ScoreManagerInstrumentsView`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d6ce0`, 28 slots in its first group | decoded vtable |
 | Base classes | `MVCViewBase<ScoreManagerInstrumentsView, ScoreManagerInstrumentsController>` (public) | typeinfo |
@@ -51,30 +55,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017c804` | `ScoreManagerInstrumentsView::ScoreManagerInstrumentsView()` | constructor | none | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017c82c` | `ScoreManagerInstrumentsView::~ScoreManagerInstrumentsView()` | destructor | none | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017c874` | `ScoreManagerInstrumentsView::RefreshClefs()` | method | `unknown_return_t` **slot** | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017c878` | `ScoreManagerInstrumentsView::RefreshForMIDIOutputDevicesChange()` | method | `unknown_return_t` **slot** | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017c87c` | `ScoreManagerInstrumentsView::RefreshForSplitTypeChange()` | method | `unknown_return_t` **slot** | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017c880` | `ScoreManagerInstrumentsView::AddScoreOrderToMenu(FinString const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017c884` | `ScoreManagerInstrumentsView::CanUpdateUI() const` | method | `unknown_return_t` **slot** | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017c898` | `ScoreManagerInstrumentsView::RefreshInstrumentList()` | method | `unknown_return_t` **slot** | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017c988` | `ScoreManagerInstrumentsView::RebuildInstrumentList(PlaybackSoundsUpdateType, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017cd6c` | `ScoreManagerInstrumentsView::AddTreeNodesForInstrument(IULIST const&, short, short&, ScoreManagerTreeNode*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017d180` | `ScoreManagerInstrumentsView::AddStaffToInstrumentNode(ScoreManagerInstrumentNode*, FCInstrumentData const*, short, FinUString const&, FinUString const&, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017d4bc` | `ScoreManagerInstrumentsView::GetGroupNameToDisplay(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017d5bc` | `ScoreManagerInstrumentsView::AddInstrumentChangeToStaffNode(FCInstrumentData const*, short, short, short, bool, FinUString const&, ScoreManagerStaffNode*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017d658` | `ScoreManagerInstrumentsView::RefreshNames()` | method | `unknown_return_t` **slot** | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017d898` | `ScoreManagerInstrumentsView::UpdateNodeDisplayName(ScoreManagerTreeNode*, FinUString const&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017d950` | `ScoreManagerInstrumentsView::RefreshInstrumentAttributes(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017dfc8` | `ScoreManagerInstrumentsView::GetTranspositionPopupIndex(STAFF_TRANSPOSITION, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017e064` | `ScoreManagerInstrumentsView::ChangedNotationStyle(NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017e07c` | `ScoreManagerInstrumentsView::PopupIndexToNotationStyle(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017e094` | `ScoreManagerInstrumentsView::PopupIndexToStaffSetupType(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017e0b8` | `ScoreManagerInstrumentsView::GetTopIndex(int&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
-| `0x10017e0bc` | `ScoreManagerInstrumentsView::SetTopIndex(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017c804` | `ScoreManagerInstrumentsView::ScoreManagerInstrumentsView()` | constructor | none | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017c82c` | `ScoreManagerInstrumentsView::~ScoreManagerInstrumentsView()` | destructor | none | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017c874` | `ScoreManagerInstrumentsView::RefreshClefs()` | method | `unknown_return_t` **slot** | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017c878` | `ScoreManagerInstrumentsView::RefreshForMIDIOutputDevicesChange()` | method | `unknown_return_t` **slot** | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017c87c` | `ScoreManagerInstrumentsView::RefreshForSplitTypeChange()` | method | `unknown_return_t` **slot** | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017c880` | `ScoreManagerInstrumentsView::AddScoreOrderToMenu(FinString const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017c884` | `ScoreManagerInstrumentsView::CanUpdateUI() const` | method | `unknown_return_t` **slot** | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017c898` | `ScoreManagerInstrumentsView::RefreshInstrumentList()` | method | `unknown_return_t` **slot** | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017c988` | `ScoreManagerInstrumentsView::RebuildInstrumentList(PlaybackSoundsUpdateType, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017cd6c` | `ScoreManagerInstrumentsView::AddTreeNodesForInstrument(IULIST const&, short, short&, ScoreManagerTreeNode*, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017d180` | `ScoreManagerInstrumentsView::AddStaffToInstrumentNode(ScoreManagerInstrumentNode*, FCInstrumentData const*, short, FinUString const&, FinUString const&, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017d4bc` | `ScoreManagerInstrumentsView::GetGroupNameToDisplay(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017d5bc` | `ScoreManagerInstrumentsView::AddInstrumentChangeToStaffNode(FCInstrumentData const*, short, short, short, bool, FinUString const&, ScoreManagerStaffNode*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017d658` | `ScoreManagerInstrumentsView::RefreshNames()` | method | `unknown_return_t` **slot** | none | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017d898` | `ScoreManagerInstrumentsView::UpdateNodeDisplayName(ScoreManagerTreeNode*, FinUString const&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017d950` | `ScoreManagerInstrumentsView::RefreshInstrumentAttributes(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017dfc8` | `ScoreManagerInstrumentsView::GetTranspositionPopupIndex(STAFF_TRANSPOSITION, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017e064` | `ScoreManagerInstrumentsView::ChangedNotationStyle(NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017e07c` | `ScoreManagerInstrumentsView::PopupIndexToNotationStyle(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017e094` | `ScoreManagerInstrumentsView::PopupIndexToStaffSetupType(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017e0b8` | `ScoreManagerInstrumentsView::GetTopIndex(int&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
+| `0x10017e0bc` | `ScoreManagerInstrumentsView::SetTopIndex(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [86](../../../source-files/086-ScoreManagerInstrumentsView.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:86` |
 
 <a id="header"></a>
 

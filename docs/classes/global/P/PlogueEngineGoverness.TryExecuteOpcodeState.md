@@ -1,10 +1,14 @@
 # `PlogueEngineGoverness::TryExecuteOpcodeState`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, constructor 1, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 145 bytes | |
 | Polymorphic | yes: vtable `0x1028f5520`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -37,11 +41,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10063d9d0` | `PlogueEngineGoverness::TryExecuteOpcodeState::TryExecuteOpcodeState()` | constructor | none | none | [363](../../../source-files/363-PlogueEngineGoverness.cpp.md) |
-| `0x10063da4c` | `PlogueEngineGoverness::TryExecuteOpcodeState::~TryExecuteOpcodeState()` | destructor | none | none | [363](../../../source-files/363-PlogueEngineGoverness.cpp.md) |
-| `0x10063dad4` | `PlogueEngineGoverness::TryExecuteOpcodeState::releaseThreadPointer()` | method | `unknown_return_t` **slot** | none | [363](../../../source-files/363-PlogueEngineGoverness.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10063d9d0` | `PlogueEngineGoverness::TryExecuteOpcodeState::TryExecuteOpcodeState()` | constructor | none | none | [363](../../../source-files/363-PlogueEngineGoverness.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:363` |
+| `0x10063da4c` | `PlogueEngineGoverness::TryExecuteOpcodeState::~TryExecuteOpcodeState()` | destructor | none | none | [363](../../../source-files/363-PlogueEngineGoverness.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:363` |
+| `0x10063dad4` | `PlogueEngineGoverness::TryExecuteOpcodeState::releaseThreadPointer()` | method | `unknown_return_t` **slot** | none | [363](../../../source-files/363-PlogueEngineGoverness.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:363` |
 
 <a id="header"></a>
 

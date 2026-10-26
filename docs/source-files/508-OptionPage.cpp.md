@@ -1,5 +1,7 @@
 # OptionPage.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 508 of 635 · previous: [ArticDefMarkup.cpp](507-ArticDefMarkup.cpp.md) · next: [ILACCESS.CPP](509-ILACCESS.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 12 (12 names) |
 | Static initializer | `__GLOBAL__sub_I_OptionPage.cpp` at `0x100855300`, 504 bytes |
 | Types | static initializer 1, constructor 1, destructor 3, method 4, library 3 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 12 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 10, file-local 2 |
 | Main owners | `fcdlg::FCFinOptionPropertyPage` 8, `std::__1::__shared_ptr_emplace<DEFAULT_FONT_DATA, std::__1::allocator<DEFAULT_FONT_DATA>>` 2, `std::__1::unordered_map<short, std::__1::shared_ptr<DocumentOptions>, std::__1::hash<short>, std::__1::equal_to<short>, std::__1::allocator<std::__1::pair<short const, std::__1::shared_ptr<DocumentOptions>>>>` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,20 +26,20 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100855118` | 344 | constructor | hidden | `fcdlg::FCFinOptionPropertyPage::FCFinOptionPropertyPage(short, unsigned int)` | none (constructor) | 1. `short`<br>2. `unsigned int` |
-| `0x100855270` | 4 | destructor | hidden | `fcdlg::FCFinOptionPropertyPage::~FCFinOptionPropertyPage()` | none (destructor) | none |
-| `0x100855274` | 4 | destructor | hidden | `fcdlg::FCFinOptionPropertyPage::~FCFinOptionPropertyPage()` | none (destructor) | none |
-| `0x100855278` | 20 | destructor | hidden | `fcdlg::FCFinOptionPropertyPage::~FCFinOptionPropertyPage()` | none (destructor) | none |
-| `0x10085528c` | 8 | method | hidden | `fcdlg::FCFinOptionPropertyPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x100855294` | 32 | method | hidden | `fcdlg::FCFinOptionPropertyPage::OnValueModified()` | — | none |
-| `0x1008552b4` | 4 | method | hidden | `fcdlg::FCFinOptionPropertyPage::OnSetActive()` | — | none |
-| `0x1008552b8` | 12 | method | hidden | `fcdlg::FCFinOptionPropertyPage::GetTitle() const` | — | none<br>qualifier `const` |
-| `0x1008552c4` | 4 | library | file-local | `std::__1::unordered_map<short, std::__1::shared_ptr<DocumentOptions>, std::__1::hash<short>, std::__1::equal_to<short>, std::__1::allocator<std::__1::pair<short const, std::__1::shared_ptr<DocumentOptions>>>>::~unordered_map()` | — | none |
-| `0x1008552c8` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<DEFAULT_FONT_DATA, std::__1::allocator<DEFAULT_FONT_DATA>>::~__shared_ptr_emplace()` | — | none |
-| `0x1008552dc` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<DEFAULT_FONT_DATA, std::__1::allocator<DEFAULT_FONT_DATA>>::~__shared_ptr_emplace()` | — | none |
-| `0x100855300` | 504 | static initializer | file-local | `__GLOBAL__sub_I_OptionPage.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100855118` | 344 | constructor | hidden | `fcdlg::FCFinOptionPropertyPage::FCFinOptionPropertyPage(short, unsigned int)` | none (constructor) | 1. `short`<br>2. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:508` |
+| `0x100855270` | 4 | destructor | hidden | `fcdlg::FCFinOptionPropertyPage::~FCFinOptionPropertyPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:508` |
+| `0x100855274` | 4 | destructor | hidden | `fcdlg::FCFinOptionPropertyPage::~FCFinOptionPropertyPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:508` |
+| `0x100855278` | 20 | destructor | hidden | `fcdlg::FCFinOptionPropertyPage::~FCFinOptionPropertyPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:508` |
+| `0x10085528c` | 8 | method | hidden | `fcdlg::FCFinOptionPropertyPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:508` |
+| `0x100855294` | 32 | method | hidden | `fcdlg::FCFinOptionPropertyPage::OnValueModified()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:508` |
+| `0x1008552b4` | 4 | method | hidden | `fcdlg::FCFinOptionPropertyPage::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:508` |
+| `0x1008552b8` | 12 | method | hidden | `fcdlg::FCFinOptionPropertyPage::GetTitle() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:508` |
+| `0x1008552c4` | 4 | library | file-local | `std::__1::unordered_map<short, std::__1::shared_ptr<DocumentOptions>, std::__1::hash<short>, std::__1::equal_to<short>, std::__1::allocator<std::__1::pair<short const, std::__1::shared_ptr<DocumentOptions>>>>::~unordered_map()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1008552c8` | 20 | library | hidden | `std::__1::__shared_ptr_emplace<DEFAULT_FONT_DATA, std::__1::allocator<DEFAULT_FONT_DATA>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1008552dc` | 36 | library | hidden | `std::__1::__shared_ptr_emplace<DEFAULT_FONT_DATA, std::__1::allocator<DEFAULT_FONT_DATA>>::~__shared_ptr_emplace()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100855300` | 504 | static initializer | file-local | `__GLOBAL__sub_I_OptionPage.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:508` |
 
 ## Data in binary order
 

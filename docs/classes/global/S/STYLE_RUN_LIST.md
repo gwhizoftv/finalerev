@@ -1,10 +1,14 @@
 # `STYLE_RUN_LIST`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, constructor 2, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f3558`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<STYLERUN>` (public) | typeinfo |
@@ -26,23 +30,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005de0c4` | `STYLE_RUN_LIST::STYLE_RUN_LIST()` | constructor | none | none | [337](../../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005de0e0` | `STYLE_RUN_LIST::STYLE_RUN_LIST(STYLE_RUN_LIST const&)` | constructor | none | `a1` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005de128` | `STYLE_RUN_LIST::~STYLE_RUN_LIST()` | destructor | none | none | [337](../../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005de1b0` | `STYLE_RUN_LIST::operator=(STYLE_RUN_LIST const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005de1e8` | `STYLE_RUN_LIST::SetLocalStyles(TEXT_STYLE_LIST&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005de1f0` | `STYLE_RUN_LIST::AdjustTextIndexes(int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005de268` | `STYLE_RUN_LIST::FindStyleRun(int, bool, STYLERUN*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005de3b8` | `STYLE_RUN_LIST::AddRun(int, STYLESCOPE, short, STYLETYPE, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005de6c0` | `STYLE_RUN_LIST::DeleteRun(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005de974` | `STYLE_RUN_LIST::GetStyleRefCount(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005de9cc` | `STYLE_RUN_LIST::DuplicateRun(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005dea8c` | `STYLE_RUN_LIST::DeleteRunRange(int, int, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005debb8` | `STYLE_RUN_LIST::CondenseRuns(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005dec74` | `STYLE_RUN_LIST::CondenseTextRegionRuns(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) |
-| `0x1005ded60` | `STYLE_RUN_LIST::GetStyle(int, STYLERUN*, TEXTSTYLE_LISTELEM&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005de0c4` | `STYLE_RUN_LIST::STYLE_RUN_LIST()` | constructor | none | none | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005de0e0` | `STYLE_RUN_LIST::STYLE_RUN_LIST(STYLE_RUN_LIST const&)` | constructor | none | `a1` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005de128` | `STYLE_RUN_LIST::~STYLE_RUN_LIST()` | destructor | none | none | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005de1b0` | `STYLE_RUN_LIST::operator=(STYLE_RUN_LIST const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005de1e8` | `STYLE_RUN_LIST::SetLocalStyles(TEXT_STYLE_LIST&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005de1f0` | `STYLE_RUN_LIST::AdjustTextIndexes(int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005de268` | `STYLE_RUN_LIST::FindStyleRun(int, bool, STYLERUN*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005de3b8` | `STYLE_RUN_LIST::AddRun(int, STYLESCOPE, short, STYLETYPE, bool, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005de6c0` | `STYLE_RUN_LIST::DeleteRun(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005de974` | `STYLE_RUN_LIST::GetStyleRefCount(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005de9cc` | `STYLE_RUN_LIST::DuplicateRun(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005dea8c` | `STYLE_RUN_LIST::DeleteRunRange(int, int, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005debb8` | `STYLE_RUN_LIST::CondenseRuns(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005dec74` | `STYLE_RUN_LIST::CondenseTextRegionRuns(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
+| `0x1005ded60` | `STYLE_RUN_LIST::GetStyle(int, STYLERUN*, TEXTSTYLE_LISTELEM&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [337](../../../source-files/337-PLAYDISK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:337` |
 
 <a id="header"></a>
 

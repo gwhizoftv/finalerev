@@ -1,10 +1,14 @@
 # `textsearchandreplace::TextSearchAndReplace`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 88 bytes (allocation) | `operator new(88)` before its constructor |
 | Polymorphic | yes: vtable `0x10290ef68`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -32,21 +36,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a03630` | `textsearchandreplace::TextSearchAndReplace::TextSearchAndReplace(textsearchandreplace::TextSearchAndReplaceWrapper&)` | constructor | none | `a1` **slots** | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) |
-| `0x100a0368c` | `textsearchandreplace::TextSearchAndReplace::~TextSearchAndReplace()` | destructor | none | none | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) |
-| `0x100a0370c` | `textsearchandreplace::TextSearchAndReplace::SetSearchString(UniversalString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) |
-| `0x100a03714` | `textsearchandreplace::TextSearchAndReplace::SetReplaceString(UniversalString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) |
-| `0x100a0371c` | `textsearchandreplace::TextSearchAndReplace::GetSearchString() const` | method | `unknown_return_t` **slot** | none | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) |
-| `0x100a03728` | `textsearchandreplace::TextSearchAndReplace::GetReplaceString() const` | method | `unknown_return_t` **slot** | none | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) |
-| `0x100a03734` | `textsearchandreplace::TextSearchAndReplace::GetSearchStyle()` | method | `unknown_return_t` **slot** | none | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) |
-| `0x100a0373c` | `textsearchandreplace::TextSearchAndReplace::GetReplaceStyle()` | method | `unknown_return_t` **slot** | none | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) |
-| `0x100a03744` | `textsearchandreplace::TextSearchAndReplace::CheckFontZero(UniversalString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) |
-| `0x100a03878` | `textsearchandreplace::TextSearchAndReplace::ReplaceWordInEnigmaText(UniversalString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) |
-| `0x100a03950` | `textsearchandreplace::TextSearchAndReplace::ReplaceInRawText(short, unsigned int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) |
-| `0x100a03aa8` | `textsearchandreplace::TextSearchAndReplace::Process(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) |
-| `0x100a03c78` | `textsearchandreplace::TextSearchAndReplace::SearchAndReplace()` | method | `unknown_return_t` **slot** | none | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a03630` | `textsearchandreplace::TextSearchAndReplace::TextSearchAndReplace(textsearchandreplace::TextSearchAndReplaceWrapper&)` | constructor | none | `a1` **slots** | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a0368c` | `textsearchandreplace::TextSearchAndReplace::~TextSearchAndReplace()` | destructor | none | none | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a0370c` | `textsearchandreplace::TextSearchAndReplace::SetSearchString(UniversalString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03714` | `textsearchandreplace::TextSearchAndReplace::SetReplaceString(UniversalString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a0371c` | `textsearchandreplace::TextSearchAndReplace::GetSearchString() const` | method | `unknown_return_t` **slot** | none | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03728` | `textsearchandreplace::TextSearchAndReplace::GetReplaceString() const` | method | `unknown_return_t` **slot** | none | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03734` | `textsearchandreplace::TextSearchAndReplace::GetSearchStyle()` | method | `unknown_return_t` **slot** | none | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a0373c` | `textsearchandreplace::TextSearchAndReplace::GetReplaceStyle()` | method | `unknown_return_t` **slot** | none | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03744` | `textsearchandreplace::TextSearchAndReplace::CheckFontZero(UniversalString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03878` | `textsearchandreplace::TextSearchAndReplace::ReplaceWordInEnigmaText(UniversalString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03950` | `textsearchandreplace::TextSearchAndReplace::ReplaceInRawText(short, unsigned int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03aa8` | `textsearchandreplace::TextSearchAndReplace::Process(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:595` |
+| `0x100a03c78` | `textsearchandreplace::TextSearchAndReplace::SearchAndReplace()` | method | `unknown_return_t` **slot** | none | [595](../../../source-files/595-TextSearchAndReplace.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:595` |
 
 <a id="header"></a>
 

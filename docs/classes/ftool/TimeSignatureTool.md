@@ -1,10 +1,14 @@
 # `ftool::TimeSignatureTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028eda88`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::EditSelectTool` (public) | typeinfo |
@@ -96,19 +100,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::TimeSignatureTool::~TimeSignatureTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1004eda70` | `ftool::TimeSignatureTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004edd60` | `ftool::TimeSignatureTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004edd80` | `ftool::TimeSignatureTool::DoUpdateBeginHandler()` | method | `unknown_return_t` **slot** | none | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004edd9c` | `ftool::TimeSignatureTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eddb8` | `ftool::TimeSignatureTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004ee1e0` | `ftool::TimeSignatureTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004ee2e0` | `ftool::TimeSignatureTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004ee7f0` | `ftool::TimeSignatureTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004ef350` | `ftool::TimeSignatureTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004ef424` | `ftool::TimeSignatureTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::TimeSignatureTool::~TimeSignatureTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1004eda70` | `ftool::TimeSignatureTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004edd60` | `ftool::TimeSignatureTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004edd80` | `ftool::TimeSignatureTool::DoUpdateBeginHandler()` | method | `unknown_return_t` **slot** | none | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004edd9c` | `ftool::TimeSignatureTool::DoUpdateDoneHandler()` | method | `unknown_return_t` **slot** | none | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eddb8` | `ftool::TimeSignatureTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004ee1e0` | `ftool::TimeSignatureTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004ee2e0` | `ftool::TimeSignatureTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004ee7f0` | `ftool::TimeSignatureTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004ef350` | `ftool::TimeSignatureTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004ef424` | `ftool::TimeSignatureTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
 
 <a id="header"></a>
 

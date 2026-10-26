@@ -1,10 +1,14 @@
 # `fcdlg::FCLyricOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 22, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x1028f58a8`, 87 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -116,32 +120,32 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100642ab4` | `fcdlg::FCLyricOptionsPage::FCLyricOptionsPage()` | constructor | none | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100642b48` | `fcdlg::FCLyricOptionsPage::LoadLyricSettings()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100642d28` | `fcdlg::FCLyricOptionsPage::~FCLyricOptionsPage()` | destructor | none | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100642d84` | `fcdlg::FCLyricOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100642d88` | `fcdlg::FCLyricOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100642e64` | `fcdlg::FCLyricOptionsPage::OnClickSelectHyphenChar()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100642f14` | `fcdlg::FCLyricOptionsPage::OnClickSelectHyphenFont()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100642fc8` | `fcdlg::FCLyricOptionsPage::OnChangeHyphenStart()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100643048` | `fcdlg::FCLyricOptionsPage::OnClickWordExtensionsButton()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x1006431a8` | `fcdlg::FCLyricOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x1006431ac` | `fcdlg::FCLyricOptionsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x1006434a8` | `fcdlg::FCLyricOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x1006434cc` | `fcdlg::FCLyricOptionsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100643918` | `fcdlg::FCLyricOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100643930` | `fcdlg::FCLyricOptionsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100643b48` | `fcdlg::FCLyricOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100643b9c` | `fcdlg::FCLyricOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100643d44` | `fcdlg::FCLyricOptionsPage::LyricAlignToPopupIndex(int, LY_ALIGN)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100643dc4` | `fcdlg::FCLyricOptionsPage::LyricJustifyToPopupIndex(int, LY_JUSTIFY)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100643e44` | `fcdlg::FCLyricOptionsPage::EnableSmartHyphenControls()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100643ee8` | `fcdlg::FCLyricOptionsPage::UpdateHyphenFontControls()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x1006440f0` | `fcdlg::FCLyricOptionsPage::PopupIndexToLyricAlign(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x100644160` | `fcdlg::FCLyricOptionsPage::PopupIndexToLyricJustify(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
-| `0x1006441d0` | `fcdlg::FCLyricOptionsPage::OnClickSmartHyphenCB()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100642ab4` | `fcdlg::FCLyricOptionsPage::FCLyricOptionsPage()` | constructor | none | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100642b48` | `fcdlg::FCLyricOptionsPage::LoadLyricSettings()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100642d28` | `fcdlg::FCLyricOptionsPage::~FCLyricOptionsPage()` | destructor | none | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100642d84` | `fcdlg::FCLyricOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100642d88` | `fcdlg::FCLyricOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100642e64` | `fcdlg::FCLyricOptionsPage::OnClickSelectHyphenChar()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100642f14` | `fcdlg::FCLyricOptionsPage::OnClickSelectHyphenFont()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100642fc8` | `fcdlg::FCLyricOptionsPage::OnChangeHyphenStart()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100643048` | `fcdlg::FCLyricOptionsPage::OnClickWordExtensionsButton()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x1006431a8` | `fcdlg::FCLyricOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x1006431ac` | `fcdlg::FCLyricOptionsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x1006434a8` | `fcdlg::FCLyricOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x1006434cc` | `fcdlg::FCLyricOptionsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100643918` | `fcdlg::FCLyricOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100643930` | `fcdlg::FCLyricOptionsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100643b48` | `fcdlg::FCLyricOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100643b9c` | `fcdlg::FCLyricOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100643d44` | `fcdlg::FCLyricOptionsPage::LyricAlignToPopupIndex(int, LY_ALIGN)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100643dc4` | `fcdlg::FCLyricOptionsPage::LyricJustifyToPopupIndex(int, LY_JUSTIFY)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100643e44` | `fcdlg::FCLyricOptionsPage::EnableSmartHyphenControls()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100643ee8` | `fcdlg::FCLyricOptionsPage::UpdateHyphenFontControls()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x1006440f0` | `fcdlg::FCLyricOptionsPage::PopupIndexToLyricAlign(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x100644160` | `fcdlg::FCLyricOptionsPage::PopupIndexToLyricJustify(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
+| `0x1006441d0` | `fcdlg::FCLyricOptionsPage::OnClickSmartHyphenCB()` | method | `unknown_return_t` **slot** | none | [366](../../source-files/366-LyricsOptionsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:366` |
 
 <a id="header"></a>
 

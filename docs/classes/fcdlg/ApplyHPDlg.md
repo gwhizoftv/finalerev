@@ -1,10 +1,14 @@
 # `fcdlg::ApplyHPDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 19, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102904bf0`, 77 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::HumanPlaybackStyleBase` (public) | typeinfo |
@@ -100,29 +104,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10088a3b0` | `fcdlg::ApplyHPDlg::ApplyHPDlg(EWND)` | constructor | none | `a1` **slots** | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088a3e8` | `fcdlg::ApplyHPDlg::~ApplyHPDlg()` | destructor | none | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088a400` | `fcdlg::ApplyHPDlg::ShowWindow(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088a518` | `fcdlg::ApplyHPDlg::SetWindowPos()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088a5a8` | `fcdlg::ApplyHPDlg::SaveWindowPos()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088a600` | `fcdlg::ApplyHPDlg::SaveState()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088a6f4` | `fcdlg::ApplyHPDlg::UpdateCustomOptionsForClear()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088a7ac` | `fcdlg::ApplyHPDlg::SetupDialogState()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088a838` | `fcdlg::ApplyHPDlg::SetToSavedState()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088a8e0` | `fcdlg::ApplyHPDlg::SetSavedStateOptionsFromCustomStyle(HP_OPTIONS const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088a8ec` | `fcdlg::ApplyHPDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088a980` | `fcdlg::ApplyHPDlg::SetupAHPTypeRadios()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088aa44` | `fcdlg::ApplyHPDlg::OnPrefs()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088aab0` | `fcdlg::ApplyHPDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088ab4c` | `fcdlg::ApplyHPDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088ab50` | `fcdlg::ApplyHPDlg::OnApply()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088af44` | `fcdlg::ApplyHPDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088b00c` | `fcdlg::ApplyHPDlg::SetupDialog()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088b0c4` | `fcdlg::ApplyHPDlg::SetClearItemsFromOptions()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088b180` | `fcdlg::ApplyHPDlg::SetupSpecificElementsState(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
-| `0x10088b250` | `fcdlg::ApplyHPDlg::SetupClearItemsState(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10088a3b0` | `fcdlg::ApplyHPDlg::ApplyHPDlg(EWND)` | constructor | none | `a1` **slots** | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088a3e8` | `fcdlg::ApplyHPDlg::~ApplyHPDlg()` | destructor | none | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088a400` | `fcdlg::ApplyHPDlg::ShowWindow(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088a518` | `fcdlg::ApplyHPDlg::SetWindowPos()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088a5a8` | `fcdlg::ApplyHPDlg::SaveWindowPos()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088a600` | `fcdlg::ApplyHPDlg::SaveState()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088a6f4` | `fcdlg::ApplyHPDlg::UpdateCustomOptionsForClear()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088a7ac` | `fcdlg::ApplyHPDlg::SetupDialogState()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088a838` | `fcdlg::ApplyHPDlg::SetToSavedState()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088a8e0` | `fcdlg::ApplyHPDlg::SetSavedStateOptionsFromCustomStyle(HP_OPTIONS const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088a8ec` | `fcdlg::ApplyHPDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088a980` | `fcdlg::ApplyHPDlg::SetupAHPTypeRadios()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088aa44` | `fcdlg::ApplyHPDlg::OnPrefs()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088aab0` | `fcdlg::ApplyHPDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088ab4c` | `fcdlg::ApplyHPDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088ab50` | `fcdlg::ApplyHPDlg::OnApply()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088af44` | `fcdlg::ApplyHPDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088b00c` | `fcdlg::ApplyHPDlg::SetupDialog()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088b0c4` | `fcdlg::ApplyHPDlg::SetClearItemsFromOptions()` | method | `unknown_return_t` **slot** | none | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088b180` | `fcdlg::ApplyHPDlg::SetupSpecificElementsState(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
+| `0x10088b250` | `fcdlg::ApplyHPDlg::SetupClearItemsState(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [528](../../source-files/528-ApplyHumanPlaybackDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:528` |
 
 <a id="header"></a>
 

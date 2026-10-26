@@ -1,10 +1,14 @@
 # `FANSTUFF`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, constructor 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 420 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -52,21 +56,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a30a14` | `FANSTUFF::InitFontAnnotationDialog()` | method | `unknown_return_t` **slot** | none | [598](../../../source-files/598-FANDLG.CPP.md) |
-| `0x100a30e00` | `FANSTUFF::SetFontAnnotationDlgItems() const` | method | `unknown_return_t` **slot** | none | [598](../../../source-files/598-FANDLG.CPP.md) |
-| `0x100a313b0` | `FANSTUFF::CheckDependencies() const` | method | `unknown_return_t` **slot** | none | [598](../../../source-files/598-FANDLG.CPP.md) |
-| `0x100a31608` | `FANSTUFF::GetFontAnnotationDlgItems()` | method | `unknown_return_t` **slot** | none | [598](../../../source-files/598-FANDLG.CPP.md) |
-| `0x100a3178c` | `FANSTUFF::DoSaveFontAnnotation(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [598](../../../source-files/598-FANDLG.CPP.md) |
-| `0x100a31974` | `FANSTUFF::FontAnnotationHitTest(ECNTL, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [598](../../../source-files/598-FANDLG.CPP.md) |
-| `0x100a31dec` | `FANSTUFF::PaintEditFrameOffscreen(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [598](../../../source-files/598-FANDLG.CPP.md) |
-| `0x100a31ea0` | `FANSTUFF::PaintEditFrame(ECNTL, EDC)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [598](../../../source-files/598-FANDLG.CPP.md) |
-| `0x100a325d8` | `FANSTUFF::NewViewPercent(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [598](../../../source-files/598-FANDLG.CPP.md) |
-| `0x100a3266c` | `FANSTUFF::DoAutoAnnotation(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [598](../../../source-files/598-FANDLG.CPP.md) |
-| `0x100a32928` | `FANSTUFF::setNewSpinnerIndex(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [598](../../../source-files/598-FANDLG.CPP.md) |
-| `0x100a3296c` | `FANSTUFF::FANSTUFF()` | constructor | none | none | [598](../../../source-files/598-FANDLG.CPP.md) |
-| `0x100a32b60` | `FANSTUFF::~FANSTUFF()` | destructor | none | none | [598](../../../source-files/598-FANDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a30a14` | `FANSTUFF::InitFontAnnotationDialog()` | method | `unknown_return_t` **slot** | none | [598](../../../source-files/598-FANDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a30e00` | `FANSTUFF::SetFontAnnotationDlgItems() const` | method | `unknown_return_t` **slot** | none | [598](../../../source-files/598-FANDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a313b0` | `FANSTUFF::CheckDependencies() const` | method | `unknown_return_t` **slot** | none | [598](../../../source-files/598-FANDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a31608` | `FANSTUFF::GetFontAnnotationDlgItems()` | method | `unknown_return_t` **slot** | none | [598](../../../source-files/598-FANDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a3178c` | `FANSTUFF::DoSaveFontAnnotation(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [598](../../../source-files/598-FANDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a31974` | `FANSTUFF::FontAnnotationHitTest(ECNTL, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [598](../../../source-files/598-FANDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a31dec` | `FANSTUFF::PaintEditFrameOffscreen(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [598](../../../source-files/598-FANDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a31ea0` | `FANSTUFF::PaintEditFrame(ECNTL, EDC)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [598](../../../source-files/598-FANDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a325d8` | `FANSTUFF::NewViewPercent(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [598](../../../source-files/598-FANDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a3266c` | `FANSTUFF::DoAutoAnnotation(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [598](../../../source-files/598-FANDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32928` | `FANSTUFF::setNewSpinnerIndex(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [598](../../../source-files/598-FANDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a3296c` | `FANSTUFF::FANSTUFF()` | constructor | none | none | [598](../../../source-files/598-FANDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32b60` | `FANSTUFF::~FANSTUFF()` | destructor | none | none | [598](../../../source-files/598-FANDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:598` |
 
 ## Static members
 

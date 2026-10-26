@@ -1,10 +1,14 @@
 # `InstrumentDataDebugMacView`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 32 bytes (allocation) | `operator new(32)` before its constructor |
 | Polymorphic | yes: vtable `0x1028fb1f8`, 5 slots in its first group | decoded vtable |
 | Base classes | `InstrumentDataDebugView` (public) | typeinfo |
@@ -28,13 +32,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006fb7c4` | `InstrumentDataDebugMacView::InstrumentDataDebugMacView()` | constructor | none | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1006fb830` | `InstrumentDataDebugMacView::~InstrumentDataDebugMacView()` | destructor | none | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1006fb848` | `InstrumentDataDebugMacView::RunModal()` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1006fb8e0` | `InstrumentDataDebugMacView::SetInstrument(FCInstrumentData const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x1006fbd1c` | `InstrumentDataDebugMacView::AddInstrumentToMenu(FinString const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006fb7c4` | `InstrumentDataDebugMacView::InstrumentDataDebugMacView()` | constructor | none | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1006fb830` | `InstrumentDataDebugMacView::~InstrumentDataDebugMacView()` | destructor | none | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1006fb848` | `InstrumentDataDebugMacView::RunModal()` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1006fb8e0` | `InstrumentDataDebugMacView::SetInstrument(FCInstrumentData const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x1006fbd1c` | `InstrumentDataDebugMacView::AddInstrumentToMenu(FinString const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
 
 <a id="header"></a>
 

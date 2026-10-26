@@ -1,10 +1,14 @@
 # `LIBFILE`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, constructor 3, method 3, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 272 bytes (allocation) | `operator new(272)` before its constructor |
 | Polymorphic | yes: vtable `0x1028cf528`, 15 slots in its first group | decoded vtable |
 | Base classes | `ENIGMAFILE` (public) | typeinfo |
@@ -55,15 +59,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000767d0` | `LIBFILE::~LIBFILE()` | destructor | none | none | [27](../../../source-files/027-MusView.mm.md) |
-| `0x10007d0cc` | `LIBFILE::LIBFILE()` | constructor | none | none | [27](../../../source-files/027-MusView.mm.md) |
-| `0x1003a8fe8` | `LIBFILE::LIBFILE(LIBFILE const&)` | constructor | none | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x1003a9320` | `LIBFILE::operator=(LIBFILE const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x1003a94e8` | `LIBFILE::GetIncident(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x1003a959c` | `LIBFILE::ResetIncident(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x1003af3a4` | `LIBFILE::ProcessFont(EFONTINFO const&, FinString const&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000767d0` | `LIBFILE::~LIBFILE()` | destructor | none | none | [27](../../../source-files/027-MusView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:27` |
+| `0x10007d0cc` | `LIBFILE::LIBFILE()` | constructor | none | none | [27](../../../source-files/027-MusView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:27` |
+| `0x1003a8fe8` | `LIBFILE::LIBFILE(LIBFILE const&)` | constructor | none | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x1003a9320` | `LIBFILE::operator=(LIBFILE const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x1003a94e8` | `LIBFILE::GetIncident(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x1003a959c` | `LIBFILE::ResetIncident(short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x1003af3a4` | `LIBFILE::ProcessFont(EFONTINFO const&, FinString const&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
 
 <a id="header"></a>
 

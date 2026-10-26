@@ -1,10 +1,14 @@
 # `LY_SYLL_POS_STYLE`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 6 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,14 +30,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007a91a8` | `LY_SYLL_POS_STYLE::GetLySyllPosStyleSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007a91ec` | `LY_SYLL_POS_STYLE::SetAlign(LY_SYLL_POS_STYLE*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007a9244` | `LY_SYLL_POS_STYLE::SetJustify(LY_SYLL_POS_STYLE*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007a929c` | `LY_SYLL_POS_STYLE::SetOn(LY_SYLL_POS_STYLE*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007a92ac` | `LY_SYLL_POS_STYLE::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007a943c` | `LY_SYLL_POS_STYLE::AddToMarkup(MarkupElement&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007a91a8` | `LY_SYLL_POS_STYLE::GetLySyllPosStyleSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007a91ec` | `LY_SYLL_POS_STYLE::SetAlign(LY_SYLL_POS_STYLE*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007a9244` | `LY_SYLL_POS_STYLE::SetJustify(LY_SYLL_POS_STYLE*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007a929c` | `LY_SYLL_POS_STYLE::SetOn(LY_SYLL_POS_STYLE*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007a92ac` | `LY_SYLL_POS_STYLE::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007a943c` | `LY_SYLL_POS_STYLE::AddToMarkup(MarkupElement&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
 
 ## Static members
 

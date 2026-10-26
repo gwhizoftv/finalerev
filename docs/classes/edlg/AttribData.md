@@ -1,10 +1,14 @@
 # `edlg::AttribData`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 2, constructor 1, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 529 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -43,12 +47,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a74cf8` | `edlg::AttribData::SetGraphicPathAndType(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a74eac` | `edlg::AttribData::EnableAttributeControls(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a76d34` | `edlg::AttribData::AttribData()` | constructor | none | none | [610](../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a76e64` | `edlg::AttribData::~AttribData()` | destructor | none | none | [610](../../source-files/610-TabAlterMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a74cf8` | `edlg::AttribData::SetGraphicPathAndType(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a74eac` | `edlg::AttribData::EnableAttributeControls(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a76d34` | `edlg::AttribData::AttribData()` | constructor | none | none | [610](../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a76e64` | `edlg::AttribData::~AttribData()` | destructor | none | none | [610](../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:610` |
 
 <a id="header"></a>
 

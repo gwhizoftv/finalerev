@@ -1,5 +1,7 @@
 # EdbNote.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 490 of 635 · previous: [MASSEDIT.CPP](489-MASSEDIT.CPP.md) · next: [TieSpec.cpp](491-TieSpec.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 7 (7 names) |
 | Static initializer | `__GLOBAL__sub_I_EdbNote.CPP` at `0x1008129bc`, 132 bytes |
 | Types | static initializer 1, constructor 1, destructor 5 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 7 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 6, file-local 1 |
 | Main owners | `escrb::FinNoteList` 2, `escrb::FinBeatList` 2, `escrb::NoteKey` 2, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,15 +26,15 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1008128a4` | 56 | destructor | hidden | `escrb::FinNoteList::~FinNoteList()` | none (destructor) | none |
-| `0x1008128dc` | 56 | destructor | hidden | `escrb::FinBeatList::~FinBeatList()` | none (destructor) | none |
-| `0x100812914` | 44 | destructor | hidden | `escrb::NoteKey::~NoteKey()` | none (destructor) | none |
-| `0x100812940` | 12 | constructor | hidden | `escrb::NoteKey::NoteKey()` | none (constructor) | none |
-| `0x10081294c` | 56 | destructor | hidden | `escrb::FinNoteList::~FinNoteList()` | none (destructor) | none |
-| `0x100812984` | 56 | destructor | hidden | `escrb::FinBeatList::~FinBeatList()` | none (destructor) | none |
-| `0x1008129bc` | 132 | static initializer | file-local | `__GLOBAL__sub_I_EdbNote.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008128a4` | 56 | destructor | hidden | `escrb::FinNoteList::~FinNoteList()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:490` |
+| `0x1008128dc` | 56 | destructor | hidden | `escrb::FinBeatList::~FinBeatList()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:490` |
+| `0x100812914` | 44 | destructor | hidden | `escrb::NoteKey::~NoteKey()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:490` |
+| `0x100812940` | 12 | constructor | hidden | `escrb::NoteKey::NoteKey()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:490` |
+| `0x10081294c` | 56 | destructor | hidden | `escrb::FinNoteList::~FinNoteList()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:490` |
+| `0x100812984` | 56 | destructor | hidden | `escrb::FinBeatList::~FinBeatList()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:490` |
+| `0x1008129bc` | 132 | static initializer | file-local | `__GLOBAL__sub_I_EdbNote.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:490` |
 
 ## Data in binary order
 

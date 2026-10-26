@@ -1,10 +1,14 @@
 # `RealizedDocumentFont`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e9050`, 8 slots in its first group | decoded vtable |
 | Base classes | `std::__1::enable_shared_from_this<RealizedDocumentFont>` (public, offset 8) | typeinfo |
@@ -31,19 +35,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004254c8` | `RealizedDocumentFont::createRealizedDocumentFont(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [237](../../../source-files/237-InfoExpression.cpp.md) |
-| `0x1004255cc` | `RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)` | constructor | none | `a1` **slots** | [237](../../../source-files/237-InfoExpression.cpp.md) |
-| `0x1004257b8` | `RealizedDocumentFont::onFontChanged(EFontIndex)` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../../source-files/237-InfoExpression.cpp.md) |
-| `0x100425800` | `RealizedDocumentFont::onRawCharGlyphInfoInvalid()` | method | `unknown_return_t` **slot** | none | [237](../../../source-files/237-InfoExpression.cpp.md) |
-| `0x100425870` | `RealizedDocumentFont::~RealizedDocumentFont()` | destructor | none | none | [237](../../../source-files/237-InfoExpression.cpp.md) |
-| `0x100425924` | `RealizedDocumentFont::init()` | method | `unknown_return_t` **slot** | none | [237](../../../source-files/237-InfoExpression.cpp.md) |
-| `0x100425a7c` | `RealizedDocumentFont::getCharGlyphInfo(SymbolID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../../source-files/237-InfoExpression.cpp.md) |
-| `0x100425c6c` | `RealizedDocumentFont::realizeInstalledFont()` | method | `unknown_return_t` **slot** | none | [237](../../../source-files/237-InfoExpression.cpp.md) |
-| `0x100425d54` | `RealizedDocumentFont::getCodePointForSymbolID(SymbolID) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../../source-files/237-InfoExpression.cpp.md) |
-| `0x100425d5c` | `RealizedDocumentFont::getRawCharGlyphInfo(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../../source-files/237-InfoExpression.cpp.md) |
-| `0x100425e1c` | `RealizedDocumentFont::createNewCharGlyphInfo(SymbolID) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../../source-files/237-InfoExpression.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004254c8` | `RealizedDocumentFont::createRealizedDocumentFont(EFontIndex, std::__1::weak_ptr<DocumentFontContext> const&, std::__1::shared_ptr<RealizedInstalledFontManager> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [237](../../../source-files/237-InfoExpression.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x1004255cc` | `RealizedDocumentFont::RealizedDocumentFont(RealizedDocumentFont::ProtectedConstructionParams)` | constructor | none | `a1` **slots** | [237](../../../source-files/237-InfoExpression.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x1004257b8` | `RealizedDocumentFont::onFontChanged(EFontIndex)` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../../source-files/237-InfoExpression.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x100425800` | `RealizedDocumentFont::onRawCharGlyphInfoInvalid()` | method | `unknown_return_t` **slot** | none | [237](../../../source-files/237-InfoExpression.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x100425870` | `RealizedDocumentFont::~RealizedDocumentFont()` | destructor | none | none | [237](../../../source-files/237-InfoExpression.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x100425924` | `RealizedDocumentFont::init()` | method | `unknown_return_t` **slot** | none | [237](../../../source-files/237-InfoExpression.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x100425a7c` | `RealizedDocumentFont::getCharGlyphInfo(SymbolID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../../source-files/237-InfoExpression.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x100425c6c` | `RealizedDocumentFont::realizeInstalledFont()` | method | `unknown_return_t` **slot** | none | [237](../../../source-files/237-InfoExpression.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x100425d54` | `RealizedDocumentFont::getCodePointForSymbolID(SymbolID) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../../source-files/237-InfoExpression.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x100425d5c` | `RealizedDocumentFont::getRawCharGlyphInfo(unsigned int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../../source-files/237-InfoExpression.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:237` |
+| `0x100425e1c` | `RealizedDocumentFont::createNewCharGlyphInfo(SymbolID) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [237](../../../source-files/237-InfoExpression.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:237` |
 
 <a id="header"></a>
 

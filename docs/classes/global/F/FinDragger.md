@@ -1,10 +1,14 @@
 # `FinDragger`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, destructor 3, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 209 bytes | |
 | Polymorphic | yes: vtable `0x1029003b0`, 13 slots in its first group | decoded vtable |
 | Base classes | `FinTrackMouse` (public) | typeinfo |
@@ -55,31 +59,31 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100415234` | `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x1007be37c` | `FinDragger::FinDragger()` | constructor | none | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007be474` | `FinDragger::FinDragger(ECNTL, double)` | constructor | none | `a1`, `a2` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007be4fc` | `FinDragger::~FinDragger()` | destructor | none | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007be574` | `FinDragger::InitDragger()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007be620` | `FinDragger::SetUpdateToEntireBitmap()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007be658` | `FinDragger::NeedsInitialBackgroundDrawn()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007be660` | `FinDragger::DrawInitialBackground(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007be7c0` | `FinDragger::StartDrag()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007be7fc` | `FinDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007be830` | `FinDragger::TrackCallBack()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007be98c` | `FinDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007be9e4` | `FinDragger::ClearUpdateList()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007be9f4` | `FinDragger::EndDrag()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bea30` | `FinDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bea78` | `FinDragger::DrawFinalBackground()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bebe0` | `FinDragger::Update()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bec9c` | `FinDragger::DrawBackground(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bed04` | `FinDragger::Show()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bed08` | `FinDragger::AddToUpdateList(EHRECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bed10` | `FinDragger::AddToUpdateList(Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bed18` | `FinDragger::AppendUpdateList(UpdateRectList const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
-| `0x1007bed98` | `FinDragger::CopyUpdateList(UpdateRectList const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100415234` | `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x1007be37c` | `FinDragger::FinDragger()` | constructor | none | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007be474` | `FinDragger::FinDragger(ECNTL, double)` | constructor | none | `a1`, `a2` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007be4fc` | `FinDragger::~FinDragger()` | destructor | none | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007be574` | `FinDragger::InitDragger()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007be620` | `FinDragger::SetUpdateToEntireBitmap()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007be658` | `FinDragger::NeedsInitialBackgroundDrawn()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007be660` | `FinDragger::DrawInitialBackground(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007be7c0` | `FinDragger::StartDrag()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007be7fc` | `FinDragger::UpdateStartDrag()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007be830` | `FinDragger::TrackCallBack()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007be98c` | `FinDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007be9e4` | `FinDragger::ClearUpdateList()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007be9f4` | `FinDragger::EndDrag()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bea30` | `FinDragger::UpdateEndDrag()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bea78` | `FinDragger::DrawFinalBackground()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bebe0` | `FinDragger::Update()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bec9c` | `FinDragger::DrawBackground(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bed04` | `FinDragger::Show()` | method | `unknown_return_t` **slot** | none | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bed08` | `FinDragger::AddToUpdateList(EHRECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bed10` | `FinDragger::AddToUpdateList(Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bed18` | `FinDragger::AppendUpdateList(UpdateRectList const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
+| `0x1007bed98` | `FinDragger::CopyUpdateList(UpdateRectList const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:468` |
 
 <a id="header"></a>
 

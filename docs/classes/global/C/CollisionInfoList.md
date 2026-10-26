@@ -1,10 +1,14 @@
 # `CollisionInfoList`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d7e00`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<CollisionInfo>` (public) | typeinfo |
@@ -26,17 +30,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001a6988` | `CollisionInfoList::ProcessLyricCollisions()` | method | `unknown_return_t` **slot** | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a6ad0` | `CollisionInfoList::ProcessEntryCollisions(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a70f8` | `CollisionInfoList::ProcessBeatCollisions(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a73d8` | `CollisionInfoList::ComputeAllotWidth(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a7580` | `CollisionInfoList::~CollisionInfoList()` | destructor | none | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a9490` | `CollisionInfoList::ProcessSingleEntryLyricCollision(short, short, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a997c` | `CollisionInfoList::LyricCollisionProcessLeftEncroach(short, short, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a9e04` | `CollisionInfoList::FloatLyricHorizontally(short, int, Efix32BoundRect&, LYRICBOUNDRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a9fb4` | `CollisionInfoList::LyricCollisionProcessRightEncroach(short, short, short, short&, bool, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001a6988` | `CollisionInfoList::ProcessLyricCollisions()` | method | `unknown_return_t` **slot** | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a6ad0` | `CollisionInfoList::ProcessEntryCollisions(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a70f8` | `CollisionInfoList::ProcessBeatCollisions(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a73d8` | `CollisionInfoList::ComputeAllotWidth(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a7580` | `CollisionInfoList::~CollisionInfoList()` | destructor | none | none | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a9490` | `CollisionInfoList::ProcessSingleEntryLyricCollision(short, short, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a997c` | `CollisionInfoList::LyricCollisionProcessLeftEncroach(short, short, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a9e04` | `CollisionInfoList::FloatLyricHorizontally(short, int, Efix32BoundRect&, LYRICBOUNDRECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a9fb4` | `CollisionInfoList::LyricCollisionProcessRightEncroach(short, short, short, short&, bool, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [91](../../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:91` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `CSfntCmapFmtZeroSubtable`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 280 bytes (allocation) | `operator new(280)` before its constructor |
 | Polymorphic | yes: vtable `0x1028e9658`, 8 slots in its first group | decoded vtable |
 | Base classes | `CSfntCmapSubtable` (public) | typeinfo |
@@ -31,16 +35,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10042d0fc` | `CSfntCmapFmtZeroSubtable::CSfntCmapFmtZeroSubtable(unsigned short, unsigned short)` | constructor | none | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042d13c` | `CSfntCmapFmtZeroSubtable::~CSfntCmapFmtZeroSubtable()` | destructor | none | none | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042d154` | `CSfntCmapFmtZeroSubtable::FindMappedGlyphIndex(unsigned short, unsigned short, unsigned short, unsigned short&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042d1a8` | `CSfntCmapFmtZeroSubtable::ReadFromStream(CStream*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042d23c` | `CSfntCmapFmtZeroSubtable::MapCharsToGlyphs(std::__1::vector<unsigned char, std::__1::allocator<unsigned char>> const&, std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042d350` | `CSfntCmapFmtZeroSubtable::MapCharsToGlyphs(std::__1::vector<unsigned short, std::__1::allocator<unsigned short>> const&, std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042d358` | `CSfntCmapFmtZeroSubtable::MapCharsToGlyphs(std::__1::set<unsigned short, std::__1::less<unsigned short>, std::__1::allocator<unsigned short>> const&, std::__1::set<unsigned short, std::__1::less<unsigned short>, std::__1::allocator<unsigned short>>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042d458` | `CSfntCmapFmtZeroSubtable::DumpTable()` | method | `unknown_return_t` **slot** | none | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10042d0fc` | `CSfntCmapFmtZeroSubtable::CSfntCmapFmtZeroSubtable(unsigned short, unsigned short)` | constructor | none | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042d13c` | `CSfntCmapFmtZeroSubtable::~CSfntCmapFmtZeroSubtable()` | destructor | none | none | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042d154` | `CSfntCmapFmtZeroSubtable::FindMappedGlyphIndex(unsigned short, unsigned short, unsigned short, unsigned short&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042d1a8` | `CSfntCmapFmtZeroSubtable::ReadFromStream(CStream*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042d23c` | `CSfntCmapFmtZeroSubtable::MapCharsToGlyphs(std::__1::vector<unsigned char, std::__1::allocator<unsigned char>> const&, std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042d350` | `CSfntCmapFmtZeroSubtable::MapCharsToGlyphs(std::__1::vector<unsigned short, std::__1::allocator<unsigned short>> const&, std::__1::vector<unsigned short, std::__1::allocator<unsigned short>>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042d358` | `CSfntCmapFmtZeroSubtable::MapCharsToGlyphs(std::__1::set<unsigned short, std::__1::less<unsigned short>, std::__1::allocator<unsigned short>> const&, std::__1::set<unsigned short, std::__1::less<unsigned short>, std::__1::allocator<unsigned short>>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042d458` | `CSfntCmapFmtZeroSubtable::DumpTable()` | method | `unknown_return_t` **slot** | none | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
 
 <a id="header"></a>
 

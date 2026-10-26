@@ -1,10 +1,14 @@
 # `FinVersion`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 21 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,13 +33,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001b8068` | `FinVersion::FinVersion(unsigned int)` | constructor | none | `a1` **slots** | [94](../../../source-files/094-ClefEnumMarkup.cpp.md) |
-| `0x1001b80b4` | `FinVersion::GetEVERSION() const` | method | `unknown_return_t` **slot** | none | [94](../../../source-files/094-ClefEnumMarkup.cpp.md) |
-| `0x1001b8114` | `FinVersion::GetAppMajorVersionStr()` | method | `unknown_return_t` **slot** | none | [94](../../../source-files/094-ClefEnumMarkup.cpp.md) |
-| `0x1008a39d0` | `FinVersion::ConvertFromEFinVersion(EFinVersion const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a3a0c` | `FinVersion::ConvertToEFinVersion(EFinVersion&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001b8068` | `FinVersion::FinVersion(unsigned int)` | constructor | none | `a1` **slots** | [94](../../../source-files/094-ClefEnumMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:94` |
+| `0x1001b80b4` | `FinVersion::GetEVERSION() const` | method | `unknown_return_t` **slot** | none | [94](../../../source-files/094-ClefEnumMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:94` |
+| `0x1001b8114` | `FinVersion::GetAppMajorVersionStr()` | method | `unknown_return_t` **slot** | none | [94](../../../source-files/094-ClefEnumMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:94` |
+| `0x1008a39d0` | `FinVersion::ConvertFromEFinVersion(EFinVersion const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a3a0c` | `FinVersion::ConvertToEFinVersion(EFinVersion&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
 
 <a id="header"></a>
 

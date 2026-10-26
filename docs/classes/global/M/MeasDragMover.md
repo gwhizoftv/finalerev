@@ -1,10 +1,14 @@
 # `MeasDragMover`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 223 bytes | |
 | Polymorphic | yes: vtable `0x1028efac8`, 6 slots in its first group | decoded vtable |
 | Base classes | `FinTrackMouse` (public) | typeinfo |
@@ -40,12 +44,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100554b6c` | `MeasDragMover::ComputeDropPoint(FINREGION const&, EHPOINT const&, FINMUSICPOINT&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [307](../../../source-files/307-PAIRIMT.CPP.md) |
-| `0x100554c08` | `MeasDragMover::~MeasDragMover()` | destructor | none | none | [307](../../../source-files/307-PAIRIMT.CPP.md) |
-| `0x100555790` | `MeasDragMover::TrackCallBack()` | method | `unknown_return_t` **slot** | none | [307](../../../source-files/307-PAIRIMT.CPP.md) |
-| `0x100557e3c` | `MeasDragMover::MeasDragMover()` | constructor | none | none | [307](../../../source-files/307-PAIRIMT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100554b6c` | `MeasDragMover::ComputeDropPoint(FINREGION const&, EHPOINT const&, FINMUSICPOINT&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [307](../../../source-files/307-PAIRIMT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:307` |
+| `0x100554c08` | `MeasDragMover::~MeasDragMover()` | destructor | none | none | [307](../../../source-files/307-PAIRIMT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:307` |
+| `0x100555790` | `MeasDragMover::TrackCallBack()` | method | `unknown_return_t` **slot** | none | [307](../../../source-files/307-PAIRIMT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:307` |
+| `0x100557e3c` | `MeasDragMover::MeasDragMover()` | constructor | none | none | [307](../../../source-files/307-PAIRIMT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:307` |
 
 <a id="header"></a>
 

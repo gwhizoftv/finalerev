@@ -1,10 +1,14 @@
 # `METASHAPE`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028ffff8`, 4 slots in its first group | decoded vtable |
 | Base classes | `METATOOL` (public) | typeinfo |
@@ -27,25 +31,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007a4514` | `METASHAPE::GetMetaShapeSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [461](../../../source-files/461-MetaShapeMarkup.cpp.md) |
-| `0x1007a4558` | `METASHAPE::SetToolID(METASHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [461](../../../source-files/461-MetaShapeMarkup.cpp.md) |
-| `0x1007a45c8` | `METASHAPE::SetLineID(METASHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [461](../../../source-files/461-MetaShapeMarkup.cpp.md) |
-| `0x1007a45f4` | `METASHAPE::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [461](../../../source-files/461-MetaShapeMarkup.cpp.md) |
-| `0x1007a4730` | `METASHAPE::CreateMetaShape(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [461](../../../source-files/461-MetaShapeMarkup.cpp.md) |
-| `0x1007a4848` | `METASHAPE::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [461](../../../source-files/461-MetaShapeMarkup.cpp.md) |
-| `0x1007a48b0` | `METASHAPE::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [461](../../../source-files/461-MetaShapeMarkup.cpp.md) |
-| `0x1007afed8` | `METASHAPE::METASHAPE()` | constructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007afeec` | `METASHAPE::~METASHAPE()` | destructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007afef4` | `METASHAPE::LoadMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007aff08` | `METASHAPE::SaveMetaToolRecord(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007aff94` | `METASHAPE::MetaShapeToFinToolID(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007affbc` | `METASHAPE::FinToMetaShapeToolID(ftool::FINTOOLID) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b008c` | `METASHAPE::DeleteMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b00ec` | `METASHAPE::SearchForMetaTool(bool, ftool::FINTOOLID, unsigned short, unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b0220` | `METASHAPE::SwapLineIDs(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
-| `0x1007b02ec` | `METASHAPE::DeleteLineID(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007a4514` | `METASHAPE::GetMetaShapeSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [461](../../../source-files/461-MetaShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:461` |
+| `0x1007a4558` | `METASHAPE::SetToolID(METASHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [461](../../../source-files/461-MetaShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:461` |
+| `0x1007a45c8` | `METASHAPE::SetLineID(METASHAPE&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [461](../../../source-files/461-MetaShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:461` |
+| `0x1007a45f4` | `METASHAPE::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [461](../../../source-files/461-MetaShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:461` |
+| `0x1007a4730` | `METASHAPE::CreateMetaShape(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [461](../../../source-files/461-MetaShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:461` |
+| `0x1007a4848` | `METASHAPE::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [461](../../../source-files/461-MetaShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:461` |
+| `0x1007a48b0` | `METASHAPE::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [461](../../../source-files/461-MetaShapeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:461` |
+| `0x1007afed8` | `METASHAPE::METASHAPE()` | constructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007afeec` | `METASHAPE::~METASHAPE()` | destructor | none | none | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007afef4` | `METASHAPE::LoadMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007aff08` | `METASHAPE::SaveMetaToolRecord(unsigned short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007aff94` | `METASHAPE::MetaShapeToFinToolID(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007affbc` | `METASHAPE::FinToMetaShapeToolID(ftool::FINTOOLID) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b008c` | `METASHAPE::DeleteMetaToolRecord(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b00ec` | `METASHAPE::SearchForMetaTool(bool, ftool::FINTOOLID, unsigned short, unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b0220` | `METASHAPE::SwapLineIDs(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
+| `0x1007b02ec` | `METASHAPE::DeleteLineID(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [464](../../../source-files/464-StemAdjustMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:464` |
 
 ## Static members
 

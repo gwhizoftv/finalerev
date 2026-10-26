@@ -1,5 +1,7 @@
 # TXDESDLG.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 551 of 635 · previous: [juce_core.mm](550-juce_core.mm.md) · next: [AcciAmountMarkup.cpp](552-AcciAmountMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 2 (2 names) |
 | Static initializer | `__GLOBAL__sub_I_TXDESDLG.CPP` at `0x10090e388`, 592 bytes |
 | Types | static initializer 1, namespace function 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 2 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 1, file-local 1 |
 | Main owners | `ftool::expr_tool` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,10 +26,10 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10090e2d0` | 184 | namespace function | hidden | `ftool::expr_tool::ExprDesignDialog(EWND, TextExpression&, ShapeExpression&, bool&, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `TextExpression&`<br>3. `ShapeExpression&`<br>4. `bool&`<br>5. `short` |
-| `0x10090e388` | 592 | static initializer | file-local | `__GLOBAL__sub_I_TXDESDLG.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10090e2d0` | 184 | namespace function | hidden | `ftool::expr_tool::ExprDesignDialog(EWND, TextExpression&, ShapeExpression&, bool&, short)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `TextExpression&`<br>3. `ShapeExpression&`<br>4. `bool&`<br>5. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:551` |
+| `0x10090e388` | 592 | static initializer | file-local | `__GLOBAL__sub_I_TXDESDLG.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:551` |
 
 ## Data in binary order
 

@@ -1,5 +1,7 @@
 # WizardTempo.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 339 of 635 · previous: [HyperContDataDlg.cpp](338-HyperContDataDlg.cpp.md) · next: [MetaStaffStyleMarkup.cpp](340-MetaStaffStyleMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 43 (45 names) |
 | Static initializer | `__GLOBAL__sub_I_WizardTempo.cpp` at `0x1005f002c`, 596 bytes |
 | Types | static initializer 1, constructor 5, destructor 5, method 22, qualified function 2, C function 8 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 66 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 34, file-local 9 |
 | Main owners | `WizardTempo` 11, (unqualified) 9, `EPSGraphic` 9, `GeneralPrefsData2008` 5, `WizardTempo::DefaultCategoryFontInfo` 4 |
 | Cold parts at the end of the code | 23 (828 bytes) |
@@ -22,81 +26,81 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1005ebb40` | 500 | method | hidden | `GeneralPrefsData::LoadData(EDataSpec const&, EDataBuf&)` | — | 1. `EDataSpec const&`<br>2. `EDataBuf&` |
-| `0x1005ebd34` | 676 | method | hidden | `GeneralPrefsData::SaveData(EDataSpec const&, EDataBuf const&) const` | — | 1. `EDataSpec const&`<br>2. `EDataBuf const&`<br>qualifier `const` |
-| `0x1005ebfd8` | 64 | constructor | hidden | `GeneralPrefsData::GeneralPrefsData(EDataID const&, FinVersion const&)` | none (constructor) | 1. `EDataID const&`<br>2. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
-| `0x1005ec018` | 428 | method | hidden | `GeneralPrefsData2008::LoadData(EDataSpec const&, EDataBuf&)` | — | 1. `EDataSpec const&`<br>2. `EDataBuf&` |
-| `0x1005ec1c4` | 576 | method | hidden | `GeneralPrefsData2008::SaveData(EDataSpec const&, EDataBuf const&) const` | — | 1. `EDataSpec const&`<br>2. `EDataBuf const&`<br>qualifier `const` |
-| `0x1005ec404` | 64 | constructor | hidden | `GeneralPrefsData2008::GeneralPrefsData2008(EDataID const&, FinVersion const&)` | none (constructor) | 1. `EDataID const&`<br>2. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
-| `0x1005ec444` | 3,924 | qualified function | hidden | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void*`<br>3. `int const&`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
-| `0x1005ed398` | 4,344 | qualified function | hidden | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void const*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
-| `0x1005ee490` | 4 | destructor | hidden | `GeneralPrefsData2008::~GeneralPrefsData2008()`<br>also `GeneralPrefsData::~GeneralPrefsData()` | none (destructor) | none |
-| `0x1005ee494` | 20 | destructor | hidden | `GeneralPrefsData2008::~GeneralPrefsData2008()`<br>also `GeneralPrefsData::~GeneralPrefsData()` | none (destructor) | none |
-| `0x1005ee4a8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x1005ee4b8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x1005ee4c8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x1005ee4d0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x1005ee4d8` | 44 | constructor | hidden | `EPSGraphic::EPSGraphic(TGRAPHIC const&, XFile&, short, short, GraphicID const*, GraphicGroup*)` | none (constructor) | 1. `TGRAPHIC const&`<br>2. `XFile&`<br>3. `short`<br>4. `short`<br>5. `GraphicID const*`<br>6. `GraphicGroup*` |
-| `0x1005ee504` | 80 | destructor | hidden | `EPSGraphic::~EPSGraphic()` | none (destructor) | none |
-| `0x1005ee554` | 4 | destructor | hidden | `EPSGraphic::~EPSGraphic()` | none (destructor) | none |
-| `0x1005ee558` | 20 | destructor | hidden | `EPSGraphic::~EPSGraphic()` | none (destructor) | none |
-| `0x1005ee56c` | 64 | method | hidden | `EPSGraphic::SetDeviceRect(EHRECT const&)` | — | 1. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) |
-| `0x1005ee5ac` | 1,100 | method | hidden | `EPSGraphic::IXGraphic(EHPOINT const&)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
-| `0x1005ee9f8` | 340 | method | hidden | `EPSGraphic::DrawGraphic(int, int, int, int) const` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `int`<br>qualifier `const` |
-| `0x1005eeb4c` | 184 | method | hidden | `EPSGraphic::SyncPreview()` | — | none |
-| `0x1005eec04` | 16 | method | hidden | `EPSGraphic::IsTypeInLineage(ReportObjectType) const` | — | 1. `ReportObjectType`<br>qualifier `const` |
-| `0x1005eec14` | 52 | constructor | hidden | `WizardTempo::WizardTempo()` | none (constructor) | none |
-| `0x1005eec48` | 36 | method | hidden | `WizardTempo::IsInRange() const` | — | none<br>qualifier `const` |
-| `0x1005eec6c` | 8 | method | hidden | `WizardTempo::GetBaseNotePosition() const` | — | none<br>qualifier `const` |
-| `0x1005eec74` | 44 | method | hidden | `WizardTempo::SetBaseNoteByPos(int)` | — | 1. `int` |
-| `0x1005eeca0` | 400 | method | hidden | `WizardTempo::GetDotFirstOffsetTrackingForTextWithFontSize(short)` | — | 1. `short` |
-| `0x1005eee30` | 216 | constructor | hidden | `WizardTempo::DefaultCategoryFontInfo::DefaultCategoryFontInfo(bool)` | none (constructor) | 1. `bool` |
-| `0x1005eef08` | 520 | method | hidden | `WizardTempo::DefaultCategoryFontInfo::initUsingSMuFL(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
-| `0x1005ef110` | 724 | method | hidden | `WizardTempo::DefaultCategoryFontInfo::initUsingLegacy(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) |
-| `0x1005ef3e4` | 556 | method | hidden | `WizardTempo::DefaultCategoryFontInfo::getBaseNoteString(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x1005ef610` | 724 | method | hidden | `WizardTempo::BuildExpressionStringSMuFL(WizardTempo::DefaultCategoryFontInfo const&) const` | — | 1. `WizardTempo::DefaultCategoryFontInfo const&`<br>qualifier `const` |
-| `0x1005ef8e4` | 752 | method | hidden | `WizardTempo::BuildExpressionString(WizardTempo::DefaultCategoryFontInfo const&) const` | — | 1. `WizardTempo::DefaultCategoryFontInfo const&`<br>qualifier `const` |
-| `0x1005efbd4` | 536 | method | hidden | `WizardTempo::SetupTempoInDoc() const` | — | none<br>qualifier `const` |
-| `0x1005efdec` | 336 | method | hidden | `WizardTempo::SetupTempoTextExpression(FinUString const&) const` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>qualifier `const` |
-| `0x1005eff3c` | 124 | method | hidden | `WizardTempo::SetupExprAssignment(unsigned short, MarkingCategory const&) const` | — | 1. `unsigned short`<br>2. `MarkingCategory const&`<br>qualifier `const` |
-| `0x1005effb8` | 68 | method | hidden | `WizardTempo::SetupExprAlignment(TextExpression&, MarkingCategory const&) const` | — | 1. `TextExpression&`<br>2. `MarkingCategory const&`<br>qualifier `const` |
-| `0x1005efffc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x1005f000c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x1005f001c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x1005f0024` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x1005f002c` | 596 | static initializer | file-local | `__GLOBAL__sub_I_WizardTempo.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005ebb40` | 500 | method | hidden | `GeneralPrefsData::LoadData(EDataSpec const&, EDataBuf&)` | — | 1. `EDataSpec const&`<br>2. `EDataBuf&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ebd34` | 676 | method | hidden | `GeneralPrefsData::SaveData(EDataSpec const&, EDataBuf const&) const` | — | 1. `EDataSpec const&`<br>2. `EDataBuf const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ebfd8` | 64 | constructor | hidden | `GeneralPrefsData::GeneralPrefsData(EDataID const&, FinVersion const&)` | none (constructor) | 1. `EDataID const&`<br>2. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ec018` | 428 | method | hidden | `GeneralPrefsData2008::LoadData(EDataSpec const&, EDataBuf&)` | — | 1. `EDataSpec const&`<br>2. `EDataBuf&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ec1c4` | 576 | method | hidden | `GeneralPrefsData2008::SaveData(EDataSpec const&, EDataBuf const&) const` | — | 1. `EDataSpec const&`<br>2. `EDataBuf const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ec404` | 64 | constructor | hidden | `GeneralPrefsData2008::GeneralPrefsData2008(EDataID const&, FinVersion const&)` | none (constructor) | 1. `EDataID const&`<br>2. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ec444` | 3,924 | qualified function | hidden | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void*`<br>3. `int const&`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ed398` | 4,344 | qualified function | hidden | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void const*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee490` | 4 | destructor | hidden | `GeneralPrefsData2008::~GeneralPrefsData2008()`<br>also `GeneralPrefsData::~GeneralPrefsData()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee494` | 20 | destructor | hidden | `GeneralPrefsData2008::~GeneralPrefsData2008()`<br>also `GeneralPrefsData::~GeneralPrefsData()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee4a8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee4b8` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee4c8` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee4d0` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee4d8` | 44 | constructor | hidden | `EPSGraphic::EPSGraphic(TGRAPHIC const&, XFile&, short, short, GraphicID const*, GraphicGroup*)` | none (constructor) | 1. `TGRAPHIC const&`<br>2. `XFile&`<br>3. `short`<br>4. `short`<br>5. `GraphicID const*`<br>6. `GraphicGroup*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee504` | 80 | destructor | hidden | `EPSGraphic::~EPSGraphic()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee554` | 4 | destructor | hidden | `EPSGraphic::~EPSGraphic()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee558` | 20 | destructor | hidden | `EPSGraphic::~EPSGraphic()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee56c` | 64 | method | hidden | `EPSGraphic::SetDeviceRect(EHRECT const&)` | — | 1. `EHRECT const&` (layout: [EHRECT](record-layouts.md#layout-EHRECT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee5ac` | 1,100 | method | hidden | `EPSGraphic::IXGraphic(EHPOINT const&)` | — | 1. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee9f8` | 340 | method | hidden | `EPSGraphic::DrawGraphic(int, int, int, int) const` | — | 1. `int`<br>2. `int`<br>3. `int`<br>4. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005eeb4c` | 184 | method | hidden | `EPSGraphic::SyncPreview()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005eec04` | 16 | method | hidden | `EPSGraphic::IsTypeInLineage(ReportObjectType) const` | — | 1. `ReportObjectType`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005eec14` | 52 | constructor | hidden | `WizardTempo::WizardTempo()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005eec48` | 36 | method | hidden | `WizardTempo::IsInRange() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005eec6c` | 8 | method | hidden | `WizardTempo::GetBaseNotePosition() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005eec74` | 44 | method | hidden | `WizardTempo::SetBaseNoteByPos(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005eeca0` | 400 | method | hidden | `WizardTempo::GetDotFirstOffsetTrackingForTextWithFontSize(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005eee30` | 216 | constructor | hidden | `WizardTempo::DefaultCategoryFontInfo::DefaultCategoryFontInfo(bool)` | none (constructor) | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005eef08` | 520 | method | hidden | `WizardTempo::DefaultCategoryFontInfo::initUsingSMuFL(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ef110` | 724 | method | hidden | `WizardTempo::DefaultCategoryFontInfo::initUsingLegacy(FinUString const&)` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ef3e4` | 556 | method | hidden | `WizardTempo::DefaultCategoryFontInfo::getBaseNoteString(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ef610` | 724 | method | hidden | `WizardTempo::BuildExpressionStringSMuFL(WizardTempo::DefaultCategoryFontInfo const&) const` | — | 1. `WizardTempo::DefaultCategoryFontInfo const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ef8e4` | 752 | method | hidden | `WizardTempo::BuildExpressionString(WizardTempo::DefaultCategoryFontInfo const&) const` | — | 1. `WizardTempo::DefaultCategoryFontInfo const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005efbd4` | 536 | method | hidden | `WizardTempo::SetupTempoInDoc() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005efdec` | 336 | method | hidden | `WizardTempo::SetupTempoTextExpression(FinUString const&) const` | — | 1. `FinUString const&` (layout: [FinUString](record-layouts.md#layout-FinUString))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005eff3c` | 124 | method | hidden | `WizardTempo::SetupExprAssignment(unsigned short, MarkingCategory const&) const` | — | 1. `unsigned short`<br>2. `MarkingCategory const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005effb8` | 68 | method | hidden | `WizardTempo::SetupExprAlignment(TextExpression&, MarkingCategory const&) const` | — | 1. `TextExpression&`<br>2. `MarkingCategory const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005efffc` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005f000c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005f001c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005f0024` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005f002c` | 596 | static initializer | file-local | `__GLOBAL__sub_I_WizardTempo.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:339` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b14644` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.1)`<br>part of `0x1005ec444` |
-| `0x100b14668` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.2)`<br>part of `0x1005ec444` |
-| `0x100b1468c` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.3)`<br>part of `0x1005ec444` |
-| `0x100b146b0` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.4)`<br>part of `0x1005ec444` |
-| `0x100b146d4` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.5)`<br>part of `0x1005ec444` |
-| `0x100b146f8` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.6)`<br>part of `0x1005ec444` |
-| `0x100b1471c` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.7)`<br>part of `0x1005ec444` |
-| `0x100b14740` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.8)`<br>part of `0x1005ec444` |
-| `0x100b14764` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.9)`<br>part of `0x1005ec444` |
-| `0x100b14788` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.10)`<br>part of `0x1005ec444` |
-| `0x100b147ac` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x1005ed398` |
-| `0x100b147d0` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.2)`<br>part of `0x1005ed398` |
-| `0x100b147f4` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.3)`<br>part of `0x1005ed398` |
-| `0x100b14818` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.4)`<br>part of `0x1005ed398` |
-| `0x100b1483c` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.5)`<br>part of `0x1005ed398` |
-| `0x100b14860` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.6)`<br>part of `0x1005ed398` |
-| `0x100b14884` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.7)`<br>part of `0x1005ed398` |
-| `0x100b148a8` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.8)`<br>part of `0x1005ed398` |
-| `0x100b148cc` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.9)`<br>part of `0x1005ed398` |
-| `0x100b148f0` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.10)`<br>part of `0x1005ed398` |
-| `0x100b14914` | 36 | cold clone | file-local | `WizardTempo::GetDotFirstOffsetTrackingForTextWithFontSize(short) (.cold.1)`<br>part of `0x1005eeca0` |
-| `0x100b14938` | 36 | cold clone | file-local | `WizardTempo::GetDotFirstOffsetTrackingForTextWithFontSize(short) (.cold.2)`<br>part of `0x1005eeca0` |
-| `0x100b1495c` | 36 | cold clone | file-local | `WizardTempo::DefaultCategoryFontInfo::initUsingLegacy(FinUString const&) (.cold.1)`<br>part of `0x1005ef110` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b14644` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.1)`<br>part of `0x1005ec444` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ec444; range-inference:339` |
+| `0x100b14668` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.2)`<br>part of `0x1005ec444` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ec444; range-inference:339` |
+| `0x100b1468c` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.3)`<br>part of `0x1005ec444` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ec444; range-inference:339` |
+| `0x100b146b0` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.4)`<br>part of `0x1005ec444` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ec444; range-inference:339` |
+| `0x100b146d4` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.5)`<br>part of `0x1005ec444` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ec444; range-inference:339` |
+| `0x100b146f8` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.6)`<br>part of `0x1005ec444` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ec444; range-inference:339` |
+| `0x100b1471c` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.7)`<br>part of `0x1005ec444` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ec444; range-inference:339` |
+| `0x100b14740` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.8)`<br>part of `0x1005ec444` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ec444; range-inference:339` |
+| `0x100b14764` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.9)`<br>part of `0x1005ec444` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ec444; range-inference:339` |
+| `0x100b14788` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&) (.cold.10)`<br>part of `0x1005ec444` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ec444; range-inference:339` |
+| `0x100b147ac` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.1)`<br>part of `0x1005ed398` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ed398; range-inference:339` |
+| `0x100b147d0` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.2)`<br>part of `0x1005ed398` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ed398; range-inference:339` |
+| `0x100b147f4` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.3)`<br>part of `0x1005ed398` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ed398; range-inference:339` |
+| `0x100b14818` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.4)`<br>part of `0x1005ed398` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ed398; range-inference:339` |
+| `0x100b1483c` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.5)`<br>part of `0x1005ed398` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ed398; range-inference:339` |
+| `0x100b14860` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.6)`<br>part of `0x1005ed398` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ed398; range-inference:339` |
+| `0x100b14884` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.7)`<br>part of `0x1005ed398` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ed398; range-inference:339` |
+| `0x100b148a8` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.8)`<br>part of `0x1005ed398` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ed398; range-inference:339` |
+| `0x100b148cc` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.9)`<br>part of `0x1005ed398` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ed398; range-inference:339` |
+| `0x100b148f0` | 36 | cold clone | file-local | `MusicCharsPrefsData::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&) (.cold.10)`<br>part of `0x1005ed398` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ed398; range-inference:339` |
+| `0x100b14914` | 36 | cold clone | file-local | `WizardTempo::GetDotFirstOffsetTrackingForTextWithFontSize(short) (.cold.1)`<br>part of `0x1005eeca0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005eeca0; range-inference:339` |
+| `0x100b14938` | 36 | cold clone | file-local | `WizardTempo::GetDotFirstOffsetTrackingForTextWithFontSize(short) (.cold.2)`<br>part of `0x1005eeca0` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005eeca0; range-inference:339` |
+| `0x100b1495c` | 36 | cold clone | file-local | `WizardTempo::DefaultCategoryFontInfo::initUsingLegacy(FinUString const&) (.cold.1)`<br>part of `0x1005ef110` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1005ef110; range-inference:339` |
 
 ## Data in binary order
 

@@ -1,10 +1,14 @@
 # `TextExpression`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 29, constructor 10, operator 3, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 512 bytes (allocation) | `operator new(512)` before its constructor |
 | Polymorphic | yes: vtable `0x10290c578`, 8 slots in its first group | decoded vtable |
 | Base classes | `TextExprDef` (public) | typeinfo |
@@ -47,46 +51,46 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100649fbc` | `TextExpression::DrawAlignedTextExpressionAndEnclosure(int, int, HORZ_EXPR_ALIGN, bool, ERECT*, edraw::ENTREPORT const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) |
-| `0x10089367c` | `TextExpression::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100898324` | `TextExpression::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089bed8` | `TextExpression::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089ec40` | `TextExpression::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a0854` | `TextExpression::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100989e14` | `TextExpression::TextExpression()` | constructor | none | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x100989f9c` | `TextExpression::TextExpression(unsigned short)` | constructor | none | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098a088` | `TextExpression::TextExpression(unsigned short, short)` | constructor | none | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098a180` | `TextExpression::TextExpression(TextExpression const&)` | constructor | none | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098a250` | `TextExpression::operator=(TextExpression const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098a2d4` | `TextExpression::operator=(TextExpression_Pre2K4v10 const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098a324` | `TextExpression::ConvertTextExpression_Pre2K4v10(TextExpression_Pre2K4v10 const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098a9b0` | `TextExpression::operator=(humanplayback::InfoExpression const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098a9e0` | `TextExpression::TextExpression(TextExpression_Pre2K4v10 const&)` | constructor | none | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098ab00` | `TextExpression::LoadTextExpression(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098ab10` | `TextExpression::LoadTextExpression(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098ae80` | `TextExpression::~TextExpression()` | destructor | none | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098aec0` | `TextExpression::LoadTextExpressionForDiffing(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b048` | `TextExpression::LoadTextExpressionForDrawing(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b264` | `TextExpression::SaveTextExpression()` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b274` | `TextExpression::SaveTextExpression(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b3ac` | `TextExpression::SaveTextExpressionWithoutRawText(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b4c4` | `TextExpression::SetCaretText(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b4cc` | `TextExpression::ReplaceFontsWithCategoryFonts(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b4d4` | `TextExpression::UpdateCategoryFonts()` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b510` | `TextExpression::DrawTextExpression(int, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b588` | `TextExpression::DuplicateTextExpression(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b728` | `TextExpression::SetLineSpacing(bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b734` | `TextExpression::Delete(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b820` | `TextExpression::DeleteShallow(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b864` | `TextExpression::DeleteLibraryElementAndClose(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b8e4` | `TextExpression::MoveTextExpression(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098b944` | `TextExpression::ClearManualPosIfDifferent(TextExpression const&, TextExpression const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098bb90` | `TextExpression::IsEquivalent(TextExpression const&, TextExpression const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098bcac` | `TextExpression::SwapTextExpression(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x10098cf9c` | `TextExpression::SetExprPlaySettings(ExprPlay const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) |
-| `0x1009c30f0` | `TextExpression::WriteLibBlock(unsigned short, LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100649fbc` | `TextExpression::DrawAlignedTextExpressionAndEnclosure(int, int, HORZ_EXPR_ALIGN, bool, ERECT*, edraw::ENTREPORT const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10089367c` | `TextExpression::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100898324` | `TextExpression::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089bed8` | `TextExpression::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089ec40` | `TextExpression::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a0854` | `TextExpression::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100989e14` | `TextExpression::TextExpression()` | constructor | none | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x100989f9c` | `TextExpression::TextExpression(unsigned short)` | constructor | none | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098a088` | `TextExpression::TextExpression(unsigned short, short)` | constructor | none | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098a180` | `TextExpression::TextExpression(TextExpression const&)` | constructor | none | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098a250` | `TextExpression::operator=(TextExpression const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098a2d4` | `TextExpression::operator=(TextExpression_Pre2K4v10 const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098a324` | `TextExpression::ConvertTextExpression_Pre2K4v10(TextExpression_Pre2K4v10 const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098a9b0` | `TextExpression::operator=(humanplayback::InfoExpression const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098a9e0` | `TextExpression::TextExpression(TextExpression_Pre2K4v10 const&)` | constructor | none | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098ab00` | `TextExpression::LoadTextExpression(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098ab10` | `TextExpression::LoadTextExpression(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098ae80` | `TextExpression::~TextExpression()` | destructor | none | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098aec0` | `TextExpression::LoadTextExpressionForDiffing(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b048` | `TextExpression::LoadTextExpressionForDrawing(unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b264` | `TextExpression::SaveTextExpression()` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b274` | `TextExpression::SaveTextExpression(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b3ac` | `TextExpression::SaveTextExpressionWithoutRawText(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b4c4` | `TextExpression::SetCaretText(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b4cc` | `TextExpression::ReplaceFontsWithCategoryFonts(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b4d4` | `TextExpression::UpdateCategoryFonts()` | method | `unknown_return_t` **slot** | none | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b510` | `TextExpression::DrawTextExpression(int, int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b588` | `TextExpression::DuplicateTextExpression(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b728` | `TextExpression::SetLineSpacing(bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b734` | `TextExpression::Delete(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b820` | `TextExpression::DeleteShallow(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b864` | `TextExpression::DeleteLibraryElementAndClose(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b8e4` | `TextExpression::MoveTextExpression(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098b944` | `TextExpression::ClearManualPosIfDifferent(TextExpression const&, TextExpression const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098bb90` | `TextExpression::IsEquivalent(TextExpression const&, TextExpression const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098bcac` | `TextExpression::SwapTextExpression(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x10098cf9c` | `TextExpression::SetExprPlaySettings(ExprPlay const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [572](../../../source-files/572-DRAWDTXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:572` |
+| `0x1009c30f0` | `TextExpression::WriteLibBlock(unsigned short, LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
 
 ## Static members
 

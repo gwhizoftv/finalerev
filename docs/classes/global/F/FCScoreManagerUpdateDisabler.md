@@ -1,10 +1,14 @@
 # `FCScoreManagerUpdateDisabler`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 2 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,10 +29,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005c1688` | `FCScoreManagerUpdateDisabler::FCScoreManagerUpdateDisabler(bool)` | constructor | none | `a1` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
-| `0x1005c16f0` | `FCScoreManagerUpdateDisabler::~FCScoreManagerUpdateDisabler()` | destructor | none | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005c1688` | `FCScoreManagerUpdateDisabler::FCScoreManagerUpdateDisabler(bool)` | constructor | none | `a1` **slots** | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
+| `0x1005c16f0` | `FCScoreManagerUpdateDisabler::~FCScoreManagerUpdateDisabler()` | destructor | none | none | [328](../../../source-files/328-ScoreManagerController.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:328` |
 
 <a id="header"></a>
 

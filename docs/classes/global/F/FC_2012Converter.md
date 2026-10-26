@@ -1,10 +1,14 @@
 # `FC_2012Converter`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 7 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 88 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -33,15 +37,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002ce418` | `FC_2012Converter::Load2012FileConverter()` | qualified function | `unknown_return_t` **slot** | none | [154](../../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002ce680` | `FC_2012Converter::HasValidProcs()` | qualified function | `unknown_return_t` **slot** | none | [154](../../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002ce6d0` | `FC_2012Converter::Free2012FileConverter()` | qualified function | `unknown_return_t` **slot** | none | [154](../../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002ce70c` | `FC_2012Converter::ConverterDlgHelpButtonCallback(int)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [154](../../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002ce714` | `FC_2012Converter::ConverterFinAssertCallback(int, char const*, char const*, unsigned int, char const*, char const*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [154](../../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002ce71c` | `FC_2012Converter::RestoreHiddenAsserts()` | qualified function | `unknown_return_t` **slot** | none | [154](../../../source-files/154-PLAYBACK.CPP.md) |
-| `0x1002ce72c` | `FC_2012Converter::ClearConverterMacSymbolFontCache()` | qualified function | `unknown_return_t` **slot** | none | [154](../../../source-files/154-PLAYBACK.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002ce418` | `FC_2012Converter::Load2012FileConverter()` | qualified function | `unknown_return_t` **slot** | none | [154](../../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002ce680` | `FC_2012Converter::HasValidProcs()` | qualified function | `unknown_return_t` **slot** | none | [154](../../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002ce6d0` | `FC_2012Converter::Free2012FileConverter()` | qualified function | `unknown_return_t` **slot** | none | [154](../../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002ce70c` | `FC_2012Converter::ConverterDlgHelpButtonCallback(int)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [154](../../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002ce714` | `FC_2012Converter::ConverterFinAssertCallback(int, char const*, char const*, unsigned int, char const*, char const*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [154](../../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002ce71c` | `FC_2012Converter::RestoreHiddenAsserts()` | qualified function | `unknown_return_t` **slot** | none | [154](../../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:154` |
+| `0x1002ce72c` | `FC_2012Converter::ClearConverterMacSymbolFontCache()` | qualified function | `unknown_return_t` **slot** | none | [154](../../../source-files/154-PLAYBACK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:154` |
 
 <a id="header"></a>
 

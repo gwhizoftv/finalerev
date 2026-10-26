@@ -1,5 +1,7 @@
 # SetupWizardScoreSettings.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 589 of 635 · previous: [EDRAW.CPP](588-EDRAW.CPP.md) · next: [EXUTILS.CPP](590-EXUTILS.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 20 (20 names) |
 | Static initializer | `__GLOBAL__sub_I_SetupWizardScoreSettings.cpp` at `0x1009ebc10`, 596 bytes |
 | Types | static initializer 1, constructor 2, destructor 2, method 14, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 20 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 18, file-local 2 |
 | Main owners | `fcdlg::SetupWizardScoreSettings` 18, `std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>>` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,28 +26,28 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1009eafec` | 268 | constructor | hidden | `fcdlg::SetupWizardScoreSettings::SetupWizardScoreSettings()` | none (constructor) | none |
-| `0x1009eb0f8` | 4 | constructor | hidden | `fcdlg::SetupWizardScoreSettings::SetupWizardScoreSettings()` | none (constructor) | none |
-| `0x1009eb0fc` | 4 | method | hidden | `fcdlg::SetupWizardScoreSettings::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x1009eb100` | 256 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x1009eb200` | 108 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnWM_COMMAND_CATCH_ALL(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x1009eb26c` | 264 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSetupTS(unsigned int)` | — | 1. `unsigned int` |
-| `0x1009eb374` | 160 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSelchangeKsMajminPopup()` | — | none |
-| `0x1009eb414` | 76 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSetupTempoBase()` | — | none |
-| `0x1009eb460` | 148 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnKillfocusSetupTempoText()` | — | none |
-| `0x1009eb4f4` | 132 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnMSG(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` |
-| `0x1009eb578` | 128 | method | hidden | `fcdlg::SetupWizardScoreSettings::UpdatePickupPaletteButtons()` | — | none |
-| `0x1009eb5f8` | 392 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSetActive()` | — | none |
-| `0x1009eb780` | 316 | method | hidden | `fcdlg::SetupWizardScoreSettings::InitDurationPalette()` | — | none |
-| `0x1009eb8bc` | 276 | method | hidden | `fcdlg::SetupWizardScoreSettings::InitTempoControls()` | — | none |
-| `0x1009eb9d0` | 12 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnWizardFinish()` | — | none |
-| `0x1009eb9dc` | 416 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnKillActive()` | — | none |
-| `0x1009ebb7c` | 124 | library | file-local | `std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>>::map(std::initializer_list<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>, std::__1::less<UDurationPalette::PaletteButtonKey> const&)` | — | 1. `std::initializer_list<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>`<br>2. `std::__1::less<UDurationPalette::PaletteButtonKey> const&` |
-| `0x1009ebbf8` | 4 | destructor | hidden | `fcdlg::SetupWizardScoreSettings::~SetupWizardScoreSettings()` | none (destructor) | none |
-| `0x1009ebbfc` | 20 | destructor | hidden | `fcdlg::SetupWizardScoreSettings::~SetupWizardScoreSettings()` | none (destructor) | none |
-| `0x1009ebc10` | 596 | static initializer | file-local | `__GLOBAL__sub_I_SetupWizardScoreSettings.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009eafec` | 268 | constructor | hidden | `fcdlg::SetupWizardScoreSettings::SetupWizardScoreSettings()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb0f8` | 4 | constructor | hidden | `fcdlg::SetupWizardScoreSettings::SetupWizardScoreSettings()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb0fc` | 4 | method | hidden | `fcdlg::SetupWizardScoreSettings::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb100` | 256 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb200` | 108 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnWM_COMMAND_CATCH_ALL(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb26c` | 264 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSetupTS(unsigned int)` | — | 1. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb374` | 160 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSelchangeKsMajminPopup()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb414` | 76 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSetupTempoBase()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb460` | 148 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnKillfocusSetupTempoText()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb4f4` | 132 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnMSG(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb578` | 128 | method | hidden | `fcdlg::SetupWizardScoreSettings::UpdatePickupPaletteButtons()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb5f8` | 392 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb780` | 316 | method | hidden | `fcdlg::SetupWizardScoreSettings::InitDurationPalette()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb8bc` | 276 | method | hidden | `fcdlg::SetupWizardScoreSettings::InitTempoControls()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb9d0` | 12 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnWizardFinish()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009eb9dc` | 416 | method | hidden | `fcdlg::SetupWizardScoreSettings::OnKillActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009ebb7c` | 124 | library | file-local | `std::__1::map<UDurationPalette::PaletteButtonKey, short, std::__1::less<UDurationPalette::PaletteButtonKey>, std::__1::allocator<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>>::map(std::initializer_list<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>, std::__1::less<UDurationPalette::PaletteButtonKey> const&)` | — | 1. `std::initializer_list<std::__1::pair<UDurationPalette::PaletteButtonKey const, short>>`<br>2. `std::__1::less<UDurationPalette::PaletteButtonKey> const&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1009ebbf8` | 4 | destructor | hidden | `fcdlg::SetupWizardScoreSettings::~SetupWizardScoreSettings()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009ebbfc` | 20 | destructor | hidden | `fcdlg::SetupWizardScoreSettings::~SetupWizardScoreSettings()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
+| `0x1009ebc10` | 596 | static initializer | file-local | `__GLOBAL__sub_I_SetupWizardScoreSettings.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:589` |
 
 ## Data in binary order
 

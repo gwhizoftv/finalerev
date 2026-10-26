@@ -1,10 +1,14 @@
 # `FCEntryCursor`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 28, constructor 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 98 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -54,38 +58,38 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10000b1c0` | `FCEntryCursor::FCEntryCursor()` | constructor | none | none | [2](../../../source-files/002-findata.cpp.md) |
-| `0x1002f56ec` | `FCEntryCursor::~FCEntryCursor()` | destructor | none | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f56f0` | `FCEntryCursor::Init()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f572c` | `FCEntryCursor::Exit()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f5768` | `FCEntryCursor::Erase(FCEntryCursor::UPDATE_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f5784` | `FCEntryCursor::StartPause(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f57d8` | `FCEntryCursor::EndPause()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f586c` | `FCEntryCursor::Track(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f5954` | `FCEntryCursor::Update(FCEntryCursor::UPDATE_TYPE, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f5a74` | `FCEntryCursor::SetupCursorDrawValues(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f5f2c` | `FCEntryCursor::FindClosestIMT(EHPOINT, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f63b4` | `FCEntryCursor::CheckHideCursor(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f63f4` | `FCEntryCursor::DrawSimpleIcon(int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f64ec` | `FCEntryCursor::ValidMusicEntryPoint(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f65f8` | `FCEntryCursor::EraseAll()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f662c` | `FCEntryCursor::CaretMoveTo(short, short, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f6c20` | `FCEntryCursor::SetCaretLocation(short, short, int, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f6e54` | `FCEntryCursor::AdjustCaretPitch(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f6fa4` | `FCEntryCursor::GetCaretPitch(short&, short&, short*, unsigned short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f6fa8` | `FCEntryCursor::PositionToPitch(short&, short&, short*, unsigned short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f72ac` | `FCEntryCursor::SetCaretPitch(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f7518` | `FCEntryCursor::DrawCursor()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f7834` | `FCEntryCursor::DrawEntry(edraw::IMTRACKER const&, unsigned short, int, int, int, int, int, int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f869c` | `FCEntryCursor::DrawCaret()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f90fc` | `FCEntryCursor::DrawArticulation(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f9328` | `FCEntryCursor::SetCaretTabString(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f93d4` | `FCEntryCursor::AdjustCaretMeasure(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f9418` | `FCEntryCursor::ValidateCaretPosition()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x1002f9758` | `FCEntryCursor::MoveCaretIntoCurrentView()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) |
-| `0x100949d68` | `FCEntryCursor::SetHideCaret(bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [561](../../../source-files/561-SEROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10000b1c0` | `FCEntryCursor::FCEntryCursor()` | constructor | none | none | [2](../../../source-files/002-findata.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1002f56ec` | `FCEntryCursor::~FCEntryCursor()` | destructor | none | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f56f0` | `FCEntryCursor::Init()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f572c` | `FCEntryCursor::Exit()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f5768` | `FCEntryCursor::Erase(FCEntryCursor::UPDATE_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f5784` | `FCEntryCursor::StartPause(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f57d8` | `FCEntryCursor::EndPause()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f586c` | `FCEntryCursor::Track(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f5954` | `FCEntryCursor::Update(FCEntryCursor::UPDATE_TYPE, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f5a74` | `FCEntryCursor::SetupCursorDrawValues(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f5f2c` | `FCEntryCursor::FindClosestIMT(EHPOINT, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f63b4` | `FCEntryCursor::CheckHideCursor(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f63f4` | `FCEntryCursor::DrawSimpleIcon(int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f64ec` | `FCEntryCursor::ValidMusicEntryPoint(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f65f8` | `FCEntryCursor::EraseAll()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f662c` | `FCEntryCursor::CaretMoveTo(short, short, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f6c20` | `FCEntryCursor::SetCaretLocation(short, short, int, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f6e54` | `FCEntryCursor::AdjustCaretPitch(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f6fa4` | `FCEntryCursor::GetCaretPitch(short&, short&, short*, unsigned short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f6fa8` | `FCEntryCursor::PositionToPitch(short&, short&, short*, unsigned short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f72ac` | `FCEntryCursor::SetCaretPitch(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f7518` | `FCEntryCursor::DrawCursor()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f7834` | `FCEntryCursor::DrawEntry(edraw::IMTRACKER const&, unsigned short, int, int, int, int, int, int, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f869c` | `FCEntryCursor::DrawCaret()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f90fc` | `FCEntryCursor::DrawArticulation(int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f9328` | `FCEntryCursor::SetCaretTabString(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f93d4` | `FCEntryCursor::AdjustCaretMeasure(short, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f9418` | `FCEntryCursor::ValidateCaretPosition()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x1002f9758` | `FCEntryCursor::MoveCaretIntoCurrentView()` | method | `unknown_return_t` **slot** | none | [165](../../../source-files/165-PageFormatOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:165` |
+| `0x100949d68` | `FCEntryCursor::SetHideCaret(bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [561](../../../source-files/561-SEROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:561` |
 
 <a id="header"></a>
 

@@ -1,5 +1,7 @@
 # EXITAPP.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 23 of 635 · previous: [UMUSICGLOBALS.CPP](022-UMUSICGLOBALS.CPP.md) · next: [MDSYS.CPP](024-MDSYS.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 5 (5 names) |
 | Static initializer | `__GLOBAL__sub_I_EXITAPP.CPP` at `0x100058f10`, 2,112 bytes |
 | Types | static initializer 1, C++ function 2, C function 1, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 7 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 2, file-local 3 |
 | Main owners | (unqualified) 4, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 2 (104 bytes) |
@@ -22,22 +26,22 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100058bac` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
-| `0x100058c48` | 476 | C++ function | hidden | `ExitApp()` | — | none |
-| `0x100058e24` | 220 | C++ function | hidden | `SaveCopyProtData()` | — | none |
-| `0x100058f00` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x100058f10` | 2,112 | static initializer | file-local | `__GLOBAL__sub_I_EXITAPP.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100058bac` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100058c48` | 476 | C++ function | hidden | `ExitApp()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:23` |
+| `0x100058e24` | 220 | C++ function | hidden | `SaveCopyProtData()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:23` |
+| `0x100058f00` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:23` |
+| `0x100058f10` | 2,112 | static initializer | file-local | `__GLOBAL__sub_I_EXITAPP.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:23` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b070f8` | 52 | cold clone | file-local | `ExitApp() (.cold.1)`<br>part of `0x100058c48` |
-| `0x100b0712c` | 52 | cold clone | file-local | `SaveCopyProtData() (.cold.1)`<br>part of `0x100058e24` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b070f8` | 52 | cold clone | file-local | `ExitApp() (.cold.1)`<br>part of `0x100058c48` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100058c48; range-inference:23` |
+| `0x100b0712c` | 52 | cold clone | file-local | `SaveCopyProtData() (.cold.1)`<br>part of `0x100058e24` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100058e24; range-inference:23` |
 
 ## Data in binary order
 

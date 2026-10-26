@@ -1,10 +1,14 @@
 # `FinaleMusicView_LegacyMacImpl`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 28, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d00f8`, 31 slots in its first group | decoded vtable |
 | Base classes | `FinaleMusicView` (public) | typeinfo |
@@ -54,37 +58,37 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000a2f6c` | `FinaleMusicView_LegacyMacImpl::CreateFinaleMusicView(MusicWindowController*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a2fc4` | `FinaleMusicView_LegacyMacImpl::GetDocumentID() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a2fcc` | `FinaleMusicView_LegacyMacImpl::GetViewID() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a2fd4` | `FinaleMusicView_LegacyMacImpl::GetViewStyle() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a301c` | `FinaleMusicView_LegacyMacImpl::DrawBackgroundAndPaperIfNeeded(bool, bool, EHRECT const&, EPAGERANGE const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a303c` | `FinaleMusicView_LegacyMacImpl::GetViewPercent() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a305c` | `FinaleMusicView_LegacyMacImpl::GetViewRect() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a3078` | `FinaleMusicView_LegacyMacImpl::GetRequestedDrawRect() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a314c` | `FinaleMusicView_LegacyMacImpl::GetDirtyRect() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a321c` | `FinaleMusicView_LegacyMacImpl::SetDirtyRect(EHRECT)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a3220` | `FinaleMusicView_LegacyMacImpl::GetClipAndPageRects(EHRECT const&, egraf::GScaling&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a33fc` | `FinaleMusicView_LegacyMacImpl::GetCurrentPage() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a341c` | `FinaleMusicView_LegacyMacImpl::GetCurrentMeasure() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a343c` | `FinaleMusicView_LegacyMacImpl::GetLayer() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a3440` | `FinaleMusicView_LegacyMacImpl::GetRebuildCode() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a3450` | `FinaleMusicView_LegacyMacImpl::SetRebuildCode(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a3464` | `FinaleMusicView_LegacyMacImpl::GetCurrentEnigmaPart() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a346c` | `FinaleMusicView_LegacyMacImpl::SetCurrentEnigmaPart(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a3470` | `FinaleMusicView_LegacyMacImpl::CalcMusicOrigin() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a3478` | `FinaleMusicView_LegacyMacImpl::IsActiveView() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a3488` | `FinaleMusicView_LegacyMacImpl::VerifyIsActiveView() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a34dc` | `FinaleMusicView_LegacyMacImpl::IsResponsiveScrolling() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a3510` | `FinaleMusicView_LegacyMacImpl::IsTiledDrawing() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a3544` | `FinaleMusicView_LegacyMacImpl::UseFullMarkerClipping() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a3578` | `FinaleMusicView_LegacyMacImpl::EraseToPage(short, EHRECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a357c` | `FinaleMusicView_LegacyMacImpl::DrawMusicNotation(MusicViewParameters const*, EHRECT)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a3584` | `FinaleMusicView_LegacyMacImpl::BeginDraw(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a358c` | `FinaleMusicView_LegacyMacImpl::EndDraw()` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
-| `0x1000a3590` | `FinaleMusicView_LegacyMacImpl::~FinaleMusicView_LegacyMacImpl()` | destructor | none | none | [35](../../../source-files/035-FCBaselineView.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000a2f6c` | `FinaleMusicView_LegacyMacImpl::CreateFinaleMusicView(MusicWindowController*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a2fc4` | `FinaleMusicView_LegacyMacImpl::GetDocumentID() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a2fcc` | `FinaleMusicView_LegacyMacImpl::GetViewID() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a2fd4` | `FinaleMusicView_LegacyMacImpl::GetViewStyle() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a301c` | `FinaleMusicView_LegacyMacImpl::DrawBackgroundAndPaperIfNeeded(bool, bool, EHRECT const&, EPAGERANGE const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a303c` | `FinaleMusicView_LegacyMacImpl::GetViewPercent() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a305c` | `FinaleMusicView_LegacyMacImpl::GetViewRect() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a3078` | `FinaleMusicView_LegacyMacImpl::GetRequestedDrawRect() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a314c` | `FinaleMusicView_LegacyMacImpl::GetDirtyRect() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a321c` | `FinaleMusicView_LegacyMacImpl::SetDirtyRect(EHRECT)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a3220` | `FinaleMusicView_LegacyMacImpl::GetClipAndPageRects(EHRECT const&, egraf::GScaling&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a33fc` | `FinaleMusicView_LegacyMacImpl::GetCurrentPage() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a341c` | `FinaleMusicView_LegacyMacImpl::GetCurrentMeasure() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a343c` | `FinaleMusicView_LegacyMacImpl::GetLayer() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a3440` | `FinaleMusicView_LegacyMacImpl::GetRebuildCode() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a3450` | `FinaleMusicView_LegacyMacImpl::SetRebuildCode(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a3464` | `FinaleMusicView_LegacyMacImpl::GetCurrentEnigmaPart() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a346c` | `FinaleMusicView_LegacyMacImpl::SetCurrentEnigmaPart(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a3470` | `FinaleMusicView_LegacyMacImpl::CalcMusicOrigin() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a3478` | `FinaleMusicView_LegacyMacImpl::IsActiveView() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a3488` | `FinaleMusicView_LegacyMacImpl::VerifyIsActiveView() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a34dc` | `FinaleMusicView_LegacyMacImpl::IsResponsiveScrolling() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a3510` | `FinaleMusicView_LegacyMacImpl::IsTiledDrawing() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a3544` | `FinaleMusicView_LegacyMacImpl::UseFullMarkerClipping() const` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a3578` | `FinaleMusicView_LegacyMacImpl::EraseToPage(short, EHRECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a357c` | `FinaleMusicView_LegacyMacImpl::DrawMusicNotation(MusicViewParameters const*, EHRECT)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a3584` | `FinaleMusicView_LegacyMacImpl::BeginDraw(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a358c` | `FinaleMusicView_LegacyMacImpl::EndDraw()` | method | `unknown_return_t` **slot** | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
+| `0x1000a3590` | `FinaleMusicView_LegacyMacImpl::~FinaleMusicView_LegacyMacImpl()` | destructor | none | none | [35](../../../source-files/035-FCBaselineView.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:35` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `TENTRY`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 109, constructor 7, destructor 2, operator 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 408 bytes (exact) | `std::vector<TENTRY>` holds `SIZE_MAX / 408` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -71,124 +75,124 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001cb47c` | `TENTRY::DrawFlag(FinVector<Efix32BoundRect>&, FinVector<Efix32BoundRect>&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [103](../../../source-files/103-TGraphicMarkup.cpp.md) |
-| `0x1001cbdd4` | `TENTRY::CreateTGFNote(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [103](../../../source-files/103-TGraphicMarkup.cpp.md) |
-| `0x100214ea8` | `TENTRY::IsFlatBeams() const` | method | `unknown_return_t` **slot** | none | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x10021644c` | `TENTRY::CheckBeamStart(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x10021653c` | `TENTRY::DoSecBeamBreak(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) |
-| `0x100225208` | `TENTRY::FindNote(short, EKeySig const&, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [125](../../../source-files/125-PINTPROC.CPP.md) |
-| `0x1002252b8` | `TENTRY::FindNote(short, EKeySig const&, short*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [125](../../../source-files/125-PINTPROC.CPP.md) |
-| `0x100225374` | `TENTRY::FindTabNote(short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [125](../../../source-files/125-PINTPROC.CPP.md) |
-| `0x100225430` | `TENTRY::FindPercussionNote(short, EKeySig const&, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [125](../../../source-files/125-PINTPROC.CPP.md) |
-| `0x1002254e0` | `TENTRY::FindPercussionNote(unsigned short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [125](../../../source-files/125-PINTPROC.CPP.md) |
-| `0x1002e1554` | `TENTRY::preflag(BEAMINFO const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) |
-| `0x1003914e8` | `TENTRY::substem(ENIGMASTATE const&, double, double, int, int, STEMTYPE, int, Efix32BoundRect*, Efix32BoundRect*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [211](../../../source-files/211-SetupWizardTemplate.cpp.md) |
-| `0x1003cb838` | `TENTRY::RotateNotesAtScaleDegree(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) |
-| `0x1003ea038` | `TENTRY::GetHighLowNotes(short&, short&, FETCH_TCD_PARAMS const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) |
-| `0x1003f4218` | `TENTRY::PlayNotesOnEntry(short, short, short, EKeySig const&, StaffSpec const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [226](../../../source-files/226-SEDOER.CPP.md) |
-| `0x10044666c` | `TENTRY::set_STROKES(EKeySig const&, NoteWidthCache&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [252](../../../source-files/252-ClickGenerator.cpp.md) |
-| `0x1004467cc` | `TENTRY::GetNoteInfo(EKeySig const&, NoteWidthCache&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [252](../../../source-files/252-ClickGenerator.cpp.md) |
-| `0x100446e0c` | `TENTRY::GetNoteheadChar() const` | method | `unknown_return_t` **slot** | none | [252](../../../source-files/252-ClickGenerator.cpp.md) |
-| `0x100446f74` | `TENTRY::UpdateNoteStemInfo()` | method | `unknown_return_t` **slot** | none | [252](../../../source-files/252-ClickGenerator.cpp.md) |
-| `0x1004525e0` | `TENTRY::TENTRY()` | constructor | none | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004526a8` | `TENTRY::TENTRY(TENTRY const&)` | constructor | none | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100452a8c` | `TENTRY::TENTRY(HENTRY const&)` | constructor | none | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100452b98` | `TENTRY::CopyEnotesFromHentry(HENTRY const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100452c2c` | `TENTRY::TENTRY(char const*)` | constructor | none | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100452cd0` | `TENTRY::~TENTRY()` | destructor | none | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100452d60` | `TENTRY::operator=(HENTRY const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100452e84` | `TENTRY::FreeNoteInfo()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100452ee4` | `TENTRY::operator=(TENTRY const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004533b8` | `TENTRY::Clear()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004534d8` | `TENTRY::SetNumNotes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453818` | `TENTRY::AllocNoteInfo()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004538f4` | `TENTRY::AllocOldNoteIDs()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453954` | `TENTRY::AllocTabNoteInfo()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004539f4` | `TENTRY::AllocSplitInfo()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453b04` | `TENTRY::SetEduPos(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453b0c` | `TENTRY::CountNotes() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453b34` | `TENTRY::SetStaffLocation(short, StaffLocation)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453b58` | `TENTRY::GetStaffLocation(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453b6c` | `TENTRY::SetStemReversalLine(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453b74` | `TENTRY::SetClefMidLine(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453b7c` | `TENTRY::SetOldNoteInfo(short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453ba4` | `TENTRY::GetOldNoteInfo(short, short&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453be4` | `TENTRY::SetTemp(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453bec` | `TENTRY::GetTemp() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453bf4` | `TENTRY::SetSplitInfo(int, TENTRY const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453db8` | `TENTRY::GetNoteOffset(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453df8` | `TENTRY::CopyTGFNote(short, TENTRY const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453e9c` | `TENTRY::SetSpellEnharmonically(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453ecc` | `TENTRY::GetSpellEnharmonically(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453f54` | `TENTRY::SetWasSpellEnharmonically(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453f78` | `TENTRY::GetWasSpellEnharmonically(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100453f9c` | `TENTRY::DeleteTGFNote(short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100454224` | `TENTRY::ClearEnharmonicSpelling(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004542cc` | `TENTRY::SetNoteSelected(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100454340` | `TENTRY::GetNoteSelected(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100454388` | `TENTRY::GetRestSelected() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004543b4` | `TENTRY::SetRestSelected(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100454414` | `TENTRY::GetAllNotesSelected() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100454478` | `TENTRY::SetAllNotesSelected(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004544f4` | `TENTRY::CountNotesSelected() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004545c4` | `TENTRY::GetAnyNoteOrRestSelected() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100454668` | `TENTRY::SortNotes(FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100454adc` | `TENTRY::AlterTabNoteFretNumber(short, short, FCFretInst, EKeySig const&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100454c00` | `TENTRY::SetTabNoteFretNumber(short, short, bool, FCFretInst, EKeySig const&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100454d18` | `TENTRY::RestToNote(short, short, int, EKeySig const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100454ff4` | `TENTRY::NoteToRest()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045505c` | `TENTRY::MakeRest(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004550d4` | `TENTRY::ToggleGraceNote()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100455250` | `TENTRY::SetSpellEnharmonicallyOff(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004552ac` | `TENTRY::ToggleSpellEnharmonically(short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045540c` | `TENTRY::AdjustDrawFlagsForHiddenEntry()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100455450` | `TENTRY::AdjustDrawFlagsForHiddenRest(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004554a0` | `TENTRY::SetShowFlags(StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100455520` | `TENTRY::HasRestBeenVerticallyAdjusted(EKeySig const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100455568` | `TENTRY::GetPercent() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004555c4` | `TENTRY::HasValidStem() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x1004555f8` | `TENTRY::CalcNoteheadsRectTopAndBottomEdges(double, double, double&, double&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045568c` | `TENTRY::GetTopAndBotNoteheadOffsets(int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100455708` | `TENTRY::CalcNoteheadRect(int, double, double) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100455850` | `TENTRY::CalcStemEndOffsetByArtics(double, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100455a30` | `TENTRY::GetHorzStemPosForStemDirectionEfix32(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100455a64` | `TENTRY::HasCustomStem(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100455a84` | `TENTRY::ModifyStemEndToAvoidArtics(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100455b7c` | `TENTRY::EntryHasOnStemArtic(bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100455c9c` | `TENTRY::CalcStemEndOffsetByArticsForFlagOrStem(bool, double) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100455cfc` | `TENTRY::CalcFlagInnerEdge(double, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100455db0` | `TENTRY::CalcNumOfFlags(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x100455dec` | `TENTRY::CalcFirstFlagBoundingRect(double, bool, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10045612c` | `TENTRY::CalcFlagHoistHeight(EDRECT, bool, int, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) |
-| `0x10047e618` | `TENTRY::HighUpstem(int&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047e71c` | `TENTRY::LowDownstem(int&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047e7e8` | `TENTRY::LowUpstem(int&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047e8bc` | `TENTRY::HighDownstem(int&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047e9c4` | `TENTRY::HighNote(int&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047ea60` | `TENTRY::LowNote(int&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047ead8` | `TENTRY::adjstemhi() const` | method | `unknown_return_t` **slot** | none | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x10047ec04` | `TENTRY::adjstemlo() const` | method | `unknown_return_t` **slot** | none | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) |
-| `0x100480114` | `TENTRY::calcstem()` | method | `unknown_return_t` **slot** | none | [267](../../../source-files/267-PlaybackRouteNameMarkup.cpp.md) |
-| `0x1004a3200` | `TENTRY::ID_tgfentry(bool, EKeySig const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004a35b0` | `TENTRY::FindNoteID(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004efa40` | `TENTRY::AddNote(short, short, EKeySig const&, unsigned short&, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) |
-| `0x1005ea1f0` | `TENTRY::GetTEntryNote(short, TENTRY_ENOTE&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x1005ea260` | `TENTRY::SetTEntryNote(short, TENTRY_ENOTE&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x100634e00` | `TENTRY::allcross() const` | method | `unknown_return_t` **slot** | none | [363](../../../source-files/363-PlogueEngineGoverness.cpp.md) |
-| `0x1006464f0` | `TENTRY::RedoSecondsFlags(EKeySig const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x10064656c` | `TENTRY::SetSecondsFlags(FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100715900` | `TENTRY::DeleteNote(short, EKeySig const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) |
-| `0x1007159e0` | `TENTRY::UnfloatFloatingRest(short, short, short, EKeySig const&, StaffSpec const*, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) |
-| `0x10099c694` | `TENTRY::DrawRest(int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [577](../../../source-files/577-KeyMapMarkup.cpp.md) |
-| `0x10099f2fc` | `TENTRY::DrawStem(double, double, double, bool, STEMTYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) |
-| `0x100a777bc` | `TENTRY::SaveTENTRY(int, int, int, EntryUnlinkableItems) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) |
-| `0x100acbf28` | `TENTRY::CalcNoteVertPos(unsigned short, short, short, short, short, int, StaffSpec const&, EKeySig const&, short*, StaffLocation*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acd078` | `TENTRY::Transpose_TENTRY_Diatonic(short, EKeySig const&, EKeySig const&, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
-| `0x100acd5e0` | `TENTRY::CopyNote(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
-| `0x100acda28` | `TENTRY::Transpose_TENTRY_Chromatic(short, short, bool, EKeySig const&, EKeySig const&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
-| `0x100acdf70` | `TENTRY::Transpose_TENTRY_Percussion(PercussionTransposeInfo const&, PercussionTransposeResults&, bool, EKeySig const&, EKeySig const&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001cb47c` | `TENTRY::DrawFlag(FinVector<Efix32BoundRect>&, FinVector<Efix32BoundRect>&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [103](../../../source-files/103-TGraphicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:103` |
+| `0x1001cbdd4` | `TENTRY::CreateTGFNote(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [103](../../../source-files/103-TGraphicMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:103` |
+| `0x100214ea8` | `TENTRY::IsFlatBeams() const` | method | `unknown_return_t` **slot** | none | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x10021644c` | `TENTRY::CheckBeamStart(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x10021653c` | `TENTRY::DoSecBeamBreak(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [120](../../../source-files/120-SmartShapeOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:120` |
+| `0x100225208` | `TENTRY::FindNote(short, EKeySig const&, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [125](../../../source-files/125-PINTPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x1002252b8` | `TENTRY::FindNote(short, EKeySig const&, short*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [125](../../../source-files/125-PINTPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x100225374` | `TENTRY::FindTabNote(short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [125](../../../source-files/125-PINTPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x100225430` | `TENTRY::FindPercussionNote(short, EKeySig const&, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [125](../../../source-files/125-PINTPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x1002254e0` | `TENTRY::FindPercussionNote(unsigned short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [125](../../../source-files/125-PINTPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:125` |
+| `0x1002e1554` | `TENTRY::preflag(BEAMINFO const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [156](../../../source-files/156-EntryPartFieldDetailMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:156` |
+| `0x1003914e8` | `TENTRY::substem(ENIGMASTATE const&, double, double, int, int, STEMTYPE, int, Efix32BoundRect*, Efix32BoundRect*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [211](../../../source-files/211-SetupWizardTemplate.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:211` |
+| `0x1003cb838` | `TENTRY::RotateNotesAtScaleDegree(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [222](../../../source-files/222-DRUMMAP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:222` |
+| `0x1003ea038` | `TENTRY::GetHighLowNotes(short&, short&, FETCH_TCD_PARAMS const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [225](../../../source-files/225-PlaybackOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:225` |
+| `0x1003f4218` | `TENTRY::PlayNotesOnEntry(short, short, short, EKeySig const&, StaffSpec const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [226](../../../source-files/226-SEDOER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:226` |
+| `0x10044666c` | `TENTRY::set_STROKES(EKeySig const&, NoteWidthCache&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [252](../../../source-files/252-ClickGenerator.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:252` |
+| `0x1004467cc` | `TENTRY::GetNoteInfo(EKeySig const&, NoteWidthCache&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [252](../../../source-files/252-ClickGenerator.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:252` |
+| `0x100446e0c` | `TENTRY::GetNoteheadChar() const` | method | `unknown_return_t` **slot** | none | [252](../../../source-files/252-ClickGenerator.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:252` |
+| `0x100446f74` | `TENTRY::UpdateNoteStemInfo()` | method | `unknown_return_t` **slot** | none | [252](../../../source-files/252-ClickGenerator.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:252` |
+| `0x1004525e0` | `TENTRY::TENTRY()` | constructor | none | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004526a8` | `TENTRY::TENTRY(TENTRY const&)` | constructor | none | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100452a8c` | `TENTRY::TENTRY(HENTRY const&)` | constructor | none | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100452b98` | `TENTRY::CopyEnotesFromHentry(HENTRY const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100452c2c` | `TENTRY::TENTRY(char const*)` | constructor | none | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100452cd0` | `TENTRY::~TENTRY()` | destructor | none | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100452d60` | `TENTRY::operator=(HENTRY const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100452e84` | `TENTRY::FreeNoteInfo()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100452ee4` | `TENTRY::operator=(TENTRY const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004533b8` | `TENTRY::Clear()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004534d8` | `TENTRY::SetNumNotes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453818` | `TENTRY::AllocNoteInfo()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004538f4` | `TENTRY::AllocOldNoteIDs()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453954` | `TENTRY::AllocTabNoteInfo()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004539f4` | `TENTRY::AllocSplitInfo()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453b04` | `TENTRY::SetEduPos(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453b0c` | `TENTRY::CountNotes() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453b34` | `TENTRY::SetStaffLocation(short, StaffLocation)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453b58` | `TENTRY::GetStaffLocation(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453b6c` | `TENTRY::SetStemReversalLine(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453b74` | `TENTRY::SetClefMidLine(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453b7c` | `TENTRY::SetOldNoteInfo(short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453ba4` | `TENTRY::GetOldNoteInfo(short, short&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453be4` | `TENTRY::SetTemp(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453bec` | `TENTRY::GetTemp() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453bf4` | `TENTRY::SetSplitInfo(int, TENTRY const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453db8` | `TENTRY::GetNoteOffset(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453df8` | `TENTRY::CopyTGFNote(short, TENTRY const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453e9c` | `TENTRY::SetSpellEnharmonically(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453ecc` | `TENTRY::GetSpellEnharmonically(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453f54` | `TENTRY::SetWasSpellEnharmonically(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453f78` | `TENTRY::GetWasSpellEnharmonically(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100453f9c` | `TENTRY::DeleteTGFNote(short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100454224` | `TENTRY::ClearEnharmonicSpelling(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004542cc` | `TENTRY::SetNoteSelected(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100454340` | `TENTRY::GetNoteSelected(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100454388` | `TENTRY::GetRestSelected() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004543b4` | `TENTRY::SetRestSelected(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100454414` | `TENTRY::GetAllNotesSelected() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100454478` | `TENTRY::SetAllNotesSelected(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004544f4` | `TENTRY::CountNotesSelected() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004545c4` | `TENTRY::GetAnyNoteOrRestSelected() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100454668` | `TENTRY::SortNotes(FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100454adc` | `TENTRY::AlterTabNoteFretNumber(short, short, FCFretInst, EKeySig const&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100454c00` | `TENTRY::SetTabNoteFretNumber(short, short, bool, FCFretInst, EKeySig const&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100454d18` | `TENTRY::RestToNote(short, short, int, EKeySig const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100454ff4` | `TENTRY::NoteToRest()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045505c` | `TENTRY::MakeRest(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004550d4` | `TENTRY::ToggleGraceNote()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100455250` | `TENTRY::SetSpellEnharmonicallyOff(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004552ac` | `TENTRY::ToggleSpellEnharmonically(short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045540c` | `TENTRY::AdjustDrawFlagsForHiddenEntry()` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100455450` | `TENTRY::AdjustDrawFlagsForHiddenRest(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004554a0` | `TENTRY::SetShowFlags(StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100455520` | `TENTRY::HasRestBeenVerticallyAdjusted(EKeySig const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100455568` | `TENTRY::GetPercent() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004555c4` | `TENTRY::HasValidStem() const` | method | `unknown_return_t` **slot** | none | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x1004555f8` | `TENTRY::CalcNoteheadsRectTopAndBottomEdges(double, double, double&, double&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045568c` | `TENTRY::GetTopAndBotNoteheadOffsets(int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100455708` | `TENTRY::CalcNoteheadRect(int, double, double) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100455850` | `TENTRY::CalcStemEndOffsetByArtics(double, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100455a30` | `TENTRY::GetHorzStemPosForStemDirectionEfix32(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100455a64` | `TENTRY::HasCustomStem(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100455a84` | `TENTRY::ModifyStemEndToAvoidArtics(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100455b7c` | `TENTRY::EntryHasOnStemArtic(bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100455c9c` | `TENTRY::CalcStemEndOffsetByArticsForFlagOrStem(bool, double) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100455cfc` | `TENTRY::CalcFlagInnerEdge(double, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100455db0` | `TENTRY::CalcNumOfFlags(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x100455dec` | `TENTRY::CalcFirstFlagBoundingRect(double, bool, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10045612c` | `TENTRY::CalcFlagHoistHeight(EDRECT, bool, int, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [259](../../../source-files/259-GFHoldMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:259` |
+| `0x10047e618` | `TENTRY::HighUpstem(int&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047e71c` | `TENTRY::LowDownstem(int&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047e7e8` | `TENTRY::LowUpstem(int&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047e8bc` | `TENTRY::HighDownstem(int&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047e9c4` | `TENTRY::HighNote(int&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047ea60` | `TENTRY::LowNote(int&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047ead8` | `TENTRY::adjstemhi() const` | method | `unknown_return_t` **slot** | none | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x10047ec04` | `TENTRY::adjstemlo() const` | method | `unknown_return_t` **slot** | none | [266](../../../source-files/266-NoteAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:266` |
+| `0x100480114` | `TENTRY::calcstem()` | method | `unknown_return_t` **slot** | none | [267](../../../source-files/267-PlaybackRouteNameMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:267` |
+| `0x1004a3200` | `TENTRY::ID_tgfentry(bool, EKeySig const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004a35b0` | `TENTRY::FindNoteID(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004efa40` | `TENTRY::AddNote(short, short, EKeySig const&, unsigned short&, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [292](../../../source-files/292-FrameSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:292` |
+| `0x1005ea1f0` | `TENTRY::GetTEntryNote(short, TENTRY_ENOTE&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x1005ea260` | `TENTRY::SetTEntryNote(short, TENTRY_ENOTE&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [338](../../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x100634e00` | `TENTRY::allcross() const` | method | `unknown_return_t` **slot** | none | [363](../../../source-files/363-PlogueEngineGoverness.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:363` |
+| `0x1006464f0` | `TENTRY::RedoSecondsFlags(EKeySig const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x10064656c` | `TENTRY::SetSecondsFlags(FETCH_TCD_PARAMS const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [367](../../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100715900` | `TENTRY::DeleteNote(short, EKeySig const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:426` |
+| `0x1007159e0` | `TENTRY::UnfloatFloatingRest(short, short, short, EKeySig const&, StaffSpec const*, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [426](../../../source-files/426-GRAFPROC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:426` |
+| `0x10099c694` | `TENTRY::DrawRest(int, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [577](../../../source-files/577-KeyMapMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:577` |
+| `0x10099f2fc` | `TENTRY::DrawStem(double, double, double, bool, STEMTYPE) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [578](../../../source-files/578-CHROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:578` |
+| `0x100a777bc` | `TENTRY::SaveTENTRY(int, int, int, EntryUnlinkableItems) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [611](../../../source-files/611-BookmarkMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:611` |
+| `0x100acbf28` | `TENTRY::CalcNoteVertPos(unsigned short, short, short, short, short, int, StaffSpec const&, EKeySig const&, short*, StaffLocation*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acd078` | `TENTRY::Transpose_TENTRY_Diatonic(short, EKeySig const&, EKeySig const&, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
+| `0x100acd5e0` | `TENTRY::CopyNote(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
+| `0x100acda28` | `TENTRY::Transpose_TENTRY_Chromatic(short, short, bool, EKeySig const&, EKeySig const&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
+| `0x100acdf70` | `TENTRY::Transpose_TENTRY_Percussion(PercussionTransposeInfo const&, PercussionTransposeResults&, bool, EKeySig const&, EKeySig const&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [630](../../../source-files/630-TRANMASK.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:630` |
 
 ## Static members
 

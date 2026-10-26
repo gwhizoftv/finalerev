@@ -1,10 +1,14 @@
 # `fcdlg::FCManagePartsDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 24, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 144 bytes | |
 | Polymorphic | yes: vtable `0x1028f15d0`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -106,34 +110,34 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100570ffc` | `fcdlg::FCManagePartsDlg::FCManagePartsDlg(EWND)` | constructor | none | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057105c` | `fcdlg::FCManagePartsDlg::~FCManagePartsDlg()` | destructor | none | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100571118` | `fcdlg::FCManagePartsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x1005712f0` | `fcdlg::FCManagePartsDlg::OnManagePartsNew()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057156c` | `fcdlg::FCManagePartsDlg::OnManagePartsNewPrefs()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x1005715c0` | `fcdlg::FCManagePartsDlg::OnManagePartsDelete()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057173c` | `fcdlg::FCManagePartsDlg::OnManagePartsAutoCreate()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057192c` | `fcdlg::FCManagePartsDlg::OnManagePartsRemoveStaff()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x1005719c0` | `fcdlg::FCManagePartsDlg::OnManagePartsAddStaff()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100571a14` | `fcdlg::FCManagePartsDlg::OnManagePartsEditName()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100571ce0` | `fcdlg::FCManagePartsDlg::OnManagePartsVoicing()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100571d54` | `fcdlg::FCManagePartsDlg::OnManagePartsEditVoicing()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100571df4` | `fcdlg::FCManagePartsDlg::OnSelchangeManagePartsList()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100571e4c` | `fcdlg::FCManagePartsDlg::EnableUpDownButtons()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100572004` | `fcdlg::FCManagePartsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x1005721ac` | `fcdlg::FCManagePartsDlg::PopulatePartLists()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100572430` | `fcdlg::FCManagePartsDlg::SetWndSize()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x1005724d4` | `fcdlg::FCManagePartsDlg::UpdateForStaffSelChange()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x10057269c` | `fcdlg::FCManagePartsDlg::PopulatePartDefinition()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x1005727bc` | `fcdlg::FCManagePartsDlg::SaveCurrentPartDefinition(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x1005728f8` | `fcdlg::FCManagePartsDlg::MovePartInList(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100572cc8` | `fcdlg::FCManagePartsDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100572d5c` | `fcdlg::FCManagePartsDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100572dcc` | `fcdlg::FCManagePartsDlg::MoveStaffOrGroupInPart(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100572e00` | `fcdlg::FCManagePartsDlg::PopulateScoreList()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
-| `0x100572ef4` | `fcdlg::FCManagePartsDlg::UpdateForPartSelChange()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100570ffc` | `fcdlg::FCManagePartsDlg::FCManagePartsDlg(EWND)` | constructor | none | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057105c` | `fcdlg::FCManagePartsDlg::~FCManagePartsDlg()` | destructor | none | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100571118` | `fcdlg::FCManagePartsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x1005712f0` | `fcdlg::FCManagePartsDlg::OnManagePartsNew()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057156c` | `fcdlg::FCManagePartsDlg::OnManagePartsNewPrefs()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x1005715c0` | `fcdlg::FCManagePartsDlg::OnManagePartsDelete()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057173c` | `fcdlg::FCManagePartsDlg::OnManagePartsAutoCreate()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057192c` | `fcdlg::FCManagePartsDlg::OnManagePartsRemoveStaff()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x1005719c0` | `fcdlg::FCManagePartsDlg::OnManagePartsAddStaff()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100571a14` | `fcdlg::FCManagePartsDlg::OnManagePartsEditName()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100571ce0` | `fcdlg::FCManagePartsDlg::OnManagePartsVoicing()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100571d54` | `fcdlg::FCManagePartsDlg::OnManagePartsEditVoicing()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100571df4` | `fcdlg::FCManagePartsDlg::OnSelchangeManagePartsList()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100571e4c` | `fcdlg::FCManagePartsDlg::EnableUpDownButtons()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100572004` | `fcdlg::FCManagePartsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x1005721ac` | `fcdlg::FCManagePartsDlg::PopulatePartLists()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100572430` | `fcdlg::FCManagePartsDlg::SetWndSize()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x1005724d4` | `fcdlg::FCManagePartsDlg::UpdateForStaffSelChange()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x10057269c` | `fcdlg::FCManagePartsDlg::PopulatePartDefinition()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x1005727bc` | `fcdlg::FCManagePartsDlg::SaveCurrentPartDefinition(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x1005728f8` | `fcdlg::FCManagePartsDlg::MovePartInList(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100572cc8` | `fcdlg::FCManagePartsDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100572d5c` | `fcdlg::FCManagePartsDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100572dcc` | `fcdlg::FCManagePartsDlg::MoveStaffOrGroupInPart(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100572e00` | `fcdlg::FCManagePartsDlg::PopulateScoreList()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
+| `0x100572ef4` | `fcdlg::FCManagePartsDlg::UpdateForPartSelChange()` | method | `unknown_return_t` **slot** | none | [314](../../source-files/314-SelectDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:314` |
 
 <a id="header"></a>
 

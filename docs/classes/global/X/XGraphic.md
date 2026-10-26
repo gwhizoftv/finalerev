@@ -1,10 +1,14 @@
 # `XGraphic`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 47, destructor 4, constructor 4 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 152 bytes (allocation) | `operator new(152)` before its constructor |
 | Polymorphic | yes: vtable `0x102906f00`, 23 slots in its first group | decoded vtable |
 | Base classes | `edraw::Report_Object` (public) | typeinfo |
@@ -75,59 +79,59 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `XGraphic::SyncPreview()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10017a180` | `XGraphic::IXGraphic(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x1006557d8` | `XGraphic::GetBoundRect(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006557dc` | `XGraphic::GetBoundRect(Efix32BoundRect&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x10077e11c` | `XGraphic::GetObjectTool() const` | method | `unknown_return_t` **slot** | none | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077e124` | `XGraphic::Clone() const` | method | `unknown_return_t` **slot** | none | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x1008f41ec` | `XGraphic::XGraphic(TGRAPHIC const&, XFile&, short, short, GraphicID const*, GraphicGroup*)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f4318` | `XGraphic::MakeAttacher(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f442c` | `XGraphic::XGraphic(XGraphic const&)` | constructor | none | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f4568` | `XGraphic::~XGraphic()` | destructor | none | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f462c` | `XGraphic::IXGraphicSize(int, int, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f46f4` | `XGraphic::GetAdjPage() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f46fc` | `XGraphic::GetPage() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f4704` | `XGraphic::RestorePercent() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f470c` | `XGraphic::SetDeviceRect(EHRECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f4988` | `XGraphic::GetDeviceRect(EHRECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f4a20` | `XGraphic::Change(TGRAPHIC const&, GraphicID const*, bool, XGraphic const*, bool, bool, LINK_ITEMS_TYPE, XGraphic::XGRAPHIC_CHANGE_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f4eb8` | `XGraphic::Delete(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f4f0c` | `XGraphic::Hit(EHRECT const&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5078` | `XGraphic::IsVisible(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5208` | `XGraphic::Hit(ERECT const&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f542c` | `XGraphic::InDeviceRect(EHRECT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5488` | `XGraphic::GetPos(int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5540` | `XGraphic::Draw(EOBJID, int, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5794` | `XGraphic::DrawHiddenGraphic(int, int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5838` | `XGraphic::IsMissing() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5840` | `XGraphic::DrawGraphic(int, int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5af4` | `XGraphic::GetBoundRect() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5b78` | `XGraphic::GetBoundRect(Efix32BoundRect&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5bec` | `XGraphic::IsEmbedded() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5c00` | `XGraphic::Erase() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5c04` | `XGraphic::GetType(unsigned short*, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5ce0` | `XGraphic::CopyCFName() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5ce8` | `XGraphic::CopyCFFullPath() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5cf0` | `XGraphic::GetFullPath(bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5cf8` | `XGraphic::SetFullPath(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5d00` | `XGraphic::GetEnigmaFileOrigPath(ENIGMAFILE&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5d08` | `XGraphic::GetCmper() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5d14` | `XGraphic::ChooseFile(EWND, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5d40` | `XGraphic::SetEmbedded(EWND, bool, bool, ENIGMAFILE const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5df0` | `XGraphic::SetGraphicCmper(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5e50` | `XGraphic::IdentifyFile(ENIGMAFILE const&, unsigned char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f5fcc` | `XGraphic::GetGraphicTypeFromFilename(FileString const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f61a4` | `XGraphic::InstallEditObject(GraphicSelection*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f61d8` | `XGraphic::GetXFile() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f61e0` | `XGraphic::SetXFile(XFile const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f61e8` | `XGraphic::GetXFilePtr()` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f61f0` | `XGraphic::GetEnigmaFile() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f61fc` | `XGraphic::IsIndRightPagePos() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f62b0` | `XGraphic::GetFilenameExtFromGraphicType(EFILE_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
-| `0x1008f7ff0` | `XGraphic::IsTypeInLineage(ReportObjectType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `XGraphic::SyncPreview()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10017a180` | `XGraphic::IXGraphic(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:84; folded/shared-origins` |
+| `0x1006557d8` | `XGraphic::GetBoundRect(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006557dc` | `XGraphic::GetBoundRect(Efix32BoundRect&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x10077e11c` | `XGraphic::GetObjectTool() const` | method | `unknown_return_t` **slot** | none | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077e124` | `XGraphic::Clone() const` | method | `unknown_return_t` **slot** | none | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x1008f41ec` | `XGraphic::XGraphic(TGRAPHIC const&, XFile&, short, short, GraphicID const*, GraphicGroup*)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f4318` | `XGraphic::MakeAttacher(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f442c` | `XGraphic::XGraphic(XGraphic const&)` | constructor | none | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f4568` | `XGraphic::~XGraphic()` | destructor | none | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f462c` | `XGraphic::IXGraphicSize(int, int, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f46f4` | `XGraphic::GetAdjPage() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f46fc` | `XGraphic::GetPage() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f4704` | `XGraphic::RestorePercent() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f470c` | `XGraphic::SetDeviceRect(EHRECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f4988` | `XGraphic::GetDeviceRect(EHRECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f4a20` | `XGraphic::Change(TGRAPHIC const&, GraphicID const*, bool, XGraphic const*, bool, bool, LINK_ITEMS_TYPE, XGraphic::XGRAPHIC_CHANGE_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f4eb8` | `XGraphic::Delete(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f4f0c` | `XGraphic::Hit(EHRECT const&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5078` | `XGraphic::IsVisible(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5208` | `XGraphic::Hit(ERECT const&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f542c` | `XGraphic::InDeviceRect(EHRECT const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5488` | `XGraphic::GetPos(int&, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5540` | `XGraphic::Draw(EOBJID, int, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5794` | `XGraphic::DrawHiddenGraphic(int, int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5838` | `XGraphic::IsMissing() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5840` | `XGraphic::DrawGraphic(int, int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5af4` | `XGraphic::GetBoundRect() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5b78` | `XGraphic::GetBoundRect(Efix32BoundRect&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5bec` | `XGraphic::IsEmbedded() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5c00` | `XGraphic::Erase() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5c04` | `XGraphic::GetType(unsigned short*, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5ce0` | `XGraphic::CopyCFName() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5ce8` | `XGraphic::CopyCFFullPath() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5cf0` | `XGraphic::GetFullPath(bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5cf8` | `XGraphic::SetFullPath(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5d00` | `XGraphic::GetEnigmaFileOrigPath(ENIGMAFILE&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5d08` | `XGraphic::GetCmper() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5d14` | `XGraphic::ChooseFile(EWND, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5d40` | `XGraphic::SetEmbedded(EWND, bool, bool, ENIGMAFILE const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5df0` | `XGraphic::SetGraphicCmper(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5e50` | `XGraphic::IdentifyFile(ENIGMAFILE const&, unsigned char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f5fcc` | `XGraphic::GetGraphicTypeFromFilename(FileString const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f61a4` | `XGraphic::InstallEditObject(GraphicSelection*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f61d8` | `XGraphic::GetXFile() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f61e0` | `XGraphic::SetXFile(XFile const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f61e8` | `XGraphic::GetXFilePtr()` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f61f0` | `XGraphic::GetEnigmaFile() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f61fc` | `XGraphic::IsIndRightPagePos() const` | method | `unknown_return_t` **slot** | none | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f62b0` | `XGraphic::GetFilenameExtFromGraphicType(EFILE_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
+| `0x1008f7ff0` | `XGraphic::IsTypeInLineage(ReportObjectType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [545](../../../source-files/545-TestRegistry.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:545` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `emidi::MIDISysExList`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102902930`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<unsigned char>` (public) | typeinfo |
@@ -26,11 +30,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002811f4` | `emidi::MIDISysExList::~MIDISysExList()` | destructor | none | none | [147](../../source-files/147-MarkupMaps.cpp.md) |
-| `0x1006a7914` | `emidi::MIDISysExList::SetPacketTemplate(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [390](../../source-files/390-MIDIUTIL.CPP.md) |
-| `0x1006a7928` | `emidi::MIDISysExList::Xmit(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [390](../../source-files/390-MIDIUTIL.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002811f4` | `emidi::MIDISysExList::~MIDISysExList()` | destructor | none | none | [147](../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x1006a7914` | `emidi::MIDISysExList::SetPacketTemplate(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [390](../../source-files/390-MIDIUTIL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:390` |
+| `0x1006a7928` | `emidi::MIDISysExList::Xmit(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [390](../../source-files/390-MIDIUTIL.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:390` |
 
 <a id="header"></a>
 

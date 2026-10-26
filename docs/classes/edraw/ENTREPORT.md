@@ -1,10 +1,14 @@
 # `edraw::ENTREPORT`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 34, constructor 6, destructor 3, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 416 bytes (exact) | `std::vector<edraw::ENTREPORT>` holds `SIZE_MAX / 416` |
 | Polymorphic | yes: vtable `0x1028f6d50`, 20 slots in its first group | decoded vtable |
 | Base classes | `edraw::IMT_Attached_Report_Obj` (public) | typeinfo |
@@ -74,48 +78,48 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001e071c` | `edraw::ENTREPORT::ENTREPORT()` | constructor | none | none | [107](../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1001e0ca4` | `edraw::ENTREPORT::~ENTREPORT()` | destructor | none | none | [107](../../source-files/107-FINEXMAN.CPP.md) |
-| `0x1003fc244` | `edraw::ENTREPORT::ENTREPORT(int)` | constructor | none | `a1` **slots** | [228](../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1006509fc` | `edraw::ENTREPORT::ENTREPORT(short, short, TENTRY const&, short, STEMTYPE, Efix32BoundRect const&, Efix32BoundRect const&, Efix32BoundRect const&, Efix32BoundRect const&, bool, Efix32BoundRect const&, Efix32BoundRect const&, Efix32BoundRect const*, Efix32BoundRect const*, Efix32BoundRect const*, bool, FinVector<Efix32BoundRect> const&, FinVector<Efix32BoundRect> const&, bool, double, int, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13`, `a14`, `a15`, `a16`, `a17`, `a18`, `a19`, `a20`, `a21`, `a22` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651920` | `edraw::ENTREPORT::ENTREPORT(edraw::ENTREPORT const&)` | constructor | none | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651a94` | `edraw::ENTREPORT::operator=(edraw::ENTREPORT const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651c0c` | `edraw::ENTREPORT::GetObjectTool() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651c14` | `edraw::ENTREPORT::GetNoteOffset(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651c84` | `edraw::ENTREPORT::IsHighNote(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651c98` | `edraw::ENTREPORT::IsLowNote(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651ca4` | `edraw::ENTREPORT::IsHigherThanHighNote(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651cf0` | `edraw::ENTREPORT::IsLowerThanLowNote(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651d40` | `edraw::ENTREPORT::IsNoteAbove(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651dcc` | `edraw::ENTREPORT::IsNoteBelow(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651e50` | `edraw::ENTREPORT::WhichTie(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651ee8` | `edraw::ENTREPORT::CountTies(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651ef8` | `edraw::ENTREPORT::CountTieEnds() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651f68` | `edraw::ENTREPORT::CountTieStarts() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100651fd8` | `edraw::ENTREPORT::IsNoteTieLaunch(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x10065202c` | `edraw::ENTREPORT::GetBoundRect() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652078` | `edraw::ENTREPORT::GetBoundRect(Efix32BoundRect&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006520c4` | `edraw::ENTREPORT::HasValidStem() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006520f8` | `edraw::ENTREPORT::GetNoteheadRects() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652334` | `edraw::ENTREPORT::Hilite(HILITE_TYPE) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652390` | `edraw::ENTREPORT::Hilite(RPTHILITE, HILITE_TYPE, UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x10065245c` | `edraw::ENTREPORT::HiliteNoteReport(HILITE_TYPE, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006524f0` | `edraw::ENTREPORT::GetEntryBodyForArtic() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006524fc` | `edraw::ENTREPORT::CalcArticulationStackBoundRect(Efix32BoundRect&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652534` | `edraw::ENTREPORT::CalcArticulationStackBoundRect(FinVector<edraw::Articulation_Object> const&, Efix32BoundRect const&, Efix32BoundRect&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652760` | `edraw::ENTREPORT::CalcArticStackState(edraw::Articulation_Object const&, ArticAssign const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652770` | `edraw::ENTREPORT::CalcArticStackState(FinVector<edraw::Articulation_Object> const&, edraw::Articulation_Object const&, ArticAssign const&, Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006527f4` | `edraw::ENTREPORT::ArticRectIsHorzSuitableForArticStack(Efix32BoundRect const&, Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652804` | `edraw::ENTREPORT::IsObjectAboveEntryMidpoint(Efix32BoundRect const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x10065282c` | `edraw::ENTREPORT::IsObjectAboveEntryMidpoint(Efix32BoundRect const&, Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652854` | `edraw::ENTREPORT::GetArticulationObjectConst(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x100652ae8` | `edraw::ENTREPORT::CreateEntryDataForArticDrawObj(edraw::IMTRACKER*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006557d8` | `edraw::ENTREPORT::GetBoundRect(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006557dc` | `edraw::ENTREPORT::GetBoundRect(Efix32BoundRect&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006557e0` | `edraw::ENTREPORT::IsTypeInLineage(ReportObjectType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
-| `0x1006557f8` | `edraw::ENTREPORT::Clone() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001e071c` | `edraw::ENTREPORT::ENTREPORT()` | constructor | none | none | [107](../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1001e0ca4` | `edraw::ENTREPORT::~ENTREPORT()` | destructor | none | none | [107](../../source-files/107-FINEXMAN.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:107` |
+| `0x1003fc244` | `edraw::ENTREPORT::ENTREPORT(int)` | constructor | none | `a1` **slots** | [228](../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1006509fc` | `edraw::ENTREPORT::ENTREPORT(short, short, TENTRY const&, short, STEMTYPE, Efix32BoundRect const&, Efix32BoundRect const&, Efix32BoundRect const&, Efix32BoundRect const&, bool, Efix32BoundRect const&, Efix32BoundRect const&, Efix32BoundRect const*, Efix32BoundRect const*, Efix32BoundRect const*, bool, FinVector<Efix32BoundRect> const&, FinVector<Efix32BoundRect> const&, bool, double, int, bool)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13`, `a14`, `a15`, `a16`, `a17`, `a18`, `a19`, `a20`, `a21`, `a22` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651920` | `edraw::ENTREPORT::ENTREPORT(edraw::ENTREPORT const&)` | constructor | none | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651a94` | `edraw::ENTREPORT::operator=(edraw::ENTREPORT const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651c0c` | `edraw::ENTREPORT::GetObjectTool() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651c14` | `edraw::ENTREPORT::GetNoteOffset(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651c84` | `edraw::ENTREPORT::IsHighNote(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651c98` | `edraw::ENTREPORT::IsLowNote(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651ca4` | `edraw::ENTREPORT::IsHigherThanHighNote(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651cf0` | `edraw::ENTREPORT::IsLowerThanLowNote(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651d40` | `edraw::ENTREPORT::IsNoteAbove(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651dcc` | `edraw::ENTREPORT::IsNoteBelow(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651e50` | `edraw::ENTREPORT::WhichTie(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651ee8` | `edraw::ENTREPORT::CountTies(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651ef8` | `edraw::ENTREPORT::CountTieEnds() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651f68` | `edraw::ENTREPORT::CountTieStarts() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100651fd8` | `edraw::ENTREPORT::IsNoteTieLaunch(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x10065202c` | `edraw::ENTREPORT::GetBoundRect() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652078` | `edraw::ENTREPORT::GetBoundRect(Efix32BoundRect&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006520c4` | `edraw::ENTREPORT::HasValidStem() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006520f8` | `edraw::ENTREPORT::GetNoteheadRects() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652334` | `edraw::ENTREPORT::Hilite(HILITE_TYPE) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652390` | `edraw::ENTREPORT::Hilite(RPTHILITE, HILITE_TYPE, UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x10065245c` | `edraw::ENTREPORT::HiliteNoteReport(HILITE_TYPE, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006524f0` | `edraw::ENTREPORT::GetEntryBodyForArtic() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006524fc` | `edraw::ENTREPORT::CalcArticulationStackBoundRect(Efix32BoundRect&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652534` | `edraw::ENTREPORT::CalcArticulationStackBoundRect(FinVector<edraw::Articulation_Object> const&, Efix32BoundRect const&, Efix32BoundRect&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652760` | `edraw::ENTREPORT::CalcArticStackState(edraw::Articulation_Object const&, ArticAssign const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652770` | `edraw::ENTREPORT::CalcArticStackState(FinVector<edraw::Articulation_Object> const&, edraw::Articulation_Object const&, ArticAssign const&, Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006527f4` | `edraw::ENTREPORT::ArticRectIsHorzSuitableForArticStack(Efix32BoundRect const&, Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652804` | `edraw::ENTREPORT::IsObjectAboveEntryMidpoint(Efix32BoundRect const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x10065282c` | `edraw::ENTREPORT::IsObjectAboveEntryMidpoint(Efix32BoundRect const&, Efix32BoundRect const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652854` | `edraw::ENTREPORT::GetArticulationObjectConst(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x100652ae8` | `edraw::ENTREPORT::CreateEntryDataForArticDrawObj(edraw::IMTRACKER*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006557d8` | `edraw::ENTREPORT::GetBoundRect(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006557dc` | `edraw::ENTREPORT::GetBoundRect(Efix32BoundRect&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006557e0` | `edraw::ENTREPORT::IsTypeInLineage(ReportObjectType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
+| `0x1006557f8` | `edraw::ENTREPORT::Clone() const` | method | `unknown_return_t` **slot** | none | [371](../../source-files/371-StaffGroupMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:371` |
 
 <a id="header"></a>
 

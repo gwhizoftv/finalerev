@@ -1,10 +1,14 @@
 # `eedit::NoteAlterEdit`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 6 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,26 +29,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10040871c` | `eedit::NoteAlterEdit::Delete(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x100408730` | `eedit::NoteAlterEdit::Delete(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x1004087a4` | `eedit::NoteAlterEdit::DeleteByIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x1004087c8` | `eedit::NoteAlterEdit::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x1004088c0` | `eedit::NoteAlterEdit::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x100408970` | `eedit::NoteAlterEdit::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x100408a60` | `eedit::NoteAlterEdit::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x100408b04` | `eedit::NoteAlterEdit::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x100408c28` | `eedit::NoteAlterEdit::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x100408d64` | `eedit::NoteAlterEdit::FX_LoadEData(unsigned int, EDataID const&, void*, int const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x10040919c` | `eedit::NoteAlterEdit::FX_SaveEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x10040946c` | `eedit::NoteAlterEdit::FX_CreateEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x100409480` | `eedit::NoteAlterEdit::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x1004094b4` | `eedit::NoteAlterEdit::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x100409528` | `eedit::NoteAlterEdit::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) |
-| `0x1009c1690` | `eedit::NoteAlterEdit::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c18f8` | `eedit::NoteAlterEdit::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c1b28` | `eedit::NoteAlterEdit::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../source-files/584-LibPacket.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10040871c` | `eedit::NoteAlterEdit::Delete(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100408730` | `eedit::NoteAlterEdit::Delete(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x1004087a4` | `eedit::NoteAlterEdit::DeleteByIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x1004087c8` | `eedit::NoteAlterEdit::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x1004088c0` | `eedit::NoteAlterEdit::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100408970` | `eedit::NoteAlterEdit::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100408a60` | `eedit::NoteAlterEdit::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100408b04` | `eedit::NoteAlterEdit::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100408c28` | `eedit::NoteAlterEdit::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100408d64` | `eedit::NoteAlterEdit::FX_LoadEData(unsigned int, EDataID const&, void*, int const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x10040919c` | `eedit::NoteAlterEdit::FX_SaveEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x10040946c` | `eedit::NoteAlterEdit::FX_CreateEData(unsigned int, EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100409480` | `eedit::NoteAlterEdit::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x1004094b4` | `eedit::NoteAlterEdit::FX_PreviousEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x100409528` | `eedit::NoteAlterEdit::FX_NextEData(unsigned int, EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [233](../../source-files/233-NoteAlter.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:233` |
+| `0x1009c1690` | `eedit::NoteAlterEdit::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c18f8` | `eedit::NoteAlterEdit::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c1b28` | `eedit::NoteAlterEdit::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../source-files/584-LibPacket.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:584` |
 
 <a id="header"></a>
 

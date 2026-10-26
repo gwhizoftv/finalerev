@@ -1,10 +1,14 @@
 # `ALIGNED_TEXT_BLOCK`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 16, destructor 3, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102908588`, 22 slots in its first group | decoded vtable |
 | Base classes | `FORMATTED_TEXT_BLOCK` (public) | typeinfo |
@@ -45,26 +49,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006fbfbc` | `ALIGNED_TEXT_BLOCK::~ALIGNED_TEXT_BLOCK()` | destructor | none | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x10091a3d8` | `ALIGNED_TEXT_BLOCK::operator=(ALIGNED_TEXT_BLOCK const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091a424` | `ALIGNED_TEXT_BLOCK::LoadAlignedTextBlock(char const*, EGC_TEXT_ENCODING, unsigned short const*, int, int, HRZALIGN, VRTALIGN, ENIGMAFONT const&, JUSTIFY, bool, TextColorAttributes const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091a4a0` | `ALIGNED_TEXT_BLOCK::ComputeOffset()` | method | `unknown_return_t` **slot** | none | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091a4d8` | `ALIGNED_TEXT_BLOCK::LoadAlignedTextBlock(short, int, int, HRZALIGN, VRTALIGN, EFONTIDX, TextColorAttributes const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091a53c` | `ALIGNED_TEXT_BLOCK::LoadAlignedTextBlock(short, int, int, HRZALIGN, VRTALIGN, EFONTIDX, JUSTIFY, bool, TextColorAttributes const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091a5b0` | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091a5c4` | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(short, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091a610` | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091a65c` | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(int, int, HRZALIGN, VRTALIGN)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091a6dc` | `ALIGNED_TEXT_BLOCK::ComputeOffset(EPOINT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091a738` | `ALIGNED_TEXT_BLOCK::AlignRect(ERECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091a810` | `ALIGNED_TEXT_BLOCK::SetOrigin(EPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091a854` | `ALIGNED_TEXT_BLOCK::SetLineSpacing(bool, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091a9a4` | `ALIGNED_TEXT_BLOCK::SetWordWrap(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091aacc` | `ALIGNED_TEXT_BLOCK::ReplaceTextSection(int, int, TEXTSTYLE_LISTELEM const*, char const*, unsigned short const*, EGC_TEXT_ENCODING, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091abe4` | `ALIGNED_TEXT_BLOCK::ApplyStyle(TEXTSTYLE const&, TEXT_STYLE_MASK const&, APPLY_STYLE_MODE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
-| `0x10091abfc` | `ALIGNED_TEXT_BLOCK::ApplyStyleToRange(int, int, TEXTSTYLE const&, TEXT_STYLE_MASK const&, APPLY_STYLE_MODE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006fbfbc` | `ALIGNED_TEXT_BLOCK::~ALIGNED_TEXT_BLOCK()` | destructor | none | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x10091a3d8` | `ALIGNED_TEXT_BLOCK::operator=(ALIGNED_TEXT_BLOCK const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091a424` | `ALIGNED_TEXT_BLOCK::LoadAlignedTextBlock(char const*, EGC_TEXT_ENCODING, unsigned short const*, int, int, HRZALIGN, VRTALIGN, ENIGMAFONT const&, JUSTIFY, bool, TextColorAttributes const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091a4a0` | `ALIGNED_TEXT_BLOCK::ComputeOffset()` | method | `unknown_return_t` **slot** | none | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091a4d8` | `ALIGNED_TEXT_BLOCK::LoadAlignedTextBlock(short, int, int, HRZALIGN, VRTALIGN, EFONTIDX, TextColorAttributes const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091a53c` | `ALIGNED_TEXT_BLOCK::LoadAlignedTextBlock(short, int, int, HRZALIGN, VRTALIGN, EFONTIDX, JUSTIFY, bool, TextColorAttributes const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091a5b0` | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091a5c4` | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(short, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091a610` | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091a65c` | `ALIGNED_TEXT_BLOCK::ReloadTextBlock(int, int, HRZALIGN, VRTALIGN)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091a6dc` | `ALIGNED_TEXT_BLOCK::ComputeOffset(EPOINT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091a738` | `ALIGNED_TEXT_BLOCK::AlignRect(ERECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091a810` | `ALIGNED_TEXT_BLOCK::SetOrigin(EPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091a854` | `ALIGNED_TEXT_BLOCK::SetLineSpacing(bool, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091a9a4` | `ALIGNED_TEXT_BLOCK::SetWordWrap(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091aacc` | `ALIGNED_TEXT_BLOCK::ReplaceTextSection(int, int, TEXTSTYLE_LISTELEM const*, char const*, unsigned short const*, EGC_TEXT_ENCODING, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091abe4` | `ALIGNED_TEXT_BLOCK::ApplyStyle(TEXTSTYLE const&, TEXT_STYLE_MASK const&, APPLY_STYLE_MODE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
+| `0x10091abfc` | `ALIGNED_TEXT_BLOCK::ApplyStyleToRange(int, int, TEXTSTYLE const&, TEXT_STYLE_MASK const&, APPLY_STYLE_MODE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [554](../../../source-files/554-saveasaudio.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:554` |
 
 <a id="header"></a>
 

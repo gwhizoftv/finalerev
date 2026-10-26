@@ -1,5 +1,7 @@
 # InfoDynamic.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 166 of 635 · previous: [PageFormatOptions.cpp](165-PageFormatOptions.cpp.md) · next: [ChangeInstrumentsController.mm](167-ChangeInstrumentsController.mm.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 21 (21 names) |
 | Static initializer | `__GLOBAL__sub_I_InfoDynamic.cpp` at `0x1002feb34`, 60 bytes |
 | Types | static initializer 1, constructor 2, destructor 5, method 12, C++ function 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 21 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 20, file-local 1 |
 | Main owners | `UFCMenuPopupMenu` 10, `humanplayback::InfoDynamic` 9, (unqualified) 2 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,29 +26,29 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1002fe208` | 160 | C++ function | hidden | `GetKeyMapsHFile()` | — | none |
-| `0x1002fe2a8` | 88 | constructor | hidden | `UFCMenuPopupMenu::UFCMenuPopupMenu(bool)` | none (constructor) | 1. `bool` |
-| `0x1002fe300` | 104 | destructor | hidden | `UFCMenuPopupMenu::~UFCMenuPopupMenu()` | none (destructor) | none |
-| `0x1002fe368` | 4 | destructor | hidden | `UFCMenuPopupMenu::~UFCMenuPopupMenu()` | none (destructor) | none |
-| `0x1002fe36c` | 20 | destructor | hidden | `UFCMenuPopupMenu::~UFCMenuPopupMenu()` | none (destructor) | none |
-| `0x1002fe380` | 412 | method | hidden | `UFCMenuPopupMenu::Init(EDLG, short, FCMenu&, fcdlg::FCMacDialog*, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `FCMenu&`<br>4. `fcdlg::FCMacDialog*`<br>5. `bool` |
-| `0x1002fe51c` | 176 | method | hidden | `UFCMenuPopupMenu::RemoveFCMenu()` | — | none |
-| `0x1002fe5cc` | 468 | method | hidden | `UFCMenuPopupMenu::Set(int, bool)` | — | 1. `int`<br>2. `bool` |
-| `0x1002fe7a0` | 28 | method | hidden | `UFCMenuPopupMenu::Get()` | — | none |
-| `0x1002fe7bc` | 108 | method | hidden | `UFCMenuPopupMenu::ProcessCommand(EHICommand const&)` | — | 1. `EHICommand const&` (layout: [EHICommand](record-layouts.md#layout-EHICommand)) |
-| `0x1002fe828` | 172 | method | hidden | `UFCMenuPopupMenu::SetItalic(bool)` | — | 1. `bool` |
-| `0x1002fe8d4` | 44 | constructor | hidden | `humanplayback::InfoDynamic::InfoDynamic()` | none (constructor) | none |
-| `0x1002fe900` | 16 | destructor | hidden | `humanplayback::InfoDynamic::~InfoDynamic()` | none (destructor) | none |
-| `0x1002fe910` | 4 | destructor | hidden | `humanplayback::InfoDynamic::~InfoDynamic()` | none (destructor) | none |
-| `0x1002fe914` | 56 | method | hidden | `humanplayback::InfoDynamic::startsAfterEndOf(humanplayback::InfoDynamic const&) const` | — | 1. `humanplayback::InfoDynamic const&`<br>qualifier `const` |
-| `0x1002fe94c` | 124 | method | hidden | `humanplayback::InfoDynamic::startsBefore(humanplayback::InfoDynamic const&, bool) const` | — | 1. `humanplayback::InfoDynamic const&`<br>2. `bool`<br>qualifier `const` |
-| `0x1002fe9c8` | 88 | method | hidden | `humanplayback::InfoDynamic::endsBeforeStartOf(humanplayback::InfoDynamic const&) const` | — | 1. `humanplayback::InfoDynamic const&`<br>qualifier `const` |
-| `0x1002fea20` | 96 | method | hidden | `humanplayback::InfoDynamic::endsBeforeEndOf(humanplayback::InfoDynamic const&) const` | — | 1. `humanplayback::InfoDynamic const&`<br>qualifier `const` |
-| `0x1002fea80` | 88 | method | hidden | `humanplayback::InfoDynamic::endsAfter(humanplayback::InfoDynamic const&, bool) const` | — | 1. `humanplayback::InfoDynamic const&`<br>2. `bool`<br>qualifier `const` |
-| `0x1002fead8` | 92 | method | hidden | `humanplayback::InfoDynamic::endsAfterStartAndBeforeEndOf(humanplayback::InfoDynamic const&) const` | — | 1. `humanplayback::InfoDynamic const&`<br>qualifier `const` |
-| `0x1002feb34` | 60 | static initializer | file-local | `__GLOBAL__sub_I_InfoDynamic.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002fe208` | 160 | C++ function | hidden | `GetKeyMapsHFile()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe2a8` | 88 | constructor | hidden | `UFCMenuPopupMenu::UFCMenuPopupMenu(bool)` | none (constructor) | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe300` | 104 | destructor | hidden | `UFCMenuPopupMenu::~UFCMenuPopupMenu()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe368` | 4 | destructor | hidden | `UFCMenuPopupMenu::~UFCMenuPopupMenu()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe36c` | 20 | destructor | hidden | `UFCMenuPopupMenu::~UFCMenuPopupMenu()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe380` | 412 | method | hidden | `UFCMenuPopupMenu::Init(EDLG, short, FCMenu&, fcdlg::FCMacDialog*, bool)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `short`<br>3. `FCMenu&`<br>4. `fcdlg::FCMacDialog*`<br>5. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe51c` | 176 | method | hidden | `UFCMenuPopupMenu::RemoveFCMenu()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe5cc` | 468 | method | hidden | `UFCMenuPopupMenu::Set(int, bool)` | — | 1. `int`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe7a0` | 28 | method | hidden | `UFCMenuPopupMenu::Get()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe7bc` | 108 | method | hidden | `UFCMenuPopupMenu::ProcessCommand(EHICommand const&)` | — | 1. `EHICommand const&` (layout: [EHICommand](record-layouts.md#layout-EHICommand)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe828` | 172 | method | hidden | `UFCMenuPopupMenu::SetItalic(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe8d4` | 44 | constructor | hidden | `humanplayback::InfoDynamic::InfoDynamic()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe900` | 16 | destructor | hidden | `humanplayback::InfoDynamic::~InfoDynamic()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe910` | 4 | destructor | hidden | `humanplayback::InfoDynamic::~InfoDynamic()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe914` | 56 | method | hidden | `humanplayback::InfoDynamic::startsAfterEndOf(humanplayback::InfoDynamic const&) const` | — | 1. `humanplayback::InfoDynamic const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe94c` | 124 | method | hidden | `humanplayback::InfoDynamic::startsBefore(humanplayback::InfoDynamic const&, bool) const` | — | 1. `humanplayback::InfoDynamic const&`<br>2. `bool`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe9c8` | 88 | method | hidden | `humanplayback::InfoDynamic::endsBeforeStartOf(humanplayback::InfoDynamic const&) const` | — | 1. `humanplayback::InfoDynamic const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fea20` | 96 | method | hidden | `humanplayback::InfoDynamic::endsBeforeEndOf(humanplayback::InfoDynamic const&) const` | — | 1. `humanplayback::InfoDynamic const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fea80` | 88 | method | hidden | `humanplayback::InfoDynamic::endsAfter(humanplayback::InfoDynamic const&, bool) const` | — | 1. `humanplayback::InfoDynamic const&`<br>2. `bool`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fead8` | 92 | method | hidden | `humanplayback::InfoDynamic::endsAfterStartAndBeforeEndOf(humanplayback::InfoDynamic const&) const` | — | 1. `humanplayback::InfoDynamic const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002feb34` | 60 | static initializer | file-local | `__GLOBAL__sub_I_InfoDynamic.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:166` |
 
 ## Data in binary order
 

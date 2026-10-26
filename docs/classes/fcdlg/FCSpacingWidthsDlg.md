@@ -1,10 +1,14 @@
 # `fcdlg::FCSpacingWidthsDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102913338`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -98,18 +102,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017eaf8` | `fcdlg::FCSpacingWidthsDlg::~FCSpacingWidthsDlg()` | destructor | none | none | [87](../../source-files/087-FRETITEMSDIALOG.CPP.md) |
-| `0x100ac0544` | `fcdlg::FCSpacingWidthsDlg::FCSpacingWidthsDlg(fcdlg::MusicSpacingData&, EWND)` | constructor | none | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac0590` | `fcdlg::FCSpacingWidthsDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac0594` | `fcdlg::FCSpacingWidthsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac0608` | `fcdlg::FCSpacingWidthsDlg::OnDurationBtn()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac0690` | `fcdlg::FCSpacingWidthsDlg::OnWidthBtn()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac071c` | `fcdlg::FCSpacingWidthsDlg::OnChangeRadio()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac077c` | `fcdlg::FCSpacingWidthsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac08d4` | `fcdlg::FCSpacingWidthsDlg::enableRadioControlGroup()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
-| `0x100ac09e4` | `fcdlg::FCSpacingWidthsDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017eaf8` | `fcdlg::FCSpacingWidthsDlg::~FCSpacingWidthsDlg()` | destructor | none | none | [87](../../source-files/087-FRETITEMSDIALOG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:87` |
+| `0x100ac0544` | `fcdlg::FCSpacingWidthsDlg::FCSpacingWidthsDlg(fcdlg::MusicSpacingData&, EWND)` | constructor | none | `a1`, `a2` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0590` | `fcdlg::FCSpacingWidthsDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0594` | `fcdlg::FCSpacingWidthsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0608` | `fcdlg::FCSpacingWidthsDlg::OnDurationBtn()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac0690` | `fcdlg::FCSpacingWidthsDlg::OnWidthBtn()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac071c` | `fcdlg::FCSpacingWidthsDlg::OnChangeRadio()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac077c` | `fcdlg::FCSpacingWidthsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac08d4` | `fcdlg::FCSpacingWidthsDlg::enableRadioControlGroup()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
+| `0x100ac09e4` | `fcdlg::FCSpacingWidthsDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [626](../../source-files/626-FretStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:626` |
 
 <a id="header"></a>
 

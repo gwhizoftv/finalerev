@@ -1,10 +1,14 @@
 # `icu::UCharCharacterIterator`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 25, constructor 3, destructor 3, operator 1 |
+| Origin | [ICU](../../../THIRD-PARTY.md#icu) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d3418`, 27 slots in its first group | decoded vtable |
 | Base classes | `icu::CharacterIterator` (public) | typeinfo |
@@ -50,37 +54,37 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10012bbf0` | `icu::UCharCharacterIterator::getStaticClassID()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012bbfc` | `icu::UCharCharacterIterator::getDynamicClassID() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012bc1c` | `icu::UCharCharacterIterator::UCharCharacterIterator(icu::ConstChar16Ptr, int)` | constructor | none | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012bd00` | `icu::UCharCharacterIterator::UCharCharacterIterator(icu::UCharCharacterIterator const&)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012bd9c` | `icu::UCharCharacterIterator::~UCharCharacterIterator()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012be3c` | `icu::UCharCharacterIterator::operator==(icu::ForwardCharacterIterator const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012bfc0` | `icu::UCharCharacterIterator::hashCode() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c00c` | `icu::UCharCharacterIterator::clone() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c0ac` | `icu::UCharCharacterIterator::first()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c104` | `icu::UCharCharacterIterator::firstPostInc()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c168` | `icu::UCharCharacterIterator::last()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c1c8` | `icu::UCharCharacterIterator::setIndex(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c270` | `icu::UCharCharacterIterator::current() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c2d4` | `icu::UCharCharacterIterator::next()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c33c` | `icu::UCharCharacterIterator::nextPostInc()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c398` | `icu::UCharCharacterIterator::hasNext()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c3cc` | `icu::UCharCharacterIterator::previous()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c424` | `icu::UCharCharacterIterator::hasPrevious()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c458` | `icu::UCharCharacterIterator::first32()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c540` | `icu::UCharCharacterIterator::first32PostInc()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c620` | `icu::UCharCharacterIterator::last32()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c710` | `icu::UCharCharacterIterator::setIndex32(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012c8b4` | `icu::UCharCharacterIterator::current32() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012ca04` | `icu::UCharCharacterIterator::next32()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012cb74` | `icu::UCharCharacterIterator::next32PostInc()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012cc4c` | `icu::UCharCharacterIterator::previous32()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012cd34` | `icu::UCharCharacterIterator::move(int, icu::CharacterIterator::EOrigin)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012ce18` | `icu::UCharCharacterIterator::move32(int, icu::CharacterIterator::EOrigin)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10012d2a0` | `icu::UCharCharacterIterator::getText(icu::UnicodeString&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10012bbf0` | `icu::UCharCharacterIterator::getStaticClassID()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012bbfc` | `icu::UCharCharacterIterator::getDynamicClassID() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012bc1c` | `icu::UCharCharacterIterator::UCharCharacterIterator(icu::ConstChar16Ptr, int)` | constructor | none | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012bd00` | `icu::UCharCharacterIterator::UCharCharacterIterator(icu::UCharCharacterIterator const&)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012bd9c` | `icu::UCharCharacterIterator::~UCharCharacterIterator()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012be3c` | `icu::UCharCharacterIterator::operator==(icu::ForwardCharacterIterator const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012bfc0` | `icu::UCharCharacterIterator::hashCode() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c00c` | `icu::UCharCharacterIterator::clone() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c0ac` | `icu::UCharCharacterIterator::first()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c104` | `icu::UCharCharacterIterator::firstPostInc()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c168` | `icu::UCharCharacterIterator::last()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c1c8` | `icu::UCharCharacterIterator::setIndex(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c270` | `icu::UCharCharacterIterator::current() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c2d4` | `icu::UCharCharacterIterator::next()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c33c` | `icu::UCharCharacterIterator::nextPostInc()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c398` | `icu::UCharCharacterIterator::hasNext()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c3cc` | `icu::UCharCharacterIterator::previous()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c424` | `icu::UCharCharacterIterator::hasPrevious()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c458` | `icu::UCharCharacterIterator::first32()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c540` | `icu::UCharCharacterIterator::first32PostInc()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c620` | `icu::UCharCharacterIterator::last32()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c710` | `icu::UCharCharacterIterator::setIndex32(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012c8b4` | `icu::UCharCharacterIterator::current32() const` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012ca04` | `icu::UCharCharacterIterator::next32()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012cb74` | `icu::UCharCharacterIterator::next32PostInc()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012cc4c` | `icu::UCharCharacterIterator::previous32()` | method | `unknown_return_t` **slot** | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012cd34` | `icu::UCharCharacterIterator::move(int, icu::CharacterIterator::EOrigin)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012ce18` | `icu::UCharCharacterIterator::move32(int, icu::CharacterIterator::EOrigin)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x10012d2a0` | `icu::UCharCharacterIterator::getText(icu::UnicodeString&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
 
 <a id="header"></a>
 

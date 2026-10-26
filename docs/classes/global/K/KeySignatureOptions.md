@@ -1,10 +1,14 @@
 # `KeySignatureOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 25, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -33,35 +37,35 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006f34ec` | `KeySignatureOptions::GetKeySignatureOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f385c` | `KeySignatureOptions::KeySignatureOptions(KeySignatureOptions const&)` | constructor | none | `a1` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f38ec` | `KeySignatureOptions::operator=(KeySignatureOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3970` | `KeySignatureOptions::Load()` | method | `unknown_return_t` **slot** | none | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f39b8` | `KeySignatureOptions::Reset()` | method | `unknown_return_t` **slot** | none | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3a20` | `KeySignatureOptions::Save() const` | method | `unknown_return_t` **slot** | none | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3a70` | `KeySignatureOptions::SetDoKeyCancel(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3a7c` | `KeySignatureOptions::SetDoKeyCancelAtSysStart(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3a88` | `KeySignatureOptions::SetDoBankDiff(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3a94` | `KeySignatureOptions::SetKeyFront(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3ac0` | `KeySignatureOptions::SetKeyMid(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3aec` | `KeySignatureOptions::SetKeyBack(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3b18` | `KeySignatureOptions::SetAcciSeparation(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3b44` | `KeySignatureOptions::SetShowKeyFirstSystemOnly(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3b50` | `KeySignatureOptions::SetKeyTime(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3b7c` | `KeySignatureOptions::SetSimplifyKeyHoldOctave(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3b88` | `KeySignatureOptions::SetCautionaryKeyChanges(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3b94` | `KeySignatureOptions::SetCancelKeySignatureWhenSwitchingBetweenSharpsAndFlats(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f3ba0` | `KeySignatureOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f4024` | `KeySignatureOptions::CreateKeySignatureOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f4224` | `KeySignatureOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f42f4` | `KeySignatureOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f4658` | `KeySignatureOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f4840` | `KeySignatureOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f48cc` | `KeySignatureOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f4958` | `KeySignatureOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
-| `0x1006f4aa4` | `KeySignatureOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006f34ec` | `KeySignatureOptions::GetKeySignatureOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f385c` | `KeySignatureOptions::KeySignatureOptions(KeySignatureOptions const&)` | constructor | none | `a1` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f38ec` | `KeySignatureOptions::operator=(KeySignatureOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3970` | `KeySignatureOptions::Load()` | method | `unknown_return_t` **slot** | none | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f39b8` | `KeySignatureOptions::Reset()` | method | `unknown_return_t` **slot** | none | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3a20` | `KeySignatureOptions::Save() const` | method | `unknown_return_t` **slot** | none | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3a70` | `KeySignatureOptions::SetDoKeyCancel(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3a7c` | `KeySignatureOptions::SetDoKeyCancelAtSysStart(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3a88` | `KeySignatureOptions::SetDoBankDiff(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3a94` | `KeySignatureOptions::SetKeyFront(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3ac0` | `KeySignatureOptions::SetKeyMid(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3aec` | `KeySignatureOptions::SetKeyBack(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3b18` | `KeySignatureOptions::SetAcciSeparation(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3b44` | `KeySignatureOptions::SetShowKeyFirstSystemOnly(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3b50` | `KeySignatureOptions::SetKeyTime(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3b7c` | `KeySignatureOptions::SetSimplifyKeyHoldOctave(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3b88` | `KeySignatureOptions::SetCautionaryKeyChanges(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3b94` | `KeySignatureOptions::SetCancelKeySignatureWhenSwitchingBetweenSharpsAndFlats(KeySignatureOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f3ba0` | `KeySignatureOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f4024` | `KeySignatureOptions::CreateKeySignatureOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f4224` | `KeySignatureOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f42f4` | `KeySignatureOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f4658` | `KeySignatureOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f4840` | `KeySignatureOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f48cc` | `KeySignatureOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f4958` | `KeySignatureOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
+| `0x1006f4aa4` | `KeySignatureOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [413](../../../source-files/413-KeySignatureOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:413` |
 
 ## Static members
 

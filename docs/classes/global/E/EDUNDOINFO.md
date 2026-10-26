@@ -1,10 +1,14 @@
 # `EDUNDOINFO`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 2, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 568 bytes (exact) | `std::vector<EDUNDOINFO>` holds `SIZE_MAX / 568` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -18,11 +22,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100701ff4` | `EDUNDOINFO::EDUNDOINFO()` | constructor | none | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x100702010` | `EDUNDOINFO::EDUNDOINFO(EDUNDOINFO const&)` | constructor | none | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x100702038` | `EDUNDOINFO::~EDUNDOINFO()` | destructor | none | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100701ff4` | `EDUNDOINFO::EDUNDOINFO()` | constructor | none | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x100702010` | `EDUNDOINFO::EDUNDOINFO(EDUNDOINFO const&)` | constructor | none | `a1` **slots** | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x100702038` | `EDUNDOINFO::~EDUNDOINFO()` | destructor | none | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `fcdlg::FCTupletDefPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 130 bytes | |
 | Polymorphic | yes: vtable `0x1028e27a0`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -129,21 +133,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100337684` | `fcdlg::FCTupletDefPage::FCTupletDefPage()` | constructor | none | none | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x1003376f4` | `fcdlg::FCTupletDefPage::LoadTupletSettings()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x1003377dc` | `fcdlg::FCTupletDefPage::~FCTupletDefPage()` | destructor | none | none | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x1003377f4` | `fcdlg::FCTupletDefPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x1003377f8` | `fcdlg::FCTupletDefPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x100337880` | `fcdlg::FCTupletDefPage::OnChangeDisplayNumber()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x100337908` | `fcdlg::FCTupletDefPage::OnChangeDisplayShape()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x100337984` | `fcdlg::FCTupletDefPage::OnChangeDisplayPlacement()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x100337a0c` | `fcdlg::FCTupletDefPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x100337a14` | `fcdlg::FCTupletDefPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x100337f84` | `fcdlg::FCTupletDefPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x1003383ac` | `fcdlg::FCTupletDefPage::OnOK()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x1003384d8` | `fcdlg::FCTupletDefPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100337684` | `fcdlg::FCTupletDefPage::FCTupletDefPage()` | constructor | none | none | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x1003376f4` | `fcdlg::FCTupletDefPage::LoadTupletSettings()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x1003377dc` | `fcdlg::FCTupletDefPage::~FCTupletDefPage()` | destructor | none | none | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x1003377f4` | `fcdlg::FCTupletDefPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x1003377f8` | `fcdlg::FCTupletDefPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x100337880` | `fcdlg::FCTupletDefPage::OnChangeDisplayNumber()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x100337908` | `fcdlg::FCTupletDefPage::OnChangeDisplayShape()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x100337984` | `fcdlg::FCTupletDefPage::OnChangeDisplayPlacement()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x100337a0c` | `fcdlg::FCTupletDefPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x100337a14` | `fcdlg::FCTupletDefPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x100337f84` | `fcdlg::FCTupletDefPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x1003383ac` | `fcdlg::FCTupletDefPage::OnOK()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x1003384d8` | `fcdlg::FCTupletDefPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
 
 <a id="header"></a>
 

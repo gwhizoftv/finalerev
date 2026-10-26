@@ -1,10 +1,14 @@
 # `humanplayback::TechniqueDefinition`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, constructor 4, destructor 2, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 80 bytes (allocation) | `operator new(80)` before its constructor |
 | Polymorphic | yes: vtable `0x1028db128`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -39,32 +43,32 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10024b7dc` | `humanplayback::TechniqueDefinition::TechniqueDefinition()` | constructor | none | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024b84c` | `humanplayback::TechniqueDefinition::TechniqueDefinition(humanplayback::TechniqueDefinition const&)` | constructor | none | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024b8c8` | `humanplayback::TechniqueDefinition::~TechniqueDefinition()` | destructor | none | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024b948` | `humanplayback::TechniqueDefinition::operator=(humanplayback::TechniqueDefinition const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024b99c` | `humanplayback::TechniqueDefinition::clear()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024b9dc` | `humanplayback::TechniqueDefinition::save(TiXmlElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024c020` | `humanplayback::TechniqueDefinition::isEnabled() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024c02c` | `humanplayback::TechniqueDefinition::load(TiXmlNode const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024c574` | `humanplayback::TechniqueDefinition::setName(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024c5dc` | `humanplayback::TechniqueDefinition::setEnabled(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024c5f0` | `humanplayback::TechniqueDefinition::queryTypeIDFromKey(TiXmlNode const&, short&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024c760` | `humanplayback::TechniqueDefinition::getInstrumentTypeWeight()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024c7b0` | `humanplayback::TechniqueDefinition::getUniversalProperties() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024cc68` | `humanplayback::TechniqueDefinition::matchThisUniversalInstrument(UniversalInstrumentProperty const*, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024ce90` | `humanplayback::TechniqueDefinition::isCustom() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024cea0` | `humanplayback::TechniqueDefinition::isSoloOrSection() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024ceb4` | `humanplayback::TechniqueDefinition::isPrioritaryOverThisTechnique(humanplayback::TechniqueDefinition*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024cff4` | `humanplayback::TechniqueDefinition::hasControllers() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d034` | `humanplayback::TechniqueDefinition::hasControllerOnly() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d08c` | `humanplayback::TechniqueDefinition::hasChannelChange() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d0a0` | `humanplayback::TechniqueDefinition::getTechniqueDynamicApproach(short*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d1d8` | `humanplayback::TechniqueDefinition::setName(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d1e0` | `humanplayback::TechniqueDefinition::getName() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) |
-| `0x10024d1ec` | `humanplayback::TechniqueDefinition::setExtraFilterString(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10024b7dc` | `humanplayback::TechniqueDefinition::TechniqueDefinition()` | constructor | none | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024b84c` | `humanplayback::TechniqueDefinition::TechniqueDefinition(humanplayback::TechniqueDefinition const&)` | constructor | none | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024b8c8` | `humanplayback::TechniqueDefinition::~TechniqueDefinition()` | destructor | none | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024b948` | `humanplayback::TechniqueDefinition::operator=(humanplayback::TechniqueDefinition const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024b99c` | `humanplayback::TechniqueDefinition::clear()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024b9dc` | `humanplayback::TechniqueDefinition::save(TiXmlElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024c020` | `humanplayback::TechniqueDefinition::isEnabled() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024c02c` | `humanplayback::TechniqueDefinition::load(TiXmlNode const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024c574` | `humanplayback::TechniqueDefinition::setName(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024c5dc` | `humanplayback::TechniqueDefinition::setEnabled(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024c5f0` | `humanplayback::TechniqueDefinition::queryTypeIDFromKey(TiXmlNode const&, short&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024c760` | `humanplayback::TechniqueDefinition::getInstrumentTypeWeight()` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024c7b0` | `humanplayback::TechniqueDefinition::getUniversalProperties() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024cc68` | `humanplayback::TechniqueDefinition::matchThisUniversalInstrument(UniversalInstrumentProperty const*, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024ce90` | `humanplayback::TechniqueDefinition::isCustom() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024cea0` | `humanplayback::TechniqueDefinition::isSoloOrSection() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024ceb4` | `humanplayback::TechniqueDefinition::isPrioritaryOverThisTechnique(humanplayback::TechniqueDefinition*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024cff4` | `humanplayback::TechniqueDefinition::hasControllers() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d034` | `humanplayback::TechniqueDefinition::hasControllerOnly() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d08c` | `humanplayback::TechniqueDefinition::hasChannelChange() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d0a0` | `humanplayback::TechniqueDefinition::getTechniqueDynamicApproach(short*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d1d8` | `humanplayback::TechniqueDefinition::setName(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d1e0` | `humanplayback::TechniqueDefinition::getName() const` | method | `unknown_return_t` **slot** | none | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
+| `0x10024d1ec` | `humanplayback::TechniqueDefinition::setExtraFilterString(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [130](../../source-files/130-Technique.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:130` |
 
 <a id="header"></a>
 

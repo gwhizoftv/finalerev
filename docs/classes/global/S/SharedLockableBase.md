@@ -1,10 +1,14 @@
 # `SharedLockableBase`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x102901610`, 10 slots in its first group | decoded vtable |
 | Base classes | `ISharedLockable` (public) | typeinfo |
@@ -33,17 +37,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10068c9f8` | `SharedLockableBase::~SharedLockableBase()` | destructor | none | none | [388](../../../source-files/388-edbDocList.cpp.md) |
-| `0x1007e9db4` | `SharedLockableBase::LockExclusive()` | method | `unknown_return_t` **slot** | none | [480](../../../source-files/480-SHDESBOX.CPP.md) |
-| `0x1007e9f60` | `SharedLockableBase::TryLockExclusive()` | method | `unknown_return_t` **slot** | none | [480](../../../source-files/480-SHDESBOX.CPP.md) |
-| `0x1007ea100` | `SharedLockableBase::TryLockExclusiveFor(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [480](../../../source-files/480-SHDESBOX.CPP.md) |
-| `0x1007ea3a0` | `SharedLockableBase::UnlockExclusive()` | method | `unknown_return_t` **slot** | none | [480](../../../source-files/480-SHDESBOX.CPP.md) |
-| `0x1007ea458` | `SharedLockableBase::LockShared()` | method | `unknown_return_t` **slot** | none | [480](../../../source-files/480-SHDESBOX.CPP.md) |
-| `0x1007ea600` | `SharedLockableBase::TryLockShared()` | method | `unknown_return_t` **slot** | none | [480](../../../source-files/480-SHDESBOX.CPP.md) |
-| `0x1007ea77c` | `SharedLockableBase::TryLockSharedFor(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [480](../../../source-files/480-SHDESBOX.CPP.md) |
-| `0x1007ea9ec` | `SharedLockableBase::UnlockShared()` | method | `unknown_return_t` **slot** | none | [480](../../../source-files/480-SHDESBOX.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10068c9f8` | `SharedLockableBase::~SharedLockableBase()` | destructor | none | none | [388](../../../source-files/388-edbDocList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:388` |
+| `0x1007e9db4` | `SharedLockableBase::LockExclusive()` | method | `unknown_return_t` **slot** | none | [480](../../../source-files/480-SHDESBOX.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:480` |
+| `0x1007e9f60` | `SharedLockableBase::TryLockExclusive()` | method | `unknown_return_t` **slot** | none | [480](../../../source-files/480-SHDESBOX.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:480` |
+| `0x1007ea100` | `SharedLockableBase::TryLockExclusiveFor(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [480](../../../source-files/480-SHDESBOX.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:480` |
+| `0x1007ea3a0` | `SharedLockableBase::UnlockExclusive()` | method | `unknown_return_t` **slot** | none | [480](../../../source-files/480-SHDESBOX.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:480` |
+| `0x1007ea458` | `SharedLockableBase::LockShared()` | method | `unknown_return_t` **slot** | none | [480](../../../source-files/480-SHDESBOX.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:480` |
+| `0x1007ea600` | `SharedLockableBase::TryLockShared()` | method | `unknown_return_t` **slot** | none | [480](../../../source-files/480-SHDESBOX.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:480` |
+| `0x1007ea77c` | `SharedLockableBase::TryLockSharedFor(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [480](../../../source-files/480-SHDESBOX.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:480` |
+| `0x1007ea9ec` | `SharedLockableBase::UnlockShared()` | method | `unknown_return_t` **slot** | none | [480](../../../source-files/480-SHDESBOX.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:480` |
 
 <a id="header"></a>
 

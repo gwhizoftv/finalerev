@@ -1,10 +1,14 @@
 # `fcdlg::FCViewOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x1028d7b10`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -117,21 +121,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001a4b84` | `fcdlg::FCViewOptionsPage::FCViewOptionsPage()` | constructor | none | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a4c48` | `fcdlg::FCViewOptionsPage::LoadViewOptionsSettings()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a4e00` | `fcdlg::FCViewOptionsPage::~FCViewOptionsPage()` | destructor | none | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a4e50` | `fcdlg::FCViewOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a4e54` | `fcdlg::FCViewOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a4ef8` | `fcdlg::FCViewOptionsPage::OnRadioClicked(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a4f94` | `fcdlg::FCViewOptionsPage::UpdatePitchDescription()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a502c` | `fcdlg::FCViewOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a524c` | `fcdlg::FCViewOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a555c` | `fcdlg::FCViewOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a57d0` | `fcdlg::FCViewOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a57d8` | `fcdlg::FCViewOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001a57dc` | `fcdlg::FCViewOptionsPage::OnValueModified()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001a4b84` | `fcdlg::FCViewOptionsPage::FCViewOptionsPage()` | constructor | none | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a4c48` | `fcdlg::FCViewOptionsPage::LoadViewOptionsSettings()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a4e00` | `fcdlg::FCViewOptionsPage::~FCViewOptionsPage()` | destructor | none | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a4e50` | `fcdlg::FCViewOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a4e54` | `fcdlg::FCViewOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a4ef8` | `fcdlg::FCViewOptionsPage::OnRadioClicked(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a4f94` | `fcdlg::FCViewOptionsPage::UpdatePitchDescription()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a502c` | `fcdlg::FCViewOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a524c` | `fcdlg::FCViewOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a555c` | `fcdlg::FCViewOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a57d0` | `fcdlg::FCViewOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a57d8` | `fcdlg::FCViewOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001a57dc` | `fcdlg::FCViewOptionsPage::OnValueModified()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
 
 <a id="header"></a>
 

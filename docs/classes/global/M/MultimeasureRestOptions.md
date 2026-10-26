@@ -1,10 +1,14 @@
 # `MultimeasureRestOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, constructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,24 +30,24 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10095b8b0` | `MultimeasureRestOptions::MultimeasureRestOptions(MultimeasureRestOptions const&)` | constructor | none | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095b8fc` | `MultimeasureRestOptions::operator=(MultimeasureRestOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095b920` | `MultimeasureRestOptions::Load()` | method | `unknown_return_t` **slot** | none | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095b968` | `MultimeasureRestOptions::Reset()` | method | `unknown_return_t` **slot** | none | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095b9e4` | `MultimeasureRestOptions::Save() const` | method | `unknown_return_t` **slot** | none | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095ba34` | `MultimeasureRestOptions::GetMultimeasRestOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095ba78` | `MultimeasureRestOptions::SetAutoUpdateMmRests(MultimeasureRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095ba84` | `MultimeasureRestOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095bb60` | `MultimeasureRestOptions::CreateMultimeasureRestOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095bd7c` | `MultimeasureRestOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095be4c` | `MultimeasureRestOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095bf60` | `MultimeasureRestOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095c12c` | `MultimeasureRestOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095c1b8` | `MultimeasureRestOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095c244` | `MultimeasureRestOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
-| `0x10095c338` | `MultimeasureRestOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10095b8b0` | `MultimeasureRestOptions::MultimeasureRestOptions(MultimeasureRestOptions const&)` | constructor | none | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095b8fc` | `MultimeasureRestOptions::operator=(MultimeasureRestOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095b920` | `MultimeasureRestOptions::Load()` | method | `unknown_return_t` **slot** | none | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095b968` | `MultimeasureRestOptions::Reset()` | method | `unknown_return_t` **slot** | none | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095b9e4` | `MultimeasureRestOptions::Save() const` | method | `unknown_return_t` **slot** | none | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095ba34` | `MultimeasureRestOptions::GetMultimeasRestOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095ba78` | `MultimeasureRestOptions::SetAutoUpdateMmRests(MultimeasureRestOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095ba84` | `MultimeasureRestOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095bb60` | `MultimeasureRestOptions::CreateMultimeasureRestOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095bd7c` | `MultimeasureRestOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095be4c` | `MultimeasureRestOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095bf60` | `MultimeasureRestOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095c12c` | `MultimeasureRestOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095c1b8` | `MultimeasureRestOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095c244` | `MultimeasureRestOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
+| `0x10095c338` | `MultimeasureRestOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [562](../../../source-files/562-MultimeasureRestOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:562` |
 
 ## Static members
 

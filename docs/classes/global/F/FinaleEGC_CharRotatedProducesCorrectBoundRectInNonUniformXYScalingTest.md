@@ -1,10 +1,14 @@
 # `FinaleEGC_CharRotatedProducesCorrectBoundRectInNonUniformXYScalingTest`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, method 1, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290ca68`, 3 slots in its first group | decoded vtable |
 | Base classes | `Test` (public) | typeinfo |
@@ -26,11 +30,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100163a60` | `FinaleEGC_CharRotatedProducesCorrectBoundRectInNonUniformXYScalingTest::~FinaleEGC_CharRotatedProducesCorrectBoundRectInNonUniformXYScalingTest()` | destructor | none | none | [78](../../../source-files/078-IMRKROTS.CPP.md) |
-| `0x1009a6c20` | `FinaleEGC_CharRotatedProducesCorrectBoundRectInNonUniformXYScalingTest::run(TestResult&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [580](../../../source-files/580-MTEXT.CPP.md) |
-| `0x1009a7410` | `FinaleEGC_CharRotatedProducesCorrectBoundRectInNonUniformXYScalingTest::FinaleEGC_CharRotatedProducesCorrectBoundRectInNonUniformXYScalingTest()` | constructor | none | none | [580](../../../source-files/580-MTEXT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100163a60` | `FinaleEGC_CharRotatedProducesCorrectBoundRectInNonUniformXYScalingTest::~FinaleEGC_CharRotatedProducesCorrectBoundRectInNonUniformXYScalingTest()` | destructor | none | none | [78](../../../source-files/078-IMRKROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:78` |
+| `0x1009a6c20` | `FinaleEGC_CharRotatedProducesCorrectBoundRectInNonUniformXYScalingTest::run(TestResult&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [580](../../../source-files/580-MTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:580` |
+| `0x1009a7410` | `FinaleEGC_CharRotatedProducesCorrectBoundRectInNonUniformXYScalingTest::FinaleEGC_CharRotatedProducesCorrectBoundRectInNonUniformXYScalingTest()` | constructor | none | none | [580](../../../source-files/580-MTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:580` |
 
 <a id="header"></a>
 

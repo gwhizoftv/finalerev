@@ -1,10 +1,14 @@
 # `humanplayback::InfoDynamic`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 5 bytes (exact) | `std::vector<humanplayback::InfoDynamic>` holds `SIZE_MAX / 5` |
 | Polymorphic | yes: vtable `0x1028e1280`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -37,16 +41,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002fe8d4` | `humanplayback::InfoDynamic::InfoDynamic()` | constructor | none | none | [166](../../source-files/166-InfoDynamic.cpp.md) |
-| `0x1002fe900` | `humanplayback::InfoDynamic::~InfoDynamic()` | destructor | none | none | [166](../../source-files/166-InfoDynamic.cpp.md) |
-| `0x1002fe914` | `humanplayback::InfoDynamic::startsAfterEndOf(humanplayback::InfoDynamic const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [166](../../source-files/166-InfoDynamic.cpp.md) |
-| `0x1002fe94c` | `humanplayback::InfoDynamic::startsBefore(humanplayback::InfoDynamic const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [166](../../source-files/166-InfoDynamic.cpp.md) |
-| `0x1002fe9c8` | `humanplayback::InfoDynamic::endsBeforeStartOf(humanplayback::InfoDynamic const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [166](../../source-files/166-InfoDynamic.cpp.md) |
-| `0x1002fea20` | `humanplayback::InfoDynamic::endsBeforeEndOf(humanplayback::InfoDynamic const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [166](../../source-files/166-InfoDynamic.cpp.md) |
-| `0x1002fea80` | `humanplayback::InfoDynamic::endsAfter(humanplayback::InfoDynamic const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [166](../../source-files/166-InfoDynamic.cpp.md) |
-| `0x1002fead8` | `humanplayback::InfoDynamic::endsAfterStartAndBeforeEndOf(humanplayback::InfoDynamic const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [166](../../source-files/166-InfoDynamic.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002fe8d4` | `humanplayback::InfoDynamic::InfoDynamic()` | constructor | none | none | [166](../../source-files/166-InfoDynamic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe900` | `humanplayback::InfoDynamic::~InfoDynamic()` | destructor | none | none | [166](../../source-files/166-InfoDynamic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe914` | `humanplayback::InfoDynamic::startsAfterEndOf(humanplayback::InfoDynamic const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [166](../../source-files/166-InfoDynamic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe94c` | `humanplayback::InfoDynamic::startsBefore(humanplayback::InfoDynamic const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [166](../../source-files/166-InfoDynamic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fe9c8` | `humanplayback::InfoDynamic::endsBeforeStartOf(humanplayback::InfoDynamic const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [166](../../source-files/166-InfoDynamic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fea20` | `humanplayback::InfoDynamic::endsBeforeEndOf(humanplayback::InfoDynamic const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [166](../../source-files/166-InfoDynamic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fea80` | `humanplayback::InfoDynamic::endsAfter(humanplayback::InfoDynamic const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [166](../../source-files/166-InfoDynamic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:166` |
+| `0x1002fead8` | `humanplayback::InfoDynamic::endsAfterStartAndBeforeEndOf(humanplayback::InfoDynamic const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [166](../../source-files/166-InfoDynamic.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:166` |
 
 <a id="header"></a>
 

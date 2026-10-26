@@ -1,10 +1,14 @@
 # `FCMidiNoteChannel`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 6 bytes (exact) | `std::vector<FCMidiNoteChannel>` holds `SIZE_MAX / 6` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,9 +30,9 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10021d61c` | `FCMidiNoteChannel::FCMidiNoteChannel(emidi::MIDIPACKET const&)` | constructor | none | `a1` **slots** | [121](../../../source-files/121-MIDIHandler.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10021d61c` | `FCMidiNoteChannel::FCMidiNoteChannel(emidi::MIDIPACKET const&)` | constructor | none | `a1` **slots** | [121](../../../source-files/121-MIDIHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:121` |
 
 <a id="header"></a>
 

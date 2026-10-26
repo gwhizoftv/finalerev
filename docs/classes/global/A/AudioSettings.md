@@ -1,10 +1,14 @@
 # `AudioSettings`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, constructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 521 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,16 +31,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000dceb0` | `AudioSettings::ReadAudioSettingsFromPrefs(AudioSettings&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) |
-| `0x1000dcfbc` | `AudioSettings::WriteAudioSettingsToPrefs(AudioSettings const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) |
-| `0x1001c3a14` | `AudioSettings::AudioSettings()` | constructor | none | none | [100](../../../source-files/100-FETCHTCD.CPP.md) |
-| `0x1001c3a28` | `AudioSettings::operator=(AudioSettings const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) |
-| `0x1001c3a70` | `AudioSettings::UpdateGlobalFromCurrentSystem()` | method | `unknown_return_t` **slot** | none | [100](../../../source-files/100-FETCHTCD.CPP.md) |
-| `0x1001c3b1c` | `AudioSettings::SetAudioSettings(AudioSettings const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) |
-| `0x1001c3bfc` | `AudioSettings::GetAudioSettings(AudioSettings&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) |
-| `0x1001c3c08` | `AudioSettings::SetAudioSettingsFromPrefs()` | method | `unknown_return_t` **slot** | none | [100](../../../source-files/100-FETCHTCD.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000dceb0` | `AudioSettings::ReadAudioSettingsFromPrefs(AudioSettings&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1000dcfbc` | `AudioSettings::WriteAudioSettingsToPrefs(AudioSettings const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [52](../../../source-files/052-INITENIGMA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:52` |
+| `0x1001c3a14` | `AudioSettings::AudioSettings()` | constructor | none | none | [100](../../../source-files/100-FETCHTCD.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:100` |
+| `0x1001c3a28` | `AudioSettings::operator=(AudioSettings const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:100` |
+| `0x1001c3a70` | `AudioSettings::UpdateGlobalFromCurrentSystem()` | method | `unknown_return_t` **slot** | none | [100](../../../source-files/100-FETCHTCD.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:100` |
+| `0x1001c3b1c` | `AudioSettings::SetAudioSettings(AudioSettings const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:100` |
+| `0x1001c3bfc` | `AudioSettings::GetAudioSettings(AudioSettings&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [100](../../../source-files/100-FETCHTCD.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:100` |
+| `0x1001c3c08` | `AudioSettings::SetAudioSettingsFromPrefs()` | method | `unknown_return_t` **slot** | none | [100](../../../source-files/100-FETCHTCD.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:100` |
 
 ## Static members
 

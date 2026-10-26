@@ -1,5 +1,7 @@
 # EditJunctionDialog.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 601 of 635 · previous: [DCROTS.CPP](600-DCROTS.CPP.md) · next: [SsLineStyleMarkup.cpp](602-SsLineStyleMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 22 (22 names) |
 | Static initializer | `__GLOBAL__sub_I_EditJunctionDialog.cpp` at `0x100a408b0`, 588 bytes |
 | Types | static initializer 1, constructor 1, destructor 2, method 12, C++ function 5, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 22 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 15, file-local 7 |
 | Main owners | `fcdlg::EditJunctionDialog` 15, (unqualified) 6, `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,30 +26,30 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100a3f508` | 144 | constructor | hidden | `fcdlg::EditJunctionDialog::EditJunctionDialog(EWND, short, scoremerger::MergerLibrary&)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `scoremerger::MergerLibrary&` |
-| `0x100a3f598` | 4 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::~ScoreMergerEditJunctionList()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::~ScoreMergerEditJunctionList()` |
-| `0x100a3f59c` | 48 | destructor | hidden | `fcdlg::EditJunctionDialog::~EditJunctionDialog()` | none (destructor) | none |
-| `0x100a3f5cc` | 52 | destructor | hidden | `fcdlg::EditJunctionDialog::~EditJunctionDialog()` | none (destructor) | none |
-| `0x100a3f600` | 140 | method | hidden | `fcdlg::EditJunctionDialog::Open(EWND, short, scoremerger::MergerLibrary&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `scoremerger::MergerLibrary&` |
-| `0x100a3f68c` | 136 | method | hidden | `fcdlg::EditJunctionDialog::GetInstance(EWND, short, scoremerger::MergerLibrary&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `scoremerger::MergerLibrary&` |
-| `0x100a3f714` | 868 | method | hidden | `fcdlg::EditJunctionDialog::OnInitDialog()` | — | none |
-| `0x100a3fa78` | 40 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::SetInitialOptions()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::SetInitialOptions()` |
-| `0x100a3faa0` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
-| `0x100a3fb3c` | 1,156 | method | hidden | `fcdlg::EditJunctionDialog::UpdateJunctionEditList()` | — | none |
-| `0x100a3ffc0` | 292 | method | hidden | `fcdlg::EditJunctionDialog::UpdateControlState()` | — | none |
-| `0x100a400e4` | 100 | method | hidden | `fcdlg::EditJunctionDialog::OnOK()` | — | none |
-| `0x100a40148` | 100 | method | hidden | `fcdlg::EditJunctionDialog::OnCancel()` | — | none |
-| `0x100a401ac` | 868 | method | hidden | `fcdlg::EditJunctionDialog::OnJoin()` | — | none |
-| `0x100a40510` | 236 | method | hidden | `fcdlg::EditJunctionDialog::OnSeparate()` | — | none |
-| `0x100a405fc` | 264 | method | hidden | `fcdlg::EditJunctionDialog::OnInsertAbove()` | — | none |
-| `0x100a40704` | 264 | method | hidden | `fcdlg::EditJunctionDialog::OnInsertBelow()` | — | none |
-| `0x100a4080c` | 112 | method | hidden | `fcdlg::EditJunctionDialog::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x100a4087c` | 20 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::~ScoreMergerEditJunctionList()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::~ScoreMergerEditJunctionList()` |
-| `0x100a40890` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::CalcInitialSize(short&, short&) const` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::CalcInitialSize(short&, short&) const` |
-| `0x100a408a0` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::SetInitialTitles()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::SetInitialTitles()` |
-| `0x100a408b0` | 588 | static initializer | file-local | `__GLOBAL__sub_I_EditJunctionDialog.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a3f508` | 144 | constructor | hidden | `fcdlg::EditJunctionDialog::EditJunctionDialog(EWND, short, scoremerger::MergerLibrary&)` | none (constructor) | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `scoremerger::MergerLibrary&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3f598` | 4 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::~ScoreMergerEditJunctionList()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::~ScoreMergerEditJunctionList()` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3f59c` | 48 | destructor | hidden | `fcdlg::EditJunctionDialog::~EditJunctionDialog()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3f5cc` | 52 | destructor | hidden | `fcdlg::EditJunctionDialog::~EditJunctionDialog()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3f600` | 140 | method | hidden | `fcdlg::EditJunctionDialog::Open(EWND, short, scoremerger::MergerLibrary&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `scoremerger::MergerLibrary&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3f68c` | 136 | method | hidden | `fcdlg::EditJunctionDialog::GetInstance(EWND, short, scoremerger::MergerLibrary&)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND))<br>2. `short`<br>3. `scoremerger::MergerLibrary&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3f714` | 868 | method | hidden | `fcdlg::EditJunctionDialog::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3fa78` | 40 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::SetInitialOptions()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::SetInitialOptions()` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3faa0` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100a3fb3c` | 1,156 | method | hidden | `fcdlg::EditJunctionDialog::UpdateJunctionEditList()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a3ffc0` | 292 | method | hidden | `fcdlg::EditJunctionDialog::UpdateControlState()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a400e4` | 100 | method | hidden | `fcdlg::EditJunctionDialog::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a40148` | 100 | method | hidden | `fcdlg::EditJunctionDialog::OnCancel()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a401ac` | 868 | method | hidden | `fcdlg::EditJunctionDialog::OnJoin()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a40510` | 236 | method | hidden | `fcdlg::EditJunctionDialog::OnSeparate()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a405fc` | 264 | method | hidden | `fcdlg::EditJunctionDialog::OnInsertAbove()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a40704` | 264 | method | hidden | `fcdlg::EditJunctionDialog::OnInsertBelow()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a4080c` | 112 | method | hidden | `fcdlg::EditJunctionDialog::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a4087c` | 20 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::~ScoreMergerEditJunctionList()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::~ScoreMergerEditJunctionList()` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a40890` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::CalcInitialSize(short&, short&) const` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::CalcInitialSize(short&, short&) const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a408a0` | 16 | C++ function | file-local | `(anonymous namespace)::ScoreMergerEditJunctionList::SetInitialTitles()` | — | 1. `anonymous namespace`<br>qualifier `::ScoreMergerEditJunctionList::SetInitialTitles()` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
+| `0x100a408b0` | 588 | static initializer | file-local | `__GLOBAL__sub_I_EditJunctionDialog.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:601` |
 
 ## Data in binary order
 

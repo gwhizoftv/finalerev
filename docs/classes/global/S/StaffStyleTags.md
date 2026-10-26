@@ -1,10 +1,14 @@
 # `StaffStyleTags`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 1,080 bytes (allocation) | `operator new(1080)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,10 +29,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100260970` | `StaffStyleTags::StaffStyleTags()` | constructor | none | none | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) |
-| `0x100261300` | `StaffStyleTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100260970` | `StaffStyleTags::StaffStyleTags()` | constructor | none | none | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:138` |
+| `0x100261300` | `StaffStyleTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [138](../../../source-files/138-StaffStyleMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:138` |
 
 ## Static members
 

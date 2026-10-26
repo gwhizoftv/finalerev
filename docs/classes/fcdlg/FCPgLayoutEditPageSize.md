@@ -1,10 +1,14 @@
 # `fcdlg::FCPgLayoutEditPageSize`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e5278`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -98,20 +102,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003865c8` | `fcdlg::FCPgLayoutEditPageSize::FCPgLayoutEditPageSize(EWND)` | constructor | none | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x10038663c` | `fcdlg::FCPgLayoutEditPageSize::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100386724` | `fcdlg::FCPgLayoutEditPageSize::OnSelchangeSizePopup()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x1003867e0` | `fcdlg::FCPgLayoutEditPageSize::OnPortrait()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100386874` | `fcdlg::FCPgLayoutEditPageSize::OnLandscape()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100386908` | `fcdlg::FCPgLayoutEditPageSize::OnChangeSizeEdit()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x1003869f0` | `fcdlg::FCPgLayoutEditPageSize::OnChangePartMenu()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100386a1c` | `fcdlg::FCPgLayoutEditPageSize::~FCPgLayoutEditPageSize()` | destructor | none | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100386a6c` | `fcdlg::FCPgLayoutEditPageSize::FindPageSize(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100386b14` | `fcdlg::FCPgLayoutEditPageSize::InitPopup()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100386cfc` | `fcdlg::FCPgLayoutEditPageSize::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
-| `0x100386ea4` | `fcdlg::FCPgLayoutEditPageSize::OnOK()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003865c8` | `fcdlg::FCPgLayoutEditPageSize::FCPgLayoutEditPageSize(EWND)` | constructor | none | `a1` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x10038663c` | `fcdlg::FCPgLayoutEditPageSize::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100386724` | `fcdlg::FCPgLayoutEditPageSize::OnSelchangeSizePopup()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x1003867e0` | `fcdlg::FCPgLayoutEditPageSize::OnPortrait()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100386874` | `fcdlg::FCPgLayoutEditPageSize::OnLandscape()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100386908` | `fcdlg::FCPgLayoutEditPageSize::OnChangeSizeEdit()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x1003869f0` | `fcdlg::FCPgLayoutEditPageSize::OnChangePartMenu()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100386a1c` | `fcdlg::FCPgLayoutEditPageSize::~FCPgLayoutEditPageSize()` | destructor | none | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100386a6c` | `fcdlg::FCPgLayoutEditPageSize::FindPageSize(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100386b14` | `fcdlg::FCPgLayoutEditPageSize::InitPopup()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100386cfc` | `fcdlg::FCPgLayoutEditPageSize::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
+| `0x100386ea4` | `fcdlg::FCPgLayoutEditPageSize::OnOK()` | method | `unknown_return_t` **slot** | none | [210](../../source-files/210-CLEFROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:210` |
 
 <a id="header"></a>
 

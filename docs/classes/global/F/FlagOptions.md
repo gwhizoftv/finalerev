@@ -1,10 +1,14 @@
 # `FlagOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 64, constructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 40 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -43,74 +47,74 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002abdc8` | `FlagOptions::GetUpHAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abdd0` | `FlagOptions::SetUpHAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abdd8` | `FlagOptions::GetUpVAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abde0` | `FlagOptions::SetUpVAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abde8` | `FlagOptions::GetDownHAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abdf0` | `FlagOptions::SetDownHAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abdf8` | `FlagOptions::GetDownVAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe00` | `FlagOptions::SetDownVAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe08` | `FlagOptions::GetUpHAdj2() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe10` | `FlagOptions::SetUpHAdj2(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe18` | `FlagOptions::GetUpVAdj2() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe20` | `FlagOptions::SetUpVAdj2(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe28` | `FlagOptions::GetDownHAdj2() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe30` | `FlagOptions::SetDownHAdj2(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe38` | `FlagOptions::GetDownVAdj2() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe40` | `FlagOptions::SetDownVAdj2(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe48` | `FlagOptions::GetUpHAdj16() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe50` | `FlagOptions::SetUpHAdj16(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe58` | `FlagOptions::GetUpVAdj16() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe60` | `FlagOptions::SetUpVAdj16(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe68` | `FlagOptions::GetDownHAdj16() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe70` | `FlagOptions::SetDownHAdj16(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe78` | `FlagOptions::GetDownVAdj16() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe80` | `FlagOptions::SetDownVAdj16(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe88` | `FlagOptions::GetStUpHAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe90` | `FlagOptions::SetStUpHAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abe98` | `FlagOptions::GetStUpVAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abea0` | `FlagOptions::SetStUpVAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abea8` | `FlagOptions::GetStDownHAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abeb0` | `FlagOptions::SetStDownHAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abeb8` | `FlagOptions::GetStDownVAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abec0` | `FlagOptions::SetStDownVAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1007d7440` | `FlagOptions::GetFlagOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d7484` | `FlagOptions::FlagOptions(FlagOptions const&)` | constructor | none | `a1` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d74a4` | `FlagOptions::operator=(FlagOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d74b8` | `FlagOptions::SetStraightFlags(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d74c4` | `FlagOptions::SetUpHAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d74f0` | `FlagOptions::SetDownHAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d751c` | `FlagOptions::SetUpHAdj2(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d7548` | `FlagOptions::SetDownHAdj2(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d7574` | `FlagOptions::SetUpHAdj16(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d75a0` | `FlagOptions::SetDownHAdj16(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d75cc` | `FlagOptions::SetEighthFlagHoist(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d75f8` | `FlagOptions::SetStUpHAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d7624` | `FlagOptions::SetStDownHAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d7650` | `FlagOptions::SetUpVAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d767c` | `FlagOptions::SetDownVAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d76a8` | `FlagOptions::SetUpVAdj2(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d76d4` | `FlagOptions::SetDownVAdj2(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d7700` | `FlagOptions::SetUpVAdj16(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d772c` | `FlagOptions::SetDownVAdj16(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d7758` | `FlagOptions::SetStUpVAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d7784` | `FlagOptions::SetStDownVAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d77b0` | `FlagOptions::SetSeparation(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d77dc` | `FlagOptions::SetExtra(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d7808` | `FlagOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d7f2c` | `FlagOptions::CreateFlagOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d80fc` | `FlagOptions::Load()` | method | `unknown_return_t` **slot** | none | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d8144` | `FlagOptions::SetEighthFlagHoistAccordingToDefaultMusicFont_25_6()` | method | `unknown_return_t` **slot** | none | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d8288` | `FlagOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d8358` | `FlagOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d882c` | `FlagOptions::Reset()` | method | `unknown_return_t` **slot** | none | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d8894` | `FlagOptions::Save() const` | method | `unknown_return_t` **slot** | none | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d88e4` | `FlagOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d8b7c` | `FlagOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
-| `0x1007d8c08` | `FlagOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002abdc8` | `FlagOptions::GetUpHAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abdd0` | `FlagOptions::SetUpHAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abdd8` | `FlagOptions::GetUpVAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abde0` | `FlagOptions::SetUpVAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abde8` | `FlagOptions::GetDownHAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abdf0` | `FlagOptions::SetDownHAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abdf8` | `FlagOptions::GetDownVAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe00` | `FlagOptions::SetDownVAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe08` | `FlagOptions::GetUpHAdj2() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe10` | `FlagOptions::SetUpHAdj2(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe18` | `FlagOptions::GetUpVAdj2() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe20` | `FlagOptions::SetUpVAdj2(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe28` | `FlagOptions::GetDownHAdj2() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe30` | `FlagOptions::SetDownHAdj2(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe38` | `FlagOptions::GetDownVAdj2() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe40` | `FlagOptions::SetDownVAdj2(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe48` | `FlagOptions::GetUpHAdj16() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe50` | `FlagOptions::SetUpHAdj16(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe58` | `FlagOptions::GetUpVAdj16() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe60` | `FlagOptions::SetUpVAdj16(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe68` | `FlagOptions::GetDownHAdj16() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe70` | `FlagOptions::SetDownHAdj16(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe78` | `FlagOptions::GetDownVAdj16() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe80` | `FlagOptions::SetDownVAdj16(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe88` | `FlagOptions::GetStUpHAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe90` | `FlagOptions::SetStUpHAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abe98` | `FlagOptions::GetStUpVAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abea0` | `FlagOptions::SetStUpVAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abea8` | `FlagOptions::GetStDownHAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abeb0` | `FlagOptions::SetStDownHAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abeb8` | `FlagOptions::GetStDownVAdj() const` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abec0` | `FlagOptions::SetStDownVAdj(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1007d7440` | `FlagOptions::GetFlagOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d7484` | `FlagOptions::FlagOptions(FlagOptions const&)` | constructor | none | `a1` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d74a4` | `FlagOptions::operator=(FlagOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d74b8` | `FlagOptions::SetStraightFlags(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d74c4` | `FlagOptions::SetUpHAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d74f0` | `FlagOptions::SetDownHAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d751c` | `FlagOptions::SetUpHAdj2(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d7548` | `FlagOptions::SetDownHAdj2(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d7574` | `FlagOptions::SetUpHAdj16(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d75a0` | `FlagOptions::SetDownHAdj16(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d75cc` | `FlagOptions::SetEighthFlagHoist(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d75f8` | `FlagOptions::SetStUpHAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d7624` | `FlagOptions::SetStDownHAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d7650` | `FlagOptions::SetUpVAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d767c` | `FlagOptions::SetDownVAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d76a8` | `FlagOptions::SetUpVAdj2(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d76d4` | `FlagOptions::SetDownVAdj2(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d7700` | `FlagOptions::SetUpVAdj16(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d772c` | `FlagOptions::SetDownVAdj16(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d7758` | `FlagOptions::SetStUpVAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d7784` | `FlagOptions::SetStDownVAdj(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d77b0` | `FlagOptions::SetSeparation(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d77dc` | `FlagOptions::SetExtra(FlagOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d7808` | `FlagOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d7f2c` | `FlagOptions::CreateFlagOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d80fc` | `FlagOptions::Load()` | method | `unknown_return_t` **slot** | none | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d8144` | `FlagOptions::SetEighthFlagHoistAccordingToDefaultMusicFont_25_6()` | method | `unknown_return_t` **slot** | none | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d8288` | `FlagOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d8358` | `FlagOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d882c` | `FlagOptions::Reset()` | method | `unknown_return_t` **slot** | none | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d8894` | `FlagOptions::Save() const` | method | `unknown_return_t` **slot** | none | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d88e4` | `FlagOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d8b7c` | `FlagOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
+| `0x1007d8c08` | `FlagOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [476](../../../source-files/476-FlagOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:476` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `STEMCONNECT`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, operator 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 14 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,23 +30,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10062b1a0` | `STEMCONNECT::AddToMarkup(MarkupElement&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062b554` | `STEMCONNECT::GetStemConnectSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062b598` | `STEMCONNECT::CreateStemConnectMarkupMap()` | method | `unknown_return_t` **slot** | none | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062b824` | `STEMCONNECT::SetFont(STEMCONNECT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062b850` | `STEMCONNECT::SetSymbol(STEMCONNECT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062b87c` | `STEMCONNECT::SetUpStemVert(STEMCONNECT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062b8a8` | `STEMCONNECT::SetDownStemVert(STEMCONNECT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062b8d4` | `STEMCONNECT::SetUpStemHorz(STEMCONNECT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062b900` | `STEMCONNECT::SetDownStemHorz(STEMCONNECT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10070f130` | `STEMCONNECT::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f214` | `STEMCONNECT::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f2e0` | `STEMCONNECT::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f324` | `STEMCONNECT::STEMCONNECT(STEMCONNECT const&)` | constructor | none | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f340` | `STEMCONNECT::operator=(STEMCONNECT const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070f35c` | `STEMCONNECT::operator=(EDTStemConnect const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10062b1a0` | `STEMCONNECT::AddToMarkup(MarkupElement&, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062b554` | `STEMCONNECT::GetStemConnectSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062b598` | `STEMCONNECT::CreateStemConnectMarkupMap()` | method | `unknown_return_t` **slot** | none | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062b824` | `STEMCONNECT::SetFont(STEMCONNECT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062b850` | `STEMCONNECT::SetSymbol(STEMCONNECT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062b87c` | `STEMCONNECT::SetUpStemVert(STEMCONNECT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062b8a8` | `STEMCONNECT::SetDownStemVert(STEMCONNECT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062b8d4` | `STEMCONNECT::SetUpStemHorz(STEMCONNECT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062b900` | `STEMCONNECT::SetDownStemHorz(STEMCONNECT&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10070f130` | `STEMCONNECT::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f214` | `STEMCONNECT::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f2e0` | `STEMCONNECT::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f324` | `STEMCONNECT::STEMCONNECT(STEMCONNECT const&)` | constructor | none | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f340` | `STEMCONNECT::operator=(STEMCONNECT const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070f35c` | `STEMCONNECT::operator=(EDTStemConnect const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `fcdlg::FontUtilitiesDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 132 bytes | |
 | Polymorphic | yes: vtable `0x1028d8760`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -106,22 +110,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001c0bdc` | `fcdlg::FontUtilitiesDlg::FontUtilitiesDlg(EWND)` | constructor | none | `a1` **slots** | [98](../../source-files/098-IGRSMACH.CPP.md) |
-| `0x1001c0cb0` | `fcdlg::FontUtilitiesDlg::~FontUtilitiesDlg()` | destructor | none | none | [98](../../source-files/098-IGRSMACH.CPP.md) |
-| `0x1001c0d00` | `fcdlg::FontUtilitiesDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [98](../../source-files/098-IGRSMACH.CPP.md) |
-| `0x1001c0e10` | `fcdlg::FontUtilitiesDlg::UpdateControls()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) |
-| `0x1001c0ec0` | `fcdlg::FontUtilitiesDlg::OnSearchFontButtonPressed()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) |
-| `0x1001c105c` | `fcdlg::FontUtilitiesDlg::OnReplaceFontButtonPressed()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) |
-| `0x1001c11f8` | `fcdlg::FontUtilitiesDlg::DoApply()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) |
-| `0x1001c1618` | `fcdlg::FontUtilitiesDlg::UpdateApplyButton()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) |
-| `0x1001c16d8` | `fcdlg::FontUtilitiesDlg::CheckDependencies()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) |
-| `0x1001c1944` | `fcdlg::FontUtilitiesDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) |
-| `0x1001c1a80` | `fcdlg::FontUtilitiesDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) |
-| `0x1001c1af4` | `fcdlg::FontUtilitiesDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) |
-| `0x1001c1b5c` | `fcdlg::FontUtilitiesDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [98](../../source-files/098-IGRSMACH.CPP.md) |
-| `0x1001c1b60` | `fcdlg::FontUtilitiesDlg::RefreshFontTabControls()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001c0bdc` | `fcdlg::FontUtilitiesDlg::FontUtilitiesDlg(EWND)` | constructor | none | `a1` **slots** | [98](../../source-files/098-IGRSMACH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:98` |
+| `0x1001c0cb0` | `fcdlg::FontUtilitiesDlg::~FontUtilitiesDlg()` | destructor | none | none | [98](../../source-files/098-IGRSMACH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:98` |
+| `0x1001c0d00` | `fcdlg::FontUtilitiesDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [98](../../source-files/098-IGRSMACH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:98` |
+| `0x1001c0e10` | `fcdlg::FontUtilitiesDlg::UpdateControls()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:98` |
+| `0x1001c0ec0` | `fcdlg::FontUtilitiesDlg::OnSearchFontButtonPressed()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:98` |
+| `0x1001c105c` | `fcdlg::FontUtilitiesDlg::OnReplaceFontButtonPressed()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:98` |
+| `0x1001c11f8` | `fcdlg::FontUtilitiesDlg::DoApply()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:98` |
+| `0x1001c1618` | `fcdlg::FontUtilitiesDlg::UpdateApplyButton()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:98` |
+| `0x1001c16d8` | `fcdlg::FontUtilitiesDlg::CheckDependencies()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:98` |
+| `0x1001c1944` | `fcdlg::FontUtilitiesDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:98` |
+| `0x1001c1a80` | `fcdlg::FontUtilitiesDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:98` |
+| `0x1001c1af4` | `fcdlg::FontUtilitiesDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:98` |
+| `0x1001c1b5c` | `fcdlg::FontUtilitiesDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [98](../../source-files/098-IGRSMACH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:98` |
+| `0x1001c1b60` | `fcdlg::FontUtilitiesDlg::RefreshFontTabControls()` | method | `unknown_return_t` **slot** | none | [98](../../source-files/098-IGRSMACH.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:98` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `MIDI_DEV`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d21d8`, 5 slots in its first group | decoded vtable |
 | Base classes | `FINOBJECT` (public) | typeinfo |
@@ -28,16 +32,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100013944` | `MIDI_DEV::CheckConnection()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) |
-| `0x1000fb4c4` | `MIDI_DEV::MIDI_DEV()` | constructor | none | none | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000fb4ec` | `MIDI_DEV::~MIDI_DEV()` | destructor | none | none | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000fb4f8` | `MIDI_DEV::GetMIDISystemID() const` | method | `unknown_return_t` **slot** | none | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000fb514` | `MIDI_DEV::SetName(__CFString const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000fb550` | `MIDI_DEV::CopyName()` | method | `unknown_return_t` **slot** | none | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000fb55c` | `MIDI_DEV::SetName(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) |
-| `0x1000fb5a8` | `MIDI_DEV::GetType()` | method | `unknown_return_t` **slot** | none | [60](../../../source-files/060-GlobalDocState.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100013944` | `MIDI_DEV::CheckConnection()` | method | `unknown_return_t` **slot** | none | [4](../../../source-files/004-InternalSound.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:4` |
+| `0x1000fb4c4` | `MIDI_DEV::MIDI_DEV()` | constructor | none | none | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000fb4ec` | `MIDI_DEV::~MIDI_DEV()` | destructor | none | none | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000fb4f8` | `MIDI_DEV::GetMIDISystemID() const` | method | `unknown_return_t` **slot** | none | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000fb514` | `MIDI_DEV::SetName(__CFString const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000fb550` | `MIDI_DEV::CopyName()` | method | `unknown_return_t` **slot** | none | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000fb55c` | `MIDI_DEV::SetName(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
+| `0x1000fb5a8` | `MIDI_DEV::GetType()` | method | `unknown_return_t` **slot** | none | [60](../../../source-files/060-GlobalDocState.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:60` |
 
 <a id="header"></a>
 

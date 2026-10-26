@@ -1,10 +1,14 @@
 # `TextRepeatEnclosure`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,17 +29,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002e3930` | `TextRepeatEnclosure::CreateTextRepeatEnclosure(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002ebc10` | `TextRepeatEnclosure::LoadEnclosure(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002ebc44` | `TextRepeatEnclosure::TextRepeatEnclosure(short)` | constructor | none | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002ebc88` | `TextRepeatEnclosure::SaveEnclosure(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002ebca0` | `TextRepeatEnclosure::DeleteEnclosure(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002ebcb4` | `TextRepeatEnclosure::CopyEnclosure(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002ebcc8` | `TextRepeatEnclosure::MoveEnclosure(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002ebcdc` | `TextRepeatEnclosure::SweepEnclosures(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002ebce8` | `TextRepeatEnclosure::ExistEnclosure(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002e3930` | `TextRepeatEnclosure::CreateTextRepeatEnclosure(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002ebc10` | `TextRepeatEnclosure::LoadEnclosure(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002ebc44` | `TextRepeatEnclosure::TextRepeatEnclosure(short)` | constructor | none | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002ebc88` | `TextRepeatEnclosure::SaveEnclosure(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002ebca0` | `TextRepeatEnclosure::DeleteEnclosure(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002ebcb4` | `TextRepeatEnclosure::CopyEnclosure(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002ebcc8` | `TextRepeatEnclosure::MoveEnclosure(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002ebcdc` | `TextRepeatEnclosure::SweepEnclosures(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002ebce8` | `TextRepeatEnclosure::ExistEnclosure(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
 
 ## Static members
 

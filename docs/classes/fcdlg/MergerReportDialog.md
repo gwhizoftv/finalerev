@@ -1,10 +1,14 @@
 # `fcdlg::MergerReportDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 72 bytes (allocation) | `operator new(72)` before its constructor |
 | Polymorphic | yes: vtable `0x1028eadc8`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -98,18 +102,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10047a1c4` | `fcdlg::MergerReportDialog::MergerReportDialog(EWND)` | constructor | none | `a1` **slots** | [263](../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10047a228` | `fcdlg::MergerReportDialog::~MergerReportDialog()` | destructor | none | none | [263](../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10047a240` | `fcdlg::MergerReportDialog::Open(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10047a2a0` | `fcdlg::MergerReportDialog::GetInstance(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10047a310` | `fcdlg::MergerReportDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [263](../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10047a328` | `fcdlg::MergerReportDialog::SetupTextBox()` | method | `unknown_return_t` **slot** | none | [263](../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10047a5e0` | `fcdlg::MergerReportDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [263](../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10047a644` | `fcdlg::MergerReportDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [263](../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10047a6a8` | `fcdlg::MergerReportDialog::OnCopyToClipboard()` | method | `unknown_return_t` **slot** | none | [263](../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10047a760` | `fcdlg::MergerReportDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [263](../../source-files/263-MergerReportDialog.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10047a1c4` | `fcdlg::MergerReportDialog::MergerReportDialog(EWND)` | constructor | none | `a1` **slots** | [263](../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10047a228` | `fcdlg::MergerReportDialog::~MergerReportDialog()` | destructor | none | none | [263](../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10047a240` | `fcdlg::MergerReportDialog::Open(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10047a2a0` | `fcdlg::MergerReportDialog::GetInstance(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10047a310` | `fcdlg::MergerReportDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [263](../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10047a328` | `fcdlg::MergerReportDialog::SetupTextBox()` | method | `unknown_return_t` **slot** | none | [263](../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10047a5e0` | `fcdlg::MergerReportDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [263](../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10047a644` | `fcdlg::MergerReportDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [263](../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10047a6a8` | `fcdlg::MergerReportDialog::OnCopyToClipboard()` | method | `unknown_return_t` **slot** | none | [263](../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10047a760` | `fcdlg::MergerReportDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [263](../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:263` |
 
 ## Static members
 

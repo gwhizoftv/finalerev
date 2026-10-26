@@ -1,10 +1,14 @@
 # `FCFretStyle_Pre25_3`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 84 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -65,15 +69,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003b0d58` | `FCFretStyle_Pre25_3::CopyLibIncidentData(short, OTHERBLOCK const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x1003b0f04` | `FCFretStyle_Pre25_3::ReverseBytesIncident(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) |
-| `0x100aca4c0` | `FCFretStyle_Pre25_3::GetFretNumFont() const` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100aca4d4` | `FCFretStyle_Pre25_3::GetFingNumFont() const` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acbed0` | `FCFretStyle_Pre25_3::FCFretStyle_Pre25_3()` | constructor | none | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acbef0` | `FCFretStyle_Pre25_3::SetFretNumFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
-| `0x100acbf0c` | `FCFretStyle_Pre25_3::SetFingNumFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003b0d58` | `FCFretStyle_Pre25_3::CopyLibIncidentData(short, OTHERBLOCK const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x1003b0f04` | `FCFretStyle_Pre25_3::ReverseBytesIncident(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
+| `0x100aca4c0` | `FCFretStyle_Pre25_3::GetFretNumFont() const` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100aca4d4` | `FCFretStyle_Pre25_3::GetFingNumFont() const` | method | `unknown_return_t` **slot** | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acbed0` | `FCFretStyle_Pre25_3::FCFretStyle_Pre25_3()` | constructor | none | none | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acbef0` | `FCFretStyle_Pre25_3::SetFretNumFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
+| `0x100acbf0c` | `FCFretStyle_Pre25_3::SetFingNumFont(ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [629](../../../source-files/629-CNVTSUBS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:629` |
 
 <a id="header"></a>
 

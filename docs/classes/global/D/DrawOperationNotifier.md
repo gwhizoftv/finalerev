@@ -1,10 +1,14 @@
 # `DrawOperationNotifier`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 24 bytes (allocation) | `operator new(24)` before its constructor |
 | Polymorphic | yes: vtable `0x1028efc30`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -32,14 +36,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100558c88` | `DrawOperationNotifier::DrawOperationNotifier()` | constructor | none | none | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100558c9c` | `DrawOperationNotifier::~DrawOperationNotifier()` | destructor | none | none | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100558cfc` | `DrawOperationNotifier::addItem(egraf::DLDATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100558d48` | `DrawOperationNotifier::replaceItem(egraf::DLDATA const&, EOBJID)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100558da4` | `DrawOperationNotifier::setListener(std::__1::shared_ptr<IDrawOperationListener>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) |
-| `0x100558e0c` | `DrawOperationNotifier::clearListener()` | method | `unknown_return_t` **slot** | none | [308](../../../source-files/308-DELTGFEN.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100558c88` | `DrawOperationNotifier::DrawOperationNotifier()` | constructor | none | none | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100558c9c` | `DrawOperationNotifier::~DrawOperationNotifier()` | destructor | none | none | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100558cfc` | `DrawOperationNotifier::addItem(egraf::DLDATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100558d48` | `DrawOperationNotifier::replaceItem(egraf::DLDATA const&, EOBJID)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100558da4` | `DrawOperationNotifier::setListener(std::__1::shared_ptr<IDrawOperationListener>)` | method | `unknown_return_t` **slot** | `a1` **slots** | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
+| `0x100558e0c` | `DrawOperationNotifier::clearListener()` | method | `unknown_return_t` **slot** | none | [308](../../../source-files/308-DELTGFEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:308` |
 
 <a id="header"></a>
 

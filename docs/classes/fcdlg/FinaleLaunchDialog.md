@@ -1,10 +1,14 @@
 # `fcdlg::FinaleLaunchDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 161 bytes | |
 | Polymorphic | yes: vtable `0x102900a40`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -104,25 +108,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007c97c0` | `fcdlg::FinaleLaunchDialog::FinaleLaunchDialog(EWND)` | constructor | none | `a1` **slots** | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007c9834` | `fcdlg::FinaleLaunchDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007c9934` | `fcdlg::FinaleLaunchDialog::On_RECENT_POPUP_Click()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007c99e8` | `fcdlg::FinaleLaunchDialog::On_SHAREMUSIC_Click()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007c9a4c` | `fcdlg::FinaleLaunchDialog::On_VIDEOS_Click()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007c9aa8` | `fcdlg::FinaleLaunchDialog::On_USERMANUALTOC_Click()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007c9b04` | `fcdlg::FinaleLaunchDialog::On_TUTORIAL_Click()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007c9b60` | `fcdlg::FinaleLaunchDialog::On_TOOLTIPS_PREVIOUS_Click()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007c9c6c` | `fcdlg::FinaleLaunchDialog::On_TOOLTIPS_NEXT_Click()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007c9d78` | `fcdlg::FinaleLaunchDialog::~FinaleLaunchDialog()` | destructor | none | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007c9d90` | `fcdlg::FinaleLaunchDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007c9e44` | `fcdlg::FinaleLaunchDialog::InitTipOfDay()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007c9f78` | `fcdlg::FinaleLaunchDialog::InitRecentFilesEntries()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007c9fd4` | `fcdlg::FinaleLaunchDialog::DoFinaleLaunchDialog()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007ca044` | `fcdlg::FinaleLaunchDialog::DoFinaleLaunchDialogAction(fcdlg::FinaleLaunchDialog::LAUNCH_ACTION_CHOICE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007ca08c` | `fcdlg::FinaleLaunchDialog::FLD_DoDefaultDoc()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
-| `0x1007ca0e4` | `fcdlg::FinaleLaunchDialog::FLD_DoOpenRecent()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007c97c0` | `fcdlg::FinaleLaunchDialog::FinaleLaunchDialog(EWND)` | constructor | none | `a1` **slots** | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9834` | `fcdlg::FinaleLaunchDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9934` | `fcdlg::FinaleLaunchDialog::On_RECENT_POPUP_Click()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c99e8` | `fcdlg::FinaleLaunchDialog::On_SHAREMUSIC_Click()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9a4c` | `fcdlg::FinaleLaunchDialog::On_VIDEOS_Click()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9aa8` | `fcdlg::FinaleLaunchDialog::On_USERMANUALTOC_Click()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9b04` | `fcdlg::FinaleLaunchDialog::On_TUTORIAL_Click()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9b60` | `fcdlg::FinaleLaunchDialog::On_TOOLTIPS_PREVIOUS_Click()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9c6c` | `fcdlg::FinaleLaunchDialog::On_TOOLTIPS_NEXT_Click()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9d78` | `fcdlg::FinaleLaunchDialog::~FinaleLaunchDialog()` | destructor | none | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9d90` | `fcdlg::FinaleLaunchDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9e44` | `fcdlg::FinaleLaunchDialog::InitTipOfDay()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9f78` | `fcdlg::FinaleLaunchDialog::InitRecentFilesEntries()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007c9fd4` | `fcdlg::FinaleLaunchDialog::DoFinaleLaunchDialog()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007ca044` | `fcdlg::FinaleLaunchDialog::DoFinaleLaunchDialogAction(fcdlg::FinaleLaunchDialog::LAUNCH_ACTION_CHOICE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007ca08c` | `fcdlg::FinaleLaunchDialog::FLD_DoDefaultDoc()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
+| `0x1007ca0e4` | `fcdlg::FinaleLaunchDialog::FLD_DoOpenRecent()` | method | `unknown_return_t` **slot** | none | [471](../../source-files/471-FinaleLaunchDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:471` |
 
 ## Static members
 

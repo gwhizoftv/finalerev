@@ -1,10 +1,14 @@
 # `fcdlg::ConfirmPromptPropertyPageLayout`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e0160`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::MusicSharingPropertyPageLayout` (public) | typeinfo |
@@ -107,13 +111,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100267b0c` | `fcdlg::ConfirmPromptPropertyPageLayout::~ConfirmPromptPropertyPageLayout()` | destructor | none | none | [140](../../source-files/140-DynString.cpp.md) |
-| `0x1002e8630` | `fcdlg::ConfirmPromptPropertyPageLayout::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e8670` | `fcdlg::ConfirmPromptPropertyPageLayout::OnNoClicked()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e8874` | `fcdlg::ConfirmPromptPropertyPageLayout::OnYesClicked()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e8aa0` | `fcdlg::ConfirmPromptPropertyPageLayout::OnSetActive()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100267b0c` | `fcdlg::ConfirmPromptPropertyPageLayout::~ConfirmPromptPropertyPageLayout()` | destructor | none | none | [140](../../source-files/140-DynString.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x1002e8630` | `fcdlg::ConfirmPromptPropertyPageLayout::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e8670` | `fcdlg::ConfirmPromptPropertyPageLayout::OnNoClicked()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e8874` | `fcdlg::ConfirmPromptPropertyPageLayout::OnYesClicked()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e8aa0` | `fcdlg::ConfirmPromptPropertyPageLayout::OnSetActive()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
 
 <a id="header"></a>
 

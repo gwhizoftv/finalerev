@@ -1,10 +1,14 @@
 # `WizardKeySig`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, constructor 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 8 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,18 +28,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a7e038` | `WizardKeySig::WizardKeySig()` | constructor | none | none | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a7e084` | `WizardKeySig::~WizardKeySig()` | destructor | none | none | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a7e0b0` | `WizardKeySig::RedrawFrame() const` | method | `unknown_return_t` **slot** | none | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a7e0dc` | `WizardKeySig::DoFrameScroll(unsigned int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a7e0f0` | `WizardKeySig::DoPopup(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a7e138` | `WizardKeySig::InitKeySig(EDLG, short, ECNTL)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a7e220` | `WizardKeySig::SetupKeySigInDoc() const` | method | `unknown_return_t` **slot** | none | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a7e2bc` | `WizardKeySig::GetHideKeySigShowAccis() const` | method | `unknown_return_t` **slot** | none | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a7e2d0` | `WizardKeySig::SetHideKeySigShowAccis(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) |
-| `0x100a7e2dc` | `WizardKeySig::GetIsKeyless() const` | method | `unknown_return_t` **slot** | none | [615](../../../source-files/615-TBROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a7e038` | `WizardKeySig::WizardKeySig()` | constructor | none | none | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a7e084` | `WizardKeySig::~WizardKeySig()` | destructor | none | none | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a7e0b0` | `WizardKeySig::RedrawFrame() const` | method | `unknown_return_t` **slot** | none | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a7e0dc` | `WizardKeySig::DoFrameScroll(unsigned int, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a7e0f0` | `WizardKeySig::DoPopup(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a7e138` | `WizardKeySig::InitKeySig(EDLG, short, ECNTL)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a7e220` | `WizardKeySig::SetupKeySigInDoc() const` | method | `unknown_return_t` **slot** | none | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a7e2bc` | `WizardKeySig::GetHideKeySigShowAccis() const` | method | `unknown_return_t` **slot** | none | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a7e2d0` | `WizardKeySig::SetHideKeySigShowAccis(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
+| `0x100a7e2dc` | `WizardKeySig::GetIsKeyless() const` | method | `unknown_return_t` **slot** | none | [615](../../../source-files/615-TBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:615` |
 
 <a id="header"></a>
 

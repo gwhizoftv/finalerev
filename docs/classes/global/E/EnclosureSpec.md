@@ -1,10 +1,14 @@
 # `EnclosureSpec`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 29, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 16 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,38 +34,38 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002e2cc4` | `EnclosureSpec::GetEnclosureSpecSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e2d08` | `EnclosureSpec::SetXAdd(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e2d34` | `EnclosureSpec::SetYAdd(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e2d60` | `EnclosureSpec::SetXMargin(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e2d8c` | `EnclosureSpec::SetYMargin(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e2db8` | `EnclosureSpec::SetLineWidth(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e2de4` | `EnclosureSpec::SetSides(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e2e1c` | `EnclosureSpec::SetFixedSize(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e2e2c` | `EnclosureSpec::SetNotTall(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e2e3c` | `EnclosureSpec::SetEqualAspect(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e2e4c` | `EnclosureSpec::SetOpaque(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e2e5c` | `EnclosureSpec::SetRoundCorners(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e2e6c` | `EnclosureSpec::SetCornerRadius(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e2e98` | `EnclosureSpec::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e331c` | `EnclosureSpec::PopulateFromMarkup(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e3330` | `EnclosureSpec::AddToMarkup(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, MarkupElement&, EnclosureSpec const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e33b8` | `EnclosureSpec::AddChildElementsToMarkup(MarkupElement&, EnclosureSpec const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e36b4` | `EnclosureSpec::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002e3700` | `EnclosureSpec::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) |
-| `0x1002eb280` | `EnclosureSpec::LoadEnclosure(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002eb2b8` | `EnclosureSpec::EnclosureSpec(short, short)` | constructor | none | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002eb2fc` | `EnclosureSpec::DrawEnclosure(int, int, int, int, ERECT*, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002eb658` | `EnclosureSpec::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002eb6a4` | `EnclosureSpec::ResetEnclosure()` | method | `unknown_return_t` **slot** | none | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002eb8b4` | `EnclosureSpec::SetEnclosureType(ENCLOSURE_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002eb98c` | `EnclosureSpec::GetEnclosureType() const` | method | `unknown_return_t` **slot** | none | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002eba50` | `EnclosureSpec::SaveEnclosure(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1002eba6c` | `EnclosureSpec::SweepEnclosures(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) |
-| `0x1009c504c` | `EnclosureSpec::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009c5314` | `EnclosureSpec::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002e2cc4` | `EnclosureSpec::GetEnclosureSpecSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e2d08` | `EnclosureSpec::SetXAdd(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e2d34` | `EnclosureSpec::SetYAdd(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e2d60` | `EnclosureSpec::SetXMargin(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e2d8c` | `EnclosureSpec::SetYMargin(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e2db8` | `EnclosureSpec::SetLineWidth(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e2de4` | `EnclosureSpec::SetSides(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e2e1c` | `EnclosureSpec::SetFixedSize(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e2e2c` | `EnclosureSpec::SetNotTall(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e2e3c` | `EnclosureSpec::SetEqualAspect(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e2e4c` | `EnclosureSpec::SetOpaque(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e2e5c` | `EnclosureSpec::SetRoundCorners(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e2e6c` | `EnclosureSpec::SetCornerRadius(EnclosureSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e2e98` | `EnclosureSpec::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e331c` | `EnclosureSpec::PopulateFromMarkup(MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e3330` | `EnclosureSpec::AddToMarkup(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, MarkupElement&, EnclosureSpec const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e33b8` | `EnclosureSpec::AddChildElementsToMarkup(MarkupElement&, EnclosureSpec const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e36b4` | `EnclosureSpec::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002e3700` | `EnclosureSpec::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [157](../../../source-files/157-EnclosureSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:157` |
+| `0x1002eb280` | `EnclosureSpec::LoadEnclosure(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002eb2b8` | `EnclosureSpec::EnclosureSpec(short, short)` | constructor | none | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002eb2fc` | `EnclosureSpec::DrawEnclosure(int, int, int, int, ERECT*, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002eb658` | `EnclosureSpec::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002eb6a4` | `EnclosureSpec::ResetEnclosure()` | method | `unknown_return_t` **slot** | none | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002eb8b4` | `EnclosureSpec::SetEnclosureType(ENCLOSURE_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002eb98c` | `EnclosureSpec::GetEnclosureType() const` | method | `unknown_return_t` **slot** | none | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002eba50` | `EnclosureSpec::SaveEnclosure(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1002eba6c` | `EnclosureSpec::SweepEnclosures(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [161](../../../source-files/161-ShapeDefMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:161` |
+| `0x1009c504c` | `EnclosureSpec::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009c5314` | `EnclosureSpec::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `LyricOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 36, constructor 4, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 160 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -45,47 +49,47 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007a95e8` | `LyricOptions::LyricOptions()` | constructor | none | none | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007a96fc` | `LyricOptions::LyricOptions(LyricOptions const&)` | constructor | none | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007a98fc` | `LyricOptions::operator=(LyricOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007a9a88` | `LyricOptions::Load()` | method | `unknown_return_t` **slot** | none | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007a9bb8` | `LyricOptions::Reset()` | method | `unknown_return_t` **slot** | none | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007a9d18` | `LyricOptions::Save() const` | method | `unknown_return_t` **slot** | none | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007a9dc4` | `LyricOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aa0c0` | `LyricOptions::SetLyricSyllPosStyles(LY_SYLL_POS_STYLE const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aa0d4` | `LyricOptions::SetWordExtConnectStyles(SSENTCNCTSTYLE const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aa118` | `LyricOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aa1a4` | `LyricOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aa2a8` | `LyricOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aa5bc` | `LyricOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aa984` | `LyricOptions::GetLyricOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aa9c8` | `LyricOptions::SetHyphenChar(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aaa00` | `LyricOptions::SetMaxHyphenSeparation(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aaa2c` | `LyricOptions::SetWordExtVertOffset(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aaa58` | `LyricOptions::SetWordExtHorzOffset(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aaa84` | `LyricOptions::SetUseSmartWordExtensions(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aaa90` | `LyricOptions::SetUseAltHyphenFont(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aaa9c` | `LyricOptions::SetAltHyphenFont(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aaafc` | `LyricOptions::SetUseSmartHyphens(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aab08` | `LyricOptions::SetSmartHyphenStart(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aab78` | `LyricOptions::SetWordExtNeedUnderscore(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aab84` | `LyricOptions::SetWordExtMinLength(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aabb0` | `LyricOptions::SetWordExtOffsetToNotehead(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aabbc` | `LyricOptions::SetLyricUseEdgePunctuation(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aabc8` | `LyricOptions::SetLyricPunctuationToIgnore(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aac90` | `LyricOptions::SetShowAutoNumbersOnVerses(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aac9c` | `LyricOptions::SetShowAutoNumbersOnChoruses(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aaca8` | `LyricOptions::SetShowAutoNumbersOnSections(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aacb4` | `LyricOptions::SetLyricAutoNumType(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aad24` | `LyricOptions::SetWordExtLineWidth(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aad50` | `LyricOptions::SetLyricSyllPosStyle(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aadb4` | `LyricOptions::SetWordExtConnectStyle(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007aae10` | `LyricOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007ab588` | `LyricOptions::CreateLyricOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007ab800` | `LyricOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
-| `0x1007ab8d0` | `LyricOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007a95e8` | `LyricOptions::LyricOptions()` | constructor | none | none | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007a96fc` | `LyricOptions::LyricOptions(LyricOptions const&)` | constructor | none | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007a98fc` | `LyricOptions::operator=(LyricOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007a9a88` | `LyricOptions::Load()` | method | `unknown_return_t` **slot** | none | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007a9bb8` | `LyricOptions::Reset()` | method | `unknown_return_t` **slot** | none | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007a9d18` | `LyricOptions::Save() const` | method | `unknown_return_t` **slot** | none | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007a9dc4` | `LyricOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aa0c0` | `LyricOptions::SetLyricSyllPosStyles(LY_SYLL_POS_STYLE const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aa0d4` | `LyricOptions::SetWordExtConnectStyles(SSENTCNCTSTYLE const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aa118` | `LyricOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aa1a4` | `LyricOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aa2a8` | `LyricOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aa5bc` | `LyricOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aa984` | `LyricOptions::GetLyricOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aa9c8` | `LyricOptions::SetHyphenChar(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aaa00` | `LyricOptions::SetMaxHyphenSeparation(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aaa2c` | `LyricOptions::SetWordExtVertOffset(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aaa58` | `LyricOptions::SetWordExtHorzOffset(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aaa84` | `LyricOptions::SetUseSmartWordExtensions(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aaa90` | `LyricOptions::SetUseAltHyphenFont(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aaa9c` | `LyricOptions::SetAltHyphenFont(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aaafc` | `LyricOptions::SetUseSmartHyphens(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aab08` | `LyricOptions::SetSmartHyphenStart(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aab78` | `LyricOptions::SetWordExtNeedUnderscore(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aab84` | `LyricOptions::SetWordExtMinLength(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aabb0` | `LyricOptions::SetWordExtOffsetToNotehead(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aabbc` | `LyricOptions::SetLyricUseEdgePunctuation(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aabc8` | `LyricOptions::SetLyricPunctuationToIgnore(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aac90` | `LyricOptions::SetShowAutoNumbersOnVerses(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aac9c` | `LyricOptions::SetShowAutoNumbersOnChoruses(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aaca8` | `LyricOptions::SetShowAutoNumbersOnSections(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aacb4` | `LyricOptions::SetLyricAutoNumType(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aad24` | `LyricOptions::SetWordExtLineWidth(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aad50` | `LyricOptions::SetLyricSyllPosStyle(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aadb4` | `LyricOptions::SetWordExtConnectStyle(LyricOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007aae10` | `LyricOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007ab588` | `LyricOptions::CreateLyricOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007ab800` | `LyricOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
+| `0x1007ab8d0` | `LyricOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [463](../../../source-files/463-LyricOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:463` |
 
 ## Static members
 

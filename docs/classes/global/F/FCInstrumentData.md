@@ -1,10 +1,14 @@
 # `FCInstrumentData`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 560 bytes (allocation) | `operator new(560)` before its constructor |
 | Polymorphic | yes: vtable `0x102902340`, 16 slots in its first group | decoded vtable |
 | Base classes | `IInstrumentData` (public) | typeinfo |
@@ -57,30 +61,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006fbe1c` | `FCInstrumentData::GetUUIDString() const` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) |
-| `0x100813a4c` | `FCInstrumentData::FCInstrumentData(FCInstrumentManager&)` | constructor | none | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100813ccc` | `FCInstrumentData::~FCInstrumentData()` | destructor | none | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100813d9c` | `FCInstrumentData::GetNumberStyle(STAFF_AUTONUMBER_TYPE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100813f14` | `FCInstrumentData::GetStaffOrGroupName() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100813fc4` | `FCInstrumentData::GetAbbreviatedName() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100813ff8` | `FCInstrumentData::GetFamilies() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008141a0` | `FCInstrumentData::GetNumberOfStaves() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008141d8` | `FCInstrumentData::GetNotationStyle() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x10081426c` | `FCInstrumentData::GetShowNoteColors() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008142c4` | `FCInstrumentData::GetSingleLineStaff() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x10081431c` | `FCInstrumentData::IsPercussion() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100814368` | `FCInstrumentData::GetDefaultClef(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100814438` | `FCInstrumentData::StringToEClef(FinString const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x1008147d0` | `FCInstrumentData::GetTransposedClef() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100814814` | `FCInstrumentData::GetRawTransposition() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100819718` | `FCInstrumentData::IsMultiStaff() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100819738` | `FCInstrumentData::GetUseKeySigs() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100819740` | `FCInstrumentData::GetFretInstrument() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100819748` | `FCInstrumentData::GetUseTabLetters() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100819750` | `FCInstrumentData::GetPercNote() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
-| `0x100819758` | `FCInstrumentData::GetPercLayout() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006fbe1c` | `FCInstrumentData::GetUUIDString() const` | method | `unknown_return_t` **slot** | none | [418](../../../source-files/418-EDTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:418` |
+| `0x100813a4c` | `FCInstrumentData::FCInstrumentData(FCInstrumentManager&)` | constructor | none | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100813ccc` | `FCInstrumentData::~FCInstrumentData()` | destructor | none | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100813d9c` | `FCInstrumentData::GetNumberStyle(STAFF_AUTONUMBER_TYPE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100813f14` | `FCInstrumentData::GetStaffOrGroupName() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100813fc4` | `FCInstrumentData::GetAbbreviatedName() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100813ff8` | `FCInstrumentData::GetFamilies() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008141a0` | `FCInstrumentData::GetNumberOfStaves() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008141d8` | `FCInstrumentData::GetNotationStyle() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x10081426c` | `FCInstrumentData::GetShowNoteColors() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008142c4` | `FCInstrumentData::GetSingleLineStaff() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x10081431c` | `FCInstrumentData::IsPercussion() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100814368` | `FCInstrumentData::GetDefaultClef(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100814438` | `FCInstrumentData::StringToEClef(FinString const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x1008147d0` | `FCInstrumentData::GetTransposedClef() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100814814` | `FCInstrumentData::GetRawTransposition() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100819718` | `FCInstrumentData::IsMultiStaff() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100819738` | `FCInstrumentData::GetUseKeySigs() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100819740` | `FCInstrumentData::GetFretInstrument() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100819748` | `FCInstrumentData::GetUseTabLetters() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100819750` | `FCInstrumentData::GetPercNote() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
+| `0x100819758` | `FCInstrumentData::GetPercLayout() const` | method | `unknown_return_t` **slot** | none | [491](../../../source-files/491-TieSpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:491` |
 
 <a id="header"></a>
 

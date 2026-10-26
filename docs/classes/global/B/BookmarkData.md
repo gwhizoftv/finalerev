@@ -1,10 +1,14 @@
 # `BookmarkData`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 81 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -32,22 +36,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100674fa4` | `BookmarkData::InitMarkDialog()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100675228` | `BookmarkData::SetBookmarkSettingsInDialog(BOOKMARK const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100675b48` | `BookmarkData::CheckDependencies(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100675cb4` | `BookmarkData::EnableUpdateAndDeleteButtons(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x10067623c` | `BookmarkData::DisplayCurrentBookmark()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x10067657c` | `BookmarkData::GetNextBookmarkName(FinUString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100676d08` | `BookmarkData::UpdateBookmarkNameChange()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100676ff4` | `BookmarkData::BookmarkList_RemoveFromList(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x10067716c` | `BookmarkData::BookmarkList_AddToList()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100677374` | `BookmarkData::UpdateBookmark()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x1006774e8` | `BookmarkData::AddBookmark(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100677dbc` | `BookmarkData::HandleDeleteAction()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x10067846c` | `BookmarkData::HandleClickedSelectionInScrollingList()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) |
-| `0x100678634` | `BookmarkData::CheckActivation()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100674fa4` | `BookmarkData::InitMarkDialog()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100675228` | `BookmarkData::SetBookmarkSettingsInDialog(BOOKMARK const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100675b48` | `BookmarkData::CheckDependencies(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100675cb4` | `BookmarkData::EnableUpdateAndDeleteButtons(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x10067623c` | `BookmarkData::DisplayCurrentBookmark()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x10067657c` | `BookmarkData::GetNextBookmarkName(FinUString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100676d08` | `BookmarkData::UpdateBookmarkNameChange()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100676ff4` | `BookmarkData::BookmarkList_RemoveFromList(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x10067716c` | `BookmarkData::BookmarkList_AddToList()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100677374` | `BookmarkData::UpdateBookmark()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x1006774e8` | `BookmarkData::AddBookmark(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100677dbc` | `BookmarkData::HandleDeleteAction()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x10067846c` | `BookmarkData::HandleClickedSelectionInScrollingList()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
+| `0x100678634` | `BookmarkData::CheckActivation()` | method | `unknown_return_t` **slot** | none | [382](../../../source-files/382-MARKERS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:382` |
 
 <a id="header"></a>
 

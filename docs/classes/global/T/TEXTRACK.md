@@ -1,10 +1,14 @@
 # `TEXTRACK`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 54 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,13 +31,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100382f00` | `TEXTRACK::LockSyllable(short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x1003831f0` | `TEXTRACK::LockTextTrack(short, short, unsigned short const**)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10038322c` | `TEXTRACK::UnlockTextTrack() const` | method | `unknown_return_t` **slot** | none | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10038326c` | `TEXTRACK::ResetSyllableCache()` | method | `unknown_return_t` **slot** | none | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100383478` | `TEXTRACK::Reset()` | method | `unknown_return_t` **slot** | none | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100382f00` | `TEXTRACK::LockSyllable(short, short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x1003831f0` | `TEXTRACK::LockTextTrack(short, short, unsigned short const**)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10038322c` | `TEXTRACK::UnlockTextTrack() const` | method | `unknown_return_t` **slot** | none | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10038326c` | `TEXTRACK::ResetSyllableCache()` | method | `unknown_return_t` **slot** | none | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100383478` | `TEXTRACK::Reset()` | method | `unknown_return_t` **slot** | none | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
 
 <a id="header"></a>
 

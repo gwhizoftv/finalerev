@@ -1,10 +1,14 @@
 # `ftool::SpeedyEntryTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f6868`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::FinaleTool` (public) | typeinfo |
@@ -96,29 +100,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::SpeedyEntryTool::~SpeedyEntryTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10064b47c` | `ftool::SpeedyEntryTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064b68c` | `ftool::SpeedyEntryTool::DoPaletteClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064b850` | `ftool::SpeedyEntryTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064b8c4` | `ftool::SpeedyEntryTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064bf0c` | `ftool::SpeedyEntryTool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064c050` | `ftool::SpeedyEntryTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064cf14` | `ftool::SpeedyEntryTool::DoMenuDoneHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064d01c` | `ftool::SpeedyEntryTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064d98c` | `ftool::SpeedyEntryTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064daa4` | `ftool::SpeedyEntryTool::DoActivateAppHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064dac8` | `ftool::SpeedyEntryTool::DoDeactivateAppHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064db30` | `ftool::SpeedyEntryTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064dea0` | `ftool::SpeedyEntryTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064dec0` | `ftool::SpeedyEntryTool::DoClickPlayPrepareHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064df14` | `ftool::SpeedyEntryTool::DoClickPlayDoneHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064dfdc` | `ftool::SpeedyEntryTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064e0b0` | `ftool::SpeedyEntryTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064e270` | `ftool::SpeedyEntryTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064e2b8` | `ftool::SpeedyEntryTool::DoInitMidiHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) |
-| `0x10064e2d8` | `ftool::SpeedyEntryTool::DoExitMidiHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::SpeedyEntryTool::~SpeedyEntryTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10064b47c` | `ftool::SpeedyEntryTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064b68c` | `ftool::SpeedyEntryTool::DoPaletteClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064b850` | `ftool::SpeedyEntryTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064b8c4` | `ftool::SpeedyEntryTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064bf0c` | `ftool::SpeedyEntryTool::DoLayerChangeDoneHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064c050` | `ftool::SpeedyEntryTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064cf14` | `ftool::SpeedyEntryTool::DoMenuDoneHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064d01c` | `ftool::SpeedyEntryTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064d98c` | `ftool::SpeedyEntryTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064daa4` | `ftool::SpeedyEntryTool::DoActivateAppHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064dac8` | `ftool::SpeedyEntryTool::DoDeactivateAppHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064db30` | `ftool::SpeedyEntryTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064dea0` | `ftool::SpeedyEntryTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064dec0` | `ftool::SpeedyEntryTool::DoClickPlayPrepareHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064df14` | `ftool::SpeedyEntryTool::DoClickPlayDoneHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064dfdc` | `ftool::SpeedyEntryTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064e0b0` | `ftool::SpeedyEntryTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064e270` | `ftool::SpeedyEntryTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064e2b8` | `ftool::SpeedyEntryTool::DoInitMidiHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064e2d8` | `ftool::SpeedyEntryTool::DoExitMidiHandler()` | method | `unknown_return_t` **slot** | none | [369](../../source-files/369-SPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:369` |
 
 <a id="header"></a>
 

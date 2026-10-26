@@ -1,10 +1,14 @@
 # `SYSTEM_CLIP_SERVICE`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 15 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 80 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -31,23 +35,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007bb4e0` | `SYSTEM_CLIP_SERVICE::HasDataType(ID_FSL_CLIP_TYPE, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) |
-| `0x1007bb4ec` | `SYSTEM_CLIP_SERVICE::PasteboardContainsDataType(NSString*, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) |
-| `0x1007bb550` | `SYSTEM_CLIP_SERVICE::EmptyClipboard(NSPasteboard**)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) |
-| `0x1007bb5a8` | `SYSTEM_CLIP_SERVICE::OpenClipboard()` | qualified function | `unknown_return_t` **slot** | none | [467](../../../source-files/467-SYSCLIP.CPP.md) |
-| `0x1007bb5b0` | `SYSTEM_CLIP_SERVICE::CloseClipboard()` | qualified function | `unknown_return_t` **slot** | none | [467](../../../source-files/467-SYSCLIP.CPP.md) |
-| `0x1007bb5b4` | `SYSTEM_CLIP_SERVICE::PutClipboardData(ID_FSL_CLIP_TYPE, void const*, int, bool, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) |
-| `0x1007bb5c0` | `SYSTEM_CLIP_SERVICE::PutClipboardData(NSString*, void const*, int, bool, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) |
-| `0x1007bb638` | `SYSTEM_CLIP_SERVICE::GetClipboardData(ID_FSL_CLIP_TYPE, SystemClipData&, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) |
-| `0x1007bb6bc` | `SYSTEM_CLIP_SERVICE::GetClipboardData(NSString*, NSMutableData*, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) |
-| `0x1007bb824` | `SYSTEM_CLIP_SERVICE::PutClipboardData(ID_FSL_CLIP_TYPE, SystemClipData&, bool, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) |
-| `0x1007bb834` | `SYSTEM_CLIP_SERVICE::PutClipboardData(NSString*, NSData*, bool, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) |
-| `0x1007bb9a0` | `SYSTEM_CLIP_SERVICE::PasteMIDIFile(FINREGION const&, bool)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) |
-| `0x1007bbb64` | `SYSTEM_CLIP_SERVICE::CopyMIDIFile(FINREGION const&, bool)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) |
-| `0x1007bbd68` | `SYSTEM_CLIP_SERVICE::SetClipboardText(CHAR_LIST*, ID_FSL_CLIP_TYPE, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) |
-| `0x1007bbdd8` | `SYSTEM_CLIP_SERVICE::GetClipboardText(SystemClipData&, ID_FSL_CLIP_TYPE&, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007bb4e0` | `SYSTEM_CLIP_SERVICE::HasDataType(ID_FSL_CLIP_TYPE, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
+| `0x1007bb4ec` | `SYSTEM_CLIP_SERVICE::PasteboardContainsDataType(NSString*, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
+| `0x1007bb550` | `SYSTEM_CLIP_SERVICE::EmptyClipboard(NSPasteboard**)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
+| `0x1007bb5a8` | `SYSTEM_CLIP_SERVICE::OpenClipboard()` | qualified function | `unknown_return_t` **slot** | none | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
+| `0x1007bb5b0` | `SYSTEM_CLIP_SERVICE::CloseClipboard()` | qualified function | `unknown_return_t` **slot** | none | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
+| `0x1007bb5b4` | `SYSTEM_CLIP_SERVICE::PutClipboardData(ID_FSL_CLIP_TYPE, void const*, int, bool, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
+| `0x1007bb5c0` | `SYSTEM_CLIP_SERVICE::PutClipboardData(NSString*, void const*, int, bool, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
+| `0x1007bb638` | `SYSTEM_CLIP_SERVICE::GetClipboardData(ID_FSL_CLIP_TYPE, SystemClipData&, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
+| `0x1007bb6bc` | `SYSTEM_CLIP_SERVICE::GetClipboardData(NSString*, NSMutableData*, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
+| `0x1007bb824` | `SYSTEM_CLIP_SERVICE::PutClipboardData(ID_FSL_CLIP_TYPE, SystemClipData&, bool, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
+| `0x1007bb834` | `SYSTEM_CLIP_SERVICE::PutClipboardData(NSString*, NSData*, bool, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
+| `0x1007bb9a0` | `SYSTEM_CLIP_SERVICE::PasteMIDIFile(FINREGION const&, bool)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
+| `0x1007bbb64` | `SYSTEM_CLIP_SERVICE::CopyMIDIFile(FINREGION const&, bool)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
+| `0x1007bbd68` | `SYSTEM_CLIP_SERVICE::SetClipboardText(CHAR_LIST*, ID_FSL_CLIP_TYPE, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
+| `0x1007bbdd8` | `SYSTEM_CLIP_SERVICE::GetClipboardText(SystemClipData&, ID_FSL_CLIP_TYPE&, NSPasteboard*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [467](../../../source-files/467-SYSCLIP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:467` |
 
 <a id="header"></a>
 

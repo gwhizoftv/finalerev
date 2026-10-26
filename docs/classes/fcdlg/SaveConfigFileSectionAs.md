@@ -1,10 +1,14 @@
 # `fcdlg::SaveConfigFileSectionAs`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 178 bytes | |
 | Polymorphic | yes: vtable `0x1028ef800`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -108,13 +112,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100520cd8` | `fcdlg::SaveConfigFileSectionAs::SaveConfigFileSectionAs(FinUString const&, FinUString const&, int, FinUString const&, int, int, short, ENIGMAFILE const&, EWND)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [306](../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520e00` | `fcdlg::SaveConfigFileSectionAs::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [306](../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520e08` | `fcdlg::SaveConfigFileSectionAs::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [306](../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x100520f18` | `fcdlg::SaveConfigFileSectionAs::OnOK()` | method | `unknown_return_t` **slot** | none | [306](../../source-files/306-ScoreCanvas.cpp.md) |
-| `0x1005210b4` | `fcdlg::SaveConfigFileSectionAs::~SaveConfigFileSectionAs()` | destructor | none | none | [306](../../source-files/306-ScoreCanvas.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100520cd8` | `fcdlg::SaveConfigFileSectionAs::SaveConfigFileSectionAs(FinUString const&, FinUString const&, int, FinUString const&, int, int, short, ENIGMAFILE const&, EWND)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [306](../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520e00` | `fcdlg::SaveConfigFileSectionAs::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [306](../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520e08` | `fcdlg::SaveConfigFileSectionAs::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [306](../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x100520f18` | `fcdlg::SaveConfigFileSectionAs::OnOK()` | method | `unknown_return_t` **slot** | none | [306](../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:306` |
+| `0x1005210b4` | `fcdlg::SaveConfigFileSectionAs::~SaveConfigFileSectionAs()` | destructor | none | none | [306](../../source-files/306-ScoreCanvas.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:306` |
 
 <a id="header"></a>
 

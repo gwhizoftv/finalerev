@@ -1,10 +1,14 @@
 # `egraf::GUIDE_MARKER_ADDER`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 2, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 20 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,10 +31,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10078466c` | `egraf::GUIDE_MARKER_ADDER::~GUIDE_MARKER_ADDER()` | destructor | none | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x10079c7c8` | `egraf::GUIDE_MARKER_ADDER::GUIDE_MARKER_ADDER(GUIDE_ORIENT, short, int, EOBJID)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10078466c` | `egraf::GUIDE_MARKER_ADDER::~GUIDE_MARKER_ADDER()` | destructor | none | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x10079c7c8` | `egraf::GUIDE_MARKER_ADDER::GUIDE_MARKER_ADDER(GUIDE_ORIENT, short, int, EOBJID)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `TABALTER`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 22 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 136 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,30 +33,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10065c5d4` | `TABALTER::LoadTabAlter(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065c65c` | `TABALTER::LoadTabAlterByIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065c674` | `TABALTER::SaveTabAlter(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065c720` | `TABALTER::SaveTabAlterByIncident(int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065c72c` | `TABALTER::SaveTabAlter() const` | method | `unknown_return_t` **slot** | none | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065c750` | `TABALTER::SweepLoadTabAlter(int, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065c778` | `TABALTER::SweepAll(int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065c7e8` | `TABALTER::Delete(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065c7fc` | `TABALTER::Delete(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065c8a0` | `TABALTER::DeleteByIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065c904` | `TABALTER::Exist(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065c914` | `TABALTER::FindLowestNoteID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065c9c4` | `TABALTER::FindHighestNoteID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065ca78` | `TABALTER::FindNextLowerNoteID(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x10065cbd0` | `TABALTER::FindNextHigherNoteID(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) |
-| `0x100a77078` | `TABALTER::GetTabAlterSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a770bc` | `TABALTER::SetNoteID(TABALTER&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a770e8` | `TABALTER::SetStringNumber(TABALTER&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a77114` | `TABALTER::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a77250` | `TABALTER::CreateTabAlter(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a7734c` | `TABALTER::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
-| `0x100a773e0` | `TABALTER::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10065c5d4` | `TABALTER::LoadTabAlter(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065c65c` | `TABALTER::LoadTabAlterByIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065c674` | `TABALTER::SaveTabAlter(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065c720` | `TABALTER::SaveTabAlterByIncident(int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065c72c` | `TABALTER::SaveTabAlter() const` | method | `unknown_return_t` **slot** | none | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065c750` | `TABALTER::SweepLoadTabAlter(int, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065c778` | `TABALTER::SweepAll(int&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065c7e8` | `TABALTER::Delete(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065c7fc` | `TABALTER::Delete(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065c8a0` | `TABALTER::DeleteByIncident(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065c904` | `TABALTER::Exist(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065c914` | `TABALTER::FindLowestNoteID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065c9c4` | `TABALTER::FindHighestNoteID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065ca78` | `TABALTER::FindNextLowerNoteID(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x10065cbd0` | `TABALTER::FindNextHigherNoteID(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [374](../../../source-files/374-HP_Options_Garritan.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:374` |
+| `0x100a77078` | `TABALTER::GetTabAlterSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a770bc` | `TABALTER::SetNoteID(TABALTER&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a770e8` | `TABALTER::SetStringNumber(TABALTER&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a77114` | `TABALTER::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a77250` | `TABALTER::CreateTabAlter(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a7734c` | `TABALTER::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
+| `0x100a773e0` | `TABALTER::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, int, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [610](../../../source-files/610-TabAlterMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:610` |
 
 ## Static members
 

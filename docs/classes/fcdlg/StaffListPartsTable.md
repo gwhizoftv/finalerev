@@ -1,10 +1,14 @@
 # `fcdlg::StaffListPartsTable`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 152 bytes | |
 | Polymorphic | yes: vtable `0x1028d5e10`, 26 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCPartsTable` (public) | typeinfo |
@@ -57,18 +61,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017400c` | `fcdlg::StaffListPartsTable::StaffListPartsTable(int, int, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x10017409c` | `fcdlg::StaffListPartsTable::AddPartToList(FCPartDefinition const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001740f8` | `fcdlg::StaffListPartsTable::SetupColumns()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001740fc` | `fcdlg::StaffListPartsTable::CheckAllStaves(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x100174170` | `fcdlg::StaffListPartsTable::UpdateCheckAllCB(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x100174218` | `fcdlg::StaffListPartsTable::ProcessCheckboxClick(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001742bc` | `fcdlg::StaffListPartsTable::OnInitDialog(EDLG, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758bc` | `fcdlg::StaffListPartsTable::~StaffListPartsTable()` | destructor | none | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758d4` | `fcdlg::StaffListPartsTable::CalcInitialSize(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001758f0` | `fcdlg::StaffListPartsTable::ColumnIsHierarchical(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017400c` | `fcdlg::StaffListPartsTable::StaffListPartsTable(int, int, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x10017409c` | `fcdlg::StaffListPartsTable::AddPartToList(FCPartDefinition const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x1001740f8` | `fcdlg::StaffListPartsTable::SetupColumns()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x1001740fc` | `fcdlg::StaffListPartsTable::CheckAllStaves(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100174170` | `fcdlg::StaffListPartsTable::UpdateCheckAllCB(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100174218` | `fcdlg::StaffListPartsTable::ProcessCheckboxClick(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x1001742bc` | `fcdlg::StaffListPartsTable::OnInitDialog(EDLG, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x1001758bc` | `fcdlg::StaffListPartsTable::~StaffListPartsTable()` | destructor | none | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x1001758d4` | `fcdlg::StaffListPartsTable::CalcInitialSize(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x1001758f0` | `fcdlg::StaffListPartsTable::ColumnIsHierarchical(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:82; folded/shared-origins` |
 
 <a id="header"></a>
 

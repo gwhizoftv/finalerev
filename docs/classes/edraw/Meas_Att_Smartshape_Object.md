@@ -1,10 +1,14 @@
 # `edraw::Meas_Att_Smartshape_Object`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 2, operator 1, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 120 bytes (exact) | `std::vector<edraw::Meas_Att_Smartshape_Object>` holds `SIZE_MAX / 120` |
 | Polymorphic | yes: vtable `0x102909890`, 18 slots in its first group | decoded vtable |
 | Base classes | `edraw::Multi_IMT_Attached_Report_Obj` (public, offset 0); `edraw::Smartshape_Object` (public, offset 56) | typeinfo |
@@ -41,19 +45,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100929d68` | `edraw::Meas_Att_Smartshape_Object::Hilite(HILITE_TYPE) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100929ee0` | `edraw::Meas_Att_Smartshape_Object::HiliteRect(HILITE_TYPE, Efix32BoundRect const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x10092a7f0` | `edraw::Meas_Att_Smartshape_Object::DrawAttachmentLines(UpdateRectList*, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x10092ae1c` | `edraw::Meas_Att_Smartshape_Object::~Meas_Att_Smartshape_Object()` | destructor | none | none | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x10092baec` | `edraw::Meas_Att_Smartshape_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x10092bb6c` | `edraw::Meas_Att_Smartshape_Object::CanDrawAttachmentLine(short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x1009342c8` | `edraw::Meas_Att_Smartshape_Object::operator=(edraw::Meas_Att_Smartshape_Object const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100939844` | `edraw::Meas_Att_Smartshape_Object::IsTypeInLineage(ReportObjectType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100939860` | `edraw::Meas_Att_Smartshape_Object::GetObjectTool() const` | method | `unknown_return_t` **slot** | none | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100939868` | `edraw::Meas_Att_Smartshape_Object::Clone() const` | method | `unknown_return_t` **slot** | none | [559](../../source-files/559-REPORTS.CPP.md) |
-| `0x100939fec` | `edraw::Meas_Att_Smartshape_Object::Meas_Att_Smartshape_Object(edraw::Meas_Att_Smartshape_Object const&)` | constructor | none | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100929d68` | `edraw::Meas_Att_Smartshape_Object::Hilite(HILITE_TYPE) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100929ee0` | `edraw::Meas_Att_Smartshape_Object::HiliteRect(HILITE_TYPE, Efix32BoundRect const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x10092a7f0` | `edraw::Meas_Att_Smartshape_Object::DrawAttachmentLines(UpdateRectList*, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x10092ae1c` | `edraw::Meas_Att_Smartshape_Object::~Meas_Att_Smartshape_Object()` | destructor | none | none | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x10092baec` | `edraw::Meas_Att_Smartshape_Object::ReportObjEquivalent(edraw::Report_Object const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x10092bb6c` | `edraw::Meas_Att_Smartshape_Object::CanDrawAttachmentLine(short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x1009342c8` | `edraw::Meas_Att_Smartshape_Object::operator=(edraw::Meas_Att_Smartshape_Object const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100939844` | `edraw::Meas_Att_Smartshape_Object::IsTypeInLineage(ReportObjectType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100939860` | `edraw::Meas_Att_Smartshape_Object::GetObjectTool() const` | method | `unknown_return_t` **slot** | none | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100939868` | `edraw::Meas_Att_Smartshape_Object::Clone() const` | method | `unknown_return_t` **slot** | none | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
+| `0x100939fec` | `edraw::Meas_Att_Smartshape_Object::Meas_Att_Smartshape_Object(edraw::Meas_Att_Smartshape_Object const&)` | constructor | none | `a1` **slots** | [559](../../source-files/559-REPORTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:559` |
 
 <a id="header"></a>
 

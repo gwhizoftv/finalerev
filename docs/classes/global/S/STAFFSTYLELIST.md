@@ -1,10 +1,14 @@
 # `STAFFSTYLELIST`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028e8b60`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<STYLEASSIGNSTUFF>` (public) | typeinfo |
@@ -26,21 +30,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10040defc` | `STAFFSTYLELIST::~STAFFSTYLELIST()` | destructor | none | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040e0e0` | `STAFFSTYLELIST::BuildStaffStyleList()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040eda4` | `STAFFSTYLELIST::EraseStaffStyleList(bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040ee94` | `STAFFSTYLELIST::DrawStaffStyleList(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040eedc` | `STAFFSTYLELIST::DrawStaffStyleListGuts(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040f794` | `STAFFSTYLELIST::Select(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040f9e8` | `STAFFSTYLELIST::IsSomethingSelected() const` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040fa4c` | `STAFFSTYLELIST::Deselect()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040fabc` | `STAFFSTYLELIST::HitTest(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040fcd4` | `STAFFSTYLELIST::HitTest(TM_MOUSECLICK_DATA const&, StaffStyleAssign&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040ff00` | `STAFFSTYLELIST::GetFirstSelectedStyle()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040ff44` | `STAFFSTYLELIST::ResetSelectedStylesToCurrentPart()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10040ffe4` | `STAFFSTYLELIST::DeleteSelectedStyles(STAFFSTYLE_SCOREORPARTS)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10040defc` | `STAFFSTYLELIST::~STAFFSTYLELIST()` | destructor | none | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040e0e0` | `STAFFSTYLELIST::BuildStaffStyleList()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040eda4` | `STAFFSTYLELIST::EraseStaffStyleList(bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040ee94` | `STAFFSTYLELIST::DrawStaffStyleList(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040eedc` | `STAFFSTYLELIST::DrawStaffStyleListGuts(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040f794` | `STAFFSTYLELIST::Select(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040f9e8` | `STAFFSTYLELIST::IsSomethingSelected() const` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040fa4c` | `STAFFSTYLELIST::Deselect()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040fabc` | `STAFFSTYLELIST::HitTest(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040fcd4` | `STAFFSTYLELIST::HitTest(TM_MOUSECLICK_DATA const&, StaffStyleAssign&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040ff00` | `STAFFSTYLELIST::GetFirstSelectedStyle()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040ff44` | `STAFFSTYLELIST::ResetSelectedStylesToCurrentPart()` | method | `unknown_return_t` **slot** | none | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10040ffe4` | `STAFFSTYLELIST::DeleteSelectedStyles(STAFFSTYLE_SCOREORPARTS)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:235` |
 
 ## Static members
 

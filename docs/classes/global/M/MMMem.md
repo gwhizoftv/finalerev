@@ -1,10 +1,14 @@
 # `MMMem`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 736 bytes (allocation) | `operator new(736)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -40,14 +44,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004ad0b0` | `MMMem::MMMem()` | constructor | none | none | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004ad1c8` | `MMMem::DoAllEntryActions()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004afc20` | `MMMem::LoadActionLists()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1004b0490` | `MMMem::DoNoEntryActions()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x1006c495c` | `MMMem::MMScoreItemsDlg(EWND, MM_OP_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [403](../../../source-files/403-MMBOXES.CPP.md) |
-| `0x10081106c` | `MMMem::FilterByTag(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004ad0b0` | `MMMem::MMMem()` | constructor | none | none | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004ad1c8` | `MMMem::DoAllEntryActions()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004afc20` | `MMMem::LoadActionLists()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1004b0490` | `MMMem::DoNoEntryActions()` | method | `unknown_return_t` **slot** | none | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x1006c495c` | `MMMem::MMScoreItemsDlg(EWND, MM_OP_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [403](../../../source-files/403-MMBOXES.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:403` |
+| `0x10081106c` | `MMMem::FilterByTag(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [489](../../../source-files/489-MASSEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:489` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `SqliteStatement`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18, constructor 4, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 72 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,30 +31,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002ef88c` | `SqliteStatement::SqliteStatement(char const*, SqliteDatabase&)` | constructor | none | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef890` | `SqliteStatement::Step()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef898` | `SqliteStatement::~SqliteStatement()` | destructor | none | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef908` | `SqliteStatement::SqliteStatement(char const*)` | constructor | none | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002ef9d0` | `SqliteStatement::CreateStatement(SqliteDatabase&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002efa40` | `SqliteStatement::SqliteStatement(FinUString const&, SqliteDatabase&)` | constructor | none | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002efb30` | `SqliteStatement::DestroyStatement()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002efb90` | `SqliteStatement::ResetStatement()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002efb98` | `SqliteStatement::GetBindIndex(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002efc84` | `SqliteStatement::BindNameToNull(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002efcc4` | `SqliteStatement::BindNameToInt(char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002efd0c` | `SqliteStatement::BindNameToString(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002efd70` | `SqliteStatement::BindNameToString(char const*, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002efe10` | `SqliteStatement::BindNameToString(char const*, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002efe80` | `SqliteStatement::BindNameToUUID(char const*, boost::uuids::uuid const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002eff38` | `SqliteStatement::GetColumnString(int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f0064` | `SqliteStatement::GetColumnIndex(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f0164` | `SqliteStatement::GetColumnNameInt(char const*, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f019c` | `SqliteStatement::GetColumnNameString(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f0238` | `SqliteStatement::GetColumnNameString(char const*, FinString&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f02ec` | `SqliteStatement::GetColumnNameUUID(char const*, boost::uuids::uuid&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
-| `0x1002f03c4` | `SqliteStatement::IsColumnNameNull(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002ef88c` | `SqliteStatement::SqliteStatement(char const*, SqliteDatabase&)` | constructor | none | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef890` | `SqliteStatement::Step()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef898` | `SqliteStatement::~SqliteStatement()` | destructor | none | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef908` | `SqliteStatement::SqliteStatement(char const*)` | constructor | none | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002ef9d0` | `SqliteStatement::CreateStatement(SqliteDatabase&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002efa40` | `SqliteStatement::SqliteStatement(FinUString const&, SqliteDatabase&)` | constructor | none | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002efb30` | `SqliteStatement::DestroyStatement()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002efb90` | `SqliteStatement::ResetStatement()` | method | `unknown_return_t` **slot** | none | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002efb98` | `SqliteStatement::GetBindIndex(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002efc84` | `SqliteStatement::BindNameToNull(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002efcc4` | `SqliteStatement::BindNameToInt(char const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002efd0c` | `SqliteStatement::BindNameToString(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002efd70` | `SqliteStatement::BindNameToString(char const*, FinString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002efe10` | `SqliteStatement::BindNameToString(char const*, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002efe80` | `SqliteStatement::BindNameToUUID(char const*, boost::uuids::uuid const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002eff38` | `SqliteStatement::GetColumnString(int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f0064` | `SqliteStatement::GetColumnIndex(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f0164` | `SqliteStatement::GetColumnNameInt(char const*, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f019c` | `SqliteStatement::GetColumnNameString(char const*, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f0238` | `SqliteStatement::GetColumnNameString(char const*, FinString&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f02ec` | `SqliteStatement::GetColumnNameUUID(char const*, boost::uuids::uuid&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
+| `0x1002f03c4` | `SqliteStatement::IsColumnNameNull(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [164](../../../source-files/164-MarkupFileWrite.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:164` |
 
 <a id="header"></a>
 

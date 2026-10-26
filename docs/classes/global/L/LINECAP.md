@@ -1,10 +1,14 @@
 # `LINECAP`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, operator 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 12 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,13 +33,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100014e64` | `LINECAP::operator==(LINECAP const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [5](../../../source-files/005-HPEN.CPP.md) |
-| `0x10037913c` | `LINECAP::Init(PATHDATA const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x100379158` | `LINECAP::SetPathData(PATHDATA*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x10037df14` | `LINECAP::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [209](../../../source-files/209-LOCKSYLL.CPP.md) |
-| `0x1008b83e0` | `LINECAP::operator!=(LINECAP const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100014e64` | `LINECAP::operator==(LINECAP const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [5](../../../source-files/005-HPEN.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:5` |
+| `0x10037913c` | `LINECAP::Init(PATHDATA const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x100379158` | `LINECAP::SetPathData(PATHDATA*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x10037df14` | `LINECAP::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [209](../../../source-files/209-LOCKSYLL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:209` |
+| `0x1008b83e0` | `LINECAP::operator!=(LINECAP const&) const` | operator | `unknown_return_t` **slot** | `a1` **slots** | [533](../../../source-files/533-BrackSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:533` |
 
 <a id="header"></a>
 

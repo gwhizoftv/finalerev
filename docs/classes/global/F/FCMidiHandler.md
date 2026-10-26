@@ -1,10 +1,14 @@
 # `FCMidiHandler`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 40 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,18 +32,18 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100008f30` | `FCMidiHandler::~FCMidiHandler()` | destructor | none | none | [2](../../../source-files/002-findata.cpp.md) |
-| `0x10021d2c4` | `FCMidiHandler::StartMIDI()` | method | `unknown_return_t` **slot** | none | [121](../../../source-files/121-MIDIHandler.cpp.md) |
-| `0x10021d354` | `FCMidiHandler::InitMIDIKeyBuffer()` | method | `unknown_return_t` **slot** | none | [121](../../../source-files/121-MIDIHandler.cpp.md) |
-| `0x10021d3bc` | `FCMidiHandler::ClearMIDIKeyBuffer()` | method | `unknown_return_t` **slot** | none | [121](../../../source-files/121-MIDIHandler.cpp.md) |
-| `0x10021d3f0` | `FCMidiHandler::StopMIDI()` | method | `unknown_return_t` **slot** | none | [121](../../../source-files/121-MIDIHandler.cpp.md) |
-| `0x10021d448` | `FCMidiHandler::FlushMIDI()` | method | `unknown_return_t` **slot** | none | [121](../../../source-files/121-MIDIHandler.cpp.md) |
-| `0x10021d484` | `FCMidiHandler::CaptureMidiChord(NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [121](../../../source-files/121-MIDIHandler.cpp.md) |
-| `0x10021d634` | `FCMidiHandler::MIDIToEntry(TGRAF&, short, short, short, short, EKeySig const&, StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [121](../../../source-files/121-MIDIHandler.cpp.md) |
-| `0x10021dd48` | `FCMidiHandler::GetMIDINotes(TENTRY*, short, short, EKeySig const&, STAFF_TRANSPOSITION const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [121](../../../source-files/121-MIDIHandler.cpp.md) |
-| `0x10021df38` | `FCMidiHandler::TranslateMIDINotes(TGRAF&, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [121](../../../source-files/121-MIDIHandler.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100008f30` | `FCMidiHandler::~FCMidiHandler()` | destructor | none | none | [2](../../../source-files/002-findata.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10021d2c4` | `FCMidiHandler::StartMIDI()` | method | `unknown_return_t` **slot** | none | [121](../../../source-files/121-MIDIHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021d354` | `FCMidiHandler::InitMIDIKeyBuffer()` | method | `unknown_return_t` **slot** | none | [121](../../../source-files/121-MIDIHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021d3bc` | `FCMidiHandler::ClearMIDIKeyBuffer()` | method | `unknown_return_t` **slot** | none | [121](../../../source-files/121-MIDIHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021d3f0` | `FCMidiHandler::StopMIDI()` | method | `unknown_return_t` **slot** | none | [121](../../../source-files/121-MIDIHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021d448` | `FCMidiHandler::FlushMIDI()` | method | `unknown_return_t` **slot** | none | [121](../../../source-files/121-MIDIHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021d484` | `FCMidiHandler::CaptureMidiChord(NOTATIONSTYLE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [121](../../../source-files/121-MIDIHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021d634` | `FCMidiHandler::MIDIToEntry(TGRAF&, short, short, short, short, EKeySig const&, StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [121](../../../source-files/121-MIDIHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021dd48` | `FCMidiHandler::GetMIDINotes(TENTRY*, short, short, EKeySig const&, STAFF_TRANSPOSITION const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [121](../../../source-files/121-MIDIHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:121` |
+| `0x10021df38` | `FCMidiHandler::TranslateMIDINotes(TGRAF&, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [121](../../../source-files/121-MIDIHandler.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:121` |
 
 <a id="header"></a>
 

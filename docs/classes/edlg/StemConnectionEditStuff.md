@@ -1,10 +1,14 @@
 # `edlg::StemConnectionEditStuff`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 2,425 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -35,17 +39,17 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100428f84` | `edlg::StemConnectionEditStuff::SetStemConnectionDlgItems(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [240](../../source-files/240-SMSTMDLG.CPP.md) |
-| `0x1004290f8` | `edlg::StemConnectionEditStuff::GetStemConnectionDlgItems(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [240](../../source-files/240-SMSTMDLG.CPP.md) |
-| `0x10042924c` | `edlg::StemConnectionEditStuff::InitBetterStemConnectionsDialog()` | method | `unknown_return_t` **slot** | none | [240](../../source-files/240-SMSTMDLG.CPP.md) |
-| `0x100429700` | `edlg::StemConnectionEditStuff::PaintEditFrame(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [240](../../source-files/240-SMSTMDLG.CPP.md) |
-| `0x1004297c8` | `edlg::StemConnectionEditStuff::PaintEditFrameGuts(ECNTL, EDC)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [240](../../source-files/240-SMSTMDLG.CPP.md) |
-| `0x100429f58` | `edlg::StemConnectionEditStuff::DrawDashedGuidesAndBuildHitTestRects(EHRECT const&, int, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [240](../../source-files/240-SMSTMDLG.CPP.md) |
-| `0x10042a78c` | `edlg::StemConnectionEditStuff::CommitEditText()` | method | `unknown_return_t` **slot** | none | [240](../../source-files/240-SMSTMDLG.CPP.md) |
-| `0x10042a7d0` | `edlg::StemConnectionEditStuff::NewViewPercent(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [240](../../source-files/240-SMSTMDLG.CPP.md) |
-| `0x10042b06c` | `edlg::StemConnectionEditStuff::StemConnectionEditStuff()` | constructor | none | none | [240](../../source-files/240-SMSTMDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100428f84` | `edlg::StemConnectionEditStuff::SetStemConnectionDlgItems(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [240](../../source-files/240-SMSTMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:240` |
+| `0x1004290f8` | `edlg::StemConnectionEditStuff::GetStemConnectionDlgItems(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [240](../../source-files/240-SMSTMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:240` |
+| `0x10042924c` | `edlg::StemConnectionEditStuff::InitBetterStemConnectionsDialog()` | method | `unknown_return_t` **slot** | none | [240](../../source-files/240-SMSTMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:240` |
+| `0x100429700` | `edlg::StemConnectionEditStuff::PaintEditFrame(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [240](../../source-files/240-SMSTMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:240` |
+| `0x1004297c8` | `edlg::StemConnectionEditStuff::PaintEditFrameGuts(ECNTL, EDC)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [240](../../source-files/240-SMSTMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:240` |
+| `0x100429f58` | `edlg::StemConnectionEditStuff::DrawDashedGuidesAndBuildHitTestRects(EHRECT const&, int, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [240](../../source-files/240-SMSTMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:240` |
+| `0x10042a78c` | `edlg::StemConnectionEditStuff::CommitEditText()` | method | `unknown_return_t` **slot** | none | [240](../../source-files/240-SMSTMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:240` |
+| `0x10042a7d0` | `edlg::StemConnectionEditStuff::NewViewPercent(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [240](../../source-files/240-SMSTMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:240` |
+| `0x10042b06c` | `edlg::StemConnectionEditStuff::StemConnectionEditStuff()` | constructor | none | none | [240](../../source-files/240-SMSTMDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:240` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `BarlineOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 27, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 36 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -34,37 +38,37 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10034a228` | `BarlineOptions::BarlineOptions(BarlineOptions const&)` | constructor | none | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a260` | `BarlineOptions::operator=(BarlineOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a288` | `BarlineOptions::Load()` | method | `unknown_return_t` **slot** | none | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a2d0` | `BarlineOptions::Reset()` | method | `unknown_return_t` **slot** | none | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a340` | `BarlineOptions::Save() const` | method | `unknown_return_t` **slot** | none | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a390` | `BarlineOptions::GetBarlineOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a3d4` | `BarlineOptions::SetDrawCloseSystemBarline(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a3e0` | `BarlineOptions::SetDrawCloseFinalBarline(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a3ec` | `BarlineOptions::SetDrawFinalBarlineOnLastMeas(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a3f8` | `BarlineOptions::SetLeftBarlineUsePrevStyle(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a404` | `BarlineOptions::SetDrawLeftBarlineSingleStaff(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a410` | `BarlineOptions::SetDrawLeftBarlineMultipleStaves(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a41c` | `BarlineOptions::SetDrawBarlines(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a428` | `BarlineOptions::SetBarlineWidth(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a454` | `BarlineOptions::SetThickBarlineWidth(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a480` | `BarlineOptions::SetDoubleBarlineSpace(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a4ac` | `BarlineOptions::SetFinalBarlineSpace(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a4d8` | `BarlineOptions::SetBarlineDashOn(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a504` | `BarlineOptions::SetBarlineDashOff(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a530` | `BarlineOptions::SetDrawDoubleBarlineBeforeKeyChanges(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034a53c` | `BarlineOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034aa68` | `BarlineOptions::CreateBarlineOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034ac34` | `BarlineOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034ad04` | `BarlineOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034b0d8` | `BarlineOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034b2ec` | `BarlineOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034b378` | `BarlineOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034b404` | `BarlineOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
-| `0x10034b4f4` | `BarlineOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10034a228` | `BarlineOptions::BarlineOptions(BarlineOptions const&)` | constructor | none | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a260` | `BarlineOptions::operator=(BarlineOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a288` | `BarlineOptions::Load()` | method | `unknown_return_t` **slot** | none | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a2d0` | `BarlineOptions::Reset()` | method | `unknown_return_t` **slot** | none | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a340` | `BarlineOptions::Save() const` | method | `unknown_return_t` **slot** | none | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a390` | `BarlineOptions::GetBarlineOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a3d4` | `BarlineOptions::SetDrawCloseSystemBarline(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a3e0` | `BarlineOptions::SetDrawCloseFinalBarline(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a3ec` | `BarlineOptions::SetDrawFinalBarlineOnLastMeas(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a3f8` | `BarlineOptions::SetLeftBarlineUsePrevStyle(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a404` | `BarlineOptions::SetDrawLeftBarlineSingleStaff(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a410` | `BarlineOptions::SetDrawLeftBarlineMultipleStaves(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a41c` | `BarlineOptions::SetDrawBarlines(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a428` | `BarlineOptions::SetBarlineWidth(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a454` | `BarlineOptions::SetThickBarlineWidth(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a480` | `BarlineOptions::SetDoubleBarlineSpace(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a4ac` | `BarlineOptions::SetFinalBarlineSpace(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a4d8` | `BarlineOptions::SetBarlineDashOn(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a504` | `BarlineOptions::SetBarlineDashOff(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a530` | `BarlineOptions::SetDrawDoubleBarlineBeforeKeyChanges(BarlineOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034a53c` | `BarlineOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034aa68` | `BarlineOptions::CreateBarlineOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034ac34` | `BarlineOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034ad04` | `BarlineOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034b0d8` | `BarlineOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034b2ec` | `BarlineOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034b378` | `BarlineOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034b404` | `BarlineOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
+| `0x10034b4f4` | `BarlineOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [189](../../../source-files/189-BarlineOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:189` |
 
 ## Static members
 

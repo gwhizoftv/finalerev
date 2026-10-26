@@ -1,10 +1,14 @@
 # `OrderedList`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 20 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,12 +30,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a51228` | `OrderedList::~OrderedList()` | destructor | none | none | [604](../../../source-files/604-DirectoryContentsList.cpp.md) |
-| `0x100a51274` | `OrderedList::Append(void const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [604](../../../source-files/604-DirectoryContentsList.cpp.md) |
-| `0x100a512c8` | `OrderedList::Remove(ListItem*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [604](../../../source-files/604-DirectoryContentsList.cpp.md) |
-| `0x100a51340` | `OrderedList::InsertBefore(void const*, ListItem*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [604](../../../source-files/604-DirectoryContentsList.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a51228` | `OrderedList::~OrderedList()` | destructor | none | none | [604](../../../source-files/604-DirectoryContentsList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51274` | `OrderedList::Append(void const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [604](../../../source-files/604-DirectoryContentsList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a512c8` | `OrderedList::Remove(ListItem*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [604](../../../source-files/604-DirectoryContentsList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:604` |
+| `0x100a51340` | `OrderedList::InsertBefore(void const*, ListItem*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [604](../../../source-files/604-DirectoryContentsList.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:604` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `LOCKMEAS`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,16 +29,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10032d918` | `LOCKMEAS::GetLockMeasSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [178](../../../source-files/178-LockMeasMarkup.cpp.md) |
-| `0x10032da50` | `LOCKMEAS::SetEndMeas(LOCKMEAS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [178](../../../source-files/178-LockMeasMarkup.cpp.md) |
-| `0x10032da7c` | `LOCKMEAS::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [178](../../../source-files/178-LockMeasMarkup.cpp.md) |
-| `0x10032db58` | `LOCKMEAS::CreateLockMeas(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [178](../../../source-files/178-LockMeasMarkup.cpp.md) |
-| `0x10032dc48` | `LOCKMEAS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [178](../../../source-files/178-LockMeasMarkup.cpp.md) |
-| `0x10032dcb0` | `LOCKMEAS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [178](../../../source-files/178-LockMeasMarkup.cpp.md) |
-| `0x1004b3ac0` | `LOCKMEAS::SweepBack(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) |
-| `0x10097d96c` | `LOCKMEAS::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [567](../../../source-files/567-FCMeasureAttributesDlgController.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10032d918` | `LOCKMEAS::GetLockMeasSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [178](../../../source-files/178-LockMeasMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:178` |
+| `0x10032da50` | `LOCKMEAS::SetEndMeas(LOCKMEAS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [178](../../../source-files/178-LockMeasMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:178` |
+| `0x10032da7c` | `LOCKMEAS::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [178](../../../source-files/178-LockMeasMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:178` |
+| `0x10032db58` | `LOCKMEAS::CreateLockMeas(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [178](../../../source-files/178-LockMeasMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:178` |
+| `0x10032dc48` | `LOCKMEAS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [178](../../../source-files/178-LockMeasMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:178` |
+| `0x10032dcb0` | `LOCKMEAS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [178](../../../source-files/178-LockMeasMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:178` |
+| `0x1004b3ac0` | `LOCKMEAS::SweepBack(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [275](../../../source-files/275-MMROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:275` |
+| `0x10097d96c` | `LOCKMEAS::Sweep(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [567](../../../source-files/567-FCMeasureAttributesDlgController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:567` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `fcdlg::NewCategoryDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028df188`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -98,14 +102,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002bff8c` | `fcdlg::NewCategoryDlg::~NewCategoryDlg()` | destructor | none | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002bffbc` | `fcdlg::NewCategoryDlg::NewCategoryDlg(EWND)` | constructor | none | `a1` **slots** | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002c001c` | `fcdlg::NewCategoryDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002c0024` | `fcdlg::NewCategoryDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002c0070` | `fcdlg::NewCategoryDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
-| `0x1002c012c` | `fcdlg::NewCategoryDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002bff8c` | `fcdlg::NewCategoryDlg::~NewCategoryDlg()` | destructor | none | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002bffbc` | `fcdlg::NewCategoryDlg::NewCategoryDlg(EWND)` | constructor | none | `a1` **slots** | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002c001c` | `fcdlg::NewCategoryDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002c0024` | `fcdlg::NewCategoryDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002c0070` | `fcdlg::NewCategoryDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
+| `0x1002c012c` | `fcdlg::NewCategoryDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [149](../../source-files/149-CategoryDesignerDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:149` |
 
 <a id="header"></a>
 

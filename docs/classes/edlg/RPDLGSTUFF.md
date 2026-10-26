@@ -1,10 +1,14 @@
 # `edlg::RPDLGSTUFF`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 38 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,12 +33,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a963bc` | `edlg::RPDLGSTUFF::GetNewScrollVal(int, int, int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [618](../../source-files/618-RPROTS.CPP.md) |
-| `0x100a96450` | `edlg::RPDLGSTUFF::SetRepeatSelection(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [618](../../source-files/618-RPROTS.CPP.md) |
-| `0x100a96580` | `edlg::RPDLGSTUFF::SetRepeatScrollPos() const` | method | `unknown_return_t` **slot** | none | [618](../../source-files/618-RPROTS.CPP.md) |
-| `0x100a965f8` | `edlg::RPDLGSTUFF::DrawCellMetaToolKey(char, EHRECT const*, ECOLOR const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [618](../../source-files/618-RPROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a963bc` | `edlg::RPDLGSTUFF::GetNewScrollVal(int, int, int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [618](../../source-files/618-RPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:618` |
+| `0x100a96450` | `edlg::RPDLGSTUFF::SetRepeatSelection(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [618](../../source-files/618-RPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:618` |
+| `0x100a96580` | `edlg::RPDLGSTUFF::SetRepeatScrollPos() const` | method | `unknown_return_t` **slot** | none | [618](../../source-files/618-RPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:618` |
+| `0x100a965f8` | `edlg::RPDLGSTUFF::DrawCellMetaToolKey(char, EHRECT const*, ECOLOR const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [618](../../source-files/618-RPROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:618` |
 
 <a id="header"></a>
 

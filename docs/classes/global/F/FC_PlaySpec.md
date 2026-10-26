@@ -1,10 +1,14 @@
 # `FC_PlaySpec`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 37, constructor 5, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 120 bytes (exact) | `std::vector<FC_PlaySpec>` holds `SIZE_MAX / 120` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -34,49 +38,49 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10000a7d4` | `FC_PlaySpec::FC_PlaySpec()` | constructor | none | none | [2](../../../source-files/002-findata.cpp.md) |
-| `0x1007dffd8` | `FC_PlaySpec::FC_PlaySpec(short, bool)` | constructor | none | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0058` | `FC_PlaySpec::LoadPlaySpec(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0170` | `FC_PlaySpec::CreatePlaySpec(short, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0214` | `FC_PlaySpec::ClearAllMuteFlags()` | method | `unknown_return_t` **slot** | none | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0250` | `FC_PlaySpec::SetAllPlaybackRouteNums(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0270` | `FC_PlaySpec::SavePlaySpec(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0388` | `FC_PlaySpec::UpdateLayerPlaySpec(short, bool, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0420` | `FC_PlaySpec::SetPlaybackRouteNum(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e045c` | `FC_PlaySpec::GetPlaybackRoute(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0508` | `FC_PlaySpec::GetPlaybackRouteNum(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0550` | `FC_PlaySpec::GetLayerPlaybackRoute(short, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e05d0` | `FC_PlaySpec::SyncPlaybackRoute(short, bool, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0720` | `FC_PlaySpec::FC_PlaySpec(FC_PlaySpec const&)` | constructor | none | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e07f0` | `FC_PlaySpec::operator=(FC_PlaySpec const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0854` | `FC_PlaySpec::GetMute(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e08a8` | `FC_PlaySpec::SetMute(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0924` | `FC_PlaySpec::GetSolo(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0974` | `FC_PlaySpec::SetSolo(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e09f0` | `FC_PlaySpec::GetAnySolo() const` | method | `unknown_return_t` **slot** | none | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0a30` | `FC_PlaySpec::GetPercMapRefID(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0a7c` | `FC_PlaySpec::SetPercMapRefID(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0ac0` | `FC_PlaySpec::ResestPercMapRefIDs()` | method | `unknown_return_t` **slot** | none | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0b94` | `FC_PlaySpec::GetVelocity(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0be4` | `FC_PlaySpec::SetVelocity(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0c28` | `FC_PlaySpec::FindMatchingRouteForSound(FCSound const*, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0d10` | `FC_PlaySpec::FindMatchingRouteForFinPatch(FIN_PATCH const&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0e34` | `FC_PlaySpec::IsVirtChannelInUse(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0f2c` | `FC_PlaySpec::ResetToUnassigned(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e0fe0` | `FC_PlaySpec::StopUsingPlaybackRoute(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e1284` | `FC_PlaySpec::IsRouteInUseElsewhere(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e13d0` | `FC_PlaySpec::ExtractRoutesInUse(FinVector<short>&, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e150c` | `FC_PlaySpec::ExtractRoutesInUse(short, bool, FinVector<short>&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e164c` | `FC_PlaySpec::ExtractMIDIChannelsInUse(bool*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e1760` | `FC_PlaySpec::ExtractMIDIChannelsInUse(short, bool, bool*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e1894` | `FC_PlaySpec::ExtractChannelAndPatch(bool*, FIN_PATCH*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1007e19b4` | `FC_PlaySpec::ExtractChannelAndPatch(short, bool, bool*, FIN_PATCH*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) |
-| `0x1008962e4` | `FC_PlaySpec::FX_LoadEData(EDataID const&, FC_PlayData*, int&, FinVersion const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089a874` | `FC_PlaySpec::FX_SaveEData(EDataID const&, FC_PlayData const*, int, FinVersion const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089f4d4` | `FC_PlaySpec::FX_PreviousEData(EDataID&, FC_PlayData*, int, FinVersion const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a11d8` | `FC_PlaySpec::FX_NextEData(EDataID&, FC_PlayData*, int, FinVersion const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10000a7d4` | `FC_PlaySpec::FC_PlaySpec()` | constructor | none | none | [2](../../../source-files/002-findata.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1007dffd8` | `FC_PlaySpec::FC_PlaySpec(short, bool)` | constructor | none | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0058` | `FC_PlaySpec::LoadPlaySpec(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0170` | `FC_PlaySpec::CreatePlaySpec(short, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0214` | `FC_PlaySpec::ClearAllMuteFlags()` | method | `unknown_return_t` **slot** | none | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0250` | `FC_PlaySpec::SetAllPlaybackRouteNums(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0270` | `FC_PlaySpec::SavePlaySpec(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0388` | `FC_PlaySpec::UpdateLayerPlaySpec(short, bool, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0420` | `FC_PlaySpec::SetPlaybackRouteNum(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e045c` | `FC_PlaySpec::GetPlaybackRoute(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0508` | `FC_PlaySpec::GetPlaybackRouteNum(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0550` | `FC_PlaySpec::GetLayerPlaybackRoute(short, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e05d0` | `FC_PlaySpec::SyncPlaybackRoute(short, bool, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0720` | `FC_PlaySpec::FC_PlaySpec(FC_PlaySpec const&)` | constructor | none | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e07f0` | `FC_PlaySpec::operator=(FC_PlaySpec const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0854` | `FC_PlaySpec::GetMute(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e08a8` | `FC_PlaySpec::SetMute(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0924` | `FC_PlaySpec::GetSolo(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0974` | `FC_PlaySpec::SetSolo(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e09f0` | `FC_PlaySpec::GetAnySolo() const` | method | `unknown_return_t` **slot** | none | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0a30` | `FC_PlaySpec::GetPercMapRefID(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0a7c` | `FC_PlaySpec::SetPercMapRefID(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0ac0` | `FC_PlaySpec::ResestPercMapRefIDs()` | method | `unknown_return_t` **slot** | none | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0b94` | `FC_PlaySpec::GetVelocity(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0be4` | `FC_PlaySpec::SetVelocity(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0c28` | `FC_PlaySpec::FindMatchingRouteForSound(FCSound const*, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0d10` | `FC_PlaySpec::FindMatchingRouteForFinPatch(FIN_PATCH const&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0e34` | `FC_PlaySpec::IsVirtChannelInUse(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0f2c` | `FC_PlaySpec::ResetToUnassigned(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e0fe0` | `FC_PlaySpec::StopUsingPlaybackRoute(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e1284` | `FC_PlaySpec::IsRouteInUseElsewhere(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e13d0` | `FC_PlaySpec::ExtractRoutesInUse(FinVector<short>&, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e150c` | `FC_PlaySpec::ExtractRoutesInUse(short, bool, FinVector<short>&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e164c` | `FC_PlaySpec::ExtractMIDIChannelsInUse(bool*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e1760` | `FC_PlaySpec::ExtractMIDIChannelsInUse(short, bool, bool*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e1894` | `FC_PlaySpec::ExtractChannelAndPatch(bool*, FIN_PATCH*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1007e19b4` | `FC_PlaySpec::ExtractChannelAndPatch(short, bool, bool*, FIN_PATCH*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [478](../../../source-files/478-PlaySpec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:478` |
+| `0x1008962e4` | `FC_PlaySpec::FX_LoadEData(EDataID const&, FC_PlayData*, int&, FinVersion const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089a874` | `FC_PlaySpec::FX_SaveEData(EDataID const&, FC_PlayData const*, int, FinVersion const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089f4d4` | `FC_PlaySpec::FX_PreviousEData(EDataID&, FC_PlayData*, int, FinVersion const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a11d8` | `FC_PlaySpec::FX_NextEData(EDataID&, FC_PlayData*, int, FinVersion const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
 
 <a id="header"></a>
 

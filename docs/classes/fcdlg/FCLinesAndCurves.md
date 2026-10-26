@@ -1,10 +1,14 @@
 # `fcdlg::FCLinesAndCurves`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 160 bytes | |
 | Polymorphic | yes: vtable `0x1028d7f20`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -131,23 +135,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001ad5bc` | `fcdlg::FCLinesAndCurves::FCLinesAndCurves()` | constructor | none | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001ad638` | `fcdlg::FCLinesAndCurves::LoadLineCurveSettings()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001ad768` | `fcdlg::FCLinesAndCurves::~FCLinesAndCurves()` | destructor | none | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001ad780` | `fcdlg::FCLinesAndCurves::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001ad784` | `fcdlg::FCLinesAndCurves::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001ad850` | `fcdlg::FCLinesAndCurves::OnCurveResolutionChanged()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001ad8dc` | `fcdlg::FCLinesAndCurves::OnClickedResolutionHighRb()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001ad94c` | `fcdlg::FCLinesAndCurves::OnClickedResolutionLowRb()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001ad9bc` | `fcdlg::FCLinesAndCurves::OnClickedResolutionMedRb()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001ada2c` | `fcdlg::FCLinesAndCurves::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001ada34` | `fcdlg::FCLinesAndCurves::OnOK()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001ada38` | `fcdlg::FCLinesAndCurves::SaveSettings()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001addc8` | `fcdlg::FCLinesAndCurves::OnKillActive()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001adf74` | `fcdlg::FCLinesAndCurves::OnSetActive()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
-| `0x1001ae15c` | `fcdlg::FCLinesAndCurves::LoadSettings()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001ad5bc` | `fcdlg::FCLinesAndCurves::FCLinesAndCurves()` | constructor | none | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001ad638` | `fcdlg::FCLinesAndCurves::LoadLineCurveSettings()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001ad768` | `fcdlg::FCLinesAndCurves::~FCLinesAndCurves()` | destructor | none | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001ad780` | `fcdlg::FCLinesAndCurves::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001ad784` | `fcdlg::FCLinesAndCurves::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001ad850` | `fcdlg::FCLinesAndCurves::OnCurveResolutionChanged()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001ad8dc` | `fcdlg::FCLinesAndCurves::OnClickedResolutionHighRb()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001ad94c` | `fcdlg::FCLinesAndCurves::OnClickedResolutionLowRb()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001ad9bc` | `fcdlg::FCLinesAndCurves::OnClickedResolutionMedRb()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001ada2c` | `fcdlg::FCLinesAndCurves::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001ada34` | `fcdlg::FCLinesAndCurves::OnOK()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001ada38` | `fcdlg::FCLinesAndCurves::SaveSettings()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001addc8` | `fcdlg::FCLinesAndCurves::OnKillActive()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001adf74` | `fcdlg::FCLinesAndCurves::OnSetActive()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
+| `0x1001ae15c` | `fcdlg::FCLinesAndCurves::LoadSettings()` | method | `unknown_return_t` **slot** | none | [91](../../source-files/091-MetatoolOptions.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:91` |
 
 <a id="header"></a>
 

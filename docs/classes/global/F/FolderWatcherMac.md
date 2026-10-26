@@ -1,10 +1,14 @@
 # `FolderWatcherMac`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 152 bytes | |
 | Polymorphic | yes: vtable `0x1028e4a10`, 5 slots in its first group | decoded vtable |
 | Base classes | `IFolderWatcher` (public) | typeinfo |
@@ -34,13 +38,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003772e8` | `FolderWatcherMac::MyCallback(__FSEventStream const*, void*, unsigned long, void*, unsigned int const*, unsigned long long const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [208](../../../source-files/208-OssiaBoundsMarkup.cpp.md) |
-| `0x100377300` | `FolderWatcherMac::StartWatching()` | method | `unknown_return_t` **slot** | none | [208](../../../source-files/208-OssiaBoundsMarkup.cpp.md) |
-| `0x100377434` | `FolderWatcherMac::StopWatching()` | method | `unknown_return_t` **slot** | none | [208](../../../source-files/208-OssiaBoundsMarkup.cpp.md) |
-| `0x100377444` | `FolderWatcherMac::Cleanup()` | method | `unknown_return_t` **slot** | none | [208](../../../source-files/208-OssiaBoundsMarkup.cpp.md) |
-| `0x10037747c` | `FolderWatcherMac::~FolderWatcherMac()` | destructor | none | none | [208](../../../source-files/208-OssiaBoundsMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003772e8` | `FolderWatcherMac::MyCallback(__FSEventStream const*, void*, unsigned long, void*, unsigned int const*, unsigned long long const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [208](../../../source-files/208-OssiaBoundsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:208` |
+| `0x100377300` | `FolderWatcherMac::StartWatching()` | method | `unknown_return_t` **slot** | none | [208](../../../source-files/208-OssiaBoundsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:208` |
+| `0x100377434` | `FolderWatcherMac::StopWatching()` | method | `unknown_return_t` **slot** | none | [208](../../../source-files/208-OssiaBoundsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:208` |
+| `0x100377444` | `FolderWatcherMac::Cleanup()` | method | `unknown_return_t` **slot** | none | [208](../../../source-files/208-OssiaBoundsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:208` |
+| `0x10037747c` | `FolderWatcherMac::~FolderWatcherMac()` | destructor | none | none | [208](../../../source-files/208-OssiaBoundsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:208` |
 
 <a id="header"></a>
 

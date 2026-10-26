@@ -1,10 +1,14 @@
 # `FCFretInst`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 49, constructor 8, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 241 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -39,62 +43,62 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10042e6ec` | `FCFretInst::GetFretInstSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042e730` | `FCFretInst::SetNumFrets(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042e770` | `FCFretInst::SetNumStrings(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042e7b0` | `FCFretInst::SetName(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042e814` | `FCFretInst::SetString(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042e83c` | `FCFretInst::SetPitch(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042e888` | `FCFretInst::SetNutOffset(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042e8c4` | `FCFretInst::SetDiatonic(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042e8d4` | `FCFretInst::SetFret(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042e95c` | `FCFretInst::SetSpeedyClef(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042e994` | `FCFretInst::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042ed1c` | `FCFretInst::CreateFretInst(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042ef20` | `FCFretInst::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042efbc` | `FCFretInst::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x10042f2f8` | `FCFretInst::GenerateDiatonicMarkup(MarkupElement&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) |
-| `0x1009136dc` | `FCFretInst::FCFretInst(bool)` | constructor | none | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100913790` | `FCFretInst::Init()` | method | `unknown_return_t` **slot** | none | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x1009138a0` | `FCFretInst::FCFretInst(unsigned short)` | constructor | none | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100913948` | `FCFretInst::LoadFretInst(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100913b18` | `FCFretInst::FCFretInst(FCFretInst const&)` | constructor | none | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100913c38` | `FCFretInst::FCFretInst(FCFretInst_Pre25_3 const&)` | constructor | none | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100913e74` | `FCFretInst::SetName(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100913ea8` | `FCFretInst::operator=(FCFretInst const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100914084` | `FCFretInst::SaveFretInst(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100914090` | `FCFretInst::SaveFretInst(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x10091421c` | `FCFretInst::GetNewFretInstCmper()` | method | `unknown_return_t` **slot** | none | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100914230` | `FCFretInst::ExistFretInst(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100914240` | `FCFretInst::DeleteFretInst(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100914a50` | `FCFretInst::SweepFretInst(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100914aac` | `FCFretInst::SetNumFrets(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100914ac0` | `FCFretInst::SetNumStrings(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100914bb0` | `FCFretInst::SetName(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100914c10` | `FCFretInst::GetStringPitch(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100914c48` | `FCFretInst::SetStringPitch(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100914c78` | `FCFretInst::GetStringNutOffset(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100914d44` | `FCFretInst::SetStringNutOffset(short, unsigned char)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100914e14` | `FCFretInst::PlaceEntry(TENTRY&, EKeySig const&, unsigned short, bool, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x10091547c` | `FCFretInst::FretToPitchOffset(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x1009154e0` | `FCFretInst::PitchOffsetToFret(short, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x10091557c` | `FCFretInst::CreateSingleStringInst(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100915774` | `FCFretInst::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x1009158a4` | `FCFretInst::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x10091597c` | `FCFretInst::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x1009159b8` | `FCFretInst::GetDiatonicTextDefinition(char*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100915adc` | `FCFretInst::DiatonicBitIsSet(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100915af8` | `FCFretInst::SetDiatonicTextDefinition(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100915c34` | `FCFretInst::SetupDiatonicIntervals()` | method | `unknown_return_t` **slot** | none | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100915cc8` | `FCFretInst::GetName(FinUString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100915d0c` | `FCFretInst::GetName(unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100915d24` | `FCFretInst::DeleteLibraryElementAndClose(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100915d2c` | `FCFretInst::ReplaceLibAssign(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100915ef0` | `FCFretInst::SearchLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100916040` | `FCFretInst::CanDeleteLibAssign()` | method | `unknown_return_t` **slot** | none | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100916048` | `FCFretInst::DeleteLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10042e6ec` | `FCFretInst::GetFretInstSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042e730` | `FCFretInst::SetNumFrets(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042e770` | `FCFretInst::SetNumStrings(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042e7b0` | `FCFretInst::SetName(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042e814` | `FCFretInst::SetString(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042e83c` | `FCFretInst::SetPitch(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042e888` | `FCFretInst::SetNutOffset(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042e8c4` | `FCFretInst::SetDiatonic(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042e8d4` | `FCFretInst::SetFret(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042e95c` | `FCFretInst::SetSpeedyClef(FCFretInst&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042e994` | `FCFretInst::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042ed1c` | `FCFretInst::CreateFretInst(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042ef20` | `FCFretInst::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042efbc` | `FCFretInst::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x10042f2f8` | `FCFretInst::GenerateDiatonicMarkup(MarkupElement&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [243](../../../source-files/243-FretInstMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:243` |
+| `0x1009136dc` | `FCFretInst::FCFretInst(bool)` | constructor | none | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100913790` | `FCFretInst::Init()` | method | `unknown_return_t` **slot** | none | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x1009138a0` | `FCFretInst::FCFretInst(unsigned short)` | constructor | none | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100913948` | `FCFretInst::LoadFretInst(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100913b18` | `FCFretInst::FCFretInst(FCFretInst const&)` | constructor | none | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100913c38` | `FCFretInst::FCFretInst(FCFretInst_Pre25_3 const&)` | constructor | none | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100913e74` | `FCFretInst::SetName(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100913ea8` | `FCFretInst::operator=(FCFretInst const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100914084` | `FCFretInst::SaveFretInst(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100914090` | `FCFretInst::SaveFretInst(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x10091421c` | `FCFretInst::GetNewFretInstCmper()` | method | `unknown_return_t` **slot** | none | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100914230` | `FCFretInst::ExistFretInst(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100914240` | `FCFretInst::DeleteFretInst(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100914a50` | `FCFretInst::SweepFretInst(unsigned short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100914aac` | `FCFretInst::SetNumFrets(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100914ac0` | `FCFretInst::SetNumStrings(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100914bb0` | `FCFretInst::SetName(unsigned short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100914c10` | `FCFretInst::GetStringPitch(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100914c48` | `FCFretInst::SetStringPitch(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100914c78` | `FCFretInst::GetStringNutOffset(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100914d44` | `FCFretInst::SetStringNutOffset(short, unsigned char)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100914e14` | `FCFretInst::PlaceEntry(TENTRY&, EKeySig const&, unsigned short, bool, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x10091547c` | `FCFretInst::FretToPitchOffset(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x1009154e0` | `FCFretInst::PitchOffsetToFret(short, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x10091557c` | `FCFretInst::CreateSingleStringInst(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100915774` | `FCFretInst::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x1009158a4` | `FCFretInst::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x10091597c` | `FCFretInst::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x1009159b8` | `FCFretInst::GetDiatonicTextDefinition(char*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100915adc` | `FCFretInst::DiatonicBitIsSet(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100915af8` | `FCFretInst::SetDiatonicTextDefinition(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100915c34` | `FCFretInst::SetupDiatonicIntervals()` | method | `unknown_return_t` **slot** | none | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100915cc8` | `FCFretInst::GetName(FinUString&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100915d0c` | `FCFretInst::GetName(unsigned short*, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100915d24` | `FCFretInst::DeleteLibraryElementAndClose(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100915d2c` | `FCFretInst::ReplaceLibAssign(unsigned short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100915ef0` | `FCFretInst::SearchLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100916040` | `FCFretInst::CanDeleteLibAssign()` | method | `unknown_return_t` **slot** | none | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100916048` | `FCFretInst::DeleteLibAssign(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:552` |
 
 ## Static members
 

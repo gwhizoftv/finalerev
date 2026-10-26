@@ -1,10 +1,14 @@
 # `WizardTimeSig`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 588 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,19 +33,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100742e64` | `WizardTimeSig::WizardTimeSig()` | constructor | none | none | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100742ed4` | `WizardTimeSig::GetCurrentTimeSigID()` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100742f58` | `WizardTimeSig::ControlIDToTimeSig(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100742fdc` | `WizardTimeSig::SetCurrentTimeSigByID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743000` | `WizardTimeSig::DoOtherTimeSigDialog(EWND, unsigned int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x1007430d0` | `WizardTimeSig::InitTimeSig()` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x1007430e8` | `WizardTimeSig::GetMaxEDUs() const` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743128` | `WizardTimeSig::SaveComposites()` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743188` | `WizardTimeSig::SaveDispTimeSig()` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743210` | `WizardTimeSig::SaveOtherTimeSig()` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) |
-| `0x100743298` | `WizardTimeSig::SetupTimeSigInDoc()` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100742e64` | `WizardTimeSig::WizardTimeSig()` | constructor | none | none | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100742ed4` | `WizardTimeSig::GetCurrentTimeSigID()` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100742f58` | `WizardTimeSig::ControlIDToTimeSig(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100742fdc` | `WizardTimeSig::SetCurrentTimeSigByID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743000` | `WizardTimeSig::DoOtherTimeSigDialog(EWND, unsigned int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x1007430d0` | `WizardTimeSig::InitTimeSig()` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x1007430e8` | `WizardTimeSig::GetMaxEDUs() const` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743128` | `WizardTimeSig::SaveComposites()` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743188` | `WizardTimeSig::SaveDispTimeSig()` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743210` | `WizardTimeSig::SaveOtherTimeSig()` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
+| `0x100743298` | `WizardTimeSig::SetupTimeSigInDoc()` | method | `unknown_return_t` **slot** | none | [433](../../../source-files/433-AcciAlter.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:433` |
 
 <a id="header"></a>
 

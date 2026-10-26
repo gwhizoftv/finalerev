@@ -1,10 +1,14 @@
 # `PercussionNoteCodeTags`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 48 bytes (allocation) | `operator new(48)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,10 +29,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10060be18` | `PercussionNoteCodeTags::PercussionNoteCodeTags()` | constructor | none | none | [349](../../../source-files/349-PercussionNoteCodeMarkup.cpp.md) |
-| `0x10060bf0c` | `PercussionNoteCodeTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [349](../../../source-files/349-PercussionNoteCodeMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10060be18` | `PercussionNoteCodeTags::PercussionNoteCodeTags()` | constructor | none | none | [349](../../../source-files/349-PercussionNoteCodeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:349` |
+| `0x10060bf0c` | `PercussionNoteCodeTags::GetInstance()` | method | `unknown_return_t` **slot** | none | [349](../../../source-files/349-PercussionNoteCodeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:349` |
 
 ## Static members
 

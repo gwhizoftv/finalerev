@@ -1,10 +1,14 @@
 # `fcdlg::HomePropertyPageLayout`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 7, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028ea620`, 84 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::MusicSharingPropertyPageLayout` (public) | typeinfo |
@@ -107,16 +111,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100267b0c` | `fcdlg::HomePropertyPageLayout::~HomePropertyPageLayout()` | destructor | none | none | [140](../../source-files/140-DynString.cpp.md) |
-| `0x10045bb4c` | `fcdlg::HomePropertyPageLayout::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045bba0` | `fcdlg::HomePropertyPageLayout::OnPrivateClicked()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045bc00` | `fcdlg::HomePropertyPageLayout::OnPublicClicked()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045bc64` | `fcdlg::HomePropertyPageLayout::OnUploadOnlyClicked()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045bcc4` | `fcdlg::HomePropertyPageLayout::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045bccc` | `fcdlg::HomePropertyPageLayout::DoMouseHover(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045bd34` | `fcdlg::HomePropertyPageLayout::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100267b0c` | `fcdlg::HomePropertyPageLayout::~HomePropertyPageLayout()` | destructor | none | none | [140](../../source-files/140-DynString.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x10045bb4c` | `fcdlg::HomePropertyPageLayout::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045bba0` | `fcdlg::HomePropertyPageLayout::OnPrivateClicked()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045bc00` | `fcdlg::HomePropertyPageLayout::OnPublicClicked()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045bc64` | `fcdlg::HomePropertyPageLayout::OnUploadOnlyClicked()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045bcc4` | `fcdlg::HomePropertyPageLayout::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045bccc` | `fcdlg::HomePropertyPageLayout::DoMouseHover(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045bd34` | `fcdlg::HomePropertyPageLayout::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [260](../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:260` |
 
 <a id="header"></a>
 

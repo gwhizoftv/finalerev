@@ -1,10 +1,14 @@
 # `PageSpec`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 35, constructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -33,46 +37,46 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008faef8` | `PageSpec::PageSpec()` | constructor | none | none | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008faf04` | `PageSpec::LoadPageSpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008faf54` | `PageSpec::PageSpec(short)` | constructor | none | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fafa4` | `PageSpec::LoadPageSpec(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fafe8` | `PageSpec::PageSpec(short, short)` | constructor | none | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fb02c` | `PageSpec::SavePageSpec(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fb05c` | `PageSpec::SavePageSpec(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fb080` | `PageSpec::GetPageSpec(PageSpec&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fb2f0` | `PageSpec::InitToDefault(short, short, PAGEFORMAT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fb380` | `PageSpec::IsPageBlank() const` | method | `unknown_return_t` **slot** | none | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fb38c` | `PageSpec::GetPageRect(ERECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fb418` | `PageSpec::GetOffsetPageRect(ERECT&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fb4a8` | `PageSpec::GetMarginRect(ERECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fb588` | `PageSpec::GetOffsetMarginRect(ERECT&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fb618` | `PageSpec::GetLayoutSpace() const` | method | `unknown_return_t` **slot** | none | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fb894` | `PageSpec::GetTotalSystemHeight(PageSpec const&, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fbda0` | `PageSpec::IsPageBlank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fbe08` | `PageSpec::ExistPageSpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fbe34` | `PageSpec::ExistPageSpecPart(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fbe58` | `PageSpec::DeletePageSpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fbe78` | `PageSpec::AdjustPageNumForCoverPages(short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fbf0c` | `PageSpec::CalcMaxAndCurrCoverPages(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fc000` | `PageSpec::CountPages()` | method | `unknown_return_t` **slot** | none | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x1008fc098` | `PageSpec::CountMaxPages()` | method | `unknown_return_t` **slot** | none | [547](../../../source-files/547-pagespec.cpp.md) |
-| `0x100ad838c` | `PageSpec::GetPageSpecSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
-| `0x100ad83d0` | `PageSpec::SetHeight(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
-| `0x100ad8408` | `PageSpec::SetWidth(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
-| `0x100ad8440` | `PageSpec::SetPercent(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
-| `0x100ad8478` | `PageSpec::SetFirstSystem(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
-| `0x100ad84a4` | `PageSpec::SetScaleContentOnly(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
-| `0x100ad84b4` | `PageSpec::SetMargTop(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
-| `0x100ad84e0` | `PageSpec::SetMargLeft(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
-| `0x100ad850c` | `PageSpec::SetMargBottom(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
-| `0x100ad8538` | `PageSpec::SetMargRight(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
-| `0x100ad8564` | `PageSpec::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
-| `0x100ad88ec` | `PageSpec::CreatePageSpec(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
-| `0x100ad8a60` | `PageSpec::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
-| `0x100ad8aac` | `PageSpec::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008faef8` | `PageSpec::PageSpec()` | constructor | none | none | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008faf04` | `PageSpec::LoadPageSpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008faf54` | `PageSpec::PageSpec(short)` | constructor | none | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fafa4` | `PageSpec::LoadPageSpec(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fafe8` | `PageSpec::PageSpec(short, short)` | constructor | none | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fb02c` | `PageSpec::SavePageSpec(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fb05c` | `PageSpec::SavePageSpec(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fb080` | `PageSpec::GetPageSpec(PageSpec&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fb2f0` | `PageSpec::InitToDefault(short, short, PAGEFORMAT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fb380` | `PageSpec::IsPageBlank() const` | method | `unknown_return_t` **slot** | none | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fb38c` | `PageSpec::GetPageRect(ERECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fb418` | `PageSpec::GetOffsetPageRect(ERECT&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fb4a8` | `PageSpec::GetMarginRect(ERECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fb588` | `PageSpec::GetOffsetMarginRect(ERECT&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fb618` | `PageSpec::GetLayoutSpace() const` | method | `unknown_return_t` **slot** | none | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fb894` | `PageSpec::GetTotalSystemHeight(PageSpec const&, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fbda0` | `PageSpec::IsPageBlank(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fbe08` | `PageSpec::ExistPageSpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fbe34` | `PageSpec::ExistPageSpecPart(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fbe58` | `PageSpec::DeletePageSpec(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fbe78` | `PageSpec::AdjustPageNumForCoverPages(short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fbf0c` | `PageSpec::CalcMaxAndCurrCoverPages(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fc000` | `PageSpec::CountPages()` | method | `unknown_return_t` **slot** | none | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x1008fc098` | `PageSpec::CountMaxPages()` | method | `unknown_return_t` **slot** | none | [547](../../../source-files/547-pagespec.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:547` |
+| `0x100ad838c` | `PageSpec::GetPageSpecSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
+| `0x100ad83d0` | `PageSpec::SetHeight(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
+| `0x100ad8408` | `PageSpec::SetWidth(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
+| `0x100ad8440` | `PageSpec::SetPercent(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
+| `0x100ad8478` | `PageSpec::SetFirstSystem(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
+| `0x100ad84a4` | `PageSpec::SetScaleContentOnly(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
+| `0x100ad84b4` | `PageSpec::SetMargTop(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
+| `0x100ad84e0` | `PageSpec::SetMargLeft(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
+| `0x100ad850c` | `PageSpec::SetMargBottom(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
+| `0x100ad8538` | `PageSpec::SetMargRight(PageSpec&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
+| `0x100ad8564` | `PageSpec::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
+| `0x100ad88ec` | `PageSpec::CreatePageSpec(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
+| `0x100ad8a60` | `PageSpec::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
+| `0x100ad8aac` | `PageSpec::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [634](../../../source-files/634-PageSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:634` |
 
 ## Static members
 

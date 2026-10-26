@@ -1,5 +1,7 @@
 # FANDLG.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 598 of 635 · previous: [BeatAttachment.cpp](597-BeatAttachment.cpp.md) · next: [TextExprDefMarkup.cpp](599-TextExprDefMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 36 (36 names) |
 | Static initializer | `__GLOBAL__sub_I_FANDLG.CPP` at `0x100a33218`, 592 bytes |
 | Types | static initializer 1, constructor 1, destructor 14, method 13, namespace function 1, C++ function 5, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 37 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 29, file-local 7 |
 | Main owners | `FANSTUFF` 13, (unqualified) 6, `FANGRABBER` 4, `FANDRAGGER` 4, `FANZOOMIN` 3 |
 | Cold parts at the end of the code | 1 (64 bytes) |
@@ -22,52 +26,52 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x100a2f694` | 144 | namespace function | hidden | `edlg::FontAnnotationDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x100a2f724` | 4,848 | C++ function | file-local | `FontAnnotationBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x100a30a14` | 1,004 | method | hidden | `FANSTUFF::InitFontAnnotationDialog()` | — | none |
-| `0x100a30e00` | 364 | method | hidden | `FANSTUFF::SetFontAnnotationDlgItems() const` | — | none<br>qualifier `const` |
-| `0x100a30f6c` | 1,092 | C++ function | file-local | `EditFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` |
-| `0x100a313b0` | 600 | method | hidden | `FANSTUFF::CheckDependencies() const` | — | none<br>qualifier `const` |
-| `0x100a31608` | 388 | method | hidden | `FANSTUFF::GetFontAnnotationDlgItems()` | — | none |
-| `0x100a3178c` | 424 | method | hidden | `FANSTUFF::DoSaveFontAnnotation(bool)` | — | 1. `bool` |
-| `0x100a31934` | 64 | destructor | hidden | `FontAnnotation::~FontAnnotation()` | none (destructor) | none |
-| `0x100a31974` | 1,144 | method | hidden | `FANSTUFF::FontAnnotationHitTest(ECNTL, EHPOINT const&)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) |
-| `0x100a31dec` | 180 | method | hidden | `FANSTUFF::PaintEditFrameOffscreen(ECNTL)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL)) |
-| `0x100a31ea0` | 1,848 | method | hidden | `FANSTUFF::PaintEditFrame(ECNTL, EDC)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EDC` (layout: [EDC](record-layouts.md#layout-EDC)) |
-| `0x100a325d8` | 148 | method | hidden | `FANSTUFF::NewViewPercent(short)` | — | 1. `short` |
-| `0x100a3266c` | 700 | method | hidden | `FANSTUFF::DoAutoAnnotation(bool)` | — | 1. `bool` |
-| `0x100a32928` | 68 | method | hidden | `FANSTUFF::setNewSpinnerIndex(unsigned int)` | — | 1. `unsigned int` |
-| `0x100a3296c` | 452 | constructor | hidden | `FANSTUFF::FANSTUFF()` | none (constructor) | none |
-| `0x100a32b30` | 48 | library | file-local | `std::__1::vector<unsigned int, std::__1::allocator<unsigned int>>::~vector()` | — | none |
-| `0x100a32b60` | 232 | destructor | hidden | `FANSTUFF::~FANSTUFF()` | none (destructor) | none |
-| `0x100a32c48` | 76 | C++ function | file-local | `DoHandGrabber(unsigned int)` | — | 1. `unsigned int` |
-| `0x100a32c94` | 72 | C++ function | file-local | `DoZoomIn(unsigned int)` | — | 1. `unsigned int` |
-| `0x100a32cdc` | 72 | C++ function | file-local | `DoZoomOut(unsigned int)` | — | 1. `unsigned int` |
-| `0x100a32d24` | 4 | destructor | hidden | `FANGRABBER::~FANGRABBER()` | none (destructor) | none |
-| `0x100a32d28` | 4 | destructor | hidden | `FANZOOMIN::~FANZOOMIN()` | none (destructor) | none |
-| `0x100a32d2c` | 4 | destructor | hidden | `FANZOOMOUT::~FANZOOMOUT()` | none (destructor) | none |
-| `0x100a32d30` | 4 | destructor | hidden | `FANDRAGGER::~FANDRAGGER()` | none (destructor) | none |
-| `0x100a32d34` | 20 | destructor | hidden | `FANGRABBER::~FANGRABBER()` | none (destructor) | none |
-| `0x100a32d48` | 144 | method | hidden | `FANGRABBER::TrackCallBack()` | — | none |
-| `0x100a32dd8` | 84 | destructor | hidden | `FANGRABBER::~FANGRABBER()` | none (destructor) | none |
-| `0x100a32e2c` | 20 | destructor | hidden | `FANZOOMIN::~FANZOOMIN()` | none (destructor) | none |
-| `0x100a32e40` | 72 | destructor | hidden | `FANZOOMIN::~FANZOOMIN()` | none (destructor) | none |
-| `0x100a32e88` | 20 | destructor | hidden | `FANZOOMOUT::~FANZOOMOUT()` | none (destructor) | none |
-| `0x100a32e9c` | 72 | destructor | hidden | `FANZOOMOUT::~FANZOOMOUT()` | none (destructor) | none |
-| `0x100a32ee4` | 20 | destructor | hidden | `FANDRAGGER::~FANDRAGGER()` | none (destructor) | none |
-| `0x100a32ef8` | 716 | method | hidden | `FANDRAGGER::TrackCallBack()` | — | none |
-| `0x100a331c4` | 84 | destructor | hidden | `FANDRAGGER::~FANDRAGGER()` | none (destructor) | none |
-| `0x100a33218` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FANDLG.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a2f694` | 144 | namespace function | hidden | `edlg::FontAnnotationDialog(EWND)` | — | 1. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a2f724` | 4,848 | C++ function | file-local | `FontAnnotationBoxProc(EDLG, unsigned int, long, long, void*)` | — | 1. `EDLG` (layout: [EDLG](record-layouts.md#layout-EDLG))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a30a14` | 1,004 | method | hidden | `FANSTUFF::InitFontAnnotationDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a30e00` | 364 | method | hidden | `FANSTUFF::SetFontAnnotationDlgItems() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a30f6c` | 1,092 | C++ function | file-local | `EditFrameProc(ECNTL, unsigned int, long, long, void*)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `unsigned int`<br>3. `long`<br>4. `long`<br>5. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a313b0` | 600 | method | hidden | `FANSTUFF::CheckDependencies() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a31608` | 388 | method | hidden | `FANSTUFF::GetFontAnnotationDlgItems()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a3178c` | 424 | method | hidden | `FANSTUFF::DoSaveFontAnnotation(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a31934` | 64 | destructor | hidden | `FontAnnotation::~FontAnnotation()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a31974` | 1,144 | method | hidden | `FANSTUFF::FontAnnotationHitTest(ECNTL, EHPOINT const&)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EHPOINT const&` (layout: [EHPOINT](record-layouts.md#layout-EHPOINT)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a31dec` | 180 | method | hidden | `FANSTUFF::PaintEditFrameOffscreen(ECNTL)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a31ea0` | 1,848 | method | hidden | `FANSTUFF::PaintEditFrame(ECNTL, EDC)` | — | 1. `ECNTL` (layout: [ECNTL](record-layouts.md#layout-ECNTL))<br>2. `EDC` (layout: [EDC](record-layouts.md#layout-EDC)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a325d8` | 148 | method | hidden | `FANSTUFF::NewViewPercent(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a3266c` | 700 | method | hidden | `FANSTUFF::DoAutoAnnotation(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32928` | 68 | method | hidden | `FANSTUFF::setNewSpinnerIndex(unsigned int)` | — | 1. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a3296c` | 452 | constructor | hidden | `FANSTUFF::FANSTUFF()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32b30` | 48 | library | file-local | `std::__1::vector<unsigned int, std::__1::allocator<unsigned int>>::~vector()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100a32b60` | 232 | destructor | hidden | `FANSTUFF::~FANSTUFF()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32c48` | 76 | C++ function | file-local | `DoHandGrabber(unsigned int)` | — | 1. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32c94` | 72 | C++ function | file-local | `DoZoomIn(unsigned int)` | — | 1. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32cdc` | 72 | C++ function | file-local | `DoZoomOut(unsigned int)` | — | 1. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32d24` | 4 | destructor | hidden | `FANGRABBER::~FANGRABBER()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32d28` | 4 | destructor | hidden | `FANZOOMIN::~FANZOOMIN()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32d2c` | 4 | destructor | hidden | `FANZOOMOUT::~FANZOOMOUT()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32d30` | 4 | destructor | hidden | `FANDRAGGER::~FANDRAGGER()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32d34` | 20 | destructor | hidden | `FANGRABBER::~FANGRABBER()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32d48` | 144 | method | hidden | `FANGRABBER::TrackCallBack()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32dd8` | 84 | destructor | hidden | `FANGRABBER::~FANGRABBER()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32e2c` | 20 | destructor | hidden | `FANZOOMIN::~FANZOOMIN()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32e40` | 72 | destructor | hidden | `FANZOOMIN::~FANZOOMIN()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32e88` | 20 | destructor | hidden | `FANZOOMOUT::~FANZOOMOUT()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32e9c` | 72 | destructor | hidden | `FANZOOMOUT::~FANZOOMOUT()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32ee4` | 20 | destructor | hidden | `FANDRAGGER::~FANDRAGGER()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a32ef8` | 716 | method | hidden | `FANDRAGGER::TrackCallBack()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a331c4` | 84 | destructor | hidden | `FANDRAGGER::~FANDRAGGER()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
+| `0x100a33218` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FANDLG.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:598` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b241b4` | 64 | cold clone | file-local | `FANSTUFF::FANSTUFF() (.cold.1)`<br>part of `0x100a3296c` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b241b4` | 64 | cold clone | file-local | `FANSTUFF::FANSTUFF() (.cold.1)`<br>part of `0x100a3296c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x100a3296c; range-inference:598` |
 
 ## Data in binary order
 

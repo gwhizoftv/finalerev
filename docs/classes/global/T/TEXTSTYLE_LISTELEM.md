@@ -1,10 +1,14 @@
 # `TEXTSTYLE_LISTELEM`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 68 bytes (exact) | `std::vector<TEXTSTYLE_LISTELEM>` holds `SIZE_MAX / 68` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,10 +29,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100187274` | `TEXTSTYLE_LISTELEM::GetStyleSubType() const` | method | `unknown_return_t` **slot** | none | [90](../../../source-files/090-STYTEXT.CPP.md) |
-| `0x10074bc04` | `TEXTSTYLE_LISTELEM::Equivalent(TEXTSTYLE_LISTELEM const&, TEXTSTYLE_LISTELEM const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100187274` | `TEXTSTYLE_LISTELEM::GetStyleSubType() const` | method | `unknown_return_t` **slot** | none | [90](../../../source-files/090-STYTEXT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:90` |
+| `0x10074bc04` | `TEXTSTYLE_LISTELEM::Equivalent(TEXTSTYLE_LISTELEM const&, TEXTSTYLE_LISTELEM const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [439](../../../source-files/439-StaffSystemSpecMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:439` |
 
 <a id="header"></a>
 

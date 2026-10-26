@@ -1,5 +1,7 @@
 # Classes in `eedit`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../CLASSES.md)
 
 | Class | Kind | Size | Vtable | Functions | Fields | Page |

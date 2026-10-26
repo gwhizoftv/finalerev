@@ -1,5 +1,7 @@
 # FlagsPage.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 163 of 635 · previous: [AudioClip.cpp](162-AudioClip.cpp.md) · next: [MarkupFileWrite.cpp](164-MarkupFileWrite.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 25 (25 names) |
 | Static initializer | `__GLOBAL__sub_I_FlagsPage.cpp` at `0x1002ef3d4`, 592 bytes |
 | Types | static initializer 1, constructor 2, destructor 3, method 15, C function 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 28 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 20, file-local 5 |
 | Main owners | `fcdlg::FCFlagsPage` 20, (unqualified) 5 |
 | Cold parts at the end of the code | 3 (108 bytes) |
@@ -22,43 +26,43 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1002ee990` | 120 | constructor | hidden | `fcdlg::FCFlagsPage::FCFlagsPage()` | none (constructor) | none |
-| `0x1002eea08` | 4 | constructor | hidden | `fcdlg::FCFlagsPage::FCFlagsPage()` | none (constructor) | none |
-| `0x1002eea0c` | 56 | destructor | hidden | `fcdlg::FCFlagsPage::~FCFlagsPage()` | none (destructor) | none |
-| `0x1002eea44` | 4 | destructor | hidden | `fcdlg::FCFlagsPage::~FCFlagsPage()` | none (destructor) | none |
-| `0x1002eea48` | 20 | destructor | hidden | `fcdlg::FCFlagsPage::~FCFlagsPage()` | none (destructor) | none |
-| `0x1002eea5c` | 4 | method | hidden | `fcdlg::FCFlagsPage::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x1002eea60` | 248 | method | hidden | `fcdlg::FCFlagsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x1002eeb58` | 188 | method | hidden | `fcdlg::FCFlagsPage::OnChangeFlagsPosCombo()` | — | none |
-| `0x1002eec14` | 360 | method | hidden | `fcdlg::FCFlagsPage::OnFlagsCharsSelect()` | — | none |
-| `0x1002eed7c` | 4 | method | hidden | `fcdlg::FCFlagsPage::OnOK()` | — | none |
-| `0x1002eed80` | 100 | method | hidden | `fcdlg::FCFlagsPage::SaveSettings()` | — | none |
-| `0x1002eede4` | 36 | method | hidden | `fcdlg::FCFlagsPage::OnSetActive()` | — | none |
-| `0x1002eee08` | 292 | method | hidden | `fcdlg::FCFlagsPage::InstallSettings()` | — | none |
-| `0x1002eef2c` | 24 | method | hidden | `fcdlg::FCFlagsPage::OnKillActive()` | — | none |
-| `0x1002eef44` | 124 | method | hidden | `fcdlg::FCFlagsPage::ExtractSettings()` | — | none |
-| `0x1002eefc0` | 252 | method | hidden | `fcdlg::FCFlagsPage::savePositionData()` | — | none |
-| `0x1002ef0bc` | 284 | method | hidden | `fcdlg::FCFlagsPage::displayPositionData()` | — | none |
-| `0x1002ef1d8` | 40 | method | hidden | `fcdlg::FCFlagsPage::LoadSettings()` | — | none |
-| `0x1002ef200` | 196 | method | hidden | `fcdlg::FCFlagsPage::LoadMusicSymbols()` | — | none |
-| `0x1002ef2c4` | 224 | method | hidden | `fcdlg::FCFlagsPage::SaveMusicSymbols()` | — | none |
-| `0x1002ef3a4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x1002ef3b4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x1002ef3c4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x1002ef3cc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x1002ef3d4` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FlagsPage.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002ee990` | 120 | constructor | hidden | `fcdlg::FCFlagsPage::FCFlagsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eea08` | 4 | constructor | hidden | `fcdlg::FCFlagsPage::FCFlagsPage()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eea0c` | 56 | destructor | hidden | `fcdlg::FCFlagsPage::~FCFlagsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eea44` | 4 | destructor | hidden | `fcdlg::FCFlagsPage::~FCFlagsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eea48` | 20 | destructor | hidden | `fcdlg::FCFlagsPage::~FCFlagsPage()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eea5c` | 4 | method | hidden | `fcdlg::FCFlagsPage::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eea60` | 248 | method | hidden | `fcdlg::FCFlagsPage::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eeb58` | 188 | method | hidden | `fcdlg::FCFlagsPage::OnChangeFlagsPosCombo()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eec14` | 360 | method | hidden | `fcdlg::FCFlagsPage::OnFlagsCharsSelect()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eed7c` | 4 | method | hidden | `fcdlg::FCFlagsPage::OnOK()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eed80` | 100 | method | hidden | `fcdlg::FCFlagsPage::SaveSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eede4` | 36 | method | hidden | `fcdlg::FCFlagsPage::OnSetActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eee08` | 292 | method | hidden | `fcdlg::FCFlagsPage::InstallSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eef2c` | 24 | method | hidden | `fcdlg::FCFlagsPage::OnKillActive()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eef44` | 124 | method | hidden | `fcdlg::FCFlagsPage::ExtractSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eefc0` | 252 | method | hidden | `fcdlg::FCFlagsPage::savePositionData()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002ef0bc` | 284 | method | hidden | `fcdlg::FCFlagsPage::displayPositionData()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002ef1d8` | 40 | method | hidden | `fcdlg::FCFlagsPage::LoadSettings()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002ef200` | 196 | method | hidden | `fcdlg::FCFlagsPage::LoadMusicSymbols()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002ef2c4` | 224 | method | hidden | `fcdlg::FCFlagsPage::SaveMusicSymbols()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002ef3a4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002ef3b4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002ef3c4` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002ef3cc` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002ef3d4` | 592 | static initializer | file-local | `__GLOBAL__sub_I_FlagsPage.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:163` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b0ca64` | 36 | cold clone | file-local | `fcdlg::FCFlagsPage::LoadMusicSymbols() (.cold.1)`<br>part of `0x1002ef200` |
-| `0x100b0ca88` | 36 | cold clone | file-local | `fcdlg::FCFlagsPage::SaveMusicSymbols() (.cold.1)`<br>part of `0x1002ef2c4` |
-| `0x100b0caac` | 36 | cold clone | file-local | `fcdlg::FCFlagsPage::SaveMusicSymbols() (.cold.2)`<br>part of `0x1002ef2c4` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b0ca64` | 36 | cold clone | file-local | `fcdlg::FCFlagsPage::LoadMusicSymbols() (.cold.1)`<br>part of `0x1002ef200` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1002ef200; range-inference:163` |
+| `0x100b0ca88` | 36 | cold clone | file-local | `fcdlg::FCFlagsPage::SaveMusicSymbols() (.cold.1)`<br>part of `0x1002ef2c4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1002ef2c4; range-inference:163` |
+| `0x100b0caac` | 36 | cold clone | file-local | `fcdlg::FCFlagsPage::SaveMusicSymbols() (.cold.2)`<br>part of `0x1002ef2c4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x1002ef2c4; range-inference:163` |
 
 ## Data in binary order
 

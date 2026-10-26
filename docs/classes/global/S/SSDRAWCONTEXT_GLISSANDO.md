@@ -1,10 +1,14 @@
 # `SSDRAWCONTEXT_GLISSANDO`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 872 bytes (allocation) | `operator new(872)` before its constructor |
 | Polymorphic | yes: vtable `0x1028eacd0`, 4 slots in its first group | decoded vtable |
 | Base classes | `SSDRAWCONTEXT` (public) | typeinfo |
@@ -35,15 +39,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10046794c` | `SSDRAWCONTEXT_GLISSANDO::SmartShapeAdjContext(SS_CONTEXT&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10046fd64` | `SSDRAWCONTEXT_GLISSANDO::CalcGlissandoDrawContext(SmartShape const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x100477048` | `SSDRAWCONTEXT_GLISSANDO::~SSDRAWCONTEXT_GLISSANDO()` | destructor | none | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x1004770d0` | `SSDRAWCONTEXT_GLISSANDO::Clear()` | method | `unknown_return_t` **slot** | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x100477bbc` | `SSDRAWCONTEXT_GLISSANDO::SSDRAWCONTEXT_GLISSANDO()` | constructor | none | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10047832c` | `SSDRAWCONTEXT_GLISSANDO::operator=(SSDRAWCONTEXT_GLISSANDO const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x1004bd0ac` | `SSDRAWCONTEXT_GLISSANDO::SSDRAWCONTEXT_GLISSANDO(SMARTDIR, GLISSANDO_CONNECT_IDX, GLISSANDO_CONNECT_IDX)` | constructor | none | `a1`, `a2`, `a3` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10046794c` | `SSDRAWCONTEXT_GLISSANDO::SmartShapeAdjContext(SS_CONTEXT&, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10046fd64` | `SSDRAWCONTEXT_GLISSANDO::CalcGlissandoDrawContext(SmartShape const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x100477048` | `SSDRAWCONTEXT_GLISSANDO::~SSDRAWCONTEXT_GLISSANDO()` | destructor | none | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x1004770d0` | `SSDRAWCONTEXT_GLISSANDO::Clear()` | method | `unknown_return_t` **slot** | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x100477bbc` | `SSDRAWCONTEXT_GLISSANDO::SSDRAWCONTEXT_GLISSANDO()` | constructor | none | none | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10047832c` | `SSDRAWCONTEXT_GLISSANDO::operator=(SSDRAWCONTEXT_GLISSANDO const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x1004bd0ac` | `SSDRAWCONTEXT_GLISSANDO::SSDRAWCONTEXT_GLISSANDO(SMARTDIR, GLISSANDO_CONNECT_IDX, GLISSANDO_CONNECT_IDX)` | constructor | none | `a1`, `a2`, `a3` **slots** | [277](../../../source-files/277-MIDIEDIT.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:277` |
 
 <a id="header"></a>
 

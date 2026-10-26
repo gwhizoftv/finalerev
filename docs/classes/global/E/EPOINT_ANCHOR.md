@@ -1,10 +1,14 @@
 # `EPOINT_ANCHOR`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 12 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 27 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,20 +34,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10046e830` | `EPOINT_ANCHOR::GetSmartShapeEntryConnectPt(edraw::ENTREPORT const&, short, SmartShapeType const&, SSDRAWCONTEXT const&, bool, int*, ETOFFSET*, short, short, short, double)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10046eacc` | `EPOINT_ANCHOR::ObjectListToEMU(STAFF_ASPECT const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10046ec40` | `EPOINT_ANCHOR::GetSmartShapeLyricConnectPt(edraw::Lyric_Object const&, SmartShapeType const&, SSDRAWCONTEXT const&, bool, ETOFFSET*, short, SS_LYRIC_ENDPT const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x10047587c` | `EPOINT_ANCHOR::GetWordExtLyricConnectPt(edraw::Lyric_Object const&, SSDRAWCONTEXT const&, bool, ETOFFSET*, short, SS_LYRIC_ENDPT const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x100475928` | `EPOINT_ANCHOR::GetHyphenLyricConnectPt(edraw::Lyric_Object const&, SSDRAWCONTEXT const&, bool, ETOFFSET*, short, SS_LYRIC_ENDPT const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x1004759e4` | `EPOINT_ANCHOR::BuildLyricConnection(SSENTCNCT_INDEX, edraw::Lyric_Object const&, short, SS_LYRIC_ENDPT const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x100475bec` | `EPOINT_ANCHOR::GetBendCurveEntryConnectPt(edraw::ENTREPORT const&, short, SSDRAWCONTEXT const&, bool, ETOFFSET*, short, short, short)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x100475e54` | `EPOINT_ANCHOR::GetGlissandoEntryConnectPt(edraw::ENTREPORT const&, short, SSDRAWCONTEXT const&, bool, ETOFFSET*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x100475fb4` | `EPOINT_ANCHOR::GetTabSlideEntryConnectPt(edraw::ENTREPORT const&, short, SSDRAWCONTEXT const&, bool, ETOFFSET*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x100476114` | `EPOINT_ANCHOR::GetWordExtEntryConnectPt(edraw::ENTREPORT const&, short, SSDRAWCONTEXT const&, bool, ETOFFSET*, short, short, short, double)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x1004761e8` | `EPOINT_ANCHOR::BuildEntryConnection(SSENTCNCT_INDEX, edraw::ENTREPORT const&, short, Efix32BoundRect const*, short, short, short, double)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) |
-| `0x1005b164c` | `EPOINT_ANCHOR::GetSlurEntryConnectPt(edraw::ENTREPORT const&, short, SSDRAWCONTEXT_SLUR const&, bool, int*, ETOFFSET*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10046e830` | `EPOINT_ANCHOR::GetSmartShapeEntryConnectPt(edraw::ENTREPORT const&, short, SmartShapeType const&, SSDRAWCONTEXT const&, bool, int*, ETOFFSET*, short, short, short, double)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10046eacc` | `EPOINT_ANCHOR::ObjectListToEMU(STAFF_ASPECT const&)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10046ec40` | `EPOINT_ANCHOR::GetSmartShapeLyricConnectPt(edraw::Lyric_Object const&, SmartShapeType const&, SSDRAWCONTEXT const&, bool, ETOFFSET*, short, SS_LYRIC_ENDPT const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x10047587c` | `EPOINT_ANCHOR::GetWordExtLyricConnectPt(edraw::Lyric_Object const&, SSDRAWCONTEXT const&, bool, ETOFFSET*, short, SS_LYRIC_ENDPT const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x100475928` | `EPOINT_ANCHOR::GetHyphenLyricConnectPt(edraw::Lyric_Object const&, SSDRAWCONTEXT const&, bool, ETOFFSET*, short, SS_LYRIC_ENDPT const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x1004759e4` | `EPOINT_ANCHOR::BuildLyricConnection(SSENTCNCT_INDEX, edraw::Lyric_Object const&, short, SS_LYRIC_ENDPT const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x100475bec` | `EPOINT_ANCHOR::GetBendCurveEntryConnectPt(edraw::ENTREPORT const&, short, SSDRAWCONTEXT const&, bool, ETOFFSET*, short, short, short)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x100475e54` | `EPOINT_ANCHOR::GetGlissandoEntryConnectPt(edraw::ENTREPORT const&, short, SSDRAWCONTEXT const&, bool, ETOFFSET*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x100475fb4` | `EPOINT_ANCHOR::GetTabSlideEntryConnectPt(edraw::ENTREPORT const&, short, SSDRAWCONTEXT const&, bool, ETOFFSET*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x100476114` | `EPOINT_ANCHOR::GetWordExtEntryConnectPt(edraw::ENTREPORT const&, short, SSDRAWCONTEXT const&, bool, ETOFFSET*, short, short, short, double)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x1004761e8` | `EPOINT_ANCHOR::BuildEntryConnection(SSENTCNCT_INDEX, edraw::ENTREPORT const&, short, Efix32BoundRect const*, short, short, short, double)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [263](../../../source-files/263-MergerReportDialog.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:263` |
+| `0x1005b164c` | `EPOINT_ANCHOR::GetSlurEntryConnectPt(edraw::ENTREPORT const&, short, SSDRAWCONTEXT_SLUR const&, bool, int*, ETOFFSET*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [326](../../../source-files/326-MarkupTagMap.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:326` |
 
 <a id="header"></a>
 

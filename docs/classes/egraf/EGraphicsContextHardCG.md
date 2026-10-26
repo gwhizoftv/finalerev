@@ -1,10 +1,14 @@
 # `egraf::EGraphicsContextHardCG`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 40, destructor 3 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 364 bytes | |
 | Polymorphic | yes: vtable `0x1028d2500`, 78 slots in its first group | decoded vtable |
 | Base classes | `egraf::EGraphicsContextHard` (public) | typeinfo |
@@ -111,49 +115,49 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100008df4` | `egraf::EGraphicsContextHardCG::~EGraphicsContextHardCG()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x10008ae5c` | `egraf::EGraphicsContextHardCG::EGCH_Bezier(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [31](../../source-files/031-FCFondInfo.cpp.md) |
-| `0x10008af44` | `egraf::EGraphicsContextHardCG::DoBezier(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [31](../../source-files/031-FCFondInfo.cpp.md) |
-| `0x10008afe8` | `egraf::EGraphicsContextHardCG::EGCH_CurveTo(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [31](../../source-files/031-FCFondInfo.cpp.md) |
-| `0x10008b0d0` | `egraf::EGraphicsContextHardCG::DoCurveTo(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [31](../../source-files/031-FCFondInfo.cpp.md) |
-| `0x1000baf08` | `egraf::EGraphicsContextHardCG::EGCH_GetColor() const` | method | `unknown_return_t` **slot** | none | [41](../../source-files/041-MissingFontAnnotationFileHandler.cpp.md) |
-| `0x1000baf64` | `egraf::EGraphicsContextHardCG::DoSetHardColor(ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [41](../../source-files/041-MissingFontAnnotationFileHandler.cpp.md) |
-| `0x100113a18` | `egraf::EGraphicsContextHardCG::DoLine(double, double, double, double, EPEN_VMODE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100113c9c` | `egraf::EGraphicsContextHardCG::EGCH_SingleChar(std::__1::shared_ptr<ICharGlyphInfo> const&, double, double, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100114178` | `egraf::EGraphicsContextHardCG::EGCH_SingleCharWidth(std::__1::shared_ptr<ICharGlyphInfo> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011426c` | `egraf::EGraphicsContextHardCG::DoSingleChar(unsigned int, bool, double, double, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100114a58` | `egraf::EGraphicsContextHardCG::GetQuartzContext()` | method | `unknown_return_t` **slot** | none | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100117fd4` | `egraf::EGraphicsContextHardCG::DoPolyLine(FinVector<DPOINT> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100118160` | `egraf::EGraphicsContextHardCG::DoPolygon(FinVector<DPOINT> const&, bool, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x1001182b4` | `egraf::EGraphicsContextHardCG::DoRoundedPolygon(FinVector<DPOINT> const&, bool, short, double, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100118940` | `egraf::EGraphicsContextHardCG::DoSlur(FSlur const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100118b5c` | `egraf::EGraphicsContextHardCG::DoBeam(double, double, double, double, EPEN_VMODE, EPEN_VMODE, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100118dac` | `egraf::EGraphicsContextHardCG::DoEllipse(double, double, double, double, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100119164` | `egraf::EGraphicsContextHardCG::DoRectangle(EDRECT const&, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x1001198c4` | `egraf::EGraphicsContextHardCG::DoPolyCurve(ePolyCurve const&, bool, bool, short, EDRECT*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100119c08` | `egraf::EGraphicsContextHardCG::EGCH_SetClip(ERECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100119c94` | `egraf::EGraphicsContextHardCG::DoSetClip(ERECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100119d5c` | `egraf::EGraphicsContextHardCG::EGCH_RestoreClip()` | method | `unknown_return_t` **slot** | none | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100119dd8` | `egraf::EGraphicsContextHardCG::DoRestoreClip()` | method | `unknown_return_t` **slot** | none | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100119e04` | `egraf::EGraphicsContextHardCG::SetQuartzContext(CQuartzContext*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100119e20` | `egraf::EGraphicsContextHardCG::CalcPageRectForDraw(EHRECT const&, EHRECT const&, EHRECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100119f28` | `egraf::EGraphicsContextHardCG::DoDrawPaper(EHRECT const&, ERECT const&, EHRECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011a334` | `egraf::EGraphicsContextHardCG::ResetGraphicsContext()` | method | `unknown_return_t` **slot** | none | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011a338` | `egraf::EGraphicsContextHardCG::ResetHardPen()` | method | `unknown_return_t` **slot** | none | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011a340` | `egraf::EGraphicsContextHardCG::IsHardPenRealized(EPEN const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011a348` | `egraf::EGraphicsContextHardCG::RealizeHardPen(EPEN const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011a350` | `egraf::EGraphicsContextHardCG::GetDrawContext()` | method | `unknown_return_t` **slot** | none | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011a36c` | `egraf::EGraphicsContextHardCG::ReleaseDrawContext(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011a370` | `egraf::EGraphicsContextHardCG::HasValidDrawContext() const` | method | `unknown_return_t` **slot** | none | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10011a380` | `egraf::EGraphicsContextHardCG::GetHardPenAttributes(int*, double*, double*, double*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x100124f7c` | `egraf::EGraphicsContextHardCG::SetupEnigmaPaint(EDC, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [68](../../source-files/068-GRAPHICS.CPP.md) |
-| `0x1001252d0` | `egraf::EGraphicsContextHardCG::SetupEnigmaPaint(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [68](../../source-files/068-GRAPHICS.CPP.md) |
-| `0x100125508` | `egraf::EGraphicsContextHardCG::FinishEnigmaPaint()` | method | `unknown_return_t` **slot** | none | [68](../../source-files/068-GRAPHICS.CPP.md) |
-| `0x10012563c` | `egraf::EGraphicsContextHardCG::SetupEnigmaPrint(EDC, double, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [68](../../source-files/068-GRAPHICS.CPP.md) |
-| `0x100125674` | `egraf::EGraphicsContextHardCG::SetupEnigmaPrint(double, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [68](../../source-files/068-GRAPHICS.CPP.md) |
-| `0x100125680` | `egraf::EGraphicsContextHardCG::FinishEnigmaPrint()` | method | `unknown_return_t` **slot** | none | [68](../../source-files/068-GRAPHICS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100008df4` | `egraf::EGraphicsContextHardCG::~EGraphicsContextHardCG()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10008ae5c` | `egraf::EGraphicsContextHardCG::EGCH_Bezier(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [31](../../source-files/031-FCFondInfo.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:31` |
+| `0x10008af44` | `egraf::EGraphicsContextHardCG::DoBezier(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [31](../../source-files/031-FCFondInfo.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:31` |
+| `0x10008afe8` | `egraf::EGraphicsContextHardCG::EGCH_CurveTo(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [31](../../source-files/031-FCFondInfo.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:31` |
+| `0x10008b0d0` | `egraf::EGraphicsContextHardCG::DoCurveTo(DPOINT const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [31](../../source-files/031-FCFondInfo.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:31` |
+| `0x1000baf08` | `egraf::EGraphicsContextHardCG::EGCH_GetColor() const` | method | `unknown_return_t` **slot** | none | [41](../../source-files/041-MissingFontAnnotationFileHandler.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:41` |
+| `0x1000baf64` | `egraf::EGraphicsContextHardCG::DoSetHardColor(ECOLOR const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [41](../../source-files/041-MissingFontAnnotationFileHandler.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:41` |
+| `0x100113a18` | `egraf::EGraphicsContextHardCG::DoLine(double, double, double, double, EPEN_VMODE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100113c9c` | `egraf::EGraphicsContextHardCG::EGCH_SingleChar(std::__1::shared_ptr<ICharGlyphInfo> const&, double, double, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100114178` | `egraf::EGraphicsContextHardCG::EGCH_SingleCharWidth(std::__1::shared_ptr<ICharGlyphInfo> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011426c` | `egraf::EGraphicsContextHardCG::DoSingleChar(unsigned int, bool, double, double, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100114a58` | `egraf::EGraphicsContextHardCG::GetQuartzContext()` | method | `unknown_return_t` **slot** | none | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100117fd4` | `egraf::EGraphicsContextHardCG::DoPolyLine(FinVector<DPOINT> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100118160` | `egraf::EGraphicsContextHardCG::DoPolygon(FinVector<DPOINT> const&, bool, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x1001182b4` | `egraf::EGraphicsContextHardCG::DoRoundedPolygon(FinVector<DPOINT> const&, bool, short, double, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100118940` | `egraf::EGraphicsContextHardCG::DoSlur(FSlur const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100118b5c` | `egraf::EGraphicsContextHardCG::DoBeam(double, double, double, double, EPEN_VMODE, EPEN_VMODE, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100118dac` | `egraf::EGraphicsContextHardCG::DoEllipse(double, double, double, double, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100119164` | `egraf::EGraphicsContextHardCG::DoRectangle(EDRECT const&, bool, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x1001198c4` | `egraf::EGraphicsContextHardCG::DoPolyCurve(ePolyCurve const&, bool, bool, short, EDRECT*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100119c08` | `egraf::EGraphicsContextHardCG::EGCH_SetClip(ERECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100119c94` | `egraf::EGraphicsContextHardCG::DoSetClip(ERECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100119d5c` | `egraf::EGraphicsContextHardCG::EGCH_RestoreClip()` | method | `unknown_return_t` **slot** | none | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100119dd8` | `egraf::EGraphicsContextHardCG::DoRestoreClip()` | method | `unknown_return_t` **slot** | none | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100119e04` | `egraf::EGraphicsContextHardCG::SetQuartzContext(CQuartzContext*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100119e20` | `egraf::EGraphicsContextHardCG::CalcPageRectForDraw(EHRECT const&, EHRECT const&, EHRECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100119f28` | `egraf::EGraphicsContextHardCG::DoDrawPaper(EHRECT const&, ERECT const&, EHRECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011a334` | `egraf::EGraphicsContextHardCG::ResetGraphicsContext()` | method | `unknown_return_t` **slot** | none | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011a338` | `egraf::EGraphicsContextHardCG::ResetHardPen()` | method | `unknown_return_t` **slot** | none | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011a340` | `egraf::EGraphicsContextHardCG::IsHardPenRealized(EPEN const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011a348` | `egraf::EGraphicsContextHardCG::RealizeHardPen(EPEN const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011a350` | `egraf::EGraphicsContextHardCG::GetDrawContext()` | method | `unknown_return_t` **slot** | none | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011a36c` | `egraf::EGraphicsContextHardCG::ReleaseDrawContext(EDC)` | method | `unknown_return_t` **slot** | `a1` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011a370` | `egraf::EGraphicsContextHardCG::HasValidDrawContext() const` | method | `unknown_return_t` **slot** | none | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10011a380` | `egraf::EGraphicsContextHardCG::GetHardPenAttributes(int*, double*, double*, double*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x100124f7c` | `egraf::EGraphicsContextHardCG::SetupEnigmaPaint(EDC, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [68](../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x1001252d0` | `egraf::EGraphicsContextHardCG::SetupEnigmaPaint(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [68](../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x100125508` | `egraf::EGraphicsContextHardCG::FinishEnigmaPaint()` | method | `unknown_return_t` **slot** | none | [68](../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x10012563c` | `egraf::EGraphicsContextHardCG::SetupEnigmaPrint(EDC, double, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [68](../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x100125674` | `egraf::EGraphicsContextHardCG::SetupEnigmaPrint(double, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [68](../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x100125680` | `egraf::EGraphicsContextHardCG::FinishEnigmaPrint()` | method | `unknown_return_t` **slot** | none | [68](../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:68` |
 
 <a id="header"></a>
 

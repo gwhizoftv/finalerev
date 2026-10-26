@@ -1,10 +1,14 @@
 # `MeasSpecData`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 21, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 32 bytes (layout) | Objective-C type encoding ([record layout](../../../source-files/record-layouts.md#layout-MeasSpecData)) |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -37,30 +41,30 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10028fac8` | `MeasSpecData::MeasSpecData(MeasSpecData const&)` | constructor | none | `a1` **slots** | [147](../../../source-files/147-MarkupMaps.cpp.md) |
-| `0x100842b70` | `MeasSpecData::LoadMSPEC(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842c40` | `MeasSpecData::LoadMSPEC(short, edb::MeasSpecListMgr const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842ccc` | `MeasSpecData::SaveMSPEC(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842dbc` | `MeasSpecData::CreateMSPEC(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842e18` | `MeasSpecData::InsertMSPEC(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100842e78` | `MeasSpecData::DeepCopy(MeasSpecData const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x10084360c` | `MeasSpecData::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843680` | `MeasSpecData::GetTimeSig(TIMESIG&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x1008436c4` | `MeasSpecData::GetTimeSig() const` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843708` | `MeasSpecData::GetDispTimeSig() const` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x10084374c` | `MeasSpecData::SetTimeSig(TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843800` | `MeasSpecData::SetTimeSig(MeasSpecData const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843870` | `MeasSpecData::DeleteTimeSig()` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x1008438b8` | `MeasSpecData::GetDispTimeSig(TIMESIG&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843908` | `MeasSpecData::SetDispTimeSig(TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843960` | `MeasSpecData::SetDispTimeSig(MeasSpecData const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843a18` | `MeasSpecData::DeleteDispTimeSig()` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843aa8` | `MeasSpecData::GetMeasureDuration(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843bb4` | `MeasSpecData::ResetToDefault()` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843d28` | `MeasSpecData::SetHasBackwardRepeatBar(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
-| `0x100843d94` | `MeasSpecData::SetHasForwardRepeatBar(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10028fac8` | `MeasSpecData::MeasSpecData(MeasSpecData const&)` | constructor | none | `a1` **slots** | [147](../../../source-files/147-MarkupMaps.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:147` |
+| `0x100842b70` | `MeasSpecData::LoadMSPEC(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842c40` | `MeasSpecData::LoadMSPEC(short, edb::MeasSpecListMgr const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842ccc` | `MeasSpecData::SaveMSPEC(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842dbc` | `MeasSpecData::CreateMSPEC(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842e18` | `MeasSpecData::InsertMSPEC(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100842e78` | `MeasSpecData::DeepCopy(MeasSpecData const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x10084360c` | `MeasSpecData::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843680` | `MeasSpecData::GetTimeSig(TIMESIG&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x1008436c4` | `MeasSpecData::GetTimeSig() const` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843708` | `MeasSpecData::GetDispTimeSig() const` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x10084374c` | `MeasSpecData::SetTimeSig(TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843800` | `MeasSpecData::SetTimeSig(MeasSpecData const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843870` | `MeasSpecData::DeleteTimeSig()` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x1008438b8` | `MeasSpecData::GetDispTimeSig(TIMESIG&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843908` | `MeasSpecData::SetDispTimeSig(TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843960` | `MeasSpecData::SetDispTimeSig(MeasSpecData const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843a18` | `MeasSpecData::DeleteDispTimeSig()` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843aa8` | `MeasSpecData::GetMeasureDuration(short, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843bb4` | `MeasSpecData::ResetToDefault()` | method | `unknown_return_t` **slot** | none | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843d28` | `MeasSpecData::SetHasBackwardRepeatBar(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
+| `0x100843d94` | `MeasSpecData::SetHasForwardRepeatBar(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [502](../../../source-files/502-MSPEC.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:502` |
 
 <a id="header"></a>
 

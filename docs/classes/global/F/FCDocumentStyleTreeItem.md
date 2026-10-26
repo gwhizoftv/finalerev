@@ -1,10 +1,14 @@
 # `FCDocumentStyleTreeItem`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 4, destructor 3, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 96 bytes (allocation) | `operator new(96)` before its constructor |
 | Polymorphic | yes: vtable `0x102901c78`, 2 slots in its first group | decoded vtable |
 | Base classes | `FCTreeNode<FCDocumentStyleTreeItem>` (public) | typeinfo |
@@ -25,13 +29,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100806ac8` | `FCDocumentStyleTreeItem::FCDocumentStyleTreeItem()` | constructor | none | none | [486](../../../source-files/486-ELAPSED.CPP.md) |
-| `0x100806c0c` | `FCDocumentStyleTreeItem::FCDocumentStyleTreeItem(FinUString const&, FinUString const&)` | constructor | none | `a1`, `a2` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) |
-| `0x100806c98` | `FCDocumentStyleTreeItem::FCDocumentStyleTreeItem(FCDocumentStyleTreeItem const&)` | constructor | none | `a1` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) |
-| `0x100806d40` | `FCDocumentStyleTreeItem::Clear()` | method | `unknown_return_t` **slot** | none | [486](../../../source-files/486-ELAPSED.CPP.md) |
-| `0x100807404` | `FCDocumentStyleTreeItem::~FCDocumentStyleTreeItem()` | destructor | none | none | [486](../../../source-files/486-ELAPSED.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100806ac8` | `FCDocumentStyleTreeItem::FCDocumentStyleTreeItem()` | constructor | none | none | [486](../../../source-files/486-ELAPSED.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:486` |
+| `0x100806c0c` | `FCDocumentStyleTreeItem::FCDocumentStyleTreeItem(FinUString const&, FinUString const&)` | constructor | none | `a1`, `a2` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:486` |
+| `0x100806c98` | `FCDocumentStyleTreeItem::FCDocumentStyleTreeItem(FCDocumentStyleTreeItem const&)` | constructor | none | `a1` **slots** | [486](../../../source-files/486-ELAPSED.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:486` |
+| `0x100806d40` | `FCDocumentStyleTreeItem::Clear()` | method | `unknown_return_t` **slot** | none | [486](../../../source-files/486-ELAPSED.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:486` |
+| `0x100807404` | `FCDocumentStyleTreeItem::~FCDocumentStyleTreeItem()` | destructor | none | none | [486](../../../source-files/486-ELAPSED.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:486` |
 
 <a id="header"></a>
 

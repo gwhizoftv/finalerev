@@ -1,10 +1,14 @@
 # `icu::ForwardCharacterIterator`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, constructor 2 |
+| Origin | [ICU](../../../THIRD-PARTY.md#icu) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d30e8`, 8 slots in its first group | decoded vtable |
 | Base classes | `icu::UObject` (public) | typeinfo |
@@ -31,11 +35,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100128f08` | `icu::ForwardCharacterIterator::~ForwardCharacterIterator()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100128f5c` | `icu::ForwardCharacterIterator::ForwardCharacterIterator()` | constructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100128fac` | `icu::ForwardCharacterIterator::ForwardCharacterIterator(icu::ForwardCharacterIterator const&)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100128f08` | `icu::ForwardCharacterIterator::~ForwardCharacterIterator()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100128f5c` | `icu::ForwardCharacterIterator::ForwardCharacterIterator()` | constructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
+| `0x100128fac` | `icu::ForwardCharacterIterator::ForwardCharacterIterator(icu::ForwardCharacterIterator const&)` | constructor | none | `a1` **slots** | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [ICU](../../../THIRD-PARTY.md#icu) | `icu-block:0x100128f08-0x10013a760` |
 
 <a id="header"></a>
 

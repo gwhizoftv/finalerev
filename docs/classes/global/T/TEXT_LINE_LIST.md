@@ -1,10 +1,14 @@
 # `TEXT_LINE_LIST`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028da2d0`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<TEXTLINE>` (public) | typeinfo |
@@ -26,15 +30,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002294d8` | `TEXT_LINE_LIST::TEXT_LINE_LIST()` | constructor | none | none | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x1002294f4` | `TEXT_LINE_LIST::~TEXT_LINE_LIST()` | destructor | none | none | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x10022957c` | `TEXT_LINE_LIST::ITEXT_LINE_LIST(TEXT_SEGMENT_LIST*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x100229584` | `TEXT_LINE_LIST::AdjustSegmentIndexes(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x100229614` | `TEXT_LINE_LIST::FindLinePtr(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x100229658` | `TEXT_LINE_LIST::FindLine(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
-| `0x1002296e4` | `TEXT_LINE_LIST::HitTest(EPOINT const&, int*, TEXTSEGMENT*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [127](../../../source-files/127-TGF.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002294d8` | `TEXT_LINE_LIST::TEXT_LINE_LIST()` | constructor | none | none | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x1002294f4` | `TEXT_LINE_LIST::~TEXT_LINE_LIST()` | destructor | none | none | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x10022957c` | `TEXT_LINE_LIST::ITEXT_LINE_LIST(TEXT_SEGMENT_LIST*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x100229584` | `TEXT_LINE_LIST::AdjustSegmentIndexes(int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x100229614` | `TEXT_LINE_LIST::FindLinePtr(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x100229658` | `TEXT_LINE_LIST::FindLine(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
+| `0x1002296e4` | `TEXT_LINE_LIST::HitTest(EPOINT const&, int*, TEXTSEGMENT*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [127](../../../source-files/127-TGF.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:127` |
 
 <a id="header"></a>
 

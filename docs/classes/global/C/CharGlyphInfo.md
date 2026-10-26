@@ -1,10 +1,14 @@
 # `CharGlyphInfo`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028fc210`, 12 slots in its first group | decoded vtable |
 | Base classes | `ICharGlyphInfo` (public) | typeinfo |
@@ -35,20 +39,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100729de8` | `CharGlyphInfo::CharGlyphInfo(SymbolID, std::__1::shared_ptr<IRawCharGlyphInfo>)` | constructor | none | `a1`, `a2` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x100729e20` | `CharGlyphInfo::getSymbolID() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x100729e28` | `CharGlyphInfo::getCodePoint() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x100729e38` | `CharGlyphInfo::isUnicode() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x100729e48` | `CharGlyphInfo::getLegacyASCIICodePoint() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x100729e58` | `CharGlyphInfo::getBaselineAdjustment() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x100729e8c` | `CharGlyphInfo::getWidth() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x100729ec0` | `CharGlyphInfo::getOwningEnigmaFont() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x100729ed0` | `CharGlyphInfo::isOwningEnigmaFontHidden() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x100729ee0` | `CharGlyphInfo::setDocBaselineAdjustment(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x100729ee8` | `CharGlyphInfo::setDocWidthAdjustment(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
-| `0x100729ef0` | `CharGlyphInfo::~CharGlyphInfo()` | destructor | none | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100729de8` | `CharGlyphInfo::CharGlyphInfo(SymbolID, std::__1::shared_ptr<IRawCharGlyphInfo>)` | constructor | none | `a1`, `a2` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:429` |
+| `0x100729e20` | `CharGlyphInfo::getSymbolID() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:429` |
+| `0x100729e28` | `CharGlyphInfo::getCodePoint() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:429` |
+| `0x100729e38` | `CharGlyphInfo::isUnicode() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:429` |
+| `0x100729e48` | `CharGlyphInfo::getLegacyASCIICodePoint() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:429` |
+| `0x100729e58` | `CharGlyphInfo::getBaselineAdjustment() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:429` |
+| `0x100729e8c` | `CharGlyphInfo::getWidth() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:429` |
+| `0x100729ec0` | `CharGlyphInfo::getOwningEnigmaFont() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:429` |
+| `0x100729ed0` | `CharGlyphInfo::isOwningEnigmaFontHidden() const` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:429` |
+| `0x100729ee0` | `CharGlyphInfo::setDocBaselineAdjustment(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:429` |
+| `0x100729ee8` | `CharGlyphInfo::setDocWidthAdjustment(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:429` |
+| `0x100729ef0` | `CharGlyphInfo::~CharGlyphInfo()` | destructor | none | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:429` |
 
 <a id="header"></a>
 

@@ -1,5 +1,7 @@
 # WindowUtilities.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 54 of 635 · previous: [FCMultiMeasureRestDlgController.mm](053-FCMultiMeasureRestDlgController.mm.md) · next: [MenuUtilities.cpp](055-MenuUtilities.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 16 (16 names) |
 | Static initializer | `__GLOBAL__sub_I_WindowUtilities.cpp` at `0x1000e84c8`, 592 bytes |
 | Types | static initializer 1, method 1, qualified function 3, C++ function 7, library 4 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 16 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 12, file-local 4 |
 | Main owners | (unqualified) 8, `SnapToList` 3, `SnapToItem` 1, `std::__1::vector<SnapToItem, std::__1::allocator<SnapToItem>>` 1, `std::__1::__split_buffer<SnapToItem, std::__1::allocator<SnapToItem>&>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,24 +26,24 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1000e76c4` | 160 | C++ function | hidden | `OpenFNFDocument()` | — | none |
-| `0x1000e7764` | 160 | C++ function | hidden | `ExportFNF()` | — | none |
-| `0x1000e7804` | 172 | C++ function | hidden | `FSLM_ShowFloatingWindows()` | — | none |
-| `0x1000e78b0` | 144 | C++ function | hidden | `FSLM_HideFloatingWindows()` | — | none |
-| `0x1000e7940` | 28 | C++ function | hidden | `SetInitialFloatingWindowState(int, bool)` | — | 1. `int`<br>2. `bool` |
-| `0x1000e795c` | 44 | C++ function | hidden | `GetFloatingWindowState(int)` | — | 1. `int` |
-| `0x1000e7988` | 96 | C++ function | hidden | `FSLM_GetActiveWindow()` | — | none |
-| `0x1000e79e8` | 424 | method | hidden | `SnapToItem::SnapRect(CGRect&) const` | — | 1. `CGRect&` (layout: [CGRect](record-layouts.md#layout-CGRect))<br>qualifier `const` |
-| `0x1000e7b90` | 112 | qualified function | hidden | `SnapToList::AddWindowAsSnapItem(NSWindow*, NSWindow*)` | — | 1. `NSWindow*`<br>2. `NSWindow*` |
-| `0x1000e7c00` | 320 | library | file-local | `std::__1::vector<SnapToItem, std::__1::allocator<SnapToItem>>::push_back(SnapToItem const&)` | — | 1. `SnapToItem const&` |
-| `0x1000e7d40` | 1,400 | qualified function | hidden | `SnapToList::GetSnappyPalettes(bool)` | — | 1. `bool` |
-| `0x1000e82b8` | 292 | qualified function | hidden | `SnapToList::GatherSnapToItems(NSWindow*)` | — | 1. `NSWindow*` |
-| `0x1000e83dc` | 120 | library | hidden | `std::__1::__split_buffer<SnapToItem, std::__1::allocator<SnapToItem>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<SnapToItem>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<SnapToItem>&` |
-| `0x1000e8454` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
-| `0x1000e849c` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
-| `0x1000e84c8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_WindowUtilities.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000e76c4` | 160 | C++ function | hidden | `OpenFNFDocument()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:54` |
+| `0x1000e7764` | 160 | C++ function | hidden | `ExportFNF()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:54` |
+| `0x1000e7804` | 172 | C++ function | hidden | `FSLM_ShowFloatingWindows()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:54` |
+| `0x1000e78b0` | 144 | C++ function | hidden | `FSLM_HideFloatingWindows()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:54` |
+| `0x1000e7940` | 28 | C++ function | hidden | `SetInitialFloatingWindowState(int, bool)` | — | 1. `int`<br>2. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:54` |
+| `0x1000e795c` | 44 | C++ function | hidden | `GetFloatingWindowState(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:54` |
+| `0x1000e7988` | 96 | C++ function | hidden | `FSLM_GetActiveWindow()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:54` |
+| `0x1000e79e8` | 424 | method | hidden | `SnapToItem::SnapRect(CGRect&) const` | — | 1. `CGRect&` (layout: [CGRect](record-layouts.md#layout-CGRect))<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:54` |
+| `0x1000e7b90` | 112 | qualified function | hidden | `SnapToList::AddWindowAsSnapItem(NSWindow*, NSWindow*)` | — | 1. `NSWindow*`<br>2. `NSWindow*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:54` |
+| `0x1000e7c00` | 320 | library | file-local | `std::__1::vector<SnapToItem, std::__1::allocator<SnapToItem>>::push_back(SnapToItem const&)` | — | 1. `SnapToItem const&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1000e7d40` | 1,400 | qualified function | hidden | `SnapToList::GetSnappyPalettes(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:54` |
+| `0x1000e82b8` | 292 | qualified function | hidden | `SnapToList::GatherSnapToItems(NSWindow*)` | — | 1. `NSWindow*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:54` |
+| `0x1000e83dc` | 120 | library | hidden | `std::__1::__split_buffer<SnapToItem, std::__1::allocator<SnapToItem>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<SnapToItem>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<SnapToItem>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1000e8454` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1000e849c` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x1000e84c8` | 592 | static initializer | file-local | `__GLOBAL__sub_I_WindowUtilities.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:54` |
 
 ## Data in binary order
 

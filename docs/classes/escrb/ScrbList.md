@@ -1,10 +1,14 @@
 # `escrb::ScrbList`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 36, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028c2a28`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<escrb::SCRBRECORD>` (public) | typeinfo |
@@ -26,45 +30,45 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10000df0c` | `escrb::ScrbList::~ScrbList()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x1001e7c28` | `escrb::ScrbList::CopyScrbBuffer(escrb::ScrbList const&, escrb::ScrbList&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x1001e8010` | `escrb::ScrbList::DeleteTransBufferSlot(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x1001e80b8` | `escrb::ScrbList::MoveScrbBuffer(int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x1001e8208` | `escrb::ScrbList::ScrbInsert(int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [110](../../source-files/110-EXDLG.CPP.md) |
-| `0x100207e04` | `escrb::ScrbList::HandleDropoutAndFloatQuant(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100207f58` | `escrb::ScrbList::NoteEndFixup()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10025e3c8` | `escrb::ScrbList::Record(TGRAF&, short, short, short, short, int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [136](../../source-files/136-RECORD.CPP.md) |
-| `0x1002e6c9c` | `escrb::ScrbList::DeleteShortNotes()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e6d78` | `escrb::ScrbList::DeleteDuplicateNotes()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e6e88` | `escrb::ScrbList::DeleteNotesAfterMeasureEnd(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e6f38` | `escrb::ScrbList::ExpandMinimums()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002e7108` | `escrb::ScrbList::RemoveSmallNotes()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) |
-| `0x1002eaac8` | `escrb::ScrbList::ComputeMultipleSplits(short, bool, escrb::SPLIT_EXTRA, escrb::SPLIT_DIR, short const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [160](../../source-files/160-LOGINPLA.CPP.md) |
-| `0x1002eadc8` | `escrb::ScrbList::SplitScrbListMultiple(escrb::ScrbList&, escrb::ScrbList&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [160](../../source-files/160-LOGINPLA.CPP.md) |
-| `0x10033850c` | `escrb::ScrbList::NormalNoteGroup(short, short, short, int, int, TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [185](../../source-files/185-MIDIFILE.CPP.md) |
-| `0x10035a278` | `escrb::ScrbList::HandleVoice2(short, short, int, int, TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [196](../../source-files/196-SSOPTDLG.CPP.md) |
-| `0x1004eb6e0` | `escrb::ScrbList::QuantizeFloat(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eb748` | `escrb::ScrbList::fq_resolveBeats(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004ebac4` | `escrb::ScrbList::fq_scan(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004ec8e0` | `escrb::ScrbList::fq_resolveNotes(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004eca44` | `escrb::ScrbList::fq_resolveRests(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x1004ecde8` | `escrb::ScrbList::NextIsRest(short, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [291](../../source-files/291-TIROTS.CPP.md) |
-| `0x100507254` | `escrb::ScrbList::Quantize(short, int, TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [301](../../source-files/301-READMIDI.CPP.md) |
-| `0x100507370` | `escrb::ScrbList::Justify(int, TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [301](../../source-files/301-READMIDI.CPP.md) |
-| `0x1005073c0` | `escrb::ScrbList::RightJustify(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../source-files/301-READMIDI.CPP.md) |
-| `0x10050747c` | `escrb::ScrbList::HandleOverlaps(int, TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [301](../../source-files/301-READMIDI.CPP.md) |
-| `0x100507624` | `escrb::ScrbList::AdjustLongDurations(TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../source-files/301-READMIDI.CPP.md) |
-| `0x1005e1aa0` | `escrb::ScrbList::krunch(short, short, short, TGRAF&, bool, int, TIMESIG const&, EKeySig const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [338](../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x1005e2024` | `escrb::ScrbList::duranal(TGRAF&, int, TIMESIG const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [338](../../source-files/338-HyperContDataDlg.cpp.md) |
-| `0x10066a854` | `escrb::ScrbList::ChopPrimary(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [377](../../source-files/377-HPTechniqueFilterMarkup.cpp.md) |
-| `0x1006ac51c` | `escrb::ScrbList::intsc(short, TGRAF&, int&, int, TIMESIG const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [393](../../source-files/393-TXSCRLLR.CPP.md) |
-| `0x10070d2f8` | `escrb::ScrbList::QuantizeNormal(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x10070d334` | `escrb::ScrbList::subres(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) |
-| `0x100809544` | `escrb::ScrbList::SplitScrbList(escrb::SPLIT_TYPE, short, escrb::ScrbList&, escrb::ScrbList&, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [488](../../source-files/488-EntrySizeMarkup.cpp.md) |
-| `0x10085de1c` | `escrb::ScrbList::protocal(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) |
-| `0x100ab825c` | `escrb::ScrbList::NextRest(TGRAF&, short, short, int&, int, TIMESIG const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [623](../../source-files/623-SETUPWIZ.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10000df0c` | `escrb::ScrbList::~ScrbList()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1001e7c28` | `escrb::ScrbList::CopyScrbBuffer(escrb::ScrbList const&, escrb::ScrbList&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x1001e8010` | `escrb::ScrbList::DeleteTransBufferSlot(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x1001e80b8` | `escrb::ScrbList::MoveScrbBuffer(int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x1001e8208` | `escrb::ScrbList::ScrbInsert(int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [110](../../source-files/110-EXDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:110` |
+| `0x100207e04` | `escrb::ScrbList::HandleDropoutAndFloatQuant(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100207f58` | `escrb::ScrbList::NoteEndFixup()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10025e3c8` | `escrb::ScrbList::Record(TGRAF&, short, short, short, short, int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [136](../../source-files/136-RECORD.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:136` |
+| `0x1002e6c9c` | `escrb::ScrbList::DeleteShortNotes()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e6d78` | `escrb::ScrbList::DeleteDuplicateNotes()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e6e88` | `escrb::ScrbList::DeleteNotesAfterMeasureEnd(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e6f38` | `escrb::ScrbList::ExpandMinimums()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002e7108` | `escrb::ScrbList::RemoveSmallNotes()` | method | `unknown_return_t` **slot** | none | [159](../../source-files/159-CHRDPROC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:159` |
+| `0x1002eaac8` | `escrb::ScrbList::ComputeMultipleSplits(short, bool, escrb::SPLIT_EXTRA, escrb::SPLIT_DIR, short const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [160](../../source-files/160-LOGINPLA.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:160` |
+| `0x1002eadc8` | `escrb::ScrbList::SplitScrbListMultiple(escrb::ScrbList&, escrb::ScrbList&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [160](../../source-files/160-LOGINPLA.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:160` |
+| `0x10033850c` | `escrb::ScrbList::NormalNoteGroup(short, short, short, int, int, TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [185](../../source-files/185-MIDIFILE.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:185` |
+| `0x10035a278` | `escrb::ScrbList::HandleVoice2(short, short, int, int, TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [196](../../source-files/196-SSOPTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:196` |
+| `0x1004eb6e0` | `escrb::ScrbList::QuantizeFloat(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eb748` | `escrb::ScrbList::fq_resolveBeats(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004ebac4` | `escrb::ScrbList::fq_scan(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004ec8e0` | `escrb::ScrbList::fq_resolveNotes(bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004eca44` | `escrb::ScrbList::fq_resolveRests(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x1004ecde8` | `escrb::ScrbList::NextIsRest(short, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [291](../../source-files/291-TIROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:291` |
+| `0x100507254` | `escrb::ScrbList::Quantize(short, int, TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [301](../../source-files/301-READMIDI.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100507370` | `escrb::ScrbList::Justify(int, TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [301](../../source-files/301-READMIDI.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x1005073c0` | `escrb::ScrbList::RightJustify(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../source-files/301-READMIDI.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050747c` | `escrb::ScrbList::HandleOverlaps(int, TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [301](../../source-files/301-READMIDI.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100507624` | `escrb::ScrbList::AdjustLongDurations(TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../source-files/301-READMIDI.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x1005e1aa0` | `escrb::ScrbList::krunch(short, short, short, TGRAF&, bool, int, TIMESIG const&, EKeySig const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [338](../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x1005e2024` | `escrb::ScrbList::duranal(TGRAF&, int, TIMESIG const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [338](../../source-files/338-HyperContDataDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:338` |
+| `0x10066a854` | `escrb::ScrbList::ChopPrimary(short, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [377](../../source-files/377-HPTechniqueFilterMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:377` |
+| `0x1006ac51c` | `escrb::ScrbList::intsc(short, TGRAF&, int&, int, TIMESIG const&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [393](../../source-files/393-TXSCRLLR.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:393` |
+| `0x10070d2f8` | `escrb::ScrbList::QuantizeNormal(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x10070d334` | `escrb::ScrbList::subres(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [422](../../source-files/422-MeasureExpPositioningPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:422` |
+| `0x100809544` | `escrb::ScrbList::SplitScrbList(escrb::SPLIT_TYPE, short, escrb::ScrbList&, escrb::ScrbList&, int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [488](../../source-files/488-EntrySizeMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:488` |
+| `0x10085de1c` | `escrb::ScrbList::protocal(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [514](../../source-files/514-MSATTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:514` |
+| `0x100ab825c` | `escrb::ScrbList::NextRest(TGRAF&, short, short, int&, int, TIMESIG const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [623](../../source-files/623-SETUPWIZ.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:623` |
 
 <a id="header"></a>
 

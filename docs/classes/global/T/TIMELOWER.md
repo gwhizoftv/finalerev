@@ -1,10 +1,14 @@
 # `TIMELOWER`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 108 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,19 +28,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10064214c` | `TIMELOWER::GetTimeLowerSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100642190` | `TIMELOWER::SetTldata(TLDATA*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x1006421ec` | `TIMELOWER::SetInteger(TLDATA*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100642240` | `TIMELOWER::SetStartGroup(TLDATA*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100642264` | `TIMELOWER::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x1006423f4` | `TIMELOWER::CreateTimeLower(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100642584` | `TIMELOWER::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x100642634` | `TIMELOWER::SetupBaseMarkupElement(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x1006426c4` | `TIMELOWER::AddToMarkup(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) |
-| `0x1009256b8` | `TIMELOWER::GetNewCmper()` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) |
-| `0x1009256cc` | `TIMELOWER::Delete(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10064214c` | `TIMELOWER::GetTimeLowerSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100642190` | `TIMELOWER::SetTldata(TLDATA*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x1006421ec` | `TIMELOWER::SetInteger(TLDATA*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100642240` | `TIMELOWER::SetStartGroup(TLDATA*, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100642264` | `TIMELOWER::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x1006423f4` | `TIMELOWER::CreateTimeLower(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100642584` | `TIMELOWER::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x100642634` | `TIMELOWER::SetupBaseMarkupElement(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x1006426c4` | `TIMELOWER::AddToMarkup(MarkupElement&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [365](../../../source-files/365-TimeLowerMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:365` |
+| `0x1009256b8` | `TIMELOWER::GetNewCmper()` | method | `unknown_return_t` **slot** | none | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
+| `0x1009256cc` | `TIMELOWER::Delete(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../../source-files/558-ChordKeydown.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:558` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `COREMIDI_IN_DEV`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 64 bytes (allocation) | `operator new(64)` before its constructor |
 | Polymorphic | yes: vtable `0x1028d2b38`, 6 slots in its first group | decoded vtable |
 | Base classes | `MIDI_IN_DEV` (public) | typeinfo |
@@ -29,15 +33,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001262ac` | `COREMIDI_IN_DEV::COREMIDI_IN_DEV()` | constructor | none | none | [70](../../../source-files/070-MENUHANDLER.CPP.md) |
-| `0x1001262d0` | `COREMIDI_IN_DEV::~COREMIDI_IN_DEV()` | destructor | none | none | [70](../../../source-files/070-MENUHANDLER.CPP.md) |
-| `0x10012632c` | `COREMIDI_IN_DEV::ICOREMIDI_IN_DEV(COREMIDI_IN_INIT_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [70](../../../source-files/070-MENUHANDLER.CPP.md) |
-| `0x100126390` | `COREMIDI_IN_DEV::Connect()` | method | `unknown_return_t` **slot** | none | [70](../../../source-files/070-MENUHANDLER.CPP.md) |
-| `0x10012643c` | `COREMIDI_IN_DEV::Disconnect()` | method | `unknown_return_t` **slot** | none | [70](../../../source-files/070-MENUHANDLER.CPP.md) |
-| `0x100126484` | `COREMIDI_IN_DEV::CheckConnection()` | method | `unknown_return_t` **slot** | none | [70](../../../source-files/070-MENUHANDLER.CPP.md) |
-| `0x100126524` | `COREMIDI_IN_DEV::GetPacketParts(void*, char, unsigned char*, char*, unsigned char*, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [70](../../../source-files/070-MENUHANDLER.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001262ac` | `COREMIDI_IN_DEV::COREMIDI_IN_DEV()` | constructor | none | none | [70](../../../source-files/070-MENUHANDLER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:70` |
+| `0x1001262d0` | `COREMIDI_IN_DEV::~COREMIDI_IN_DEV()` | destructor | none | none | [70](../../../source-files/070-MENUHANDLER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:70` |
+| `0x10012632c` | `COREMIDI_IN_DEV::ICOREMIDI_IN_DEV(COREMIDI_IN_INIT_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [70](../../../source-files/070-MENUHANDLER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:70` |
+| `0x100126390` | `COREMIDI_IN_DEV::Connect()` | method | `unknown_return_t` **slot** | none | [70](../../../source-files/070-MENUHANDLER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:70` |
+| `0x10012643c` | `COREMIDI_IN_DEV::Disconnect()` | method | `unknown_return_t` **slot** | none | [70](../../../source-files/070-MENUHANDLER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:70` |
+| `0x100126484` | `COREMIDI_IN_DEV::CheckConnection()` | method | `unknown_return_t` **slot** | none | [70](../../../source-files/070-MENUHANDLER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:70` |
+| `0x100126524` | `COREMIDI_IN_DEV::GetPacketParts(void*, char, unsigned char*, char*, unsigned char*, int*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [70](../../../source-files/070-MENUHANDLER.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:70` |
 
 <a id="header"></a>
 

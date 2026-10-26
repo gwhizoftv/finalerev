@@ -1,10 +1,14 @@
 # `scoremerger::ScoreMergerWrapper`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 57, destructor 3, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 72 bytes (allocation) | `operator new(72)` before its constructor |
 | Polymorphic | yes: vtable `0x102902f50`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -34,67 +38,67 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10082ca8c` | `scoremerger::ScoreMergerWrapper::ScoreMergerWrapper()` | constructor | none | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082cc18` | `scoremerger::ScoreMergerWrapper::~ScoreMergerWrapper()` | destructor | none | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082cc8c` | `scoremerger::ScoreMergerWrapper::GetInstance()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082ccdc` | `scoremerger::ScoreMergerWrapper::DestroyInstance()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082cd10` | `scoremerger::ScoreMergerWrapper::Invoke()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082ceb8` | `scoremerger::ScoreMergerWrapper::AddPredefinedStringToReport(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082cf68` | `scoremerger::ScoreMergerWrapper::ReinitFileStack()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082cf70` | `scoremerger::ScoreMergerWrapper::AppendLineBreakToReport()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082cf78` | `scoremerger::ScoreMergerWrapper::MovementsToFileIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082cf84` | `scoremerger::ScoreMergerWrapper::IncludeCurrentDocIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082cf90` | `scoremerger::ScoreMergerWrapper::SaveMergerDoc() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082cf98` | `scoremerger::ScoreMergerWrapper::GetLastReport() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082cfa0` | `scoremerger::ScoreMergerWrapper::HasReport() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082cfc0` | `scoremerger::ScoreMergerWrapper::AppendLineToReport(UniversalString const*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d0ec` | `scoremerger::ScoreMergerWrapper::UpdateProgress(float)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d164` | `scoremerger::ScoreMergerWrapper::SetProgressTextPart(UniversalString const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d184` | `scoremerger::ScoreMergerWrapper::OpenInstrumentJunctionDialog()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d1cc` | `scoremerger::ScoreMergerWrapper::SetCurrentFileIndex(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d1d4` | `scoremerger::ScoreMergerWrapper::SetCurrentEnigmaDocument(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d318` | `scoremerger::ScoreMergerWrapper::SaveCurrentEnigmaDocumentAsMergedFile()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d38c` | `scoremerger::ScoreMergerWrapper::CloseEnigmaDocument(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d394` | `scoremerger::ScoreMergerWrapper::SetMergerDocID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d39c` | `scoremerger::ScoreMergerWrapper::SetFileEnigmaID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d3a4` | `scoremerger::ScoreMergerWrapper::GetFileEnigmaID(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d3ac` | `scoremerger::ScoreMergerWrapper::FileList()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d3b4` | `scoremerger::ScoreMergerWrapper::Library() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d3bc` | `scoremerger::ScoreMergerWrapper::SetLibrary(scoremerger::MergerLibrary const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d3c4` | `scoremerger::ScoreMergerWrapper::GetFileCount() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d3cc` | `scoremerger::ScoreMergerWrapper::GetFileInfo(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d3d4` | `scoremerger::ScoreMergerWrapper::GetCurrentFileInfo()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d3dc` | `scoremerger::ScoreMergerWrapper::RemoveFile(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d3e4` | `scoremerger::ScoreMergerWrapper::SetMovementsToFile(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d3f8` | `scoremerger::ScoreMergerWrapper::SetPartsToScore(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d418` | `scoremerger::ScoreMergerWrapper::SetIncludeCurrentDoc(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d438` | `scoremerger::ScoreMergerWrapper::SetInsertAtSelection(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d458` | `scoremerger::ScoreMergerWrapper::SetIndependentMovements(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d478` | `scoremerger::ScoreMergerWrapper::SetAdjustWithBlankPages(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d498` | `scoremerger::ScoreMergerWrapper::SetKeepMeasureNumbering(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d4b8` | `scoremerger::ScoreMergerWrapper::SetAdjustSystemsToFitPage(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d4d8` | `scoremerger::ScoreMergerWrapper::SetOptimizeMidiChannels(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d4f8` | `scoremerger::ScoreMergerWrapper::SetEditInstrumentLinkage(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d518` | `scoremerger::ScoreMergerWrapper::SetGenerateReport(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d538` | `scoremerger::ScoreMergerWrapper::SetInsertMiddleSystem(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d558` | `scoremerger::ScoreMergerWrapper::SetCopyIsUsedForFirstFile(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d578` | `scoremerger::ScoreMergerWrapper::PartsToScoreIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d584` | `scoremerger::ScoreMergerWrapper::InsertAtSelectionIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d590` | `scoremerger::ScoreMergerWrapper::TreatAsIndependentMovementsIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d59c` | `scoremerger::ScoreMergerWrapper::AdjustWithBlankPagesIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d5a8` | `scoremerger::ScoreMergerWrapper::KeepMeasureNumberingIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d5b4` | `scoremerger::ScoreMergerWrapper::AdjustSystemsToFitPageIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d5c0` | `scoremerger::ScoreMergerWrapper::OptimizeMidiChannelsIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d5cc` | `scoremerger::ScoreMergerWrapper::EditInstrumentLinkageIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d5d8` | `scoremerger::ScoreMergerWrapper::GenerateReportIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d5e4` | `scoremerger::ScoreMergerWrapper::InsertMiddleSystemIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d5f0` | `scoremerger::ScoreMergerWrapper::GetMergerDocName() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d5f8` | `scoremerger::ScoreMergerWrapper::SetMergerFile(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d600` | `scoremerger::ScoreMergerWrapper::CheckFullMeasureSelection() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d69c` | `scoremerger::ScoreMergerWrapper::CheckTopMeasureSelection() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
-| `0x10082d754` | `scoremerger::ScoreMergerWrapper::GetUniqueID(long long, long long) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10082ca8c` | `scoremerger::ScoreMergerWrapper::ScoreMergerWrapper()` | constructor | none | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082cc18` | `scoremerger::ScoreMergerWrapper::~ScoreMergerWrapper()` | destructor | none | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082cc8c` | `scoremerger::ScoreMergerWrapper::GetInstance()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082ccdc` | `scoremerger::ScoreMergerWrapper::DestroyInstance()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082cd10` | `scoremerger::ScoreMergerWrapper::Invoke()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082ceb8` | `scoremerger::ScoreMergerWrapper::AddPredefinedStringToReport(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082cf68` | `scoremerger::ScoreMergerWrapper::ReinitFileStack()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082cf70` | `scoremerger::ScoreMergerWrapper::AppendLineBreakToReport()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082cf78` | `scoremerger::ScoreMergerWrapper::MovementsToFileIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082cf84` | `scoremerger::ScoreMergerWrapper::IncludeCurrentDocIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082cf90` | `scoremerger::ScoreMergerWrapper::SaveMergerDoc() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082cf98` | `scoremerger::ScoreMergerWrapper::GetLastReport() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082cfa0` | `scoremerger::ScoreMergerWrapper::HasReport() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082cfc0` | `scoremerger::ScoreMergerWrapper::AppendLineToReport(UniversalString const*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d0ec` | `scoremerger::ScoreMergerWrapper::UpdateProgress(float)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d164` | `scoremerger::ScoreMergerWrapper::SetProgressTextPart(UniversalString const&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d184` | `scoremerger::ScoreMergerWrapper::OpenInstrumentJunctionDialog()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d1cc` | `scoremerger::ScoreMergerWrapper::SetCurrentFileIndex(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d1d4` | `scoremerger::ScoreMergerWrapper::SetCurrentEnigmaDocument(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d318` | `scoremerger::ScoreMergerWrapper::SaveCurrentEnigmaDocumentAsMergedFile()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d38c` | `scoremerger::ScoreMergerWrapper::CloseEnigmaDocument(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d394` | `scoremerger::ScoreMergerWrapper::SetMergerDocID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d39c` | `scoremerger::ScoreMergerWrapper::SetFileEnigmaID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d3a4` | `scoremerger::ScoreMergerWrapper::GetFileEnigmaID(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d3ac` | `scoremerger::ScoreMergerWrapper::FileList()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d3b4` | `scoremerger::ScoreMergerWrapper::Library() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d3bc` | `scoremerger::ScoreMergerWrapper::SetLibrary(scoremerger::MergerLibrary const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d3c4` | `scoremerger::ScoreMergerWrapper::GetFileCount() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d3cc` | `scoremerger::ScoreMergerWrapper::GetFileInfo(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d3d4` | `scoremerger::ScoreMergerWrapper::GetCurrentFileInfo()` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d3dc` | `scoremerger::ScoreMergerWrapper::RemoveFile(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d3e4` | `scoremerger::ScoreMergerWrapper::SetMovementsToFile(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d3f8` | `scoremerger::ScoreMergerWrapper::SetPartsToScore(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d418` | `scoremerger::ScoreMergerWrapper::SetIncludeCurrentDoc(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d438` | `scoremerger::ScoreMergerWrapper::SetInsertAtSelection(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d458` | `scoremerger::ScoreMergerWrapper::SetIndependentMovements(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d478` | `scoremerger::ScoreMergerWrapper::SetAdjustWithBlankPages(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d498` | `scoremerger::ScoreMergerWrapper::SetKeepMeasureNumbering(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d4b8` | `scoremerger::ScoreMergerWrapper::SetAdjustSystemsToFitPage(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d4d8` | `scoremerger::ScoreMergerWrapper::SetOptimizeMidiChannels(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d4f8` | `scoremerger::ScoreMergerWrapper::SetEditInstrumentLinkage(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d518` | `scoremerger::ScoreMergerWrapper::SetGenerateReport(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d538` | `scoremerger::ScoreMergerWrapper::SetInsertMiddleSystem(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d558` | `scoremerger::ScoreMergerWrapper::SetCopyIsUsedForFirstFile(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d578` | `scoremerger::ScoreMergerWrapper::PartsToScoreIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d584` | `scoremerger::ScoreMergerWrapper::InsertAtSelectionIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d590` | `scoremerger::ScoreMergerWrapper::TreatAsIndependentMovementsIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d59c` | `scoremerger::ScoreMergerWrapper::AdjustWithBlankPagesIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d5a8` | `scoremerger::ScoreMergerWrapper::KeepMeasureNumberingIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d5b4` | `scoremerger::ScoreMergerWrapper::AdjustSystemsToFitPageIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d5c0` | `scoremerger::ScoreMergerWrapper::OptimizeMidiChannelsIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d5cc` | `scoremerger::ScoreMergerWrapper::EditInstrumentLinkageIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d5d8` | `scoremerger::ScoreMergerWrapper::GenerateReportIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d5e4` | `scoremerger::ScoreMergerWrapper::InsertMiddleSystemIsSet() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d5f0` | `scoremerger::ScoreMergerWrapper::GetMergerDocName() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d5f8` | `scoremerger::ScoreMergerWrapper::SetMergerFile(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d600` | `scoremerger::ScoreMergerWrapper::CheckFullMeasureSelection() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d69c` | `scoremerger::ScoreMergerWrapper::CheckTopMeasureSelection() const` | method | `unknown_return_t` **slot** | none | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
+| `0x10082d754` | `scoremerger::ScoreMergerWrapper::GetUniqueID(long long, long long) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [497](../../source-files/497-ScoreMergerWrapper.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:497` |
 
 ## Static members
 

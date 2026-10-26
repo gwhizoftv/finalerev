@@ -1,10 +1,14 @@
 # `MusicViewProperties`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 57, constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 76 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -41,67 +45,67 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000d6264` | `MusicViewProperties::MusicViewProperties()` | constructor | none | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d6374` | `MusicViewProperties::~MusicViewProperties()` | destructor | none | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d6414` | `MusicViewProperties::SetViewScale(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d69f8` | `MusicViewProperties::GetViewStyle() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d6a04` | `MusicViewProperties::GetViewPercent() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d6a74` | `MusicViewProperties::SetViewPercent(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d6b18` | `MusicViewProperties::GetVerticalOffset() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d6b60` | `MusicViewProperties::GetHorizontalPageOffset() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d6ba8` | `MusicViewProperties::GetPreviousViewPercent() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d6bb0` | `MusicViewProperties::ScaleScrollers()` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d6ee8` | `MusicViewProperties::Reset()` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d70c4` | `MusicViewProperties::Zoom(short, EHPOINT)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d7890` | `MusicViewProperties::SetCurrentMeasureAndUpdate(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d7910` | `MusicViewProperties::DoBookmark(BOOKMARK const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d8610` | `MusicViewProperties::ToScrollViewStyle(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d86b8` | `MusicViewProperties::ToPageViewStyle(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d884c` | `MusicViewProperties::SetViewStyle(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d8b04` | `MusicViewProperties::DoSetCurrentMeasureAndUpdate(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d8bd4` | `MusicViewProperties::DoSetCurrentPage(short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d8cbc` | `MusicViewProperties::SyncMusicOrigin() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d8cf8` | `MusicViewProperties::SynchRulersAndMeasNumBar()` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d8dbc` | `MusicViewProperties::Home(bool, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d8f64` | `MusicViewProperties::GetStackBottom() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d9174` | `MusicViewProperties::SetVerticalOffset(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d91b4` | `MusicViewProperties::GetCurrentPage() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d91bc` | `MusicViewProperties::GetPageViewStyleSize(short, HPOINT&, HPOINT*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d92c4` | `MusicViewProperties::SetHorizontalPageOffset(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d9338` | `MusicViewProperties::GetCurrentMeasure() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d9340` | `MusicViewProperties::PagePrevNext(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d93fc` | `MusicViewProperties::SetCurrentPage(short, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d9500` | `MusicViewProperties::GetMeasNumberScreenLeft(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d95d0` | `MusicViewProperties::GetMeasNumberScreenRight(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d96bc` | `MusicViewProperties::ScrollLineUpOrDown(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d9760` | `MusicViewProperties::ScrollPageUpOrDown(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d9828` | `MusicViewProperties::ScrollLineLeftOrRight(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d98cc` | `MusicViewProperties::ScrollPageLeftOrRight(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d9994` | `MusicViewProperties::ScrollToPage(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d9a68` | `MusicViewProperties::SetCurrentMeasureAndUpdateIfDifferent(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d9aa0` | `MusicViewProperties::UpdateForCurrentMeasure()` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d9b7c` | `MusicViewProperties::DoSetVerticalOffset(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d9cf0` | `MusicViewProperties::SetMaxMeasure(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d9d9c` | `MusicViewProperties::SetMaxPage(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000d9ddc` | `MusicViewProperties::ScalePagePixelScrollers(HPOINT*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000da05c` | `MusicViewProperties::CalcCurrentMeasure() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000da120` | `MusicViewProperties::SetupScrollingType(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000da1ac` | `MusicViewProperties::DoViewStyleSetup(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000da4d8` | `MusicViewProperties::SetCurrentEnigmaPart(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000da5bc` | `MusicViewProperties::RefreshForPartIDChange(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000daad0` | `MusicViewProperties::SetCurrentEnigmaPartToLastViewed()` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000dab80` | `MusicViewProperties::ScaleVerticalScrollMax()` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000dae34` | `MusicViewProperties::CalcMusicOrigin(HPOINT*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000dafd0` | `MusicViewProperties::SetMusicOrigin(HPOINT)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000daff4` | `MusicViewProperties::GetMusicOrigin(HPOINT*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000db01c` | `MusicViewProperties::MouseDown(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000db2d0` | `MusicViewProperties::MouseDown(OpaqueCocoaEvent*, OpaqueCocoaView*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000db358` | `MusicViewProperties::CheckCursorOverride(bool, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000db3e0` | `MusicViewProperties::KeyDownForNonEditText(OpaqueCocoaEvent*, Document*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000db918` | `MusicViewProperties::ConvertToolShortcutKey(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
-| `0x1000dba2c` | `MusicViewProperties::CocoaCleanupBeforeDelete()` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000d6264` | `MusicViewProperties::MusicViewProperties()` | constructor | none | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d6374` | `MusicViewProperties::~MusicViewProperties()` | destructor | none | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d6414` | `MusicViewProperties::SetViewScale(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d69f8` | `MusicViewProperties::GetViewStyle() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d6a04` | `MusicViewProperties::GetViewPercent() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d6a74` | `MusicViewProperties::SetViewPercent(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d6b18` | `MusicViewProperties::GetVerticalOffset() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d6b60` | `MusicViewProperties::GetHorizontalPageOffset() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d6ba8` | `MusicViewProperties::GetPreviousViewPercent() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d6bb0` | `MusicViewProperties::ScaleScrollers()` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d6ee8` | `MusicViewProperties::Reset()` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d70c4` | `MusicViewProperties::Zoom(short, EHPOINT)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d7890` | `MusicViewProperties::SetCurrentMeasureAndUpdate(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d7910` | `MusicViewProperties::DoBookmark(BOOKMARK const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d8610` | `MusicViewProperties::ToScrollViewStyle(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d86b8` | `MusicViewProperties::ToPageViewStyle(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d884c` | `MusicViewProperties::SetViewStyle(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d8b04` | `MusicViewProperties::DoSetCurrentMeasureAndUpdate(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d8bd4` | `MusicViewProperties::DoSetCurrentPage(short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d8cbc` | `MusicViewProperties::SyncMusicOrigin() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d8cf8` | `MusicViewProperties::SynchRulersAndMeasNumBar()` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d8dbc` | `MusicViewProperties::Home(bool, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d8f64` | `MusicViewProperties::GetStackBottom() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d9174` | `MusicViewProperties::SetVerticalOffset(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d91b4` | `MusicViewProperties::GetCurrentPage() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d91bc` | `MusicViewProperties::GetPageViewStyleSize(short, HPOINT&, HPOINT*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d92c4` | `MusicViewProperties::SetHorizontalPageOffset(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d9338` | `MusicViewProperties::GetCurrentMeasure() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d9340` | `MusicViewProperties::PagePrevNext(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d93fc` | `MusicViewProperties::SetCurrentPage(short, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d9500` | `MusicViewProperties::GetMeasNumberScreenLeft(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d95d0` | `MusicViewProperties::GetMeasNumberScreenRight(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d96bc` | `MusicViewProperties::ScrollLineUpOrDown(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d9760` | `MusicViewProperties::ScrollPageUpOrDown(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d9828` | `MusicViewProperties::ScrollLineLeftOrRight(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d98cc` | `MusicViewProperties::ScrollPageLeftOrRight(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d9994` | `MusicViewProperties::ScrollToPage(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d9a68` | `MusicViewProperties::SetCurrentMeasureAndUpdateIfDifferent(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d9aa0` | `MusicViewProperties::UpdateForCurrentMeasure()` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d9b7c` | `MusicViewProperties::DoSetVerticalOffset(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d9cf0` | `MusicViewProperties::SetMaxMeasure(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d9d9c` | `MusicViewProperties::SetMaxPage(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000d9ddc` | `MusicViewProperties::ScalePagePixelScrollers(HPOINT*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000da05c` | `MusicViewProperties::CalcCurrentMeasure() const` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000da120` | `MusicViewProperties::SetupScrollingType(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000da1ac` | `MusicViewProperties::DoViewStyleSetup(ViewStyle::Style)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000da4d8` | `MusicViewProperties::SetCurrentEnigmaPart(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000da5bc` | `MusicViewProperties::RefreshForPartIDChange(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000daad0` | `MusicViewProperties::SetCurrentEnigmaPartToLastViewed()` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000dab80` | `MusicViewProperties::ScaleVerticalScrollMax()` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000dae34` | `MusicViewProperties::CalcMusicOrigin(HPOINT*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000dafd0` | `MusicViewProperties::SetMusicOrigin(HPOINT)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000daff4` | `MusicViewProperties::GetMusicOrigin(HPOINT*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000db01c` | `MusicViewProperties::MouseDown(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000db2d0` | `MusicViewProperties::MouseDown(OpaqueCocoaEvent*, OpaqueCocoaView*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000db358` | `MusicViewProperties::CheckCursorOverride(bool, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000db3e0` | `MusicViewProperties::KeyDownForNonEditText(OpaqueCocoaEvent*, Document*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000db918` | `MusicViewProperties::ConvertToolShortcutKey(unsigned short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
+| `0x1000dba2c` | `MusicViewProperties::CocoaCleanupBeforeDelete()` | method | `unknown_return_t` **slot** | none | [49](../../../source-files/049-UMUSICVIEW.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:49` |
 
 <a id="header"></a>
 

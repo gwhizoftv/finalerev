@@ -1,5 +1,7 @@
 # RETRANS.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 568 of 635 · previous: [FCMeasureAttributesDlgController.mm](567-FCMeasureAttributesDlgController.mm.md) · next: [MIDIPLAYER.CPP](569-MIDIPLAYER.CPP.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 20 (21 names) |
 | Static initializer | `__GLOBAL__sub_I_RETRANS.CPP` at `0x100982280`, 720 bytes |
 | Types | static initializer 1, destructor 4, operator 2, namespace function 4, template instantiation 2, library 7 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 21 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 14, file-local 6 |
 | Main owners | `FinVector<escrb::FQ_BEATS>` 4, `FinVector<escrb::FQ_CHOP>` 4, `escrb` 4, `std::__1::vector<escrb::FQ_BEATS, std::__1::allocator<escrb::FQ_BEATS>>` 2, `std::__1::vector<escrb::FQ_CHOP, std::__1::allocator<escrb::FQ_CHOP>>` 2 |
 | Cold parts at the end of the code | 1 (64 bytes) |
@@ -22,36 +26,36 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10097fa28` | 64 | destructor | hidden | `FinVector<escrb::FQ_BEATS>::~FinVector()` | none (destructor) | none |
-| `0x10097fa68` | 64 | destructor | hidden | `FinVector<escrb::FQ_CHOP>::~FinVector()` | none (destructor) | none |
-| `0x10097faa8` | 7,268 | namespace function | hidden | `escrb::retranscribe(FINREGION const&, PROGRESSDATA&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `PROGRESSDATA&` |
-| `0x10098170c` | 700 | namespace function | file-local | `escrb::setupFloatingQuantBeats(short, short, int, short, escrb::ScrbList const&)` | — | 1. `short`<br>2. `short`<br>3. `int`<br>4. `short`<br>5. `escrb::ScrbList const&` |
-| `0x1009819c8` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
-| `0x100981a10` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
-| `0x100981a3c` | 472 | namespace function | file-local | `escrb::mergeScrbBufs(escrb::ScrbList&, escrb::ScrbList&)` | — | 1. `escrb::ScrbList&`<br>2. `escrb::ScrbList&` |
-| `0x100981c14` | 80 | namespace function | file-local | `escrb::findMaxTime(escrb::ScrbList const&)` | — | 1. `escrb::ScrbList const&` |
-| `0x100981c64` | 160 | operator | hidden | `FinVector<escrb::FQ_BEATS>::operator[](int)` | — | 1. `int` |
-| `0x100981d04` | 12 | template instantiation | hidden | `FinVector<escrb::FQ_BEATS>::SetSize(int)` | — | 1. `int` |
-| `0x100981d10` | 160 | operator | hidden | `FinVector<escrb::FQ_CHOP>::operator[](int)` | — | 1. `int` |
-| `0x100981db0` | 12 | template instantiation | hidden | `FinVector<escrb::FQ_CHOP>::SetSize(int)` | — | 1. `int` |
-| `0x100981dbc` | 60 | library | hidden | `std::__1::vector<escrb::FQ_BEATS, std::__1::allocator<escrb::FQ_BEATS>>::resize(unsigned long)` | — | 1. `unsigned long` |
-| `0x100981df8` | 448 | library | hidden | `std::__1::vector<escrb::FQ_BEATS, std::__1::allocator<escrb::FQ_BEATS>>::__append(unsigned long)` | — | 1. `unsigned long` |
-| `0x100981fb8` | 120 | library | hidden | `std::__1::__split_buffer<escrb::FQ_BEATS, std::__1::allocator<escrb::FQ_BEATS>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<escrb::FQ_BEATS>&)`<br>also `std::__1::__split_buffer<escrb::FQ_CHOP, std::__1::allocator<escrb::FQ_CHOP>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<escrb::FQ_CHOP>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<escrb::FQ_BEATS>&` |
-| `0x100982030` | 60 | library | hidden | `std::__1::vector<escrb::FQ_CHOP, std::__1::allocator<escrb::FQ_CHOP>>::resize(unsigned long)` | — | 1. `unsigned long` |
-| `0x10098206c` | 404 | library | hidden | `std::__1::vector<escrb::FQ_CHOP, std::__1::allocator<escrb::FQ_CHOP>>::__append(unsigned long)` | — | 1. `unsigned long` |
-| `0x100982200` | 64 | destructor | hidden | `FinVector<escrb::FQ_BEATS>::~FinVector()` | none (destructor) | none |
-| `0x100982240` | 64 | destructor | hidden | `FinVector<escrb::FQ_CHOP>::~FinVector()` | none (destructor) | none |
-| `0x100982280` | 720 | static initializer | file-local | `__GLOBAL__sub_I_RETRANS.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10097fa28` | 64 | destructor | hidden | `FinVector<escrb::FQ_BEATS>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x10097fa68` | 64 | destructor | hidden | `FinVector<escrb::FQ_CHOP>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x10097faa8` | 7,268 | namespace function | hidden | `escrb::retranscribe(FINREGION const&, PROGRESSDATA&)` | — | 1. `FINREGION const&` (layout: [FINREGION](record-layouts.md#layout-FINREGION))<br>2. `PROGRESSDATA&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x10098170c` | 700 | namespace function | file-local | `escrb::setupFloatingQuantBeats(short, short, int, short, escrb::ScrbList const&)` | — | 1. `short`<br>2. `short`<br>3. `int`<br>4. `short`<br>5. `escrb::ScrbList const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x1009819c8` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100981a10` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100981a3c` | 472 | namespace function | file-local | `escrb::mergeScrbBufs(escrb::ScrbList&, escrb::ScrbList&)` | — | 1. `escrb::ScrbList&`<br>2. `escrb::ScrbList&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x100981c14` | 80 | namespace function | file-local | `escrb::findMaxTime(escrb::ScrbList const&)` | — | 1. `escrb::ScrbList const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x100981c64` | 160 | operator | hidden | `FinVector<escrb::FQ_BEATS>::operator[](int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x100981d04` | 12 | template instantiation | hidden | `FinVector<escrb::FQ_BEATS>::SetSize(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x100981d10` | 160 | operator | hidden | `FinVector<escrb::FQ_CHOP>::operator[](int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x100981db0` | 12 | template instantiation | hidden | `FinVector<escrb::FQ_CHOP>::SetSize(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x100981dbc` | 60 | library | hidden | `std::__1::vector<escrb::FQ_BEATS, std::__1::allocator<escrb::FQ_BEATS>>::resize(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100981df8` | 448 | library | hidden | `std::__1::vector<escrb::FQ_BEATS, std::__1::allocator<escrb::FQ_BEATS>>::__append(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100981fb8` | 120 | library | hidden | `std::__1::__split_buffer<escrb::FQ_BEATS, std::__1::allocator<escrb::FQ_BEATS>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<escrb::FQ_BEATS>&)`<br>also `std::__1::__split_buffer<escrb::FQ_CHOP, std::__1::allocator<escrb::FQ_CHOP>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<escrb::FQ_CHOP>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<escrb::FQ_BEATS>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100982030` | 60 | library | hidden | `std::__1::vector<escrb::FQ_CHOP, std::__1::allocator<escrb::FQ_CHOP>>::resize(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10098206c` | 404 | library | hidden | `std::__1::vector<escrb::FQ_CHOP, std::__1::allocator<escrb::FQ_CHOP>>::__append(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100982200` | 64 | destructor | hidden | `FinVector<escrb::FQ_BEATS>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x100982240` | 64 | destructor | hidden | `FinVector<escrb::FQ_CHOP>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:568` |
+| `0x100982280` | 720 | static initializer | file-local | `__GLOBAL__sub_I_RETRANS.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:568` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b1d8a8` | 64 | cold clone | file-local | `escrb::retranscribe(FINREGION const&, PROGRESSDATA&) (.cold.1)`<br>part of `0x10097faa8` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b1d8a8` | 64 | cold clone | file-local | `escrb::retranscribe(FINREGION const&, PROGRESSDATA&) (.cold.1)`<br>part of `0x10097faa8` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10097faa8; range-inference:568` |
 
 ## Data in binary order
 

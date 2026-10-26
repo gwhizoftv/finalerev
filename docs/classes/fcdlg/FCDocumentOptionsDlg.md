@@ -1,10 +1,14 @@
 # `fcdlg::FCDocumentOptionsDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 12, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f4050`, 46 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinListPropertySheet` (public) | typeinfo |
@@ -69,22 +73,22 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100505f64` | `fcdlg::FCDocumentOptionsDlg::SetActivePage(fcdlg::FCFinPropertyPage*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) |
-| `0x10060fe2c` | `fcdlg::FCDocumentOptionsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [353](../../source-files/353-GETKEY.CPP.md) |
-| `0x10060fe94` | `fcdlg::FCDocumentOptionsDlg::OnSelChangeMeasurementUnitsPopup()` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) |
-| `0x10060ff10` | `fcdlg::FCDocumentOptionsDlg::OnLoadLibrary()` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) |
-| `0x100610074` | `fcdlg::FCDocumentOptionsDlg::OnSaveLibrary()` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) |
-| `0x10061012c` | `fcdlg::FCDocumentOptionsDlg::AddPages()` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) |
-| `0x1006109c4` | `fcdlg::FCDocumentOptionsDlg::FCDocumentOptionsDlg(short)` | constructor | none | `a1` **slots** | [353](../../source-files/353-GETKEY.CPP.md) |
-| `0x100610d68` | `fcdlg::FCDocumentOptionsDlg::~FCDocumentOptionsDlg()` | destructor | none | none | [353](../../source-files/353-GETKEY.CPP.md) |
-| `0x100610e9c` | `fcdlg::FCDocumentOptionsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) |
-| `0x100610f78` | `fcdlg::FCDocumentOptionsDlg::OnSelChangePageList()` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) |
-| `0x100610f7c` | `fcdlg::FCDocumentOptionsDlg::SetActivePage(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [353](../../source-files/353-GETKEY.CPP.md) |
-| `0x100610fac` | `fcdlg::FCDocumentOptionsDlg::HasModifiedValue() const` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) |
-| `0x100611048` | `fcdlg::FCDocumentOptionsDlg::GetShowLoadLibraryMessage()` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) |
-| `0x1006110e0` | `fcdlg::FCDocumentOptionsDlg::SetShowLoadLibraryMessage(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [353](../../source-files/353-GETKEY.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100505f64` | `fcdlg::FCDocumentOptionsDlg::SetActivePage(fcdlg::FCFinPropertyPage*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [297](../../source-files/297-ProgramOptionsDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:297` |
+| `0x10060fe2c` | `fcdlg::FCDocumentOptionsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [353](../../source-files/353-GETKEY.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:353` |
+| `0x10060fe94` | `fcdlg::FCDocumentOptionsDlg::OnSelChangeMeasurementUnitsPopup()` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:353` |
+| `0x10060ff10` | `fcdlg::FCDocumentOptionsDlg::OnLoadLibrary()` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:353` |
+| `0x100610074` | `fcdlg::FCDocumentOptionsDlg::OnSaveLibrary()` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:353` |
+| `0x10061012c` | `fcdlg::FCDocumentOptionsDlg::AddPages()` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:353` |
+| `0x1006109c4` | `fcdlg::FCDocumentOptionsDlg::FCDocumentOptionsDlg(short)` | constructor | none | `a1` **slots** | [353](../../source-files/353-GETKEY.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:353` |
+| `0x100610d68` | `fcdlg::FCDocumentOptionsDlg::~FCDocumentOptionsDlg()` | destructor | none | none | [353](../../source-files/353-GETKEY.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:353` |
+| `0x100610e9c` | `fcdlg::FCDocumentOptionsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:353` |
+| `0x100610f78` | `fcdlg::FCDocumentOptionsDlg::OnSelChangePageList()` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:353` |
+| `0x100610f7c` | `fcdlg::FCDocumentOptionsDlg::SetActivePage(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [353](../../source-files/353-GETKEY.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:353` |
+| `0x100610fac` | `fcdlg::FCDocumentOptionsDlg::HasModifiedValue() const` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:353` |
+| `0x100611048` | `fcdlg::FCDocumentOptionsDlg::GetShowLoadLibraryMessage()` | method | `unknown_return_t` **slot** | none | [353](../../source-files/353-GETKEY.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:353` |
+| `0x1006110e0` | `fcdlg::FCDocumentOptionsDlg::SetShowLoadLibraryMessage(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [353](../../source-files/353-GETKEY.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:353` |
 
 ## Static members
 

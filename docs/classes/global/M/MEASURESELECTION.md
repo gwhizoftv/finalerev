@@ -1,10 +1,14 @@
 # `MEASURESELECTION`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 2, operator 2, method 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028cf1f0`, 5 slots in its first group | decoded vtable |
 | Base classes | `SelectionHandleAuxData` (public) | typeinfo |
@@ -28,12 +32,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000636fc` | `MEASURESELECTION::~MEASURESELECTION()` | destructor | none | none | [25](../../../source-files/025-midi_rots.cpp.md) |
-| `0x100063704` | `MEASURESELECTION::Clone() const` | method | `unknown_return_t` **slot** | none | [25](../../../source-files/025-midi_rots.cpp.md) |
-| `0x100063744` | `MEASURESELECTION::operator=(SelectionHandleAuxData const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [25](../../../source-files/025-midi_rots.cpp.md) |
-| `0x1000637a0` | `MEASURESELECTION::operator=(MEASURESELECTION const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [25](../../../source-files/025-midi_rots.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000636fc` | `MEASURESELECTION::~MEASURESELECTION()` | destructor | none | none | [25](../../../source-files/025-midi_rots.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100063704` | `MEASURESELECTION::Clone() const` | method | `unknown_return_t` **slot** | none | [25](../../../source-files/025-midi_rots.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100063744` | `MEASURESELECTION::operator=(SelectionHandleAuxData const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [25](../../../source-files/025-midi_rots.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x1000637a0` | `MEASURESELECTION::operator=(MEASURESELECTION const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [25](../../../source-files/025-midi_rots.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:25` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `XFile`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 50, constructor 3, destructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 264 bytes (at most) | `operator new(264)` before its constructor (smallest of 264, 272: larger ones allocate derived objects) |
 | Polymorphic | yes: vtable `0x1028e2698`, 10 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -55,62 +59,62 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003310ac` | `XFile::XFile(short, bool, unsigned short, EFILE_MODE, FileOpenType, FileSaveType, ENIGMAFILE const*, ENIGMAFILE const*, OthersTagSet)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100331298` | `XFile::CreateXFileFromGraphic(unsigned short, ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100331314` | `XFile::CreateXFileFromEfile(EFILE_MODE, ENIGMAFILE*, ENIGMAFILE const*, OthersTagSet, short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003313b4` | `XFile::SaveRecord(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100331764` | `XFile::XFile(XFile const&, bool)` | constructor | none | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100331824` | `XFile::Copy(XFile const&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100331928` | `XFile::operator=(XFile const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100331960` | `XFile::~XFile()` | destructor | none | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003319e0` | `XFile::CreateXFileFromDescriptor(short, ENIGMAFILE const*, unsigned short, OthersTagSet)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100331ab8` | `XFile::LoadRecord(bool, bool, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100331b6c` | `XFile::CreateAudioXFileFromEfile(ENIGMAFILE*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100331bf0` | `XFile::CreateMidiDeviceXFileFromDescriptor(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100331c6c` | `XFile::CreateMidiDeviceXFileFromEfile(ENIGMAFILE*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100331d34` | `XFile::CreateXFileFromOpenDialog(EWND, FileOpenType, bool, bool, OthersTagSet)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100331e64` | `XFile::GetRecord(EWND, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100331f20` | `XFile::CreateXFileFromSaveDialog(EWND, FileSaveType, OthersTagSet)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100331fd8` | `XFile::CreateXSubFile(XFile const&, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x10033204c` | `XFile::LoadPath(FILEDESC const&, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003320d8` | `XFile::FindFile()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003322c4` | `XFile::DeleteRecord()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003322e8` | `XFile::SavePath(FILEDESC&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100332668` | `XFile::GetName() const` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x10033273c` | `XFile::CopyCFName() const` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100332744` | `XFile::CopyCFPartialPath() const` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100332964` | `XFile::CopyCFFullPath() const` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100332b00` | `XFile::IsRelativePath() const` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100332b78` | `XFile::GetMidiDeviceFileFullPath(FinUString&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100332bfc` | `XFile::GetFullPath(bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100332dd8` | `XFile::SetFullPath(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100332de0` | `XFile::GetEnigmaFileOrigPath(ENIGMAFILE&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100333764` | `XFile::LoadPathFromPathDosPath(short, ENIGMAFILE&, ENIGMAFILE&, bool*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003338f4` | `XFile::LoadPathFromPathMacFSSpecOrPathMacAlias(short, ENIGMAFILE&, ENIGMAFILE&, bool*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003339d0` | `XFile::LoadPathFromPathMacURLBookmark(short, ENIGMAFILE&, ENIGMAFILE&, bool*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100333a40` | `XFile::LoadPathFromPathMacPosixPath(short, ENIGMAFILE&, ENIGMAFILE&, bool*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100333d14` | `XFile::ChooseFile(EWND, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100333f34` | `XFile::GetFileType()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100334038` | `XFile::IsNativeGraphicType() const` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100334078` | `XFile::CopyFilePath(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100334138` | `XFile::IsMissing()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100334170` | `XFile::SetEmbedded(EWND, bool, ENIGMAFILE const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100334348` | `XFile::Open()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003343c8` | `XFile::SetPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003343e4` | `XFile::Close()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x10033441c` | `XFile::Read(int, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100334438` | `XFile::GetEOF() const` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100334440` | `XFile::GetPos()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x10033445c` | `XFile::ScanFile(char const*, char*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100334658` | `XFile::OpenFile()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003346a8` | `XFile::CloseFile()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003346b0` | `XFile::ReadFile(int, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100334748` | `XFile::WriteFile(int, void const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x1003347c4` | `XFile::SetFilePos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100334800` | `XFile::GetFilePos()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
-| `0x100334834` | `XFile::DeleteFile()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003310ac` | `XFile::XFile(short, bool, unsigned short, EFILE_MODE, FileOpenType, FileSaveType, ENIGMAFILE const*, ENIGMAFILE const*, OthersTagSet)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100331298` | `XFile::CreateXFileFromGraphic(unsigned short, ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100331314` | `XFile::CreateXFileFromEfile(EFILE_MODE, ENIGMAFILE*, ENIGMAFILE const*, OthersTagSet, short, unsigned short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003313b4` | `XFile::SaveRecord(bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100331764` | `XFile::XFile(XFile const&, bool)` | constructor | none | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100331824` | `XFile::Copy(XFile const&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100331928` | `XFile::operator=(XFile const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100331960` | `XFile::~XFile()` | destructor | none | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003319e0` | `XFile::CreateXFileFromDescriptor(short, ENIGMAFILE const*, unsigned short, OthersTagSet)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100331ab8` | `XFile::LoadRecord(bool, bool, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100331b6c` | `XFile::CreateAudioXFileFromEfile(ENIGMAFILE*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100331bf0` | `XFile::CreateMidiDeviceXFileFromDescriptor(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100331c6c` | `XFile::CreateMidiDeviceXFileFromEfile(ENIGMAFILE*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100331d34` | `XFile::CreateXFileFromOpenDialog(EWND, FileOpenType, bool, bool, OthersTagSet)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100331e64` | `XFile::GetRecord(EWND, bool, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100331f20` | `XFile::CreateXFileFromSaveDialog(EWND, FileSaveType, OthersTagSet)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100331fd8` | `XFile::CreateXSubFile(XFile const&, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x10033204c` | `XFile::LoadPath(FILEDESC const&, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003320d8` | `XFile::FindFile()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003322c4` | `XFile::DeleteRecord()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003322e8` | `XFile::SavePath(FILEDESC&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100332668` | `XFile::GetName() const` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x10033273c` | `XFile::CopyCFName() const` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100332744` | `XFile::CopyCFPartialPath() const` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100332964` | `XFile::CopyCFFullPath() const` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100332b00` | `XFile::IsRelativePath() const` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100332b78` | `XFile::GetMidiDeviceFileFullPath(FinUString&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100332bfc` | `XFile::GetFullPath(bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100332dd8` | `XFile::SetFullPath(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100332de0` | `XFile::GetEnigmaFileOrigPath(ENIGMAFILE&, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100333764` | `XFile::LoadPathFromPathDosPath(short, ENIGMAFILE&, ENIGMAFILE&, bool*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003338f4` | `XFile::LoadPathFromPathMacFSSpecOrPathMacAlias(short, ENIGMAFILE&, ENIGMAFILE&, bool*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003339d0` | `XFile::LoadPathFromPathMacURLBookmark(short, ENIGMAFILE&, ENIGMAFILE&, bool*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100333a40` | `XFile::LoadPathFromPathMacPosixPath(short, ENIGMAFILE&, ENIGMAFILE&, bool*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100333d14` | `XFile::ChooseFile(EWND, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100333f34` | `XFile::GetFileType()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100334038` | `XFile::IsNativeGraphicType() const` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100334078` | `XFile::CopyFilePath(ENIGMAFILE const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100334138` | `XFile::IsMissing()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100334170` | `XFile::SetEmbedded(EWND, bool, ENIGMAFILE const*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100334348` | `XFile::Open()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003343c8` | `XFile::SetPos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003343e4` | `XFile::Close()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x10033441c` | `XFile::Read(int, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100334438` | `XFile::GetEOF() const` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100334440` | `XFile::GetPos()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x10033445c` | `XFile::ScanFile(char const*, char*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100334658` | `XFile::OpenFile()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003346a8` | `XFile::CloseFile()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003346b0` | `XFile::ReadFile(int, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100334748` | `XFile::WriteFile(int, void const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x1003347c4` | `XFile::SetFilePos(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100334800` | `XFile::GetFilePos()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
+| `0x100334834` | `XFile::DeleteFile()` | method | `unknown_return_t` **slot** | none | [182](../../../source-files/182-BeamAltMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:182` |
 
 <a id="header"></a>
 

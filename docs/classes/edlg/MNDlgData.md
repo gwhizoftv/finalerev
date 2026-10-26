@@ -1,10 +1,14 @@
 # `edlg::MNDlgData`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 77 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,21 +32,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100910724` | `edlg::MNDlgData::BuildRegionList(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100910924` | `edlg::MNDlgData::MakeRegionString(short, FinUString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100910980` | `edlg::MNDlgData::GotoMeasNumbRegion(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100910a88` | `edlg::MNDlgData::UpdateListBoxItem(EDLG, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100910b88` | `edlg::MNDlgData::GetScorePartsTabIndex(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100910c0c` | `edlg::MNDlgData::EnableMMRestBracketFields(EDLG, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100910cd8` | `edlg::MNDlgData::EnableStartFontPosButtons(EDLG, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100910d54` | `edlg::MNDlgData::EnableMultipleFontPosButtons(EDLG, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100910dd0` | `edlg::MNDlgData::EnableMMRestFontPosButtons(EDLG, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100910e4c` | `edlg::MNDlgData::LoadMeasNumbDlg(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x100911b5c` | `edlg::MNDlgData::DisableAllSharedControls(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x10091219c` | `edlg::MNDlgData::EnableAllSharedControls(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) |
-| `0x1009128dc` | `edlg::MNDlgData::FetchMeasNumbDlg(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100910724` | `edlg::MNDlgData::BuildRegionList(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100910924` | `edlg::MNDlgData::MakeRegionString(short, FinUString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100910980` | `edlg::MNDlgData::GotoMeasNumbRegion(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100910a88` | `edlg::MNDlgData::UpdateListBoxItem(EDLG, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100910b88` | `edlg::MNDlgData::GetScorePartsTabIndex(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100910c0c` | `edlg::MNDlgData::EnableMMRestBracketFields(EDLG, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100910cd8` | `edlg::MNDlgData::EnableStartFontPosButtons(EDLG, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100910d54` | `edlg::MNDlgData::EnableMultipleFontPosButtons(EDLG, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100910dd0` | `edlg::MNDlgData::EnableMMRestFontPosButtons(EDLG, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100910e4c` | `edlg::MNDlgData::LoadMeasNumbDlg(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x100911b5c` | `edlg::MNDlgData::DisableAllSharedControls(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x10091219c` | `edlg::MNDlgData::EnableAllSharedControls(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:552` |
+| `0x1009128dc` | `edlg::MNDlgData::FetchMeasNumbDlg(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [552](../../source-files/552-AcciAmountMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:552` |
 
 <a id="header"></a>
 

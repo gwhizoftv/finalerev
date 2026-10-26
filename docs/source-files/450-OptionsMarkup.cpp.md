@@ -1,5 +1,7 @@
 # OptionsMarkup.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 450 of 635 · previous: [DYDMPDLG.CPP](449-DYDMPDLG.CPP.md) · next: [FloatsMarkup.cpp](451-FloatsMarkup.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 4 (4 names) |
 | Static initializer | `__GLOBAL__sub_I_OptionsMarkup.cpp` at `0x100776734`, 2,076 bytes |
 | Types | static initializer 1, method 1, qualified function 1, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 4 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 2, file-local 2 |
 | Main owners | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>` 1, `OptionsMarkupWriter` 1, `OptionsMarkupReader` 1, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,12 +26,12 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1007764f0` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` |
-| `0x10077658c` | 420 | method | hidden | `OptionsMarkupWriter::WriteOptions(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&` |
-| `0x100776730` | 4 | qualified function | hidden | `OptionsMarkupReader::ClearOptions()` | — | none |
-| `0x100776734` | 2,076 | static initializer | file-local | `__GLOBAL__sub_I_OptionsMarkup.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007764f0` | 156 | library | file-local | `std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>::basic_string<std::nullptr_t>(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10077658c` | 420 | method | hidden | `OptionsMarkupWriter::WriteOptions(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | — | 1. `std::__1::basic_ostream<char, std::__1::char_traits<char>>&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:450` |
+| `0x100776730` | 4 | qualified function | hidden | `OptionsMarkupReader::ClearOptions()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:450` |
+| `0x100776734` | 2,076 | static initializer | file-local | `__GLOBAL__sub_I_OptionsMarkup.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:450` |
 
 ## Data in binary order
 

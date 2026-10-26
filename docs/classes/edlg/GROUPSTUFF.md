@@ -1,10 +1,14 @@
 # `edlg::GROUPSTUFF`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, constructor 1, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 344 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -46,16 +50,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10041de20` | `edlg::GROUPSTUFF::DidGroupNameChange()` | method | `unknown_return_t` **slot** | none | [235](../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10041de98` | `edlg::GROUPSTUFF::InitGroupDialog(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10041e3dc` | `edlg::GROUPSTUFF::LoadGroupDialog(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [235](../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10041f040` | `edlg::GROUPSTUFF::ApplyMeasRangeSettingsToDlg(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10041f15c` | `edlg::GROUPSTUFF::CommitGroupDialog(EDLG, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [235](../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x10041f68c` | `edlg::GROUPSTUFF::ExtractMeasRangeSettingsFromDlg(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x100422ce8` | `edlg::GROUPSTUFF::GROUPSTUFF()` | constructor | none | none | [235](../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x100422db0` | `edlg::GROUPSTUFF::~GROUPSTUFF()` | destructor | none | none | [235](../../source-files/235-StaffToolUtil.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10041de20` | `edlg::GROUPSTUFF::DidGroupNameChange()` | method | `unknown_return_t` **slot** | none | [235](../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10041de98` | `edlg::GROUPSTUFF::InitGroupDialog(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10041e3dc` | `edlg::GROUPSTUFF::LoadGroupDialog(EDLG, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [235](../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10041f040` | `edlg::GROUPSTUFF::ApplyMeasRangeSettingsToDlg(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10041f15c` | `edlg::GROUPSTUFF::CommitGroupDialog(EDLG, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [235](../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x10041f68c` | `edlg::GROUPSTUFF::ExtractMeasRangeSettingsFromDlg(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x100422ce8` | `edlg::GROUPSTUFF::GROUPSTUFF()` | constructor | none | none | [235](../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x100422db0` | `edlg::GROUPSTUFF::~GROUPSTUFF()` | destructor | none | none | [235](../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:235` |
 
 <a id="header"></a>
 

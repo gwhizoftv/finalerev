@@ -1,10 +1,14 @@
 # `edraw::IMTRACKER`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 28, constructor 4, destructor 2, operator 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 200 bytes (allocation) | `operator new(200)` before its constructor |
 | Polymorphic | yes: vtable `0x1028e45c8`, 18 slots in its first group | decoded vtable |
 | Base classes | `edraw::Report_Object` (public) | typeinfo |
@@ -74,40 +78,40 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100369e94` | `edraw::IMTRACKER::IMTRACKER()` | constructor | none | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x100369f28` | `edraw::IMTRACKER::IMTRACKER(edraw::IMTRACKER const&)` | constructor | none | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a018` | `edraw::IMTRACKER::operator=(edraw::IMTRACKER const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a10c` | `edraw::IMTRACKER::~IMTRACKER()` | destructor | none | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a114` | `edraw::IMTRACKER::Clear()` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a178` | `edraw::IMTRACKER::ReportObjEquivalent(edraw::Report_Object const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a47c` | `edraw::IMTRACKER::GetKeySigRect(ERECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a4a8` | `edraw::IMTRACKER::GetTimeSigRect(ERECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a4d4` | `edraw::IMTRACKER::GetHardTop() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a540` | `edraw::IMTRACKER::GetHardLeft() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a5a8` | `edraw::IMTRACKER::GetHardBottom() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a614` | `edraw::IMTRACKER::GetHardRight() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a684` | `edraw::IMTRACKER::GetHardTopStaffLine() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a6f0` | `edraw::IMTRACKER::GetHardLeftScaled() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a714` | `edraw::IMTRACKER::GetHardRightScaled() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a740` | `edraw::IMTRACKER::GetHardTopScaled(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a770` | `edraw::IMTRACKER::GetHardBottomScaled(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a7a0` | `edraw::IMTRACKER::GetHardTopStaffLineScaled(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a7d0` | `edraw::IMTRACKER::CalcHardStaffMidpointVert() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a86c` | `edraw::IMTRACKER::IMTStartEDU() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036a9f4` | `edraw::IMTRACKER::IMTEndEDU() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036aba0` | `edraw::IMTRACKER::Hilite(HILITE_TYPE) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036ac88` | `edraw::IMTRACKER::IMTEduToEvpu(int, bool, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036af40` | `edraw::IMTRACKER::GetMusicWidth() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036b080` | `edraw::IMTRACKER::UpdateIMTFrameRect(egraf::EOBJDATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036c3d0` | `edraw::IMTRACKER::IsTypeInLineage(ReportObjectType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036c3dc` | `edraw::IMTRACKER::GetObjectTool() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x10036c3f4` | `edraw::IMTRACKER::Clone() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) |
-| `0x100553c84` | `edraw::IMTRACKER::CalcEDUFromX(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [307](../../source-files/307-PAIRIMT.CPP.md) |
-| `0x100556574` | `edraw::IMTRACKER::ComputeIMTRect(EHRECT&, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [307](../../source-files/307-PAIRIMT.CPP.md) |
-| `0x100556804` | `edraw::IMTRACKER::DrawOutlineOrX(EDC, EHRECT const&, DMODE, int, int, UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [307](../../source-files/307-PAIRIMT.CPP.md) |
-| `0x100557aa8` | `edraw::IMTRACKER::CalcXFromEDU(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [307](../../source-files/307-PAIRIMT.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100369e94` | `edraw::IMTRACKER::IMTRACKER()` | constructor | none | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369f28` | `edraw::IMTRACKER::IMTRACKER(edraw::IMTRACKER const&)` | constructor | none | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a018` | `edraw::IMTRACKER::operator=(edraw::IMTRACKER const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a10c` | `edraw::IMTRACKER::~IMTRACKER()` | destructor | none | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a114` | `edraw::IMTRACKER::Clear()` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a178` | `edraw::IMTRACKER::ReportObjEquivalent(edraw::Report_Object const*) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a47c` | `edraw::IMTRACKER::GetKeySigRect(ERECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a4a8` | `edraw::IMTRACKER::GetTimeSigRect(ERECT&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a4d4` | `edraw::IMTRACKER::GetHardTop() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a540` | `edraw::IMTRACKER::GetHardLeft() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a5a8` | `edraw::IMTRACKER::GetHardBottom() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a614` | `edraw::IMTRACKER::GetHardRight() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a684` | `edraw::IMTRACKER::GetHardTopStaffLine() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a6f0` | `edraw::IMTRACKER::GetHardLeftScaled() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a714` | `edraw::IMTRACKER::GetHardRightScaled() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a740` | `edraw::IMTRACKER::GetHardTopScaled(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a770` | `edraw::IMTRACKER::GetHardBottomScaled(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a7a0` | `edraw::IMTRACKER::GetHardTopStaffLineScaled(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a7d0` | `edraw::IMTRACKER::CalcHardStaffMidpointVert() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a86c` | `edraw::IMTRACKER::IMTStartEDU() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a9f4` | `edraw::IMTRACKER::IMTEndEDU() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036aba0` | `edraw::IMTRACKER::Hilite(HILITE_TYPE) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036ac88` | `edraw::IMTRACKER::IMTEduToEvpu(int, bool, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036af40` | `edraw::IMTRACKER::GetMusicWidth() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b080` | `edraw::IMTRACKER::UpdateIMTFrameRect(egraf::EOBJDATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036c3d0` | `edraw::IMTRACKER::IsTypeInLineage(ReportObjectType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036c3dc` | `edraw::IMTRACKER::GetObjectTool() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036c3f4` | `edraw::IMTRACKER::Clone() const` | method | `unknown_return_t` **slot** | none | [204](../../source-files/204-ARBMUSIC.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100553c84` | `edraw::IMTRACKER::CalcEDUFromX(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [307](../../source-files/307-PAIRIMT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:307` |
+| `0x100556574` | `edraw::IMTRACKER::ComputeIMTRect(EHRECT&, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [307](../../source-files/307-PAIRIMT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:307` |
+| `0x100556804` | `edraw::IMTRACKER::DrawOutlineOrX(EDC, EHRECT const&, DMODE, int, int, UpdateRectList*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [307](../../source-files/307-PAIRIMT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:307` |
+| `0x100557aa8` | `edraw::IMTRACKER::CalcXFromEDU(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [307](../../source-files/307-PAIRIMT.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:307` |
 
 <a id="header"></a>
 

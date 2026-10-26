@@ -1,10 +1,14 @@
 # `EROTATION`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 25, constructor 5, operator 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 4 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,40 +28,40 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100845c84` | `EROTATION::EROTATION(int)` | constructor | none | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100845c98` | `EROTATION::MakeERotation(double, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100845d74` | `EROTATION::EROTATION(int, int, double)` | constructor | none | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100845da4` | `EROTATION::MakeERotation(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100845dd0` | `EROTATION::EROTATION(int, int)` | constructor | none | `a1`, `a2` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100845dfc` | `EROTATION::EROTATION(double, double)` | constructor | none | `a1`, `a2` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100845e20` | `EROTATION::EROTATION(double)` | constructor | none | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100845e7c` | `EROTATION::IsNullRotation() const` | method | `unknown_return_t` **slot** | none | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100845e8c` | `EROTATION::GetCosTheta(EROT_DIRECTION) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100845f28` | `EROTATION::GetRadians() const` | method | `unknown_return_t` **slot** | none | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100845fc4` | `EROTATION::GetSinTheta(EROT_DIRECTION) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100846048` | `EROTATION::GetCosThetaAndSinTheta(EROT_DIRECTION, double&, double&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100846110` | `EROTATION::GetRadiansSigned() const` | method | `unknown_return_t` **slot** | none | [503](../../../source-files/503-emath.cpp.md) |
-| `0x10084616c` | `EROTATION::GetDegrees() const` | method | `unknown_return_t` **slot** | none | [503](../../../source-files/503-emath.cpp.md) |
-| `0x1008461a8` | `EROTATION::GetDegreesSigned() const` | method | `unknown_return_t` **slot** | none | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100846204` | `EROTATION::SetRadians(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100846208` | `EROTATION::MakeNewRotationFromRadians(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100846274` | `EROTATION::SetDegrees(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100846278` | `EROTATION::MakeNewRotationFromDegrees(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x1008462f4` | `EROTATION::SetDegreesSigned(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100846340` | `EROTATION::operator+=(EROTATION const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x1008463d8` | `EROTATION::operator-=(EROTATION const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x1008465a0` | `EROTATION::ConvertRotationToOld()` | method | `unknown_return_t` **slot** | none | [503](../../../source-files/503-emath.cpp.md) |
-| `0x1008465d8` | `EROTATION::MakeOldRotationFromRadians(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100846694` | `EROTATION::RotateShapePoint(EPOINT&, EPOINT const&, EROT_DIRECTION) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100846730` | `EROTATION::RotateShapePoint(DPOINT&, DPOINT const&, EROT_DIRECTION) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x1008467e4` | `EROTATION::RotateShapePoint(Efix32POINT&, Efix32POINT const&, EROT_DIRECTION) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x1008468a0` | `EROTATION::RotateShapePoint(DPOINT&, EROT_DIRECTION) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x1008468f4` | `EROTATION::RotateShapeRect(EDRECT const&, DPOINT*, DPOINT const&, EROT_DIRECTION) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100846ad8` | `EROTATION::CalcXYComponents(double) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100846aec` | `EROTATION::CalcXYComponentsDouble(double) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
-| `0x100846b00` | `EROTATION::CalcXYComponentsEfix32(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100845c84` | `EROTATION::EROTATION(int)` | constructor | none | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100845c98` | `EROTATION::MakeERotation(double, double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100845d74` | `EROTATION::EROTATION(int, int, double)` | constructor | none | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100845da4` | `EROTATION::MakeERotation(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100845dd0` | `EROTATION::EROTATION(int, int)` | constructor | none | `a1`, `a2` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100845dfc` | `EROTATION::EROTATION(double, double)` | constructor | none | `a1`, `a2` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100845e20` | `EROTATION::EROTATION(double)` | constructor | none | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100845e7c` | `EROTATION::IsNullRotation() const` | method | `unknown_return_t` **slot** | none | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100845e8c` | `EROTATION::GetCosTheta(EROT_DIRECTION) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100845f28` | `EROTATION::GetRadians() const` | method | `unknown_return_t` **slot** | none | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100845fc4` | `EROTATION::GetSinTheta(EROT_DIRECTION) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100846048` | `EROTATION::GetCosThetaAndSinTheta(EROT_DIRECTION, double&, double&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100846110` | `EROTATION::GetRadiansSigned() const` | method | `unknown_return_t` **slot** | none | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x10084616c` | `EROTATION::GetDegrees() const` | method | `unknown_return_t` **slot** | none | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x1008461a8` | `EROTATION::GetDegreesSigned() const` | method | `unknown_return_t` **slot** | none | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100846204` | `EROTATION::SetRadians(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100846208` | `EROTATION::MakeNewRotationFromRadians(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100846274` | `EROTATION::SetDegrees(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100846278` | `EROTATION::MakeNewRotationFromDegrees(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x1008462f4` | `EROTATION::SetDegreesSigned(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100846340` | `EROTATION::operator+=(EROTATION const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x1008463d8` | `EROTATION::operator-=(EROTATION const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x1008465a0` | `EROTATION::ConvertRotationToOld()` | method | `unknown_return_t` **slot** | none | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x1008465d8` | `EROTATION::MakeOldRotationFromRadians(double)` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100846694` | `EROTATION::RotateShapePoint(EPOINT&, EPOINT const&, EROT_DIRECTION) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100846730` | `EROTATION::RotateShapePoint(DPOINT&, DPOINT const&, EROT_DIRECTION) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x1008467e4` | `EROTATION::RotateShapePoint(Efix32POINT&, Efix32POINT const&, EROT_DIRECTION) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x1008468a0` | `EROTATION::RotateShapePoint(DPOINT&, EROT_DIRECTION) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x1008468f4` | `EROTATION::RotateShapeRect(EDRECT const&, DPOINT*, DPOINT const&, EROT_DIRECTION) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100846ad8` | `EROTATION::CalcXYComponents(double) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100846aec` | `EROTATION::CalcXYComponentsDouble(double) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
+| `0x100846b00` | `EROTATION::CalcXYComponentsEfix32(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [503](../../../source-files/503-emath.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:503` |
 
 <a id="header"></a>
 

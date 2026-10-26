@@ -1,10 +1,14 @@
 # `BestOctaveCalculator`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 40 bytes | |
 | Polymorphic | yes: vtable `0x1028f8668`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -35,13 +39,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100685c2c` | `BestOctaveCalculator::AddMIDINote(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) |
-| `0x100685d68` | `BestOctaveCalculator::GetBestOctave() const` | method | `unknown_return_t` **slot** | none | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) |
-| `0x10068629c` | `BestOctaveCalculator::~BestOctaveCalculator()` | destructor | none | none | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) |
-| `0x1006862ec` | `BestOctaveCalculator::BestOctaveCalculator(int, int)` | constructor | none | `a1`, `a2` **slots** | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) |
-| `0x10068635c` | `BestOctaveCalculator::InitOctaveVariants()` | method | `unknown_return_t` **slot** | none | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100685c2c` | `BestOctaveCalculator::AddMIDINote(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:387` |
+| `0x100685d68` | `BestOctaveCalculator::GetBestOctave() const` | method | `unknown_return_t` **slot** | none | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:387` |
+| `0x10068629c` | `BestOctaveCalculator::~BestOctaveCalculator()` | destructor | none | none | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:387` |
+| `0x1006862ec` | `BestOctaveCalculator::BestOctaveCalculator(int, int)` | constructor | none | `a1`, `a2` **slots** | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:387` |
+| `0x10068635c` | `BestOctaveCalculator::InitOctaveVariants()` | method | `unknown_return_t` **slot** | none | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:387` |
 
 <a id="header"></a>
 

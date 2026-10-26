@@ -80,8 +80,8 @@
  "issue": "https://github.com/gwhizoftv/finalerev/issues/33",
  "outputs": {
   "README.md": {
-   "bytes": 17146,
-   "sha256": "c775b711c68c7af3e77102c4237bd06f882a2f3b0ad92e5745febc46bd244658"
+   "bytes": 17346,
+   "sha256": "f6cd3021b5c2bc434b84df5d0f80b1034a903e34a3308c0d4132e3e52854146b"
   },
   "class-records.json": {
    "bytes": 4895729,

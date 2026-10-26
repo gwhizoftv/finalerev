@@ -1,10 +1,14 @@
 # `scoremerger::MergerDocInfo`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, operator 4, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 144 bytes (exact) | `std::vector<scoremerger::MergerDocInfo>` holds `SIZE_MAX / 144` |
 | Polymorphic | yes: vtable `0x10290ef38`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -34,21 +38,21 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009fbce8` | `scoremerger::MergerDocInfo::MergerDocInfo()` | constructor | none | none | [593](../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fbd34` | `scoremerger::MergerDocInfo::MergerDocInfo(ENIGMAFILE const&)` | constructor | none | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fbd80` | `scoremerger::MergerDocInfo::~MergerDocInfo()` | destructor | none | none | [593](../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fbde0` | `scoremerger::MergerDocInfo::operator=(scoremerger::MergerDocInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fbe34` | `scoremerger::MergerDocInfo::operator=(ENIGMAFILE const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fbe68` | `scoremerger::MergerDocInfo::operator==(scoremerger::MergerDocInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fbef0` | `scoremerger::MergerDocInfo::operator==(ENIGMAFILE const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fbf78` | `scoremerger::MergerDocInfo::Name() const` | method | `unknown_return_t` **slot** | none | [593](../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fbfdc` | `scoremerger::MergerDocInfo::Id() const` | method | `unknown_return_t` **slot** | none | [593](../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fbfe4` | `scoremerger::MergerDocInfo::SetId(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fbfec` | `scoremerger::MergerDocInfo::GetFinalePath(FinPathSpec25&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fbff4` | `scoremerger::MergerDocInfo::Open(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fc078` | `scoremerger::MergerDocInfo::Save() const` | method | `unknown_return_t` **slot** | none | [593](../../source-files/593-KeysAttribMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009fbce8` | `scoremerger::MergerDocInfo::MergerDocInfo()` | constructor | none | none | [593](../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fbd34` | `scoremerger::MergerDocInfo::MergerDocInfo(ENIGMAFILE const&)` | constructor | none | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fbd80` | `scoremerger::MergerDocInfo::~MergerDocInfo()` | destructor | none | none | [593](../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fbde0` | `scoremerger::MergerDocInfo::operator=(scoremerger::MergerDocInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fbe34` | `scoremerger::MergerDocInfo::operator=(ENIGMAFILE const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fbe68` | `scoremerger::MergerDocInfo::operator==(scoremerger::MergerDocInfo const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fbef0` | `scoremerger::MergerDocInfo::operator==(ENIGMAFILE const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fbf78` | `scoremerger::MergerDocInfo::Name() const` | method | `unknown_return_t` **slot** | none | [593](../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fbfdc` | `scoremerger::MergerDocInfo::Id() const` | method | `unknown_return_t` **slot** | none | [593](../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fbfe4` | `scoremerger::MergerDocInfo::SetId(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fbfec` | `scoremerger::MergerDocInfo::GetFinalePath(FinPathSpec25&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fbff4` | `scoremerger::MergerDocInfo::Open(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [593](../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fc078` | `scoremerger::MergerDocInfo::Save() const` | method | `unknown_return_t` **slot** | none | [593](../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:593` |
 
 <a id="header"></a>
 

@@ -1,5 +1,7 @@
 # LAYERS.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 241 of 635 · previous: [SMSTMDLG.CPP](240-SMSTMDLG.CPP.md) · next: [PaperSizeWarning.cpp](242-PaperSizeWarning.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 30 (30 names) |
 | Static initializer | `__GLOBAL__sub_I_LAYERS.CPP` at `0x10042c340`, 596 bytes |
 | Types | static initializer 1, global variable initializer 1, constructor 4, destructor 2, method 9, qualified function 4, C++ function 4, C function 4, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 35 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 23, file-local 7 |
 | Main owners | (unqualified) 10, `LAYERATTS` 5, `CombineRestsOptionInactivater` 4, `eutil` 3, `eutil::Stopwatch` 3 |
 | Cold parts at the end of the code | 5 (180 bytes) |
@@ -22,50 +26,50 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10042b6f4` | 304 | method | hidden | `fcdlg::MusicSharingCopyLinkPage::OnMSG(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` |
-| `0x10042b824` | 400 | method | hidden | `fcdlg::MusicSharingCopyLinkPage::OnCopyPublicLinkClicked()` | — | none |
-| `0x10042b9b4` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` | — | none |
-| `0x10042b9e8` | 184 | global variable initializer | file-local | `___cxx_global_var_init.20` | `void` | none |
-| `0x10042baa0` | 32 | qualified function | hidden | `eutil::GetUpTimeInMilliseconds()` | — | none |
-| `0x10042bac0` | 36 | qualified function | hidden | `eutil::GetUpTimeInTicks()` | — | none |
-| `0x10042bae4` | 4 | qualified function | hidden | `eutil::GetUpTimeInSeconds()` | — | none |
-| `0x10042bae8` | 8 | constructor | hidden | `eutil::Stopwatch::Stopwatch()` | none (constructor) | none |
-| `0x10042baf0` | 36 | method | hidden | `eutil::Stopwatch::Start()` | — | none |
-| `0x10042bb14` | 84 | method | hidden | `eutil::Stopwatch::StopSeconds(bool) const` | — | 1. `bool`<br>qualifier `const` |
-| `0x10042bb68` | 352 | C++ function | hidden | `GetShowLayer(short, LAYERATTS const*)` | — | 1. `short`<br>2. `LAYERATTS const*` |
-| `0x10042bcc8` | 24 | method | hidden | `LAYERATTS::LoadLayerAttributes(short)` | — | 1. `short` |
-| `0x10042bce0` | 12 | C++ function | hidden | `GetCurrentLayer()` | — | none |
-| `0x10042bcec` | 24 | C++ function | hidden | `SetCurrentLayer(short)` | — | 1. `short` |
-| `0x10042bd04` | 592 | C++ function | hidden | `LayerSwitch(short, unsigned short)` | — | 1. `short`<br>2. `unsigned short` |
-| `0x10042bf54` | 84 | method | hidden | `ftool::FinaleTool::DoLayerChangePrepare(short)` | — | 1. `short` |
-| `0x10042bfa8` | 64 | constructor | hidden | `LAYERATTS::LAYERATTS(short)` | none (constructor) | 1. `short` |
-| `0x10042bfe8` | 20 | method | hidden | `LAYERATTS::SaveLayerAttributes(short) const` | — | 1. `short`<br>qualifier `const` |
-| `0x10042bffc` | 160 | method | hidden | `LAYERATTS::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void*`<br>3. `int&`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
-| `0x10042c09c` | 144 | method | hidden | `LAYERATTS::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void const*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) |
-| `0x10042c12c` | 72 | qualified function | hidden | `LayerAttributesList::LoadLayerAttributesList()` | — | none |
-| `0x10042c174` | 204 | constructor | hidden | `CombineRestsOptionInactivater::CombineRestsOptionInactivater()` | none (constructor) | none |
-| `0x10042c240` | 4 | constructor | hidden | `CombineRestsOptionInactivater::CombineRestsOptionInactivater()` | none (constructor) | none |
-| `0x10042c244` | 200 | destructor | hidden | `CombineRestsOptionInactivater::~CombineRestsOptionInactivater()` | none (destructor) | none |
-| `0x10042c30c` | 4 | destructor | hidden | `CombineRestsOptionInactivater::~CombineRestsOptionInactivater()` | none (destructor) | none |
-| `0x10042c310` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x10042c320` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x10042c330` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x10042c338` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x10042c340` | 596 | static initializer | file-local | `__GLOBAL__sub_I_LAYERS.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10042b6f4` | 304 | method | hidden | `fcdlg::MusicSharingCopyLinkPage::OnMSG(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042b824` | 400 | method | hidden | `fcdlg::MusicSharingCopyLinkPage::OnCopyPublicLinkClicked()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042b9b4` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10042b9e8` | 184 | global variable initializer | file-local | `___cxx_global_var_init.20` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042baa0` | 32 | qualified function | hidden | `eutil::GetUpTimeInMilliseconds()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bac0` | 36 | qualified function | hidden | `eutil::GetUpTimeInTicks()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bae4` | 4 | qualified function | hidden | `eutil::GetUpTimeInSeconds()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bae8` | 8 | constructor | hidden | `eutil::Stopwatch::Stopwatch()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042baf0` | 36 | method | hidden | `eutil::Stopwatch::Start()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bb14` | 84 | method | hidden | `eutil::Stopwatch::StopSeconds(bool) const` | — | 1. `bool`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bb68` | 352 | C++ function | hidden | `GetShowLayer(short, LAYERATTS const*)` | — | 1. `short`<br>2. `LAYERATTS const*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bcc8` | 24 | method | hidden | `LAYERATTS::LoadLayerAttributes(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bce0` | 12 | C++ function | hidden | `GetCurrentLayer()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bcec` | 24 | C++ function | hidden | `SetCurrentLayer(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bd04` | 592 | C++ function | hidden | `LayerSwitch(short, unsigned short)` | — | 1. `short`<br>2. `unsigned short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bf54` | 84 | method | hidden | `ftool::FinaleTool::DoLayerChangePrepare(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bfa8` | 64 | constructor | hidden | `LAYERATTS::LAYERATTS(short)` | none (constructor) | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bfe8` | 20 | method | hidden | `LAYERATTS::SaveLayerAttributes(short) const` | — | 1. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042bffc` | 160 | method | hidden | `LAYERATTS::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void*`<br>3. `int&`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042c09c` | 144 | method | hidden | `LAYERATTS::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | — | 1. `EDataID const&`<br>2. `void const*`<br>3. `int`<br>4. `FinVersion const&` (layout: [FinVersion](record-layouts.md#layout-FinVersion)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042c12c` | 72 | qualified function | hidden | `LayerAttributesList::LoadLayerAttributesList()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042c174` | 204 | constructor | hidden | `CombineRestsOptionInactivater::CombineRestsOptionInactivater()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042c240` | 4 | constructor | hidden | `CombineRestsOptionInactivater::CombineRestsOptionInactivater()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042c244` | 200 | destructor | hidden | `CombineRestsOptionInactivater::~CombineRestsOptionInactivater()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042c30c` | 4 | destructor | hidden | `CombineRestsOptionInactivater::~CombineRestsOptionInactivater()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042c310` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042c320` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042c330` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042c338` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
+| `0x10042c340` | 596 | static initializer | file-local | `__GLOBAL__sub_I_LAYERS.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:241` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b10154` | 36 | cold clone | file-local | `GetShowLayer(short, LAYERATTS const*) (.cold.1)`<br>part of `0x10042bb68` |
-| `0x100b10178` | 36 | cold clone | file-local | `LayerSwitch(short, unsigned short) (.cold.1)`<br>part of `0x10042bd04` |
-| `0x100b1019c` | 36 | cold clone | file-local | `LayerSwitch(short, unsigned short) (.cold.2)`<br>part of `0x10042bd04` |
-| `0x100b101c0` | 36 | cold clone | file-local | `CombineRestsOptionInactivater::CombineRestsOptionInactivater() (.cold.1)`<br>part of `0x10042c174` |
-| `0x100b101e4` | 36 | cold clone | file-local | `CombineRestsOptionInactivater::~CombineRestsOptionInactivater() (.cold.1)`<br>part of `0x10042c244` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b10154` | 36 | cold clone | file-local | `GetShowLayer(short, LAYERATTS const*) (.cold.1)`<br>part of `0x10042bb68` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10042bb68; range-inference:241` |
+| `0x100b10178` | 36 | cold clone | file-local | `LayerSwitch(short, unsigned short) (.cold.1)`<br>part of `0x10042bd04` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10042bd04; range-inference:241` |
+| `0x100b1019c` | 36 | cold clone | file-local | `LayerSwitch(short, unsigned short) (.cold.2)`<br>part of `0x10042bd04` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10042bd04; range-inference:241` |
+| `0x100b101c0` | 36 | cold clone | file-local | `CombineRestsOptionInactivater::CombineRestsOptionInactivater() (.cold.1)`<br>part of `0x10042c174` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10042c174; range-inference:241` |
+| `0x100b101e4` | 36 | cold clone | file-local | `CombineRestsOptionInactivater::~CombineRestsOptionInactivater() (.cold.1)`<br>part of `0x10042c244` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10042c244; range-inference:241` |
 
 ## Data in binary order
 

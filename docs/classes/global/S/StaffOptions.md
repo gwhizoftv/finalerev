@@ -1,10 +1,14 @@
 # `StaffOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 36 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -34,29 +38,29 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001be0e0` | `StaffOptions::GetStaffOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001be124` | `StaffOptions::SetStaffSeparation(StaffOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001be150` | `StaffOptions::SetStaffSeparIncr(StaffOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001be17c` | `StaffOptions::SetAutoAdjustStaffSepar(StaffOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001be188` | `StaffOptions::SetNamePos(StaffOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001be1e0` | `StaffOptions::SetNamePosAbbrv(StaffOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001be238` | `StaffOptions::SetGroupNameFullPos(StaffOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001be290` | `StaffOptions::SetGroupNameAbbrvPos(StaffOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001be2e8` | `StaffOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001be5c8` | `StaffOptions::CreateStaffOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001be798` | `StaffOptions::Load()` | method | `unknown_return_t` **slot** | none | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001be7e0` | `StaffOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001be8b0` | `StaffOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001beb10` | `StaffOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001bed34` | `StaffOptions::Reset()` | method | `unknown_return_t` **slot** | none | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001bedc4` | `StaffOptions::Save() const` | method | `unknown_return_t` **slot** | none | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001bee14` | `StaffOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001beea0` | `StaffOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001bef2c` | `StaffOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1001bf020` | `StaffOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) |
-| `0x1003ba0fc` | `StaffOptions::StaffOptions()` | constructor | none | none | [217](../../../source-files/217-LIBROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001be0e0` | `StaffOptions::GetStaffOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001be124` | `StaffOptions::SetStaffSeparation(StaffOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001be150` | `StaffOptions::SetStaffSeparIncr(StaffOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001be17c` | `StaffOptions::SetAutoAdjustStaffSepar(StaffOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001be188` | `StaffOptions::SetNamePos(StaffOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001be1e0` | `StaffOptions::SetNamePosAbbrv(StaffOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001be238` | `StaffOptions::SetGroupNameFullPos(StaffOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001be290` | `StaffOptions::SetGroupNameAbbrvPos(StaffOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001be2e8` | `StaffOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001be5c8` | `StaffOptions::CreateStaffOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001be798` | `StaffOptions::Load()` | method | `unknown_return_t` **slot** | none | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001be7e0` | `StaffOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001be8b0` | `StaffOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001beb10` | `StaffOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001bed34` | `StaffOptions::Reset()` | method | `unknown_return_t` **slot** | none | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001bedc4` | `StaffOptions::Save() const` | method | `unknown_return_t` **slot** | none | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001bee14` | `StaffOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001beea0` | `StaffOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001bef2c` | `StaffOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1001bf020` | `StaffOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [96](../../../source-files/096-StaffOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:96` |
+| `0x1003ba0fc` | `StaffOptions::StaffOptions()` | constructor | none | none | [217](../../../source-files/217-LIBROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:217` |
 
 ## Static members
 

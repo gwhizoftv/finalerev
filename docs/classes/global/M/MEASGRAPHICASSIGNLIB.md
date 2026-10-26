@@ -1,10 +1,14 @@
 # `MEASGRAPHICASSIGNLIB`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 88 bytes (allocation) | `operator new(88)` before its constructor |
 | Polymorphic | yes: vtable `0x10290d9c0`, 6 slots in its first group | decoded vtable |
 | Base classes | `LIBPACKET` (public) | typeinfo |
@@ -29,16 +33,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003e0490` | `MEASGRAPHICASSIGNLIB::~MEASGRAPHICASSIGNLIB()` | destructor | none | none | [224](../../../source-files/224-CCPIROTS.CPP.md) |
-| `0x1003e86f4` | `MEASGRAPHICASSIGNLIB::MEASGRAPHICASSIGNLIB(MEASGRAPHICASSIGNLIB const&)` | constructor | none | `a1` **slots** | [224](../../../source-files/224-CCPIROTS.CPP.md) |
-| `0x1009bf7b4` | `MEASGRAPHICASSIGNLIB::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bf960` | `MEASGRAPHICASSIGNLIB::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bfaa0` | `MEASGRAPHICASSIGNLIB::CloneLibPacket() const` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bfae8` | `MEASGRAPHICASSIGNLIB::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bfb30` | `MEASGRAPHICASSIGNLIB::ClipEmbeddedGraphic(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
-| `0x1009bfcec` | `MEASGRAPHICASSIGNLIB::EmbedClippedGraphic()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003e0490` | `MEASGRAPHICASSIGNLIB::~MEASGRAPHICASSIGNLIB()` | destructor | none | none | [224](../../../source-files/224-CCPIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:224` |
+| `0x1003e86f4` | `MEASGRAPHICASSIGNLIB::MEASGRAPHICASSIGNLIB(MEASGRAPHICASSIGNLIB const&)` | constructor | none | `a1` **slots** | [224](../../../source-files/224-CCPIROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:224` |
+| `0x1009bf7b4` | `MEASGRAPHICASSIGNLIB::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bf960` | `MEASGRAPHICASSIGNLIB::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bfaa0` | `MEASGRAPHICASSIGNLIB::CloneLibPacket() const` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bfae8` | `MEASGRAPHICASSIGNLIB::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bfb30` | `MEASGRAPHICASSIGNLIB::ClipEmbeddedGraphic(ENIGMAFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
+| `0x1009bfcec` | `MEASGRAPHICASSIGNLIB::EmbedClippedGraphic()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:584` |
 
 <a id="header"></a>
 

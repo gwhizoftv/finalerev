@@ -1,10 +1,14 @@
 # `fcdlg::CSmartFindDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 21, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 1,098 bytes | |
 | Polymorphic | yes: vtable `0x1028eb0c0`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -144,31 +148,31 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100485a18` | `fcdlg::CSmartFindDlg::CSmartFindDlg(EWND)` | constructor | none | `a1` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100485b4c` | `fcdlg::CSmartFindDlg::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100485b6c` | `fcdlg::CSmartFindDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100485c64` | `fcdlg::CSmartFindDlg::OnFind()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100485de0` | `fcdlg::CSmartFindDlg::OnSmartFindPaint()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100486000` | `fcdlg::CSmartFindDlg::OnPaintAll()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x1004863bc` | `fcdlg::CSmartFindDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100486614` | `fcdlg::CSmartFindDlg::FillDetailedTENTRY(fcdlg::CDetailedTENTRY&, FINREGION const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100486930` | `fcdlg::CSmartFindDlg::HasNotes(FINREGION const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100486a64` | `fcdlg::CSmartFindDlg::BeginsWithRest(FINREGION const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100486b28` | `fcdlg::CSmartFindDlg::FindWithProgressData()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100486cc8` | `fcdlg::CSmartFindDlg::FindNextPattern(bool&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x1004871f8` | `fcdlg::CSmartFindDlg::HighlightLastFind()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100487444` | `fcdlg::CSmartFindDlg::DetermineNextFindState()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x1004874bc` | `fcdlg::CSmartFindDlg::IsRhythmicMatch(int, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x1004876f8` | `fcdlg::CSmartFindDlg::GetDurationalGroup(fcdlg::CDetailedTENTRY&, int, int, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x1004878c0` | `fcdlg::CSmartFindDlg::PaintMarkings(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100487c90` | `fcdlg::CSmartFindDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100487d68` | `fcdlg::CSmartFindDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100487dd8` | `fcdlg::CSmartFindDlg::DeleteMeasureAttachedExpressions(FINREGION&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x100487fc4` | `fcdlg::CSmartFindDlg::CopyMeasureAttachedExpressions(FINREGION&, FINREGION const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x1004882e0` | `fcdlg::CSmartFindDlg::TruncateRegionLength(FINREGION const&, FINREGION const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
-| `0x10048846c` | `fcdlg::CSmartFindDlg::~CSmartFindDlg()` | destructor | none | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100485a18` | `fcdlg::CSmartFindDlg::CSmartFindDlg(EWND)` | constructor | none | `a1` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100485b4c` | `fcdlg::CSmartFindDlg::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100485b6c` | `fcdlg::CSmartFindDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100485c64` | `fcdlg::CSmartFindDlg::OnFind()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100485de0` | `fcdlg::CSmartFindDlg::OnSmartFindPaint()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100486000` | `fcdlg::CSmartFindDlg::OnPaintAll()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x1004863bc` | `fcdlg::CSmartFindDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100486614` | `fcdlg::CSmartFindDlg::FillDetailedTENTRY(fcdlg::CDetailedTENTRY&, FINREGION const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100486930` | `fcdlg::CSmartFindDlg::HasNotes(FINREGION const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100486a64` | `fcdlg::CSmartFindDlg::BeginsWithRest(FINREGION const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100486b28` | `fcdlg::CSmartFindDlg::FindWithProgressData()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100486cc8` | `fcdlg::CSmartFindDlg::FindNextPattern(bool&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x1004871f8` | `fcdlg::CSmartFindDlg::HighlightLastFind()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100487444` | `fcdlg::CSmartFindDlg::DetermineNextFindState()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x1004874bc` | `fcdlg::CSmartFindDlg::IsRhythmicMatch(int, int&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x1004876f8` | `fcdlg::CSmartFindDlg::GetDurationalGroup(fcdlg::CDetailedTENTRY&, int, int, int&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x1004878c0` | `fcdlg::CSmartFindDlg::PaintMarkings(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100487c90` | `fcdlg::CSmartFindDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100487d68` | `fcdlg::CSmartFindDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100487dd8` | `fcdlg::CSmartFindDlg::DeleteMeasureAttachedExpressions(FINREGION&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x100487fc4` | `fcdlg::CSmartFindDlg::CopyMeasureAttachedExpressions(FINREGION&, FINREGION const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x1004882e0` | `fcdlg::CSmartFindDlg::TruncateRegionLength(FINREGION const&, FINREGION const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
+| `0x10048846c` | `fcdlg::CSmartFindDlg::~CSmartFindDlg()` | destructor | none | none | [270](../../source-files/270-ChordSuffixEditorDlg.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:270` |
 
 ## Static members
 

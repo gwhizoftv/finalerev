@@ -1,10 +1,14 @@
 # `ftool::NoteMoverTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 11, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028fc5d0`, 73 slots in its first group | decoded vtable |
 | Base classes | `ftool::FinaleTool` (public) | typeinfo |
@@ -96,20 +100,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::NoteMoverTool::~NoteMoverTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10073f558` | `ftool::NoteMoverTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) |
-| `0x10073f5f0` | `ftool::NoteMoverTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) |
-| `0x10073f6c0` | `ftool::NoteMoverTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) |
-| `0x10073fdb0` | `ftool::NoteMoverTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) |
-| `0x10073ff00` | `ftool::NoteMoverTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) |
-| `0x10073ff44` | `ftool::NoteMoverTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [432](../../source-files/432-EMROTS.CPP.md) |
-| `0x100740154` | `ftool::NoteMoverTool::DoSelectAllHandler()` | method | `unknown_return_t` **slot** | none | [432](../../source-files/432-EMROTS.CPP.md) |
-| `0x1007401b8` | `ftool::NoteMoverTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) |
-| `0x1007409f4` | `ftool::NoteMoverTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) |
-| `0x100740a7c` | `ftool::NoteMoverTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) |
-| `0x100740c6c` | `ftool::NoteMoverTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::NoteMoverTool::~NoteMoverTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10073f558` | `ftool::NoteMoverTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073f5f0` | `ftool::NoteMoverTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073f6c0` | `ftool::NoteMoverTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073fdb0` | `ftool::NoteMoverTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073ff00` | `ftool::NoteMoverTool::DoScrollHandler(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x10073ff44` | `ftool::NoteMoverTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [432](../../source-files/432-EMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x100740154` | `ftool::NoteMoverTool::DoSelectAllHandler()` | method | `unknown_return_t` **slot** | none | [432](../../source-files/432-EMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x1007401b8` | `ftool::NoteMoverTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x1007409f4` | `ftool::NoteMoverTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x100740a7c` | `ftool::NoteMoverTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:432` |
+| `0x100740c6c` | `ftool::NoteMoverTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [432](../../source-files/432-EMROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:432` |
 
 <a id="header"></a>
 

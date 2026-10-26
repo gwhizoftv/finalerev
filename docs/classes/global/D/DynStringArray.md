@@ -1,10 +1,14 @@
 # `DynStringArray`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 24 bytes | |
 | Polymorphic | yes: vtable `0x1028dba70`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -32,13 +36,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100269638` | `DynStringArray::~DynStringArray()` | destructor | none | none | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x100269f9c` | `DynStringArray::DynStringArray(DynStringArray const&)` | constructor | none | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x10026a128` | `DynStringArray::appendLine(DynString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x10026a2cc` | `DynStringArray::appendLine(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
-| `0x10026a370` | `DynStringArray::searchNameInDictionaryFromString(DynString const&, unsigned long) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [140](../../../source-files/140-DynString.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100269638` | `DynStringArray::~DynStringArray()` | destructor | none | none | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x100269f9c` | `DynStringArray::DynStringArray(DynStringArray const&)` | constructor | none | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x10026a128` | `DynStringArray::appendLine(DynString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x10026a2cc` | `DynStringArray::appendLine(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
+| `0x10026a370` | `DynStringArray::searchNameInDictionaryFromString(DynString const&, unsigned long) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [140](../../../source-files/140-DynString.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:140` |
 
 <a id="header"></a>
 

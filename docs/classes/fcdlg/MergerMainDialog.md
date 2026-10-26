@@ -1,10 +1,14 @@
 # `fcdlg::MergerMainDialog`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 18, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 168 bytes (allocation) | `operator new(168)` before its constructor |
 | Polymorphic | yes: vtable `0x1028f94e0`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -98,28 +102,28 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006a9588` | `fcdlg::MergerMainDialog::MergerMainDialog(EWND)` | constructor | none | `a1` **slots** | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006a9604` | `fcdlg::MergerMainDialog::~MergerMainDialog()` | destructor | none | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006a9668` | `fcdlg::MergerMainDialog::Open(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006a96c8` | `fcdlg::MergerMainDialog::GetInstance(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006a9738` | `fcdlg::MergerMainDialog::GetWND()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006a9788` | `fcdlg::MergerMainDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006a97a0` | `fcdlg::MergerMainDialog::Setup()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006a9990` | `fcdlg::MergerMainDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006a9e24` | `fcdlg::MergerMainDialog::UpdateOptionsFromInterface()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006a9fc4` | `fcdlg::MergerMainDialog::ChooseSaveMergedFileAs()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006aa178` | `fcdlg::MergerMainDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006aa1e0` | `fcdlg::MergerMainDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006aa328` | `fcdlg::MergerMainDialog::OnChooseFiles()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006aa408` | `fcdlg::MergerMainDialog::OnRemoveFile()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006aa4a0` | `fcdlg::MergerMainDialog::OnMoveFileUp()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006aa5c4` | `fcdlg::MergerMainDialog::OnMoveFileDown()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006aa704` | `fcdlg::MergerMainDialog::OnViewReport()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006aa764` | `fcdlg::MergerMainDialog::UpdateControlState()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006aa930` | `fcdlg::MergerMainDialog::UpdateButtonsState()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
-| `0x1006aaaec` | `fcdlg::MergerMainDialog::UpdateFileList()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006a9588` | `fcdlg::MergerMainDialog::MergerMainDialog(EWND)` | constructor | none | `a1` **slots** | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006a9604` | `fcdlg::MergerMainDialog::~MergerMainDialog()` | destructor | none | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006a9668` | `fcdlg::MergerMainDialog::Open(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006a96c8` | `fcdlg::MergerMainDialog::GetInstance(EWND)` | method | `unknown_return_t` **slot** | `a1` **slots** | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006a9738` | `fcdlg::MergerMainDialog::GetWND()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006a9788` | `fcdlg::MergerMainDialog::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006a97a0` | `fcdlg::MergerMainDialog::Setup()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006a9990` | `fcdlg::MergerMainDialog::OnOK()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006a9e24` | `fcdlg::MergerMainDialog::UpdateOptionsFromInterface()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006a9fc4` | `fcdlg::MergerMainDialog::ChooseSaveMergedFileAs()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006aa178` | `fcdlg::MergerMainDialog::OnCancel()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006aa1e0` | `fcdlg::MergerMainDialog::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006aa328` | `fcdlg::MergerMainDialog::OnChooseFiles()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006aa408` | `fcdlg::MergerMainDialog::OnRemoveFile()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006aa4a0` | `fcdlg::MergerMainDialog::OnMoveFileUp()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006aa5c4` | `fcdlg::MergerMainDialog::OnMoveFileDown()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006aa704` | `fcdlg::MergerMainDialog::OnViewReport()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006aa764` | `fcdlg::MergerMainDialog::UpdateControlState()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006aa930` | `fcdlg::MergerMainDialog::UpdateButtonsState()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
+| `0x1006aaaec` | `fcdlg::MergerMainDialog::UpdateFileList()` | method | `unknown_return_t` **slot** | none | [391](../../source-files/391-MergerMainDialog.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:391` |
 
 ## Static members
 

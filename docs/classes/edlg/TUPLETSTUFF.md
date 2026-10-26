@@ -1,10 +1,14 @@
 # `edlg::TUPLETSTUFF`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 62 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -52,12 +56,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a41d5c` | `edlg::TUPLETSTUFF::InitTPDialog(EDLG, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [602](../../source-files/602-SsLineStyleMarkup.cpp.md) |
-| `0x100a4248c` | `edlg::TUPLETSTUFF::ExtractTPSettings(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [602](../../source-files/602-SsLineStyleMarkup.cpp.md) |
-| `0x100a42e7c` | `edlg::TUPLETSTUFF::DoReset(EDLG, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [602](../../source-files/602-SsLineStyleMarkup.cpp.md) |
-| `0x100a4386c` | `edlg::TUPLETSTUFF::ExtractChangeTupletSettings(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [602](../../source-files/602-SsLineStyleMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a41d5c` | `edlg::TUPLETSTUFF::InitTPDialog(EDLG, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [602](../../source-files/602-SsLineStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:602` |
+| `0x100a4248c` | `edlg::TUPLETSTUFF::ExtractTPSettings(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [602](../../source-files/602-SsLineStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:602` |
+| `0x100a42e7c` | `edlg::TUPLETSTUFF::DoReset(EDLG, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [602](../../source-files/602-SsLineStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:602` |
+| `0x100a4386c` | `edlg::TUPLETSTUFF::ExtractChangeTupletSettings(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [602](../../source-files/602-SsLineStyleMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:602` |
 
 <a id="header"></a>
 

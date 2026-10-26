@@ -1,10 +1,14 @@
 # `CHAR_LIST`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 2, constructor 1, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f3f38`, 3 slots in its first group | decoded vtable |
 | Base classes | `FinVector<char>` (public) | typeinfo |
@@ -26,16 +30,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10060d6dc` | `CHAR_LIST::CHAR_LIST()` | constructor | none | none | [351](../../../source-files/351-MergerLibraryItem.cpp.md) |
-| `0x10060d6f0` | `CHAR_LIST::~CHAR_LIST()` | destructor | none | none | [351](../../../source-files/351-MergerLibraryItem.cpp.md) |
-| `0x10060d770` | `CHAR_LIST::NullTerminate()` | method | `unknown_return_t` **slot** | none | [351](../../../source-files/351-MergerLibraryItem.cpp.md) |
-| `0x10060d7b8` | `CHAR_LIST::IsNullTerminated() const` | method | `unknown_return_t` **slot** | none | [351](../../../source-files/351-MergerLibraryItem.cpp.md) |
-| `0x10060d8d4` | `CHAR_LIST::AppendText(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [351](../../../source-files/351-MergerLibraryItem.cpp.md) |
-| `0x10060d908` | `CHAR_LIST::AppendText(FinString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [351](../../../source-files/351-MergerLibraryItem.cpp.md) |
-| `0x10060d968` | `CHAR_LIST::AppendChar(char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [351](../../../source-files/351-MergerLibraryItem.cpp.md) |
-| `0x10060d98c` | `CHAR_LIST::operator+=(char)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [351](../../../source-files/351-MergerLibraryItem.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10060d6dc` | `CHAR_LIST::CHAR_LIST()` | constructor | none | none | [351](../../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:351` |
+| `0x10060d6f0` | `CHAR_LIST::~CHAR_LIST()` | destructor | none | none | [351](../../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:351` |
+| `0x10060d770` | `CHAR_LIST::NullTerminate()` | method | `unknown_return_t` **slot** | none | [351](../../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:351` |
+| `0x10060d7b8` | `CHAR_LIST::IsNullTerminated() const` | method | `unknown_return_t` **slot** | none | [351](../../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:351` |
+| `0x10060d8d4` | `CHAR_LIST::AppendText(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [351](../../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:351` |
+| `0x10060d908` | `CHAR_LIST::AppendText(FinString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [351](../../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:351` |
+| `0x10060d968` | `CHAR_LIST::AppendChar(char)` | method | `unknown_return_t` **slot** | `a1` **slots** | [351](../../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:351` |
+| `0x10060d98c` | `CHAR_LIST::operator+=(char)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [351](../../../source-files/351-MergerLibraryItem.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:351` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `FCDialogDataHandler`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 10, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f67d0`, 12 slots in its first group | decoded vtable |
 | Base classes | `IDialogDataHandler` (public) | typeinfo |
@@ -35,19 +39,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `FCDialogDataHandler::~FCDialogDataHandler()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10064b1d8` | `FCDialogDataHandler::GetEDLGItemUtwobyte(EDLG, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) |
-| `0x10064b218` | `FCDialogDataHandler::SetEDLGItemUtwobyte(EDLG, short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) |
-| `0x10064b25c` | `FCDialogDataHandler::GetEDLGItemTwobyte(EDLG, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) |
-| `0x10064b29c` | `FCDialogDataHandler::SetEDLGItemTwobyte(EDLG, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) |
-| `0x10064b2e0` | `FCDialogDataHandler::SetEDLGItemText(EDLG, short, FinUString const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) |
-| `0x10064b324` | `FCDialogDataHandler::CheckEDLGButton(EDLG, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) |
-| `0x10064b368` | `FCDialogDataHandler::IsCheckboxChecked(EDLG, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) |
-| `0x10064b3a8` | `FCDialogDataHandler::InitEDLGClefFrame(EDLG, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) |
-| `0x10064b3ec` | `FCDialogDataHandler::GetEDLGItemClefFrame(EDLG, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) |
-| `0x10064b42c` | `FCDialogDataHandler::SetEDLGItemClefFrame(EDLG, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `FCDialogDataHandler::~FCDialogDataHandler()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10064b1d8` | `FCDialogDataHandler::GetEDLGItemUtwobyte(EDLG, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064b218` | `FCDialogDataHandler::SetEDLGItemUtwobyte(EDLG, short, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064b25c` | `FCDialogDataHandler::GetEDLGItemTwobyte(EDLG, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064b29c` | `FCDialogDataHandler::SetEDLGItemTwobyte(EDLG, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064b2e0` | `FCDialogDataHandler::SetEDLGItemText(EDLG, short, FinUString const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064b324` | `FCDialogDataHandler::CheckEDLGButton(EDLG, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064b368` | `FCDialogDataHandler::IsCheckboxChecked(EDLG, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064b3a8` | `FCDialogDataHandler::InitEDLGClefFrame(EDLG, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064b3ec` | `FCDialogDataHandler::GetEDLGItemClefFrame(EDLG, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:369` |
+| `0x10064b42c` | `FCDialogDataHandler::SetEDLGItemClefFrame(EDLG, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [369](../../../source-files/369-SPROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:369` |
 
 <a id="header"></a>
 

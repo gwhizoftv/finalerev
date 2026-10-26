@@ -1,10 +1,14 @@
 # `ftool::StaffTool`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 28, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1029146c8`, 74 slots in its first group | decoded vtable |
 | Base classes | `ftool::EditSelectTool` (public) | typeinfo |
@@ -97,37 +101,37 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `ftool::StaffTool::~StaffTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x100414628` | `ftool::StaffTool::DoSingleClick(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x100416d80` | `ftool::StaffTool::DoNonSelectionHandleClick(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../source-files/235-StaffToolUtil.cpp.md) |
-| `0x100ad379c` | `ftool::StaffTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad3870` | `ftool::StaffTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad38ec` | `ftool::StaffTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad3cac` | `ftool::StaffTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad3e38` | `ftool::StaffTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad4614` | `ftool::StaffTool::DoViewPercHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad463c` | `ftool::StaffTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad46e4` | `ftool::StaffTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad4794` | `ftool::StaffTool::DoPostUpdateInactiveHandler()` | method | `unknown_return_t` **slot** | none | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad479c` | `ftool::StaffTool::DoSelectAllHandler()` | method | `unknown_return_t` **slot** | none | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad4804` | `ftool::StaffTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad482c` | `ftool::StaffTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad4858` | `ftool::StaffTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad4f44` | `ftool::StaffTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad5a50` | `ftool::StaffTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad5c08` | `ftool::StaffTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad5c14` | `ftool::StaffTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad5d24` | `ftool::StaffTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad5e1c` | `ftool::StaffTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad5ebc` | `ftool::StaffTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad5f18` | `ftool::StaffTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad5f58` | `ftool::StaffTool::DoClearHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad5f8c` | `ftool::StaffTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad5fec` | `ftool::StaffTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad606c` | `ftool::StaffTool::DoPaletteClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
-| `0x100ad60c0` | `ftool::StaffTool::DoPaletteDoubleClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::StaffTool::~StaffTool()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../THIRD-PARTY.md#finale), [JUCE](../../THIRD-PARTY.md#juce), [TinyXML](../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x100414628` | `ftool::StaffTool::DoSingleClick(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x100416d80` | `ftool::StaffTool::DoNonSelectionHandleClick(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [235](../../source-files/235-StaffToolUtil.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:235` |
+| `0x100ad379c` | `ftool::StaffTool::DoToolInitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad3870` | `ftool::StaffTool::DoToolExitHandler(ftool::TOOL_INIT_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad38ec` | `ftool::StaffTool::DoKeyDownHandler(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad3cac` | `ftool::StaffTool::DoMouseClickHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad3e38` | `ftool::StaffTool::DoRightMouseUpHandler(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad4614` | `ftool::StaffTool::DoViewPercHandler(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad463c` | `ftool::StaffTool::DoPreUpdateHandler(ftool::UPDATE_MODE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad46e4` | `ftool::StaffTool::DoPostUpdateHandler()` | method | `unknown_return_t` **slot** | none | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad4794` | `ftool::StaffTool::DoPostUpdateInactiveHandler()` | method | `unknown_return_t` **slot** | none | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad479c` | `ftool::StaffTool::DoSelectAllHandler()` | method | `unknown_return_t` **slot** | none | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad4804` | `ftool::StaffTool::DoUndoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad482c` | `ftool::StaffTool::DoRedoPrepareHandler(edb::DocUndoInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad4858` | `ftool::StaffTool::DoMenuHandler(TM_MENU_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad4f44` | `ftool::StaffTool::DoAdjustMenusHandler(EMENU const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad5a50` | `ftool::StaffTool::DoMenuGetStateHandler(TM_MENU_GET_STATE_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad5c08` | `ftool::StaffTool::DoSelectItemHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad5c14` | `ftool::StaffTool::DoDragItemPrepareHandler(TM_ITEM_DRAG_BEGIN_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad5d24` | `ftool::StaffTool::DoDragItemHandler(TM_ITEM_DRAG_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad5e1c` | `ftool::StaffTool::DoDragItemDoneHandler(TM_ITEM_DRAG_END_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad5ebc` | `ftool::StaffTool::DoNudgeItemHandler(TM_ITEM_NUDGE_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad5f18` | `ftool::StaffTool::DoDeleteHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad5f58` | `ftool::StaffTool::DoClearHandler(edraw::HitList_Item const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad5f8c` | `ftool::StaffTool::DoItemContextMenuDisplayHandler(TM_ITEM_CONTEXTMENU_DISPLAY_DATA&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad5fec` | `ftool::StaffTool::DoItemContextMenuCommandHandler(TM_ITEM_CONTEXTMENU_COMMAND_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad606c` | `ftool::StaffTool::DoPaletteClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
+| `0x100ad60c0` | `ftool::StaffTool::DoPaletteDoubleClickHandler(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [633](../../source-files/633-StaffTool.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:633` |
 
 <a id="header"></a>
 

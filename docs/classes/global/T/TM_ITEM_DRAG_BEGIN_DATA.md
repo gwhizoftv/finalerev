@@ -1,10 +1,14 @@
 # `TM_ITEM_DRAG_BEGIN_DATA`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 3, method 1, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 88 bytes (allocation) | `operator new(88)` before its constructor |
 | Polymorphic | yes: vtable `0x102910fa8`, 3 slots in its first group | decoded vtable |
 | Base classes | `TM_DATA` (public) | typeinfo |
@@ -26,11 +30,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100a8c540` | `TM_ITEM_DRAG_BEGIN_DATA::~TM_ITEM_DRAG_BEGIN_DATA()` | destructor | none | none | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8c558` | `TM_ITEM_DRAG_BEGIN_DATA::Clone() const` | method | `unknown_return_t` **slot** | none | [616](../../../source-files/616-USTROTS.CPP.md) |
-| `0x100a8c5a0` | `TM_ITEM_DRAG_BEGIN_DATA::TM_ITEM_DRAG_BEGIN_DATA(TM_ITEM_DRAG_BEGIN_DATA const&)` | constructor | none | `a1` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100a8c540` | `TM_ITEM_DRAG_BEGIN_DATA::~TM_ITEM_DRAG_BEGIN_DATA()` | destructor | none | none | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8c558` | `TM_ITEM_DRAG_BEGIN_DATA::Clone() const` | method | `unknown_return_t` **slot** | none | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
+| `0x100a8c5a0` | `TM_ITEM_DRAG_BEGIN_DATA::TM_ITEM_DRAG_BEGIN_DATA(TM_ITEM_DRAG_BEGIN_DATA const&)` | constructor | none | `a1` **slots** | [616](../../../source-files/616-USTROTS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:616` |
 
 <a id="header"></a>
 

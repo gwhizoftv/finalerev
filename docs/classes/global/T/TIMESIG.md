@@ -1,10 +1,14 @@
 # `TIMESIG`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 30, constructor 7 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 6 bytes (layout) | Objective-C type encoding ([record layout](../../../source-files/record-layouts.md#layout-TIMESIG)) |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -26,45 +30,45 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10070fe40` | `TIMESIG::SetTimeSig(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070fea4` | `TIMESIG::TIMESIG(short)` | constructor | none | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070fed0` | `TIMESIG::TIMESIG(MSPEC const&)` | constructor | none | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070ff04` | `TIMESIG::SetTimeSig(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070ffc0` | `TIMESIG::TIMESIG(short, short)` | constructor | none | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10070ffec` | `TIMESIG::SetTimeSig(short, short, MSPEC const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100710088` | `TIMESIG::TIMESIG(short, short, MSPEC const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x1007100b4` | `TIMESIG::SetTimeSig(short, short, StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100710124` | `TIMESIG::TIMESIG(short, short, StaffSpec const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100710150` | `TIMESIG::SetTimeSig(short, short, MSPEC const&, StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x1007101b8` | `TIMESIG::TIMESIG(short, short, MSPEC const&, StaffSpec const&)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x1007101e4` | `TIMESIG::SetTimeSig(StdTimeSigType)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100710700` | `TIMESIG::TIMESIG(StdTimeSigType)` | constructor | none | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100710830` | `TIMESIG::GetBeatStart(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100710894` | `TIMESIG::GetBeatDuration(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100710abc` | `TIMESIG::CountBeats() const` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100710bdc` | `TIMESIG::CountBeatDivisions(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100710d7c` | `TIMESIG::GetBeatDivisionStart(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711184` | `TIMESIG::CalcTotalDuration() const` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711380` | `TIMESIG::FindBeat(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711458` | `TIMESIG::FindBeatDivision(short, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x1007114ec` | `TIMESIG::SetTimeSig(short, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711514` | `TIMESIG::SetDispTimeSig(short, short, bool, bool, bool, TIMESIG_STYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x10071154c` | `TIMESIG::SetDispTimeSig(StdTimeSigType)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711600` | `TIMESIG::SetAbbrv()` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x1007118e4` | `TIMESIG::DeepCopyTimeSig(TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711a04` | `TIMESIG::DeleteTimeSig()` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711a64` | `TIMESIG::SetDispTimeSig(MSPEC const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711a98` | `TIMESIG::SetDispTimeSig(short, short, MSPEC const&, StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711b14` | `TIMESIG::GetNormalTimeSigValues(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711b84` | `TIMESIG::GetNormalLower(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711c1c` | `TIMESIG::BPMToRTURatio(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711c78` | `TIMESIG::BPMValueToRTURatio(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711cd0` | `TIMESIG::RTURatioToBPMValue(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711d48` | `TIMESIG::RTURatioToBPMDouble(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100711d9c` | `TIMESIG::IsCompound() const` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) |
-| `0x100788994` | `TIMESIG::DrawTimeSig(short, short, bool, int, int, bool, short, int, int, Efix32BoundRect*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10070fe40` | `TIMESIG::SetTimeSig(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070fea4` | `TIMESIG::TIMESIG(short)` | constructor | none | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070fed0` | `TIMESIG::TIMESIG(MSPEC const&)` | constructor | none | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070ff04` | `TIMESIG::SetTimeSig(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070ffc0` | `TIMESIG::TIMESIG(short, short)` | constructor | none | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10070ffec` | `TIMESIG::SetTimeSig(short, short, MSPEC const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100710088` | `TIMESIG::TIMESIG(short, short, MSPEC const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x1007100b4` | `TIMESIG::SetTimeSig(short, short, StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100710124` | `TIMESIG::TIMESIG(short, short, StaffSpec const&)` | constructor | none | `a1`, `a2`, `a3` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100710150` | `TIMESIG::SetTimeSig(short, short, MSPEC const&, StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x1007101b8` | `TIMESIG::TIMESIG(short, short, MSPEC const&, StaffSpec const&)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x1007101e4` | `TIMESIG::SetTimeSig(StdTimeSigType)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100710700` | `TIMESIG::TIMESIG(StdTimeSigType)` | constructor | none | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100710830` | `TIMESIG::GetBeatStart(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100710894` | `TIMESIG::GetBeatDuration(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100710abc` | `TIMESIG::CountBeats() const` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100710bdc` | `TIMESIG::CountBeatDivisions(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100710d7c` | `TIMESIG::GetBeatDivisionStart(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711184` | `TIMESIG::CalcTotalDuration() const` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711380` | `TIMESIG::FindBeat(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711458` | `TIMESIG::FindBeatDivision(short, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x1007114ec` | `TIMESIG::SetTimeSig(short, short, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711514` | `TIMESIG::SetDispTimeSig(short, short, bool, bool, bool, TIMESIG_STYLE)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x10071154c` | `TIMESIG::SetDispTimeSig(StdTimeSigType)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711600` | `TIMESIG::SetAbbrv()` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x1007118e4` | `TIMESIG::DeepCopyTimeSig(TIMESIG const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711a04` | `TIMESIG::DeleteTimeSig()` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711a64` | `TIMESIG::SetDispTimeSig(MSPEC const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711a98` | `TIMESIG::SetDispTimeSig(short, short, MSPEC const&, StaffSpec const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711b14` | `TIMESIG::GetNormalTimeSigValues(short&, short&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711b84` | `TIMESIG::GetNormalLower(short, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711c1c` | `TIMESIG::BPMToRTURatio(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711c78` | `TIMESIG::BPMValueToRTURatio(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711cd0` | `TIMESIG::RTURatioToBPMValue(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711d48` | `TIMESIG::RTURatioToBPMDouble(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100711d9c` | `TIMESIG::IsCompound() const` | method | `unknown_return_t` **slot** | none | [424](../../../source-files/424-VirtualInstrumentCommon.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:424` |
+| `0x100788994` | `TIMESIG::DrawTimeSig(short, short, bool, int, int, bool, short, int, int, Efix32BoundRect*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10` **slots** | [457](../../../source-files/457-DRAWKEY.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:457` |
 
 <a id="header"></a>
 

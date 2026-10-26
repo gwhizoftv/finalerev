@@ -1,10 +1,14 @@
 # `fcdlg::FCPianoBracesFrame`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 3 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 16 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,11 +29,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100150200` | `fcdlg::FCPianoBracesFrame::PianoBracesFrameProc(ECNTL, unsigned int, long, long, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x100150668` | `fcdlg::FCPianoBracesFrame::PianoBracesShapeCallBack(EGraphicsPath const&, short, short, short, int, int, int, int, EROTATION const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
-| `0x10015070c` | `fcdlg::FCPianoBracesFrame::RedrawPianoBrace(ECNTL, bool, fcdlg::PianoBracesData*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100150200` | `fcdlg::FCPianoBracesFrame::PianoBracesFrameProc(ECNTL, unsigned int, long, long, void*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:73` |
+| `0x100150668` | `fcdlg::FCPianoBracesFrame::PianoBracesShapeCallBack(EGraphicsPath const&, short, short, short, int, int, int, int, EROTATION const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:73` |
+| `0x10015070c` | `fcdlg::FCPianoBracesFrame::RedrawPianoBrace(ECNTL, bool, fcdlg::PianoBracesData*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [73](../../source-files/073-TextRepeatTextMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:73` |
 
 <a id="header"></a>
 

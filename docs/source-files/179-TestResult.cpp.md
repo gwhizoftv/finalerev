@@ -1,5 +1,7 @@
 # TestResult.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 179 of 635 · previous: [LockMeasMarkup.cpp](178-LockMeasMarkup.cpp.md) · next: [HumanPlaybackWrapper.cpp](180-HumanPlaybackWrapper.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 13 (13 names) |
 | Static initializer | `__GLOBAL__sub_I_TestResult.cpp` at `0x10032e880`, 68 bytes |
 | Types | static initializer 1, constructor 2, destructor 2, method 8 |
+| Origins (including cold parts) | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) 13 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 12, file-local 1 |
 | Main owners | `TestResult` 12, (unqualified) 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,21 +26,21 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10032e060` | 264 | constructor | hidden | `TestResult::TestResult()` | none (constructor) | none |
-| `0x10032e168` | 4 | constructor | hidden | `TestResult::TestResult()` | none (constructor) | none |
-| `0x10032e16c` | 16 | method | hidden | `TestResult::testsStarted()` | — | none |
-| `0x10032e17c` | 12 | method | hidden | `TestResult::ResetForNextTest()` | — | none |
-| `0x10032e188` | 228 | method | hidden | `TestResult::recordResult(ahLibFConv::CharString const&)` | — | 1. `ahLibFConv::CharString const&` |
-| `0x10032e26c` | 216 | method | hidden | `TestResult::recordSuccess(ahLibFConv::CharString const&)` | — | 1. `ahLibFConv::CharString const&` |
-| `0x10032e344` | 292 | method | hidden | `TestResult::addFailure(Failure const&)` | — | 1. `Failure const&` |
-| `0x10032e468` | 872 | method | hidden | `TestResult::testsEnded()` | — | none |
-| `0x10032e7d0` | 76 | destructor | hidden | `TestResult::~TestResult()` | none (destructor) | none |
-| `0x10032e81c` | 76 | destructor | hidden | `TestResult::~TestResult()` | none (destructor) | none |
-| `0x10032e868` | 8 | method | hidden | `TestResult::GetFailureCount()` | — | none |
-| `0x10032e870` | 16 | method | hidden | `TestResult::incrementTestCount()` | — | none |
-| `0x10032e880` | 68 | static initializer | file-local | `__GLOBAL__sub_I_TestResult.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10032e060` | 264 | constructor | hidden | `TestResult::TestResult()` | none (constructor) | none | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e168` | 4 | constructor | hidden | `TestResult::TestResult()` | none (constructor) | none | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e16c` | 16 | method | hidden | `TestResult::testsStarted()` | — | none | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e17c` | 12 | method | hidden | `TestResult::ResetForNextTest()` | — | none | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e188` | 228 | method | hidden | `TestResult::recordResult(ahLibFConv::CharString const&)` | — | 1. `ahLibFConv::CharString const&` | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e26c` | 216 | method | hidden | `TestResult::recordSuccess(ahLibFConv::CharString const&)` | — | 1. `ahLibFConv::CharString const&` | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e344` | 292 | method | hidden | `TestResult::addFailure(Failure const&)` | — | 1. `Failure const&` | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e468` | 872 | method | hidden | `TestResult::testsEnded()` | — | none | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e7d0` | 76 | destructor | hidden | `TestResult::~TestResult()` | none (destructor) | none | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e81c` | 76 | destructor | hidden | `TestResult::~TestResult()` | none (destructor) | none | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e868` | 8 | method | hidden | `TestResult::GetFailureCount()` | — | none | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e870` | 16 | method | hidden | `TestResult::incrementTestCount()` | — | none | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x10032e880` | 68 | static initializer | file-local | `__GLOBAL__sub_I_TestResult.cpp` | `void` | none | [CppUnitLite framework](../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
 
 ## Data in binary order
 

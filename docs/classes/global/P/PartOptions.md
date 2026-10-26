@@ -1,10 +1,14 @@
 # `PartOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 20 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 8 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -27,28 +31,28 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100403634` | `PartOptions::Load()` | method | `unknown_return_t` **slot** | none | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403678` | `PartOptions::Reset()` | method | `unknown_return_t` **slot** | none | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x1004036d0` | `PartOptions::Save() const` | method | `unknown_return_t` **slot** | none | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x10040371c` | `PartOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403814` | `PartOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403944` | `PartOptions::GetPartExtractMode() const` | method | `unknown_return_t` **slot** | none | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403954` | `PartOptions::SetPartExtractMode(PartExtractMode)` | method | `unknown_return_t` **slot** | `a1` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403968` | `PartOptions::PartExtractModeToIUList(PartExtractMode)` | method | `unknown_return_t` **slot** | `a1` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403978` | `PartOptions::GetViewStyleIUlist(ViewStyle const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x1004039e4` | `PartOptions::GetCurrentViewStyleIUlist() const` | method | `unknown_return_t` **slot** | none | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403a40` | `PartOptions::ExistPartOptionsPart(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403a54` | `PartOptions::GetPartOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403a98` | `PartOptions::SetShowTransposed(PartOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403aa4` | `PartOptions::SetScrollViewStyleIUList(PartOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403ad0` | `PartOptions::SetStudioViewStyleIUList(PartOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403afc` | `PartOptions::SetPageViewStyleIUList(PartOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403b28` | `PartOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403d0c` | `PartOptions::CreatePartOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403ea8` | `PartOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) |
-| `0x100403f0c` | `PartOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100403634` | `PartOptions::Load()` | method | `unknown_return_t` **slot** | none | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403678` | `PartOptions::Reset()` | method | `unknown_return_t` **slot** | none | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x1004036d0` | `PartOptions::Save() const` | method | `unknown_return_t` **slot** | none | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x10040371c` | `PartOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403814` | `PartOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403944` | `PartOptions::GetPartExtractMode() const` | method | `unknown_return_t` **slot** | none | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403954` | `PartOptions::SetPartExtractMode(PartExtractMode)` | method | `unknown_return_t` **slot** | `a1` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403968` | `PartOptions::PartExtractModeToIUList(PartExtractMode)` | method | `unknown_return_t` **slot** | `a1` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403978` | `PartOptions::GetViewStyleIUlist(ViewStyle const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x1004039e4` | `PartOptions::GetCurrentViewStyleIUlist() const` | method | `unknown_return_t` **slot** | none | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403a40` | `PartOptions::ExistPartOptionsPart(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403a54` | `PartOptions::GetPartOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403a98` | `PartOptions::SetShowTransposed(PartOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403aa4` | `PartOptions::SetScrollViewStyleIUList(PartOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403ad0` | `PartOptions::SetStudioViewStyleIUList(PartOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403afc` | `PartOptions::SetPageViewStyleIUList(PartOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403b28` | `PartOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403d0c` | `PartOptions::CreatePartOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403ea8` | `PartOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
+| `0x100403f0c` | `PartOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [230](../../../source-files/230-PartOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:230` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `egraf::DLDATA_POLYLINE`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, constructor 2, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 104 bytes (allocation) | `operator new(104)` before its constructor |
 | Polymorphic | yes: vtable `0x1028fec48`, 6 slots in its first group | decoded vtable |
 | Base classes | `egraf::DLDATA` (public) | typeinfo |
@@ -44,15 +48,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10011be58` | `egraf::DLDATA_POLYLINE::DLDATA_POLYLINE(FinVector<DPOINT> const&, EPEN const&)` | constructor | none | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) |
-| `0x10079bbac` | `egraf::DLDATA_POLYLINE::DLDATA_POLYLINE(egraf::DLDATA_POLYLINE const&)` | constructor | none | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079bc54` | `egraf::DLDATA_POLYLINE::PlayObject(egraf::EGraphicsContextHard&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079bc94` | `egraf::DLDATA_POLYLINE::OffsetObject(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079cfc4` | `egraf::DLDATA_POLYLINE::LogDispListInfo(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079e478` | `egraf::DLDATA_POLYLINE::~DLDATA_POLYLINE()` | destructor | none | none | [460](../../source-files/460-PLROTS.CPP.md) |
-| `0x10079e510` | `egraf::DLDATA_POLYLINE::Clone() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10011be58` | `egraf::DLDATA_POLYLINE::DLDATA_POLYLINE(FinVector<DPOINT> const&, EPEN const&)` | constructor | none | `a1`, `a2` **slots** | [66](../../source-files/066-HardwareRoutines.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:66` |
+| `0x10079bbac` | `egraf::DLDATA_POLYLINE::DLDATA_POLYLINE(egraf::DLDATA_POLYLINE const&)` | constructor | none | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079bc54` | `egraf::DLDATA_POLYLINE::PlayObject(egraf::EGraphicsContextHard&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079bc94` | `egraf::DLDATA_POLYLINE::OffsetObject(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079cfc4` | `egraf::DLDATA_POLYLINE::LogDispListInfo(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079e478` | `egraf::DLDATA_POLYLINE::~DLDATA_POLYLINE()` | destructor | none | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
+| `0x10079e510` | `egraf::DLDATA_POLYLINE::Clone() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:460` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `fcdlg::HPCustomStyleDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 6, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028f5e20`, 77 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::HumanPlaybackStyleBase` (public) | typeinfo |
@@ -100,16 +104,16 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006482c8` | `fcdlg::HPCustomStyleDlg::~HPCustomStyleDlg()` | destructor | none | none | [367](../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x1006482cc` | `fcdlg::HPCustomStyleDlg::HPCustomStyleDlg(EWND)` | constructor | none | `a1` **slots** | [367](../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100648340` | `fcdlg::HPCustomStyleDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [367](../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x1006483c8` | `fcdlg::HPCustomStyleDlg::CopyPreset()` | method | `unknown_return_t` **slot** | none | [367](../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x100648454` | `fcdlg::HPCustomStyleDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [367](../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x1006484f0` | `fcdlg::HPCustomStyleDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [367](../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x1006485d4` | `fcdlg::HPCustomStyleDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [367](../../source-files/367-HumanPlaybackUI.cpp.md) |
-| `0x1006485d8` | `fcdlg::HPCustomStyleDlg::UpdateCustomHP()` | method | `unknown_return_t` **slot** | none | [367](../../source-files/367-HumanPlaybackUI.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006482c8` | `fcdlg::HPCustomStyleDlg::~HPCustomStyleDlg()` | destructor | none | none | [367](../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x1006482cc` | `fcdlg::HPCustomStyleDlg::HPCustomStyleDlg(EWND)` | constructor | none | `a1` **slots** | [367](../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100648340` | `fcdlg::HPCustomStyleDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [367](../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x1006483c8` | `fcdlg::HPCustomStyleDlg::CopyPreset()` | method | `unknown_return_t` **slot** | none | [367](../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x100648454` | `fcdlg::HPCustomStyleDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [367](../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x1006484f0` | `fcdlg::HPCustomStyleDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [367](../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x1006485d4` | `fcdlg::HPCustomStyleDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [367](../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:367` |
+| `0x1006485d8` | `fcdlg::HPCustomStyleDlg::UpdateCustomHP()` | method | `unknown_return_t` **slot** | none | [367](../../source-files/367-HumanPlaybackUI.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:367` |
 
 <a id="header"></a>
 

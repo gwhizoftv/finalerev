@@ -1,10 +1,14 @@
 # `ShowStaffList`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 34, constructor 3, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 144 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -32,45 +36,45 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10059231c` | `ShowStaffList::ShowStaffList(STAFFLIST_TYPE)` | constructor | none | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100592378` | `ShowStaffList::ShowStaffList(STAFFLIST_TYPE, short, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x10059245c` | `ShowStaffList::LoadShowStaffList(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100592538` | `ShowStaffList::operator=(ShowStaffList const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x1005925b0` | `ShowStaffList::LoadListForTag(short, FinVector<short>&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100592730` | `ShowStaffList::LoadName(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x1005927a0` | `ShowStaffList::SaveShowStaffList(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100592910` | `ShowStaffList::NewShowStaffList(STAFFLIST_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100592948` | `ShowStaffList::FindOrCreateStaffList(bool, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100592ca4` | `ShowStaffList::SweepShowStaffList(STAFFLIST_TYPE, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100592d10` | `ShowStaffList::Equivalent(ShowStaffList const&, ShowStaffList const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100592e1c` | `ShowStaffList::Clear()` | method | `unknown_return_t` **slot** | none | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100592e90` | `ShowStaffList::FindTopInstScore(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100592fe0` | `ShowStaffList::FindTopInstPart(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x1005930f4` | `ShowStaffList::AddListElement(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x10059317c` | `ShowStaffList::AdjustShowStaffList(unsigned short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100593214` | `ShowStaffList::AdjustList(FinVector<short>&, unsigned short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x10059335c` | `ShowStaffList::CopyPartsListToScoreList()` | method | `unknown_return_t` **slot** | none | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x1005933b0` | `ShowStaffList::SimpleSearchStaffList(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100593424` | `ShowStaffList::IsAllStaves(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x1005934d8` | `ShowStaffList::HandleNewStaffForMarkings(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x1005936d4` | `ShowStaffList::GetListPtr(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100593744` | `ShowStaffList::SearchStaffList(short, short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100593850` | `ShowStaffList::SearchScorePartsStaffLists(short, short, short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100593a30` | `ShowStaffList::IsListEmpty() const` | method | `unknown_return_t` **slot** | none | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100593a80` | `ShowStaffList::DeleteShowStaffList(STAFFLIST_TYPE, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x100593b0c` | `ShowStaffList::ExistShowStaffList(STAFFLIST_TYPE, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) |
-| `0x10077c358` | `ShowStaffList::GetMarkupTagName(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) |
-| `0x10077c3c0` | `ShowStaffList::GetShowStaffListSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) |
-| `0x10077c404` | `ShowStaffList::SetName(ShowStaffList&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) |
-| `0x10077c468` | `ShowStaffList::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) |
-| `0x10077c544` | `ShowStaffList::CreateShowStaffList_Category(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) |
-| `0x10077c554` | `ShowStaffList::CreateShowStaffList(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) |
-| `0x10077c754` | `ShowStaffList::CreateShowStaffList_Repeat(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) |
-| `0x10077c764` | `ShowStaffList::CreateShowStaffList_StaffAssign(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) |
-| `0x10077c774` | `ShowStaffList::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) |
-| `0x10077c894` | `ShowStaffList::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10059231c` | `ShowStaffList::ShowStaffList(STAFFLIST_TYPE)` | constructor | none | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100592378` | `ShowStaffList::ShowStaffList(STAFFLIST_TYPE, short, bool)` | constructor | none | `a1`, `a2`, `a3` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x10059245c` | `ShowStaffList::LoadShowStaffList(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100592538` | `ShowStaffList::operator=(ShowStaffList const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x1005925b0` | `ShowStaffList::LoadListForTag(short, FinVector<short>&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100592730` | `ShowStaffList::LoadName(short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x1005927a0` | `ShowStaffList::SaveShowStaffList(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100592910` | `ShowStaffList::NewShowStaffList(STAFFLIST_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100592948` | `ShowStaffList::FindOrCreateStaffList(bool, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100592ca4` | `ShowStaffList::SweepShowStaffList(STAFFLIST_TYPE, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100592d10` | `ShowStaffList::Equivalent(ShowStaffList const&, ShowStaffList const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100592e1c` | `ShowStaffList::Clear()` | method | `unknown_return_t` **slot** | none | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100592e90` | `ShowStaffList::FindTopInstScore(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100592fe0` | `ShowStaffList::FindTopInstPart(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x1005930f4` | `ShowStaffList::AddListElement(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x10059317c` | `ShowStaffList::AdjustShowStaffList(unsigned short, unsigned short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100593214` | `ShowStaffList::AdjustList(FinVector<short>&, unsigned short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x10059335c` | `ShowStaffList::CopyPartsListToScoreList()` | method | `unknown_return_t` **slot** | none | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x1005933b0` | `ShowStaffList::SimpleSearchStaffList(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100593424` | `ShowStaffList::IsAllStaves(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x1005934d8` | `ShowStaffList::HandleNewStaffForMarkings(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x1005936d4` | `ShowStaffList::GetListPtr(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100593744` | `ShowStaffList::SearchStaffList(short, short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100593850` | `ShowStaffList::SearchScorePartsStaffLists(short, short, short, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100593a30` | `ShowStaffList::IsListEmpty() const` | method | `unknown_return_t` **slot** | none | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100593a80` | `ShowStaffList::DeleteShowStaffList(STAFFLIST_TYPE, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x100593b0c` | `ShowStaffList::ExistShowStaffList(STAFFLIST_TYPE, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [320](../../../source-files/320-SERCHIL.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:320` |
+| `0x10077c358` | `ShowStaffList::GetMarkupTagName(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:454` |
+| `0x10077c3c0` | `ShowStaffList::GetShowStaffListSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:454` |
+| `0x10077c404` | `ShowStaffList::SetName(ShowStaffList&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:454` |
+| `0x10077c468` | `ShowStaffList::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:454` |
+| `0x10077c544` | `ShowStaffList::CreateShowStaffList_Category(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:454` |
+| `0x10077c554` | `ShowStaffList::CreateShowStaffList(short, MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:454` |
+| `0x10077c754` | `ShowStaffList::CreateShowStaffList_Repeat(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:454` |
+| `0x10077c764` | `ShowStaffList::CreateShowStaffList_StaffAssign(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:454` |
+| `0x10077c774` | `ShowStaffList::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:454` |
+| `0x10077c894` | `ShowStaffList::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [454](../../../source-files/454-ShowStaffListMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:454` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `ChordSuffix`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 51, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 24 bytes (exact) | `std::vector<ChordSuffix>` holds `SIZE_MAX / 24` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -34,61 +38,61 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100448ce4` | `ChordSuffix::DrawChordSuffixChar(int, int, bool, int*, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) |
-| `0x10087d5e8` | `ChordSuffix::GetChordSuffixSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087d62c` | `ChordSuffix::SetSuffix(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087d668` | `ChordSuffix::SetFontID(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087d6a0` | `ChordSuffix::SetFontSize(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087d6d8` | `ChordSuffix::SetEfx(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087d708` | `ChordSuffix::SetXdisp(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087d734` | `ChordSuffix::SetYdisp(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087d760` | `ChordSuffix::SetIsNumber(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087d770` | `ChordSuffix::SetPrefix(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087d7ec` | `ChordSuffix::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087db20` | `ChordSuffix::CreateChordSuffix(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087dc74` | `ChordSuffix::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x10087dd00` | `ChordSuffix::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) |
-| `0x100ad0700` | `ChordSuffix::LoadChordSuffix(short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0764` | `ChordSuffix::ChordSuffix(short, short)` | constructor | none | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad07b4` | `ChordSuffix::SaveChordSuffix(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad07d8` | `ChordSuffix::CreateChordSuffix(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0810` | `ChordSuffix::ExistChordSuffix(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad082c` | `ChordSuffix::GetNewChordSuffixID()` | method | `unknown_return_t` **slot** | none | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0854` | `ChordSuffix::HighestChordSuffixID()` | method | `unknown_return_t` **slot** | none | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0880` | `ChordSuffix::DeleteChordSuffix(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0894` | `ChordSuffix::DeleteChordSuffix(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad08b4` | `ChordSuffix::SweepChordSuffix(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0910` | `ChordSuffix::SweepChordSuffix(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad09a4` | `ChordSuffix::SweepChordSuffixBack(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0a34` | `ChordSuffix::DeleteChordSuffixLibraryElementAndClose(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0ac8` | `ChordSuffix::ModifyLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0b80` | `ChordSuffix::MoveChordSuffix(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0be0` | `ChordSuffix::CopyChordSuffix(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0c40` | `ChordSuffix::DuplicateChordSuffix(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0c84` | `ChordSuffix::SwapChordSuffix(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0d10` | `ChordSuffix::ReplaceLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad0dc4` | `ChordSuffix::IsEquivalent(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad105c` | `ChordSuffix::SearchLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad1114` | `ChordSuffix::CanDeleteLibAssign()` | method | `unknown_return_t` **slot** | none | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad111c` | `ChordSuffix::DeleteLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad11c4` | `ChordSuffix::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad12a4` | `ChordSuffix::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad1324` | `ChordSuffix::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad13b4` | `ChordSuffix::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad1484` | `ChordSuffix::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad1590` | `ChordSuffix::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad16b4` | `ChordSuffix::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad17d8` | `ChordSuffix::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad18dc` | `ChordSuffix::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad1c04` | `ChordSuffix::ChordSuffix(ChordSuffix_PreFin2012b37 const&)` | constructor | none | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad1c4c` | `ChordSuffix::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad1de4` | `ChordSuffix::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad1f3c` | `ChordSuffix::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad1fe4` | `ChordSuffix::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad204c` | `ChordSuffix::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
-| `0x100ad20b0` | `ChordSuffix::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100448ce4` | `ChordSuffix::DrawChordSuffixChar(int, int, bool, int*, bool, bool) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [254](../../../source-files/254-PanBehavior.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:254` |
+| `0x10087d5e8` | `ChordSuffix::GetChordSuffixSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087d62c` | `ChordSuffix::SetSuffix(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087d668` | `ChordSuffix::SetFontID(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087d6a0` | `ChordSuffix::SetFontSize(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087d6d8` | `ChordSuffix::SetEfx(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087d708` | `ChordSuffix::SetXdisp(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087d734` | `ChordSuffix::SetYdisp(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087d760` | `ChordSuffix::SetIsNumber(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087d770` | `ChordSuffix::SetPrefix(ChordSuffix&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087d7ec` | `ChordSuffix::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087db20` | `ChordSuffix::CreateChordSuffix(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087dc74` | `ChordSuffix::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x10087dd00` | `ChordSuffix::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [521](../../../source-files/521-ChordSuffixMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:521` |
+| `0x100ad0700` | `ChordSuffix::LoadChordSuffix(short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0764` | `ChordSuffix::ChordSuffix(short, short)` | constructor | none | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad07b4` | `ChordSuffix::SaveChordSuffix(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad07d8` | `ChordSuffix::CreateChordSuffix(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0810` | `ChordSuffix::ExistChordSuffix(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad082c` | `ChordSuffix::GetNewChordSuffixID()` | method | `unknown_return_t` **slot** | none | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0854` | `ChordSuffix::HighestChordSuffixID()` | method | `unknown_return_t` **slot** | none | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0880` | `ChordSuffix::DeleteChordSuffix(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0894` | `ChordSuffix::DeleteChordSuffix(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad08b4` | `ChordSuffix::SweepChordSuffix(short&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0910` | `ChordSuffix::SweepChordSuffix(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad09a4` | `ChordSuffix::SweepChordSuffixBack(short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0a34` | `ChordSuffix::DeleteChordSuffixLibraryElementAndClose(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0ac8` | `ChordSuffix::ModifyLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0b80` | `ChordSuffix::MoveChordSuffix(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0be0` | `ChordSuffix::CopyChordSuffix(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0c40` | `ChordSuffix::DuplicateChordSuffix(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0c84` | `ChordSuffix::SwapChordSuffix(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0d10` | `ChordSuffix::ReplaceLibAssign(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad0dc4` | `ChordSuffix::IsEquivalent(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad105c` | `ChordSuffix::SearchLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad1114` | `ChordSuffix::CanDeleteLibAssign()` | method | `unknown_return_t` **slot** | none | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad111c` | `ChordSuffix::DeleteLibAssign(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad11c4` | `ChordSuffix::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad12a4` | `ChordSuffix::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad1324` | `ChordSuffix::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad13b4` | `ChordSuffix::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad1484` | `ChordSuffix::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad1590` | `ChordSuffix::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad16b4` | `ChordSuffix::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad17d8` | `ChordSuffix::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad18dc` | `ChordSuffix::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad1c04` | `ChordSuffix::ChordSuffix(ChordSuffix_PreFin2012b37 const&)` | constructor | none | `a1` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad1c4c` | `ChordSuffix::FX_LoadEData(EDataID const&, void*, int const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad1de4` | `ChordSuffix::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad1f3c` | `ChordSuffix::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad1fe4` | `ChordSuffix::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad204c` | `ChordSuffix::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
+| `0x100ad20b0` | `ChordSuffix::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [631](../../../source-files/631-StaffSizeMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:631` |
 
 ## Static members
 

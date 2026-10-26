@@ -1,10 +1,14 @@
 # `fcdlg::FCSelectPartsDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2, constructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 204 bytes | |
 | Polymorphic | yes: vtable `0x1028d6428`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -109,14 +113,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001760e4` | `fcdlg::FCSelectPartsDlg::~FCSelectPartsDlg()` | destructor | none | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x100176314` | `fcdlg::FCSelectPartsDlg::FCSelectPartsDlg(EWND)` | constructor | none | `a1` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001763f8` | `fcdlg::FCSelectPartsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x100176430` | `fcdlg::FCSelectPartsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x100176490` | `fcdlg::FCSelectPartsDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) |
-| `0x1001764fc` | `fcdlg::FCSelectPartsDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001760e4` | `fcdlg::FCSelectPartsDlg::~FCSelectPartsDlg()` | destructor | none | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100176314` | `fcdlg::FCSelectPartsDlg::FCSelectPartsDlg(EWND)` | constructor | none | `a1` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x1001763f8` | `fcdlg::FCSelectPartsDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100176430` | `fcdlg::FCSelectPartsDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x100176490` | `fcdlg::FCSelectPartsDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
+| `0x1001764fc` | `fcdlg::FCSelectPartsDlg::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [82](../../source-files/082-PartFormatting.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:82` |
 
 <a id="header"></a>
 

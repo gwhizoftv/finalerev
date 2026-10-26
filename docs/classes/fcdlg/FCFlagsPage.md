@@ -1,10 +1,14 @@
 # `fcdlg::FCFlagsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x1028e0760`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -115,25 +119,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002ee990` | `fcdlg::FCFlagsPage::FCFlagsPage()` | constructor | none | none | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002eea0c` | `fcdlg::FCFlagsPage::~FCFlagsPage()` | destructor | none | none | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002eea5c` | `fcdlg::FCFlagsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002eea60` | `fcdlg::FCFlagsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002eeb58` | `fcdlg::FCFlagsPage::OnChangeFlagsPosCombo()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002eec14` | `fcdlg::FCFlagsPage::OnFlagsCharsSelect()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002eed7c` | `fcdlg::FCFlagsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002eed80` | `fcdlg::FCFlagsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002eede4` | `fcdlg::FCFlagsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002eee08` | `fcdlg::FCFlagsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002eef2c` | `fcdlg::FCFlagsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002eef44` | `fcdlg::FCFlagsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002eefc0` | `fcdlg::FCFlagsPage::savePositionData()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002ef0bc` | `fcdlg::FCFlagsPage::displayPositionData()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002ef1d8` | `fcdlg::FCFlagsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002ef200` | `fcdlg::FCFlagsPage::LoadMusicSymbols()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) |
-| `0x1002ef2c4` | `fcdlg::FCFlagsPage::SaveMusicSymbols()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002ee990` | `fcdlg::FCFlagsPage::FCFlagsPage()` | constructor | none | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eea0c` | `fcdlg::FCFlagsPage::~FCFlagsPage()` | destructor | none | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eea5c` | `fcdlg::FCFlagsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eea60` | `fcdlg::FCFlagsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eeb58` | `fcdlg::FCFlagsPage::OnChangeFlagsPosCombo()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eec14` | `fcdlg::FCFlagsPage::OnFlagsCharsSelect()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eed7c` | `fcdlg::FCFlagsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eed80` | `fcdlg::FCFlagsPage::SaveSettings()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eede4` | `fcdlg::FCFlagsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eee08` | `fcdlg::FCFlagsPage::InstallSettings()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eef2c` | `fcdlg::FCFlagsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eef44` | `fcdlg::FCFlagsPage::ExtractSettings()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002eefc0` | `fcdlg::FCFlagsPage::savePositionData()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002ef0bc` | `fcdlg::FCFlagsPage::displayPositionData()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002ef1d8` | `fcdlg::FCFlagsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002ef200` | `fcdlg::FCFlagsPage::LoadMusicSymbols()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
+| `0x1002ef2c4` | `fcdlg::FCFlagsPage::SaveMusicSymbols()` | method | `unknown_return_t` **slot** | none | [163](../../source-files/163-FlagsPage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:163` |
 
 ## Static members
 

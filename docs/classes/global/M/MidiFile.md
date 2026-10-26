@@ -1,10 +1,14 @@
 # `MidiFile`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 36, constructor 3, destructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 133 bytes | |
 | Polymorphic | yes: vtable `0x1028ef078`, 23 slots in its first group | decoded vtable |
 | Base classes | `ENIGMAFILE` (public) | typeinfo |
@@ -58,47 +62,47 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10017a180` | `MidiFile::IsNewDocument() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017a180` | `MidiFile::SlotInRange(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10034e27c` | `MidiFile::TranscribeMidiToNewFileDlg(EWND, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [191](../../../source-files/191-TMOPTDLG.CPP.md) |
-| `0x100507a28` | `MidiFile::GetFinTrackStart(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x100507a48` | `MidiFile::PositionMIDIFile(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x100507af0` | `MidiFile::FetchMIDIFileEvent(int*, unsigned char*, unsigned char*, bool, bool, bool, unsigned char const*, bool*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x100508120` | `MidiFile::MidiFile()` | constructor | none | none | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050819c` | `MidiFile::MidiFile(ENIGMAFILE const&)` | constructor | none | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050821c` | `MidiFile::~MidiFile()` | destructor | none | none | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050827c` | `MidiFile::ReadMidiFile()` | method | `unknown_return_t` **slot** | none | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x100508468` | `MidiFile::FetchMidiFileHeader()` | method | `unknown_return_t` **slot** | none | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x100508724` | `MidiFile::AutoSetupTracks(short, bool, AUTO_SETUP_PERCUSSION const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x100508b14` | `MidiFile::LockMTrkSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x100508b34` | `MidiFile::transcribe_file(EKeySig&, TIMESIG&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050a11c` | `MidiFile::SweepForTimeSigs(int, TIMESIG&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050a2ec` | `MidiFile::SweepForKeySigs(EDLG, int, short&, bool, short, EKeySig const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050a6b8` | `MidiFile::SweepForBookmarks(int, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050a8a8` | `MidiFile::SweepForTempo(int, int, int&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050aa94` | `MidiFile::SweepForExpressions(int, int, MIDI_TRKSLOT const*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050acf8` | `MidiFile::SweepForLyrics(int, int, MIDI_TRKSLOT const*, FinVector<LYRICINFO>&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050b16c` | `MidiFile::SweepForNotes(int, int, int, MIDI_TRKSLOT&, int, FinVector<LYRICINFO> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050b9c8` | `MidiFile::sync_tracks(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050bbfc` | `MidiFile::SetFileNameInMidiProgressDlg(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050bd04` | `MidiFile::GetFinaleStartMeasure() const` | method | `unknown_return_t` **slot** | none | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050bd14` | `MidiFile::MTrkInfo_IU()` | method | `unknown_return_t` **slot** | none | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050c598` | `MidiFile::InitialPatchSweep(MIDI_TRKSLOT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050c904` | `MidiFile::ReadFixedLengthNumber(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050c984` | `MidiFile::NewMidiTrackSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050c9ec` | `MidiFile::ClearMTrkSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050ca88` | `MidiFile::FreeMTrkSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050cac4` | `MidiFile::LockMTrkSlot(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050cae4` | `MidiFile::GetMTrkSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050cc00` | `MidiFile::AutoSetupPercussion(AUTO_SETUP_PERCUSSION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050cce0` | `MidiFile::SetDist_MTrkInfo()` | method | `unknown_return_t` **slot** | none | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050ccfc` | `MidiFile::SetDist_MTrkInfo(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050cd58` | `MidiFile::fetch_mend(int, short, TIMESIG&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050ce3c` | `MidiFile::amass_kstrikes(int, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x10050d57c` | `MidiFile::MeasInRange(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) |
-| `0x100672fe8` | `MidiFile::MIDITrackInfoDialog(EWND, short, AUTO_SETUP_PERCUSSION const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [381](../../../source-files/381-TMIDIDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10017a180` | `MidiFile::IsNewDocument() const` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:84; folded/shared-origins` |
+| `0x10017a180` | `MidiFile::SlotInRange(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce) | `juce-corroborated-definition; range-inference:84; folded/shared-origins` |
+| `0x10034e27c` | `MidiFile::TranscribeMidiToNewFileDlg(EWND, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [191](../../../source-files/191-TMOPTDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:191` |
+| `0x100507a28` | `MidiFile::GetFinTrackStart(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100507a48` | `MidiFile::PositionMIDIFile(int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100507af0` | `MidiFile::FetchMIDIFileEvent(int*, unsigned char*, unsigned char*, bool, bool, bool, unsigned char const*, bool*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100508120` | `MidiFile::MidiFile()` | constructor | none | none | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050819c` | `MidiFile::MidiFile(ENIGMAFILE const&)` | constructor | none | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050821c` | `MidiFile::~MidiFile()` | destructor | none | none | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050827c` | `MidiFile::ReadMidiFile()` | method | `unknown_return_t` **slot** | none | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100508468` | `MidiFile::FetchMidiFileHeader()` | method | `unknown_return_t` **slot** | none | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100508724` | `MidiFile::AutoSetupTracks(short, bool, AUTO_SETUP_PERCUSSION const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100508b14` | `MidiFile::LockMTrkSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100508b34` | `MidiFile::transcribe_file(EKeySig&, TIMESIG&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050a11c` | `MidiFile::SweepForTimeSigs(int, TIMESIG&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050a2ec` | `MidiFile::SweepForKeySigs(EDLG, int, short&, bool, short, EKeySig const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050a6b8` | `MidiFile::SweepForBookmarks(int, int, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050a8a8` | `MidiFile::SweepForTempo(int, int, int&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050aa94` | `MidiFile::SweepForExpressions(int, int, MIDI_TRKSLOT const*, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050acf8` | `MidiFile::SweepForLyrics(int, int, MIDI_TRKSLOT const*, FinVector<LYRICINFO>&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050b16c` | `MidiFile::SweepForNotes(int, int, int, MIDI_TRKSLOT&, int, FinVector<LYRICINFO> const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050b9c8` | `MidiFile::sync_tracks(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050bbfc` | `MidiFile::SetFileNameInMidiProgressDlg(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050bd04` | `MidiFile::GetFinaleStartMeasure() const` | method | `unknown_return_t` **slot** | none | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050bd14` | `MidiFile::MTrkInfo_IU()` | method | `unknown_return_t` **slot** | none | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050c598` | `MidiFile::InitialPatchSweep(MIDI_TRKSLOT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050c904` | `MidiFile::ReadFixedLengthNumber(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050c984` | `MidiFile::NewMidiTrackSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050c9ec` | `MidiFile::ClearMTrkSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050ca88` | `MidiFile::FreeMTrkSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050cac4` | `MidiFile::LockMTrkSlot(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050cae4` | `MidiFile::GetMTrkSlot(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050cc00` | `MidiFile::AutoSetupPercussion(AUTO_SETUP_PERCUSSION const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050cce0` | `MidiFile::SetDist_MTrkInfo()` | method | `unknown_return_t` **slot** | none | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050ccfc` | `MidiFile::SetDist_MTrkInfo(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050cd58` | `MidiFile::fetch_mend(int, short, TIMESIG&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050ce3c` | `MidiFile::amass_kstrikes(int, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x10050d57c` | `MidiFile::MeasInRange(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [301](../../../source-files/301-READMIDI.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:301` |
+| `0x100672fe8` | `MidiFile::MIDITrackInfoDialog(EWND, short, AUTO_SETUP_PERCUSSION const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [381](../../../source-files/381-TMIDIDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:381` |
 
 <a id="header"></a>
 

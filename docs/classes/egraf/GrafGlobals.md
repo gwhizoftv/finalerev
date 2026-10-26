@@ -1,10 +1,14 @@
 # `egraf::GrafGlobals`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 1, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 56 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,10 +34,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1000639bc` | `egraf::GrafGlobals::GrafGlobals()` | constructor | none | none | [25](../../source-files/025-midi_rots.cpp.md) |
-| `0x100063a74` | `egraf::GrafGlobals::~GrafGlobals()` | destructor | none | none | [25](../../source-files/025-midi_rots.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1000639bc` | `egraf::GrafGlobals::GrafGlobals()` | constructor | none | none | [25](../../source-files/025-midi_rots.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:25` |
+| `0x100063a74` | `egraf::GrafGlobals::~GrafGlobals()` | destructor | none | none | [25](../../source-files/025-midi_rots.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:25` |
 
 <a id="header"></a>
 

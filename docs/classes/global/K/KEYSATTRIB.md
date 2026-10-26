@@ -1,10 +1,14 @@
 # `KEYSATTRIB`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 25 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 106 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,33 +34,33 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001d292c` | `KEYSATTRIB::GetKeyAttributesFromCmper(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d3a40` | `KEYSATTRIB::GetKeyAttributes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d3a58` | `KEYSATTRIB::ComputeHasClefOctaveRecords(short, KEYSATTRIB*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d3b98` | `KEYSATTRIB::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d3c48` | `KEYSATTRIB::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d3cb0` | `KEYSATTRIB::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d3d28` | `KEYSATTRIB::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d3dc8` | `KEYSATTRIB::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x1001d3e84` | `KEYSATTRIB::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) |
-| `0x100896078` | `KEYSATTRIB::FX_LoadEData(EDataID const&, KEYSATTRIB*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089a5e4` | `KEYSATTRIB::FX_SaveEData(EDataID const&, KEYSATTRIB const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089c9e0` | `KEYSATTRIB::FX_CreateEData(EDataID const&, KEYSATTRIB const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089f3b0` | `KEYSATTRIB::FX_PreviousEData(EDataID&, KEYSATTRIB*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a10b4` | `KEYSATTRIB::FX_NextEData(EDataID&, KEYSATTRIB*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1009fc160` | `KEYSATTRIB::GetKeysAttribSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fc3b0` | `KEYSATTRIB::SetHarmRefer(KEYSATTRIB&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fc3dc` | `KEYSATTRIB::SetMiddleCKey(KEYSATTRIB&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fc408` | `KEYSATTRIB::SetFontSym(KEYSATTRIB&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fc434` | `KEYSATTRIB::SetGotoKey(KEYSATTRIB&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fc460` | `KEYSATTRIB::SetSymbolList(KEYSATTRIB&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fc48c` | `KEYSATTRIB::SetHasClefOctv(KEYSATTRIB&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fc49c` | `KEYSATTRIB::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fc728` | `KEYSATTRIB::CreateKeysAttrib(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fc834` | `KEYSATTRIB::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) |
-| `0x1009fc88c` | `KEYSATTRIB::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001d292c` | `KEYSATTRIB::GetKeyAttributesFromCmper(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d3a40` | `KEYSATTRIB::GetKeyAttributes(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d3a58` | `KEYSATTRIB::ComputeHasClefOctaveRecords(short, KEYSATTRIB*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d3b98` | `KEYSATTRIB::ReplaceFontID(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d3c48` | `KEYSATTRIB::SearchFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d3cb0` | `KEYSATTRIB::MarkFontsInUse(BitVector&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d3d28` | `KEYSATTRIB::DeleteFontID(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d3dc8` | `KEYSATTRIB::ReplaceFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x1001d3e84` | `KEYSATTRIB::ScaleFonts(ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, ENIGMAFONT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [105](../../../source-files/105-MKCHSTUP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:105` |
+| `0x100896078` | `KEYSATTRIB::FX_LoadEData(EDataID const&, KEYSATTRIB*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089a5e4` | `KEYSATTRIB::FX_SaveEData(EDataID const&, KEYSATTRIB const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089c9e0` | `KEYSATTRIB::FX_CreateEData(EDataID const&, KEYSATTRIB const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089f3b0` | `KEYSATTRIB::FX_PreviousEData(EDataID&, KEYSATTRIB*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a10b4` | `KEYSATTRIB::FX_NextEData(EDataID&, KEYSATTRIB*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1009fc160` | `KEYSATTRIB::GetKeysAttribSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fc3b0` | `KEYSATTRIB::SetHarmRefer(KEYSATTRIB&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fc3dc` | `KEYSATTRIB::SetMiddleCKey(KEYSATTRIB&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fc408` | `KEYSATTRIB::SetFontSym(KEYSATTRIB&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fc434` | `KEYSATTRIB::SetGotoKey(KEYSATTRIB&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fc460` | `KEYSATTRIB::SetSymbolList(KEYSATTRIB&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fc48c` | `KEYSATTRIB::SetHasClefOctv(KEYSATTRIB&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fc49c` | `KEYSATTRIB::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fc728` | `KEYSATTRIB::CreateKeysAttrib(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fc834` | `KEYSATTRIB::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:593` |
+| `0x1009fc88c` | `KEYSATTRIB::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, unsigned short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [593](../../../source-files/593-KeysAttribMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:593` |
 
 ## Static members
 

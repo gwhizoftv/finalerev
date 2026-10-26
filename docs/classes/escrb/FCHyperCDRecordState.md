@@ -1,10 +1,14 @@
 # `escrb::FCHyperCDRecordState`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 14, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 18 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,23 +32,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002080d8` | `escrb::FCHyperCDRecordState::GetRecord() const` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x1002080ec` | `escrb::FCHyperCDRecordState::SetRecord(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100208110` | `escrb::FCHyperCDRecordState::GetRecordType(unsigned char) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100208170` | `escrb::FCHyperCDRecordState::SetRecordType(unsigned char, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x1002081e0` | `escrb::FCHyperCDRecordState::GetRecordAllControllers() const` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x1002081f4` | `escrb::FCHyperCDRecordState::SetRecordAllControllers(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100208218` | `escrb::FCHyperCDRecordState::RemoveDupControllers()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100208340` | `escrb::FCHyperCDRecordState::Clear()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100208350` | `escrb::FCHyperCDRecordState::ControllerMatch(unsigned char) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100208384` | `escrb::FCHyperCDRecordState::ContinuousDataMatch(emidi::MIDIPACKET const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x10020851c` | `escrb::FCHyperCDRecordState::ContinuousDataMatch(unsigned char, unsigned char) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100208628` | `escrb::FCHyperCDRecordState::CountControllers() const` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x100208654` | `escrb::FCHyperCDRecordState::FCHyperCDRecordState()` | constructor | none | none | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x1002086ac` | `escrb::FCHyperCDRecordState::GetController(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
-| `0x1002086c8` | `escrb::FCHyperCDRecordState::SetController(int, unsigned char)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002080d8` | `escrb::FCHyperCDRecordState::GetRecord() const` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x1002080ec` | `escrb::FCHyperCDRecordState::SetRecord(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100208110` | `escrb::FCHyperCDRecordState::GetRecordType(unsigned char) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100208170` | `escrb::FCHyperCDRecordState::SetRecordType(unsigned char, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x1002081e0` | `escrb::FCHyperCDRecordState::GetRecordAllControllers() const` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x1002081f4` | `escrb::FCHyperCDRecordState::SetRecordAllControllers(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100208218` | `escrb::FCHyperCDRecordState::RemoveDupControllers()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100208340` | `escrb::FCHyperCDRecordState::Clear()` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100208350` | `escrb::FCHyperCDRecordState::ControllerMatch(unsigned char) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100208384` | `escrb::FCHyperCDRecordState::ContinuousDataMatch(emidi::MIDIPACKET const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x10020851c` | `escrb::FCHyperCDRecordState::ContinuousDataMatch(unsigned char, unsigned char) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100208628` | `escrb::FCHyperCDRecordState::CountControllers() const` | method | `unknown_return_t` **slot** | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x100208654` | `escrb::FCHyperCDRecordState::FCHyperCDRecordState()` | constructor | none | none | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x1002086ac` | `escrb::FCHyperCDRecordState::GetController(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
+| `0x1002086c8` | `escrb::FCHyperCDRecordState::SetController(int, unsigned char)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [119](../../source-files/119-HYROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:119` |
 
 <a id="header"></a>
 

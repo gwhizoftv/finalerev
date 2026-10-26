@@ -1,10 +1,14 @@
 # `TEMP_ENTREPORT_LIST`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 15, constructor 2, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 104 bytes (allocation) | `operator new(104)` before its constructor |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -32,26 +36,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1003f7918` | `TEMP_ENTREPORT_LIST::TEMP_ENTREPORT_LIST()` | constructor | none | none | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003f7960` | `TEMP_ENTREPORT_LIST::TEMP_ENTREPORT_LIST(STAFF_ASPECT const&, int, int)` | constructor | none | `a1`, `a2`, `a3` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003f79a8` | `TEMP_ENTREPORT_LIST::~TEMP_ENTREPORT_LIST()` | destructor | none | none | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003f7a38` | `TEMP_ENTREPORT_LIST::LogTie(TieInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003f7c18` | `TEMP_ENTREPORT_LIST::GetLogEntryReports() const` | method | `unknown_return_t` **slot** | none | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003f7c20` | `TEMP_ENTREPORT_LIST::LogTieEntryReport(short, short, short, edraw::ENTREPORT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003f7e24` | `TEMP_ENTREPORT_LIST::SearchEntryReport(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003f7fa8` | `TEMP_ENTREPORT_LIST::SearchEntryReport(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003f8040` | `TEMP_ENTREPORT_LIST::GetEntryReport(short, short, int, edraw::ENTREPORT&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003f80e0` | `TEMP_ENTREPORT_LIST::GetEntryReportCopy(short, short, int, edraw::ENTREPORT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003f8178` | `TEMP_ENTREPORT_LIST::DrawLoggedTies()` | method | `unknown_return_t` **slot** | none | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003f81f0` | `TEMP_ENTREPORT_LIST::DrawLoggedTie(TieInfo&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003f8bfc` | `TEMP_ENTREPORT_LIST::DrawStaffSystem_DoMeasContents(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003f8c28` | `TEMP_ENTREPORT_LIST::GetStaffAspect(TieInfo const&, STAFF_ASPECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003f8c74` | `TEMP_ENTREPORT_LIST::ResolveAndCreateTie(EPOINT*, TieInfo const&, TieSpec const*, short, edraw::ENTREPORT const&, edraw::ENTREPORT const&, edraw::ENTREPORT const&, STAFF_ASPECT const&, TIE_DRAW_CONTEXT&, bool&, TIE_CALLBACK_DATA&, TIEDIR&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003fa06c` | `TEMP_ENTREPORT_LIST::CheckForTieCollision(EPOINT*, TIEDIR, int, short, edraw::ENTREPORT const&, edraw::ENTREPORT const&, edraw::ENTREPORT const&, STAFF_ASPECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003faf04` | `TEMP_ENTREPORT_LIST::GetTieAnchorPoint(TieInfo const&, TieSpec const*, edraw::ENTREPORT const*, bool, STAFF_ASPECT const&, TIEDIR, TIE_DRAW_CONTEXT&, EPOINT&, bool&, ETOFFSET&, edraw::ENTREPORT const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
-| `0x1003fb25c` | `TEMP_ENTREPORT_LIST::GetTieBreak(TieInfo const&, TieSpec const*, EPOINT&, bool, STAFF_ASPECT const&, short&, edraw::ENTREPORT const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003f7918` | `TEMP_ENTREPORT_LIST::TEMP_ENTREPORT_LIST()` | constructor | none | none | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003f7960` | `TEMP_ENTREPORT_LIST::TEMP_ENTREPORT_LIST(STAFF_ASPECT const&, int, int)` | constructor | none | `a1`, `a2`, `a3` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003f79a8` | `TEMP_ENTREPORT_LIST::~TEMP_ENTREPORT_LIST()` | destructor | none | none | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003f7a38` | `TEMP_ENTREPORT_LIST::LogTie(TieInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003f7c18` | `TEMP_ENTREPORT_LIST::GetLogEntryReports() const` | method | `unknown_return_t` **slot** | none | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003f7c20` | `TEMP_ENTREPORT_LIST::LogTieEntryReport(short, short, short, edraw::ENTREPORT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003f7e24` | `TEMP_ENTREPORT_LIST::SearchEntryReport(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003f7fa8` | `TEMP_ENTREPORT_LIST::SearchEntryReport(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003f8040` | `TEMP_ENTREPORT_LIST::GetEntryReport(short, short, int, edraw::ENTREPORT&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003f80e0` | `TEMP_ENTREPORT_LIST::GetEntryReportCopy(short, short, int, edraw::ENTREPORT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003f8178` | `TEMP_ENTREPORT_LIST::DrawLoggedTies()` | method | `unknown_return_t` **slot** | none | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003f81f0` | `TEMP_ENTREPORT_LIST::DrawLoggedTie(TieInfo&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003f8bfc` | `TEMP_ENTREPORT_LIST::DrawStaffSystem_DoMeasContents(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003f8c28` | `TEMP_ENTREPORT_LIST::GetStaffAspect(TieInfo const&, STAFF_ASPECT&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003f8c74` | `TEMP_ENTREPORT_LIST::ResolveAndCreateTie(EPOINT*, TieInfo const&, TieSpec const*, short, edraw::ENTREPORT const&, edraw::ENTREPORT const&, edraw::ENTREPORT const&, STAFF_ASPECT const&, TIE_DRAW_CONTEXT&, bool&, TIE_CALLBACK_DATA&, TIEDIR&, bool&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11`, `a12`, `a13` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003fa06c` | `TEMP_ENTREPORT_LIST::CheckForTieCollision(EPOINT*, TIEDIR, int, short, edraw::ENTREPORT const&, edraw::ENTREPORT const&, edraw::ENTREPORT const&, STAFF_ASPECT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003faf04` | `TEMP_ENTREPORT_LIST::GetTieAnchorPoint(TieInfo const&, TieSpec const*, edraw::ENTREPORT const*, bool, STAFF_ASPECT const&, TIEDIR, TIE_DRAW_CONTEXT&, EPOINT&, bool&, ETOFFSET&, edraw::ENTREPORT const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7`, `a8`, `a9`, `a10`, `a11` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
+| `0x1003fb25c` | `TEMP_ENTREPORT_LIST::GetTieBreak(TieInfo const&, TieSpec const*, EPOINT&, bool, STAFF_ASPECT const&, short&, edraw::ENTREPORT const*) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [228](../../../source-files/228-CHDEFDLG.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:228` |
 
 <a id="header"></a>
 

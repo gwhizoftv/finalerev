@@ -1,10 +1,14 @@
 # `GraphicGroup`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 21, destructor 3, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 48 bytes (allocation) | `operator new(48)` before its constructor |
 | Polymorphic | yes: vtable `0x1028fdf98`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -36,31 +40,31 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10077d118` | `GraphicGroup::DrawSet(GraphicID const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077d22c` | `GraphicGroup::GraphicGroup()` | constructor | none | none | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077d2b8` | `GraphicGroup::~GraphicGroup()` | destructor | none | none | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077d3b8` | `GraphicGroup::DeleteGraphic(XGraphic&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077d488` | `GraphicGroup::SearchCache(GraphicID const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077d5d4` | `GraphicGroup::DeCache(XGraphic const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077d6b8` | `GraphicGroup::StartChange(XGraphic const&, TGRAPHIC const&, GraphicID const*, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077d7ac` | `GraphicGroup::EndChange(XGraphic const&, TGRAPHIC const&, GraphicID const*, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077d7bc` | `GraphicGroup::Cache(XGraphic const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077d8e0` | `GraphicGroup::PurgeCache(short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077da30` | `GraphicGroup::NextGraphic(ListItem*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077da60` | `GraphicGroup::ClearCache() const` | method | `unknown_return_t` **slot** | none | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077da9c` | `GraphicGroup::ClearObjectIDs()` | method | `unknown_return_t` **slot** | none | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077dab8` | `GraphicGroup::DeCacheCompanions(XGraphic const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077dbd0` | `GraphicGroup::DeCacheUnselectedInvisibleGraphics()` | method | `unknown_return_t` **slot** | none | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077dbd8` | `GraphicGroup::Draw(GraphicID const&, short, short, int, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077dc44` | `GraphicGroup::LoadGraphic(GraphicID const&, short, short, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077dccc` | `GraphicGroup::LoadExistingGraphic(GraphicID const&, short, short, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077dd74` | `GraphicGroup::MakeGraphic(EWND, GraphicID const&, short, short, EHPOINT const&, XFile*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077de24` | `GraphicGroup::MakeGraphic(EWND, GraphicID const&, short, short, TGRAPHIC&, EHPOINT const&, XFile*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077de7c` | `GraphicGroup::MakeNewGraphic(EWND, GraphicID const&, short, short, TGRAPHIC&, XFile*, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077df20` | `GraphicGroup::CreateGraphic(XFile*, TGRAPHIC const&, GraphicID const&, short, short, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
-| `0x10077e0b8` | `GraphicGroup::InstallEditObject(SelectionGroup&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10077d118` | `GraphicGroup::DrawSet(GraphicID const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077d22c` | `GraphicGroup::GraphicGroup()` | constructor | none | none | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077d2b8` | `GraphicGroup::~GraphicGroup()` | destructor | none | none | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077d3b8` | `GraphicGroup::DeleteGraphic(XGraphic&, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077d488` | `GraphicGroup::SearchCache(GraphicID const&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077d5d4` | `GraphicGroup::DeCache(XGraphic const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077d6b8` | `GraphicGroup::StartChange(XGraphic const&, TGRAPHIC const&, GraphicID const*, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077d7ac` | `GraphicGroup::EndChange(XGraphic const&, TGRAPHIC const&, GraphicID const*, bool, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077d7bc` | `GraphicGroup::Cache(XGraphic const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077d8e0` | `GraphicGroup::PurgeCache(short const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077da30` | `GraphicGroup::NextGraphic(ListItem*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077da60` | `GraphicGroup::ClearCache() const` | method | `unknown_return_t` **slot** | none | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077da9c` | `GraphicGroup::ClearObjectIDs()` | method | `unknown_return_t` **slot** | none | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077dab8` | `GraphicGroup::DeCacheCompanions(XGraphic const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077dbd0` | `GraphicGroup::DeCacheUnselectedInvisibleGraphics()` | method | `unknown_return_t` **slot** | none | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077dbd8` | `GraphicGroup::Draw(GraphicID const&, short, short, int, int, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077dc44` | `GraphicGroup::LoadGraphic(GraphicID const&, short, short, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077dccc` | `GraphicGroup::LoadExistingGraphic(GraphicID const&, short, short, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077dd74` | `GraphicGroup::MakeGraphic(EWND, GraphicID const&, short, short, EHPOINT const&, XFile*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077de24` | `GraphicGroup::MakeGraphic(EWND, GraphicID const&, short, short, TGRAPHIC&, EHPOINT const&, XFile*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077de7c` | `GraphicGroup::MakeNewGraphic(EWND, GraphicID const&, short, short, TGRAPHIC&, XFile*, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6`, `a7` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077df20` | `GraphicGroup::CreateGraphic(XFile*, TGRAPHIC const&, GraphicID const&, short, short, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
+| `0x10077e0b8` | `GraphicGroup::InstallEditObject(SelectionGroup&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [455](../../../source-files/455-XGRAFGRP.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:455` |
 
 ## Static members
 

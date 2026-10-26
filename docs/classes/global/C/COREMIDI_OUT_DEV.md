@@ -1,10 +1,14 @@
 # `COREMIDI_OUT_DEV`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4, destructor 2, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 2,104 bytes (allocation) | `operator new(2104)` before its constructor |
 | Polymorphic | yes: vtable `0x1028cd968`, 10 slots in its first group | decoded vtable |
 | Base classes | `MIDI_OUT_DEV` (public) | typeinfo |
@@ -33,14 +37,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100024b14` | `COREMIDI_OUT_DEV::COREMIDI_OUT_DEV()` | constructor | none | none | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100024b44` | `COREMIDI_OUT_DEV::~COREMIDI_OUT_DEV()` | destructor | none | none | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100024b5c` | `COREMIDI_OUT_DEV::ICOREMIDI_OUT_DEV(COREMIDI_OUT_INIT_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100024bec` | `COREMIDI_OUT_DEV::CheckConnection()` | method | `unknown_return_t` **slot** | none | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100024c70` | `COREMIDI_OUT_DEV::EnigmaPacketToCoreMIDI(emidi::MIDIPACKET const&, MIDIPacket*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
-| `0x100024cfc` | `COREMIDI_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100024b14` | `COREMIDI_OUT_DEV::COREMIDI_OUT_DEV()` | constructor | none | none | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100024b44` | `COREMIDI_OUT_DEV::~COREMIDI_OUT_DEV()` | destructor | none | none | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100024b5c` | `COREMIDI_OUT_DEV::ICOREMIDI_OUT_DEV(COREMIDI_OUT_INIT_INFO*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100024bec` | `COREMIDI_OUT_DEV::CheckConnection()` | method | `unknown_return_t` **slot** | none | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100024c70` | `COREMIDI_OUT_DEV::EnigmaPacketToCoreMIDI(emidi::MIDIPACKET const&, MIDIPacket*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
+| `0x100024cfc` | `COREMIDI_OUT_DEV::TransmitPacketToOS(emidi::MIDIPACKET const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [13](../../../source-files/013-MusicWindowController.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:13` |
 
 <a id="header"></a>
 

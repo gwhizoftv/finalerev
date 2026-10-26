@@ -1,5 +1,7 @@
 # ARBMUSIC.CPP
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 204 of 635 · previous: [FrameAttsMarkup.cpp](203-FrameAttsMarkup.cpp.md) · next: [AudioClipDlg.cpp](205-AudioClipDlg.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 144 (144 names) |
 | Static initializer | `__GLOBAL__sub_I_ARBMUSIC.CPP` at `0x100370014`, 592 bytes |
 | Types | static initializer 1, constructor 16, destructor 7, method 86, operator 5, namespace function 1, C++ function 2, C function 9, template instantiation 2, library 15 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 160 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 130, file-local 14 |
 | Main owners | `edraw::IMTRACKER` 31, `edraw::StaffSystemInfo` 20, `edraw::IMTREPORT` 14, (unqualified) 12, `MeasOssiaAssign` 12 |
 | Cold parts at the end of the code | 16 (696 bytes) |
@@ -22,175 +26,175 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x1003694a0` | 12 | namespace function | hidden | `edraw::getEntRptTempIMT()` | — | none |
-| `0x1003694ac` | 248 | C++ function | hidden | `GetEntryMetrics(short, short, int, edraw::ENTREPORT*, edraw::IMTRACKER*, bool, edraw::EPageMgr*)` | — | 1. `short`<br>2. `short`<br>3. `int`<br>4. `edraw::ENTREPORT*`<br>5. `edraw::IMTRACKER*`<br>6. `bool`<br>7. `edraw::EPageMgr*` |
-| `0x1003695a4` | 208 | method | hidden | `edraw::IMTREPORT::IterateAllMeasEntryReports(std::__1::vector<edraw::EPageMgr*, std::__1::allocator<edraw::EPageMgr*>> const&, bool (*)(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*), void*)` | — | 1. `std::__1::vector<edraw::EPageMgr*, std::__1::allocator<edraw::EPageMgr*>> const&`<br>2. `bool (*)(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*)`<br>3. `void*` |
-| `0x100369674` | 380 | method | hidden | `edraw::IMTREPORT::IterateMeasEntryReports(short, short, short, short, bool, bool, bool, bool (*)(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*), void*) const` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `bool`<br>6. `bool`<br>7. `bool`<br>8. `bool (*)(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*)`<br>9. `void*`<br>qualifier `const` |
-| `0x1003697f0` | 92 | method | hidden | `edraw::IMTREPORT::IsValidEntryReport(edraw::ENTREPORT const&, short, short, bool)` | — | 1. `edraw::ENTREPORT const&`<br>2. `short`<br>3. `short`<br>4. `bool` |
-| `0x10036984c` | 380 | method | hidden | `edraw::IMTREPORT::IterateMeasEntryReports(short, short, short, short, bool, bool, bool, bool (*)(edraw::ENTREPORT&, edraw::IMTREPORT&, short, short, bool, void*), void*)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `bool`<br>6. `bool`<br>7. `bool`<br>8. `bool (*)(edraw::ENTREPORT&, edraw::IMTREPORT&, short, short, bool, void*)`<br>9. `void*` |
-| `0x1003699c8` | 412 | method | hidden | `edraw::IMTREPORT::IterateMeasEntryReports(short, short, short, short, bool, bool, bool, IterateEntryRptFunctor&)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `bool`<br>6. `bool`<br>7. `bool`<br>8. `IterateEntryRptFunctor&` |
-| `0x100369b64` | 376 | method | hidden | `edraw::IMTREPORT::IterateMeasEntryReportsConst(short, short, short, short, bool, bool, bool, std::__1::function<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>&)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `bool`<br>6. `bool`<br>7. `bool`<br>8. `std::__1::function<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>&` |
-| `0x100369cdc` | 72 | library | hidden | `std::__1::function<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::operator()(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool) const` | — | — |
-| `0x100369d24` | 8 | method | hidden | `edraw::IMTREPORT::FindEntryReportConst(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x100369d2c` | 8 | method | hidden | `edraw::IMTREPORT::FindEntryReport(int)` | — | 1. `int` |
-| `0x100369d34` | 84 | method | hidden | `edraw::IMTREPORT::GetEntryEDUsInMeasure(ATTACH_POINT_LIST&, edraw::IMTREPORT const*, short)` | — | 1. `ATTACH_POINT_LIST&`<br>2. `edraw::IMTREPORT const*`<br>3. `short` |
-| `0x100369d88` | 268 | method | hidden | `edraw::IMTREPORT::GetEntryEDUsInMeasure(ATTACH_POINT_LIST&, short) const` | — | 1. `ATTACH_POINT_LIST&`<br>2. `short`<br>qualifier `const` |
-| `0x100369e94` | 144 | constructor | hidden | `edraw::IMTRACKER::IMTRACKER()` | none (constructor) | none |
-| `0x100369f24` | 4 | constructor | hidden | `edraw::IMTRACKER::IMTRACKER()` | none (constructor) | none |
-| `0x100369f28` | 236 | constructor | hidden | `edraw::IMTRACKER::IMTRACKER(edraw::IMTRACKER const&)` | none (constructor) | 1. `edraw::IMTRACKER const&` |
-| `0x10036a014` | 4 | constructor | hidden | `edraw::IMTRACKER::IMTRACKER(edraw::IMTRACKER const&)` | none (constructor) | 1. `edraw::IMTRACKER const&` |
-| `0x10036a018` | 244 | operator | hidden | `edraw::IMTRACKER::operator=(edraw::IMTRACKER const&)` | — | 1. `edraw::IMTRACKER const&` |
-| `0x10036a10c` | 4 | destructor | hidden | `edraw::IMTRACKER::~IMTRACKER()` | none (destructor) | none |
-| `0x10036a110` | 4 | destructor | hidden | `edraw::IMTRACKER::~IMTRACKER()` | none (destructor) | none |
-| `0x10036a114` | 100 | method | hidden | `edraw::IMTRACKER::Clear()` | — | none |
-| `0x10036a178` | 772 | method | hidden | `edraw::IMTRACKER::ReportObjEquivalent(edraw::Report_Object const*) const` | — | 1. `edraw::Report_Object const*`<br>qualifier `const` |
-| `0x10036a47c` | 44 | method | hidden | `edraw::IMTRACKER::GetKeySigRect(ERECT&) const` | — | 1. `ERECT&`<br>qualifier `const` |
-| `0x10036a4a8` | 44 | method | hidden | `edraw::IMTRACKER::GetTimeSigRect(ERECT&) const` | — | 1. `ERECT&`<br>qualifier `const` |
-| `0x10036a4d4` | 108 | method | hidden | `edraw::IMTRACKER::GetHardTop() const` | — | none<br>qualifier `const` |
-| `0x10036a540` | 104 | method | hidden | `edraw::IMTRACKER::GetHardLeft() const` | — | none<br>qualifier `const` |
-| `0x10036a5a8` | 108 | method | hidden | `edraw::IMTRACKER::GetHardBottom() const` | — | none<br>qualifier `const` |
-| `0x10036a614` | 112 | method | hidden | `edraw::IMTRACKER::GetHardRight() const` | — | none<br>qualifier `const` |
-| `0x10036a684` | 108 | method | hidden | `edraw::IMTRACKER::GetHardTopStaffLine() const` | — | none<br>qualifier `const` |
-| `0x10036a6f0` | 36 | method | hidden | `edraw::IMTRACKER::GetHardLeftScaled() const` | — | none<br>qualifier `const` |
-| `0x10036a714` | 44 | method | hidden | `edraw::IMTRACKER::GetHardRightScaled() const` | — | none<br>qualifier `const` |
-| `0x10036a740` | 48 | method | hidden | `edraw::IMTRACKER::GetHardTopScaled(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x10036a770` | 48 | method | hidden | `edraw::IMTRACKER::GetHardBottomScaled(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x10036a7a0` | 48 | method | hidden | `edraw::IMTRACKER::GetHardTopStaffLineScaled(int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x10036a7d0` | 156 | method | hidden | `edraw::IMTRACKER::CalcHardStaffMidpointVert() const` | — | none<br>qualifier `const` |
-| `0x10036a86c` | 392 | method | hidden | `edraw::IMTRACKER::IMTStartEDU() const` | — | none<br>qualifier `const` |
-| `0x10036a9f4` | 428 | method | hidden | `edraw::IMTRACKER::IMTEndEDU() const` | — | none<br>qualifier `const` |
-| `0x10036aba0` | 232 | method | hidden | `edraw::IMTRACKER::Hilite(HILITE_TYPE) const` | — | 1. `HILITE_TYPE`<br>qualifier `const` |
-| `0x10036ac88` | 696 | method | hidden | `edraw::IMTRACKER::IMTEduToEvpu(int, bool, int) const` | — | 1. `int`<br>2. `bool`<br>3. `int`<br>qualifier `const` |
-| `0x10036af40` | 320 | method | hidden | `edraw::IMTRACKER::GetMusicWidth() const` | — | none<br>qualifier `const` |
-| `0x10036b080` | 76 | method | hidden | `edraw::IMTRACKER::UpdateIMTFrameRect(egraf::EOBJDATA const&)` | — | 1. `egraf::EOBJDATA const&` |
-| `0x10036b0cc` | 124 | constructor | hidden | `edraw::IMTREPORT::IMTREPORT(edraw::IMTREPORT const&)` | none (constructor) | 1. `edraw::IMTREPORT const&` |
-| `0x10036b148` | 4 | constructor | hidden | `edraw::IMTREPORT::IMTREPORT(edraw::IMTREPORT const&)` | none (constructor) | 1. `edraw::IMTREPORT const&` |
-| `0x10036b14c` | 732 | method | hidden | `edraw::IMTREPORT::BuildOffScreenIMT(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` |
-| `0x10036b428` | 72 | method | hidden | `edraw::IMTREPORT::ShouldIterateMeasEntryReportsInRegularIMTTable(short) const` | — | 1. `short`<br>qualifier `const` |
-| `0x10036b470` | 212 | constructor | hidden | `edraw::StaffSystemInfo::StaffSystemInfo()` | none (constructor) | none |
-| `0x10036b544` | 64 | destructor | hidden | `FinVector<edraw::IMTStaffInfo>::~FinVector()` | none (destructor) | none |
-| `0x10036b584` | 4 | constructor | hidden | `edraw::StaffSystemInfo::StaffSystemInfo()` | none (constructor) | none |
-| `0x10036b588` | 216 | constructor | hidden | `edraw::StaffSystemInfo::StaffSystemInfo(edraw::EPageMgr*)` | none (constructor) | 1. `edraw::EPageMgr*` |
-| `0x10036b660` | 4 | constructor | hidden | `edraw::StaffSystemInfo::StaffSystemInfo(edraw::EPageMgr*)` | none (constructor) | 1. `edraw::EPageMgr*` |
-| `0x10036b664` | 252 | constructor | hidden | `edraw::StaffSystemInfo::StaffSystemInfo(edraw::StaffSystemInfo const&)` | none (constructor) | 1. `edraw::StaffSystemInfo const&` |
-| `0x10036b760` | 4 | constructor | hidden | `edraw::StaffSystemInfo::StaffSystemInfo(edraw::StaffSystemInfo const&)` | none (constructor) | 1. `edraw::StaffSystemInfo const&` |
-| `0x10036b764` | 128 | destructor | hidden | `edraw::StaffSystemInfo::~StaffSystemInfo()` | none (destructor) | none |
-| `0x10036b7e4` | 4 | destructor | hidden | `edraw::StaffSystemInfo::~StaffSystemInfo()` | none (destructor) | none |
-| `0x10036b7e8` | 152 | operator | hidden | `edraw::StaffSystemInfo::operator=(edraw::StaffSystemInfo const&)` | — | 1. `edraw::StaffSystemInfo const&` |
-| `0x10036b880` | 108 | method | hidden | `edraw::StaffSystemInfo::Reset()` | — | none |
-| `0x10036b8ec` | 120 | method | hidden | `edraw::StaffSystemInfo::LoadStaffSystemInfo(short, unsigned short, short, int)` | — | 1. `short`<br>2. `unsigned short`<br>3. `short`<br>4. `int` |
-| `0x10036b964` | 408 | method | hidden | `edraw::StaffSystemInfo::LoadStaffInfoList(short, StaffSystemSpec const&, StaffSpecList const&, IULIST const&)` | — | 1. `short`<br>2. `StaffSystemSpec const&`<br>3. `StaffSpecList const&`<br>4. `IULIST const&` |
-| `0x10036bafc` | 168 | method | hidden | `edraw::StaffSystemInfo::InsertIMTStaffInfo(short, short, INSTUSED const&, StaffSpec const&)` | — | 1. `short`<br>2. `short`<br>3. `INSTUSED const&`<br>4. `StaffSpec const&` |
-| `0x10036bba4` | 4 | constructor | hidden | `edraw::IMTStaffInfo::IMTStaffInfo()` | none (constructor) | none |
-| `0x10036bba8` | 204 | method | hidden | `edraw::IMTStaffInfo::InitIMTStaffInfo(short, short, INSTUSED const&, StaffSpec const&, StaffSystemSpec const&, int)` | — | 1. `short`<br>2. `short`<br>3. `INSTUSED const&`<br>4. `StaffSpec const&`<br>5. `StaffSystemSpec const&`<br>6. `int` |
-| `0x10036bc74` | 192 | template instantiation | hidden | `FinVector<edraw::IMTStaffInfo>::InsertItem(int, edraw::IMTStaffInfo const&)` | — | 1. `int`<br>2. `edraw::IMTStaffInfo const&` |
-| `0x10036bd34` | 4 | destructor | hidden | `edraw::IMTStaffInfo::~IMTStaffInfo()` | none (destructor) | none |
-| `0x10036bd38` | 124 | method | hidden | `edraw::StaffSystemInfo::GetImtStaffSlotInfo(short, edraw::IMTStaffInfo&) const` | — | 1. `short`<br>2. `edraw::IMTStaffInfo&`<br>qualifier `const` |
-| `0x10036bdb4` | 192 | operator | hidden | `edraw::IMTStaffInfo::operator=(edraw::IMTStaffInfo const&)` | — | 1. `edraw::IMTStaffInfo const&` |
-| `0x10036be74` | 16 | method | hidden | `edraw::StaffSystemInfo::GetStaffInfoBase()` | — | none |
-| `0x10036be84` | 16 | method | hidden | `edraw::StaffSystemInfo::GetStaffInfoBase() const` | — | none<br>qualifier `const` |
-| `0x10036be94` | 28 | method | hidden | `edraw::StaffSystemInfo::GetStaffInfoSize() const` | — | none<br>qualifier `const` |
-| `0x10036beb0` | 144 | method | hidden | `edraw::StaffSystemInfo::AddStaffName(short, edraw::StaffName_Object const&)` | — | 1. `short`<br>2. `edraw::StaffName_Object const&` |
-| `0x10036bf40` | 140 | method | hidden | `edraw::StaffSystemInfo::FindStaffNameObject(edraw::StaffName_Object const&)` | — | 1. `edraw::StaffName_Object const&` |
-| `0x10036bfcc` | 244 | operator | hidden | `FinVector<edraw::IMTStaffInfo>::operator[](int)` | — | 1. `int` |
-| `0x10036c0c0` | 140 | method | hidden | `edraw::StaffSystemInfo::FindStaffNameObject(edraw::StaffName_Object const&) const` | — | 1. `edraw::StaffName_Object const&`<br>qualifier `const` |
-| `0x10036c14c` | 244 | operator | hidden | `FinVector<edraw::IMTStaffInfo>::operator[](int) const` | — | 1. `int`<br>qualifier `const` |
-| `0x10036c240` | 136 | constructor | hidden | `edraw::IMTStaffInfo::IMTStaffInfo()` | none (constructor) | none |
-| `0x10036c2c8` | 264 | constructor | hidden | `edraw::IMTStaffInfo::IMTStaffInfo(edraw::IMTStaffInfo const&)` | none (constructor) | 1. `edraw::IMTStaffInfo const&` |
-| `0x10036c3d0` | 12 | method | hidden | `edraw::IMTRACKER::IsTypeInLineage(ReportObjectType) const` | — | 1. `ReportObjectType`<br>qualifier `const` |
-| `0x10036c3dc` | 24 | method | hidden | `edraw::IMTRACKER::GetObjectTool() const` | — | none<br>qualifier `const` |
-| `0x10036c3f4` | 72 | method | hidden | `edraw::IMTRACKER::Clone() const` | — | none<br>qualifier `const` |
-| `0x10036c43c` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` |
-| `0x10036c484` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` |
-| `0x10036c4b0` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` | — | none |
-| `0x10036c4e4` | 64 | destructor | hidden | `FinVector<edraw::IMTStaffInfo>::~FinVector()` | none (destructor) | none |
-| `0x10036c524` | 12 | template instantiation | hidden | `FinVector<edraw::IMTStaffInfo>::SetSize(int)` | — | 1. `int` |
-| `0x10036c530` | 68 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::resize(unsigned long)` | — | 1. `unsigned long` |
-| `0x10036c574` | 496 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::__append(unsigned long)` | — | 1. `unsigned long` |
-| `0x10036c764` | 144 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::__swap_out_circular_buffer(std::__1::__split_buffer<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>&>&)` | — | 1. `std::__1::__split_buffer<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>&>&` |
-| `0x10036c7f4` | 124 | library | hidden | `std::__1::__split_buffer<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<edraw::IMTStaffInfo>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<edraw::IMTStaffInfo>&` |
-| `0x10036c870` | 184 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::vector(std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>> const&)` | — | 1. `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>> const&` |
-| `0x10036c928` | 88 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::__vallocate(unsigned long)` | — | 1. `unsigned long` |
-| `0x10036c980` | 420 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<edraw::IMTStaffInfo*>::value && is_constructible<edraw::IMTStaffInfo, std::__1::iterator_traits<edraw::IMTStaffInfo*>::reference>::value, void>::type std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::assign<edraw::IMTStaffInfo*>(edraw::IMTStaffInfo*, edraw::IMTStaffInfo*)` | `std::__1::enable_if<__is_cpp17_forward_iterator<edraw::IMTStaffInfo*>::value && is_constructible<edraw::IMTStaffInfo, std::__1::iterator_traits<edraw::IMTStaffInfo*>::reference>::value, void>::type` | 1. `edraw::IMTStaffInfo*`<br>2. `edraw::IMTStaffInfo*` |
-| `0x10036cb24` | 396 | library | file-local | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::push_back(edraw::IMTStaffInfo const&)` | — | 1. `edraw::IMTStaffInfo const&` |
-| `0x10036ccb0` | 1,016 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::insert(std::__1::__wrap_iter<edraw::IMTStaffInfo const*>, edraw::IMTStaffInfo const&)` | — | 1. `std::__1::__wrap_iter<edraw::IMTStaffInfo const*>`<br>2. `edraw::IMTStaffInfo const&` |
-| `0x10036d0a8` | 196 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::__move_range(edraw::IMTStaffInfo*, edraw::IMTStaffInfo*, edraw::IMTStaffInfo*)` | — | 1. `edraw::IMTStaffInfo*`<br>2. `edraw::IMTStaffInfo*`<br>3. `edraw::IMTStaffInfo*` |
-| `0x10036d16c` | 224 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::__swap_out_circular_buffer(std::__1::__split_buffer<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>&>&, edraw::IMTStaffInfo*)` | — | 1. `std::__1::__split_buffer<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>&>&`<br>2. `edraw::IMTStaffInfo*` |
-| `0x10036d24c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x10036d25c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x10036d264` | 16 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x10036d274` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x10036d27c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — |
-| `0x10036d284` | 100 | constructor | hidden | `fcdlg::FCSimpleWaitforKeyDlg::FCSimpleWaitforKeyDlg(unsigned int, EWND)` | none (constructor) | 1. `unsigned int`<br>2. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) |
-| `0x10036d2e8` | 4 | method | hidden | `fcdlg::FCSimpleWaitforKeyDlg::DoDataExchange(void*)` | — | 1. `void*` |
-| `0x10036d2ec` | 8 | method | hidden | `fcdlg::FCSimpleWaitforKeyDlg::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` |
-| `0x10036d2f4` | 128 | method | hidden | `fcdlg::FCSimpleWaitforKeyDlg::OnMSG(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` |
-| `0x10036d374` | 120 | method | hidden | `fcdlg::FCSimpleWaitforKeyDlg::OnKeyDown(unsigned int, unsigned int, unsigned int)` | — | 1. `unsigned int`<br>2. `unsigned int`<br>3. `unsigned int` |
-| `0x10036d3ec` | 100 | method | hidden | `fcdlg::FCSimpleWaitforKeyDlg::OnCancel()` | — | none |
-| `0x10036d450` | 108 | method | hidden | `fcdlg::FCSimpleWaitforKeyDlg::OnInitDialog()` | — | none |
-| `0x10036d4bc` | 7,712 | C++ function | hidden | `DrawOssia(short, int, int, int, int, int, bool, bool, bool)` | — | 1. `short`<br>2. `int`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `bool`<br>8. `bool`<br>9. `bool` |
-| `0x10036f2dc` | 52 | method | hidden | `OssiaHeader::LoadOssiaHeader(short)` | — | 1. `short` |
-| `0x10036f310` | 36 | method | hidden | `OssiaHeader::GetTimeSig() const` | — | none<br>qualifier `const` |
-| `0x10036f334` | 12 | method | hidden | `OssiaHeader::GetBarlineStyle() const` | — | none<br>qualifier `const` |
-| `0x10036f340` | 12 | method | hidden | `OssiaMusic::GetMeasurePositioningMode() const` | — | none<br>qualifier `const` |
-| `0x10036f34c` | 24 | method | hidden | `OssiaHeader::SaveOssiaHeader(short) const` | — | 1. `short`<br>qualifier `const` |
-| `0x10036f364` | 64 | method | hidden | `OssiaHeader::SetTimeSig(TIMESIG const&)` | — | 1. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) |
-| `0x10036f3a4` | 20 | method | hidden | `OssiaHeader::SetBarlineStyle(BARLINE_STYLE)` | — | 1. `BARLINE_STYLE` |
-| `0x10036f3b8` | 60 | method | hidden | `OssiaHeader::ReverseBytes()` | — | none |
-| `0x10036f3f4` | 52 | method | hidden | `OssiaBounds::ReverseBytes()` | — | none |
-| `0x10036f428` | 68 | method | hidden | `OssiaMusic::ReverseBytes()` | — | none |
-| `0x10036f46c` | 24 | method | hidden | `OssiaMusic::SetMeasurePositioningMode(MS_POSMODE)` | — | 1. `MS_POSMODE` |
-| `0x10036f484` | 40 | method | hidden | `MeasOssiaAssign::LoadMeasOssiaAssign(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` |
-| `0x10036f4ac` | 24 | method | hidden | `MeasOssiaAssign::LoadMeasOssiaAssign(short, short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short` |
-| `0x10036f4c4` | 484 | method | hidden | `MeasOssiaAssign::SaveMeasOssiaAssign(short, short, short, bool, LINK_ITEMS_TYPE) const` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `bool`<br>5. `LINK_ITEMS_TYPE`<br>qualifier `const` |
-| `0x10036f6a8` | 280 | method | hidden | `MeasOssiaAssign::SetLinkState(SET_LINK_STATE, short, short, short, LINK_ITEMS_TYPE)` | — | 1. `SET_LINK_STATE`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `LINK_ITEMS_TYPE` |
-| `0x10036f7c0` | 364 | method | hidden | `MeasOssiaAssign::Delete(short, short, int, int)` | — | 1. `short`<br>2. `short`<br>3. `int`<br>4. `int` |
-| `0x10036f92c` | 128 | method | hidden | `MeasOssiaAssign::Sweep(short&, short, short&)` | — | 1. `short&`<br>2. `short`<br>3. `short&` |
-| `0x10036f9ac` | 24 | method | hidden | `MeasOssiaAssign::Delete(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` |
-| `0x10036f9c4` | 36 | method | hidden | `MeasOssiaAssign::CopyReplace(short, short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short` |
-| `0x10036f9e8` | 36 | method | hidden | `MeasOssiaAssign::MoveReplace(short, short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short` |
-| `0x10036fa0c` | 128 | method | hidden | `MeasOssiaAssign::SweepAll(short&, short&, short&)` | — | 1. `short&`<br>2. `short&`<br>3. `short&` |
-| `0x10036fa8c` | 176 | method | hidden | `MeasOssiaAssign::GetLinkState(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` |
-| `0x10036fb3c` | 60 | method | hidden | `MeasOssiaAssign::ReverseBytes()` | — | none |
-| `0x10036fb78` | 36 | method | hidden | `PageOssiaAssign::LoadPageOssiaAssign(short, short)` | — | 1. `short`<br>2. `short` |
-| `0x10036fb9c` | 20 | method | hidden | `PageOssiaAssign::LoadPageOssiaAssign(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` |
-| `0x10036fbb0` | 492 | method | hidden | `PageOssiaAssign::SavePageOssiaAssign(short, short, bool, LINK_ITEMS_TYPE) const` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `LINK_ITEMS_TYPE`<br>qualifier `const` |
-| `0x10036fd9c` | 296 | method | hidden | `PageOssiaAssign::SetLinkState(SET_LINK_STATE, short, short, LINK_ITEMS_TYPE)` | — | 1. `SET_LINK_STATE`<br>2. `short`<br>3. `short`<br>4. `LINK_ITEMS_TYPE` |
-| `0x10036fec4` | 20 | method | hidden | `PageOssiaAssign::Delete(short)` | — | 1. `short` |
-| `0x10036fed8` | 16 | method | hidden | `PageOssiaAssign::Delete(short, short)` | — | 1. `short`<br>2. `short` |
-| `0x10036fee8` | 16 | method | hidden | `PageOssiaAssign::Exists(short, short)` | — | 1. `short`<br>2. `short` |
-| `0x10036fef8` | 104 | method | hidden | `PageOssiaAssign::Sweep(short&, short&)` | — | 1. `short&`<br>2. `short&` |
-| `0x10036ff60` | 132 | method | hidden | `PageOssiaAssign::GetLinkState(short, short)` | — | 1. `short`<br>2. `short` |
-| `0x10036ffe4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — |
-| `0x10036fff4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — |
-| `0x100370004` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — |
-| `0x10037000c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — |
-| `0x100370014` | 592 | static initializer | file-local | `__GLOBAL__sub_I_ARBMUSIC.CPP` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x1003694a0` | 12 | namespace function | hidden | `edraw::getEntRptTempIMT()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x1003694ac` | 248 | C++ function | hidden | `GetEntryMetrics(short, short, int, edraw::ENTREPORT*, edraw::IMTRACKER*, bool, edraw::EPageMgr*)` | — | 1. `short`<br>2. `short`<br>3. `int`<br>4. `edraw::ENTREPORT*`<br>5. `edraw::IMTRACKER*`<br>6. `bool`<br>7. `edraw::EPageMgr*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x1003695a4` | 208 | method | hidden | `edraw::IMTREPORT::IterateAllMeasEntryReports(std::__1::vector<edraw::EPageMgr*, std::__1::allocator<edraw::EPageMgr*>> const&, bool (*)(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*), void*)` | — | 1. `std::__1::vector<edraw::EPageMgr*, std::__1::allocator<edraw::EPageMgr*>> const&`<br>2. `bool (*)(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*)`<br>3. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369674` | 380 | method | hidden | `edraw::IMTREPORT::IterateMeasEntryReports(short, short, short, short, bool, bool, bool, bool (*)(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*), void*) const` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `bool`<br>6. `bool`<br>7. `bool`<br>8. `bool (*)(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool, void*)`<br>9. `void*`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x1003697f0` | 92 | method | hidden | `edraw::IMTREPORT::IsValidEntryReport(edraw::ENTREPORT const&, short, short, bool)` | — | 1. `edraw::ENTREPORT const&`<br>2. `short`<br>3. `short`<br>4. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036984c` | 380 | method | hidden | `edraw::IMTREPORT::IterateMeasEntryReports(short, short, short, short, bool, bool, bool, bool (*)(edraw::ENTREPORT&, edraw::IMTREPORT&, short, short, bool, void*), void*)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `bool`<br>6. `bool`<br>7. `bool`<br>8. `bool (*)(edraw::ENTREPORT&, edraw::IMTREPORT&, short, short, bool, void*)`<br>9. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x1003699c8` | 412 | method | hidden | `edraw::IMTREPORT::IterateMeasEntryReports(short, short, short, short, bool, bool, bool, IterateEntryRptFunctor&)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `bool`<br>6. `bool`<br>7. `bool`<br>8. `IterateEntryRptFunctor&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369b64` | 376 | method | hidden | `edraw::IMTREPORT::IterateMeasEntryReportsConst(short, short, short, short, bool, bool, bool, std::__1::function<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>&)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `bool`<br>6. `bool`<br>7. `bool`<br>8. `std::__1::function<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369cdc` | 72 | library | hidden | `std::__1::function<bool (edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool)>::operator()(edraw::ENTREPORT const&, edraw::IMTREPORT const&, short, short, bool) const` | — | — | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x100369d24` | 8 | method | hidden | `edraw::IMTREPORT::FindEntryReportConst(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369d2c` | 8 | method | hidden | `edraw::IMTREPORT::FindEntryReport(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369d34` | 84 | method | hidden | `edraw::IMTREPORT::GetEntryEDUsInMeasure(ATTACH_POINT_LIST&, edraw::IMTREPORT const*, short)` | — | 1. `ATTACH_POINT_LIST&`<br>2. `edraw::IMTREPORT const*`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369d88` | 268 | method | hidden | `edraw::IMTREPORT::GetEntryEDUsInMeasure(ATTACH_POINT_LIST&, short) const` | — | 1. `ATTACH_POINT_LIST&`<br>2. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369e94` | 144 | constructor | hidden | `edraw::IMTRACKER::IMTRACKER()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369f24` | 4 | constructor | hidden | `edraw::IMTRACKER::IMTRACKER()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100369f28` | 236 | constructor | hidden | `edraw::IMTRACKER::IMTRACKER(edraw::IMTRACKER const&)` | none (constructor) | 1. `edraw::IMTRACKER const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a014` | 4 | constructor | hidden | `edraw::IMTRACKER::IMTRACKER(edraw::IMTRACKER const&)` | none (constructor) | 1. `edraw::IMTRACKER const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a018` | 244 | operator | hidden | `edraw::IMTRACKER::operator=(edraw::IMTRACKER const&)` | — | 1. `edraw::IMTRACKER const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a10c` | 4 | destructor | hidden | `edraw::IMTRACKER::~IMTRACKER()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a110` | 4 | destructor | hidden | `edraw::IMTRACKER::~IMTRACKER()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a114` | 100 | method | hidden | `edraw::IMTRACKER::Clear()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a178` | 772 | method | hidden | `edraw::IMTRACKER::ReportObjEquivalent(edraw::Report_Object const*) const` | — | 1. `edraw::Report_Object const*`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a47c` | 44 | method | hidden | `edraw::IMTRACKER::GetKeySigRect(ERECT&) const` | — | 1. `ERECT&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a4a8` | 44 | method | hidden | `edraw::IMTRACKER::GetTimeSigRect(ERECT&) const` | — | 1. `ERECT&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a4d4` | 108 | method | hidden | `edraw::IMTRACKER::GetHardTop() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a540` | 104 | method | hidden | `edraw::IMTRACKER::GetHardLeft() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a5a8` | 108 | method | hidden | `edraw::IMTRACKER::GetHardBottom() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a614` | 112 | method | hidden | `edraw::IMTRACKER::GetHardRight() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a684` | 108 | method | hidden | `edraw::IMTRACKER::GetHardTopStaffLine() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a6f0` | 36 | method | hidden | `edraw::IMTRACKER::GetHardLeftScaled() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a714` | 44 | method | hidden | `edraw::IMTRACKER::GetHardRightScaled() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a740` | 48 | method | hidden | `edraw::IMTRACKER::GetHardTopScaled(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a770` | 48 | method | hidden | `edraw::IMTRACKER::GetHardBottomScaled(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a7a0` | 48 | method | hidden | `edraw::IMTRACKER::GetHardTopStaffLineScaled(int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a7d0` | 156 | method | hidden | `edraw::IMTRACKER::CalcHardStaffMidpointVert() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a86c` | 392 | method | hidden | `edraw::IMTRACKER::IMTStartEDU() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036a9f4` | 428 | method | hidden | `edraw::IMTRACKER::IMTEndEDU() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036aba0` | 232 | method | hidden | `edraw::IMTRACKER::Hilite(HILITE_TYPE) const` | — | 1. `HILITE_TYPE`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036ac88` | 696 | method | hidden | `edraw::IMTRACKER::IMTEduToEvpu(int, bool, int) const` | — | 1. `int`<br>2. `bool`<br>3. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036af40` | 320 | method | hidden | `edraw::IMTRACKER::GetMusicWidth() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b080` | 76 | method | hidden | `edraw::IMTRACKER::UpdateIMTFrameRect(egraf::EOBJDATA const&)` | — | 1. `egraf::EOBJDATA const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b0cc` | 124 | constructor | hidden | `edraw::IMTREPORT::IMTREPORT(edraw::IMTREPORT const&)` | none (constructor) | 1. `edraw::IMTREPORT const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b148` | 4 | constructor | hidden | `edraw::IMTREPORT::IMTREPORT(edraw::IMTREPORT const&)` | none (constructor) | 1. `edraw::IMTREPORT const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b14c` | 732 | method | hidden | `edraw::IMTREPORT::BuildOffScreenIMT(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b428` | 72 | method | hidden | `edraw::IMTREPORT::ShouldIterateMeasEntryReportsInRegularIMTTable(short) const` | — | 1. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b470` | 212 | constructor | hidden | `edraw::StaffSystemInfo::StaffSystemInfo()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b544` | 64 | destructor | hidden | `FinVector<edraw::IMTStaffInfo>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b584` | 4 | constructor | hidden | `edraw::StaffSystemInfo::StaffSystemInfo()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b588` | 216 | constructor | hidden | `edraw::StaffSystemInfo::StaffSystemInfo(edraw::EPageMgr*)` | none (constructor) | 1. `edraw::EPageMgr*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b660` | 4 | constructor | hidden | `edraw::StaffSystemInfo::StaffSystemInfo(edraw::EPageMgr*)` | none (constructor) | 1. `edraw::EPageMgr*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b664` | 252 | constructor | hidden | `edraw::StaffSystemInfo::StaffSystemInfo(edraw::StaffSystemInfo const&)` | none (constructor) | 1. `edraw::StaffSystemInfo const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b760` | 4 | constructor | hidden | `edraw::StaffSystemInfo::StaffSystemInfo(edraw::StaffSystemInfo const&)` | none (constructor) | 1. `edraw::StaffSystemInfo const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b764` | 128 | destructor | hidden | `edraw::StaffSystemInfo::~StaffSystemInfo()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b7e4` | 4 | destructor | hidden | `edraw::StaffSystemInfo::~StaffSystemInfo()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b7e8` | 152 | operator | hidden | `edraw::StaffSystemInfo::operator=(edraw::StaffSystemInfo const&)` | — | 1. `edraw::StaffSystemInfo const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b880` | 108 | method | hidden | `edraw::StaffSystemInfo::Reset()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b8ec` | 120 | method | hidden | `edraw::StaffSystemInfo::LoadStaffSystemInfo(short, unsigned short, short, int)` | — | 1. `short`<br>2. `unsigned short`<br>3. `short`<br>4. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036b964` | 408 | method | hidden | `edraw::StaffSystemInfo::LoadStaffInfoList(short, StaffSystemSpec const&, StaffSpecList const&, IULIST const&)` | — | 1. `short`<br>2. `StaffSystemSpec const&`<br>3. `StaffSpecList const&`<br>4. `IULIST const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036bafc` | 168 | method | hidden | `edraw::StaffSystemInfo::InsertIMTStaffInfo(short, short, INSTUSED const&, StaffSpec const&)` | — | 1. `short`<br>2. `short`<br>3. `INSTUSED const&`<br>4. `StaffSpec const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036bba4` | 4 | constructor | hidden | `edraw::IMTStaffInfo::IMTStaffInfo()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036bba8` | 204 | method | hidden | `edraw::IMTStaffInfo::InitIMTStaffInfo(short, short, INSTUSED const&, StaffSpec const&, StaffSystemSpec const&, int)` | — | 1. `short`<br>2. `short`<br>3. `INSTUSED const&`<br>4. `StaffSpec const&`<br>5. `StaffSystemSpec const&`<br>6. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036bc74` | 192 | template instantiation | hidden | `FinVector<edraw::IMTStaffInfo>::InsertItem(int, edraw::IMTStaffInfo const&)` | — | 1. `int`<br>2. `edraw::IMTStaffInfo const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036bd34` | 4 | destructor | hidden | `edraw::IMTStaffInfo::~IMTStaffInfo()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036bd38` | 124 | method | hidden | `edraw::StaffSystemInfo::GetImtStaffSlotInfo(short, edraw::IMTStaffInfo&) const` | — | 1. `short`<br>2. `edraw::IMTStaffInfo&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036bdb4` | 192 | operator | hidden | `edraw::IMTStaffInfo::operator=(edraw::IMTStaffInfo const&)` | — | 1. `edraw::IMTStaffInfo const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036be74` | 16 | method | hidden | `edraw::StaffSystemInfo::GetStaffInfoBase()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036be84` | 16 | method | hidden | `edraw::StaffSystemInfo::GetStaffInfoBase() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036be94` | 28 | method | hidden | `edraw::StaffSystemInfo::GetStaffInfoSize() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036beb0` | 144 | method | hidden | `edraw::StaffSystemInfo::AddStaffName(short, edraw::StaffName_Object const&)` | — | 1. `short`<br>2. `edraw::StaffName_Object const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036bf40` | 140 | method | hidden | `edraw::StaffSystemInfo::FindStaffNameObject(edraw::StaffName_Object const&)` | — | 1. `edraw::StaffName_Object const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036bfcc` | 244 | operator | hidden | `FinVector<edraw::IMTStaffInfo>::operator[](int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036c0c0` | 140 | method | hidden | `edraw::StaffSystemInfo::FindStaffNameObject(edraw::StaffName_Object const&) const` | — | 1. `edraw::StaffName_Object const&`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036c14c` | 244 | operator | hidden | `FinVector<edraw::IMTStaffInfo>::operator[](int) const` | — | 1. `int`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036c240` | 136 | constructor | hidden | `edraw::IMTStaffInfo::IMTStaffInfo()` | none (constructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036c2c8` | 264 | constructor | hidden | `edraw::IMTStaffInfo::IMTStaffInfo(edraw::IMTStaffInfo const&)` | none (constructor) | 1. `edraw::IMTStaffInfo const&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036c3d0` | 12 | method | hidden | `edraw::IMTRACKER::IsTypeInLineage(ReportObjectType) const` | — | 1. `ReportObjectType`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036c3dc` | 24 | method | hidden | `edraw::IMTRACKER::GetObjectTool() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036c3f4` | 72 | method | hidden | `edraw::IMTRACKER::Clone() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036c43c` | 72 | library | file-local | `std::__1::__throw_length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10036c484` | 44 | library | file-local | `std::length_error::length_error(char const*)` | — | 1. `char const*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10036c4b0` | 52 | library | file-local | `std::__1::__throw_bad_function_call()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10036c4e4` | 64 | destructor | hidden | `FinVector<edraw::IMTStaffInfo>::~FinVector()` | none (destructor) | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036c524` | 12 | template instantiation | hidden | `FinVector<edraw::IMTStaffInfo>::SetSize(int)` | — | 1. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036c530` | 68 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::resize(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10036c574` | 496 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::__append(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10036c764` | 144 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::__swap_out_circular_buffer(std::__1::__split_buffer<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>&>&)` | — | 1. `std::__1::__split_buffer<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>&>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10036c7f4` | 124 | library | hidden | `std::__1::__split_buffer<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>&>::__split_buffer(unsigned long, unsigned long, std::__1::allocator<edraw::IMTStaffInfo>&)` | — | 1. `unsigned long`<br>2. `unsigned long`<br>3. `std::__1::allocator<edraw::IMTStaffInfo>&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10036c870` | 184 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::vector(std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>> const&)` | — | 1. `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>> const&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10036c928` | 88 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::__vallocate(unsigned long)` | — | 1. `unsigned long` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10036c980` | 420 | library | hidden | `std::__1::enable_if<__is_cpp17_forward_iterator<edraw::IMTStaffInfo*>::value && is_constructible<edraw::IMTStaffInfo, std::__1::iterator_traits<edraw::IMTStaffInfo*>::reference>::value, void>::type std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::assign<edraw::IMTStaffInfo*>(edraw::IMTStaffInfo*, edraw::IMTStaffInfo*)` | `std::__1::enable_if<__is_cpp17_forward_iterator<edraw::IMTStaffInfo*>::value && is_constructible<edraw::IMTStaffInfo, std::__1::iterator_traits<edraw::IMTStaffInfo*>::reference>::value, void>::type` | 1. `edraw::IMTStaffInfo*`<br>2. `edraw::IMTStaffInfo*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10036cb24` | 396 | library | file-local | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::push_back(edraw::IMTStaffInfo const&)` | — | 1. `edraw::IMTStaffInfo const&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10036ccb0` | 1,016 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::insert(std::__1::__wrap_iter<edraw::IMTStaffInfo const*>, edraw::IMTStaffInfo const&)` | — | 1. `std::__1::__wrap_iter<edraw::IMTStaffInfo const*>`<br>2. `edraw::IMTStaffInfo const&` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10036d0a8` | 196 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::__move_range(edraw::IMTStaffInfo*, edraw::IMTStaffInfo*, edraw::IMTStaffInfo*)` | — | 1. `edraw::IMTStaffInfo*`<br>2. `edraw::IMTStaffInfo*`<br>3. `edraw::IMTStaffInfo*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10036d16c` | 224 | library | hidden | `std::__1::vector<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>>::__swap_out_circular_buffer(std::__1::__split_buffer<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>&>&, edraw::IMTStaffInfo*)` | — | 1. `std::__1::__split_buffer<edraw::IMTStaffInfo, std::__1::allocator<edraw::IMTStaffInfo>&>&`<br>2. `edraw::IMTStaffInfo*` | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10036d24c` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036d25c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036d264` | 16 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036d274` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036d27c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_4` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036d284` | 100 | constructor | hidden | `fcdlg::FCSimpleWaitforKeyDlg::FCSimpleWaitforKeyDlg(unsigned int, EWND)` | none (constructor) | 1. `unsigned int`<br>2. `EWND` (layout: [EWND](record-layouts.md#layout-EWND)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036d2e8` | 4 | method | hidden | `fcdlg::FCSimpleWaitforKeyDlg::DoDataExchange(void*)` | — | 1. `void*` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036d2ec` | 8 | method | hidden | `fcdlg::FCSimpleWaitforKeyDlg::OnWM_COMMAND(int, int, long, long)` | — | 1. `int`<br>2. `int`<br>3. `long`<br>4. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036d2f4` | 128 | method | hidden | `fcdlg::FCSimpleWaitforKeyDlg::OnMSG(unsigned int, long, long)` | — | 1. `unsigned int`<br>2. `long`<br>3. `long` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036d374` | 120 | method | hidden | `fcdlg::FCSimpleWaitforKeyDlg::OnKeyDown(unsigned int, unsigned int, unsigned int)` | — | 1. `unsigned int`<br>2. `unsigned int`<br>3. `unsigned int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036d3ec` | 100 | method | hidden | `fcdlg::FCSimpleWaitforKeyDlg::OnCancel()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036d450` | 108 | method | hidden | `fcdlg::FCSimpleWaitforKeyDlg::OnInitDialog()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036d4bc` | 7,712 | C++ function | hidden | `DrawOssia(short, int, int, int, int, int, bool, bool, bool)` | — | 1. `short`<br>2. `int`<br>3. `int`<br>4. `int`<br>5. `int`<br>6. `int`<br>7. `bool`<br>8. `bool`<br>9. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f2dc` | 52 | method | hidden | `OssiaHeader::LoadOssiaHeader(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f310` | 36 | method | hidden | `OssiaHeader::GetTimeSig() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f334` | 12 | method | hidden | `OssiaHeader::GetBarlineStyle() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f340` | 12 | method | hidden | `OssiaMusic::GetMeasurePositioningMode() const` | — | none<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f34c` | 24 | method | hidden | `OssiaHeader::SaveOssiaHeader(short) const` | — | 1. `short`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f364` | 64 | method | hidden | `OssiaHeader::SetTimeSig(TIMESIG const&)` | — | 1. `TIMESIG const&` (layout: [TIMESIG](record-layouts.md#layout-TIMESIG)) | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f3a4` | 20 | method | hidden | `OssiaHeader::SetBarlineStyle(BARLINE_STYLE)` | — | 1. `BARLINE_STYLE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f3b8` | 60 | method | hidden | `OssiaHeader::ReverseBytes()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f3f4` | 52 | method | hidden | `OssiaBounds::ReverseBytes()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f428` | 68 | method | hidden | `OssiaMusic::ReverseBytes()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f46c` | 24 | method | hidden | `OssiaMusic::SetMeasurePositioningMode(MS_POSMODE)` | — | 1. `MS_POSMODE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f484` | 40 | method | hidden | `MeasOssiaAssign::LoadMeasOssiaAssign(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f4ac` | 24 | method | hidden | `MeasOssiaAssign::LoadMeasOssiaAssign(short, short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f4c4` | 484 | method | hidden | `MeasOssiaAssign::SaveMeasOssiaAssign(short, short, short, bool, LINK_ITEMS_TYPE) const` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `bool`<br>5. `LINK_ITEMS_TYPE`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f6a8` | 280 | method | hidden | `MeasOssiaAssign::SetLinkState(SET_LINK_STATE, short, short, short, LINK_ITEMS_TYPE)` | — | 1. `SET_LINK_STATE`<br>2. `short`<br>3. `short`<br>4. `short`<br>5. `LINK_ITEMS_TYPE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f7c0` | 364 | method | hidden | `MeasOssiaAssign::Delete(short, short, int, int)` | — | 1. `short`<br>2. `short`<br>3. `int`<br>4. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f92c` | 128 | method | hidden | `MeasOssiaAssign::Sweep(short&, short, short&)` | — | 1. `short&`<br>2. `short`<br>3. `short&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f9ac` | 24 | method | hidden | `MeasOssiaAssign::Delete(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f9c4` | 36 | method | hidden | `MeasOssiaAssign::CopyReplace(short, short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036f9e8` | 36 | method | hidden | `MeasOssiaAssign::MoveReplace(short, short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short`<br>4. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fa0c` | 128 | method | hidden | `MeasOssiaAssign::SweepAll(short&, short&, short&)` | — | 1. `short&`<br>2. `short&`<br>3. `short&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fa8c` | 176 | method | hidden | `MeasOssiaAssign::GetLinkState(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fb3c` | 60 | method | hidden | `MeasOssiaAssign::ReverseBytes()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fb78` | 36 | method | hidden | `PageOssiaAssign::LoadPageOssiaAssign(short, short)` | — | 1. `short`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fb9c` | 20 | method | hidden | `PageOssiaAssign::LoadPageOssiaAssign(short, short, short)` | — | 1. `short`<br>2. `short`<br>3. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fbb0` | 492 | method | hidden | `PageOssiaAssign::SavePageOssiaAssign(short, short, bool, LINK_ITEMS_TYPE) const` | — | 1. `short`<br>2. `short`<br>3. `bool`<br>4. `LINK_ITEMS_TYPE`<br>qualifier `const` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fd9c` | 296 | method | hidden | `PageOssiaAssign::SetLinkState(SET_LINK_STATE, short, short, LINK_ITEMS_TYPE)` | — | 1. `SET_LINK_STATE`<br>2. `short`<br>3. `short`<br>4. `LINK_ITEMS_TYPE` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fec4` | 20 | method | hidden | `PageOssiaAssign::Delete(short)` | — | 1. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fed8` | 16 | method | hidden | `PageOssiaAssign::Delete(short, short)` | — | 1. `short`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fee8` | 16 | method | hidden | `PageOssiaAssign::Exists(short, short)` | — | 1. `short`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fef8` | 104 | method | hidden | `PageOssiaAssign::Sweep(short&, short&)` | — | 1. `short&`<br>2. `short&` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036ff60` | 132 | method | hidden | `PageOssiaAssign::GetLinkState(short, short)` | — | 1. `short`<br>2. `short` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036ffe4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_0` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10036fff4` | 16 | C function | file-local | `_OUTLINED_FUNCTION_1` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100370004` | 8 | C function | file-local | `_OUTLINED_FUNCTION_2` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x10037000c` | 8 | C function | file-local | `_OUTLINED_FUNCTION_3` | — | — | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
+| `0x100370014` | 592 | static initializer | file-local | `__GLOBAL__sub_I_ARBMUSIC.CPP` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:204` |
 
 ## Cold parts at the end of the code
 
 The compiler moved these rarely run parts of this range's functions to the end of the code section. Each row names the address of the function it belongs to.
 
-| Address | Size | Type | Linkage | Symbol and parent function |
-| --- | ---: | --- | --- | --- |
-| `0x100b0ddf0` | 36 | cold clone | file-local | `edraw::IMTRACKER::IMTStartEDU() const (.cold.1)`<br>part of `0x10036a86c` |
-| `0x100b0de14` | 36 | cold clone | file-local | `edraw::IMTRACKER::IMTEndEDU() const (.cold.1)`<br>part of `0x10036a9f4` |
-| `0x100b0de38` | 36 | cold clone | file-local | `edraw::IMTRACKER::IMTEduToEvpu(int, bool, int) const (.cold.1)`<br>part of `0x10036ac88` |
-| `0x100b0de5c` | 36 | cold clone | file-local | `edraw::IMTRACKER::GetMusicWidth() const (.cold.1)`<br>part of `0x10036af40` |
-| `0x100b0de80` | 96 | cold clone | file-local | `edraw::StaffSystemInfo::StaffSystemInfo() (.cold.1)`<br>part of `0x10036b470` |
-| `0x100b0dee0` | 96 | cold clone | file-local | `edraw::StaffSystemInfo::StaffSystemInfo(edraw::EPageMgr*) (.cold.1)`<br>part of `0x10036b588` |
-| `0x100b0df40` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.1)`<br>part of `0x10036d4bc` |
-| `0x100b0df64` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.2)`<br>part of `0x10036d4bc` |
-| `0x100b0df88` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.3)`<br>part of `0x10036d4bc` |
-| `0x100b0dfac` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.4)`<br>part of `0x10036d4bc` |
-| `0x100b0dfd0` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.5)`<br>part of `0x10036d4bc` |
-| `0x100b0dff4` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.6)`<br>part of `0x10036d4bc` |
-| `0x100b0e018` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.7)`<br>part of `0x10036d4bc` |
-| `0x100b0e03c` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.8)`<br>part of `0x10036d4bc` |
-| `0x100b0e060` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.9)`<br>part of `0x10036d4bc` |
-| `0x100b0e084` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.10)`<br>part of `0x10036d4bc` |
+| Address | Size | Type | Linkage | Symbol and parent function | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- |
+| `0x100b0ddf0` | 36 | cold clone | file-local | `edraw::IMTRACKER::IMTStartEDU() const (.cold.1)`<br>part of `0x10036a86c` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036a86c; range-inference:204` |
+| `0x100b0de14` | 36 | cold clone | file-local | `edraw::IMTRACKER::IMTEndEDU() const (.cold.1)`<br>part of `0x10036a9f4` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036a9f4; range-inference:204` |
+| `0x100b0de38` | 36 | cold clone | file-local | `edraw::IMTRACKER::IMTEduToEvpu(int, bool, int) const (.cold.1)`<br>part of `0x10036ac88` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036ac88; range-inference:204` |
+| `0x100b0de5c` | 36 | cold clone | file-local | `edraw::IMTRACKER::GetMusicWidth() const (.cold.1)`<br>part of `0x10036af40` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036af40; range-inference:204` |
+| `0x100b0de80` | 96 | cold clone | file-local | `edraw::StaffSystemInfo::StaffSystemInfo() (.cold.1)`<br>part of `0x10036b470` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036b470; range-inference:204` |
+| `0x100b0dee0` | 96 | cold clone | file-local | `edraw::StaffSystemInfo::StaffSystemInfo(edraw::EPageMgr*) (.cold.1)`<br>part of `0x10036b588` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036b588; range-inference:204` |
+| `0x100b0df40` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.1)`<br>part of `0x10036d4bc` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036d4bc; range-inference:204` |
+| `0x100b0df64` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.2)`<br>part of `0x10036d4bc` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036d4bc; range-inference:204` |
+| `0x100b0df88` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.3)`<br>part of `0x10036d4bc` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036d4bc; range-inference:204` |
+| `0x100b0dfac` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.4)`<br>part of `0x10036d4bc` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036d4bc; range-inference:204` |
+| `0x100b0dfd0` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.5)`<br>part of `0x10036d4bc` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036d4bc; range-inference:204` |
+| `0x100b0dff4` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.6)`<br>part of `0x10036d4bc` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036d4bc; range-inference:204` |
+| `0x100b0e018` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.7)`<br>part of `0x10036d4bc` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036d4bc; range-inference:204` |
+| `0x100b0e03c` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.8)`<br>part of `0x10036d4bc` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036d4bc; range-inference:204` |
+| `0x100b0e060` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.9)`<br>part of `0x10036d4bc` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036d4bc; range-inference:204` |
+| `0x100b0e084` | 36 | cold clone | file-local | `DrawOssia(short, int, int, int, int, int, bool, bool, bool) (.cold.10)`<br>part of `0x10036d4bc` | [Finale](../THIRD-PARTY.md#finale) | `cold-parent:0x10036d4bc; range-inference:204` |
 
 ## Data in binary order
 

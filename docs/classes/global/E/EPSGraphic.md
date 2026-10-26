@@ -1,10 +1,14 @@
 # `EPSGraphic`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 184 bytes (allocation) | `operator new(184)` before its constructor |
 | Polymorphic | yes: vtable `0x1028f3a88`, 23 slots in its first group | decoded vtable |
 | Base classes | `XGraphic` (public) | typeinfo |
@@ -55,15 +59,15 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1005ee4d8` | `EPSGraphic::EPSGraphic(TGRAPHIC const&, XFile&, short, short, GraphicID const*, GraphicGroup*)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) |
-| `0x1005ee504` | `EPSGraphic::~EPSGraphic()` | destructor | none | none | [339](../../../source-files/339-WizardTempo.cpp.md) |
-| `0x1005ee56c` | `EPSGraphic::SetDeviceRect(EHRECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) |
-| `0x1005ee5ac` | `EPSGraphic::IXGraphic(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) |
-| `0x1005ee9f8` | `EPSGraphic::DrawGraphic(int, int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) |
-| `0x1005eeb4c` | `EPSGraphic::SyncPreview()` | method | `unknown_return_t` **slot** | none | [339](../../../source-files/339-WizardTempo.cpp.md) |
-| `0x1005eec04` | `EPSGraphic::IsTypeInLineage(ReportObjectType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1005ee4d8` | `EPSGraphic::EPSGraphic(TGRAPHIC const&, XFile&, short, short, GraphicID const*, GraphicGroup*)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee504` | `EPSGraphic::~EPSGraphic()` | destructor | none | none | [339](../../../source-files/339-WizardTempo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee56c` | `EPSGraphic::SetDeviceRect(EHRECT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee5ac` | `EPSGraphic::IXGraphic(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005ee9f8` | `EPSGraphic::DrawGraphic(int, int, int, int) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005eeb4c` | `EPSGraphic::SyncPreview()` | method | `unknown_return_t` **slot** | none | [339](../../../source-files/339-WizardTempo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:339` |
+| `0x1005eec04` | `EPSGraphic::IsTypeInLineage(ReportObjectType) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [339](../../../source-files/339-WizardTempo.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:339` |
 
 <a id="header"></a>
 

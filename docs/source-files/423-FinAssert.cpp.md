@@ -1,5 +1,7 @@
 # FinAssert.cpp
 
+[Component origins](../THIRD-PARTY.md)
+
 [Index](../SOURCE-FILES.md) · range 423 of 635 · previous: [MeasureExpPositioningPage.cpp](422-MeasureExpPositioningPage.cpp.md) · next: [VirtualInstrumentCommon.cpp](424-VirtualInstrumentCommon.cpp.md)
 
 | Property | Value |
@@ -10,6 +12,8 @@
 | Functions | 8 (8 names) |
 | Static initializer | `__GLOBAL__sub_I_FinAssert.cpp` at `0x10070ee20`, 520 bytes |
 | Types | static initializer 1, C++ function 6, library 1 |
+| Origins (including cold parts) | [Finale](../THIRD-PARTY.md#finale) 8 |
+| Origin evidence | union of per-function assignments; an initializer does not establish the origin of the whole range |
 | Linkage | hidden 6, file-local 2 |
 | Main owners | (unqualified) 7, `std::__1::set<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::less<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>, std::__1::allocator<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>` 1 |
 | Cold parts at the end of the code | 0 (0 bytes) |
@@ -22,16 +26,16 @@ This range ends with the static initializer of the named file. Its earlier funct
 
 ## Functions in binary order
 
-| Address | Size | Type | Linkage | Symbol | Returns | Parameters |
-| --- | ---: | --- | --- | --- | --- | --- |
-| `0x10070ed28` | 40 | library | file-local | `std::__1::set<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::less<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>, std::__1::allocator<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::~set()` | — | none |
-| `0x10070ed50` | 12 | C++ function | hidden | `GetLogAsserts()` | — | none |
-| `0x10070ed5c` | 12 | C++ function | hidden | `SetLogAsserts(bool)` | — | 1. `bool` |
-| `0x10070ed68` | 12 | C++ function | hidden | `GetAssertLevel()` | — | none |
-| `0x10070ed74` | 20 | C++ function | hidden | `SetAssertLevel(ASSERT_LEVEL)` | — | 1. `ASSERT_LEVEL` |
-| `0x10070ed88` | 60 | C++ function | hidden | `RestoreDisabledAsserts()` | — | none |
-| `0x10070edc4` | 92 | C++ function | hidden | `CallFinDebugger(char const*, int)` | — | 1. `char const*`<br>2. `int` |
-| `0x10070ee20` | 520 | static initializer | file-local | `__GLOBAL__sub_I_FinAssert.cpp` | `void` | none |
+| Address | Size | Type | Linkage | Symbol | Returns | Parameters | Origin | Origin evidence |
+| --- | ---: | --- | --- | --- | --- | --- | --- | --- |
+| `0x10070ed28` | 40 | library | file-local | `std::__1::set<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>, std::__1::less<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>, std::__1::allocator<std::__1::pair<int, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>>>>>::~set()` | — | none | [Finale](../THIRD-PARTY.md#finale); C++ standard library templates | `shared-std` |
+| `0x10070ed50` | 12 | C++ function | hidden | `GetLogAsserts()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:423` |
+| `0x10070ed5c` | 12 | C++ function | hidden | `SetLogAsserts(bool)` | — | 1. `bool` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:423` |
+| `0x10070ed68` | 12 | C++ function | hidden | `GetAssertLevel()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:423` |
+| `0x10070ed74` | 20 | C++ function | hidden | `SetAssertLevel(ASSERT_LEVEL)` | — | 1. `ASSERT_LEVEL` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:423` |
+| `0x10070ed88` | 60 | C++ function | hidden | `RestoreDisabledAsserts()` | — | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:423` |
+| `0x10070edc4` | 92 | C++ function | hidden | `CallFinDebugger(char const*, int)` | — | 1. `char const*`<br>2. `int` | [Finale](../THIRD-PARTY.md#finale) | `range-inference:423` |
+| `0x10070ee20` | 520 | static initializer | file-local | `__GLOBAL__sub_I_FinAssert.cpp` | `void` | none | [Finale](../THIRD-PARTY.md#finale) | `range-inference:423` |
 
 ## Data in binary order
 

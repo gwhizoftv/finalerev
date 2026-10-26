@@ -1,10 +1,14 @@
 # `StemOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 22, constructor 2, operator 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,32 +33,32 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10062a5a4` | `StemOptions::GetStemOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062a5e8` | `StemOptions::SetHalfStemLength(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062a614` | `StemOptions::SetStemLength(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062a640` | `StemOptions::SetSecondaryStemLength(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062a66c` | `StemOptions::SetRevStemAdj(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062a698` | `StemOptions::SetNoReverseStems(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062a6a4` | `StemOptions::SetStemWidth(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062a6d0` | `StemOptions::SetStemLift(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062a6fc` | `StemOptions::SetUseStemConnections(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062a708` | `StemOptions::SetStemConnect(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062a78c` | `StemOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062ab18` | `StemOptions::StemOptions(StemOptions const&)` | constructor | none | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062ab94` | `StemOptions::operator=(StemOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062ac04` | `StemOptions::CreateStemOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062add8` | `StemOptions::Load()` | method | `unknown_return_t` **slot** | none | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062ae20` | `StemOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062aef0` | `StemOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062b3b4` | `StemOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062b92c` | `StemOptions::Reset()` | method | `unknown_return_t` **slot** | none | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062b9c0` | `StemOptions::Save() const` | method | `unknown_return_t` **slot** | none | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062ba10` | `StemOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062ba9c` | `StemOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062bb28` | `StemOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
-| `0x10062bc74` | `StemOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10062a5a4` | `StemOptions::GetStemOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062a5e8` | `StemOptions::SetHalfStemLength(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062a614` | `StemOptions::SetStemLength(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062a640` | `StemOptions::SetSecondaryStemLength(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062a66c` | `StemOptions::SetRevStemAdj(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062a698` | `StemOptions::SetNoReverseStems(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062a6a4` | `StemOptions::SetStemWidth(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062a6d0` | `StemOptions::SetStemLift(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062a6fc` | `StemOptions::SetUseStemConnections(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062a708` | `StemOptions::SetStemConnect(StemOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062a78c` | `StemOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062ab18` | `StemOptions::StemOptions(StemOptions const&)` | constructor | none | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062ab94` | `StemOptions::operator=(StemOptions const&)` | operator | `unknown_return_t` **slot** | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062ac04` | `StemOptions::CreateStemOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062add8` | `StemOptions::Load()` | method | `unknown_return_t` **slot** | none | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062ae20` | `StemOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062aef0` | `StemOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062b3b4` | `StemOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062b92c` | `StemOptions::Reset()` | method | `unknown_return_t` **slot** | none | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062b9c0` | `StemOptions::Save() const` | method | `unknown_return_t` **slot** | none | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062ba10` | `StemOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062ba9c` | `StemOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062bb28` | `StemOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
+| `0x10062bc74` | `StemOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [360](../../../source-files/360-StemOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:360` |
 
 ## Static members
 

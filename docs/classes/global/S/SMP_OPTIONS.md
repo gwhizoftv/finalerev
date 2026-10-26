@@ -1,10 +1,14 @@
 # `SMP_OPTIONS`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 26, constructor 2, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 152 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -33,37 +37,37 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10066e5d8` | `SMP_OPTIONS::GetSMPOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066e61c` | `SMP_OPTIONS::SetSoloStaff(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066e648` | `SMP_OPTIONS::SetSoloInst(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066e674` | `SMP_OPTIONS::SetIaEnabled(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066e680` | `SMP_OPTIONS::SetIncludeMusFile(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066e68c` | `SMP_OPTIONS::SetIsAssessable(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066e698` | `SMP_OPTIONS::SetIncludeAudio(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066e6a4` | `SMP_OPTIONS::SetUseLinkedPartsForSmInsts(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066e6b0` | `SMP_OPTIONS::SetPartIDForDisplay(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066e6dc` | `SMP_OPTIONS::SetAccomp(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066e71c` | `SMP_OPTIONS::SetSmInstName(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066e774` | `SMP_OPTIONS::SetTitle(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066e7cc` | `SMP_OPTIONS::SetComposer(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066e824` | `SMP_OPTIONS::SetCopyright(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066e87c` | `SMP_OPTIONS::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066ed54` | `SMP_OPTIONS::CreateSMPOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066ef34` | `SMP_OPTIONS::Exist()` | method | `unknown_return_t` **slot** | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066efc0` | `SMP_OPTIONS::Load()` | method | `unknown_return_t` **slot** | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066f088` | `SMP_OPTIONS::Save()` | method | `unknown_return_t` **slot** | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066f164` | `SMP_OPTIONS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066f1c0` | `SMP_OPTIONS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066f5b4` | `SMP_OPTIONS::ResetDefaults()` | method | `unknown_return_t` **slot** | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066f6a0` | `SMP_OPTIONS::LoadSMStrings()` | method | `unknown_return_t` **slot** | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066f6e8` | `SMP_OPTIONS::LoadSMString(short, FinUString&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066f830` | `SMP_OPTIONS::SaveSMStrings()` | method | `unknown_return_t` **slot** | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066f878` | `SMP_OPTIONS::SaveSMString(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066f940` | `SMP_OPTIONS::SMP_OPTIONS(char const*)` | constructor | none | `a1` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066fa10` | `SMP_OPTIONS::~SMP_OPTIONS()` | destructor | none | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
-| `0x10066fa70` | `SMP_OPTIONS::SMP_OPTIONS()` | constructor | none | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10066e5d8` | `SMP_OPTIONS::GetSMPOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066e61c` | `SMP_OPTIONS::SetSoloStaff(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066e648` | `SMP_OPTIONS::SetSoloInst(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066e674` | `SMP_OPTIONS::SetIaEnabled(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066e680` | `SMP_OPTIONS::SetIncludeMusFile(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066e68c` | `SMP_OPTIONS::SetIsAssessable(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066e698` | `SMP_OPTIONS::SetIncludeAudio(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066e6a4` | `SMP_OPTIONS::SetUseLinkedPartsForSmInsts(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066e6b0` | `SMP_OPTIONS::SetPartIDForDisplay(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066e6dc` | `SMP_OPTIONS::SetAccomp(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066e71c` | `SMP_OPTIONS::SetSmInstName(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066e774` | `SMP_OPTIONS::SetTitle(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066e7cc` | `SMP_OPTIONS::SetComposer(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066e824` | `SMP_OPTIONS::SetCopyright(SMP_OPTIONS&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066e87c` | `SMP_OPTIONS::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066ed54` | `SMP_OPTIONS::CreateSMPOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066ef34` | `SMP_OPTIONS::Exist()` | method | `unknown_return_t` **slot** | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066efc0` | `SMP_OPTIONS::Load()` | method | `unknown_return_t` **slot** | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066f088` | `SMP_OPTIONS::Save()` | method | `unknown_return_t` **slot** | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066f164` | `SMP_OPTIONS::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066f1c0` | `SMP_OPTIONS::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066f5b4` | `SMP_OPTIONS::ResetDefaults()` | method | `unknown_return_t` **slot** | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066f6a0` | `SMP_OPTIONS::LoadSMStrings()` | method | `unknown_return_t` **slot** | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066f6e8` | `SMP_OPTIONS::LoadSMString(short, FinUString&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066f830` | `SMP_OPTIONS::SaveSMStrings()` | method | `unknown_return_t` **slot** | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066f878` | `SMP_OPTIONS::SaveSMString(short, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066f940` | `SMP_OPTIONS::SMP_OPTIONS(char const*)` | constructor | none | `a1` **slots** | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066fa10` | `SMP_OPTIONS::~SMP_OPTIONS()` | destructor | none | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
+| `0x10066fa70` | `SMP_OPTIONS::SMP_OPTIONS()` | constructor | none | none | [379](../../../source-files/379-SMPOptionsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:379` |
 
 ## Static members
 

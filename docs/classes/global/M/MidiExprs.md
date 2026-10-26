@@ -1,10 +1,14 @@
 # `MidiExprs`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 29, constructor 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 10 bytes (exact) | `std::vector<MidiExprs>` holds `SIZE_MAX / 10` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -31,39 +35,39 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1001793f4` | `MidiExprs::MidiExprs(int, unsigned char, unsigned char, unsigned char)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179408` | `MidiExprs::MidiExprs(int, emidi::MIDIPACKET const&)` | constructor | none | `a1`, `a2` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179460` | `MidiExprs::LoadMidiExprs(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179478` | `MidiExprs::SaveMidiExprs(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x1001794c4` | `MidiExprs::InsertMidiExprs(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179670` | `MidiExprs::CountIncis(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179684` | `MidiExprs::SetFinPatch(FIN_PATCH const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179698` | `MidiExprs::GetFinPatch(FIN_PATCH&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x1001796ac` | `MidiExprs::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x1001796e0` | `MidiExprs::Delete(short, short, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179808` | `MidiExprs::Delete(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179820` | `MidiExprs::CopyReplace(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179844` | `MidiExprs::MoveReplace(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179868` | `MidiExprs::Exist(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179880` | `MidiExprs::LoadAll(short, short, FinVector<MidiExprs>&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x100179898` | `MidiExprs::SweepAll(short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x10017991c` | `MidiExprs::SweepAllBack(short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) |
-| `0x1008951a4` | `MidiExprs::FX_LoadEData(EDataID const&, EDTMidiExpression*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x100899804` | `MidiExprs::FX_SaveEData(EDataID const&, EDTMidiExpression const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089c20c` | `MidiExprs::FX_CreateEData(EDataID&, EDTMidiExpression const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x10089efec` | `MidiExprs::FX_PreviousEData(EDataID&, EDTMidiExpression*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1008a0cf4` | `MidiExprs::FX_NextEData(EDataID&, EDTMidiExpression*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) |
-| `0x1009a42f8` | `MidiExprs::GetMidiExprsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) |
-| `0x1009a433c` | `MidiExprs::SetEldur(MidiExprs&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) |
-| `0x1009a4368` | `MidiExprs::SetStatus(MidiExprs&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) |
-| `0x1009a4394` | `MidiExprs::SetData1(MidiExprs&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) |
-| `0x1009a43c0` | `MidiExprs::SetData2(MidiExprs&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) |
-| `0x1009a43ec` | `MidiExprs::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) |
-| `0x1009a45d0` | `MidiExprs::CreateMidiExprs(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) |
-| `0x1009a46d8` | `MidiExprs::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) |
-| `0x1009a4760` | `MidiExprs::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1001793f4` | `MidiExprs::MidiExprs(int, unsigned char, unsigned char, unsigned char)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100179408` | `MidiExprs::MidiExprs(int, emidi::MIDIPACKET const&)` | constructor | none | `a1`, `a2` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100179460` | `MidiExprs::LoadMidiExprs(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100179478` | `MidiExprs::SaveMidiExprs(short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x1001794c4` | `MidiExprs::InsertMidiExprs(short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100179670` | `MidiExprs::CountIncis(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100179684` | `MidiExprs::SetFinPatch(FIN_PATCH const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100179698` | `MidiExprs::GetFinPatch(FIN_PATCH&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x1001796ac` | `MidiExprs::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x1001796e0` | `MidiExprs::Delete(short, short, int, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100179808` | `MidiExprs::Delete(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100179820` | `MidiExprs::CopyReplace(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100179844` | `MidiExprs::MoveReplace(short, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100179868` | `MidiExprs::Exist(short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100179880` | `MidiExprs::LoadAll(short, short, FinVector<MidiExprs>&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x100179898` | `MidiExprs::SweepAll(short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x10017991c` | `MidiExprs::SweepAllBack(short&, short&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [84](../../../source-files/084-AudioInputSignalProcessor.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:84` |
+| `0x1008951a4` | `MidiExprs::FX_LoadEData(EDataID const&, EDTMidiExpression*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x100899804` | `MidiExprs::FX_SaveEData(EDataID const&, EDTMidiExpression const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089c20c` | `MidiExprs::FX_CreateEData(EDataID&, EDTMidiExpression const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x10089efec` | `MidiExprs::FX_PreviousEData(EDataID&, EDTMidiExpression*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1008a0cf4` | `MidiExprs::FX_NextEData(EDataID&, EDTMidiExpression*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [530](../../../source-files/530-EXDATA.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:530` |
+| `0x1009a42f8` | `MidiExprs::GetMidiExprsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:579` |
+| `0x1009a433c` | `MidiExprs::SetEldur(MidiExprs&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:579` |
+| `0x1009a4368` | `MidiExprs::SetStatus(MidiExprs&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:579` |
+| `0x1009a4394` | `MidiExprs::SetData1(MidiExprs&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:579` |
+| `0x1009a43c0` | `MidiExprs::SetData2(MidiExprs&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:579` |
+| `0x1009a43ec` | `MidiExprs::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:579` |
+| `0x1009a45d0` | `MidiExprs::CreateMidiExprs(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:579` |
+| `0x1009a46d8` | `MidiExprs::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eDetailKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:579` |
+| `0x1009a4760` | `MidiExprs::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [579](../../../source-files/579-MidiExprsMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:579` |
 
 ## Static members
 

@@ -1,10 +1,14 @@
 # `edlg::OMD_DATA`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 5 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 41 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -32,13 +36,13 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1007c19bc` | `edlg::OMD_DATA::InitOssiaMeasureDesignerDialog(EDLG)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [469](../../source-files/469-PercussionMIDIMenus.CPP.md) |
-| `0x1007c2268` | `edlg::OMD_DATA::DoOKButton(EDLG)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [469](../../source-files/469-PercussionMIDIMenus.CPP.md) |
-| `0x1007c2664` | `edlg::OMD_DATA::DoClefButton(EDLG)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [469](../../source-files/469-PercussionMIDIMenus.CPP.md) |
-| `0x1007c2758` | `edlg::OMD_DATA::DoKeyButton(EDLG)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [469](../../source-files/469-PercussionMIDIMenus.CPP.md) |
-| `0x1007c27f8` | `edlg::OMD_DATA::DoTimeButton(EDLG)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [469](../../source-files/469-PercussionMIDIMenus.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1007c19bc` | `edlg::OMD_DATA::InitOssiaMeasureDesignerDialog(EDLG)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [469](../../source-files/469-PercussionMIDIMenus.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:469` |
+| `0x1007c2268` | `edlg::OMD_DATA::DoOKButton(EDLG)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [469](../../source-files/469-PercussionMIDIMenus.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:469` |
+| `0x1007c2664` | `edlg::OMD_DATA::DoClefButton(EDLG)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [469](../../source-files/469-PercussionMIDIMenus.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:469` |
+| `0x1007c2758` | `edlg::OMD_DATA::DoKeyButton(EDLG)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [469](../../source-files/469-PercussionMIDIMenus.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:469` |
+| `0x1007c27f8` | `edlg::OMD_DATA::DoTimeButton(EDLG)` | qualified function | `unknown_return_t` **slot** | `a1` **slots** | [469](../../source-files/469-PercussionMIDIMenus.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:469` |
 
 <a id="header"></a>
 

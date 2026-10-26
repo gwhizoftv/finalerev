@@ -1,10 +1,14 @@
 # `edlg::ARRAYSTUFF`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 12 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,9 +29,9 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10091cd88` | `edlg::ARRAYSTUFF::CheckDependencies(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../source-files/556-PercNotation.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10091cd88` | `edlg::ARRAYSTUFF::CheckDependencies(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [556](../../source-files/556-PercNotation.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:556` |
 
 <a id="header"></a>
 

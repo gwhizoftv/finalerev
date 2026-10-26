@@ -1,10 +1,14 @@
 # `MemoryBufferHelperBase`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 8, destructor 5, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 176 bytes | |
 | Polymorphic | yes: vtable `0x1028fa7d8`, 9 slots in its first group | decoded vtable |
 | Base classes | `PerformanceLoggerHelper` (public) | typeinfo |
@@ -44,20 +48,20 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10013ab50` | `MemoryBufferHelperBase::OnShutdown()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x10013ab50` | `MemoryBufferHelperBase::OnStartup()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
-| `0x1006dc0fc` | `MemoryBufferHelperBase::MemoryBufferHelperBase()` | constructor | none | none | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1006dc140` | `MemoryBufferHelperBase::~MemoryBufferHelperBase()` | destructor | none | none | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1006dc1a4` | `MemoryBufferHelperBase::writeToStream(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, MemoryBufferHelperBase::LogData&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1006dc4b0` | `MemoryBufferHelperBase::Startup()` | method | `unknown_return_t` **slot** | none | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1006dc54c` | `MemoryBufferHelperBase::Allocate(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1006dc6cc` | `MemoryBufferHelperBase::WriterThread(MemoryBufferHelperBase*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1006dc70c` | `MemoryBufferHelperBase::Shutdown()` | method | `unknown_return_t` **slot** | none | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1006dc758` | `MemoryBufferHelperBase::LogInternal(PerformanceLoggerCategory, int, PerformanceLoggerEventType)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1006dc7e0` | `MemoryBufferHelperBase::WaitForSignal()` | method | `unknown_return_t` **slot** | none | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
-| `0x1006dc834` | `MemoryBufferHelperBase::UpdateLogStream()` | method | `unknown_return_t` **slot** | none | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `MemoryBufferHelperBase::OnShutdown()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x10013ab50` | `MemoryBufferHelperBase::OnStartup()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale), [JUCE](../../../THIRD-PARTY.md#juce), [TinyXML](../../../THIRD-PARTY.md#tinyxml); C++ standard library templates | `debug-map:UsageTrackingPref.cpp; juce-corroborated-definition; tinyxml-corroborated-definition; shared-std; folded/shared-origins` |
+| `0x1006dc0fc` | `MemoryBufferHelperBase::MemoryBufferHelperBase()` | constructor | none | none | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1006dc140` | `MemoryBufferHelperBase::~MemoryBufferHelperBase()` | destructor | none | none | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1006dc1a4` | `MemoryBufferHelperBase::writeToStream(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, MemoryBufferHelperBase::LogData&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1006dc4b0` | `MemoryBufferHelperBase::Startup()` | method | `unknown_return_t` **slot** | none | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1006dc54c` | `MemoryBufferHelperBase::Allocate(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1006dc6cc` | `MemoryBufferHelperBase::WriterThread(MemoryBufferHelperBase*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1006dc70c` | `MemoryBufferHelperBase::Shutdown()` | method | `unknown_return_t` **slot** | none | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1006dc758` | `MemoryBufferHelperBase::LogInternal(PerformanceLoggerCategory, int, PerformanceLoggerEventType)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1006dc7e0` | `MemoryBufferHelperBase::WaitForSignal()` | method | `unknown_return_t` **slot** | none | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
+| `0x1006dc834` | `MemoryBufferHelperBase::UpdateLogStream()` | method | `unknown_return_t` **slot** | none | [407](../../../source-files/407-RepeatEndingTextMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:407` |
 
 <a id="header"></a>
 

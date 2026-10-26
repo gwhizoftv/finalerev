@@ -1,10 +1,14 @@
 # `TURL`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 4, destructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x1028d29a0`, 6 slots in its first group | decoded vtable |
 | Base classes | `TCFType` (public) | typeinfo |
@@ -29,11 +33,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100122a90` | `TURL::TURL(__CFURL const*, CFOwnership)` | constructor | none | `a1`, `a2` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) |
-| `0x100122af8` | `TURL::TURL(FSRef const*)` | constructor | none | `a1` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) |
-| `0x100122b68` | `TURL::~TURL()` | destructor | none | none | [68](../../../source-files/068-GRAPHICS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100122a90` | `TURL::TURL(__CFURL const*, CFOwnership)` | constructor | none | `a1`, `a2` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x100122af8` | `TURL::TURL(FSRef const*)` | constructor | none | `a1` **slots** | [68](../../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:68` |
+| `0x100122b68` | `TURL::~TURL()` | destructor | none | none | [68](../../../source-files/068-GRAPHICS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:68` |
 
 <a id="header"></a>
 

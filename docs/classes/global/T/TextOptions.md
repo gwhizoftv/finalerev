@@ -1,10 +1,14 @@
 # `TextOptions`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 31 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 38 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -33,39 +37,39 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10058ae80` | `TextOptions::GetTextOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058aec4` | `TextOptions::Load()` | method | `unknown_return_t` **slot** | none | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058af34` | `TextOptions::Reset()` | method | `unknown_return_t` **slot** | none | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058af90` | `TextOptions::Save() const` | method | `unknown_return_t` **slot** | none | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b004` | `TextOptions::LoadInsertSymbolInfoList(InsertSymbolInfo*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b0a8` | `TextOptions::SaveInsertSymbolInfoList(InsertSymbolInfo const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b0e8` | `TextOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b328` | `TextOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b3d4` | `TextOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b474` | `TextOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b608` | `TextOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b7a8` | `TextOptions::SetTextLineSpacingEvpu(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b7e4` | `TextOptions::SetTextLineSpacingPercent(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b820` | `TextOptions::SetShowTimeSeconds(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b82c` | `TextOptions::SetDateFormat(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b89c` | `TextOptions::SetTabSpaces(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b8c8` | `TextOptions::SetInsertSymbolInfo(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b980` | `TextOptions::SetTextTracking(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b9ac` | `TextOptions::SetTextBaselineShift(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058b9d8` | `TextOptions::SetTextSuperscript(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058ba04` | `TextOptions::SetTextWordWrap(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058ba10` | `TextOptions::SetTextPageOffset(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058ba3c` | `TextOptions::SetTextJustify(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058ba94` | `TextOptions::SetTextExpandSingleWord(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058baa0` | `TextOptions::SetTextHorzAlign(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058baf8` | `TextOptions::SetTextVertAlign(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058bb50` | `TextOptions::SetTextIsEdgeAligned(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058bb5c` | `TextOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058c134` | `TextOptions::CreateTextOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058c35c` | `TextOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
-| `0x10058c42c` | `TextOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10058ae80` | `TextOptions::GetTextOptionsSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058aec4` | `TextOptions::Load()` | method | `unknown_return_t` **slot** | none | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058af34` | `TextOptions::Reset()` | method | `unknown_return_t` **slot** | none | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058af90` | `TextOptions::Save() const` | method | `unknown_return_t` **slot** | none | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b004` | `TextOptions::LoadInsertSymbolInfoList(InsertSymbolInfo*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b0a8` | `TextOptions::SaveInsertSymbolInfoList(InsertSymbolInfo const*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b0e8` | `TextOptions::InitializeLibIOList() const` | method | `unknown_return_t` **slot** | none | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b328` | `TextOptions::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b3d4` | `TextOptions::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b474` | `TextOptions::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b608` | `TextOptions::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b7a8` | `TextOptions::SetTextLineSpacingEvpu(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b7e4` | `TextOptions::SetTextLineSpacingPercent(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b820` | `TextOptions::SetShowTimeSeconds(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b82c` | `TextOptions::SetDateFormat(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b89c` | `TextOptions::SetTabSpaces(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b8c8` | `TextOptions::SetInsertSymbolInfo(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b980` | `TextOptions::SetTextTracking(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b9ac` | `TextOptions::SetTextBaselineShift(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058b9d8` | `TextOptions::SetTextSuperscript(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058ba04` | `TextOptions::SetTextWordWrap(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058ba10` | `TextOptions::SetTextPageOffset(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058ba3c` | `TextOptions::SetTextJustify(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058ba94` | `TextOptions::SetTextExpandSingleWord(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058baa0` | `TextOptions::SetTextHorzAlign(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058baf8` | `TextOptions::SetTextVertAlign(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058bb50` | `TextOptions::SetTextIsEdgeAligned(TextOptions&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058bb5c` | `TextOptions::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058c134` | `TextOptions::CreateTextOptions(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058c35c` | `TextOptions::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
+| `0x10058c42c` | `TextOptions::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [317](../../../source-files/317-TextOptions.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:317` |
 
 ## Static members
 

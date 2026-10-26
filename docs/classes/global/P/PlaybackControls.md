@@ -1,10 +1,14 @@
 # `PlaybackControls`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 60, destructor 3, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 172 bytes | |
 | Polymorphic | yes: vtable `0x102902768`, 26 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -76,70 +80,70 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10081f884` | `PlaybackControls::PlaybackControls(EDLG)` | constructor | none | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10081f91c` | `PlaybackControls::IPlaybackControls(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10082042c` | `PlaybackControls::~PlaybackControls()` | destructor | none | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10082063c` | `PlaybackControls::AdjustContent()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008207e4` | `PlaybackControls::UpdateForTimeChange()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008208b4` | `PlaybackControls::UpdateControls()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100820c60` | `PlaybackControls::CheckDependencies()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100820ddc` | `PlaybackControls::GetEDLG()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100820f74` | `PlaybackControls::OnInitDialog(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100821814` | `PlaybackControls::DoKeyEvent(EDLG, OpaqueCocoaEvent*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100821954` | `PlaybackControls::OnWM_COMMAND(EDLG, int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008232ec` | `PlaybackControls::ReWireSeekToMeasure(MeasPoint&, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10082334c` | `PlaybackControls::DoRecordButton(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100823388` | `PlaybackControls::DoStopButton()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100823470` | `PlaybackControls::FastForwardToEnd()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100823540` | `PlaybackControls::RewindToBeginning()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10082361c` | `PlaybackControls::ProcessFastforwardRewindMeasures(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100823754` | `PlaybackControls::DoHumanPlaybackStylePopupMenu()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100823860` | `PlaybackControls::UpdateTempoAndVelocity()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008239f4` | `PlaybackControls::UpdateSwing()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100823b94` | `PlaybackControls::GetItemTarget(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100823c48` | `PlaybackControls::IsValid(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100824208` | `PlaybackControls::UpdateStartEndPasses()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100824398` | `PlaybackControls::EnableSwingEDLGItems()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100824520` | `PlaybackControls::SetSwingForStyleSelection()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100824644` | `PlaybackControls::Hide(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008246b0` | `PlaybackControls::Show(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008246b4` | `PlaybackControls::SetEndingMeasPoint(MeasPoint const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100824780` | `PlaybackControls::GetEndingMeasPoint(MeasPoint&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008247e0` | `PlaybackControls::CalcEndingMeasPoint(MeasPoint&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100824904` | `PlaybackControls::IsEndWithLastMeasure()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100824930` | `PlaybackControls::SetStartingMeasPoint(MeasPoint const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100824994` | `PlaybackControls::GetStartingMeasPoint(MeasPoint&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008249f4` | `PlaybackControls::CalcStartingMeasPoint(MeasPoint&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100824afc` | `PlaybackControls::GetPlaybackStartMode()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100824b34` | `PlaybackControls::GetCurrentMeasPoint(MeasPoint&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100824bb0` | `PlaybackControls::SetCurrentMeasPoint(MeasPoint const&, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100824e48` | `PlaybackControls::SetCurrentTime(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100824fe8` | `PlaybackControls::UpdateHumanPlaybackIndex()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008252d8` | `PlaybackControls::DoPlayButton()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100825460` | `PlaybackControls::StartPlay()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10082571c` | `PlaybackControls::telerikLogSettingsAtPlayStart()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100825b9c` | `PlaybackControls::SetRewireMode()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100825be0` | `PlaybackControls::SetButtonStates(ENABLE_FLAGS, PlaySetting)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100826468` | `PlaybackControls::SetPlayButton(PlaySetting, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100826740` | `PlaybackControls::GetPlayButtonState()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100826758` | `PlaybackControls::SetPBCTimeFormat(EDLG, PBC_TIME_FORMAT)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100826828` | `PlaybackControls::GetPBCTimeFormat(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100826958` | `PlaybackControls::EventLoop()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100826bc4` | `PlaybackControls::UpdateCurrentMeasPoint(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100826df0` | `PlaybackControls::PlayCurrentDocument(MeasPoint const&, int, MeasPoint const&, int, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008273d4` | `PlaybackControls::PlayLoop(bool, PlaybackControls*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x10082772c` | `PlaybackControls::GetTempo()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008277b8` | `PlaybackControls::SetTempo(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008277f4` | `PlaybackControls::GetEDUsPerBeat()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100827864` | `PlaybackControls::GetBaseKeyVelocity()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x1008278a0` | `PlaybackControls::UpdateStartEndMeasures()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100827a00` | `PlaybackControls::GetSwing()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100827a8c` | `PlaybackControls::SetSwing(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100827b24` | `PlaybackControls::GetPlaybackPhase()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100827b2c` | `PlaybackControls::MagicStartPlay(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
-| `0x100827b88` | `PlaybackControls::MagicStopPlay(EDLG, void (*)(), void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10081f884` | `PlaybackControls::PlaybackControls(EDLG)` | constructor | none | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10081f91c` | `PlaybackControls::IPlaybackControls(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10082042c` | `PlaybackControls::~PlaybackControls()` | destructor | none | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10082063c` | `PlaybackControls::AdjustContent()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008207e4` | `PlaybackControls::UpdateForTimeChange()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008208b4` | `PlaybackControls::UpdateControls()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100820c60` | `PlaybackControls::CheckDependencies()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100820ddc` | `PlaybackControls::GetEDLG()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100820f74` | `PlaybackControls::OnInitDialog(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100821814` | `PlaybackControls::DoKeyEvent(EDLG, OpaqueCocoaEvent*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100821954` | `PlaybackControls::OnWM_COMMAND(EDLG, int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008232ec` | `PlaybackControls::ReWireSeekToMeasure(MeasPoint&, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10082334c` | `PlaybackControls::DoRecordButton(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100823388` | `PlaybackControls::DoStopButton()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100823470` | `PlaybackControls::FastForwardToEnd()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100823540` | `PlaybackControls::RewindToBeginning()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10082361c` | `PlaybackControls::ProcessFastforwardRewindMeasures(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100823754` | `PlaybackControls::DoHumanPlaybackStylePopupMenu()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100823860` | `PlaybackControls::UpdateTempoAndVelocity()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008239f4` | `PlaybackControls::UpdateSwing()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100823b94` | `PlaybackControls::GetItemTarget(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100823c48` | `PlaybackControls::IsValid(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100824208` | `PlaybackControls::UpdateStartEndPasses()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100824398` | `PlaybackControls::EnableSwingEDLGItems()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100824520` | `PlaybackControls::SetSwingForStyleSelection()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100824644` | `PlaybackControls::Hide(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008246b0` | `PlaybackControls::Show(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008246b4` | `PlaybackControls::SetEndingMeasPoint(MeasPoint const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100824780` | `PlaybackControls::GetEndingMeasPoint(MeasPoint&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008247e0` | `PlaybackControls::CalcEndingMeasPoint(MeasPoint&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100824904` | `PlaybackControls::IsEndWithLastMeasure()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100824930` | `PlaybackControls::SetStartingMeasPoint(MeasPoint const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100824994` | `PlaybackControls::GetStartingMeasPoint(MeasPoint&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008249f4` | `PlaybackControls::CalcStartingMeasPoint(MeasPoint&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100824afc` | `PlaybackControls::GetPlaybackStartMode()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100824b34` | `PlaybackControls::GetCurrentMeasPoint(MeasPoint&, short&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100824bb0` | `PlaybackControls::SetCurrentMeasPoint(MeasPoint const&, short, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100824e48` | `PlaybackControls::SetCurrentTime(int, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100824fe8` | `PlaybackControls::UpdateHumanPlaybackIndex()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008252d8` | `PlaybackControls::DoPlayButton()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100825460` | `PlaybackControls::StartPlay()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10082571c` | `PlaybackControls::telerikLogSettingsAtPlayStart()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100825b9c` | `PlaybackControls::SetRewireMode()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100825be0` | `PlaybackControls::SetButtonStates(ENABLE_FLAGS, PlaySetting)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100826468` | `PlaybackControls::SetPlayButton(PlaySetting, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100826740` | `PlaybackControls::GetPlayButtonState()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100826758` | `PlaybackControls::SetPBCTimeFormat(EDLG, PBC_TIME_FORMAT)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100826828` | `PlaybackControls::GetPBCTimeFormat(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100826958` | `PlaybackControls::EventLoop()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100826bc4` | `PlaybackControls::UpdateCurrentMeasPoint(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100826df0` | `PlaybackControls::PlayCurrentDocument(MeasPoint const&, int, MeasPoint const&, int, bool, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008273d4` | `PlaybackControls::PlayLoop(bool, PlaybackControls*, int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x10082772c` | `PlaybackControls::GetTempo()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008277b8` | `PlaybackControls::SetTempo(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008277f4` | `PlaybackControls::GetEDUsPerBeat()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100827864` | `PlaybackControls::GetBaseKeyVelocity()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x1008278a0` | `PlaybackControls::UpdateStartEndMeasures()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100827a00` | `PlaybackControls::GetSwing()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100827a8c` | `PlaybackControls::SetSwing(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100827b24` | `PlaybackControls::GetPlaybackPhase()` | method | `unknown_return_t` **slot** | none | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100827b2c` | `PlaybackControls::MagicStartPlay(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
+| `0x100827b88` | `PlaybackControls::MagicStopPlay(EDLG, void (*)(), void*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [494](../../../source-files/494-PBCNTLS.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:494` |
 
 <a id="header"></a>
 

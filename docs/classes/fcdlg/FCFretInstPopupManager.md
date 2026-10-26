@@ -1,10 +1,14 @@
 # `fcdlg::FCFretInstPopupManager`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 4 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 130 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -29,12 +33,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004db684` | `fcdlg::FCFretInstPopupManager::Init(EDLG, short, unsigned short)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004db6f8` | `fcdlg::FCFretInstPopupManager::BuildPopup()` | qualified function | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004db88c` | `fcdlg::FCFretInstPopupManager::OnEditInstButton()` | qualified function | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
-| `0x1004db918` | `fcdlg::FCFretInstPopupManager::GetCurrInstID()` | qualified function | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004db684` | `fcdlg::FCFretInstPopupManager::Init(EDLG, short, unsigned short)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004db6f8` | `fcdlg::FCFretInstPopupManager::BuildPopup()` | qualified function | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004db88c` | `fcdlg::FCFretInstPopupManager::OnEditInstButton()` | qualified function | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
+| `0x1004db918` | `fcdlg::FCFretInstPopupManager::GetCurrInstID()` | qualified function | `unknown_return_t` **slot** | none | [286](../../source-files/286-FRETINSTDLG.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:286` |
 
 <a id="header"></a>
 

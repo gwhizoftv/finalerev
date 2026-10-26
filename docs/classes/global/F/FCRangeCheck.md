@@ -1,10 +1,14 @@
 # `FCRangeCheck`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 3 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -18,11 +22,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100685b90` | `FCRangeCheck::TransposeToBestOctaveWithUUID(boost::uuids::uuid, short, MeasRange const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) |
-| `0x100685eac` | `FCRangeCheck::TransposeToBestOctaveWithID(int, short, MeasRange const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) |
-| `0x100685f0c` | `FCRangeCheck::TransposeToBestOctave(FCInstrumentData const*, short, MeasRange const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100685b90` | `FCRangeCheck::TransposeToBestOctaveWithUUID(boost::uuids::uuid, short, MeasRange const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:387` |
+| `0x100685eac` | `FCRangeCheck::TransposeToBestOctaveWithID(int, short, MeasRange const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:387` |
+| `0x100685f0c` | `FCRangeCheck::TransposeToBestOctave(FCInstrumentData const*, short, MeasRange const&)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [387](../../../source-files/387-MeasNumbIndivPosMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:387` |
 
 ## Static members
 

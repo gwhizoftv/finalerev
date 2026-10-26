@@ -1,10 +1,14 @@
 # `ENCODETEXT_SMUFL`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 33, destructor 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 297 bytes | |
 | Polymorphic | yes: vtable `0x1028dd570`, 39 slots in its first group | decoded vtable |
 | Base classes | `ENCODETEXT_DATA_BASE` (public) | typeinfo |
@@ -78,43 +82,43 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10029d868` | `ENCODETEXT_SMUFL::GetNonSMuFLToSMuFLMapWithData(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x10029d93c` | `ENCODETEXT_SMUFL::FindSMuFLConversionData(short, unsigned int, TextContext, SMuFLConversionData&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x10029dcac` | `ENCODETEXT_SMUFL::FontMatchesSearchFont(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x10029dd38` | `ENCODETEXT_SMUFL::DoOffsetMetrics(TextType)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x10029dd74` | `ENCODETEXT_SMUFL::DoOffsetMetrics(TextType, SMuFLConversionData const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x10029ddbc` | `ENCODETEXT_SMUFL::DoClearMetrics(TextType)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x10029ddf8` | `ENCODETEXT_SMUFL::DoClearMetrics(TextType, SMuFLConversionData const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x10029eef4` | `ENCODETEXT_SMUFL::ENCODETEXT_SMUFL()` | constructor | none | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x10029f074` | `ENCODETEXT_SMUFL::CalcAlternateSearchFontID()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x10029f144` | `ENCODETEXT_SMUFL::EncodeEUniChar32(TEXT_ENCODING, TextType, TextContext, short, unsigned int&, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x10029f268` | `ENCODETEXT_SMUFL::CharEncodeToSMuFL(short, FinUString const&, FinUString&, TextContext, bool*, std::__1::vector<std::__1::pair<int, int>, std::__1::allocator<std::__1::pair<int, int>>>*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a0a48` | `ENCODETEXT_SMUFL::~ENCODETEXT_SMUFL()` | destructor | none | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a23a4` | `ENCODETEXT_SMUFL::BuildLegacyToSMuFLMapWithData(FinUString const&, std::__1::multimap<unsigned int, SMuFLConversionData, std::__1::less<unsigned int>, std::__1::allocator<std::__1::pair<unsigned int const, SMuFLConversionData>>>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a3198` | `ENCODETEXT_SMUFL::PrepareForEncodeText(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a56e0` | `ENCODETEXT_SMUFL::EncodeRepeatText(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a6ec0` | `ENCODETEXT_SMUFL::EncodeShapeText(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a7acc` | `ENCODETEXT_SMUFL::EncodeMeasureNumbers(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a8ad4` | `ENCODETEXT_SMUFL::EncodeKeySymList(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a8dc4` | `ENCODETEXT_SMUFL::EncodeFretStyleNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a9bb8` | `ENCODETEXT_SMUFL::AdjustMetricsForGlobals_StemConnections(StemOptions&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002a9d48` | `ENCODETEXT_SMUFL::AdjustMetricsForGlobals_ClefOptions(ClefOptions&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002aa100` | `ENCODETEXT_SMUFL::AdjustMetricsForGlobals_NoteRestOptions(MusicSymbolOptions&, MusicSymbolOptions&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002aa538` | `ENCODETEXT_SMUFL::AdjustMetricsForGlobals_FlagOptions(MusicSymbolOptions&, MusicSymbolOptions&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002aa8cc` | `ENCODETEXT_SMUFL::AdjustMetricsForGlobals_AlternateNotationOptions(MusicSymbolOptions&, MusicSymbolOptions&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002aac2c` | `ENCODETEXT_SMUFL::AdjustMetricsForGlobals_RepeatOptions(MusicSymbolOptions&, MusicSymbolOptions&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002aaf20` | `ENCODETEXT_SMUFL::AdjustMetricsForGlobals_AugmentationDotOptions(MusicSymbolOptions&, MusicSymbolOptions&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ab258` | `ENCODETEXT_SMUFL::ClearMetricsForGlobals_NoteRestOptions()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ab3b8` | `ENCODETEXT_SMUFL::ClearMetricsForGlobals_FlagOptions()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ab5fc` | `ENCODETEXT_SMUFL::ClearMetricsForGlobals_AlternateNotationOptions()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ab76c` | `ENCODETEXT_SMUFL::ClearMetricsForGlobals_RepeatOptions()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ab874` | `ENCODETEXT_SMUFL::ClearMetricsForGlobals_AugmentationDotOptions(MusicSymbolOptions&, MusicSymbolOptions&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002abf08` | `ENCODETEXT_SMUFL::CalcLeftAndRightSideBearings(short, unsigned short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002ac5fc` | `ENCODETEXT_SMUFL::EncodePercussionLayouts(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002acefc` | `ENCODETEXT_SMUFL::EncodeNoteShapes(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) |
-| `0x1002b17ac` | `ENCODETEXT_SMUFL::DoFontGroup()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10029d868` | `ENCODETEXT_SMUFL::GetNonSMuFLToSMuFLMapWithData(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x10029d93c` | `ENCODETEXT_SMUFL::FindSMuFLConversionData(short, unsigned int, TextContext, SMuFLConversionData&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x10029dcac` | `ENCODETEXT_SMUFL::FontMatchesSearchFont(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x10029dd38` | `ENCODETEXT_SMUFL::DoOffsetMetrics(TextType)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x10029dd74` | `ENCODETEXT_SMUFL::DoOffsetMetrics(TextType, SMuFLConversionData const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x10029ddbc` | `ENCODETEXT_SMUFL::DoClearMetrics(TextType)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x10029ddf8` | `ENCODETEXT_SMUFL::DoClearMetrics(TextType, SMuFLConversionData const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x10029eef4` | `ENCODETEXT_SMUFL::ENCODETEXT_SMUFL()` | constructor | none | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x10029f074` | `ENCODETEXT_SMUFL::CalcAlternateSearchFontID()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x10029f144` | `ENCODETEXT_SMUFL::EncodeEUniChar32(TEXT_ENCODING, TextType, TextContext, short, unsigned int&, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x10029f268` | `ENCODETEXT_SMUFL::CharEncodeToSMuFL(short, FinUString const&, FinUString&, TextContext, bool*, std::__1::vector<std::__1::pair<int, int>, std::__1::allocator<std::__1::pair<int, int>>>*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a0a48` | `ENCODETEXT_SMUFL::~ENCODETEXT_SMUFL()` | destructor | none | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a23a4` | `ENCODETEXT_SMUFL::BuildLegacyToSMuFLMapWithData(FinUString const&, std::__1::multimap<unsigned int, SMuFLConversionData, std::__1::less<unsigned int>, std::__1::allocator<std::__1::pair<unsigned int const, SMuFLConversionData>>>&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a3198` | `ENCODETEXT_SMUFL::PrepareForEncodeText(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a56e0` | `ENCODETEXT_SMUFL::EncodeRepeatText(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a6ec0` | `ENCODETEXT_SMUFL::EncodeShapeText(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a7acc` | `ENCODETEXT_SMUFL::EncodeMeasureNumbers(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a8ad4` | `ENCODETEXT_SMUFL::EncodeKeySymList(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a8dc4` | `ENCODETEXT_SMUFL::EncodeFretStyleNames(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a9bb8` | `ENCODETEXT_SMUFL::AdjustMetricsForGlobals_StemConnections(StemOptions&, int)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002a9d48` | `ENCODETEXT_SMUFL::AdjustMetricsForGlobals_ClefOptions(ClefOptions&, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002aa100` | `ENCODETEXT_SMUFL::AdjustMetricsForGlobals_NoteRestOptions(MusicSymbolOptions&, MusicSymbolOptions&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002aa538` | `ENCODETEXT_SMUFL::AdjustMetricsForGlobals_FlagOptions(MusicSymbolOptions&, MusicSymbolOptions&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002aa8cc` | `ENCODETEXT_SMUFL::AdjustMetricsForGlobals_AlternateNotationOptions(MusicSymbolOptions&, MusicSymbolOptions&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002aac2c` | `ENCODETEXT_SMUFL::AdjustMetricsForGlobals_RepeatOptions(MusicSymbolOptions&, MusicSymbolOptions&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002aaf20` | `ENCODETEXT_SMUFL::AdjustMetricsForGlobals_AugmentationDotOptions(MusicSymbolOptions&, MusicSymbolOptions&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ab258` | `ENCODETEXT_SMUFL::ClearMetricsForGlobals_NoteRestOptions()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ab3b8` | `ENCODETEXT_SMUFL::ClearMetricsForGlobals_FlagOptions()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ab5fc` | `ENCODETEXT_SMUFL::ClearMetricsForGlobals_AlternateNotationOptions()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ab76c` | `ENCODETEXT_SMUFL::ClearMetricsForGlobals_RepeatOptions()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ab874` | `ENCODETEXT_SMUFL::ClearMetricsForGlobals_AugmentationDotOptions(MusicSymbolOptions&, MusicSymbolOptions&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002abf08` | `ENCODETEXT_SMUFL::CalcLeftAndRightSideBearings(short, unsigned short, unsigned int)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002ac5fc` | `ENCODETEXT_SMUFL::EncodePercussionLayouts(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002acefc` | `ENCODETEXT_SMUFL::EncodeNoteShapes(TEXT_ENCODING)` | method | `unknown_return_t` **slot** | `a1` **slots** | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
+| `0x1002b17ac` | `ENCODETEXT_SMUFL::DoFontGroup()` | method | `unknown_return_t` **slot** | none | [148](../../../source-files/148-TextEncoding.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:148` |
 
 <a id="header"></a>
 

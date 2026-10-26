@@ -1,10 +1,14 @@
 # `PercussionLayoutDesignerData`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 40, constructor 1, destructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 353 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -60,50 +64,50 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10045e528` | `PercussionLayoutDesignerData::GetPercNoteInfoForRow(short, PercussionNoteInfo&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045e584` | `PercussionLayoutDesignerData::LoadPercNoteInfoFromDatabase()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045e61c` | `PercussionLayoutDesignerData::SavePercNoteInfoToDatabase()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045e6a0` | `PercussionLayoutDesignerData::SaveDrumLibNameToDatabase()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045f638` | `PercussionLayoutDesignerData::InitPercussionLayoutDesigner()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045f7a8` | `PercussionLayoutDesignerData::OnOK()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045f954` | `PercussionLayoutDesignerData::OnCancel()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045fa54` | `PercussionLayoutDesignerData::DoSymbolButton(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045fc00` | `PercussionLayoutDesignerData::SaveDialogDataToCurrentSelection()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045fe50` | `PercussionLayoutDesignerData::InitializePercMapData(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10045ff4c` | `PercussionLayoutDesignerData::UpdateScrollingList()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100460068` | `PercussionLayoutDesignerData::AddAllNoteTypes()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100460174` | `PercussionLayoutDesignerData::DoListGoToNote()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100460298` | `PercussionLayoutDesignerData::AddPercLayoutItem(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x1004603cc` | `PercussionLayoutDesignerData::DeleteSelectedDrumLayoutItem()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10046042c` | `PercussionLayoutDesignerData::DoListSelchange()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x1004605e8` | `PercussionLayoutDesignerData::InitStaffLayerText()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x1004607ac` | `PercussionLayoutDesignerData::CalcFontDimensions()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100460940` | `PercussionLayoutDesignerData::CreateSelectionHandles()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10046098c` | `PercussionLayoutDesignerData::InitScrollingList()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x1004609e0` | `PercussionLayoutDesignerData::UpdateDialogDataForCurrentSelection()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100460efc` | `PercussionLayoutDesignerData::DisplayPMMName() const` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x1004610b0` | `PercussionLayoutDesignerData::CheckForValidData()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100461114` | `PercussionLayoutDesignerData::CheckExistingNoteTypes(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10046152c` | `PercussionLayoutDesignerData::CheckHaveANoteType() const` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100461588` | `PercussionLayoutDesignerData::CheckHaveValidPercNoteType()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x1004616a4` | `PercussionLayoutDesignerData::FindDuplicateNoteType(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x1004618f8` | `PercussionLayoutDesignerData::CheckLibraryName() const` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x1004619ac` | `PercussionLayoutDesignerData::FindNoteType(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100461a40` | `PercussionLayoutDesignerData::EditFrameProc(ECNTL, unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100461ad4` | `PercussionLayoutDesignerData::PaintEditFrame(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100461b9c` | `PercussionLayoutDesignerData::ClickHandle(ECNTL, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100461ce4` | `PercussionLayoutDesignerData::PaintEditFrame2(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100461dd0` | `PercussionLayoutDesignerData::DrawEditFrame(EHRECT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100461f94` | `PercussionLayoutDesignerData::PositionSelectionHandles() const` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100462384` | `PercussionLayoutDesignerData::HarmonicLevelDragProc(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x1004624a4` | `PercussionLayoutDesignerData::InsertDrumLayoutItem(PercussionNoteInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x1004624dc` | `PercussionLayoutDesignerData::CleanupNoteCodesOnStaff(short, MeasRange const&, bool, FinVector<unsigned short>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10046263c` | `PercussionLayoutDesignerData::MoveDrumLayoutItem(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x1004626d0` | `PercussionLayoutDesignerData::CleanupNoteCodesInMeasures(MeasRange const&, short, bool, FinVector<unsigned short>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x10046296c` | `PercussionLayoutDesignerData::PercussionLayoutDesignerData()` | constructor | none | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
-| `0x100462a88` | `PercussionLayoutDesignerData::~PercussionLayoutDesignerData()` | destructor | none | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10045e528` | `PercussionLayoutDesignerData::GetPercNoteInfoForRow(short, PercussionNoteInfo&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045e584` | `PercussionLayoutDesignerData::LoadPercNoteInfoFromDatabase()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045e61c` | `PercussionLayoutDesignerData::SavePercNoteInfoToDatabase()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045e6a0` | `PercussionLayoutDesignerData::SaveDrumLibNameToDatabase()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045f638` | `PercussionLayoutDesignerData::InitPercussionLayoutDesigner()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045f7a8` | `PercussionLayoutDesignerData::OnOK()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045f954` | `PercussionLayoutDesignerData::OnCancel()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045fa54` | `PercussionLayoutDesignerData::DoSymbolButton(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045fc00` | `PercussionLayoutDesignerData::SaveDialogDataToCurrentSelection()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045fe50` | `PercussionLayoutDesignerData::InitializePercMapData(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10045ff4c` | `PercussionLayoutDesignerData::UpdateScrollingList()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100460068` | `PercussionLayoutDesignerData::AddAllNoteTypes()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100460174` | `PercussionLayoutDesignerData::DoListGoToNote()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100460298` | `PercussionLayoutDesignerData::AddPercLayoutItem(unsigned short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x1004603cc` | `PercussionLayoutDesignerData::DeleteSelectedDrumLayoutItem()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10046042c` | `PercussionLayoutDesignerData::DoListSelchange()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x1004605e8` | `PercussionLayoutDesignerData::InitStaffLayerText()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x1004607ac` | `PercussionLayoutDesignerData::CalcFontDimensions()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100460940` | `PercussionLayoutDesignerData::CreateSelectionHandles()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10046098c` | `PercussionLayoutDesignerData::InitScrollingList()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x1004609e0` | `PercussionLayoutDesignerData::UpdateDialogDataForCurrentSelection()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100460efc` | `PercussionLayoutDesignerData::DisplayPMMName() const` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x1004610b0` | `PercussionLayoutDesignerData::CheckForValidData()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100461114` | `PercussionLayoutDesignerData::CheckExistingNoteTypes(bool) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10046152c` | `PercussionLayoutDesignerData::CheckHaveANoteType() const` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100461588` | `PercussionLayoutDesignerData::CheckHaveValidPercNoteType()` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x1004616a4` | `PercussionLayoutDesignerData::FindDuplicateNoteType(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x1004618f8` | `PercussionLayoutDesignerData::CheckLibraryName() const` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x1004619ac` | `PercussionLayoutDesignerData::FindNoteType(unsigned short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100461a40` | `PercussionLayoutDesignerData::EditFrameProc(ECNTL, unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100461ad4` | `PercussionLayoutDesignerData::PaintEditFrame(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100461b9c` | `PercussionLayoutDesignerData::ClickHandle(ECNTL, EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100461ce4` | `PercussionLayoutDesignerData::PaintEditFrame2(ECNTL)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100461dd0` | `PercussionLayoutDesignerData::DrawEditFrame(EHRECT const&, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100461f94` | `PercussionLayoutDesignerData::PositionSelectionHandles() const` | method | `unknown_return_t` **slot** | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100462384` | `PercussionLayoutDesignerData::HarmonicLevelDragProc(EHPOINT const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x1004624a4` | `PercussionLayoutDesignerData::InsertDrumLayoutItem(PercussionNoteInfo const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x1004624dc` | `PercussionLayoutDesignerData::CleanupNoteCodesOnStaff(short, MeasRange const&, bool, FinVector<unsigned short>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10046263c` | `PercussionLayoutDesignerData::MoveDrumLayoutItem(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x1004626d0` | `PercussionLayoutDesignerData::CleanupNoteCodesInMeasures(MeasRange const&, short, bool, FinVector<unsigned short>&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x10046296c` | `PercussionLayoutDesignerData::PercussionLayoutDesignerData()` | constructor | none | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
+| `0x100462a88` | `PercussionLayoutDesignerData::~PercussionLayoutDesignerData()` | destructor | none | none | [260](../../../source-files/260-PercLayoutDesigner.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:260` |
 
 <a id="header"></a>
 

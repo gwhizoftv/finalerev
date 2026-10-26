@@ -1,10 +1,14 @@
 # `ftool::lyric_tool::EDIT_LYRIC_INFO`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 16, destructor 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 16 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,25 +29,25 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100785440` | `ftool::lyric_tool::EDIT_LYRIC_INFO::~EDIT_LYRIC_INFO()` | destructor | none | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100785480` | `ftool::lyric_tool::EDIT_LYRIC_INFO::CloseEditText(int, bool, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100785550` | `ftool::lyric_tool::EDIT_LYRIC_INFO::DoEditTextKey(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x1007855bc` | `ftool::lyric_tool::EDIT_LYRIC_INFO::DoEditTextClick(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100785678` | `ftool::lyric_tool::EDIT_LYRIC_INFO::DoPaste()` | method | `unknown_return_t` **slot** | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x1007856d4` | `ftool::lyric_tool::EDIT_LYRIC_INFO::DoCut()` | method | `unknown_return_t` **slot** | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100785744` | `ftool::lyric_tool::EDIT_LYRIC_INFO::DoSelectAll()` | method | `unknown_return_t` **slot** | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100785828` | `ftool::lyric_tool::EDIT_LYRIC_INFO::InsertText(__CFAttributedString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x10078588c` | `ftool::lyric_tool::EDIT_LYRIC_INFO::InsertText(__CFString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x1007858e4` | `ftool::lyric_tool::EDIT_LYRIC_INFO::OpenEditText(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100785970` | `ftool::lyric_tool::EDIT_LYRIC_INFO::UpdateObjectID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100785aa0` | `ftool::lyric_tool::EDIT_LYRIC_INFO::SetupEditTextPaint() const` | method | `unknown_return_t` **slot** | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100785b48` | `ftool::lyric_tool::EDIT_LYRIC_INFO::SetupInitialLyricText(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x10078656c` | `ftool::lyric_tool::EDIT_LYRIC_INFO::FinishEditTextPaint() const` | method | `unknown_return_t` **slot** | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x10078658c` | `ftool::lyric_tool::EDIT_LYRIC_INFO::SaveEditText(int, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x1007868d0` | `ftool::lyric_tool::EDIT_LYRIC_INFO::DrawLyricEditText()` | method | `unknown_return_t` **slot** | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
-| `0x100786ad0` | `ftool::lyric_tool::EDIT_LYRIC_INFO::RedrawEditText(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100785440` | `ftool::lyric_tool::EDIT_LYRIC_INFO::~EDIT_LYRIC_INFO()` | destructor | none | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100785480` | `ftool::lyric_tool::EDIT_LYRIC_INFO::CloseEditText(int, bool, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100785550` | `ftool::lyric_tool::EDIT_LYRIC_INFO::DoEditTextKey(TM_KEYDOWN_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x1007855bc` | `ftool::lyric_tool::EDIT_LYRIC_INFO::DoEditTextClick(TM_MOUSECLICK_DATA const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100785678` | `ftool::lyric_tool::EDIT_LYRIC_INFO::DoPaste()` | method | `unknown_return_t` **slot** | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x1007856d4` | `ftool::lyric_tool::EDIT_LYRIC_INFO::DoCut()` | method | `unknown_return_t` **slot** | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100785744` | `ftool::lyric_tool::EDIT_LYRIC_INFO::DoSelectAll()` | method | `unknown_return_t` **slot** | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100785828` | `ftool::lyric_tool::EDIT_LYRIC_INFO::InsertText(__CFAttributedString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x10078588c` | `ftool::lyric_tool::EDIT_LYRIC_INFO::InsertText(__CFString const*, CFRange&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x1007858e4` | `ftool::lyric_tool::EDIT_LYRIC_INFO::OpenEditText(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100785970` | `ftool::lyric_tool::EDIT_LYRIC_INFO::UpdateObjectID(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100785aa0` | `ftool::lyric_tool::EDIT_LYRIC_INFO::SetupEditTextPaint() const` | method | `unknown_return_t` **slot** | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100785b48` | `ftool::lyric_tool::EDIT_LYRIC_INFO::SetupInitialLyricText(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x10078656c` | `ftool::lyric_tool::EDIT_LYRIC_INFO::FinishEditTextPaint() const` | method | `unknown_return_t` **slot** | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x10078658c` | `ftool::lyric_tool::EDIT_LYRIC_INFO::SaveEditText(int, bool*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x1007868d0` | `ftool::lyric_tool::EDIT_LYRIC_INFO::DrawLyricEditText()` | method | `unknown_return_t` **slot** | none | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
+| `0x100786ad0` | `ftool::lyric_tool::EDIT_LYRIC_INFO::RedrawEditText(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [456](../../source-files/456-LyricOnPageEdit.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:456` |
 
 <a id="header"></a>
 

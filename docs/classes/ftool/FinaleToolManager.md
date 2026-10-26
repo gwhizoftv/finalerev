@@ -1,10 +1,14 @@
 # `ftool::FinaleToolManager`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | destructor 1, constructor 1, method 1 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 2,564 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -252,11 +256,11 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100008ff4` | `ftool::FinaleToolManager::~FinaleToolManager()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x10000e3c0` | `ftool::FinaleToolManager::FinaleToolManager()` | constructor | none | none | [2](../../source-files/002-findata.cpp.md) |
-| `0x1007d06f0` | `ftool::FinaleToolManager::GetFinaleToolFromID(ftool::FINTOOLID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [475](../../source-files/475-ToolManager.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100008ff4` | `ftool::FinaleToolManager::~FinaleToolManager()` | destructor | none | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x10000e3c0` | `ftool::FinaleToolManager::FinaleToolManager()` | constructor | none | none | [2](../../source-files/002-findata.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:2` |
+| `0x1007d06f0` | `ftool::FinaleToolManager::GetFinaleToolFromID(ftool::FINTOOLID)` | method | `unknown_return_t` **slot** | `a1` **slots** | [475](../../source-files/475-ToolManager.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:475` |
 
 <a id="header"></a>
 

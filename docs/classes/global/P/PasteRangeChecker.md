@@ -1,10 +1,14 @@
 # `PasteRangeChecker`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -25,12 +29,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10075c8b4` | `PasteRangeChecker::RangeCheckDestinationStaves(FINREGION const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x10075c954` | `PasteRangeChecker::RangeCheckDestinationStaff(short, short, FINREGION const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x10075ca64` | `PasteRangeChecker::SaveUUIDForSourceStaff(InstrumentUUIDClip const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
-| `0x10075cad8` | `PasteRangeChecker::SaveDestStaffForSourceStaff(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10075c8b4` | `PasteRangeChecker::RangeCheckDestinationStaves(FINREGION const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x10075c954` | `PasteRangeChecker::RangeCheckDestinationStaff(short, short, FINREGION const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x10075ca64` | `PasteRangeChecker::SaveUUIDForSourceStaff(InstrumentUUIDClip const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
+| `0x10075cad8` | `PasteRangeChecker::SaveDestStaffForSourceStaff(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [442](../../../source-files/442-ScoreManagerViewMac.mm.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:442` |
 
 <a id="header"></a>
 

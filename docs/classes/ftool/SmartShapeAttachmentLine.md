@@ -1,10 +1,14 @@
 # `ftool::SmartShapeAttachmentLine`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 5, destructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 0 bytes | |
 | Polymorphic | yes: vtable `0x10290f368`, 5 slots in its first group | decoded vtable |
 | Base classes | `BeatAttachmentLine` (public) | typeinfo |
@@ -28,14 +32,14 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1002493f0` | `ftool::SmartShapeAttachmentLine::~SmartShapeAttachmentLine()` | destructor | none | none | [129](../../source-files/129-SMRTROTS.CPP.md) |
-| `0x100a2eacc` | `ftool::SmartShapeAttachmentLine::HaveSelection()` | method | `unknown_return_t` **slot** | none | [597](../../source-files/597-BeatAttachment.cpp.md) |
-| `0x100a2eaf4` | `ftool::SmartShapeAttachmentLine::DrawSpecificAttachmentLines(UpdateRectList*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [597](../../source-files/597-BeatAttachment.cpp.md) |
-| `0x100a2ebd0` | `ftool::SmartShapeAttachmentLine::DrawSmartShapeAttachmentLines(short, short, UpdateRectList*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [597](../../source-files/597-BeatAttachment.cpp.md) |
-| `0x100a2eca8` | `ftool::SmartShapeAttachmentLine::DrawAttachmentLine(SmartShape const&, unsigned short, short, bool, UpdateRectList*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [597](../../source-files/597-BeatAttachment.cpp.md) |
-| `0x100a2f03c` | `ftool::SmartShapeAttachmentLine::DrawSmartShapeAttachmentLines(SELTABLE const&, UpdateRectList*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [597](../../source-files/597-BeatAttachment.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1002493f0` | `ftool::SmartShapeAttachmentLine::~SmartShapeAttachmentLine()` | destructor | none | none | [129](../../source-files/129-SMRTROTS.CPP.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:129` |
+| `0x100a2eacc` | `ftool::SmartShapeAttachmentLine::HaveSelection()` | method | `unknown_return_t` **slot** | none | [597](../../source-files/597-BeatAttachment.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:597` |
+| `0x100a2eaf4` | `ftool::SmartShapeAttachmentLine::DrawSpecificAttachmentLines(UpdateRectList*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [597](../../source-files/597-BeatAttachment.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:597` |
+| `0x100a2ebd0` | `ftool::SmartShapeAttachmentLine::DrawSmartShapeAttachmentLines(short, short, UpdateRectList*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [597](../../source-files/597-BeatAttachment.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:597` |
+| `0x100a2eca8` | `ftool::SmartShapeAttachmentLine::DrawAttachmentLine(SmartShape const&, unsigned short, short, bool, UpdateRectList*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [597](../../source-files/597-BeatAttachment.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:597` |
+| `0x100a2f03c` | `ftool::SmartShapeAttachmentLine::DrawSmartShapeAttachmentLines(SELTABLE const&, UpdateRectList*, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [597](../../source-files/597-BeatAttachment.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:597` |
 
 <a id="header"></a>
 

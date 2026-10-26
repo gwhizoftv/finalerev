@@ -1,10 +1,14 @@
 # `fcdlg::FCPercMIDIMapEditorDlg`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 46, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 542 bytes | |
 | Polymorphic | yes: vtable `0x10290e390`, 75 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinaleDialog` (public) | typeinfo |
@@ -112,56 +116,56 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009c67f4` | `fcdlg::FCPercMIDIMapEditorDlg::FCPercMIDIMapEditorDlg(EWND, short, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c67f8` | `fcdlg::FCPercMIDIMapEditorDlg::~FCPercMIDIMapEditorDlg()` | destructor | none | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c6988` | `fcdlg::FCPercMIDIMapEditorDlg::GetCurrentMapIndex() const` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c6990` | `fcdlg::FCPercMIDIMapEditorDlg::GetCurrentDeviceIndex() const` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c6998` | `fcdlg::FCPercMIDIMapEditorDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c6aa0` | `fcdlg::FCPercMIDIMapEditorDlg::OnSelchangeMIDIDevice()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c6b60` | `fcdlg::FCPercMIDIMapEditorDlg::OnSelchangeMIDIMap()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c6bd4` | `fcdlg::FCPercMIDIMapEditorDlg::OnAddNoteType()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c6cd0` | `fcdlg::FCPercMIDIMapEditorDlg::OnRemoveNoteType()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c6e2c` | `fcdlg::FCPercMIDIMapEditorDlg::OnChangeMidiDeviceNoteName()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c6ee0` | `fcdlg::FCPercMIDIMapEditorDlg::OnAddMIDIDevice()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c7138` | `fcdlg::FCPercMIDIMapEditorDlg::OnRemoveMIDIMap()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c72ac` | `fcdlg::FCPercMIDIMapEditorDlg::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c7364` | `fcdlg::FCPercMIDIMapEditorDlg::HandleListen()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c7444` | `fcdlg::FCPercMIDIMapEditorDlg::OnEndNoteTypeEdit(NMHDR*, long*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c7538` | `fcdlg::FCPercMIDIMapEditorDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c75a4` | `fcdlg::FCPercMIDIMapEditorDlg::EnableMIDIMapControls(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c772c` | `fcdlg::FCPercMIDIMapEditorDlg::InitNoteTypeTable()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c77a0` | `fcdlg::FCPercMIDIMapEditorDlg::InitMenus()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c78bc` | `fcdlg::FCPercMIDIMapEditorDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c795c` | `fcdlg::FCPercMIDIMapEditorDlg::SaveCurrentMIDIDevice(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c79d0` | `fcdlg::FCPercMIDIMapEditorDlg::CleanupMIDIListen() const` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c7a2c` | `fcdlg::FCPercMIDIMapEditorDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c7ab4` | `fcdlg::FCPercMIDIMapEditorDlg::UpdatePercNoteTypeName(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c7cdc` | `fcdlg::FCPercMIDIMapEditorDlg::IsNoteTypeInList() const` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c7d70` | `fcdlg::FCPercMIDIMapEditorDlg::AddNoteTypeRow(int, unsigned short, unsigned char, FinUString const&, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c7f8c` | `fcdlg::FCPercMIDIMapEditorDlg::UpdateMIDIMapControls()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c7fbc` | `fcdlg::FCPercMIDIMapEditorDlg::AddToMIDIDeviceMenu(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c8124` | `fcdlg::FCPercMIDIMapEditorDlg::RefreshMIDIDeviceMenu()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c8198` | `fcdlg::FCPercMIDIMapEditorDlg::UpdateMIDIMapMenu(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c838c` | `fcdlg::FCPercMIDIMapEditorDlg::GetNoteTypeForRow(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c8434` | `fcdlg::FCPercMIDIMapEditorDlg::SetNoteTypeSelection(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c84a4` | `fcdlg::FCPercMIDIMapEditorDlg::EnableCustomNoteTypeControl(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c85bc` | `fcdlg::FCPercMIDIMapEditorDlg::GetMIDIMapItemFromList(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c8728` | `fcdlg::FCPercMIDIMapEditorDlg::UpdateForMIDIDevice(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c8798` | `fcdlg::FCPercMIDIMapEditorDlg::RefreshNoteTypePopup()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c8848` | `fcdlg::FCPercMIDIMapEditorDlg::SaveCurrentMIDIMap()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c8898` | `fcdlg::FCPercMIDIMapEditorDlg::PromptToSaveMIDIDevice(bool&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c8950` | `fcdlg::FCPercMIDIMapEditorDlg::GetCurrentDeviceName()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c89b4` | `fcdlg::FCPercMIDIMapEditorDlg::WriteCurrentMIDIDeviceFile()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c8b00` | `fcdlg::FCPercMIDIMapEditorDlg::DeleteOrRefreshFileForDeletedMaps()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c8c14` | `fcdlg::FCPercMIDIMapEditorDlg::SaveMIDIMapName()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c8d28` | `fcdlg::FCPercMIDIMapEditorDlg::SaveNoteTypeList()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c8e38` | `fcdlg::FCPercMIDIMapEditorDlg::CheckForDuplicateMapName(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c8ef0` | `fcdlg::FCPercMIDIMapEditorDlg::AddNewMapToList(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c9094` | `fcdlg::FCPercMIDIMapEditorDlg::HasCurrentMapChanged(PercussionMIDIMap const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c91d4` | `fcdlg::FCPercMIDIMapEditorDlg::UpdateMIDIMapName()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
-| `0x1009c92a4` | `fcdlg::FCPercMIDIMapEditorDlg::UpdateNoteTypeList()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009c67f4` | `fcdlg::FCPercMIDIMapEditorDlg::FCPercMIDIMapEditorDlg(EWND, short, short)` | constructor | none | `a1`, `a2`, `a3` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c67f8` | `fcdlg::FCPercMIDIMapEditorDlg::~FCPercMIDIMapEditorDlg()` | destructor | none | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c6988` | `fcdlg::FCPercMIDIMapEditorDlg::GetCurrentMapIndex() const` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c6990` | `fcdlg::FCPercMIDIMapEditorDlg::GetCurrentDeviceIndex() const` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c6998` | `fcdlg::FCPercMIDIMapEditorDlg::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c6aa0` | `fcdlg::FCPercMIDIMapEditorDlg::OnSelchangeMIDIDevice()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c6b60` | `fcdlg::FCPercMIDIMapEditorDlg::OnSelchangeMIDIMap()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c6bd4` | `fcdlg::FCPercMIDIMapEditorDlg::OnAddNoteType()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c6cd0` | `fcdlg::FCPercMIDIMapEditorDlg::OnRemoveNoteType()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c6e2c` | `fcdlg::FCPercMIDIMapEditorDlg::OnChangeMidiDeviceNoteName()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c6ee0` | `fcdlg::FCPercMIDIMapEditorDlg::OnAddMIDIDevice()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c7138` | `fcdlg::FCPercMIDIMapEditorDlg::OnRemoveMIDIMap()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c72ac` | `fcdlg::FCPercMIDIMapEditorDlg::OnMSG(unsigned int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c7364` | `fcdlg::FCPercMIDIMapEditorDlg::HandleListen()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c7444` | `fcdlg::FCPercMIDIMapEditorDlg::OnEndNoteTypeEdit(NMHDR*, long*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c7538` | `fcdlg::FCPercMIDIMapEditorDlg::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c75a4` | `fcdlg::FCPercMIDIMapEditorDlg::EnableMIDIMapControls(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c772c` | `fcdlg::FCPercMIDIMapEditorDlg::InitNoteTypeTable()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c77a0` | `fcdlg::FCPercMIDIMapEditorDlg::InitMenus()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c78bc` | `fcdlg::FCPercMIDIMapEditorDlg::OnOK()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c795c` | `fcdlg::FCPercMIDIMapEditorDlg::SaveCurrentMIDIDevice(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c79d0` | `fcdlg::FCPercMIDIMapEditorDlg::CleanupMIDIListen() const` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c7a2c` | `fcdlg::FCPercMIDIMapEditorDlg::OnCancel()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c7ab4` | `fcdlg::FCPercMIDIMapEditorDlg::UpdatePercNoteTypeName(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c7cdc` | `fcdlg::FCPercMIDIMapEditorDlg::IsNoteTypeInList() const` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c7d70` | `fcdlg::FCPercMIDIMapEditorDlg::AddNoteTypeRow(int, unsigned short, unsigned char, FinUString const&, FinUString const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c7f8c` | `fcdlg::FCPercMIDIMapEditorDlg::UpdateMIDIMapControls()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c7fbc` | `fcdlg::FCPercMIDIMapEditorDlg::AddToMIDIDeviceMenu(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c8124` | `fcdlg::FCPercMIDIMapEditorDlg::RefreshMIDIDeviceMenu()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c8198` | `fcdlg::FCPercMIDIMapEditorDlg::UpdateMIDIMapMenu(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c838c` | `fcdlg::FCPercMIDIMapEditorDlg::GetNoteTypeForRow(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c8434` | `fcdlg::FCPercMIDIMapEditorDlg::SetNoteTypeSelection(int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c84a4` | `fcdlg::FCPercMIDIMapEditorDlg::EnableCustomNoteTypeControl(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c85bc` | `fcdlg::FCPercMIDIMapEditorDlg::GetMIDIMapItemFromList(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c8728` | `fcdlg::FCPercMIDIMapEditorDlg::UpdateForMIDIDevice(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c8798` | `fcdlg::FCPercMIDIMapEditorDlg::RefreshNoteTypePopup()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c8848` | `fcdlg::FCPercMIDIMapEditorDlg::SaveCurrentMIDIMap()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c8898` | `fcdlg::FCPercMIDIMapEditorDlg::PromptToSaveMIDIDevice(bool&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c8950` | `fcdlg::FCPercMIDIMapEditorDlg::GetCurrentDeviceName()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c89b4` | `fcdlg::FCPercMIDIMapEditorDlg::WriteCurrentMIDIDeviceFile()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c8b00` | `fcdlg::FCPercMIDIMapEditorDlg::DeleteOrRefreshFileForDeletedMaps()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c8c14` | `fcdlg::FCPercMIDIMapEditorDlg::SaveMIDIMapName()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c8d28` | `fcdlg::FCPercMIDIMapEditorDlg::SaveNoteTypeList()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c8e38` | `fcdlg::FCPercMIDIMapEditorDlg::CheckForDuplicateMapName(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c8ef0` | `fcdlg::FCPercMIDIMapEditorDlg::AddNewMapToList(FinUString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c9094` | `fcdlg::FCPercMIDIMapEditorDlg::HasCurrentMapChanged(PercussionMIDIMap const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c91d4` | `fcdlg::FCPercMIDIMapEditorDlg::UpdateMIDIMapName()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
+| `0x1009c92a4` | `fcdlg::FCPercMIDIMapEditorDlg::UpdateNoteTypeList()` | method | `unknown_return_t` **slot** | none | [585](../../source-files/585-ScoreManagerDlgMac.mm.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:585` |
 
 <a id="header"></a>
 

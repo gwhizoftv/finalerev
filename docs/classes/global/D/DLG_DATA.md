@@ -1,10 +1,14 @@
 # `DLG_DATA`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 3, constructor 1 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 228 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -30,12 +34,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x10011e238` | `DLG_DATA::RebuildMenus()` | method | `unknown_return_t` **slot** | none | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x10011f084` | `DLG_DATA::WasFinaleVirtualSourceOrDestination(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x10012080c` | `DLG_DATA::DLG_DATA()` | constructor | none | none | [67](../../../source-files/067-midisetp.cpp.md) |
-| `0x1001218a8` | `DLG_DATA::ListenToMessage(BroadcastType, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [67](../../../source-files/067-midisetp.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x10011e238` | `DLG_DATA::RebuildMenus()` | method | `unknown_return_t` **slot** | none | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x10011f084` | `DLG_DATA::WasFinaleVirtualSourceOrDestination(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x10012080c` | `DLG_DATA::DLG_DATA()` | constructor | none | none | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
+| `0x1001218a8` | `DLG_DATA::ListenToMessage(BroadcastType, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [67](../../../source-files/067-midisetp.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:67` |
 
 ## Static members
 

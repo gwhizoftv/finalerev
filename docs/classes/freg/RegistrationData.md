@@ -1,10 +1,14 @@
 # `freg::RegistrationData`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 16, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 152 bytes | |
 | Polymorphic | yes: vtable `0x1028ee490`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -46,26 +50,26 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1004f9388` | `freg::RegistrationData::IsInGracePeriod(int*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004f94c0` | `freg::RegistrationData::IsRegistered(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004f971c` | `freg::RegistrationData::RegistrationData()` | constructor | none | none | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004f9884` | `freg::RegistrationData::Release() const` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fa0d4` | `freg::RegistrationData::UsingSiteLicense()` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fa118` | `freg::RegistrationData::IsRegisteredToIndividual()` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fa38c` | `freg::RegistrationData::GetSerialNumberSuffix(FinString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fa470` | `freg::RegistrationData::MachineIDToFinString(std::__1::shared_ptr<MachineID>, FinString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fa9a4` | `freg::RegistrationData::IsValid() const` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fa9b4` | `freg::RegistrationData::GetMachineIDForRegistration()` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004faaf4` | `freg::RegistrationData::SetSerialNumber(FinString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fab20` | `freg::RegistrationData::SetAuthorizationCode(FinString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fab4c` | `freg::RegistrationData::CreateData(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004facd0` | `freg::RegistrationData::LoadStoredData()` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fb698` | `freg::RegistrationData::SaveStoredData()` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fbc50` | `freg::RegistrationData::GetReliableMACAddress() const` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fbe54` | `freg::RegistrationData::Unregister()` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) |
-| `0x1004fc6f0` | `freg::RegistrationData::~RegistrationData()` | destructor | none | none | [295](../../source-files/295-REGDATA.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1004f9388` | `freg::RegistrationData::IsInGracePeriod(int*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004f94c0` | `freg::RegistrationData::IsRegistered(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004f971c` | `freg::RegistrationData::RegistrationData()` | constructor | none | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004f9884` | `freg::RegistrationData::Release() const` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fa0d4` | `freg::RegistrationData::UsingSiteLicense()` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fa118` | `freg::RegistrationData::IsRegisteredToIndividual()` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fa38c` | `freg::RegistrationData::GetSerialNumberSuffix(FinString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fa470` | `freg::RegistrationData::MachineIDToFinString(std::__1::shared_ptr<MachineID>, FinString&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fa9a4` | `freg::RegistrationData::IsValid() const` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fa9b4` | `freg::RegistrationData::GetMachineIDForRegistration()` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004faaf4` | `freg::RegistrationData::SetSerialNumber(FinString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fab20` | `freg::RegistrationData::SetAuthorizationCode(FinString const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fab4c` | `freg::RegistrationData::CreateData(bool)` | method | `unknown_return_t` **slot** | `a1` **slots** | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004facd0` | `freg::RegistrationData::LoadStoredData()` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fb698` | `freg::RegistrationData::SaveStoredData()` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fbc50` | `freg::RegistrationData::GetReliableMACAddress() const` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fbe54` | `freg::RegistrationData::Unregister()` | method | `unknown_return_t` **slot** | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
+| `0x1004fc6f0` | `freg::RegistrationData::~RegistrationData()` | destructor | none | none | [295](../../source-files/295-REGDATA.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:295` |
 
 <a id="header"></a>
 

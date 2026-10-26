@@ -1,10 +1,14 @@
 # `fcdlg::FCChordOptionsPage`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 9, destructor 3, constructor 2 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 104 bytes | |
 | Polymorphic | yes: vtable `0x1028faf20`, 86 slots in its first group | decoded vtable |
 | Base classes | `fcdlg::FCFinOptionPropertyPage` (public) | typeinfo |
@@ -115,19 +119,19 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1006f740c` | `fcdlg::FCChordOptionsPage::FCChordOptionsPage()` | constructor | none | none | [416](../../source-files/416-chordoptionspage.cpp.md) |
-| `0x1006f748c` | `fcdlg::FCChordOptionsPage::LoadChordSettings()` | method | `unknown_return_t` **slot** | none | [416](../../source-files/416-chordoptionspage.cpp.md) |
-| `0x1006f77ac` | `fcdlg::FCChordOptionsPage::~FCChordOptionsPage()` | destructor | none | none | [416](../../source-files/416-chordoptionspage.cpp.md) |
-| `0x1006f780c` | `fcdlg::FCChordOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [416](../../source-files/416-chordoptionspage.cpp.md) |
-| `0x1006f7810` | `fcdlg::FCChordOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [416](../../source-files/416-chordoptionspage.cpp.md) |
-| `0x1006f78cc` | `fcdlg::FCChordOptionsPage::OnSelectClicked()` | method | `unknown_return_t` **slot** | none | [416](../../source-files/416-chordoptionspage.cpp.md) |
-| `0x1006f79ec` | `fcdlg::FCChordOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [416](../../source-files/416-chordoptionspage.cpp.md) |
-| `0x1006f7ae8` | `fcdlg::FCChordOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [416](../../source-files/416-chordoptionspage.cpp.md) |
-| `0x1006f7ef0` | `fcdlg::FCChordOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [416](../../source-files/416-chordoptionspage.cpp.md) |
-| `0x1006f8004` | `fcdlg::FCChordOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [416](../../source-files/416-chordoptionspage.cpp.md) |
-| `0x1006f800c` | `fcdlg::FCChordOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [416](../../source-files/416-chordoptionspage.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1006f740c` | `fcdlg::FCChordOptionsPage::FCChordOptionsPage()` | constructor | none | none | [416](../../source-files/416-chordoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:416` |
+| `0x1006f748c` | `fcdlg::FCChordOptionsPage::LoadChordSettings()` | method | `unknown_return_t` **slot** | none | [416](../../source-files/416-chordoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:416` |
+| `0x1006f77ac` | `fcdlg::FCChordOptionsPage::~FCChordOptionsPage()` | destructor | none | none | [416](../../source-files/416-chordoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:416` |
+| `0x1006f780c` | `fcdlg::FCChordOptionsPage::DoDataExchange(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [416](../../source-files/416-chordoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:416` |
+| `0x1006f7810` | `fcdlg::FCChordOptionsPage::OnWM_COMMAND(int, int, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [416](../../source-files/416-chordoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:416` |
+| `0x1006f78cc` | `fcdlg::FCChordOptionsPage::OnSelectClicked()` | method | `unknown_return_t` **slot** | none | [416](../../source-files/416-chordoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:416` |
+| `0x1006f79ec` | `fcdlg::FCChordOptionsPage::OnKillActive()` | method | `unknown_return_t` **slot** | none | [416](../../source-files/416-chordoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:416` |
+| `0x1006f7ae8` | `fcdlg::FCChordOptionsPage::OnOK()` | method | `unknown_return_t` **slot** | none | [416](../../source-files/416-chordoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:416` |
+| `0x1006f7ef0` | `fcdlg::FCChordOptionsPage::OnSetActive()` | method | `unknown_return_t` **slot** | none | [416](../../source-files/416-chordoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:416` |
+| `0x1006f8004` | `fcdlg::FCChordOptionsPage::OnInitDialog()` | method | `unknown_return_t` **slot** | none | [416](../../source-files/416-chordoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:416` |
+| `0x1006f800c` | `fcdlg::FCChordOptionsPage::LoadSettings()` | method | `unknown_return_t` **slot** | none | [416](../../source-files/416-chordoptionspage.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:416` |
 
 ## Static members
 

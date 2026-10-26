@@ -1,10 +1,14 @@
 # `SmartMusic::AIOLIB`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 13, destructor 3, constructor 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 8 bytes (allocation) | `operator new(8)` before its constructor |
 | Polymorphic | yes: vtable `0x102906b70`, 2 slots in its first group | decoded vtable |
 | Base classes | none | typeinfo |
@@ -25,23 +29,23 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1008e6f04` | `SmartMusic::AIOLIB::AIOLIB()` | constructor | none | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e6f44` | `SmartMusic::AIOLIB::~AIOLIB()` | destructor | none | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e6f8c` | `SmartMusic::AIOLIB::Release()` | method | `unknown_return_t` **slot** | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7028` | `SmartMusic::AIOLIB::Initialize()` | method | `unknown_return_t` **slot** | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e71f0` | `SmartMusic::AIOLIB::LoadLibrary(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e72b8` | `SmartMusic::AIOLIB::GetProcAddress(__CFBundle*, char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7318` | `SmartMusic::AIOLIB::LoadNewSoundFont(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7424` | `SmartMusic::AIOLIB::InitSoftSynth()` | method | `unknown_return_t` **slot** | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e75a4` | `SmartMusic::AIOLIB::FreeSoftSynth(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e75bc` | `SmartMusic::AIOLIB::SetSoftSynthParameter(void*, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e75d4` | `SmartMusic::AIOLIB::GetSoftSynthParameter(void*, long, long*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e75ec` | `SmartMusic::AIOLIB::GetSoftSynthSources(void*, long*, long*, char*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7604` | `SmartMusic::AIOLIB::GetSoftSynthBankInfo(void*, long, long, long*, long*, char*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e761c` | `SmartMusic::AIOLIB::SendSoftSynthMessage(void*, unsigned long, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
-| `0x1008e7634` | `SmartMusic::AIOLIB::GetSystemTime()` | method | `unknown_return_t` **slot** | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1008e6f04` | `SmartMusic::AIOLIB::AIOLIB()` | constructor | none | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e6f44` | `SmartMusic::AIOLIB::~AIOLIB()` | destructor | none | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e6f8c` | `SmartMusic::AIOLIB::Release()` | method | `unknown_return_t` **slot** | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7028` | `SmartMusic::AIOLIB::Initialize()` | method | `unknown_return_t` **slot** | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e71f0` | `SmartMusic::AIOLIB::LoadLibrary(char const*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e72b8` | `SmartMusic::AIOLIB::GetProcAddress(__CFBundle*, char const*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7318` | `SmartMusic::AIOLIB::LoadNewSoundFont(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7424` | `SmartMusic::AIOLIB::InitSoftSynth()` | method | `unknown_return_t` **slot** | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e75a4` | `SmartMusic::AIOLIB::FreeSoftSynth(void*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e75bc` | `SmartMusic::AIOLIB::SetSoftSynthParameter(void*, long, long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e75d4` | `SmartMusic::AIOLIB::GetSoftSynthParameter(void*, long, long*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e75ec` | `SmartMusic::AIOLIB::GetSoftSynthSources(void*, long*, long*, char*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7604` | `SmartMusic::AIOLIB::GetSoftSynthBankInfo(void*, long, long, long*, long*, char*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4`, `a5`, `a6` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e761c` | `SmartMusic::AIOLIB::SendSoftSynthMessage(void*, unsigned long, unsigned long)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
+| `0x1008e7634` | `SmartMusic::AIOLIB::GetSystemTime()` | method | `unknown_return_t` **slot** | none | [543](../../../source-files/543-FileDescMarkup.cpp.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:543` |
 
 ## Static members
 

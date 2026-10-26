@@ -1,10 +1,14 @@
 # `Failure`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | constructor 4 |
+| Origin | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 32 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -24,10 +28,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x1009f49ac` | `Failure::Failure(SimpleString const&, SimpleString const&, long, SimpleString const&)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [591](../../../source-files/591-MergerLibrary.cpp.md) |
-| `0x1009f4a38` | `Failure::Failure(SimpleString const&, SimpleString const&, long, SimpleString const&, SimpleString const&)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [591](../../../source-files/591-MergerLibrary.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x1009f49ac` | `Failure::Failure(SimpleString const&, SimpleString const&, long, SimpleString const&)` | constructor | none | `a1`, `a2`, `a3`, `a4` **slots** | [591](../../../source-files/591-MergerLibrary.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
+| `0x1009f4a38` | `Failure::Failure(SimpleString const&, SimpleString const&, long, SimpleString const&, SimpleString const&)` | constructor | none | `a1`, `a2`, `a3`, `a4`, `a5` **slots** | [591](../../../source-files/591-MergerLibrary.cpp.md) | [CppUnitLite framework](../../../THIRD-PARTY.md#cppunitlite) | `cppunitlite-corroborated-definition` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `StaffStyleAssignRec`
 
+[Component origins](../../../THIRD-PARTY.md)
+
 [Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class or namespace | qualified function 2 |
+| Origin | [Finale](../../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | 26 bytes (exact) | `std::vector<StaffStyleAssignRec>` holds `SIZE_MAX / 26` |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -18,10 +22,10 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100836768` | `StaffStyleAssignRec::RangeCompareProc(StaffStyleAssignRec const*, StaffStyleAssignRec const*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) |
-| `0x10083676c` | `StaffStyleAssignRec::StyleCompareProc(StaffStyleAssignRec const*, StaffStyleAssignRec const*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100836768` | `StaffStyleAssignRec::RangeCompareProc(StaffStyleAssignRec const*, StaffStyleAssignRec const*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:499` |
+| `0x10083676c` | `StaffStyleAssignRec::StyleCompareProc(StaffStyleAssignRec const*, StaffStyleAssignRec const*)` | qualified function | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [499](../../../source-files/499-STFSTYLE.CPP.md) | [Finale](../../../THIRD-PARTY.md#finale) | `range-inference:499` |
 
 <a id="header"></a>
 

@@ -1,10 +1,14 @@
 # `edlg::TIStuff`
 
+[Component origins](../../THIRD-PARTY.md)
+
 [Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
 
 | Property | Value | Evidence |
 | --- | --- | --- |
 | Kind | class | method 4 |
+| Origin | [Finale](../../THIRD-PARTY.md#finale) | defining aliases, not parameter types |
+| Origin evidence | member origins below; corroboration and inference limits in the component reference | |
 | Size | not recorded; observed fields reach 66 bytes | |
 | Polymorphic | no | no vtable in the binary |
 | Base classes | not recorded | no typeinfo, so bases cannot be seen |
@@ -28,12 +32,12 @@ Cells marked **slot** are placeholders for facts the binary does not record. Fil
 
 ## Functions
 
-| Address | Symbol | Kind | Return type | Parameter names | File range |
-| --- | --- | --- | --- | --- | --- |
-| `0x100483464` | `edlg::TIStuff::UpdateTIControls(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [269](../../source-files/269-ArticAssignMarkup.cpp.md) |
-| `0x1004837f0` | `edlg::TIStuff::CheckDependencies(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [269](../../source-files/269-ArticAssignMarkup.cpp.md) |
-| `0x1004838d8` | `edlg::TIStuff::InitializeAbbreviateCheckbox(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [269](../../source-files/269-ArticAssignMarkup.cpp.md) |
-| `0x100483a98` | `edlg::TIStuff::SetAbbreviationBit(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [269](../../source-files/269-ArticAssignMarkup.cpp.md) |
+| Address | Symbol | Kind | Return type | Parameter names | File range | Origin | Origin evidence |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `0x100483464` | `edlg::TIStuff::UpdateTIControls(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [269](../../source-files/269-ArticAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:269` |
+| `0x1004837f0` | `edlg::TIStuff::CheckDependencies(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [269](../../source-files/269-ArticAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:269` |
+| `0x1004838d8` | `edlg::TIStuff::InitializeAbbreviateCheckbox(EDLG) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [269](../../source-files/269-ArticAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:269` |
+| `0x100483a98` | `edlg::TIStuff::SetAbbreviationBit(EDLG)` | method | `unknown_return_t` **slot** | `a1` **slots** | [269](../../source-files/269-ArticAssignMarkup.cpp.md) | [Finale](../../THIRD-PARTY.md#finale) | `range-inference:269` |
 
 <a id="header"></a>
 
