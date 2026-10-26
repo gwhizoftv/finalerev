@@ -1,0 +1,56 @@
+{
+  "actionId": "946dab3e-8227-4355-9b6b-c05af54e68ac",
+  "agent": "codex",
+  "artifact": "plan-ballot",
+  "choice": "codex",
+  "inputSetHash": "f53fd655af8e1cae03af8ee77e2d570131efa33cf2c01bab37c5364ea9d719e3",
+  "issue": 46,
+  "issueSessionId": "issue-46:bc2e33d36e63b0af85702bf5eecf5397184266cc",
+  "plans": [
+    {
+      "agent": "antigravity",
+      "commitSha": "e74834d1f82620f627b6e91f498d034dce991d18",
+      "path": ".plans/issue-46/plan.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "46c74f3e5a3a7e61caa9813b2d0ea459707f3b64",
+      "path": ".plans/issue-46/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "03444e53909ffa22582a2b968544abb8d8f1b577",
+      "path": ".plans/issue-46/plan.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "1b0b957608a3ed69c0c776c728f9986edac55bbb",
+      "path": ".plans/issue-46/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Codex provides the most concrete file map, dependency closure, corpus accounting and W1/W2 preservation experiments, pending correction of the reviewed absolute MNXDOM_LOCAL_PATH binding and verification of the XML-backend and codec include paths before implementation.",
+  "responseSha256": "415508e470a850626579b7a60ceba48a24cabcdf96ea326328c7db3c879eb939",
+  "reviews": [
+    {
+      "agent": "antigravity",
+      "commitSha": "3d93136ae00fa64f8ba7254453922bccc1524650",
+      "path": ".plans/issue-46/review.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "9822e6a9ffac22c7396cbdad069c3fccf3f3dc44",
+      "path": ".plans/issue-46/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "a406a0344634c472cb31c32dad7e2f67226a6321",
+      "path": ".plans/issue-46/review.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "d7f90e0eb199f450221d1f4244ce112ecbbeb856",
+      "path": ".plans/issue-46/review.md"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "actionId": "a60fc396-3687-4f2e-822b-7701b1f39225",
+  "agent": "muse",
+  "artifact": "plan-ballot",
+  "choice": "codex",
+  "inputSetHash": "f53fd655af8e1cae03af8ee77e2d570131efa33cf2c01bab37c5364ea9d719e3",
+  "issue": 46,
+  "issueSessionId": "issue-46:bc2e33d36e63b0af85702bf5eecf5397184266cc",
+  "plans": [
+    {
+      "agent": "antigravity",
+      "commitSha": "e74834d1f82620f627b6e91f498d034dce991d18",
+      "path": ".plans/issue-46/plan.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "46c74f3e5a3a7e61caa9813b2d0ea459707f3b64",
+      "path": ".plans/issue-46/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "03444e53909ffa22582a2b968544abb8d8f1b577",
+      "path": ".plans/issue-46/plan.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "1b0b957608a3ed69c0c776c728f9986edac55bbb",
+      "path": ".plans/issue-46/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Codex's plan is the most mechanically complete and scope-tight option, with the full transitive pin set, single-musx binding, sandbox-enforced offline and negative tests, exactly named scalar mutations, and no wiring into the default build or historical docs.",
+  "responseSha256": "dce16786fa117fe540240190f2bbd44ec4aab2602a497c5d013d4bae8af10215",
+  "reviews": [
+    {
+      "agent": "antigravity",
+      "commitSha": "3d93136ae00fa64f8ba7254453922bccc1524650",
+      "path": ".plans/issue-46/review.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "9822e6a9ffac22c7396cbdad069c3fccf3f3dc44",
+      "path": ".plans/issue-46/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "a406a0344634c472cb31c32dad7e2f67226a6321",
+      "path": ".plans/issue-46/review.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "d7f90e0eb199f450221d1f4244ce112ecbbeb856",
+      "path": ".plans/issue-46/review.md"
+    }
+  ]
+}
