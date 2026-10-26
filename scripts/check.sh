@@ -77,6 +77,9 @@ PYTHONDONTWRITEBYTECODE=1 python3 scripts/call_graph.py --structure-only || fail
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/finale-memory.py --help >/dev/null || fail "memory capture helper imports/CLI"
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_finale_fixtures.py || fail "fixture validator tests"
 node --test scripts/finale-gui.test.mjs || fail "GUI ownership guard tests"
+node --check scripts/rea-call-graph.mjs || fail "REA capture syntax"
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_rea_call_graph.py || fail "REA graph normalization tests"
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/rea_call_graph.py check || fail "REA graph artifact checks"
 
 # The Swift package under app/ builds and its tests pass.
 command -v swift >/dev/null || fail "swift is not installed"

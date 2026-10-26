@@ -1,0 +1,8 @@
+functions.tsv linguist-generated=true
+edges.tsv linguist-generated=true
+evidence-index.tsv linguist-generated=true
+annotations.json linguist-generated=true
+coverage.json linguist-generated=true
+manifest.json linguist-generated=true
+native-graphs.json linguist-generated=true
+native-results.json linguist-generated=true
