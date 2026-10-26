@@ -37,6 +37,8 @@ effective tuplet timing remains future work. Source reuse notices are in
 
 ## Next step
 
+The [score structure guide](docs/SCORE-STRUCTURE.md) maps Finale's binary symbols from pages and staves to signatures, measures, notes and editing tools.
+
 [docs/PROCESS.md](docs/PROCESS.md) is the process for deciding whether a new app
 can import, edit and create Finale `.musx` files. Legacy `.mus` is out of scope
 for now. [The issue #10 results](docs/PROCESS-RESULTS.md) record the executed
