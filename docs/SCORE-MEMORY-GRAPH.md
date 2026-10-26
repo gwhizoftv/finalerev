@@ -6,7 +6,8 @@ on **2026-10-25 PDT / 2026-10-26 UTC**. The structure guide used was commit
 `9ef011bbe962210b1fa15d1da8cba6cfb7cb4d8e`, file SHA-256
 `42f8e59f497ad5471306ae52855ba2a4d676d8d9f5f683a25eb9c43f60e73d45`.
 Its names remain symbol evidence; the stronger conclusions below have separate
-instruction, capture and operation evidence.
+instruction, capture and operation evidence. The [glossary](GLOSSARY.md)
+defines the Finale abbreviations and the platform and toolchain terms used here.
 
 The main results are an embedded page-table vector, an integer-keyed tree map
 on the entry-record load/save path, and a controlled Scroll View comparison:
