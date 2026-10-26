@@ -1,0 +1,83 @@
+# `LayoutDragger`
+
+[Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
+
+| Property | Value | Evidence |
+| --- | --- | --- |
+| Kind | class | destructor 2, method 1, constructor 1 |
+| Size | not recorded; observed fields reach 224 bytes | |
+| Polymorphic | yes: vtable `0x1028f51f8`, 13 slots in its first group | decoded vtable |
+| Base classes | `FinDragger` (public) | typeinfo |
+| Functions | 3 in 2 file ranges | [362](../../../source-files/362-PageLayoutTool.cpp.md) (2), [78](../../../source-files/078-IMRKROTS.CPP.md) (1) |
+| Declared in the header | 3 functions; 0 commented out with a reason | |
+| Fields | 1 written in the header | loads and stores through the first argument in this class's functions |
+| Static members | 0 | data placement |
+| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+
+Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+## Fields
+
+| Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
+| ---: | ---: | --- | ---: | --- | --- | --- |
+| `0x00d8` | 8 | read 8×5; write 8×1 | 2 | `int64_t` **slot** | `field_0x00d8` **slot** | observed accesses |
+
+## Virtual functions
+
+| Slot | Target | File range |
+| ---: | --- | --- |
+| 0 | function `BarlineDragger::~BarlineDragger()` | [78](../../../source-files/078-IMRKROTS.CPP.md) |
+| 1 | function `BarlineDragger::~BarlineDragger()` | [78](../../../source-files/078-IMRKROTS.CPP.md) |
+| 2 | function `FinDragger::TrackMouse(EHPOINT const&, TConstrainCode, bool)` | [235](../../../source-files/235-StaffToolUtil.cpp.md) |
+| 3 | function `FinDragger::StartDrag()` | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
+| 4 | function `FinDragger::EndDrag()` | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
+| 5 | function `FinDragger::TrackCallBack()` | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
+| 6 | function `FinDragger::NeedsInitialBackgroundDrawn()` | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
+| 7 | function `FinDragger::InitDragger()` | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
+| 8 | function `FinDragger::DrawInitialBackground(EDC)` | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
+| 9 | function `FinDragger::DrawFinalBackground()` | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
+| 10 | function `FinDragger::UpdateStartDrag()` | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
+| 11 | function `FinDragger::UpdateEndDrag()` | [468](../../../source-files/468-FontManagementModuleAccess.cpp.md) |
+| 12 | function `LayoutDragger::UpdateTrackMouseCallback()` | [362](../../../source-files/362-PageLayoutTool.cpp.md) |
+
+## Functions
+
+| Address | Symbol | Kind | Return type | Parameter names | File range |
+| --- | --- | --- | --- | --- | --- |
+| `0x100161b00` | `LayoutDragger::~LayoutDragger()` | destructor | none | none | [78](../../../source-files/078-IMRKROTS.CPP.md) |
+| `0x100631790` | `LayoutDragger::UpdateTrackMouseCallback()` | method | `unknown_return_t` **slot** | none | [362](../../../source-files/362-PageLayoutTool.cpp.md) |
+| `0x100634580` | `LayoutDragger::LayoutDragger(ECNTL, PAGELAYOUT_ON_SCORE_STUFF*)` | constructor | none | `a1`, `a2` **slots** | [362](../../../source-files/362-PageLayoutTool.cpp.md) |
+
+<a id="header"></a>
+
+## Header
+
+Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block becomes `OUTDIR/global/L/LayoutDragger.h`.
+
+<!-- header: global/L/LayoutDragger.h -->
+```cpp
+// Draft header for `LayoutDragger`, reconstructed from Finale 27.4.1.146 (arm64) by scripts/source_files.py.
+// Slots: unknown_return_t, a1, a2, … and field_0x… are placeholders for facts the binary does not
+// record. Fill them in docs/classes/annotations.tsv and regenerate.
+#pragma once
+#include "finale_forward.h"
+#include "global/F/FinDragger.h"
+
+#pragma pack(push, 1)
+class LayoutDragger : public FinDragger {
+public:
+    // Fields at their observed offsets (placeholders unless annotated).
+    uint8_t unknown_0x00d1[7];
+    int64_t field_0x00d8;  // +0xd8, 8 bytes, observed accesses
+    // Virtual functions in vtable slot order.
+    virtual ~LayoutDragger();  // slot 0
+    virtual unknown_return_t UpdateTrackMouseCallback();  // slot 12
+    // Constructors and destructor.
+    LayoutDragger(ECNTL a1, PAGELAYOUT_ON_SCORE_STUFF* a2);
+};
+#pragma pack(pop)
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+static_assert(__builtin_offsetof(LayoutDragger, field_0x00d8) == 0xd8, "");
+#pragma clang diagnostic pop
+```

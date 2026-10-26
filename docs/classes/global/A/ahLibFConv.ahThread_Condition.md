@@ -1,0 +1,79 @@
+# `ahLibFConv::ahThread_Condition`
+
+[Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
+
+| Property | Value | Evidence |
+| --- | --- | --- |
+| Kind | class | method 4, destructor 2 |
+| Size | not recorded; observed fields reach 65 bytes | |
+| Polymorphic | yes: vtable `0x1028f4e70`, 2 slots in its first group | decoded vtable |
+| Base classes | none | typeinfo |
+| Functions | 5 in 2 file ranges | [359](../../../source-files/359-ViSetupMarkup.cpp.md) (4), [72](../../../source-files/072-UsageTrackingPref.cpp.md) (1) |
+| Declared in the header | 5 functions; 0 commented out with a reason | |
+| Fields | 2 written in the header | loads and stores through the first argument in this class's functions |
+| Static members | 0 | data placement |
+| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+
+Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+## Fields
+
+| Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
+| ---: | ---: | --- | ---: | --- | --- | --- |
+| `0x0008` | 1 | read 1×1; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x0040` | 1 | read 1×2; write 1×1 | 2 | `uint8_t` **slot** | `field_0x0040` **slot** | observed accesses |
+
+## Virtual functions
+
+| Slot | Target | File range |
+| ---: | --- | --- |
+| 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
+| 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
+
+## Functions
+
+| Address | Symbol | Kind | Return type | Parameter names | File range |
+| --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ahLibFConv::ahThread_Condition::~ahThread_Condition()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
+| `0x100629368` | `ahLibFConv::ahThread_Condition::Initialize()` | method | `unknown_return_t` **slot** | none | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
+| `0x1006293cc` | `ahLibFConv::ahThread_Condition::Destroy()` | method | `unknown_return_t` **slot** | none | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
+| `0x100629454` | `ahLibFConv::ahThread_Condition::Signal()` | method | `unknown_return_t` **slot** | none | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
+| `0x1006294a4` | `ahLibFConv::ahThread_Condition::WaitFor(unsigned int)` | method | `unknown_return_t` **slot** | `a1` **slots** | [359](../../../source-files/359-ViSetupMarkup.cpp.md) |
+
+<a id="header"></a>
+
+## Header
+
+Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block becomes `OUTDIR/global/A/ahLibFConv.ahThread_Condition.h`.
+
+<!-- header: global/A/ahLibFConv.ahThread_Condition.h -->
+```cpp
+// Draft header for `ahLibFConv::ahThread_Condition`, reconstructed from Finale 27.4.1.146 (arm64) by scripts/source_files.py.
+// Slots: unknown_return_t, a1, a2, … and field_0x… are placeholders for facts the binary does not
+// record. Fill them in docs/classes/annotations.tsv and regenerate.
+#pragma once
+#include "finale_forward.h"
+#include "global/A/ahLibFConv.h"
+
+#pragma pack(push, 1)
+class ahLibFConv::ahThread_Condition {
+public:
+    // Fields at their observed offsets (placeholders unless annotated).
+    uint8_t field_0x0008;  // +0x8, 1 bytes, observed accesses
+    uint8_t unknown_0x0009[55];
+    uint8_t field_0x0040;  // +0x40, 1 bytes, observed accesses
+    // Virtual functions in vtable slot order.
+    virtual ~ahThread_Condition();  // slot 0
+    // Methods.
+    unknown_return_t Destroy();
+    unknown_return_t Initialize();
+    unknown_return_t Signal();
+    unknown_return_t WaitFor(unsigned int a1);
+};
+#pragma pack(pop)
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+static_assert(__builtin_offsetof(ahLibFConv::ahThread_Condition, field_0x0008) == 0x8, "");
+static_assert(__builtin_offsetof(ahLibFConv::ahThread_Condition, field_0x0040) == 0x40, "");
+#pragma clang diagnostic pop
+```

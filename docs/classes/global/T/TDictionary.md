@@ -1,0 +1,62 @@
+# `TDictionary`
+
+[Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
+
+| Property | Value | Evidence |
+| --- | --- | --- |
+| Kind | class | constructor 2, destructor 2 |
+| Size | not recorded; observed fields reach 0 bytes | |
+| Polymorphic | yes: vtable `0x1028d2420`, 6 slots in its first group | decoded vtable |
+| Base classes | `TCFType` (public) | typeinfo |
+| Functions | 2 in 1 file range | [65](../../../source-files/065-TIPDLG.CPP.md) (2) |
+| Declared in the header | 2 functions; 0 commented out with a reason | |
+| Fields | 0 written in the header | loads and stores through the first argument in this class's functions |
+| Static members | 0 | data placement |
+| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+
+Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+## Virtual functions
+
+| Slot | Target | File range |
+| ---: | --- | --- |
+| 0 | function `TCFType::CopyDescription() const` | [9](../../../source-files/009-FINFOCUS.CPP.md) |
+| 1 | function `TCFType::GetRetainCount() const` | [9](../../../source-files/009-FINFOCUS.CPP.md) |
+| 2 | function `TCFType::Release()` | [9](../../../source-files/009-FINFOCUS.CPP.md) |
+| 3 | function `TCFType::Retain()` | [46](../../../source-files/046-ENIGMAMIDI.CPP.md) |
+| 4 | function `TDictionary::~TDictionary()` | [65](../../../source-files/065-TIPDLG.CPP.md) |
+| 5 | function `TDictionary::~TDictionary()` | [65](../../../source-files/065-TIPDLG.CPP.md) |
+
+## Functions
+
+| Address | Symbol | Kind | Return type | Parameter names | File range |
+| --- | --- | --- | --- | --- | --- |
+| `0x1001121e4` | `TDictionary::TDictionary(__CFDictionary const*, CFOwnership)` | constructor | none | `a1`, `a2` **slots** | [65](../../../source-files/065-TIPDLG.CPP.md) |
+| `0x10011227c` | `TDictionary::~TDictionary()` | destructor | none | none | [65](../../../source-files/065-TIPDLG.CPP.md) |
+
+<a id="header"></a>
+
+## Header
+
+Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block becomes `OUTDIR/global/T/TDictionary.h`.
+
+<!-- header: global/T/TDictionary.h -->
+```cpp
+// Draft header for `TDictionary`, reconstructed from Finale 27.4.1.146 (arm64) by scripts/source_files.py.
+// Slots: unknown_return_t, a1, a2, … and field_0x… are placeholders for facts the binary does not
+// record. Fill them in docs/classes/annotations.tsv and regenerate.
+#pragma once
+#include "finale_forward.h"
+#include "global/T/TCFType.h"
+
+#pragma pack(push, 1)
+class TDictionary : public TCFType {
+public:
+    // Fields are not written: the base classes' sizes are not known.
+    // Virtual functions in vtable slot order.
+    virtual ~TDictionary();  // slot 4
+    // Constructors and destructor.
+    TDictionary(__CFDictionary const* a1, CFOwnership a2);
+};
+#pragma pack(pop)
+```

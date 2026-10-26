@@ -9,7 +9,8 @@ binary. It was made for [issue 25](https://github.com/gwhizoftv/finalerev/issues
 has its own page under [source-files/](source-files/), and the table at the
 end of this page lists them all. [SCORE-STRUCTURE.md](SCORE-STRUCTURE.md)
 groups the same functions by score unit, and the [glossary](GLOSSARY.md)
-explains their abbreviations.
+explains their abbreviations. The [class pages](CLASSES.md) regroup the same
+functions by class, as draft C++ headers.
 
 ## Source
 

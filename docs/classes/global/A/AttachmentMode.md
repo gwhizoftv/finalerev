@@ -1,0 +1,75 @@
+# `AttachmentMode`
+
+[Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
+
+| Property | Value | Evidence |
+| --- | --- | --- |
+| Kind | class | method 2 |
+| Size | not recorded; observed fields reach 24 bytes | |
+| Polymorphic | no | no vtable in the binary |
+| Base classes | not recorded | no typeinfo, so bases cannot be seen |
+| Functions | 2 in 1 file range | [129](../../../source-files/129-SMRTROTS.CPP.md) (2) |
+| Declared in the header | 2 functions; 0 commented out with a reason | |
+| Fields | 6 written in the header | loads and stores through the first argument in this class's functions |
+| Static members | 0 | data placement |
+| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+
+Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+## Fields
+
+| Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
+| ---: | ---: | --- | ---: | --- | --- | --- |
+| `0x0000` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0000` **slot** | observed accesses |
+| `0x0004` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0004` **slot** | observed accesses |
+| `0x0008` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x0008` **slot** | observed accesses |
+| `0x000c` | 4 | read 4×1; write 4×1 | 2 | `int32_t` **slot** | `field_0x000c` **slot** | observed accesses |
+| `0x0010` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0010` **slot** | observed accesses |
+| `0x0014` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0014` **slot** | observed accesses |
+
+## Functions
+
+| Address | Symbol | Kind | Return type | Parameter names | File range |
+| --- | --- | --- | --- | --- | --- |
+| `0x100232a38` | `AttachmentMode::GetAttachmentMode(SmartShapeType const&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
+| `0x100232ac8` | `AttachmentMode::SetAttachmentMode(SmartShapeType const&, ATTACHMODE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [129](../../../source-files/129-SMRTROTS.CPP.md) |
+
+<a id="header"></a>
+
+## Header
+
+Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block becomes `OUTDIR/global/A/AttachmentMode.h`.
+
+<!-- header: global/A/AttachmentMode.h -->
+```cpp
+// Draft header for `AttachmentMode`, reconstructed from Finale 27.4.1.146 (arm64) by scripts/source_files.py.
+// Slots: unknown_return_t, a1, a2, … and field_0x… are placeholders for facts the binary does not
+// record. Fill them in docs/classes/annotations.tsv and regenerate.
+#pragma once
+#include "finale_forward.h"
+
+#pragma pack(push, 1)
+class AttachmentMode {
+public:
+    // Fields at their observed offsets (placeholders unless annotated).
+    int32_t field_0x0000;  // +0x0, 4 bytes, observed accesses
+    int32_t field_0x0004;  // +0x4, 4 bytes, observed accesses
+    int32_t field_0x0008;  // +0x8, 4 bytes, observed accesses
+    int32_t field_0x000c;  // +0xc, 4 bytes, observed accesses
+    int32_t field_0x0010;  // +0x10, 4 bytes, observed accesses
+    int32_t field_0x0014;  // +0x14, 4 bytes, observed accesses
+    // Methods.
+    unknown_return_t GetAttachmentMode(SmartShapeType const& a1) const;
+    unknown_return_t SetAttachmentMode(SmartShapeType const& a1, ATTACHMODE a2);
+};
+#pragma pack(pop)
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+static_assert(__builtin_offsetof(AttachmentMode, field_0x0000) == 0x0, "");
+static_assert(__builtin_offsetof(AttachmentMode, field_0x0004) == 0x4, "");
+static_assert(__builtin_offsetof(AttachmentMode, field_0x0008) == 0x8, "");
+static_assert(__builtin_offsetof(AttachmentMode, field_0x000c) == 0xc, "");
+static_assert(__builtin_offsetof(AttachmentMode, field_0x0010) == 0x10, "");
+static_assert(__builtin_offsetof(AttachmentMode, field_0x0014) == 0x14, "");
+#pragma clang diagnostic pop
+```

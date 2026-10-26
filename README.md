@@ -39,6 +39,7 @@ effective tuplet timing remains future work. Source reuse notices are in
 
 The [score structure guide](docs/SCORE-STRUCTURE.md) maps Finale's binary symbols from pages and staves to signatures, measures, notes and editing tools.
 The [source-file reference](docs/SOURCE-FILES.md) lists, in binary order, the source files Finale's binary names and the functions each one holds.
+The [class pages](docs/CLASSES.md) give each class as a draft C++ header, with slots for the names and types the binary does not record; `python3 scripts/source_files.py --headers OUTDIR` extracts them as compilable files.
 The [glossary](docs/GLOSSARY.md) explains the abbreviations, prefixes, units and record keys those names and the file format use, with an evidence level for each.
 
 [docs/PROCESS.md](docs/PROCESS.md) is the process for deciding whether a new app
