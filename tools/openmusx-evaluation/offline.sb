@@ -1,0 +1,5 @@
+(version 1)
+; Issue-46 offline proof: deny every network operation to the sandboxed process
+; tree (CMake, compilers, git, ctest and their children); allow everything else.
+(allow default)
+(deny network*)

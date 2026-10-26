@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "issue": 46,
+  "note": "Evaluation-only source lock. Nothing here is an adopted application dependency. Sources are provisioned outside Git by scripts/openmusx-evaluation.py provision.",
+  "sources": [
+    {
+      "id": "denigma",
+      "fetchContentName": "denigma",
+      "kind": "git",
+      "url": "https://github.com/openmusx/denigma.git",
+      "commit": "d76250e70c67a70a356182837f7e22b81b4f8deb",
+      "role": "direct",
+      "declaredBy": "issue #46 fixed baseline",
+      "license": {
+        "spdx": "MIT",
+        "file": "LICENSE"
+      },
+      "patch": "none"
+    },
+    {
+      "id": "musxdom",
+      "fetchContentName": "musx",
+      "kind": "git",
+      "url": "https://github.com/openmusx/musxdom.git",
+      "commit": "cfbc896e3375dda487266a43001b9a0a2c370bde",
+      "role": "transitive",
+      "declaredBy": "denigma CMakeLists.txt FetchContent_Declare(musx); pin cmake/Dependencies.cmake (CACHE FORCE)",
+      "license": {
+        "spdx": "MIT",
+        "file": "LICENSE"
+      },
+      "patch": "none"
+    },
+    {
+      "id": "finale-mus-reader",
+      "fetchContentName": "finale_mus_reader",
+      "kind": "git",
+      "url": "https://github.com/openmusx/finale-mus-reader.git",
+      "commit": "f4b1a33c668ca76cb9b3bd58cbbf9f5ff3eba167",
+      "role": "transitive",
+      "declaredBy": "denigma CMakeLists.txt FetchContent_Declare(finale_mus_reader); pin cmake/Dependencies.cmake (CACHE FORCE)",
+      "license": {
+        "spdx": "MIT",
+        "file": "LICENSE"
+      },
+      "patch": "none"
+    },
+    {
+      "id": "mnxdom",
+      "fetchContentName": "mnxdom",
+      "kind": "git",
+      "url": "https://github.com/rpatters1/mnxdom.git",
+      "commit": "e21521f6802d4f801bac75e5a7c2daef714bf846",
+      "role": "transitive",
+      "declaredBy": "denigma src/formats/mnx/CMakeLists.txt; pin cmake/Dependencies.cmake (CACHE FORCE)",
+      "license": {
+        "spdx": "MIT",
+        "file": "LICENSE"
+      },
+      "patch": "none"
+    },
+    {
+      "id": "smufl-mapping",
+      "fetchContentName": "smufl_mapping",
+      "kind": "git",
+      "url": "https://github.com/openmusx/smufl-mapping.git",
+      "commit": "0d40955ab3d7acf7b171026d7fc15befd6d5b830",
+      "role": "transitive",
+      "declaredBy": "denigma CMakeLists.txt FetchContent_Declare(smufl_mapping); pin cmake/Dependencies.cmake (CACHE FORCE)",
+      "license": {
+        "spdx": "MIT",
+        "file": "LICENSE"
+      },
+      "patch": "none"
+    },
+    {
+      "id": "mx",
+      "fetchContentName": "mx",
+      "kind": "git",
+      "url": "https://github.com/webern/mx",
+      "commit": "0d3dba28a188c3273c24d52f1b15f7b63bcca765",
+      "role": "transitive",
+      "declaredBy": "denigma src/formats/musicxml/CMakeLists.txt; pin cmake/Dependencies.cmake (CACHE FORCE)",
+      "license": {
+        "spdx": "MIT",
+        "file": "LICENSE"
+      },
+      "patch": "none"
+    },
+    {
+      "id": "json-schema-validator",
+      "fetchContentName": "json_schema_validator",
+      "kind": "git",
+      "url": "https://github.com/pboettch/json-schema-validator",
+      "commit": "c780404a84dd9ba978ba26bc58d17cb43fa7bc80",
+      "role": "transitive",
+      "declaredBy": "mnxdom CMakeLists.txt FetchContent_Declare(json_schema_validator) (2.4.0)",
+      "license": {
+        "spdx": "MIT",
+        "file": "LICENSE"
+      },
+      "patch": "none"
+    },
+    {
+      "id": "pugixml",
+      "fetchContentName": "pugixml",
+      "kind": "archive",
+      "url": "https://github.com/zeux/pugixml/releases/download/v1.15/pugixml-1.15.tar.gz",
+      "sha256": "655ade57fa703fb421c2eb9a0113b5064bddb145d415dd1f88c79353d90d511a",
+      "role": "transitive",
+      "declaredBy": "denigma CMakeLists.txt (no URL_HASH); hash from finale-mus-reader cmake/ReaderDependencies.cmake",
+      "license": {
+        "spdx": "MIT",
+        "file": "LICENSE.md"
+      },
+      "patch": "none"
+    },
+    {
+      "id": "nlohmann-json",
+      "fetchContentName": "nlohmann_json",
+      "kind": "archive",
+      "url": "https://github.com/nlohmann/json/releases/download/v3.12.0/json.tar.xz",
+      "sha256": "42f6e95cad6ec532fd372391373363b62a14af6d771056dbfc86160e6dfff7aa",
+      "role": "transitive",
+      "declaredBy": "denigma CMakeLists.txt and mnxdom CMakeLists.txt (same URL_HASH)",
+      "license": {
+        "spdx": "MIT",
+        "file": "LICENSE.MIT"
+      },
+      "patch": "none"
+    },
+    {
+      "id": "zlib",
+      "fetchContentName": "zlib",
+      "kind": "archive",
+      "url": "https://github.com/madler/zlib/releases/download/v1.3.1/zlib-1.3.1.tar.gz",
+      "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23",
+      "role": "transitive",
+      "declaredBy": "denigma CMakeLists.txt; includes contrib/minizip compiled as denigma_minizip",
+      "license": {
+        "spdx": "Zlib",
+        "file": "LICENSE"
+      },
+      "patch": "none"
+    },
+    {
+      "id": "freetype",
+      "fetchContentName": "freetype",
+      "kind": "archive",
+      "url": "https://download.savannah.gnu.org/releases/freetype/freetype-2.14.1.tar.xz",
+      "sha256": "32427e8c471ac095853212a37aef816c60b42052d4d9e48230bab3bdf2936ccc",
+      "role": "transitive",
+      "declaredBy": "denigma cmake/TextMetricsDependencies.cmake (three mirror URLs, one hash)",
+      "license": {
+        "spdx": "FTL OR GPL-2.0-or-later",
+        "file": "LICENSE.TXT"
+      },
+      "patch": "none"
+    }
+  ],
+  "vendored": [
+    {
+      "id": "blast",
+      "in": "finale-mus-reader",
+      "path": "third_party/blast",
+      "license": {
+        "spdx": "Zlib",
+        "file": "third_party/blast/README.md"
+      },
+      "note": "Mark Adler's PKWare DCL decompressor; denigma also ships cmake/blast-LICENSE.txt"
+    },
+    {
+      "id": "mx-pugixml",
+      "in": "mx",
+      "path": "src/private/pugixml",
+      "license": {
+        "spdx": "MIT",
+        "file": "src/private/pugixml/pugixml.hpp"
+      },
+      "note": "mx's private pugixml copy, compiled into mx"
+    },
+    {
+      "id": "smufl-generated-headers",
+      "in": "smufl-mapping",
+      "path": "include",
+      "license": {
+        "spdx": "MIT",
+        "file": "LICENSE"
+      },
+      "note": "Checked-in generated headers; SMUFL_MAPPING_USE_PREGENERATED_HEADERS=ON avoids w3c/smufl"
+    }
+  ],
+  "conditionalNotProvisioned": [
+    {
+      "id": "googletest",
+      "url": "https://github.com/google/googletest/archive/release-1.12.1.tar.gz",
+      "declaredBy": "denigma tests/CMakeLists.txt (no URL_HASH)",
+      "disabledBy": "denigma_BUILD_TESTING=OFF"
+    },
+    {
+      "id": "catch2",
+      "url": "https://github.com/catchorg/Catch2/archive/refs/tags/v3.15.3.tar.gz",
+      "declaredBy": "finale-mus-reader tests/CMakeLists.txt",
+      "disabledBy": "FINALE_MUS_READER_BUILD_TESTING=OFF (forced by denigma)"
+    },
+    {
+      "id": "tinyxml2",
+      "url": "https://github.com/leethomason/tinyxml2/archive/refs/tags/9.0.0.tar.gz",
+      "declaredBy": "musxdom tests/CMakeLists.txt",
+      "disabledBy": "musx_BUILD_TESTING=OFF"
+    },
+    {
+      "id": "w3c-smufl",
+      "url": "https://github.com/w3c/smufl.git",
+      "commit": "753f551ca6f96bf24ba38aa2d8a317e706238c51",
+      "declaredBy": "smufl-mapping CMakeLists.txt",
+      "disabledBy": "SMUFL_MAPPING_USE_PREGENERATED_HEADERS=ON (default)"
+    },
+    {
+      "id": "musxdom-reader-fallback",
+      "url": "https://github.com/openmusx/musxdom.git",
+      "commit": "4f29939c68e2855e0494b059efa15761899374da",
+      "declaredBy": "finale-mus-reader cmake/ReaderDependencies.cmake FetchContent_Declare(musxdom)",
+      "disabledBy": "an existing musx target (denigma creates it first); asserted unpopulated"
+    }
+  ],
+  "buildOptions": {
+    "CMAKE_BUILD_TYPE": "Debug",
+    "DENIGMA_CXX_STANDARD": "23",
+    "denigma_BUILD_CLI": "ON",
+    "denigma_BUILD_TESTING": "OFF",
+    "denigma_BUILD_WASM": "OFF",
+    "denigma_BUILD_DOCS": "OFF",
+    "denigma_BUILD_GAP_REPORT": "ON",
+    "musx_BUILD_TESTING": "OFF",
+    "mnxdom_BUILD_TESTING": "OFF",
+    "smufl_mapping_BUILD_TESTING": "OFF",
+    "SMUFL_MAPPING_USE_PREGENERATED_HEADERS": "ON",
+    "FETCHCONTENT_FULLY_DISCONNECTED": "ON"
+  },
+  "fixtures": [
+    {
+      "id": "legacy-mus-smoke",
+      "in": "finale-mus-reader",
+      "path": "tests/evidence/F2000/F2000-empty.mus",
+      "sha256": "1b80f1797e36762e76d981e8aa6f1103bb23db82726a7ac20b3743867ab2215a",
+      "license": "MIT (reader tests/evidence/README.md: release-prefixed author-created fixtures); provenance tests/evidence/F2000/provenance.txt",
+      "committed": false
+    }
+  ],
+  "toolchainMinimum": {
+    "cmake": "3.25",
+    "cxx": "C++23 (denigma default; at least C++20)",
+    "generator": "Ninja"
+  },
+  "xmlBackend": {
+    "baseline": "Denigma's own configuration: MUSX_USE_* options left at musxdom's subproject default (OFF); MUSX_USE_PUGIXML is defined only around the pugixml include (denigma src/core/musx_reader.h; the probe does the same).",
+    "rejectedVariant": "MUSX_USE_PUGIXML=ON exports the definition to every musx consumer; denigma_musx_pch and finale_mus_reader then fail with 'pugixml.hpp' file not found (see docs/OPENMUSX-EVALUATION.md)."
+  },
+  "configureMutations": [
+    {
+      "id": "zlib",
+      "kind": "rename",
+      "from": "zconf.h",
+      "to": "zconf.h.included",
+      "by": "zlib 1.3.1 CMakeLists.txt:76 (out-of-source configure renames the shipped header)"
+    },
+    {
+      "id": "mx",
+      "kind": "write",
+      "path": "src/private/mxtest/file/PathRoot.h",
+      "by": "mx CMakeLists.txt:146 (gitignored, untracked)"
+    }
+  ]
+}

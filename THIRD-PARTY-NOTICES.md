@@ -1,5 +1,26 @@
 # Third-party notices
 
+## Evaluated external components (issue #46)
+
+The [openmusx evaluation](docs/OPENMUSX-EVALUATION.md) built denigma
+`d76250e70c67a70a356182837f7e22b81b4f8deb` and its pinned dependencies
+(musxdom, finale-mus-reader, mnxdom, smufl-mapping, mx, json-schema-validator,
+pugixml, nlohmann/json, zlib/minizip, FreeType, and the vendored blast) **outside
+this repository**. They are evaluated, not adopted: no application target links
+them, and none of their source is copied into or distributed with this
+repository. The evaluation probe uses denigma's MIT-licensed
+`src/score_encoder/score_encoder.h` by include path from that external checkout.
+The licensed legacy fixture `F2000-empty.mus` is read in place from the pinned
+finale-mus-reader checkout (MIT, per its `tests/evidence/README.md`) and is
+not committed.
+
+Every source's URL, pin, licence and licence-file location is in
+[`tools/openmusx-evaluation/dependencies.json`](tools/openmusx-evaluation/dependencies.json).
+Any later adoption must retain each project's notice and reassess FreeType's
+dual FTL/GPL-2.0 terms and the vendored components.
+
+## Swift archive
+
 The archived Swift package in `archive/swift/` has no external runtime
 dependencies. These notices cover
 source/reference reuse; they do not license Finale binaries, stock scores,
