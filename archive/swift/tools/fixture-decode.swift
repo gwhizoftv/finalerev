@@ -1,5 +1,5 @@
 // Investigation-only decoder, adapted from issue-10/procedure/finalerev-issue10-codec.swift.
-// Compile with app/Sources/MusxKit/*.swift; no second codec or application writer.
+// Compile with archive/swift/Sources/MusxKit/*.swift; no second codec or application writer.
 import Foundation
 
 @main struct FixtureDecode {

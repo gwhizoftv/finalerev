@@ -6,6 +6,13 @@ cd "$(dirname "$0")/.."
 
 fail () { echo "check.sh: FAIL: $*" >&2; exit 1; }
 
+[ "$#" -le 1 ] || fail "usage: sh scripts/check.sh [--with-swift-archive]"
+case "${1:-}" in
+  '') with_swift_archive=false ;;
+  --with-swift-archive) with_swift_archive=true ;;
+  *) fail "usage: sh scripts/check.sh [--with-swift-archive]" ;;
+esac
+
 for script in scripts/finale-env.sh scripts/install-tools.sh scripts/verify-tools.sh; do
   bash -n "$script" || fail "bash -n $script"
 done
@@ -62,7 +69,7 @@ case "$snippet" in *"\"$tmp/tools/rea/node_modules/.bin/rea\""*) ;; *) fail "--m
 case "$snippet" in *'"mcp"'*) ;; *) fail "--mcp-snippet lacks the mcp argument" ;; esac
 
 # Relative Markdown links in the docs resolve, and README.md links the process.
-for doc in README.md docs/*.md; do
+for doc in README.md THIRD-PARTY-NOTICES.md archive/swift/README.md docs/*.md; do
   for link in $(grep -oE '\]\([^)]+\)' "$doc" | sed 's/^](//; s/)$//; s/#.*//'); do
     case "$link" in ''|http://*|https://*|mailto:*) continue ;; esac
     [ -e "$(dirname "$doc")/$link" ] || fail "$doc links missing $link"
@@ -82,9 +89,20 @@ node --check scripts/rea-call-graph.mjs || fail "REA capture syntax"
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_rea_call_graph.py || fail "REA graph normalization tests"
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/rea_call_graph.py check || fail "REA graph artifact checks"
 
-# The Swift package under app/ builds and its tests pass.
-command -v swift >/dev/null || fail "swift is not installed"
-swift build --package-path app || fail "swift build"
-swift test --package-path app || fail "swift test"
+# Use the shared native workspace and presets; its generated probe checks all
+# three languages and their linked boundary without prescribing app structure.
+cmake --preset debug || fail "CMake configure"
+cmake --build --preset debug || fail "native build"
+ctest --preset debug --no-tests=error || fail "native toolchain execution"
 
-echo "check.sh: all toolchain script and app tests passed"
+if [ "$with_swift_archive" = true ]; then
+  command -v swift >/dev/null || fail "swift is not installed"
+  swift build --package-path archive/swift || fail "archived Swift build"
+  swift test --package-path archive/swift || fail "archived Swift tests"
+  swiftc -module-cache-path "$tmp/swift-module-cache" -O \
+    -o "$tmp/fixture-decode" archive/swift/Sources/MusxKit/*.swift \
+    archive/swift/tools/fixture-decode.swift || fail "archived fixture decoder compilation"
+  echo "check.sh: archived Swift build, tests and decoder compilation passed"
+fi
+
+echo "check.sh: all requested checks passed"

@@ -1,12 +1,13 @@
 # Third-party notices
 
-The Swift package has no external runtime dependencies. These notices cover
+The archived Swift package in `archive/swift/` has no external runtime
+dependencies. These notices cover
 source/reference reuse; they do not license Finale binaries, stock scores,
 fonts, or owner documents.
 
 ## denigma
 
-`app/Sources/MusxKit/ScoreDatCodec.swift` transcribes the symmetric codec from
+`archive/swift/Sources/MusxKit/ScoreDatCodec.swift` transcribes the symmetric codec from
 [`src/score_encoder/score_encoder.h`](https://github.com/openmusx/denigma/blob/696cdf1ffaf082f0d7b33073e4185d30f2ddbc1c/src/score_encoder/score_encoder.h),
 verified against denigma v3.1 (3.1.0), revision
 `696cdf1ffaf082f0d7b33073e4185d30f2ddbc1c`. The source credits

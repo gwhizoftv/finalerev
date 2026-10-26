@@ -390,15 +390,45 @@ reported offsets are not proven C++ fields, ownership or `sizeof` values.
 RGP Lua remains deferred until #20 names a native-record-ID question requiring
 it. No new references, debugger bridge or disassembler installation is needed.
 
-## Inputs for the language decision
+## Current native development direction
+
+Issue #40 (2026-10-26) adopts C++ and Objective-C with Objective-C++ for their
+boundary. CMake and Ninja drive the native workspace; CMake also generates an
+Xcode project. The Swift prototype is preserved in
+[archive/swift](../archive/swift/README.md), including its investigation
+decoder. [SETUP.md section 3](SETUP.md#3-native-development-tools-and-workspace)
+gives installation and preset commands. The native application structure
+remains a coord decision.
+
+Installed on this arm64 Mac for issue #40 with `brew install cmake ninja`:
+
+| Tool | Observed version | Location |
+| --- | --- | --- |
+| CMake / CTest | 4.4.4 | `/opt/homebrew/bin/cmake`, `/opt/homebrew/bin/ctest` |
+| Ninja | 1.13.2 | `/opt/homebrew/bin/ninja` |
+| Apple Clang | 21.0.0 (`clang-2100.1.1.101`) | selected Xcode toolchain via `xcrun` |
+
+These are observed installed versions, not downloaded analysis-tool pins in
+`finale-env.sh`. The workspace requires CMake 3.25 or later. Default checks
+build the native toolchain probe; the Swift archive is checked explicitly with
+`sh scripts/check.sh --with-swift-archive`.
+
+Issue #40 validation on 2026-10-26 passed: configure/build/CTest for all three
+presets (`debug`, `release`, `xcode`), and the full
+`sh scripts/check.sh --with-swift-archive` suite, including all 10 Swift tests
+and decoder compilation. The nine moved package files were compared with
+commit `2e62dfa9ac655e55a5a525862de60be58159db81` and are byte-for-byte identical.
+Xcode and SwiftPM needed their normal user cache/DerivedData access; sandboxed
+attempts failed on those filesystem permissions before succeeding with access.
+
+## Earlier inputs for the language decision (historical)
 
 This setup establishes a working static-analysis path on the native host:
 REA 6.7.0 with Ghidra 12.1.4 and a locally built arm64 decompiler, analyzing
 an arm64 slice of Finale 27.4.1.146. Xcode 26.6 and Swift 6.3.3 build native
 code on this host, including the decompiler build above. SETUP.md section 2's
-recommendation (Swift for the app and the document model/parser) still stands.
-Nothing found here requires another language. Three inputs remain for the final
-decision on language and third-party libraries:
+recommendation at that time was Swift for the app and document model/parser;
+issue #40 supersedes that direction. The original decision inputs were:
 
 - the format inventory and write experiments in [PROCESS.md](PROCESS.md)
   (SETUP.md section 4 gates 2–5). They show whether a parser needs anything
