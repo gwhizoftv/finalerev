@@ -1,0 +1,73 @@
+# `LAYOPTLIB`
+
+[Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
+
+| Property | Value | Evidence |
+| --- | --- | --- |
+| Kind | class | method 5, destructor 2, constructor 1 |
+| Size | not recorded; observed fields reach 0 bytes | |
+| Polymorphic | yes: vtable `0x10290d118`, 6 slots in its first group | decoded vtable |
+| Base classes | `LIBPACKET` (public) | typeinfo |
+| Functions | 7 in 2 file ranges | [584](../../../source-files/584-LibPacket.CPP.md) (6), [72](../../../source-files/072-UsageTrackingPref.cpp.md) (1) |
+| Declared in the header | 7 functions; 0 commented out with a reason | |
+| Fields | 0 written in the header | loads and stores through the first argument in this class's functions |
+| Static members | 0 | data placement |
+| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+
+Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+## Virtual functions
+
+| Slot | Target | File range |
+| ---: | --- | --- |
+| 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
+| 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
+| 2 | function `LAYOPTLIB::ReadLibRecord(LIBFILE&)` | [584](../../../source-files/584-LibPacket.CPP.md) |
+| 3 | function `LAYOPTLIB::WriteLibRecord(LIBFILE&) const` | [584](../../../source-files/584-LibPacket.CPP.md) |
+| 4 | function `LAYOPTLIB::CloneLibPacket() const` | [584](../../../source-files/584-LibPacket.CPP.md) |
+| 5 | function `LAYOPTLIB::ReverseBytes()` | [584](../../../source-files/584-LibPacket.CPP.md) |
+
+## Functions
+
+| Address | Symbol | Kind | Return type | Parameter names | File range |
+| --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `LAYOPTLIB::~LAYOPTLIB()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
+| `0x1009bc1e4` | `LAYOPTLIB::LAYOPTLIB(LAYOUT_OPTIONS const&)` | constructor | none | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
+| `0x1009bc214` | `LAYOPTLIB::ReadLibRecord(LIBFILE&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
+| `0x1009bc4cc` | `LAYOPTLIB::WriteLibRecord(LIBFILE&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [584](../../../source-files/584-LibPacket.CPP.md) |
+| `0x1009bc678` | `LAYOPTLIB::CloneLibPacket() const` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
+| `0x1009bc6bc` | `LAYOPTLIB::ReverseBytes()` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
+| `0x1009bc73c` | `LAYOPTLIB::GetLayoutOptions() const` | method | `unknown_return_t` **slot** | none | [584](../../../source-files/584-LibPacket.CPP.md) |
+
+<a id="header"></a>
+
+## Header
+
+Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block becomes `OUTDIR/global/L/LAYOPTLIB.h`.
+
+<!-- header: global/L/LAYOPTLIB.h -->
+```cpp
+// Draft header for `LAYOPTLIB`, reconstructed from Finale 27.4.1.146 (arm64) by scripts/source_files.py.
+// Slots: unknown_return_t, a1, a2, … and field_0x… are placeholders for facts the binary does not
+// record. Fill them in docs/classes/annotations.tsv and regenerate.
+#pragma once
+#include "finale_forward.h"
+#include "global/L/LIBPACKET.h"
+
+#pragma pack(push, 1)
+class LAYOPTLIB : public LIBPACKET {
+public:
+    // Fields at their observed offsets (placeholders unless annotated).
+    // Virtual functions in vtable slot order.
+    virtual ~LAYOPTLIB();  // slot 0
+    virtual unknown_return_t ReadLibRecord(LIBFILE& a1);  // slot 2
+    virtual unknown_return_t WriteLibRecord(LIBFILE& a1) const;  // slot 3
+    virtual unknown_return_t CloneLibPacket() const;  // slot 4
+    virtual unknown_return_t ReverseBytes();  // slot 5
+    // Constructors and destructor.
+    LAYOPTLIB(LAYOUT_OPTIONS const& a1);
+    // Methods.
+    unknown_return_t GetLayoutOptions() const;
+};
+#pragma pack(pop)
+```

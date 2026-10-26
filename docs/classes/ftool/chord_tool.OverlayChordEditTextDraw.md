@@ -1,0 +1,76 @@
+# `ftool::chord_tool::OverlayChordEditTextDraw`
+
+[Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
+
+| Property | Value | Evidence |
+| --- | --- | --- |
+| Kind | class | destructor 2, method 2 |
+| Size | not recorded; observed fields reach 16 bytes | |
+| Polymorphic | yes: vtable `0x102908798`, 4 slots in its first group | decoded vtable |
+| Base classes | `OverlayDrawing` (public) | typeinfo |
+| Functions | 3 in 2 file ranges | [558](../../source-files/558-ChordKeydown.cpp.md) (2), [72](../../source-files/072-UsageTrackingPref.cpp.md) (1) |
+| Declared in the header | 3 functions; 0 commented out with a reason | |
+| Fields | 1 written in the header | loads and stores through the first argument in this class's functions |
+| Static members | 0 | data placement |
+| Annotations applied | 0 | [annotations.tsv](../../classes/annotations.tsv) |
+
+Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../classes/annotations.tsv) and regenerating; see the [class index](../../CLASSES.md#filling-slots).
+
+## Fields
+
+| Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
+| ---: | ---: | --- | ---: | --- | --- | --- |
+| `0x0008` | 8 | read 8×1 | 1 | `int64_t` **slot** | `field_0x0008` **slot** | observed accesses |
+
+## Virtual functions
+
+| Slot | Target | File range |
+| ---: | --- | --- |
+| 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
+| 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
+| 2 | function `ftool::chord_tool::OverlayChordEditTextDraw::DrawOverlayObject(MusView*)` | [558](../../source-files/558-ChordKeydown.cpp.md) |
+| 3 | function `OverlayDrawing::CurrentDocOnly() const` | [32](../../source-files/032-UDOCUMENT.CPP.md) |
+
+## Functions
+
+| Address | Symbol | Kind | Return type | Parameter names | File range |
+| --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `ftool::chord_tool::OverlayChordEditTextDraw::~OverlayChordEditTextDraw()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
+| `0x1009272d0` | `ftool::chord_tool::OverlayChordEditTextDraw::GetInstance()` | method | `unknown_return_t` **slot** | none | [558](../../source-files/558-ChordKeydown.cpp.md) |
+| `0x10092732c` | `ftool::chord_tool::OverlayChordEditTextDraw::DrawOverlayObject(MusView*)` | method | `unknown_return_t` **slot** | `a1` **slots** | [558](../../source-files/558-ChordKeydown.cpp.md) |
+
+<a id="header"></a>
+
+## Header
+
+Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block becomes `OUTDIR/ftool/chord_tool.OverlayChordEditTextDraw.h`.
+
+<!-- header: ftool/chord_tool.OverlayChordEditTextDraw.h -->
+```cpp
+// Draft header for `ftool::chord_tool::OverlayChordEditTextDraw`, reconstructed from Finale 27.4.1.146 (arm64) by scripts/source_files.py.
+// Slots: unknown_return_t, a1, a2, … and field_0x… are placeholders for facts the binary does not
+// record. Fill them in docs/classes/annotations.tsv and regenerate.
+#pragma once
+#include "finale_forward.h"
+#include "global/O/OverlayDrawing.h"
+
+namespace ftool { namespace chord_tool {
+#pragma pack(push, 1)
+class OverlayChordEditTextDraw : public OverlayDrawing {
+public:
+    // Fields at their observed offsets (placeholders unless annotated).
+    int64_t field_0x0008;  // +0x8, 8 bytes, observed accesses
+    // Virtual functions in vtable slot order.
+    virtual ~OverlayChordEditTextDraw();  // slot 0
+    virtual unknown_return_t DrawOverlayObject(MusView* a1);  // slot 2
+    virtual unknown_return_t vslot_3();  // slot 3: code shared with `OverlayDrawing::CurrentDocOnly() const`
+    // Methods.
+    unknown_return_t GetInstance();
+};
+#pragma pack(pop)
+}}
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+static_assert(__builtin_offsetof(ftool::chord_tool::OverlayChordEditTextDraw, field_0x0008) == 0x8, "");
+#pragma clang diagnostic pop
+```

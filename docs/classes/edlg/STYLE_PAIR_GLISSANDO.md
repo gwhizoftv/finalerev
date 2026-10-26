@@ -1,0 +1,72 @@
+# `edlg::STYLE_PAIR_GLISSANDO`
+
+[Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
+
+| Property | Value | Evidence |
+| --- | --- | --- |
+| Kind | class | method 5, destructor 2 |
+| Size | not recorded; observed fields reach 0 bytes | |
+| Polymorphic | yes: vtable `0x1028ec720`, 7 slots in its first group | decoded vtable |
+| Base classes | `edlg::STYLE_PAIR` (public) | typeinfo |
+| Functions | 6 in 3 file ranges | [277](../../source-files/277-MIDIEDIT.CPP.md) (4), [72](../../source-files/072-UsageTrackingPref.cpp.md) (1), [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) (1) |
+| Declared in the header | 6 functions; 0 commented out with a reason | |
+| Fields | 0 written in the header | loads and stores through the first argument in this class's functions |
+| Static members | 0 | data placement |
+| Annotations applied | 0 | [annotations.tsv](../../classes/annotations.tsv) |
+
+Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../classes/annotations.tsv) and regenerating; see the [class index](../../CLASSES.md#filling-slots).
+
+## Virtual functions
+
+| Slot | Target | File range |
+| ---: | --- | --- |
+| 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
+| 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
+| 2 | function `edlg::STYLE_PAIR_BENDCURVE::GetConnectStyle(short) const` | [277](../../source-files/277-MIDIEDIT.CPP.md) |
+| 3 | function `ahLibFConv::ahAudioFileFormat_AIFF::GetFormatType() const` | [277](../../source-files/277-MIDIEDIT.CPP.md) |
+| 4 | function `edlg::STYLE_PAIR_GLISSANDO::GetDocConnectStyle(int) const` | [277](../../source-files/277-MIDIEDIT.CPP.md) |
+| 5 | function `edlg::STYLE_PAIR_GLISSANDO::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const` | [277](../../source-files/277-MIDIEDIT.CPP.md) |
+| 6 | function `Attacher::OnPage(short, short) const` | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
+
+## Functions
+
+| Address | Symbol | Kind | Return type | Parameter names | File range |
+| --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `edlg::STYLE_PAIR_GLISSANDO::~STYLE_PAIR_GLISSANDO()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
+| `0x10017a180` | `edlg::STYLE_PAIR_GLISSANDO::ValidConnectStyle(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [84](../../source-files/084-AudioInputSignalProcessor.cpp.md) |
+| `0x1004bbf0c` | `edlg::STYLE_PAIR_GLISSANDO::GetConnectStyle(short) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../source-files/277-MIDIEDIT.CPP.md) |
+| `0x1004bc2d4` | `edlg::STYLE_PAIR_GLISSANDO::GetType() const` | method | `unknown_return_t` **slot** | none | [277](../../source-files/277-MIDIEDIT.CPP.md) |
+| `0x1004bc2dc` | `edlg::STYLE_PAIR_GLISSANDO::GetDocConnectStyle(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [277](../../source-files/277-MIDIEDIT.CPP.md) |
+| `0x1004bc3c4` | `edlg::STYLE_PAIR_GLISSANDO::SetDocConnectStyle(int, SSENTCNCTSTYLE const&) const` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [277](../../source-files/277-MIDIEDIT.CPP.md) |
+
+<a id="header"></a>
+
+## Header
+
+Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block becomes `OUTDIR/edlg/STYLE_PAIR_GLISSANDO.h`.
+
+<!-- header: edlg/STYLE_PAIR_GLISSANDO.h -->
+```cpp
+// Draft header for `edlg::STYLE_PAIR_GLISSANDO`, reconstructed from Finale 27.4.1.146 (arm64) by scripts/source_files.py.
+// Slots: unknown_return_t, a1, a2, … and field_0x… are placeholders for facts the binary does not
+// record. Fill them in docs/classes/annotations.tsv and regenerate.
+#pragma once
+#include "finale_forward.h"
+
+namespace edlg {
+#pragma pack(push, 1)
+class STYLE_PAIR_GLISSANDO {
+public:
+    // Bases from typeinfo, not written here: edlg::STYLE_PAIR (public).
+    // Fields are not written: the base classes' sizes are not known.
+    // Virtual functions in vtable slot order.
+    virtual ~STYLE_PAIR_GLISSANDO();  // slot 0
+    virtual unknown_return_t GetConnectStyle(short a1) const;  // slot 2
+    virtual unknown_return_t GetType() const;  // slot 3
+    virtual unknown_return_t GetDocConnectStyle(int a1) const;  // slot 4
+    virtual unknown_return_t SetDocConnectStyle(int a1, SSENTCNCTSTYLE const& a2) const;  // slot 5
+    virtual unknown_return_t ValidConnectStyle(int a1) const;  // slot 6
+};
+#pragma pack(pop)
+}
+```

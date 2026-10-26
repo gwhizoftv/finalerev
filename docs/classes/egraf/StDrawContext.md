@@ -1,0 +1,70 @@
+# `egraf::StDrawContext`
+
+[Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
+
+| Property | Value | Evidence |
+| --- | --- | --- |
+| Kind | class | destructor 3, constructor 2 |
+| Size | not recorded; observed fields reach 9 bytes | |
+| Polymorphic | yes: vtable `0x1028f6b18`, 2 slots in its first group | decoded vtable |
+| Base classes | none | typeinfo |
+| Functions | 2 in 1 file range | [370](../../source-files/370-EGraphicsContext.CPP.md) (2) |
+| Declared in the header | 2 functions; 0 commented out with a reason | |
+| Fields | 1 written in the header | loads and stores through the first argument in this class's functions |
+| Static members | 0 | data placement |
+| Annotations applied | 0 | [annotations.tsv](../../classes/annotations.tsv) |
+
+Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../classes/annotations.tsv) and regenerating; see the [class index](../../CLASSES.md#filling-slots).
+
+## Fields
+
+| Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
+| ---: | ---: | --- | ---: | --- | --- | --- |
+| `0x0008` | 1 | read 1×1; write 1×1; write 2×1 | 2 | `uint8_t` **slot** | `field_0x0008` **slot** | observed accesses |
+
+## Virtual functions
+
+| Slot | Target | File range |
+| ---: | --- | --- |
+| 0 | function `egraf::StDrawContext::~StDrawContext()` | [370](../../source-files/370-EGraphicsContext.CPP.md) |
+| 1 | function `egraf::StDrawContext::~StDrawContext()` | [370](../../source-files/370-EGraphicsContext.CPP.md) |
+
+## Functions
+
+| Address | Symbol | Kind | Return type | Parameter names | File range |
+| --- | --- | --- | --- | --- | --- |
+| `0x1006503ec` | `egraf::StDrawContext::StDrawContext()` | constructor | none | none | [370](../../source-files/370-EGraphicsContext.CPP.md) |
+| `0x100650454` | `egraf::StDrawContext::~StDrawContext()` | destructor | none | none | [370](../../source-files/370-EGraphicsContext.CPP.md) |
+
+<a id="header"></a>
+
+## Header
+
+Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block becomes `OUTDIR/egraf/StDrawContext.h`.
+
+<!-- header: egraf/StDrawContext.h -->
+```cpp
+// Draft header for `egraf::StDrawContext`, reconstructed from Finale 27.4.1.146 (arm64) by scripts/source_files.py.
+// Slots: unknown_return_t, a1, a2, … and field_0x… are placeholders for facts the binary does not
+// record. Fill them in docs/classes/annotations.tsv and regenerate.
+#pragma once
+#include "finale_forward.h"
+
+namespace egraf {
+#pragma pack(push, 1)
+class StDrawContext {
+public:
+    // Fields at their observed offsets (placeholders unless annotated).
+    uint8_t field_0x0008;  // +0x8, 1 bytes, observed accesses
+    // Virtual functions in vtable slot order.
+    virtual ~StDrawContext();  // slot 0
+    // Constructors and destructor.
+    StDrawContext();
+};
+#pragma pack(pop)
+}
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+static_assert(__builtin_offsetof(egraf::StDrawContext, field_0x0008) == 0x8, "");
+#pragma clang diagnostic pop
+```

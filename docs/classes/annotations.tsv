@@ -1,0 +1,3 @@
+class	item	property	value	evidence
+HENTRY	field 0x0000	name	entnum	HENTRY::ConvertFinEntry stores its int (entry number) argument at offset 0; see SCORE-MEMORY-GRAPH.md
+HENTRY	field 0x0000	type	int32_t	The same store writes 4 bytes

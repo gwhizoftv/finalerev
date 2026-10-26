@@ -1,0 +1,88 @@
+# `JuceAudioRecorder`
+
+[Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
+
+| Property | Value | Evidence |
+| --- | --- | --- |
+| Kind | class | method 4, destructor 3, constructor 2 |
+| Size | not recorded; observed fields reach 624 bytes | |
+| Polymorphic | yes: vtable `0x1028fc298`, 2 slots in its first group | decoded vtable |
+| Base classes | none | typeinfo |
+| Functions | 6 in 1 file range | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) (6) |
+| Declared in the header | 6 functions; 0 commented out with a reason | |
+| Fields | 4 written in the header | loads and stores through the first argument in this class's functions |
+| Static members | 0 | data placement |
+| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+
+Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+## Fields
+
+| Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
+| ---: | ---: | --- | ---: | --- | --- | --- |
+| `0x0210` | 8 | read 8×2; write 16×1 | 3 | `int64_t` **slot** | `field_0x0210` **slot** | observed accesses |
+| `0x0218` | 8 | read 8×2; write 8×1 | 2 | `int64_t` **slot** | `field_0x0218` **slot** | observed accesses |
+| `0x0220` | 4 | read 4×2; write 4×2 | 3 | `int32_t` **slot** | `field_0x0220` **slot** | observed accesses |
+| `0x0268` | 8 | read 8×2; write 8×3 | 4 | `int64_t` **slot** | `field_0x0268` **slot** | observed accesses |
+
+## Virtual functions
+
+| Slot | Target | File range |
+| ---: | --- | --- |
+| 0 | function `JuceAudioRecorder::~JuceAudioRecorder()` | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
+| 1 | function `JuceAudioRecorder::~JuceAudioRecorder()` | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
+
+## Functions
+
+| Address | Symbol | Kind | Return type | Parameter names | File range |
+| --- | --- | --- | --- | --- | --- |
+| `0x100729f50` | `JuceAudioRecorder::JuceAudioRecorder()` | constructor | none | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
+| `0x10072a01c` | `JuceAudioRecorder::~JuceAudioRecorder()` | destructor | none | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
+| `0x10072a06c` | `JuceAudioRecorder::stop()` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
+| `0x10072a0c0` | `JuceAudioRecorder::startRecording(juce::File const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
+| `0x10072a290` | `JuceAudioRecorder::prepareForAudioSettings()` | method | `unknown_return_t` **slot** | none | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
+| `0x10072a2e0` | `JuceAudioRecorder::writeBuffer(juce::AudioBuffer<float> const&)` | method | `unknown_return_t` **slot** | `a1` **slots** | [429](../../../source-files/429-JuceAudioRecorder.cpp.md) |
+
+<a id="header"></a>
+
+## Header
+
+Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block becomes `OUTDIR/global/J/JuceAudioRecorder.h`.
+
+<!-- header: global/J/JuceAudioRecorder.h -->
+```cpp
+// Draft header for `JuceAudioRecorder`, reconstructed from Finale 27.4.1.146 (arm64) by scripts/source_files.py.
+// Slots: unknown_return_t, a1, a2, … and field_0x… are placeholders for facts the binary does not
+// record. Fill them in docs/classes/annotations.tsv and regenerate.
+#pragma once
+#include "finale_forward.h"
+
+#pragma pack(push, 1)
+class JuceAudioRecorder {
+public:
+    // Fields at their observed offsets (placeholders unless annotated).
+    uint8_t unknown_0x0008[520];
+    int64_t field_0x0210;  // +0x210, 8 bytes, observed accesses
+    int64_t field_0x0218;  // +0x218, 8 bytes, observed accesses
+    int32_t field_0x0220;  // +0x220, 4 bytes, observed accesses
+    uint8_t unknown_0x0224[68];
+    int64_t field_0x0268;  // +0x268, 8 bytes, observed accesses
+    // Virtual functions in vtable slot order.
+    virtual ~JuceAudioRecorder();  // slot 0
+    // Constructors and destructor.
+    JuceAudioRecorder();
+    // Methods.
+    unknown_return_t prepareForAudioSettings();
+    unknown_return_t startRecording(juce::File const& a1);
+    unknown_return_t stop();
+    unknown_return_t writeBuffer(juce::AudioBuffer<float> const& a1);
+};
+#pragma pack(pop)
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+static_assert(__builtin_offsetof(JuceAudioRecorder, field_0x0210) == 0x210, "");
+static_assert(__builtin_offsetof(JuceAudioRecorder, field_0x0218) == 0x218, "");
+static_assert(__builtin_offsetof(JuceAudioRecorder, field_0x0220) == 0x220, "");
+static_assert(__builtin_offsetof(JuceAudioRecorder, field_0x0268) == 0x268, "");
+#pragma clang diagnostic pop
+```

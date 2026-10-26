@@ -1,0 +1,83 @@
+# `egraf::DLDATA_DRAWPAPER`
+
+[Class index](../../CLASSES.md) · [folder](README.md) · [annotations](../../classes/annotations.tsv) · [header](#header)
+
+| Property | Value | Evidence |
+| --- | --- | --- |
+| Kind | class | method 4, destructor 2 |
+| Size | not recorded; observed fields reach 22 bytes | |
+| Polymorphic | yes: vtable `0x1028ff388`, 6 slots in its first group | decoded vtable |
+| Base classes | `egraf::DLDATA` (public) | typeinfo |
+| Functions | 5 in 2 file ranges | [460](../../source-files/460-PLROTS.CPP.md) (4), [72](../../source-files/072-UsageTrackingPref.cpp.md) (1) |
+| Declared in the header | 5 functions; 0 commented out with a reason | |
+| Fields | 2 written in the header | loads and stores through the first argument in this class's functions |
+| Static members | 0 | data placement |
+| Annotations applied | 0 | [annotations.tsv](../../classes/annotations.tsv) |
+
+Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../classes/annotations.tsv) and regenerating; see the [class index](../../CLASSES.md#filling-slots).
+
+## Fields
+
+| Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
+| ---: | ---: | --- | ---: | --- | --- | --- |
+| `0x0014` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x0014` **slot** | observed accesses |
+| `0x0015` | 1 | read 1×1 | 1 | `uint8_t` **slot** | `field_0x0015` **slot** | observed accesses |
+
+## Virtual functions
+
+| Slot | Target | File range |
+| ---: | --- | --- |
+| 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
+| 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
+| 2 | function `egraf::DLDATA_DRAWPAPER::Clone() const` | [460](../../source-files/460-PLROTS.CPP.md) |
+| 3 | function `egraf::DLDATA_DRAWPAPER::PlayObject(egraf::EGraphicsContextHard&) const` | [460](../../source-files/460-PLROTS.CPP.md) |
+| 4 | function `egraf::DLDATA_DRAWPAPER::OffsetObject(double, double)` | [460](../../source-files/460-PLROTS.CPP.md) |
+| 5 | function `egraf::DLDATA_DRAWPAPER::LogDispListInfo(int) const` | [460](../../source-files/460-PLROTS.CPP.md) |
+
+## Functions
+
+| Address | Symbol | Kind | Return type | Parameter names | File range |
+| --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `egraf::DLDATA_DRAWPAPER::~DLDATA_DRAWPAPER()` | destructor | none | none | [72](../../source-files/072-UsageTrackingPref.cpp.md) |
+| `0x10079c2e8` | `egraf::DLDATA_DRAWPAPER::PlayObject(egraf::EGraphicsContextHard&) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
+| `0x10079c308` | `egraf::DLDATA_DRAWPAPER::OffsetObject(double, double)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
+| `0x10079d3c4` | `egraf::DLDATA_DRAWPAPER::LogDispListInfo(int) const` | method | `unknown_return_t` **slot** | `a1` **slots** | [460](../../source-files/460-PLROTS.CPP.md) |
+| `0x10079e778` | `egraf::DLDATA_DRAWPAPER::Clone() const` | method | `unknown_return_t` **slot** | none | [460](../../source-files/460-PLROTS.CPP.md) |
+
+<a id="header"></a>
+
+## Header
+
+Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block becomes `OUTDIR/egraf/DLDATA_DRAWPAPER.h`.
+
+<!-- header: egraf/DLDATA_DRAWPAPER.h -->
+```cpp
+// Draft header for `egraf::DLDATA_DRAWPAPER`, reconstructed from Finale 27.4.1.146 (arm64) by scripts/source_files.py.
+// Slots: unknown_return_t, a1, a2, … and field_0x… are placeholders for facts the binary does not
+// record. Fill them in docs/classes/annotations.tsv and regenerate.
+#pragma once
+#include "finale_forward.h"
+#include "egraf/DLDATA.h"
+
+namespace egraf {
+#pragma pack(push, 1)
+class DLDATA_DRAWPAPER : public egraf::DLDATA {
+public:
+    // Fields at their observed offsets (placeholders unless annotated).
+    uint8_t field_0x0014;  // +0x14, 1 bytes, observed accesses
+    uint8_t field_0x0015;  // +0x15, 1 bytes, observed accesses
+    // Virtual functions in vtable slot order.
+    virtual ~DLDATA_DRAWPAPER();  // slot 0
+    virtual unknown_return_t Clone() const;  // slot 2
+    virtual unknown_return_t PlayObject(egraf::EGraphicsContextHard& a1) const;  // slot 3
+    virtual unknown_return_t OffsetObject(double a1, double a2);  // slot 4
+    virtual unknown_return_t LogDispListInfo(int a1) const;  // slot 5
+};
+#pragma pack(pop)
+}
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+static_assert(__builtin_offsetof(egraf::DLDATA_DRAWPAPER, field_0x0014) == 0x14, "");
+static_assert(__builtin_offsetof(egraf::DLDATA_DRAWPAPER, field_0x0015) == 0x15, "");
+#pragma clang diagnostic pop
+```

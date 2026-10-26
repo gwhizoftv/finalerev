@@ -1,0 +1,144 @@
+# `SEPARATES_TextRepeat`
+
+[Class index](../../../CLASSES.md) · [folder](README.md) · [annotations](../../../classes/annotations.tsv) · [header](#header)
+
+| Property | Value | Evidence |
+| --- | --- | --- |
+| Kind | class | method 25, destructor 2 |
+| Size | not recorded; observed fields reach 136 bytes | |
+| Polymorphic | yes: vtable `0x1029037e0`, 10 slots in its first group | decoded vtable |
+| Base classes | `SEPARATES` (public) | typeinfo |
+| Functions | 26 in 3 file ranges | [509](../../../source-files/509-ILACCESS.CPP.md) (14), [249](../../../source-files/249-SeparatesMarkup.cpp.md) (11), [72](../../../source-files/072-UsageTrackingPref.cpp.md) (1) |
+| Declared in the header | 26 functions; 0 commented out with a reason | |
+| Fields | 2 written in the header | loads and stores through the first argument in this class's functions |
+| Static members | 3 | data placement |
+| Annotations applied | 0 | [annotations.tsv](../../../classes/annotations.tsv) |
+
+Cells marked **slot** are placeholders for facts the binary does not record. Fill them by adding rows to [annotations.tsv](../../../classes/annotations.tsv) and regenerating; see the [class index](../../../CLASSES.md#filling-slots).
+
+## Fields
+
+| Offset | Width | Accesses by this class's functions | Functions | Type | Name | Source |
+| ---: | ---: | --- | ---: | --- | --- | --- |
+| `0x0068` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0068` **slot** | observed accesses |
+| `0x0084` | 4 | read 4×1 | 1 | `int32_t` **slot** | `field_0x0084` **slot** | observed accesses |
+
+## Virtual functions
+
+| Slot | Target | File range |
+| ---: | --- | --- |
+| 0 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
+| 1 | function `AUTO_ATTACH_DATA::~AUTO_ATTACH_DATA()` | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
+| 2 | function `SEPARATES_TextRepeat::GetTag() const` | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| 3 | function `SEPARATES_TextRepeat::SetDefaultMaskBits(SET_LINK_STATE, LINK_ITEMS_TYPE)` | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| 4 | function `SEPARATES_TextRepeat::SetNoOpMaskBits(LINK_ITEMS_TYPE)` | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| 5 | function `SEPARATES_TextRepeat::SetupMask(SEPARATES const&, SEPARATES const&)` | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| 6 | function `SEPARATES_TextRepeat::AllocThisType() const` | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| 7 | function `Attacher::IsRightPage(short, short) const` | [82](../../../source-files/082-PartFormatting.cpp.md) |
+| 8 | function `SEPARATES::SaveSEPARATES(short, short, SEPARATE_USER const*, short, short, bool, LINK_ITEMS_TYPE)` | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| 9 | function `SEPARATES_RepeatBack::LoadSEPARATES(short, short, short*)` | [509](../../../source-files/509-ILACCESS.CPP.md) |
+
+## Functions
+
+| Address | Symbol | Kind | Return type | Parameter names | File range |
+| --- | --- | --- | --- | --- | --- |
+| `0x10013ab50` | `SEPARATES_TextRepeat::~SEPARATES_TextRepeat()` | destructor | none | none | [72](../../../source-files/072-UsageTrackingPref.cpp.md) |
+| `0x100438b58` | `SEPARATES_TextRepeat::LoadMask(SEPARATES_TextRepeat&, short, short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
+| `0x100438bdc` | `SEPARATES_TextRepeat::GetSeparatesTextRepeatSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, bool)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
+| `0x100438c48` | `SEPARATES_TextRepeat::SetInstno(SEPARATES_TextRepeat&, SEPARATES_TextRepeat&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
+| `0x100438c7c` | `SEPARATES_TextRepeat::SetId(SEPARATES_TextRepeat&, SEPARATES_TextRepeat&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
+| `0x100438cb0` | `SEPARATES_TextRepeat::SetX1add(SEPARATES_TextRepeat&, SEPARATES_TextRepeat&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
+| `0x100438ce4` | `SEPARATES_TextRepeat::SetY1add(SEPARATES_TextRepeat&, SEPARATES_TextRepeat&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
+| `0x100438d18` | `SEPARATES_TextRepeat::SetHidden(SEPARATES_TextRepeat&, SEPARATES_TextRepeat&, MarkupElement const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
+| `0x100438d44` | `SEPARATES_TextRepeat::CreateMarkupMap()` | method | `unknown_return_t` **slot** | none | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
+| `0x100438f7c` | `SEPARATES_TextRepeat::CreateSeparatesTextRepeat(MarkupElement const&, void*)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
+| `0x10043918c` | `SEPARATES_TextRepeat::GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, edb::eOtherKey const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
+| `0x100439238` | `SEPARATES_TextRepeat::GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, short, short, short) const` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [249](../../../source-files/249-SeparatesMarkup.cpp.md) |
+| `0x10085636c` | `SEPARATES_TextRepeat::DeleteSEPARATES(short)` | method | `unknown_return_t` **slot** | `a1` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| `0x100856380` | `SEPARATES_TextRepeat::CopySEPARATES(short, short)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| `0x100856394` | `SEPARATES_TextRepeat::SetDefaultMaskBits(SET_LINK_STATE, LINK_ITEMS_TYPE)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| `0x1008563d0` | `SEPARATES_TextRepeat::SetNoOpMaskBits(LINK_ITEMS_TYPE)` | method | `unknown_return_t` **slot** | `a1` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| `0x100856404` | `SEPARATES_TextRepeat::SetupMask(SEPARATES const&, SEPARATES const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| `0x1008564ec` | `SEPARATES_TextRepeat::FX_LoadEData(EDataID const&, void*, int&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| `0x10085657c` | `SEPARATES_TextRepeat::LoadSEPARATES(short, short, short*)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| `0x1008565c8` | `SEPARATES_TextRepeat::FX_SaveEData(EDataID const&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| `0x100856650` | `SEPARATES_TextRepeat::FX_CreateEData(EDataID&, void const*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| `0x1008566e8` | `SEPARATES_TextRepeat::FX_DeleteEData(EDataID const&, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| `0x100856708` | `SEPARATES_TextRepeat::FX_PreviousEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| `0x100856784` | `SEPARATES_TextRepeat::FX_NextEData(EDataID&, void*, int, FinVersion const&)` | method | `unknown_return_t` **slot** | `a1`, `a2`, `a3`, `a4` **slots** | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| `0x1008575a0` | `SEPARATES_TextRepeat::GetTag() const` | method | `unknown_return_t` **slot** | none | [509](../../../source-files/509-ILACCESS.CPP.md) |
+| `0x1008575a8` | `SEPARATES_TextRepeat::AllocThisType() const` | method | `unknown_return_t` **slot** | none | [509](../../../source-files/509-ILACCESS.CPP.md) |
+
+## Static members
+
+| Address | Member | Size | Section |
+| --- | --- | ---: | --- |
+| `0x102957d90` | `SEPARATES_TextRepeat::loadMask` | ≤ 8 | `__DATA,__data` |
+| `0x102bc0bd0` | `SEPARATES_TextRepeat::markupReader` | ≤ 72 | `__DATA,__common` |
+| `0x102bc0c18` | `SEPARATES_TextRepeat::m_markupMap` | ≤ 24 | `__DATA,__common` |
+
+<a id="header"></a>
+
+## Header
+
+Extract with `python3 scripts/source_files.py --headers OUTDIR`; this block becomes `OUTDIR/global/S/SEPARATES_TextRepeat.h`.
+
+<!-- header: global/S/SEPARATES_TextRepeat.h -->
+```cpp
+// Draft header for `SEPARATES_TextRepeat`, reconstructed from Finale 27.4.1.146 (arm64) by scripts/source_files.py.
+// Slots: unknown_return_t, a1, a2, … and field_0x… are placeholders for facts the binary does not
+// record. Fill them in docs/classes/annotations.tsv and regenerate.
+#pragma once
+#include "finale_forward.h"
+#include "global/S/SEPARATES.h"
+
+#pragma pack(push, 1)
+class SEPARATES_TextRepeat : public SEPARATES {
+public:
+    // Fields at their observed offsets (placeholders unless annotated).
+    uint8_t unknown_0x0014[84];
+    int32_t field_0x0068;  // +0x68, 4 bytes, observed accesses
+    uint8_t unknown_0x006c[24];
+    int32_t field_0x0084;  // +0x84, 4 bytes, observed accesses
+    // Virtual functions in vtable slot order.
+    virtual ~SEPARATES_TextRepeat();  // slot 0
+    virtual unknown_return_t GetTag() const;  // slot 2
+    virtual unknown_return_t SetDefaultMaskBits(SET_LINK_STATE a1, LINK_ITEMS_TYPE a2);  // slot 3
+    virtual unknown_return_t SetNoOpMaskBits(LINK_ITEMS_TYPE a1);  // slot 4
+    virtual unknown_return_t SetupMask(SEPARATES const& a1, SEPARATES const& a2);  // slot 5
+    virtual unknown_return_t AllocThisType() const;  // slot 6
+    virtual unknown_return_t vslot_7();  // slot 7: code shared with `Attacher::IsRightPage(short, short) const`
+    virtual unknown_return_t vslot_8();  // slot 8: code shared with `SEPARATES::SaveSEPARATES(short, short, SEPARATE_USER const*, short, short, bool, LINK_ITEMS_TYPE)`
+    virtual unknown_return_t LoadSEPARATES(short a1, short a2, short* a3);  // slot 9
+    // Methods.
+    unknown_return_t CopySEPARATES(short a1, short a2);
+    unknown_return_t CreateMarkupMap();
+    unknown_return_t CreateSeparatesTextRepeat(MarkupElement const& a1, void* a2);
+    unknown_return_t DeleteSEPARATES(short a1);
+    unknown_return_t FX_CreateEData(EDataID& a1, void const* a2, int a3, FinVersion const& a4);
+    unknown_return_t FX_DeleteEData(EDataID const& a1, FinVersion const& a2);
+    unknown_return_t FX_LoadEData(EDataID const& a1, void* a2, int& a3, FinVersion const& a4);
+    unknown_return_t FX_NextEData(EDataID& a1, void* a2, int a3, FinVersion const& a4);
+    unknown_return_t FX_PreviousEData(EDataID& a1, void* a2, int a3, FinVersion const& a4);
+    unknown_return_t FX_SaveEData(EDataID const& a1, void const* a2, int a3, FinVersion const& a4);
+    unknown_return_t GenerateMarkup(std::__1::basic_ostream<char, std::__1::char_traits<char>>& a1, edb::eOtherKey const& a2);
+    unknown_return_t GetMarkupText(std::__1::basic_ostream<char, std::__1::char_traits<char>>& a1, short a2, short a3, short a4) const;
+    unknown_return_t GetSeparatesTextRepeatSetterFromTag(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const& a1, bool a2);
+    unknown_return_t LoadMask(SEPARATES_TextRepeat& a1, short a2, short a3, short a4);
+    unknown_return_t SetHidden(SEPARATES_TextRepeat& a1, SEPARATES_TextRepeat& a2, MarkupElement const& a3);
+    unknown_return_t SetId(SEPARATES_TextRepeat& a1, SEPARATES_TextRepeat& a2, MarkupElement const& a3);
+    unknown_return_t SetInstno(SEPARATES_TextRepeat& a1, SEPARATES_TextRepeat& a2, MarkupElement const& a3);
+    unknown_return_t SetX1add(SEPARATES_TextRepeat& a1, SEPARATES_TextRepeat& a2, MarkupElement const& a3);
+    unknown_return_t SetY1add(SEPARATES_TextRepeat& a1, SEPARATES_TextRepeat& a2, MarkupElement const& a3);
+    // Static members.
+    static int64_t loadMask;  // 8 bytes at most, at `0x102957d90`
+    static uint8_t markupReader[72];  // 72 bytes at most, at `0x102bc0bd0`
+    static uint8_t m_markupMap[24];  // 24 bytes at most, at `0x102bc0c18`
+};
+#pragma pack(pop)
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+static_assert(__builtin_offsetof(SEPARATES_TextRepeat, field_0x0068) == 0x68, "");
+static_assert(__builtin_offsetof(SEPARATES_TextRepeat, field_0x0084) == 0x84, "");
+#pragma clang diagnostic pop
+```

@@ -66,10 +66,13 @@ class Image:
         return None
 
 
-def code_references(path):
+def disassemble(path):
+    return run("xcrun", "llvm-objdump", "-d", "--no-show-raw-insn", path)
+
+
+def code_references(disassembly):
     """Map data addresses to (function, offset, access size, kind) from adrp/add/load/store pairs."""
     refs, regs, current = defaultdict(list), {}, None
-    disassembly = run("xcrun", "llvm-objdump", "-d", "--no-show-raw-insn", path)
     memory = re.compile(r"\[(x\d+)(?:, #(-?0x[0-9a-f]+|-?\d+))?\]")
     for line in disassembly.splitlines():
         if line.startswith("0000"):
@@ -138,7 +141,7 @@ def lis(items):
 
 
 class Analysis:
-    def __init__(self, path, symbols, functions, ranges):
+    def __init__(self, path, symbols, functions, ranges, disassembly):
         self.image = Image(path)
         self.functions, self.ranges = functions, ranges
         self.range_of = {}
@@ -155,7 +158,7 @@ class Analysis:
                     self.class_ranges[owner_of(name)][self.range_of[f["address"]]] += 1
         self.data = self.collect(symbols)
         self.decode()
-        self.attach_references(code_references(path))
+        self.attach_references(code_references(disassembly))
         self.lsda = exception_tables(path)
         self.place()
 
