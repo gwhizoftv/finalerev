@@ -21,7 +21,7 @@ tools manifest. The machine-readable pins are in `scripts/finale-env.sh`;
 | Xcode / Swift | observed, not pinned | Xcode 26.6 (17F113); Apple Swift 6.3.3 |
 | Finale executable | `/Applications/Finalecopy.app/Contents/MacOS/Finale`, 27.4.1.146, universal x86_64+arm64 | SHA-256 `49a550b033deb1d7d32920db66264a96c12ce65f873aea2ac8ec90eec9df4dc9` |
 | Finale analysis copy | `lipo -thin arm64` of the above | SHA-256 `ae22f1b3604de365256a2e932a3309a06216421ac7975906facc48da952aec8c` |
-| Hopper Disassembler | optional alongside Ghidra, never in place of it; Homebrew cask `hopper-disassembler` (6.6.0 when checked; auto-updates) | not installed; record the installed version when added |
+| Hopper Disassembler | optional alongside Ghidra; installed 6.6.0, verified 2026-10-26 UTC from the app's Info.plist | `/Applications/Hopper Disassembler.app`; no new installation needed |
 | Coord clients | observed | Claude Code 2.1.309; codex-cli 0.163.0; Cursor `agent` 2026.10.22-27dcf5f; Antigravity `agy` 1.4.5; Muse Code 1.4.10 |
 
 To change a pin, edit `scripts/finale-env.sh` and update this table in the same
@@ -130,7 +130,8 @@ is used alongside Ghidra, never in place of it.**
   license as the owner, then rerun `scripts/verify-tools.sh`. Once Hopper is
   installed, verify also runs `rea doctor --provider hopper`.
 
-Hopper is not installed. `SKIP hopper installed` is the expected result.
+Hopper 6.6.0 is now installed (2026-10-26 UTC). The older verification transcript
+below predates that installation.
 
 **MCP registrations.** Dry runs of `rea setup` (recorded 2026-10-22) for
 `claude_code`, `codex`, `cursor` and `antigravity` each plan to register the
@@ -180,6 +181,214 @@ PASS operational rea inspect (~/.local/share/finalerev/work/verify/inspect.json)
 PASS operational rea search procedures (~/.local/share/finalerev/work/verify/search-entry.json; confirm it lists procedures)
 exit=0 seconds=625
 ```
+
+## Persistent analysis and read-only captures (issue 19)
+
+This workspace supports [issue 20](https://github.com/gwhizoftv/finalerev/issues/20)
+and the symbol-based [SCORE-STRUCTURE.md](SCORE-STRUCTURE.md). Object/field
+investigation, score edit/Undo experiments and the XML crosswalk remain in #20.
+No app, parser, security setting or installed Finale binary is changed.
+
+### Preserved evidence
+
+The existing #20 evidence was copied on **2026-10-26 UTC** to
+`$FINALEREV_WORK/evidence/issue-20/initial-20261026/` (default work root:
+`~/.local/share/finalerev/work`). This is the shared evidence store for #20.
+It contains the original `finalerev-memory-16swr5_w/` and
+`finalerev-attach-h6ze6kcy/` subdirectories and `preservation-manifest.json`.
+All **32 selected artifacts** matched their source SHA-256 after copying;
+**none was missing**. Original manifests record capture starts at
+`2026-10-26T05:17:03.634334+00:00` (memory) and
+`2026-10-26T04:58:49.207597+00:00` (attach).
+
+The preservation manifest records each original `/private/tmp/` path, durable
+path, original modification time, byte count and verified hash, plus both
+original capture manifests. Its SHA-256 is
+`25a2f0cbb7d6feea4a2b32a95e305bcd70d8308025a5c04f16049ddc14d27fda`.
+Preserved artifacts include the graph, command/results manifests, sample/vmmap,
+heap inventories, selected addresses and offline reports, static symbols,
+SIP/signature/entitlement evidence, LLDB transcript and kernel denial. Unrelated
+UI inventories and screenshots were excluded. Raw captures remain local;
+review extracts before publishing any further evidence.
+
+LLDB attachment **was attempted and denied** on this host. The original exact
+denial is in `finalerev-attach-h6ze6kcy/denial-excerpt.txt`, alongside
+`lldb-attach.txt` and `macos-debugger-denial.txt`. It states that Finale is
+hardened, lacks `get-task-allow`, and debugserver is not a declared read-only
+debugger. No repeat attachment is needed. In contrast, Apple's `sample`,
+`vmmap`, `heap` and `leaks -outputGraph` **succeeded with SIP enabled**.
+This is an observed result for this host/binary, not a guarantee for other
+applications or macOS versions.
+
+### Persistent Ghidra project
+
+The project data lives at
+`$FINALEREV_WORK/ghidra/Finale-27.4.1-arm64.gpr` and the adjacent `.rep/`
+directory; the program is `/Finale-arm64`. Keep both project components.
+Ghidra 12.1.4 rejects hidden path components such as `.local` in a project
+location. Open it through the stable symlink
+`~/Library/Application Support/finalerev/ghidra/Finale-27.4.1-arm64.gpr`, which
+points to that same store, not a second project. Close the GUI project before
+headless access. REA's temporary projects do not persist annotations here.
+
+The following uses installed tools and checks both source identities before
+import. Reuse a suitable existing project; this command reopens the named
+project when it exists, never overwrites its program. `FinaleWorkspace.java`
+checks the program's stored SHA-256, architecture and target symbols, then
+creates a setup bookmark. A separate read-only reopen must find that bookmark.
+This import retained mangled C++ symbols; the script adds four navigation
+aliases verified with Apple's `c++filt`: `edraw::pCurEPage` and
+`edraw::EPageMgr::{GetEPageMgr,SetPageNum,InitPageIMT}`. Original symbols remain;
+the aliases assert no function signatures or object layouts.
+Both JSON reports must exist: headless exit status alone does not establish
+that a post-script succeeded. See the installed
+`$GHIDRA_INSTALL_DIR/support/analyzeHeadlessREADME.html` and
+[upstream headless documentation](https://github.com/NationalSecurityAgency/ghidra/blob/Ghidra_12.1.4_build/Ghidra/RuntimeScripts/support/analyzeHeadlessREADME.md).
+
+```bash
+# Run from the repository root, in bash.
+eval "$(scripts/finale-env.sh --exports)"
+printf '%s  %s\n' \
+  49a550b033deb1d7d32920db66264a96c12ce65f873aea2ac8ec90eec9df4dc9 "$FINALE_EXECUTABLE" \
+  ae22f1b3604de365256a2e932a3309a06216421ac7975906facc48da952aec8c "$FINALE_ANALYSIS_EXECUTABLE" \
+  | shasum -a 256 -c - || exit 1
+mkdir -p "$FINALEREV_WORK/ghidra" "$HOME/Library/Application Support/finalerev"
+ghidra_alias="$HOME/Library/Application Support/finalerev/ghidra"
+if [ ! -e "$ghidra_alias" ]; then
+  ln -s "$FINALEREV_WORK/ghidra" "$ghidra_alias" || exit 1
+fi
+[ "$ghidra_alias" -ef "$FINALEREV_WORK/ghidra" ] || exit 1
+verification="$(mktemp -d "$FINALEREV_WORK/ghidra/verification-XXXXXX")"
+if [ -f "$ghidra_alias/Finale-27.4.1-arm64.gpr" ]; then
+  set -- -process Finale-arm64 -noanalysis
+else
+  set -- -import "$FINALE_ANALYSIS_EXECUTABLE" -analysisTimeoutPerFile 1800
+fi
+"$GHIDRA_INSTALL_DIR/support/analyzeHeadless" "$ghidra_alias" Finale-27.4.1-arm64 \
+  "$@" -scriptPath "$PWD/scripts" -postScript FinaleWorkspace.java create "$verification/create.json" \
+  >"$verification/create.log" 2>&1 || exit 1
+test -s "$verification/create.json" || exit 1
+"$GHIDRA_INSTALL_DIR/support/analyzeHeadless" "$ghidra_alias" Finale-27.4.1-arm64 \
+  -process Finale-arm64 -noanalysis -readOnly -scriptPath "$PWD/scripts" \
+  -postScript FinaleWorkspace.java verify "$verification/verify.json" \
+  >"$verification/verify.log" 2>&1 || exit 1
+test -s "$verification/verify.json" || exit 1
+```
+
+### Repeatable capture
+
+Use `scripts/finale-memory.py` through `finale-env.sh`. It reuses the stock
+fixture identity and file/hash guards from `finale-fixtures.py`; it needs only
+Python's standard library and installed Apple tools. `prepare` creates a unique
+disposable `.musx` and `fixture.json` under the same #20 evidence store. A
+different fixture for #20 can be supplied with `prepare --source /path/to/score.musx`.
+
+```bash
+run="$(PYTHONDONTWRITEBYTECODE=1 scripts/finale-env.sh python3 scripts/finale-memory.py prepare)"
+# Open the .musx in that directory in /Applications/Finalecopy.app.
+# Verify its exact document URL and record other open scores. Do not edit/save.
+PYTHONDONTWRITEBYTECODE=1 scripts/finale-env.sh python3 scripts/finale-memory.py capture "$run" \
+  --state 'Disposable fixture open, page 1, layer 1; no edits; no other scores open'
+# The helper prints a new capture directory, also on failure. After closing
+# only the disposable document without saving, inspect its saved graph:
+capture_dir=/path/printed/by/capture
+PYTHONDONTWRITEBYTECODE=1 scripts/finale-env.sh python3 scripts/finale-memory.py inspect \
+  "$capture_dir/score-loaded.memgraph"
+```
+
+`--state` is the operator's observation, not automated proof of GUI state.
+The helper does not drive Finale or infer which document is active from a heap.
+Leave the document state stable throughout the capture. It discovers PIDs,
+matches the complete executable path through `proc_pidpath`, verifies the pinned
+binary and slice hashes, and checks the live report's ARM64 architecture.
+If multiple matching processes exist, explicitly choose `capture --pid PID`;
+that PID is still verified. Another Finale version running on this host is
+not selected by its name.
+
+Every capture runs these commands with the current PID and its new directory:
+
+```text
+sample PID 1 10 -file CAPTURE/sample.txt
+vmmap -summary PID
+heap -noContent PID
+heap -noContent -addresses 'edraw::(EPageMgr|Page_Object|ENTREPORT|NOTEREPORT)|edb::MeasSpecListMgr' PID
+leaks -quiet -noContent -outputGraph CAPTURE/score-loaded.memgraph PID
+```
+
+Each command is bounded to 60 seconds, or 120 seconds for live vmmap/heap/graph
+capture. On timeout the helper kills its own tool command group, never Finale.
+Diagnostic output, argv, UTC times, exit status and timeout state are retained
+in a per-capture manifest, including failures. It also records OS/build, Apple
+tool binary hashes (these tools have no common version switch), report versions,
+SIP before/after, process start identity, fixture/document state, image bases
+and ASLR evidence, and artifact SHA-256 hashes. Source, fixture and executable
+hashes are checked again after capture. An unsuccessful command stops the run;
+inspect its diagnostics without retrying through an access-control workaround.
+
+Offline inspection runs `heap -noContent -addresses PATTERN GRAPH` to select
+the current graph's `EPageMgr`, then:
+
+```text
+leaks -quiet -noContent -debug=layout -debug=ADDRESS GRAPH
+leaks -quiet -noContent -traceTree=ADDRESS GRAPH
+```
+
+For multiple page managers or another selected class, read that graph's
+`graph-addresses.txt` and use `inspect GRAPH --address 0x...`. The helper rejects
+addresses absent from its selected graph inventory. Historical addresses and
+PIDs from #20 are never defaults. The live inventory and graph are successive
+observations; the graph's own addresses govern offline inspection.
+
+### Setup verification, 2026-10-26 UTC
+
+- Ghidra 12.1.4 imported the pinned slice as
+  `AARCH64:LE:64:AppleSilicon`, image base `0x100000000`, with 52,455 functions.
+  Initial auto-analysis completed in 310 seconds and the program was saved.
+  The log includes `VarnodeContext` errors and Objective-C message-analyzer
+  exceptions; completion is not a claim of error-free disassembly/decompilation.
+  `$FINALEREV_WORK/ghidra/create-command-2.log` retains that analysis log.
+  Later setup checks reused the saved analysis.
+- The separate read-only reopen found `edraw::pCurEPage` at `0x102959850`,
+  all three navigation aliases above, and the saved `FinaleRev issue 19`
+  bookmark. `$FINALEREV_WORK/ghidra/{create,verify}.json` record program
+  metadata; `setup-commands-4.json` records the successful commands/statuses.
+  `verify.json` SHA-256:
+  `d53bcec203ce042475f6cfd1da7116aea681928c751327111bf901f4a7a79df5`.
+- Live smoke capture at `05:40:24–05:40:36 UTC` passed all 16 commands, with
+  SIP enabled and the executable/source/fixture hashes unchanged. Evidence:
+  `$FINALEREV_WORK/evidence/issue-20/fixture-y0acbxfx/capture-ydmr2v9f/`.
+  The exact disposable document URL and sole score window were verified through
+  Computer Use before capture. Only this document was closed, without saving.
+  `manifest.json` SHA-256:
+  `60e192db80a4c75625e7fe91076523076fb3d4e2e6d962a4510a6bc0a5d40443`.
+  The 4,970,099-byte `score-loaded.memgraph` SHA-256:
+  `7af8072e83c2edb7e70d734bb483b4b6c9689ca4ddf3f30775e96c21f2d8acdf`.
+- A separate offline `inspect` after closing the document passed and retained
+  the selected object's incoming/outgoing references and reverse reference tree
+  under that capture's `inspect-wa3guln0/`. Its manifest SHA-256:
+  `d1ccc3d09592df9436081d484e7363646112cc4ecbba7762dcccdbfe3115152f`.
+- `scripts/verify-tools.sh` passed, including Apple capture prerequisites,
+  both REA provider doctors, and installed Hopper 6.6.0. Focused helper checks
+  passed for timeout termination, nonzero exit status, retained diagnostics and
+  manifest hashes; shell syntax checks passed. `scripts/check.sh` now checks
+  that the helper imports and exposes its CLI, without accessing a live process.
+
+### ASLR and limits
+
+The capture derives the preferred `__TEXT` base from `otool -l` on the matching
+arm64 slice, and the runtime load address from `sample`, cross-checked against
+`vmmap`. For **addresses inside this module**, `slide = runtime_base - static_base`,
+`runtime_address = static_address + slide`, and conversely subtract the slide
+to locate a runtime module address in Ghidra. Check the module/segment before
+translating. A new launch can have a different slide.
+
+Heap allocation addresses do **not** translate into static program addresses
+by subtracting this slide. A `.memgraph` contains allocation/reference evidence,
+not a complete raw-memory dump, and is inspected with Apple tools, not imported
+directly into Ghidra. Heap class labels, scanned edges, allocation sizes and
+reported offsets are not proven C++ fields, ownership or `sizeof` values.
+RGP Lua remains deferred until #20 names a native-record-ID question requiring
+it. No new references, debugger bridge or disassembler installation is needed.
 
 ## Inputs for the language decision
 
