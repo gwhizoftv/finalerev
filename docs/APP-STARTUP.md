@@ -54,7 +54,9 @@ The Mac file currently also covers parts of
 remain together until their implementation warrants separate files. Matching
 names indicate responsibility mappings, not recovered implementations or
 complete feature coverage. The original directory tree is not established by
-the [source-file analysis](SOURCE-FILES.md#limits).
+the [source-file analysis](SOURCE-FILES.md#limits). The
+[proposed source tree](SOURCE-TREE.md) gives the complete planned map,
+including where each of these files moves.
 
 ## Private repository inventory
 
