@@ -70,7 +70,7 @@
       "status": "existing",
       "dependsOn": ["finalerev-macos-ui"],
       "external": ["AppKit"],
-      "responsibility": "Stage 1 macOS bundle compiles FinaleAppDelegate.mm directly and links finalerev-document; stage 2 will extract finalerev-macos-ui and leave only the entry point in the bundle."
+      "responsibility": "Existing Stage 1 bundle compiles FinaleAppDelegate.mm and directly links finalerev-document, AppKit and UniformTypeIdentifiers. Depends on records the planned Stage 2 finalerev-macos-ui library, which does not exist yet; the bundle will then keep only main.mm."
     },
     {
       "name": "finalerev-windows-ui",
@@ -664,7 +664,7 @@
     },
     {
       "path": "app/macos/CMakeLists.txt",
-      "target": "finalerev-macos-ui",
+      "target": "Fluidic",
       "status": "existing",
       "platform": "macos",
       "implementation": "build",

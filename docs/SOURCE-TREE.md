@@ -142,9 +142,21 @@ behaviour.
 
 ## Dependency direction
 
-The graph and generated target dependencies describe the planned architecture.
-Stage 1 builds `Fluidic` directly from `FinaleAppDelegate.mm` and links it to
-`finalerev-document`; `main.mm` and the UI libraries remain future work.
+The diagram and the generated Build targets table's **Depends on** and
+**External** columns describe the planned architecture, not the current CMake
+link graph. **Existing** means the named target or file exists; it does not
+mean its planned dependencies are implemented. The responsibility text records
+the current build where it differs:
+
+| Stage | Fluidic source | Direct application-library dependency |
+| --- | --- | --- |
+| 1, implemented | `FinaleAppDelegate.mm` | `finalerev-document` |
+| 2, planned | `main.mm` | `finalerev-macos-ui` (not yet implemented) |
+
+The existing `app/macos/CMakeLists.txt` is catalogued under `Fluidic`, the
+bundle it currently declares. Stage 2 will add the UI library to that same
+file. Its planned bundle-to-UI dependency remains in the graph below so the
+validator continues to check that architectural boundary.
 
 ```mermaid
 flowchart TD
@@ -438,7 +450,7 @@ Generated from [design.json](source-tree/design.json) and the two crosswalk tabl
 | `finalerev-layout` | `app/layout` | static-library | portable | proposed | `finalerev-document` | musx, smufl_mapping | Engraving: spacing, systems, pages, positioned-glyph display list, hit regions, glyph mapping and the font-metrics interface that platforms implement. |
 | `finalerev-playback` | `app/playback` | static-library | portable | proposed | `finalerev-document` | musx | Repeat traversal, tempo and the performance-event timeline, document playback settings and the backend interface that platforms implement. |
 | `finalerev-macos-ui` | `app/macos` | static-library | macos | proposed | `finalerev-document`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | AppKit, UniformTypeIdentifiers, CoreText, CoreGraphics, AVFAudio | Objective-C++ macOS UI library: application lifecycle, document controller, windows, score view, menus, dialogs and platform services (drawing, fonts, printing, Audio Unit playback). |
-| `Fluidic` | `app/macos` | macos-bundle-executable | macos | existing | `finalerev-macos-ui` | AppKit | Stage 1 macOS bundle compiles FinaleAppDelegate.mm directly and links finalerev-document; stage 2 will extract finalerev-macos-ui and leave only the entry point in the bundle. |
+| `Fluidic` | `app/macos` | macos-bundle-executable | macos | existing | `finalerev-macos-ui` | AppKit | Existing Stage 1 bundle compiles FinaleAppDelegate.mm and directly links finalerev-document, AppKit and UniformTypeIdentifiers. Depends on records the planned Stage 2 finalerev-macos-ui library, which does not exist yet; the bundle will then keep only main.mm. |
 | `finalerev-windows-ui` | `app/windows` | static-library | windows | proposed | `finalerev-document`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | Windows SDK (UI framework is an open decision) | Separate Windows UI library with the same responsibilities as the macOS library. Framework (Win32 with Direct2D/DirectWrite or WinUI 3) is an open decision; no Windows file name is recovered evidence. |
 | `FluidicWin` | `app/windows` | windows-executable | windows | proposed | `finalerev-windows-ui` |  | Windows entry point only (output name Fluidic.exe). |
 | `finalerev-document-tests` | `tests` | test-executable | portable | existing | `finalerev-document` | denigma | Headless CTest coverage of the document layer, declared in app/document/CMakeLists.txt since stage 1. |
@@ -515,7 +527,6 @@ Every existing or proposed application file, by build target. *Implementation* i
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `app/macos/CMakeLists.txt` | existing | build | Declares the Fluidic bundle with AppKit and UniformTypeIdentifiers; stage 2 will add finalerev-macos-ui. Root language setup and the Apple-only toolchain probe remain unchanged in stage 1. |  |  |  | high |
 | `app/macos/FinaleAppDelegate.h` | proposed | app | Application delegate interface. | [048 FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) |  | `FinaleAppDelegate`; AppKit | high |
 | `app/macos/FinaleAppDelegate.mm` | existing | app | Launch, reopen and file-open callbacks. Today the file also holds main, menus, the welcome window and score windows; those move out in stage 2. | [048 FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) |  | `-[FinaleAppDelegate applicationDidFinishLaunching:]`; app/document/MusicDocument.h, AppKit | high |
 | `app/macos/FCMacDocumentController.h` | proposed | app | NSDocumentController subclass interface. | [020 FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md) |  | `FCMacDocumentController`; AppKit | high |
@@ -539,6 +550,7 @@ Every existing or proposed application file, by build target. *Implementation* i
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| `app/macos/CMakeLists.txt` | existing | build | Declares the Fluidic bundle with AppKit and UniformTypeIdentifiers; stage 2 will add finalerev-macos-ui. Root language setup and the Apple-only toolchain probe remain unchanged in stage 1. |  |  |  | high |
 | `app/macos/main.mm` | proposed | app | NSApplicationMain entry point, extracted from FinaleAppDelegate.mm. |  |  | `main`; app/macos/FinaleAppDelegate.h | high |
 | `app/macos/Info.plist.in` | existing | build | Bundle metadata and document types. |  |  |  | high |
 
