@@ -35,6 +35,8 @@ limit and the diagnostics. No save, editor, engraving or playback is provided.
 
 ### Finale source naming
 
+The [complete proposed source tree](SOURCE-TREE.md) extends this current-file mapping with platform boundaries, dependency inventories and a staged current-to-proposed migration.
+
 Use recovered Finale component names when our source has corresponding
 responsibilities, and keep its class name consistent with the filename. Use
 `.cpp` for portable C++ and `.mm` for Objective-C++; the directory boundaries

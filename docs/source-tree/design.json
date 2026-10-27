@@ -1,0 +1,5443 @@
+{
+  "schemaVersion": 1,
+  "baselineSha": "5c427ff9723f53d405ea332565aab15b18a03656",
+  "analysisSliceSha256": "ae22f1b3604de365256a2e932a3309a06216421ac7975906facc48da952aec8c",
+  "targets": [
+    {
+      "id": "finalerev-build",
+      "folder": "app/",
+      "platform": "portable",
+      "dependsOn": [],
+      "interface": "Proposed target definitions only",
+      "external": "Existing CMake + verified external dependency provisioning"
+    },
+    {
+      "id": "finalerev-document",
+      "folder": "app/document/",
+      "platform": "portable",
+      "dependsOn": [],
+      "interface": "MusicDocument owns the musx DOM; future scoped DOM access uses musx types directly; import headers are target-private",
+      "external": "musx public to future portable consumers; Denigma format targets, finale_mus_reader and pugixml private"
+    },
+    {
+      "id": "finalerev-editing",
+      "folder": "app/editing/",
+      "platform": "portable",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "interface": "Commands take a document/DOM and return change records; UndoHistory owned by editor session, no document-to-editing link",
+      "external": "musx types via document; no native UI headers"
+    },
+    {
+      "id": "finalerev-layout",
+      "folder": "app/layout/",
+      "platform": "portable",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "interface": "Layout produces immutable positioned-glyph/geometry display lists; FontMetrics is an injected interface",
+      "external": "smufl_mapping private; musx through document; platform metric providers implement FontMetrics"
+    },
+    {
+      "id": "finalerev-playback",
+      "folder": "app/playback/",
+      "platform": "portable",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "interface": "Performance events and backend contracts; document settings retained with source state",
+      "external": "musx through document; audio/MIDI devices and AU are platform-only"
+    },
+    {
+      "id": "finalerev-macos-ui",
+      "folder": "app/macos/",
+      "platform": "macos",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "interface": "Native lifecycle/windows/commands/drawing; retain document before editor/backend references",
+      "external": "AppKit/CoreGraphics/CoreText, AVFAudio/AudioToolbox, CoreMIDI and platform file services"
+    },
+    {
+      "id": "finalerev-windows-ui",
+      "folder": "app/windows/",
+      "platform": "windows",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "interface": "Native lifecycle/windows/commands/drawing; retain document before editor/backend references",
+      "external": "Windows UI, font/drawing and audio APIs are open decisions; no AppKit or Objective-C"
+    },
+    {
+      "id": "FinaleRev-macos",
+      "folder": "app/macos/",
+      "platform": "macos",
+      "dependsOn": [
+        "finalerev-macos-ui"
+      ],
+      "interface": "main entry point; bundle links platform UI library",
+      "external": "AppKit application run loop"
+    },
+    {
+      "id": "FinaleRev-windows",
+      "folder": "app/windows/",
+      "platform": "windows",
+      "dependsOn": [
+        "finalerev-windows-ui"
+      ],
+      "interface": "Windows process entry point links Windows UI library",
+      "external": "Framework/packaging decision pending"
+    }
+  ],
+  "files": [
+    {
+      "path": "app/CMakeLists.txt",
+      "target": "finalerev-build",
+      "status": "existing",
+      "responsibility": "Define library visibility and platform executables in future migration; current file remains unchanged.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "app/CMakeLists.txt"
+      ],
+      "implementation": "build",
+      "entryPoints": "CMake target wiring",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "high",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/document/MusicDocument.h",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Own title, source bytes/XML, diagnostics and one authoritative musx DOM; future scoped access uses upstream record types.",
+      "finaleRefs": [
+        "finale:range:063:MusicDocument.mm"
+      ],
+      "dependencyRefs": [
+        "musx@cfbc896e3375:src/musx/dom/Document.h"
+      ],
+      "evidence": [
+        "app/core/MusicDocument.h",
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "reuse",
+      "entryPoints": "MusicDocument::open/create; proposed read/edit sessions",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "high",
+      "questions": "Mutation, invalidation and native round-trip proof are still required; current session is immutable."
+    },
+    {
+      "path": "app/document/MusicDocument.cpp",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Own title, source bytes/XML, diagnostics and one authoritative musx DOM; future scoped access uses upstream record types.",
+      "finaleRefs": [
+        "finale:range:063:MusicDocument.mm"
+      ],
+      "dependencyRefs": [
+        "musx@cfbc896e3375:src/musx/dom/Document.h"
+      ],
+      "evidence": [
+        "app/core/MusicDocument.h",
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "reuse",
+      "entryPoints": "MusicDocument::open/create; proposed read/edit sessions",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "high",
+      "questions": "Mutation, invalidation and native round-trip proof are still required; current session is immutable."
+    },
+    {
+      "path": "app/document/MusicDocumentManager.h",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Manage portable open-document identities; native active-view/window state stays in platform controllers.",
+      "finaleRefs": [
+        "finale:range:030:MusicDocumentManager.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/classes/global/M/MusicDocumentManager.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "Add/remove/find documents",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/document/MusicDocumentManager.cpp",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Manage portable open-document identities; native active-view/window state stays in platform controllers.",
+      "finaleRefs": [
+        "finale:range:030:MusicDocumentManager.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/classes/global/M/MusicDocumentManager.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "Add/remove/find documents",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/document/import/MusxImport.h",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Retain existing combined MUSX/FTMX and legacy MUS adapter, starter creation and summaries; no duplicated reader layers.",
+      "finaleRefs": [
+        "finale:range:034:FINALEFILER.CPP",
+        "finale:range:061:DOOPEN.CPP"
+      ],
+      "dependencyRefs": [
+        "denigma@d76250e70c67:include/denigma/formats/enigmaxml.h",
+        "finale_mus_reader@f4b1a33c668c:include/finale_mus_reader/reader.h",
+        "musx@cfbc896e3375:src/musx/factory/DocumentFactory.h"
+      ],
+      "evidence": [
+        "app/integration/MusxImport.cpp"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "integration::import/create",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "high",
+      "questions": "Keep scoped global logger restoration and byte retention; legacy MUS has no original XML."
+    },
+    {
+      "path": "app/document/import/MusxImport.cpp",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Retain existing combined MUSX/FTMX and legacy MUS adapter, starter creation and summaries; no duplicated reader layers.",
+      "finaleRefs": [
+        "finale:range:034:FINALEFILER.CPP",
+        "finale:range:061:DOOPEN.CPP"
+      ],
+      "dependencyRefs": [
+        "denigma@d76250e70c67:include/denigma/formats/enigmaxml.h",
+        "finale_mus_reader@f4b1a33c668c:include/finale_mus_reader/reader.h",
+        "musx@cfbc896e3375:src/musx/factory/DocumentFactory.h"
+      ],
+      "evidence": [
+        "app/integration/MusxImport.cpp"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "integration::import/create",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "high",
+      "questions": "Keep scoped global logger restoration and byte retention; legacy MUS has no original XML."
+    },
+    {
+      "path": "app/document/export/MusicXmlExport.h",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "MusicXML score/parts export through supported conversion APIs; mx remains a distinct interchange model.",
+      "finaleRefs": [],
+      "dependencyRefs": [
+        "denigma@d76250e70c67:include/denigma/formats/musicxml.h"
+      ],
+      "evidence": [
+        "docs/APP-STARTUP.md"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed MusicXmlExport conversion operation",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Export options, fidelity and errors require feature acceptance fixtures; no export exists in startup app."
+    },
+    {
+      "path": "app/document/export/MusicXmlExport.cpp",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "MusicXML score/parts export through supported conversion APIs; mx remains a distinct interchange model.",
+      "finaleRefs": [],
+      "dependencyRefs": [
+        "denigma@d76250e70c67:include/denigma/formats/musicxml.h"
+      ],
+      "evidence": [
+        "docs/APP-STARTUP.md"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed MusicXmlExport conversion operation",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Export options, fidelity and errors require feature acceptance fixtures; no export exists in startup app."
+    },
+    {
+      "path": "app/document/export/MnxExport.h",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "MNX export and validation through the converter; no new MNX editor/score model.",
+      "finaleRefs": [],
+      "dependencyRefs": [
+        "denigma@d76250e70c67:include/denigma/formats/mnx.h"
+      ],
+      "evidence": [
+        "docs/APP-STARTUP.md"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed MnxExport conversion operation",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Export options, fidelity and errors require feature acceptance fixtures; no export exists in startup app."
+    },
+    {
+      "path": "app/document/export/MnxExport.cpp",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "MNX export and validation through the converter; no new MNX editor/score model.",
+      "finaleRefs": [],
+      "dependencyRefs": [
+        "denigma@d76250e70c67:include/denigma/formats/mnx.h"
+      ],
+      "evidence": [
+        "docs/APP-STARTUP.md"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed MnxExport conversion operation",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Export options, fidelity and errors require feature acceptance fixtures; no export exists in startup app."
+    },
+    {
+      "path": "app/document/export/MssExport.h",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "MuseScore style export through the pinned converter; not full-score authoring.",
+      "finaleRefs": [],
+      "dependencyRefs": [
+        "denigma@d76250e70c67:include/denigma/formats/mss.h"
+      ],
+      "evidence": [
+        "docs/APP-STARTUP.md"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed MssExport conversion operation",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Export options, fidelity and errors require feature acceptance fixtures; no export exists in startup app."
+    },
+    {
+      "path": "app/document/export/MssExport.cpp",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "MuseScore style export through the pinned converter; not full-score authoring.",
+      "finaleRefs": [],
+      "dependencyRefs": [
+        "denigma@d76250e70c67:include/denigma/formats/mss.h"
+      ],
+      "evidence": [
+        "docs/APP-STARTUP.md"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed MssExport conversion operation",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Export options, fidelity and errors require feature acceptance fixtures; no export exists in startup app."
+    },
+    {
+      "path": "app/document/export/SvgExport.h",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Converter-provided SVG output; separate from app interactive engraving and display lists.",
+      "finaleRefs": [],
+      "dependencyRefs": [
+        "denigma@d76250e70c67:include/denigma/formats/svg.h"
+      ],
+      "evidence": [
+        "docs/APP-STARTUP.md"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed SvgExport conversion operation",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Export options, fidelity and errors require feature acceptance fixtures; no export exists in startup app."
+    },
+    {
+      "path": "app/document/export/SvgExport.cpp",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Converter-provided SVG output; separate from app interactive engraving and display lists.",
+      "finaleRefs": [],
+      "dependencyRefs": [
+        "denigma@d76250e70c67:include/denigma/formats/svg.h"
+      ],
+      "evidence": [
+        "docs/APP-STARTUP.md"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed SvgExport conversion operation",
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Export options, fidelity and errors require feature acceptance fixtures; no export exists in startup app."
+    },
+    {
+      "path": "app/editing/Selection.h",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Stable score/part/measure/entry selections and caret state independent of native events.",
+      "finaleRefs": [
+        "finale:range:459:SELECTRO.CPP",
+        "finale:range:566:XSELGRP.CPP",
+        "finale:range:487:DeprecatedSelectionHandle.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [],
+      "implementation": "app",
+      "entryPoints": "Selection and caret queries",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/editing/Selection.cpp",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Stable score/part/measure/entry selections and caret state independent of native events.",
+      "finaleRefs": [
+        "finale:range:459:SELECTRO.CPP",
+        "finale:range:566:XSELGRP.CPP",
+        "finale:range:487:DeprecatedSelectionHandle.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [],
+      "implementation": "app",
+      "entryPoints": "Selection and caret queries",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/editing/EditCommand.h",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Portable command/change contract over MusicDocument and musx records; no second Staff/Entry model.",
+      "finaleRefs": [
+        "finale:range:489:MASSEDIT.CPP",
+        "finale:range:177:FINLUNDO.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "app",
+      "entryPoints": "apply/revert contract",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/editing/UndoHistory.h",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Transaction/change history retained by an editor session with a strong document reference.",
+      "finaleRefs": [
+        "finale:range:175:edbUndo.CPP",
+        "finale:range:177:FINLUNDO.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/classes/edb/UndoTransactionList.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "execute/undo/redo",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Mutable musx proof and source-preserving serialization must establish reversibility."
+    },
+    {
+      "path": "app/editing/UndoHistory.cpp",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Transaction/change history retained by an editor session with a strong document reference.",
+      "finaleRefs": [
+        "finale:range:175:edbUndo.CPP",
+        "finale:range:177:FINLUNDO.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/classes/edb/UndoTransactionList.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "execute/undo/redo",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Mutable musx proof and source-preserving serialization must establish reversibility."
+    },
+    {
+      "path": "app/editing/NoteEntry.h",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Simple/Speedy entry, note/rest durations, voices and pitch changes over upstream records.",
+      "finaleRefs": [
+        "finale:range:226:SEDOER.CPP",
+        "finale:range:561:SEROTS.CPP",
+        "finale:range:223:DURATION.CPP",
+        "finale:range:115:LEGALDUR.CPP"
+      ],
+      "dependencyRefs": [
+        "musx@cfbc896e3375:src/musx/dom/Entries.h"
+      ],
+      "evidence": [],
+      "implementation": "app",
+      "entryPoints": "note-entry commands",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/editing/NoteEntry.cpp",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Simple/Speedy entry, note/rest durations, voices and pitch changes over upstream records.",
+      "finaleRefs": [
+        "finale:range:226:SEDOER.CPP",
+        "finale:range:561:SEROTS.CPP",
+        "finale:range:223:DURATION.CPP",
+        "finale:range:115:LEGALDUR.CPP"
+      ],
+      "dependencyRefs": [
+        "musx@cfbc896e3375:src/musx/dom/Entries.h"
+      ],
+      "evidence": [],
+      "implementation": "app",
+      "entryPoints": "note-entry commands",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/editing/NotationEdits.h",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Staff/measure/signature, chord, articulation, expression, percussion and smart-shape operations; grouped commands share transactions.",
+      "finaleRefs": [
+        "finale:range:633:StaffTool.cpp",
+        "finale:range:357:MSROTS.CPP",
+        "finale:range:210:CLEFROTS.CPP",
+        "finale:range:582:ARTIC.CPP",
+        "finale:range:578:CHROTS.CPP",
+        "finale:range:556:PercNotation.cpp",
+        "finale:range:129:SMRTROTS.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [],
+      "implementation": "app",
+      "entryPoints": "notation editing commands",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/editing/NotationEdits.cpp",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Staff/measure/signature, chord, articulation, expression, percussion and smart-shape operations; grouped commands share transactions.",
+      "finaleRefs": [
+        "finale:range:633:StaffTool.cpp",
+        "finale:range:357:MSROTS.CPP",
+        "finale:range:210:CLEFROTS.CPP",
+        "finale:range:582:ARTIC.CPP",
+        "finale:range:578:CHROTS.CPP",
+        "finale:range:556:PercNotation.cpp",
+        "finale:range:129:SMRTROTS.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [],
+      "implementation": "app",
+      "entryPoints": "notation editing commands",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/editing/TextEdits.h",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Lyrics, page text and text search/replace changes over document records.",
+      "finaleRefs": [
+        "finale:range:456:LyricOnPageEdit.cpp",
+        "finale:range:595:TextSearchAndReplace.cpp",
+        "finale:range:613:LYRICS.CPP",
+        "finale:range:453:TEXTBLOK.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [],
+      "implementation": "app",
+      "entryPoints": "lyric/text editing commands",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/editing/TextEdits.cpp",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Lyrics, page text and text search/replace changes over document records.",
+      "finaleRefs": [
+        "finale:range:456:LyricOnPageEdit.cpp",
+        "finale:range:595:TextSearchAndReplace.cpp",
+        "finale:range:613:LYRICS.CPP",
+        "finale:range:453:TEXTBLOK.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [],
+      "implementation": "app",
+      "entryPoints": "lyric/text editing commands",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/editing/PageLayoutEdits.h",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Commands change page/system/spacing options; layout recomputes geometry and native views only dispatch input.",
+      "finaleRefs": [
+        "finale:range:362:PageLayoutTool.cpp",
+        "finale:range:493:FitSystems.cpp",
+        "finale:range:165:PageFormatOptions.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [],
+      "implementation": "app",
+      "entryPoints": "page formatting commands",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/editing/PageLayoutEdits.cpp",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Commands change page/system/spacing options; layout recomputes geometry and native views only dispatch input.",
+      "finaleRefs": [
+        "finale:range:362:PageLayoutTool.cpp",
+        "finale:range:493:FitSystems.cpp",
+        "finale:range:165:PageFormatOptions.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [],
+      "implementation": "app",
+      "entryPoints": "page formatting commands",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/ScoreLayout.h",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Orchestrate derived score/part geometry and invalidation without owning notes.",
+      "finaleRefs": [
+        "finale:range:482:EPageMgr.cpp",
+        "finale:range:431:FCPartDefinition.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SCORE-STRUCTURE.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "layout score/part",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/ScoreLayout.cpp",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Orchestrate derived score/part geometry and invalidation without owning notes.",
+      "finaleRefs": [
+        "finale:range:482:EPageMgr.cpp",
+        "finale:range:431:FCPartDefinition.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SCORE-STRUCTURE.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "layout score/part",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/MusicSpacing.h",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Compute horizontal music spacing and collision constraints.",
+      "finaleRefs": [
+        "finale:range:412:MusicSpacingOptions.cpp",
+        "finale:range:612:BEATCHRT.CPP",
+        "finale:range:369:SPROTS.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SCORE-STRUCTURE.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "space measures",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/MusicSpacing.cpp",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Compute horizontal music spacing and collision constraints.",
+      "finaleRefs": [
+        "finale:range:412:MusicSpacingOptions.cpp",
+        "finale:range:612:BEATCHRT.CPP",
+        "finale:range:369:SPROTS.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SCORE-STRUCTURE.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "space measures",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/SystemLayout.h",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Compute staff occurrences, system breaks, linked-part display and system bounds.",
+      "finaleRefs": [
+        "finale:range:493:FitSystems.cpp",
+        "finale:range:439:StaffSystemSpecMarkup.cpp",
+        "finale:range:410:DRAWSTAV.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SCORE-STRUCTURE.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "layout systems",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/SystemLayout.cpp",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Compute staff occurrences, system breaks, linked-part display and system bounds.",
+      "finaleRefs": [
+        "finale:range:493:FitSystems.cpp",
+        "finale:range:439:StaffSystemSpecMarkup.cpp",
+        "finale:range:410:DRAWSTAV.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SCORE-STRUCTURE.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "layout systems",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/PageLayout.h",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Paginate systems, page margins, page graphics/text and printable bounds.",
+      "finaleRefs": [
+        "finale:range:547:pagespec.cpp",
+        "finale:range:296:DRAWPAGE.CPP",
+        "finale:range:634:PageSpecMarkup.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SCORE-STRUCTURE.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "paginate",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/PageLayout.cpp",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Paginate systems, page margins, page graphics/text and printable bounds.",
+      "finaleRefs": [
+        "finale:range:547:pagespec.cpp",
+        "finale:range:296:DRAWPAGE.CPP",
+        "finale:range:634:PageSpecMarkup.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SCORE-STRUCTURE.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "paginate",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/NotationLayout.h",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Position notes/rests, beams, ties, tuplets, accidentals, chords, expressions, smart shapes and lyrics.",
+      "finaleRefs": [
+        "finale:range:588:EDRAW.CPP",
+        "finale:range:291:TIROTS.CPP",
+        "finale:range:531:accidentals.cpp",
+        "finale:range:479:BeamOptions.cpp",
+        "finale:range:294:TupletOptions.cpp",
+        "finale:range:095:DRAWREPT.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SCORE-STRUCTURE.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "position notation",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/NotationLayout.cpp",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Position notes/rests, beams, ties, tuplets, accidentals, chords, expressions, smart shapes and lyrics.",
+      "finaleRefs": [
+        "finale:range:588:EDRAW.CPP",
+        "finale:range:291:TIROTS.CPP",
+        "finale:range:531:accidentals.cpp",
+        "finale:range:479:BeamOptions.cpp",
+        "finale:range:294:TupletOptions.cpp",
+        "finale:range:095:DRAWREPT.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SCORE-STRUCTURE.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "position notation",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/HitRegions.h",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Portable hit regions connect geometry to stable score identities.",
+      "finaleRefs": [
+        "finale:range:482:EPageMgr.cpp",
+        "finale:range:597:BeatAttachment.cpp",
+        "finale:range:487:DeprecatedSelectionHandle.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SCORE-STRUCTURE.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "hit testing",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/HitRegions.cpp",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Portable hit regions connect geometry to stable score identities.",
+      "finaleRefs": [
+        "finale:range:482:EPageMgr.cpp",
+        "finale:range:597:BeatAttachment.cpp",
+        "finale:range:487:DeprecatedSelectionHandle.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SCORE-STRUCTURE.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "hit testing",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/FontMetrics.h",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Inject portable glyph/text metrics with explicit units; native implementations do not enter layout headers.",
+      "finaleRefs": [
+        "finale:range:250:DocumentFontContext.cpp",
+        "finale:range:409:EFontManager.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "app",
+      "entryPoints": "FontMetrics contract",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/DisplayList.h",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Immutable positioned glyphs, lines, curves and text plus coordinate units; native views render them.",
+      "finaleRefs": [
+        "finale:range:370:EGraphicsContext.CPP",
+        "finale:range:131:DrawFinView.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "app",
+      "entryPoints": "DisplayList values",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/MusicGlyphs.h",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Resolve legacy font/SMuFL glyph names through smufl_mapping, without copying its generated maps.",
+      "finaleRefs": [
+        "finale:range:181:RealizedInstalledFontSMuFL.cpp",
+        "finale:range:511:RealizedInstalledFontLegacy.cpp",
+        "finale:range:468:FontManagementModuleAccess.cpp"
+      ],
+      "dependencyRefs": [
+        "smufl_mapping@0d40955ab3d7:src/smufl_mapping.h"
+      ],
+      "evidence": [],
+      "implementation": "adapter",
+      "entryPoints": "glyph lookup",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/layout/MusicGlyphs.cpp",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Resolve legacy font/SMuFL glyph names through smufl_mapping, without copying its generated maps.",
+      "finaleRefs": [
+        "finale:range:181:RealizedInstalledFontSMuFL.cpp",
+        "finale:range:511:RealizedInstalledFontLegacy.cpp",
+        "finale:range:468:FontManagementModuleAccess.cpp"
+      ],
+      "dependencyRefs": [
+        "smufl_mapping@0d40955ab3d7:src/smufl_mapping.h"
+      ],
+      "evidence": [],
+      "implementation": "adapter",
+      "entryPoints": "glyph lookup",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/playback/PerformanceTimeline.h",
+      "target": "finalerev-playback",
+      "status": "proposed",
+      "responsibility": "Portable musical time, stable note IDs and timestamped note/controller events; derived from score and overrides.",
+      "finaleRefs": [
+        "finale:range:154:PLAYBACK.CPP",
+        "finale:range:185:MIDIFILE.CPP",
+        "finale:range:327:EdbPlay.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/ROADMAP.md#native-playback-strategy"
+      ],
+      "implementation": "app",
+      "entryPoints": "PerformanceTimeline events",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/playback/PerformanceBuilder.h",
+      "target": "finalerev-playback",
+      "status": "proposed",
+      "responsibility": "Interpret tempo/repeats/articulations and performance overrides; no claim of reusing proprietary Human Playback algorithms.",
+      "finaleRefs": [
+        "finale:range:306:ScoreCanvas.cpp",
+        "finale:range:361:ApplyHumanPlayback.cpp",
+        "finale:range:430:HP_DataFetcher_Core.cpp",
+        "finale:range:408:HP_DataFetcher_Artic.cpp",
+        "finale:range:232:HP_Options_Tempo.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/classes/humanplayback/ScoreCanvas.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "build performance events",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Repeat/expressive semantics and NotePerformer host integration require independent evidence."
+    },
+    {
+      "path": "app/playback/PerformanceBuilder.cpp",
+      "target": "finalerev-playback",
+      "status": "proposed",
+      "responsibility": "Interpret tempo/repeats/articulations and performance overrides; no claim of reusing proprietary Human Playback algorithms.",
+      "finaleRefs": [
+        "finale:range:306:ScoreCanvas.cpp",
+        "finale:range:361:ApplyHumanPlayback.cpp",
+        "finale:range:430:HP_DataFetcher_Core.cpp",
+        "finale:range:408:HP_DataFetcher_Artic.cpp",
+        "finale:range:232:HP_Options_Tempo.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/classes/humanplayback/ScoreCanvas.md"
+      ],
+      "implementation": "app",
+      "entryPoints": "build performance events",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Repeat/expressive semantics and NotePerformer host integration require independent evidence."
+    },
+    {
+      "path": "app/playback/PlaybackSettings.h",
+      "target": "finalerev-playback",
+      "status": "proposed",
+      "responsibility": "Instrument-to-instance routing, channel/mix settings and opaque plugin bindings; preserve unavailable AU state on Windows.",
+      "finaleRefs": [
+        "finale:range:304:PlaybackRouteHandler.cpp",
+        "finale:range:576:PlaybackRouteMarkup.cpp",
+        "finale:range:133:AudioPlayDataMarkup.cpp",
+        "finale:range:359:ViSetupMarkup.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#native-playback-architecture"
+      ],
+      "implementation": "app",
+      "entryPoints": "routing/configuration edits",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/playback/PlaybackSettings.cpp",
+      "target": "finalerev-playback",
+      "status": "proposed",
+      "responsibility": "Instrument-to-instance routing, channel/mix settings and opaque plugin bindings; preserve unavailable AU state on Windows.",
+      "finaleRefs": [
+        "finale:range:304:PlaybackRouteHandler.cpp",
+        "finale:range:576:PlaybackRouteMarkup.cpp",
+        "finale:range:133:AudioPlayDataMarkup.cpp",
+        "finale:range:359:ViSetupMarkup.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#native-playback-architecture"
+      ],
+      "implementation": "app",
+      "entryPoints": "routing/configuration edits",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/playback/PlaybackTransport.h",
+      "target": "finalerev-playback",
+      "status": "proposed",
+      "responsibility": "Portable start/stop/seek and musical cursor coordination over a backend; UI does not generate musical timing.",
+      "finaleRefs": [
+        "finale:range:494:PBCNTLS.CPP",
+        "finale:range:569:MIDIPLAYER.CPP",
+        "finale:range:399:KILLPLAY.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [],
+      "implementation": "app",
+      "entryPoints": "transport operations",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/playback/PlaybackTransport.cpp",
+      "target": "finalerev-playback",
+      "status": "proposed",
+      "responsibility": "Portable start/stop/seek and musical cursor coordination over a backend; UI does not generate musical timing.",
+      "finaleRefs": [
+        "finale:range:494:PBCNTLS.CPP",
+        "finale:range:569:MIDIPLAYER.CPP",
+        "finale:range:399:KILLPLAY.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [],
+      "implementation": "app",
+      "entryPoints": "transport operations",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/playback/PlaybackBackend.h",
+      "target": "finalerev-playback",
+      "status": "proposed",
+      "responsibility": "Audio scheduling/plugin-state and MIDI delivery contracts with C++ values; devices and realtime callbacks stay platform-side.",
+      "finaleRefs": [
+        "finale:range:132:VirtualInstrumentHost.cpp",
+        "finale:range:121:MIDIHandler.cpp",
+        "finale:range:069:MDOUTDEV.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#native-playback-architecture"
+      ],
+      "implementation": "app",
+      "entryPoints": "PlaybackBackend interface",
+      "dependsOn": [
+        "finalerev-document"
+      ],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/FinaleAppDelegate.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Application launch/reopen/open-file callbacks; current monolith is extracted later.",
+      "finaleRefs": [
+        "finale:range:048:FinaleAppDelegate.mm"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "NSApplicationDelegate",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/FinaleAppDelegate.mm",
+      "target": "finalerev-macos-ui",
+      "status": "existing",
+      "responsibility": "Application launch/reopen/open-file callbacks; current monolith is extracted later.",
+      "finaleRefs": [
+        "finale:range:048:FinaleAppDelegate.mm"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "NSApplicationDelegate",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/FCMacDocumentController.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Native document activation, file-panel integration and controller lifecycle.",
+      "finaleRefs": [
+        "finale:range:020:FCMacDocumentController.mm",
+        "finale:range:030:MusicDocumentManager.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "document controller",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/FCMacDocumentController.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Native document activation, file-panel integration and controller lifecycle.",
+      "finaleRefs": [
+        "finale:range:020:FCMacDocumentController.mm",
+        "finale:range:030:MusicDocumentManager.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "document controller",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/MusicWindowController.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Window lifecycle and editor-session ownership; retain document before commands/history.",
+      "finaleRefs": [
+        "finale:range:013:MusicWindowController.mm"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "window controller",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/MusicWindowController.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Window lifecycle and editor-session ownership; retain document before commands/history.",
+      "finaleRefs": [
+        "finale:range:013:MusicWindowController.mm"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "window controller",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/FinaleLaunchDialog.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Welcome/new/open/recent UI dispatching document operations.",
+      "finaleRefs": [
+        "finale:range:471:FinaleLaunchDialog.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "welcome actions",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/FinaleLaunchDialog.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Welcome/new/open/recent UI dispatching document operations.",
+      "finaleRefs": [
+        "finale:range:471:FinaleLaunchDialog.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "welcome actions",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/ApplicationMenus.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Menus, key commands and command enablement dispatch portable operations.",
+      "finaleRefs": [
+        "finale:range:019:DOMENUCOMMAND.CPP",
+        "finale:range:055:MenuUtilities.cpp",
+        "finale:range:070:MENUHANDLER.CPP",
+        "finale:range:571:EMenuCommands.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "menu command dispatch",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/ApplicationMenus.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Menus, key commands and command enablement dispatch portable operations.",
+      "finaleRefs": [
+        "finale:range:019:DOMENUCOMMAND.CPP",
+        "finale:range:055:MenuUtilities.cpp",
+        "finale:range:070:MENUHANDLER.CPP",
+        "finale:range:571:EMenuCommands.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "menu command dispatch",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/NotationDialogs.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Native score, notation and document settings dialogs; musical changes go through commands.",
+      "finaleRefs": [
+        "finale:range:560:DocumentOptions.cpp",
+        "finale:range:297:ProgramOptionsDlg.cpp",
+        "finale:range:567:FCMeasureAttributesDlgController.mm"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "dialog controllers",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/NotationDialogs.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Native score, notation and document settings dialogs; musical changes go through commands.",
+      "finaleRefs": [
+        "finale:range:560:DocumentOptions.cpp",
+        "finale:range:297:ProgramOptionsDlg.cpp",
+        "finale:range:567:FCMeasureAttributesDlgController.mm"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "dialog controllers",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/ScoreView.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Native display, input translation and accessibility using layout display lists/hit regions.",
+      "finaleRefs": [
+        "finale:range:027:MusView.mm",
+        "finale:range:064:CAMusicViewLayer.mm",
+        "finale:range:049:UMUSICVIEW.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "NSView drawing/input",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/ScoreView.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Native display, input translation and accessibility using layout display lists/hit regions.",
+      "finaleRefs": [
+        "finale:range:027:MusView.mm",
+        "finale:range:064:CAMusicViewLayer.mm",
+        "finale:range:049:UMUSICVIEW.CPP"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "NSView drawing/input",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/FontServices.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "AppKit/CoreText font discovery and metric provider for layout.",
+      "finaleRefs": [
+        "finale:range:057:MacFontMenu.cpp",
+        "finale:range:031:FCFondInfo.cpp",
+        "finale:range:409:EFontManager.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "FontMetrics implementation",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/FontServices.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "AppKit/CoreText font discovery and metric provider for layout.",
+      "finaleRefs": [
+        "finale:range:057:MacFontMenu.cpp",
+        "finale:range:031:FCFondInfo.cpp",
+        "finale:range:409:EFontManager.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "FontMetrics implementation",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/PrintServices.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Native printing and preview consume the same page geometry; no separate engraving.",
+      "finaleRefs": [
+        "finale:range:398:TPrintSettings.cpp",
+        "finale:range:396:PrintRecordCocoaMarkup.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "print/preview",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/PrintServices.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Native printing and preview consume the same page geometry; no separate engraving.",
+      "finaleRefs": [
+        "finale:range:398:TPrintSettings.cpp",
+        "finale:range:396:PrintRecordCocoaMarkup.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "print/preview",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/FileServices.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Native permissions/bookmarks, dialogs, recent-file integration and URL handling.",
+      "finaleRefs": [
+        "finale:range:040:MACFILE.CPP",
+        "finale:range:239:FileURLBookmark.cpp",
+        "finale:range:372:FileAlias.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "file-panel/bookmark services",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/FileServices.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Native permissions/bookmarks, dialogs, recent-file integration and URL handling.",
+      "finaleRefs": [
+        "finale:range:040:MACFILE.CPP",
+        "finale:range:239:FileURLBookmark.cpp",
+        "finale:range:372:FileAlias.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "file-panel/bookmark services",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/AudioUnitBackend.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "AU host with Apple sampler auditioning; expressive-host compatibility remains unproven.",
+      "finaleRefs": [
+        "finale:range:021:AudioUnitSetup.cpp",
+        "finale:range:012:AUEditWindowCocoaController.mm",
+        "finale:range:132:VirtualInstrumentHost.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "PlaybackBackend AU implementation",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/AudioUnitBackend.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "AU host with Apple sampler auditioning; expressive-host compatibility remains unproven.",
+      "finaleRefs": [
+        "finale:range:021:AudioUnitSetup.cpp",
+        "finale:range:012:AUEditWindowCocoaController.mm",
+        "finale:range:132:VirtualInstrumentHost.cpp"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "PlaybackBackend AU implementation",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/PlaybackControls.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Native transport/mixer/score instrument controls edit the shared settings and transport.",
+      "finaleRefs": [
+        "finale:range:011:FCPlaybackPalette.mm",
+        "finale:range:015:FCMixerWindowController.mm",
+        "finale:range:442:ScoreManagerViewMac.mm"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "transport/mixer UI",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/PlaybackControls.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Native transport/mixer/score instrument controls edit the shared settings and transport.",
+      "finaleRefs": [
+        "finale:range:011:FCPlaybackPalette.mm",
+        "finale:range:015:FCMixerWindowController.mm",
+        "finale:range:442:ScoreManagerViewMac.mm"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "transport/mixer UI",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/MidiServices.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "CoreMIDI input/output and timestamp conversion at the platform boundary.",
+      "finaleRefs": [
+        "finale:range:121:MIDIHandler.cpp",
+        "finale:range:025:midi_rots.cpp",
+        "finale:range:066:HardwareRoutines.mm"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "MIDI device adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/MidiServices.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "CoreMIDI input/output and timestamp conversion at the platform boundary.",
+      "finaleRefs": [
+        "finale:range:121:MIDIHandler.cpp",
+        "finale:range:025:midi_rots.cpp",
+        "finale:range:066:HardwareRoutines.mm"
+      ],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "MIDI device adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/main.mm",
+      "target": "FinaleRev-macos",
+      "status": "proposed",
+      "responsibility": "Process entry point extracted from current delegate translation unit.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "app/macos/FinaleAppDelegate.mm"
+      ],
+      "implementation": "reuse",
+      "entryPoints": "main",
+      "dependsOn": [
+        "finalerev-macos-ui"
+      ],
+      "platform": "macos",
+      "confidence": "high",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/Info.plist.in",
+      "target": "finalerev-macos-ui",
+      "status": "existing",
+      "responsibility": "Existing application bundle metadata and document type declarations.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "app/macos/Info.plist.in"
+      ],
+      "implementation": "build",
+      "entryPoints": "bundle metadata",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "high",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/macos/CMakeLists.txt",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Define separate macOS UI library and entry-point bundle in a later build migration.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "app/CMakeLists.txt"
+      ],
+      "implementation": "build",
+      "entryPoints": "CMake targets",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation."
+    },
+    {
+      "path": "app/windows/WindowsApplication.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows application lifecycle and open-file dispatch.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed WindowsApplication adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/WindowsApplication.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows application lifecycle and open-file dispatch.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed WindowsApplication adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/DocumentController.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Native document/window coordination and open/save/error panels.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed DocumentController adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/DocumentController.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Native document/window coordination and open/save/error panels.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed DocumentController adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/MusicWindow.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Document window owns an editor session and native controls.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed MusicWindow adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/MusicWindow.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Document window owns an editor session and native controls.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed MusicWindow adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/WelcomeWindow.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Startup/new/open/recent UI.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed WelcomeWindow adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/WelcomeWindow.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Startup/new/open/recent UI.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed WelcomeWindow adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/ApplicationMenus.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Native menus, keyboard bindings and command enablement.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed ApplicationMenus adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/ApplicationMenus.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Native menus, keyboard bindings and command enablement.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed ApplicationMenus adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/NotationDialogs.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows notation/document settings controls.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed NotationDialogs adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/NotationDialogs.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows notation/document settings controls.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed NotationDialogs adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/ScoreView.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Native input, accessibility and drawing of portable display lists.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed ScoreView adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/ScoreView.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Native input, accessibility and drawing of portable display lists.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed ScoreView adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/FontServices.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows font/metric implementation of layout FontMetrics.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed FontServices adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/FontServices.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows font/metric implementation of layout FontMetrics.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed FontServices adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/PrintServices.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows preview/printing of portable page geometry.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed PrintServices adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/PrintServices.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows preview/printing of portable page geometry.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed PrintServices adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/FileServices.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows file paths, dialogs and recent-file/platform integration.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed FileServices adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/FileServices.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows file paths, dialogs and recent-file/platform integration.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed FileServices adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/AudioBackend.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows scheduling/plugin/device adapter; formats and APIs undecided.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed AudioBackend adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/AudioBackend.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows scheduling/plugin/device adapter; formats and APIs undecided.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed AudioBackend adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/PlaybackControls.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Transport/mixer/instrument UI over shared playback contracts.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed PlaybackControls adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/PlaybackControls.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Transport/mixer/instrument UI over shared playback contracts.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed PlaybackControls adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/MidiServices.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows MIDI device and timestamp adapter; API undecided.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed MidiServices adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/MidiServices.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows MIDI device and timestamp adapter; API undecided.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core",
+        "docs/ROADMAP.md#portable-core-and-platform-milestones"
+      ],
+      "implementation": "adapter",
+      "entryPoints": "Proposed MidiServices adapter",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Framework/SDK, packaging and accessibility design remain open; no Windows implementation is recovered.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/main.cpp",
+      "target": "FinaleRev-windows",
+      "status": "proposed",
+      "responsibility": "Windows executable entry point; application startup calls the Windows UI library.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "docs/SETUP.md#portable-c-core"
+      ],
+      "implementation": "app",
+      "entryPoints": "proposed Windows entry",
+      "dependsOn": [
+        "finalerev-windows-ui"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    },
+    {
+      "path": "app/windows/CMakeLists.txt",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Future Windows UI library/entry target and resource wiring after framework choice.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "evidence": [
+        "app/CMakeLists.txt"
+      ],
+      "implementation": "build",
+      "entryPoints": "CMake targets",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": "Detailed behavior and interface signatures require follow-up implementation.",
+      "openDecision": "Win32 + Direct2D/DirectWrite versus WinUI 3/C++-WinRT; filenames express proposed responsibilities, not recovered Windows source."
+    }
+  ],
+  "currentFiles": [
+    {
+      "path": "app/CMakeLists.txt",
+      "destinations": [
+        "app/CMakeLists.txt",
+        "app/macos/CMakeLists.txt",
+        "app/windows/CMakeLists.txt"
+      ],
+      "operation": "build",
+      "reason": "Future target decomposition; current CI remains unchanged."
+    },
+    {
+      "path": "app/core/MusicDocument.cpp",
+      "destinations": [
+        "app/document/MusicDocument.cpp"
+      ],
+      "operation": "move",
+      "reason": "Keep MusicDocument naming from PR 55; change only placement/includes in a follow-up."
+    },
+    {
+      "path": "app/core/MusicDocument.h",
+      "destinations": [
+        "app/document/MusicDocument.h"
+      ],
+      "operation": "move",
+      "reason": "Keep MusicDocument naming from PR 55; change only placement/includes in a follow-up."
+    },
+    {
+      "path": "app/integration/MusxImport.cpp",
+      "destinations": [
+        "app/document/import/MusxImport.cpp"
+      ],
+      "operation": "move",
+      "reason": "Keep both MUSX/FTMX and issue 51 legacy MUS import in the existing adapter."
+    },
+    {
+      "path": "app/integration/MusxImport.h",
+      "destinations": [
+        "app/document/import/MusxImport.h"
+      ],
+      "operation": "move",
+      "reason": "Keep both MUSX/FTMX and issue 51 legacy MUS import in the existing adapter."
+    },
+    {
+      "path": "app/macos/FinaleAppDelegate.mm",
+      "destinations": [
+        "app/macos/FinaleAppDelegate.mm",
+        "app/macos/FCMacDocumentController.mm",
+        "app/macos/MusicWindowController.mm",
+        "app/macos/FinaleLaunchDialog.mm",
+        "app/macos/ApplicationMenus.mm",
+        "app/macos/FileServices.mm",
+        "app/macos/main.mm"
+      ],
+      "operation": "extract",
+      "reason": "Split current main, menus, welcome/open flow and ScoreWindow; future notation/playback UI is new work."
+    },
+    {
+      "path": "app/macos/Info.plist.in",
+      "destinations": [
+        "app/macos/Info.plist.in"
+      ],
+      "operation": "retain",
+      "reason": "Retain current behavior and headless fixture coverage."
+    },
+    {
+      "path": "tests/MusicDocumentTests.cpp",
+      "destinations": [
+        "tests/MusicDocumentTests.cpp"
+      ],
+      "operation": "retain",
+      "reason": "Retain current behavior and headless fixture coverage."
+    }
+  ],
+  "finaleRules": [
+    {
+      "id": "document-session",
+      "names": [
+        "MusicDocument.mm",
+        "DOCUMENT.CPP",
+        "UDOCUMENT.CPP",
+        "GlobalDocState.cpp",
+        "UMUSICGLOBALS.CPP"
+      ],
+      "files": [
+        "app/document/MusicDocument.h",
+        "app/document/MusicDocument.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Informs session state; native view/save behavior is not implied by the portable session.",
+      "confidence": "medium"
+    },
+    {
+      "id": "document-registry",
+      "names": [
+        "MusicDocumentManager.cpp",
+        "edbDocList.cpp"
+      ],
+      "files": [
+        "app/document/MusicDocumentManager.h",
+        "app/document/MusicDocumentManager.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Portable document identity/list responsibility only; active native views stay platform-owned.",
+      "confidence": "medium"
+    },
+    {
+      "id": "import",
+      "names": [
+        "DOOPEN.CPP",
+        "FINALEFILER.CPP",
+        "EFILER.CPP",
+        "IMPORT.CPP",
+        "NEWFILE.CPP",
+        "DONEW.CPP",
+        "CONVERT.CPP",
+        "CNVTSUBS.CPP"
+      ],
+      "files": [
+        "app/document/import/MusxImport.h",
+        "app/document/import/MusxImport.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Import/new responsibilities inform the existing adapter; retain Denigma/Reader implementations and unknown source data.",
+      "confidence": "medium"
+    },
+    {
+      "id": "save-deferred",
+      "names": [
+        "MarkupFileWrite.cpp",
+        "FileDescMarkup.cpp",
+        "LIBROTS.CPP",
+        "ETFFMTS.CPP",
+        "LibPacket.CPP",
+        "LegacyGlobalLibraryReader.cpp"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "deferred",
+      "reason": "Native writing/library round-trip and version semantics require the SETUP model proof; no writer implementation is established.",
+      "confidence": "medium"
+    },
+    {
+      "id": "movie-deferred",
+      "names": [
+        "MoviePlayer*Markup.cpp"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "deferred",
+      "reason": "Movie playback/state is outside current notation/playback milestones; no matching pinned musx parser/model implementation was established.",
+      "confidence": "medium"
+    },
+    {
+      "id": "supported-records",
+      "names": [
+        "EntryMarkup.cpp",
+        "NoteMarkup.cpp",
+        "StaffSpecMarkup.cpp",
+        "MeasSpecMarkup.cpp"
+      ],
+      "files": [
+        "app/document/MusicDocument.h",
+        "app/document/MusicDocument.cpp"
+      ],
+      "dependencyRefs": [
+        "musx@cfbc896e3375:src/musx/dom/Entries.h",
+        "musx@cfbc896e3375:src/musx/dom/Staff.h",
+        "musx@cfbc896e3375:src/musx/dom/Others.h",
+        "musx@cfbc896e3375:src/musx/factory/DocumentFactory.h"
+      ],
+      "disposition": "dependency-reuse",
+      "reason": "Upstream Entries/Staff/Others models supply corresponding read records; editing/writer behavior and mixed-owner functions are not claimed equivalent.",
+      "confidence": "medium"
+    },
+    {
+      "id": "markup-audit",
+      "names": [
+        "*Markup.cpp"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "deferred",
+      "reason": "Markup range retained as format/model research; exact tag coverage, mixed owners and writer semantics need per-record proof before claiming dependency equivalence.",
+      "confidence": "medium"
+    },
+    {
+      "id": "telemetry",
+      "names": [
+        "UsageTracking*",
+        "EventTracking*",
+        "XPC*",
+        "MacXPC*",
+        "EventManager.cpp",
+        "Event.cpp",
+        "EventTrackingSuppressor.cpp"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "excluded",
+      "reason": "Telemetry/XPC functionality is not a notation application requirement; retain research evidence without recreating the service.",
+      "confidence": "medium"
+    },
+    {
+      "id": "third-party",
+      "names": [
+        "juce_*"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "excluded",
+      "reason": "Recovered JUCE implementation remains third-party research, not code to recreate or an adopted UI/audio dependency.",
+      "confidence": "medium"
+    },
+    {
+      "id": "proprietary-host",
+      "names": [
+        "Plogue*",
+        "PrePlogue*"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "excluded",
+      "reason": "Historical proprietary host internals are not reused; the selected AU architecture has separate compatibility work.",
+      "confidence": "medium"
+    },
+    {
+      "id": "research-tests",
+      "names": [
+        "Test*",
+        "*_UTest.cpp",
+        "FinAssert.cpp",
+        "FDEBUG.CPP"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "research-support",
+      "reason": "Test/assertion evidence supports future behavioral tests; no product source counterpart is proposed.",
+      "confidence": "medium"
+    },
+    {
+      "id": "app-lifecycle",
+      "names": [
+        "FinaleAppDelegate.mm",
+        "FCApplication.mm",
+        "FinaleAppGlobals.cpp",
+        "INITAPP.CPP",
+        "EXITAPP.CPP",
+        "INITENIGMA.CPP",
+        "ABORT.CPP"
+      ],
+      "files": [
+        "app/macos/FinaleAppDelegate.h",
+        "app/macos/FinaleAppDelegate.mm"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Application lifecycle goes to the native UI; new app state is not reconstructed from legacy globals.",
+      "confidence": "medium"
+    },
+    {
+      "id": "mac-document",
+      "names": [
+        "FCMacDocumentController.mm"
+      ],
+      "files": [
+        "app/macos/FCMacDocumentController.h",
+        "app/macos/FCMacDocumentController.mm"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Native document coordination with portable sessions.",
+      "confidence": "medium"
+    },
+    {
+      "id": "mac-windows",
+      "names": [
+        "MusicWindowController.mm",
+        "MCMWindowController.mm",
+        "FloatWindowHandler.cpp",
+        "UFloatingWindow.cpp",
+        "WindowUtilities.cpp"
+      ],
+      "files": [
+        "app/macos/MusicWindowController.h",
+        "app/macos/MusicWindowController.mm"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Window ownership and activation stay in macOS UI.",
+      "confidence": "medium"
+    },
+    {
+      "id": "welcome",
+      "names": [
+        "FinaleLaunchDialog.cpp",
+        "TIPDLG.CPP",
+        "Wizard.cpp",
+        "Wizard*.cpp",
+        "SetupWizard*.cpp",
+        "SETUPWIZ.CPP"
+      ],
+      "files": [
+        "app/macos/FinaleLaunchDialog.h",
+        "app/macos/FinaleLaunchDialog.mm"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Welcome/setup input is UI; document construction remains portable; advanced wizard behavior is future work.",
+      "confidence": "medium"
+    },
+    {
+      "id": "menus",
+      "names": [
+        "DOMENUCOMMAND.CPP",
+        "MenuUtilities.cpp",
+        "MENUHANDLER.CPP",
+        "EMenuCommands.cpp",
+        "EDTXMENU.CPP",
+        "FCCarbonMenuCell.mm"
+      ],
+      "files": [
+        "app/macos/ApplicationMenus.h",
+        "app/windows/ApplicationMenus.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Command semantics inform native menus; legacy Carbon widgets are not retained.",
+      "confidence": "medium"
+    },
+    {
+      "id": "files",
+      "names": [
+        "MACFILE.CPP",
+        "FilePath.cpp",
+        "FileURLBookmark.cpp",
+        "FileAlias.cpp",
+        "DirectoryContentsList.cpp",
+        "LaunchURL.cpp",
+        "ConfigFiles.cpp"
+      ],
+      "files": [
+        "app/macos/FileServices.h",
+        "app/windows/FileServices.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Platform paths/bookmarks/preferences integration; low-level file helpers are not copied.",
+      "confidence": "medium"
+    },
+    {
+      "id": "fonts",
+      "names": [
+        "FCFondInfo.cpp",
+        "FOND_UTILS.CPP",
+        "MacFontMenu.cpp",
+        "FontManagementModuleAccess.cpp",
+        "EFontManager.cpp",
+        "DCFFONT.CPP",
+        "EFONT.CPP",
+        "RealizedInstalledFont*",
+        "DocumentFontContext*",
+        "FontAnnotation.cpp",
+        "MissingFontAnnotationFileHandler.cpp",
+        "FontOffsetsOverride.cpp"
+      ],
+      "files": [
+        "app/macos/FontServices.h",
+        "app/windows/FontServices.cpp",
+        "app/layout/MusicGlyphs.h",
+        "app/layout/MusicGlyphs.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Font discovery/metrics stay native; glyph mapping reuses smufl_mapping; preserve metric and font-provenance uncertainty.",
+      "confidence": "medium"
+    },
+    {
+      "id": "printing",
+      "names": [
+        "TPrintSettings.cpp",
+        "PaperSizeWarning.cpp"
+      ],
+      "files": [
+        "app/macos/PrintServices.h",
+        "app/windows/PrintServices.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Native printing consumes portable pages; printer state is not a model record.",
+      "confidence": "medium"
+    },
+    {
+      "id": "views",
+      "names": [
+        "MusView.mm",
+        "UMUSICVIEW.CPP",
+        "CAMusicViewLayer.mm",
+        "StudioView.mm",
+        "DrawFinView.cpp",
+        "FC*View.mm",
+        "FINFOCUS.CPP",
+        "CURSORHANDLER.CPP",
+        "HANDGRABBERTOOLHANDLER.CPP",
+        "HardwareRoutines.mm"
+      ],
+      "files": [
+        "app/macos/ScoreView.h",
+        "app/windows/ScoreView.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Native drawing/input/view lifecycle is distinct from musical layout and commands.",
+      "confidence": "medium"
+    },
+    {
+      "id": "undo",
+      "names": [
+        "edbUndo.CPP",
+        "FINLUNDO.CPP"
+      ],
+      "files": [
+        "app/editing/UndoHistory.h",
+        "app/editing/UndoHistory.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Undo transaction evidence informs command history; direct copying of binary record layouts is not proposed.",
+      "confidence": "medium"
+    },
+    {
+      "id": "selection",
+      "names": [
+        "SELECTRO.CPP",
+        "XSELGRP.CPP",
+        "DeprecatedSelectionHandle.cpp",
+        "eregion.cpp",
+        "CCPIROTS.CPP",
+        "SYSCLIP.CPP"
+      ],
+      "files": [
+        "app/editing/Selection.h",
+        "app/editing/Selection.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Selection/clipboard musical operations map to portable editing; OS clipboard remains native.",
+      "confidence": "medium"
+    },
+    {
+      "id": "note-entry",
+      "names": [
+        "SEDOER.CPP",
+        "SEROTS.CPP",
+        "DURATION.CPP",
+        "LEGALDUR.CPP",
+        "RETRANS.CPP",
+        "GETKEY.CPP",
+        "EdbNote.CPP",
+        "edbEntries.cpp",
+        "SPWIND.CPP"
+      ],
+      "files": [
+        "app/editing/NoteEntry.h",
+        "app/editing/NoteEntry.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Entry and pitch/rhythm editing uses musx records after mutation proof; no parallel note model.",
+      "confidence": "medium"
+    },
+    {
+      "id": "notation-edits",
+      "names": [
+        "StaffTool.cpp",
+        "StaffToolUtil.cpp",
+        "STFSTYLE.CPP",
+        "StaffGroup.cpp",
+        "NoteAlter.cpp",
+        "AcciAlter.cpp",
+        "PercNotation.cpp",
+        "PercussionConversion.CPP",
+        "DRUMMAP.CPP",
+        "CHROTS.CPP",
+        "CHRDPROC.CPP",
+        "ARTIC.CPP",
+        "SMRTROTS.CPP",
+        "CLEFROTS.CPP",
+        "MSROTS.CPP",
+        "MMROTS.CPP",
+        "LYROTS.CPP",
+        "TIROTS.CPP",
+        "DYNROTS.CPP",
+        "MASSEDIT.CPP",
+        "CHDLKYNO.CPP",
+        "ChordMouse.cpp",
+        "ChordKeydown.cpp",
+        "ToolManager.cpp"
+      ],
+      "files": [
+        "app/editing/NotationEdits.h",
+        "app/editing/NotationEdits.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Portable notation commands over existing record concepts; native dialogs/tools dispatch these operations.",
+      "confidence": "medium"
+    },
+    {
+      "id": "text-edits",
+      "names": [
+        "TextSearchAndReplace*",
+        "LyricOnPageEdit.cpp",
+        "LyricMouse.cpp",
+        "LYRICS.CPP",
+        "TEXTBLOK.CPP",
+        "STYTEXT.CPP",
+        "EDTEXT.CPP",
+        "MTEXT.CPP",
+        "WordExtensions.cpp",
+        "LOCKSYLL.CPP"
+      ],
+      "files": [
+        "app/editing/TextEdits.h",
+        "app/editing/TextEdits.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Text/lyric edit responsibilities with undo and layout invalidation; encoding helpers remain evidence.",
+      "confidence": "medium"
+    },
+    {
+      "id": "page-edits",
+      "names": [
+        "PageLayoutTool.cpp",
+        "PartFormatting.cpp",
+        "ExtractParts.cpp"
+      ],
+      "files": [
+        "app/editing/PageLayoutEdits.h",
+        "app/editing/PageLayoutEdits.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Page/part formatting commands are separate from derived layout; mixed Speedy drawing evidence is retained in the override.",
+      "confidence": "medium"
+    },
+    {
+      "id": "spacing",
+      "names": [
+        "MusicSpacingOptions.cpp",
+        "BEATCHRT.CPP",
+        "SPROTS.CPP",
+        "BeatAttachment.cpp",
+        "BCROTS.CPP"
+      ],
+      "files": [
+        "app/layout/MusicSpacing.h",
+        "app/layout/MusicSpacing.cpp",
+        "app/layout/HitRegions.h",
+        "app/layout/HitRegions.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Spacing/attachment geometry belongs to layout; no source record ownership inferred.",
+      "confidence": "medium"
+    },
+    {
+      "id": "system-layout",
+      "names": [
+        "FitSystems.cpp",
+        "DYSTFLST.CPP",
+        "STAFFLST.CPP",
+        "DRAWSTAV.CPP",
+        "StaffGroup.cpp"
+      ],
+      "files": [
+        "app/layout/SystemLayout.h",
+        "app/layout/SystemLayout.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Displayed staff/system geometry differs from persistent staff identity.",
+      "confidence": "medium"
+    },
+    {
+      "id": "page-layout",
+      "names": [
+        "pagespec.cpp",
+        "DRAWPAGE.CPP",
+        "PageFormatOptions.cpp",
+        "EPageMgr.cpp",
+        "FCPartDefinition.cpp",
+        "LinkedPartsTables.cpp"
+      ],
+      "files": [
+        "app/layout/PageLayout.h",
+        "app/layout/PageLayout.cpp",
+        "app/layout/ScoreLayout.h",
+        "app/layout/ScoreLayout.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Page/system/part geometry consumes the authoritative document; mixed EPageMgr responsibilities remain research.",
+      "confidence": "medium"
+    },
+    {
+      "id": "dialog-family",
+      "names": [
+        "*DLG*",
+        "*Dlg*",
+        "*Dialog*",
+        "*OptionsPage.cpp",
+        "*optionspage.cpp",
+        "*Page.cpp",
+        "OptionPage.cpp",
+        "EDLGController.mm"
+      ],
+      "files": [
+        "app/macos/NotationDialogs.h",
+        "app/windows/NotationDialogs.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Dialog/settings family informs native controls; exact feature-specific dialogs remain future work over portable command/data contracts.",
+      "confidence": "medium"
+    },
+    {
+      "id": "notation-layout",
+      "names": [
+        "DRAW*",
+        "DRW*",
+        "EDRAW.CPP",
+        "GRAPHICS.CPP",
+        "GRAFPROC.CPP",
+        "EGraphicsContext.CPP",
+        "FILLPATH.CPP",
+        "accidental*.cpp",
+        "Beam*.cpp",
+        "Tie*.cpp",
+        "Tuplet*.cpp",
+        "AugmentationDotOptions.cpp",
+        "MusicSymbolOptions.cpp",
+        "NoteRestOptions.cpp",
+        "NoteShapes*",
+        "PercLayout*",
+        "FNGRBRD.CPP",
+        "FRET*",
+        "TGF.CPP",
+        "DCROTS.CPP",
+        "EGraphicsContext.CPP"
+      ],
+      "files": [
+        "app/layout/NotationLayout.h",
+        "app/layout/NotationLayout.cpp",
+        "app/layout/DisplayList.h"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Notation shape/glyph placement is portable; platform drawing uses positioned outputs rather than adopting legacy graphics contexts.",
+      "confidence": "medium"
+    },
+    {
+      "id": "performance",
+      "names": [
+        "ScoreCanvas.cpp",
+        "HumanPlayback*",
+        "HP_*",
+        "HPPreferences.cpp",
+        "HPAllPreferences.cpp",
+        "ApplyHumanPlayback.cpp",
+        "PLAYBACK.CPP",
+        "PlaySpec.cpp",
+        "PlaySpecHandler.cpp",
+        "EdbPlay.CPP",
+        "DYNAMICS.CPP",
+        "NEXTPLME.CPP",
+        "INITRPTS.CPP",
+        "ENDRPTS.CPP",
+        "RepeatBack.cpp",
+        "RepeatEndingStart.cpp",
+        "MIDIFILE.CPP",
+        "READMIDI.CPP",
+        "Technique.cpp",
+        "InfoDynamic.cpp",
+        "InfoExpression.cpp"
+      ],
+      "files": [
+        "app/playback/PerformanceBuilder.h",
+        "app/playback/PerformanceBuilder.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Musical performance interpretation is future portable functionality; matching names do not imply proprietary Human Playback equivalence.",
+      "confidence": "medium"
+    },
+    {
+      "id": "transport",
+      "names": [
+        "MIDIPLAYER.CPP",
+        "PBCNTLS.CPP",
+        "PBCTLWND.CPP",
+        "KILLPLAY.CPP",
+        "ELAPSED.CPP",
+        "PQUEUE.CPP"
+      ],
+      "files": [
+        "app/playback/PlaybackTransport.h",
+        "app/playback/PlaybackTransport.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Portable transport/musical cursor coordinates native scheduling.",
+      "confidence": "medium"
+    },
+    {
+      "id": "routing",
+      "names": [
+        "PlaybackRouteHandler.cpp",
+        "VirtualInstrumentCommon.cpp",
+        "VolumeBehavior.cpp",
+        "PanBehavior.cpp",
+        "UniversalInstrument.cpp",
+        "MasterVolumeController.cpp"
+      ],
+      "files": [
+        "app/playback/PlaybackSettings.h",
+        "app/playback/PlaybackSettings.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Musical assignments/routing are document settings; plugin/device bindings remain platform-specific.",
+      "confidence": "medium"
+    },
+    {
+      "id": "audio",
+      "names": [
+        "AudioUnitSetup.cpp",
+        "AUEditWindowCocoaController.mm",
+        "VirtualInstrumentHost.cpp",
+        "VIH_HelperFunctions.cpp",
+        "InternalSound.cpp",
+        "AudioSetupMacDlg.cpp",
+        "JuceAudio*",
+        "AudioBufferUtility.cpp",
+        "ClickGenerator.cpp"
+      ],
+      "files": [
+        "app/macos/AudioUnitBackend.h",
+        "app/macos/AudioUnitBackend.mm"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "AU/backend responsibilities remain native; no JUCE or proprietary host code is adopted.",
+      "confidence": "medium"
+    },
+    {
+      "id": "midi",
+      "names": [
+        "MIDIHandler.cpp",
+        "midi_rots.cpp",
+        "MDOUTDEV.CPP",
+        "ENIGMAMIDI.CPP",
+        "MDSYS.CPP",
+        "MDROTS.CPP",
+        "MIDROTS.CPP",
+        "MIDIUTIL.CPP",
+        "MIDITHRU.CPP",
+        "MIDIEDIT.CPP",
+        "CLRMIDIM.CPP"
+      ],
+      "files": [
+        "app/macos/MidiServices.h",
+        "app/windows/MidiServices.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "MIDI device/timing and input translation are native; musical edits and events remain portable.",
+      "confidence": "medium"
+    },
+    {
+      "id": "playback-ui",
+      "names": [
+        "FCPlaybackPalette.mm",
+        "FCMixerWindowController.mm",
+        "Mixer.cpp",
+        "ScoreManager*",
+        "ChangeInstrumentsController.mm",
+        "PercussionMIDIMenus.CPP"
+      ],
+      "files": [
+        "app/macos/PlaybackControls.h",
+        "app/windows/PlaybackControls.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Separate native controls from shared routing and musical instrument identity; do not merge model ownership with the view.",
+      "confidence": "medium"
+    },
+    {
+      "id": "palette-ui",
+      "names": [
+        "*Palette*",
+        "SnappyPalette.mm"
+      ],
+      "files": [
+        "app/macos/ApplicationMenus.h",
+        "app/windows/ApplicationMenus.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Native tool palette coordination dispatches portable editing commands.",
+      "confidence": "medium"
+    },
+    {
+      "id": "record-options",
+      "names": [
+        "*Options.cpp",
+        "*options.cpp"
+      ],
+      "files": [
+        "app/editing/NotationEdits.h",
+        "app/editing/NotationEdits.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Document options inform future command validation; imported option records remain in musx where supported, not duplicate app models.",
+      "confidence": "medium"
+    },
+    {
+      "id": "deferred-export-media",
+      "names": [
+        "AudioClip.cpp",
+        "AudioFile*",
+        "AudioInputSignalProcessor.cpp",
+        "PLAYDISK.CPP",
+        "RECORD.CPP",
+        "saveasaudio.cpp",
+        "EXPGRAF.CPP"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "deferred",
+      "reason": "Audio recording/export and media features are not implemented by the selected auditioning/layout milestones; preserve evidence for a later feature decision.",
+      "confidence": "medium"
+    },
+    {
+      "id": "deferred-merging",
+      "names": [
+        "Merger*",
+        "ScoreMergerWrapper.cpp"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "deferred",
+      "reason": "Score/library merging needs explicit conflict and linked-part semantics; defer rather than invent a subsystem from the recovered names.",
+      "confidence": "medium"
+    },
+    {
+      "id": "legacy-platform",
+      "names": [
+        "CocoaFromCarbonUtilities.mm",
+        "CMSYS.cpp",
+        "CMSERVC.cpp",
+        "SSDRV*"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "excluded",
+      "reason": "Historical Carbon/driver compatibility infrastructure is not a required successor implementation; native platform services replace responsibilities only where specified.",
+      "confidence": "medium"
+    },
+    {
+      "id": "text-encoding-research",
+      "names": [
+        "SCPTUTIL.CPP",
+        "STRUTIL.CPP",
+        "UniversalString.cpp",
+        "DynString.cpp",
+        "TextEncoding.cpp",
+        "DCDCARAT.CPP",
+        "FinUnicode.cpp",
+        "Inserts.cpp",
+        "ahString.cpp",
+        "ResourceStringHolder.cpp",
+        "PROCARAT.CPP"
+      ],
+      "files": [
+        "app/editing/TextEdits.h",
+        "app/editing/TextEdits.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Encoding, formatted text and insertion helpers inform text operations; existing standard/library facilities replace generic helper names, with exact conversion fidelity still open.",
+      "confidence": "medium"
+    },
+    {
+      "id": "native-preferences",
+      "names": [
+        "HARDMESSAGE.CPP",
+        "MCPreferences.mm",
+        "MMClefObject.mm",
+        "midisetp.cpp",
+        "HPProgressBar.cpp",
+        "MMClefDesignerController.mm",
+        "PercNoteTypeMenu.cpp",
+        "CLICKOPT.CPP",
+        "newlook.cpp",
+        "NumericGlobalHandler.cpp",
+        "GeneralMessageBoxImpl.cpp",
+        "emath.cpp"
+      ],
+      "files": [
+        "app/macos/NotationDialogs.h",
+        "app/macos/NotationDialogs.mm"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Native preferences, status/error and control responsibilities; mixed musical state remains document-owned rather than duplicated in widgets. GeneralMessageBox includes proprietary EngineInterface fragments; only UI/device-preference responsibilities inform the proposed dialog adapter.",
+      "confidence": "medium"
+    },
+    {
+      "id": "graphics-state",
+      "names": [
+        "HPEN.CPP",
+        "GState.cpp",
+        "XGRAFGRP.CPP",
+        "ECOLOR.CPP"
+      ],
+      "files": [
+        "app/layout/DisplayList.h",
+        "app/macos/ScoreView.h",
+        "app/macos/ScoreView.mm"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Path/graphics-state evidence informs portable drawing commands and native rendering; original graphics contexts are not copied into layout.",
+      "confidence": "medium"
+    },
+    {
+      "id": "notation-command-families",
+      "names": [
+        "CHTYPE.CPP",
+        "IMRKROTS.CPP",
+        "ArticulationChar.cpp",
+        "CREATEDT.CPP",
+        "FETCHTCD.CPP",
+        "MKCHSTUP.CPP",
+        "SPFRAME.CPP",
+        "LAYERS.CPP",
+        "CREATESD.CPP",
+        "DELTGFEN.CPP",
+        "SERCHIL.CPP",
+        "MMUTIL.CPP",
+        "STROTS.CPP",
+        "MARKERS.CPP",
+        "TXSCRLLR.CPP",
+        "MMBOXES.CPP",
+        "MarkingCategories.cpp",
+        "EMROTS.CPP",
+        "SHDESBOX.CPP",
+        "ExprAssigns.cpp",
+        "timesignature.cpp",
+        "TPROTS.CPP",
+        "STBOXES.CPP",
+        "DotOffset.cpp",
+        "TextRepeatAssign.cpp",
+        "TBROTS.CPP",
+        "USTROTS.CPP",
+        "RPROTS.CPP",
+        "DYEXPASG.CPP",
+        "TRANMASK.CPP"
+      ],
+      "files": [
+        "app/editing/NotationEdits.h",
+        "app/editing/NotationEdits.cpp",
+        "app/editing/NoteEntry.h",
+        "app/editing/NoteEntry.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Mixed tool/record functions inform score commands and entry transactions; mapping is responsibility-level, not behavioral equivalence or one-file reconstruction.",
+      "confidence": "medium"
+    },
+    {
+      "id": "layout-query-families",
+      "names": [
+        "IGRSMACH.CPP",
+        "ARBMUSIC.CPP",
+        "PAIRIMT.CPP",
+        "REPORTS.CPP",
+        "EESEARCH.CPP",
+        "PRNTMNUM.CPP"
+      ],
+      "files": [
+        "app/layout/ScoreLayout.h",
+        "app/layout/ScoreLayout.cpp",
+        "app/layout/HitRegions.h",
+        "app/layout/HitRegions.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Layout/query and attachment responsibilities inform derived geometry; native dialog fragments in these mixed ranges remain UI research.",
+      "confidence": "medium"
+    },
+    {
+      "id": "performance-families",
+      "names": [
+        "HYROTS.CPP",
+        "PINTPROC.CPP",
+        "LOGINPLA.CPP",
+        "PerformanceLogger.cpp",
+        "STRPSMPL.CPP",
+        "DYNAMPRO.CPP",
+        "PLROTS.CPP",
+        "TextRepeatDef.cpp",
+        "PiechaudHelpers.cpp"
+      ],
+      "files": [
+        "app/playback/PerformanceBuilder.h",
+        "app/playback/PerformanceBuilder.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Performance, timing and sound-map evidence informs future event interpretation; ownership is inferred and no proprietary algorithm is reused.",
+      "confidence": "medium"
+    },
+    {
+      "id": "native-menu-fragments",
+      "names": [
+        "OPNPLAMB.CPP"
+      ],
+      "files": [
+        "app/macos/ApplicationMenus.h",
+        "app/macos/ApplicationMenus.mm",
+        "app/macos/PlaybackControls.h",
+        "app/macos/PlaybackControls.mm"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Mixed menu/playback/registration range: native dispatch is mapped; registration infrastructure is not adopted.",
+      "confidence": "medium"
+    },
+    {
+      "id": "record-storage-research",
+      "names": [
+        "MarkupMaps.cpp",
+        "DataBlock.cpp",
+        "ShapeExpr.cpp",
+        "MarkupReaderForEnum.cpp",
+        "edbDetails.cpp",
+        "othertag.cpp",
+        "MarkupTagMap.cpp",
+        "DatabaseClassMgr.cpp",
+        "MarkupReaderForTag.cpp",
+        "dtailtag.cpp",
+        "MSPEC.CPP",
+        "MarkupElement.cpp",
+        "EXDATA.CPP",
+        "MarkupFileRead.cpp"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "deferred",
+      "reason": "Legacy record/markup storage remains format research; app uses musx and reader implementations, but this whole mixed range has no proven equivalent including mutation/write behavior.",
+      "confidence": "medium"
+    },
+    {
+      "id": "plugin-extension-deferred",
+      "names": [
+        "InternalPlugins.cpp",
+        "FINEXMAN.CPP"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "deferred",
+      "reason": "Finale internal/plugin-extension API is not an adopted extension ABI; a successor plugin feature needs separate requirements.",
+      "confidence": "medium"
+    },
+    {
+      "id": "sharing-deferred",
+      "names": [
+        "MusicSharingLinkage.cpp",
+        "ILACCESS.CPP"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "deferred",
+      "reason": "Historical music-sharing integration/service behavior is not established for the successor; retain references without recreating the service.",
+      "confidence": "medium"
+    },
+    {
+      "id": "registration-excluded",
+      "names": [
+        "REGDATA.cpp"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "excluded",
+      "reason": "Machine registration/licensing service is not a score subsystem or reusable successor implementation.",
+      "confidence": "medium"
+    },
+    {
+      "id": "packing-tests",
+      "names": [
+        "Chris.cpp"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "research-support",
+      "reason": "Mixed packing/alignment tests are research evidence, not a requirement to reproduce the old binary ABI.",
+      "confidence": "medium"
+    },
+    {
+      "id": "mixed-globals-unknown",
+      "names": [
+        "findata.cpp"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "unknown",
+      "reason": "findata includes globals and many unrelated owners (view, document, MIDI, fonts and records); range-level ownership is unresolved, so no single app replacement is asserted.",
+      "confidence": "low"
+    },
+    {
+      "id": "utility-unknown",
+      "names": [
+        "Utilities.cpp"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "unknown",
+      "reason": "Utilities contains font, MIDI and dialog owners; no cohesive standalone app utility file or verified equivalent is justified.",
+      "confidence": "low"
+    },
+    {
+      "id": "internationalization-unknown",
+      "names": [
+        "INTERNTL.CPP"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "unknown",
+      "reason": "INTERNTL has unqualified symbols without a resolved owner; localization interfaces need further evidence.",
+      "confidence": "low"
+    },
+    {
+      "id": "rex-unknown",
+      "names": [
+        "Rex.cpp"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "unknown",
+      "reason": "Rex has no resolved qualified owner in the recorded function table; responsibility cannot be inferred from its basename.",
+      "confidence": "low"
+    },
+    {
+      "id": "export-mixed-unknown",
+      "names": [
+        "EXUTILS.CPP"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "unknown",
+      "reason": "EXUTILS mixes file lists, font/native graphic export and document/window helpers; exact ownership split remains unresolved.",
+      "confidence": "low"
+    },
+    {
+      "id": "unnamed-tail",
+      "names": [
+        "after-last-initializer"
+      ],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "unknown",
+      "reason": "Unnamed post-initializer range mixes cold/library and other functions; preserve as unknown rather than inventing an original source filename or directory.",
+      "confidence": "low"
+    },
+    {
+      "id": "mixed-page-speedy",
+      "names": [],
+      "files": [
+        "app/editing/PageLayoutEdits.h",
+        "app/editing/PageLayoutEdits.cpp",
+        "app/editing/NoteEntry.h",
+        "app/editing/NoteEntry.cpp",
+        "app/layout/NotationLayout.h",
+        "app/layout/NotationLayout.cpp"
+      ],
+      "dependencyRefs": [],
+      "disposition": "mapped",
+      "reason": "Range 362 combines page-layout commands with Speedy entry drawing; retain separate editing/notation destinations and do not treat the entire range as pagination.",
+      "confidence": "medium"
+    },
+    {
+      "id": "test-registry-evidence",
+      "names": [],
+      "files": [],
+      "dependencyRefs": [],
+      "disposition": "research-support",
+      "confidence": "low",
+      "reason": "Test registry research only; the selected plan reports FinaleLib/Source/CppUnitLiteFramework/TestRegistry.cpp as an embedded path, but this spelling is not independently established by the committed range page and does not establish an original hierarchy."
+    }
+  ],
+  "finaleOverrides": {
+    "finale:range:306:ScoreCanvas.cpp": "performance",
+    "finale:range:362:PageLayoutTool.cpp": "mixed-page-speedy",
+    "finale:range:007:DOPROGRAMOPTIONS.CPP": "native-preferences",
+    "finale:range:545:TestRegistry.cpp": "test-registry-evidence"
+  },
+  "dependencyRules": {
+    "denigma": [
+      {
+        "id": "licenses",
+        "patterns": [
+          "LICENSE",
+          "OFL.txt",
+          "NOTICE.md",
+          "*/LICENSE",
+          "*/license.txt",
+          "*/LICENSE.*",
+          "*/NOTICE*",
+          "*License.txt",
+          "*.license",
+          "*/Licenses/*",
+          "*/SOURCE_LICENSE.md",
+          "*.LICENSE"
+        ],
+        "category": "license",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream notices and any data-specific licensing; app reuse does not replace these files.",
+        "provenance": "Exact repository/path retained; parent LICENSE is not asserted to override embedded notices."
+      },
+      {
+        "id": "gitlinks",
+        "patterns": [
+          "docs/doxygen-awesome-css"
+        ],
+        "category": "submodule",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain the parent Gitlink revision; recursive inventory is outside the six-repository boundary.",
+        "provenance": "Documentation submodule; provisioning may populate it, but its files are not parent tracked entries.",
+        "kind": "gitlink"
+      },
+      {
+        "id": "denigma-api",
+        "patterns": [
+          "include/denigma/*"
+        ],
+        "category": "public-header",
+        "disposition": "dependency-api",
+        "use": "proposed",
+        "consumer": "finalerev-document",
+        "reason": "Format, classification and IO interfaces retained; current app uses EnigmaXML, other exporters are proposed.",
+        "provenance": "Denigma public namespaces/target boundaries; include/formats is not copied under app."
+      },
+      {
+        "id": "denigma-cli",
+        "patterns": [
+          "src/main.cpp",
+          "src/about.cpp",
+          "src/wasm/*"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "CLI/WASM entry points retained upstream, not successor app entry points.",
+        "provenance": "Application CMake disables CLI/WASM."
+      },
+      {
+        "id": "agent-config",
+        "patterns": [
+          ".agents/*",
+          ".claude/*",
+          "AGENTS.md",
+          "CLAUDE.md"
+        ],
+        "category": "agent-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository development instructions as support files.",
+        "provenance": "Not application functionality or authority over this repository."
+      },
+      {
+        "id": "ci",
+        "patterns": [
+          ".github/*"
+        ],
+        "category": "ci",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream CI/release workflows; do not import their job matrices.",
+        "provenance": "Imported repositories retain their own automation ownership."
+      },
+      {
+        "id": "editor-config",
+        "patterns": [
+          ".vscode_template/*",
+          ".clang-format",
+          ".clang-format-ignore",
+          ".gitignore",
+          ".gitattributes",
+          ".gitmodules",
+          ".git-blame-ignore-revs",
+          ".dockerignore"
+        ],
+        "category": "editor-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository/tool configuration.",
+        "provenance": "Support only; literal upstream paths are unchanged."
+      },
+      {
+        "id": "build",
+        "patterns": [
+          "CMakeLists.txt",
+          "build.cmake",
+          "cmake/*",
+          "*/CMakeLists.txt",
+          "Makefile",
+          "Dockerfile",
+          "Package.swift",
+          "release-manifest.json"
+        ],
+        "category": "build",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain build/provisioning metadata within its source repository.",
+        "provenance": "Pinned build inputs; no copied app build tree."
+      },
+      {
+        "id": "fixture-data",
+        "patterns": [
+          "tests/data/*",
+          "tests/evidence/*",
+          "data/*",
+          "tests/*.mus",
+          "tests/*.musx",
+          "tests/*.xml",
+          "tests/*.json",
+          "tests/*.mnx"
+        ],
+        "category": "test-data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream fixtures and corpus data; no additional corpus execution in this issue.",
+        "provenance": "Source/provenance and data-license companions stay in the inventory."
+      },
+      {
+        "id": "tests",
+        "patterns": [
+          "tests/*"
+        ],
+        "category": "test",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream tests without enabling them in product CI.",
+        "provenance": "Existing dependency options keep upstream test targets disabled."
+      },
+      {
+        "id": "tools",
+        "patterns": [
+          "scripts/*",
+          "tools/*"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository development and generation tools.",
+        "provenance": "Tool ownership stays with its repository; generated outputs separately classified."
+      },
+      {
+        "id": "examples",
+        "patterns": [
+          "example_sources/*"
+        ],
+        "category": "example",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream examples as usage evidence.",
+        "provenance": "No automatic app feature or copied sample."
+      },
+      {
+        "id": "data",
+        "patterns": [
+          "resources/*",
+          "source_json/*"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain resource/generator inputs in their repository.",
+        "provenance": "Reader defaults or font-map inputs keep source provenance; not new app assets."
+      },
+      {
+        "id": "documentation",
+        "patterns": [
+          "README.md",
+          "MNX_GAPS.md",
+          "docs/*",
+          "research/*",
+          "audit/*",
+          "src/*/design-decisions.md"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain reference, research and audit documentation.",
+        "provenance": "Supports mapping; not a proposed app source."
+      },
+      {
+        "id": "implementation",
+        "patterns": [
+          "src/*"
+        ],
+        "category": "library-source",
+        "disposition": "dependency-implementation",
+        "use": "current",
+        "consumer": "finalerev-document",
+        "reason": "Retain library implementation behind its documented API.",
+        "provenance": "Actual pinned path and revision remain distinct from app adapters."
+      },
+      {
+        "id": "distribution-signature",
+        "patterns": [
+          "third_party/distfiles/freetype/freetype-2.14.1.tar.xz.sig"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain the FreeType distribution signature as source verification support.",
+        "provenance": "Detached upstream signature; the archive pin and license stay in cmake/dependencies.json."
+      }
+    ],
+    "musx": [
+      {
+        "id": "licenses",
+        "patterns": [
+          "LICENSE",
+          "OFL.txt",
+          "NOTICE.md",
+          "*/LICENSE",
+          "*/license.txt",
+          "*/LICENSE.*",
+          "*/NOTICE*",
+          "*License.txt",
+          "*.license",
+          "*/Licenses/*",
+          "*/SOURCE_LICENSE.md",
+          "*.LICENSE"
+        ],
+        "category": "license",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream notices and any data-specific licensing; app reuse does not replace these files.",
+        "provenance": "Exact repository/path retained; parent LICENSE is not asserted to override embedded notices."
+      },
+      {
+        "id": "gitlinks",
+        "patterns": [
+          "docs/doxygen-awesome-css"
+        ],
+        "category": "submodule",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain the parent Gitlink revision; recursive inventory is outside the six-repository boundary.",
+        "provenance": "Documentation submodule; provisioning may populate it, but its files are not parent tracked entries.",
+        "kind": "gitlink"
+      },
+      {
+        "id": "rapidxml",
+        "patterns": [
+          "third_party/rapidxml/*"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Optional upstream XML backend retained, not selected by the current adapter.",
+        "provenance": "third_party/rapidxml/license.txt; recorded directly because lock vendored list is not exhaustive."
+      },
+      {
+        "id": "encoding",
+        "patterns": [
+          "third_party/text_encoding/*"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-implementation",
+        "use": "current",
+        "consumer": "finalerev-document",
+        "reason": "Retain upstream encoding helper and embedded notice.",
+        "provenance": "Header attribution; conditional CoreFoundation implementation does not enter portable app headers."
+      },
+      {
+        "id": "music-theory",
+        "patterns": [
+          "src/music_theory/*"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-implementation",
+        "use": "current",
+        "consumer": "finalerev-document",
+        "reason": "Retain embedded music-theory implementation in its consumer.",
+        "provenance": "Header notice; do not copy into app."
+      },
+      {
+        "id": "musx-public",
+        "patterns": [
+          "src/musx/*.h",
+          "src/musx/dom/*.h",
+          "src/musx/factory/*.h",
+          "src/musx/xml/*.h",
+          "src/musx/util/*.h"
+        ],
+        "category": "public-header",
+        "disposition": "dependency-api",
+        "use": "current",
+        "consumer": "finalerev-document",
+        "reason": "Record/factory/XML APIs stay in musx; consumers reuse types rather than renaming them.",
+        "provenance": "musx namespaces preserved; only supported consumer entry points are recommended."
+      },
+      {
+        "id": "agent-config",
+        "patterns": [
+          ".agents/*",
+          ".claude/*",
+          "AGENTS.md",
+          "CLAUDE.md"
+        ],
+        "category": "agent-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository development instructions as support files.",
+        "provenance": "Not application functionality or authority over this repository."
+      },
+      {
+        "id": "ci",
+        "patterns": [
+          ".github/*"
+        ],
+        "category": "ci",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream CI/release workflows; do not import their job matrices.",
+        "provenance": "Imported repositories retain their own automation ownership."
+      },
+      {
+        "id": "editor-config",
+        "patterns": [
+          ".vscode_template/*",
+          ".clang-format",
+          ".clang-format-ignore",
+          ".gitignore",
+          ".gitattributes",
+          ".gitmodules",
+          ".git-blame-ignore-revs",
+          ".dockerignore"
+        ],
+        "category": "editor-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository/tool configuration.",
+        "provenance": "Support only; literal upstream paths are unchanged."
+      },
+      {
+        "id": "build",
+        "patterns": [
+          "CMakeLists.txt",
+          "build.cmake",
+          "cmake/*",
+          "*/CMakeLists.txt",
+          "Makefile",
+          "Dockerfile",
+          "Package.swift",
+          "release-manifest.json"
+        ],
+        "category": "build",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain build/provisioning metadata within its source repository.",
+        "provenance": "Pinned build inputs; no copied app build tree."
+      },
+      {
+        "id": "fixture-data",
+        "patterns": [
+          "tests/data/*",
+          "tests/evidence/*",
+          "data/*",
+          "tests/*.mus",
+          "tests/*.musx",
+          "tests/*.xml",
+          "tests/*.json",
+          "tests/*.mnx"
+        ],
+        "category": "test-data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream fixtures and corpus data; no additional corpus execution in this issue.",
+        "provenance": "Source/provenance and data-license companions stay in the inventory."
+      },
+      {
+        "id": "tests",
+        "patterns": [
+          "tests/*"
+        ],
+        "category": "test",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream tests without enabling them in product CI.",
+        "provenance": "Existing dependency options keep upstream test targets disabled."
+      },
+      {
+        "id": "tools",
+        "patterns": [
+          "scripts/*",
+          "tools/*"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository development and generation tools.",
+        "provenance": "Tool ownership stays with its repository; generated outputs separately classified."
+      },
+      {
+        "id": "examples",
+        "patterns": [
+          "example_sources/*"
+        ],
+        "category": "example",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream examples as usage evidence.",
+        "provenance": "No automatic app feature or copied sample."
+      },
+      {
+        "id": "data",
+        "patterns": [
+          "resources/*",
+          "source_json/*"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain resource/generator inputs in their repository.",
+        "provenance": "Reader defaults or font-map inputs keep source provenance; not new app assets."
+      },
+      {
+        "id": "documentation",
+        "patterns": [
+          "README.md",
+          "MNX_GAPS.md",
+          "docs/*",
+          "research/*",
+          "audit/*",
+          "src/*/design-decisions.md"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain reference, research and audit documentation.",
+        "provenance": "Supports mapping; not a proposed app source."
+      },
+      {
+        "id": "implementation",
+        "patterns": [
+          "src/*"
+        ],
+        "category": "library-source",
+        "disposition": "dependency-implementation",
+        "use": "current",
+        "consumer": "finalerev-document",
+        "reason": "Retain library implementation behind its documented API.",
+        "provenance": "Actual pinned path and revision remain distinct from app adapters."
+      }
+    ],
+    "finale_mus_reader": [
+      {
+        "id": "licenses",
+        "patterns": [
+          "LICENSE",
+          "OFL.txt",
+          "NOTICE.md",
+          "*/LICENSE",
+          "*/license.txt",
+          "*/LICENSE.*",
+          "*/NOTICE*",
+          "*License.txt",
+          "*.license",
+          "*/Licenses/*",
+          "*/SOURCE_LICENSE.md",
+          "*.LICENSE"
+        ],
+        "category": "license",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream notices and any data-specific licensing; app reuse does not replace these files.",
+        "provenance": "Exact repository/path retained; parent LICENSE is not asserted to override embedded notices."
+      },
+      {
+        "id": "gitlinks",
+        "patterns": [
+          "docs/doxygen-awesome-css"
+        ],
+        "category": "submodule",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain the parent Gitlink revision; recursive inventory is outside the six-repository boundary.",
+        "provenance": "Documentation submodule; provisioning may populate it, but its files are not parent tracked entries.",
+        "kind": "gitlink"
+      },
+      {
+        "id": "embedded-defaults",
+        "patterns": [
+          "src/defaults/embedded_default.cpp",
+          "src/defaults/embedded_default.h"
+        ],
+        "category": "generated",
+        "disposition": "dependency-implementation",
+        "use": "current",
+        "consumer": "finalerev-document",
+        "reason": "Embedded legacy import baseline retained in the reader.",
+        "provenance": "scripts/generate_embedded_defaults.py consumes resources/defaults/finale27-{macos,windows}-new-document-without-libraries.enigmaxml.gz; generated header records both input hashes."
+      },
+      {
+        "id": "blast",
+        "patterns": [
+          "third_party/blast/*"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-implementation",
+        "use": "current",
+        "consumer": "finalerev-document",
+        "reason": "Retain legacy decompressor in the reader.",
+        "provenance": "blast.c embedded notice and dependency lock vendored boundary."
+      },
+      {
+        "id": "reader-api",
+        "patterns": [
+          "include/finale_mus_reader/reader.h"
+        ],
+        "category": "public-header",
+        "disposition": "dependency-api",
+        "use": "current",
+        "consumer": "finalerev-document",
+        "reason": "Legacy MUS recognition and Reader entry point.",
+        "provenance": "finale_mus_reader::Reader; internals remain reader-owned."
+      },
+      {
+        "id": "agent-config",
+        "patterns": [
+          ".agents/*",
+          ".claude/*",
+          "AGENTS.md",
+          "CLAUDE.md"
+        ],
+        "category": "agent-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository development instructions as support files.",
+        "provenance": "Not application functionality or authority over this repository."
+      },
+      {
+        "id": "ci",
+        "patterns": [
+          ".github/*"
+        ],
+        "category": "ci",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream CI/release workflows; do not import their job matrices.",
+        "provenance": "Imported repositories retain their own automation ownership."
+      },
+      {
+        "id": "editor-config",
+        "patterns": [
+          ".vscode_template/*",
+          ".clang-format",
+          ".clang-format-ignore",
+          ".gitignore",
+          ".gitattributes",
+          ".gitmodules",
+          ".git-blame-ignore-revs",
+          ".dockerignore"
+        ],
+        "category": "editor-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository/tool configuration.",
+        "provenance": "Support only; literal upstream paths are unchanged."
+      },
+      {
+        "id": "build",
+        "patterns": [
+          "CMakeLists.txt",
+          "build.cmake",
+          "cmake/*",
+          "*/CMakeLists.txt",
+          "Makefile",
+          "Dockerfile",
+          "Package.swift",
+          "release-manifest.json"
+        ],
+        "category": "build",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain build/provisioning metadata within its source repository.",
+        "provenance": "Pinned build inputs; no copied app build tree."
+      },
+      {
+        "id": "fixture-data",
+        "patterns": [
+          "tests/data/*",
+          "tests/evidence/*",
+          "data/*",
+          "tests/*.mus",
+          "tests/*.musx",
+          "tests/*.xml",
+          "tests/*.json",
+          "tests/*.mnx"
+        ],
+        "category": "test-data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream fixtures and corpus data; no additional corpus execution in this issue.",
+        "provenance": "Source/provenance and data-license companions stay in the inventory."
+      },
+      {
+        "id": "tests",
+        "patterns": [
+          "tests/*"
+        ],
+        "category": "test",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream tests without enabling them in product CI.",
+        "provenance": "Existing dependency options keep upstream test targets disabled."
+      },
+      {
+        "id": "tools",
+        "patterns": [
+          "scripts/*",
+          "tools/*"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository development and generation tools.",
+        "provenance": "Tool ownership stays with its repository; generated outputs separately classified."
+      },
+      {
+        "id": "examples",
+        "patterns": [
+          "example_sources/*"
+        ],
+        "category": "example",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream examples as usage evidence.",
+        "provenance": "No automatic app feature or copied sample."
+      },
+      {
+        "id": "data",
+        "patterns": [
+          "resources/*",
+          "source_json/*"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain resource/generator inputs in their repository.",
+        "provenance": "Reader defaults or font-map inputs keep source provenance; not new app assets."
+      },
+      {
+        "id": "documentation",
+        "patterns": [
+          "README.md",
+          "MNX_GAPS.md",
+          "docs/*",
+          "research/*",
+          "audit/*",
+          "src/*/design-decisions.md"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain reference, research and audit documentation.",
+        "provenance": "Supports mapping; not a proposed app source."
+      },
+      {
+        "id": "implementation",
+        "patterns": [
+          "src/*"
+        ],
+        "category": "library-source",
+        "disposition": "dependency-implementation",
+        "use": "current",
+        "consumer": "finalerev-document",
+        "reason": "Retain library implementation behind its documented API.",
+        "provenance": "Actual pinned path and revision remain distinct from app adapters."
+      }
+    ],
+    "mnxdom": [
+      {
+        "id": "licenses",
+        "patterns": [
+          "LICENSE",
+          "OFL.txt",
+          "NOTICE.md",
+          "*/LICENSE",
+          "*/license.txt",
+          "*/LICENSE.*",
+          "*/NOTICE*",
+          "*License.txt",
+          "*.license",
+          "*/Licenses/*",
+          "*/SOURCE_LICENSE.md",
+          "*.LICENSE"
+        ],
+        "category": "license",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream notices and any data-specific licensing; app reuse does not replace these files.",
+        "provenance": "Exact repository/path retained; parent LICENSE is not asserted to override embedded notices."
+      },
+      {
+        "id": "gitlinks",
+        "patterns": [
+          "docs/doxygen-awesome-css"
+        ],
+        "category": "submodule",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain the parent Gitlink revision; recursive inventory is outside the six-repository boundary.",
+        "provenance": "Documentation submodule; provisioning may populate it, but its files are not parent tracked entries.",
+        "kind": "gitlink"
+      },
+      {
+        "id": "stray",
+        "patterns": [
+          "src/Testing/Temporary/CTestCostData.txt"
+        ],
+        "category": "stray-artifact",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Tracked upstream test-run residue retained only as inventory evidence.",
+        "provenance": "No application or runtime role."
+      },
+      {
+        "id": "schema-data",
+        "patterns": [
+          "third_party/w3c-mnx/*"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-implementation",
+        "use": "transitive",
+        "consumer": "denigma",
+        "reason": "Vendored schema/examples retained; recursion beyond the tracked snapshot is out of scope.",
+        "provenance": "Snapshot provenance/notice files remain attributed to W3C MNX."
+      },
+      {
+        "id": "music-theory",
+        "patterns": [
+          "src/music_theory/*"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-implementation",
+        "use": "transitive",
+        "consumer": "denigma",
+        "reason": "Retain embedded music-theory helper in MNX consumer.",
+        "provenance": "Header attribution retained."
+      },
+      {
+        "id": "mnx-api",
+        "patterns": [
+          "src/*.h"
+        ],
+        "category": "public-header",
+        "disposition": "dependency-api",
+        "use": "transitive",
+        "consumer": "denigma",
+        "reason": "MNX models and validation are format-specific; no application subsystem implied.",
+        "provenance": "mnx::Document and mnx::validation remain upstream."
+      },
+      {
+        "id": "agent-config",
+        "patterns": [
+          ".agents/*",
+          ".claude/*",
+          "AGENTS.md",
+          "CLAUDE.md"
+        ],
+        "category": "agent-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository development instructions as support files.",
+        "provenance": "Not application functionality or authority over this repository."
+      },
+      {
+        "id": "ci",
+        "patterns": [
+          ".github/*"
+        ],
+        "category": "ci",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream CI/release workflows; do not import their job matrices.",
+        "provenance": "Imported repositories retain their own automation ownership."
+      },
+      {
+        "id": "editor-config",
+        "patterns": [
+          ".vscode_template/*",
+          ".clang-format",
+          ".clang-format-ignore",
+          ".gitignore",
+          ".gitattributes",
+          ".gitmodules",
+          ".git-blame-ignore-revs",
+          ".dockerignore"
+        ],
+        "category": "editor-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository/tool configuration.",
+        "provenance": "Support only; literal upstream paths are unchanged."
+      },
+      {
+        "id": "build",
+        "patterns": [
+          "CMakeLists.txt",
+          "build.cmake",
+          "cmake/*",
+          "*/CMakeLists.txt",
+          "Makefile",
+          "Dockerfile",
+          "Package.swift",
+          "release-manifest.json"
+        ],
+        "category": "build",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain build/provisioning metadata within its source repository.",
+        "provenance": "Pinned build inputs; no copied app build tree."
+      },
+      {
+        "id": "fixture-data",
+        "patterns": [
+          "tests/data/*",
+          "tests/evidence/*",
+          "data/*",
+          "tests/*.mus",
+          "tests/*.musx",
+          "tests/*.xml",
+          "tests/*.json",
+          "tests/*.mnx"
+        ],
+        "category": "test-data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream fixtures and corpus data; no additional corpus execution in this issue.",
+        "provenance": "Source/provenance and data-license companions stay in the inventory."
+      },
+      {
+        "id": "tests",
+        "patterns": [
+          "tests/*"
+        ],
+        "category": "test",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream tests without enabling them in product CI.",
+        "provenance": "Existing dependency options keep upstream test targets disabled."
+      },
+      {
+        "id": "tools",
+        "patterns": [
+          "scripts/*",
+          "tools/*"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository development and generation tools.",
+        "provenance": "Tool ownership stays with its repository; generated outputs separately classified."
+      },
+      {
+        "id": "examples",
+        "patterns": [
+          "example_sources/*"
+        ],
+        "category": "example",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream examples as usage evidence.",
+        "provenance": "No automatic app feature or copied sample."
+      },
+      {
+        "id": "data",
+        "patterns": [
+          "resources/*",
+          "source_json/*"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain resource/generator inputs in their repository.",
+        "provenance": "Reader defaults or font-map inputs keep source provenance; not new app assets."
+      },
+      {
+        "id": "documentation",
+        "patterns": [
+          "README.md",
+          "MNX_GAPS.md",
+          "docs/*",
+          "research/*",
+          "audit/*",
+          "src/*/design-decisions.md"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain reference, research and audit documentation.",
+        "provenance": "Supports mapping; not a proposed app source."
+      },
+      {
+        "id": "implementation",
+        "patterns": [
+          "src/*"
+        ],
+        "category": "library-source",
+        "disposition": "dependency-implementation",
+        "use": "transitive",
+        "consumer": "denigma",
+        "reason": "Retain library implementation behind its documented API.",
+        "provenance": "Actual pinned path and revision remain distinct from app adapters."
+      }
+    ],
+    "smufl_mapping": [
+      {
+        "id": "licenses",
+        "patterns": [
+          "LICENSE",
+          "OFL.txt",
+          "NOTICE.md",
+          "*/LICENSE",
+          "*/license.txt",
+          "*/LICENSE.*",
+          "*/NOTICE*",
+          "*License.txt",
+          "*.license",
+          "*/Licenses/*",
+          "*/SOURCE_LICENSE.md",
+          "*.LICENSE"
+        ],
+        "category": "license",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream notices and any data-specific licensing; app reuse does not replace these files.",
+        "provenance": "Exact repository/path retained; parent LICENSE is not asserted to override embedded notices."
+      },
+      {
+        "id": "gitlinks",
+        "patterns": [
+          "docs/doxygen-awesome-css"
+        ],
+        "category": "submodule",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain the parent Gitlink revision; recursive inventory is outside the six-repository boundary.",
+        "provenance": "Documentation submodule; provisioning may populate it, but its files are not parent tracked entries.",
+        "kind": "gitlink"
+      },
+      {
+        "id": "generated-maps",
+        "patterns": [
+          "src/detail/glyphnames_*",
+          "src/detail/legacy/*",
+          "src/detail/smufl_fonts.h"
+        ],
+        "category": "generated",
+        "disposition": "dependency-implementation",
+        "use": "proposed",
+        "consumer": "finalerev-layout",
+        "reason": "Use checked-in glyph maps; do not regenerate or copy for app layout.",
+        "provenance": "cmake/GenerateSmuflMaps.cmake, GenerateLegacyMaps.cmake, tools/ and source_json/; NOTICE.md/OFL.txt retain data provenance."
+      },
+      {
+        "id": "mapping-api",
+        "patterns": [
+          "src/smufl_mapping.h"
+        ],
+        "category": "public-header",
+        "disposition": "dependency-api",
+        "use": "proposed",
+        "consumer": "finalerev-layout",
+        "reason": "Glyph mapping interface for layout and Denigma classification.",
+        "provenance": "smufl_mapping namespace retained."
+      },
+      {
+        "id": "agent-config",
+        "patterns": [
+          ".agents/*",
+          ".claude/*",
+          "AGENTS.md",
+          "CLAUDE.md"
+        ],
+        "category": "agent-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository development instructions as support files.",
+        "provenance": "Not application functionality or authority over this repository."
+      },
+      {
+        "id": "ci",
+        "patterns": [
+          ".github/*"
+        ],
+        "category": "ci",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream CI/release workflows; do not import their job matrices.",
+        "provenance": "Imported repositories retain their own automation ownership."
+      },
+      {
+        "id": "editor-config",
+        "patterns": [
+          ".vscode_template/*",
+          ".clang-format",
+          ".clang-format-ignore",
+          ".gitignore",
+          ".gitattributes",
+          ".gitmodules",
+          ".git-blame-ignore-revs",
+          ".dockerignore"
+        ],
+        "category": "editor-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository/tool configuration.",
+        "provenance": "Support only; literal upstream paths are unchanged."
+      },
+      {
+        "id": "build",
+        "patterns": [
+          "CMakeLists.txt",
+          "build.cmake",
+          "cmake/*",
+          "*/CMakeLists.txt",
+          "Makefile",
+          "Dockerfile",
+          "Package.swift",
+          "release-manifest.json"
+        ],
+        "category": "build",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain build/provisioning metadata within its source repository.",
+        "provenance": "Pinned build inputs; no copied app build tree."
+      },
+      {
+        "id": "fixture-data",
+        "patterns": [
+          "tests/data/*",
+          "tests/evidence/*",
+          "data/*",
+          "tests/*.mus",
+          "tests/*.musx",
+          "tests/*.xml",
+          "tests/*.json",
+          "tests/*.mnx"
+        ],
+        "category": "test-data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream fixtures and corpus data; no additional corpus execution in this issue.",
+        "provenance": "Source/provenance and data-license companions stay in the inventory."
+      },
+      {
+        "id": "tests",
+        "patterns": [
+          "tests/*"
+        ],
+        "category": "test",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream tests without enabling them in product CI.",
+        "provenance": "Existing dependency options keep upstream test targets disabled."
+      },
+      {
+        "id": "tools",
+        "patterns": [
+          "scripts/*",
+          "tools/*"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository development and generation tools.",
+        "provenance": "Tool ownership stays with its repository; generated outputs separately classified."
+      },
+      {
+        "id": "examples",
+        "patterns": [
+          "example_sources/*"
+        ],
+        "category": "example",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream examples as usage evidence.",
+        "provenance": "No automatic app feature or copied sample."
+      },
+      {
+        "id": "data",
+        "patterns": [
+          "resources/*",
+          "source_json/*"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain resource/generator inputs in their repository.",
+        "provenance": "Reader defaults or font-map inputs keep source provenance; not new app assets."
+      },
+      {
+        "id": "documentation",
+        "patterns": [
+          "README.md",
+          "MNX_GAPS.md",
+          "docs/*",
+          "research/*",
+          "audit/*",
+          "src/*/design-decisions.md"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain reference, research and audit documentation.",
+        "provenance": "Supports mapping; not a proposed app source."
+      },
+      {
+        "id": "implementation",
+        "patterns": [
+          "src/*"
+        ],
+        "category": "library-source",
+        "disposition": "dependency-implementation",
+        "use": "transitive",
+        "consumer": "finalerev-layout",
+        "reason": "Retain library implementation behind its documented API.",
+        "provenance": "Actual pinned path and revision remain distinct from app adapters."
+      }
+    ],
+    "mx": [
+      {
+        "id": "licenses",
+        "patterns": [
+          "LICENSE",
+          "OFL.txt",
+          "NOTICE.md",
+          "*/LICENSE",
+          "*/license.txt",
+          "*/LICENSE.*",
+          "*/NOTICE*",
+          "*License.txt",
+          "*.license",
+          "*/Licenses/*",
+          "*/SOURCE_LICENSE.md",
+          "*.LICENSE"
+        ],
+        "category": "license",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream notices and any data-specific licensing; app reuse does not replace these files.",
+        "provenance": "Exact repository/path retained; parent LICENSE is not asserted to override embedded notices."
+      },
+      {
+        "id": "gitlinks",
+        "patterns": [
+          "docs/doxygen-awesome-css"
+        ],
+        "category": "submodule",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain the parent Gitlink revision; recursive inventory is outside the six-repository boundary.",
+        "provenance": "Documentation submodule; provisioning may populate it, but its files are not parent tracked entries.",
+        "kind": "gitlink"
+      },
+      {
+        "id": "generated-core",
+        "patterns": [
+          "src/private/mx/core/generated/*"
+        ],
+        "category": "generated",
+        "disposition": "dependency-implementation",
+        "use": "transitive",
+        "consumer": "denigma",
+        "reason": "Compiled generated MusicXML typed model retained in mx.",
+        "provenance": "gen/cpp/config.toml -> docs/musicxml-4.0-ed15c23.xsd -> src/private/mx/core/generated; adjacent runtime is handwritten."
+      },
+      {
+        "id": "vendored-tests",
+        "patterns": [
+          "gen/test/go/vendor/*",
+          "src/private/cpul/*"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retained upstream test support, not app source.",
+        "provenance": "Nested licenses and upstream test fixture provenance retained."
+      },
+      {
+        "id": "vendored-xml",
+        "patterns": [
+          "src/private/pugixml/*"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-implementation",
+        "use": "none",
+        "consumer": "upstream",
+        "reason": "Alternate bundled XML implementation; application config uses its shared pugixml target.",
+        "provenance": "pugixml attribution in pugixml.hpp and docs/Licenses retained."
+      },
+      {
+        "id": "generated-test-models",
+        "patterns": [
+          "gen/test/c/mx/*",
+          "gen/test/go/mx/*"
+        ],
+        "category": "generated",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Generated C and Go models used only by upstream generator tests.",
+        "provenance": "gen/test/{c,go}/config.toml emits mx/ from docs/musicxml-3.1-8bbe8e5.xsd; C additionally consumes sounds-3.1-8bbe8e5.xml."
+      },
+      {
+        "id": "generator-tests",
+        "patterns": [
+          "gen/test/*"
+        ],
+        "category": "test",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Generator test harness/templates/golden outputs retained upstream.",
+        "provenance": "gen/test language-specific configs identify generated test outputs; not application sources."
+      },
+      {
+        "id": "generator",
+        "patterns": [
+          "gen/*"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Language-neutral schema generator and target templates retained upstream.",
+        "provenance": "gen/__main__.py, gen/cpp/config.toml and gen/DESIGN.md establish generator ownership."
+      },
+      {
+        "id": "public-api",
+        "patterns": [
+          "src/include/mx/api/*"
+        ],
+        "category": "public-header",
+        "disposition": "dependency-api",
+        "use": "transitive",
+        "consumer": "denigma",
+        "reason": "Supported MusicXML API used by Denigma; remains distinct from app session.",
+        "provenance": "mx::api headers, not generated mx::core internals."
+      },
+      {
+        "id": "mx-tests",
+        "patterns": [
+          "src/private/mxtest/*"
+        ],
+        "category": "test",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Upstream unit/roundtrip support; no app file mapping.",
+        "provenance": "Tracked entries only; configure-generated PathRoot.h is absent from the pinned tree."
+      },
+      {
+        "id": "agent-config",
+        "patterns": [
+          ".agents/*",
+          ".claude/*",
+          "AGENTS.md",
+          "CLAUDE.md"
+        ],
+        "category": "agent-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository development instructions as support files.",
+        "provenance": "Not application functionality or authority over this repository."
+      },
+      {
+        "id": "ci",
+        "patterns": [
+          ".github/*"
+        ],
+        "category": "ci",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream CI/release workflows; do not import their job matrices.",
+        "provenance": "Imported repositories retain their own automation ownership."
+      },
+      {
+        "id": "editor-config",
+        "patterns": [
+          ".vscode_template/*",
+          ".clang-format",
+          ".clang-format-ignore",
+          ".gitignore",
+          ".gitattributes",
+          ".gitmodules",
+          ".git-blame-ignore-revs",
+          ".dockerignore"
+        ],
+        "category": "editor-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository/tool configuration.",
+        "provenance": "Support only; literal upstream paths are unchanged."
+      },
+      {
+        "id": "build",
+        "patterns": [
+          "CMakeLists.txt",
+          "build.cmake",
+          "cmake/*",
+          "*/CMakeLists.txt",
+          "Makefile",
+          "Dockerfile",
+          "Package.swift",
+          "release-manifest.json"
+        ],
+        "category": "build",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain build/provisioning metadata within its source repository.",
+        "provenance": "Pinned build inputs; no copied app build tree."
+      },
+      {
+        "id": "fixture-data",
+        "patterns": [
+          "tests/data/*",
+          "tests/evidence/*",
+          "data/*",
+          "tests/*.mus",
+          "tests/*.musx",
+          "tests/*.xml",
+          "tests/*.json",
+          "tests/*.mnx"
+        ],
+        "category": "test-data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream fixtures and corpus data; no additional corpus execution in this issue.",
+        "provenance": "Source/provenance and data-license companions stay in the inventory."
+      },
+      {
+        "id": "tests",
+        "patterns": [
+          "tests/*"
+        ],
+        "category": "test",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream tests without enabling them in product CI.",
+        "provenance": "Existing dependency options keep upstream test targets disabled."
+      },
+      {
+        "id": "tools",
+        "patterns": [
+          "scripts/*",
+          "tools/*"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain repository development and generation tools.",
+        "provenance": "Tool ownership stays with its repository; generated outputs separately classified."
+      },
+      {
+        "id": "examples",
+        "patterns": [
+          "example_sources/*"
+        ],
+        "category": "example",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain upstream examples as usage evidence.",
+        "provenance": "No automatic app feature or copied sample."
+      },
+      {
+        "id": "data",
+        "patterns": [
+          "resources/*",
+          "source_json/*"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain resource/generator inputs in their repository.",
+        "provenance": "Reader defaults or font-map inputs keep source provenance; not new app assets."
+      },
+      {
+        "id": "schema-inputs",
+        "patterns": [
+          "docs/*.xsd",
+          "docs/sounds-*.xml"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "MusicXML schema and sound inputs retained for upstream generation.",
+        "provenance": "Versioned generator configs reference these files; docs/Licenses retains MusicXML/SMuFL notices."
+      },
+      {
+        "id": "documentation",
+        "patterns": [
+          "README.md",
+          "MNX_GAPS.md",
+          "docs/*",
+          "research/*",
+          "audit/*",
+          "src/*/design-decisions.md"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none",
+        "reason": "Retain reference, research and audit documentation.",
+        "provenance": "Supports mapping; not a proposed app source."
+      },
+      {
+        "id": "implementation",
+        "patterns": [
+          "src/*"
+        ],
+        "category": "library-source",
+        "disposition": "dependency-implementation",
+        "use": "transitive",
+        "consumer": "denigma",
+        "reason": "Retain library implementation behind its documented API.",
+        "provenance": "Actual pinned path and revision remain distinct from app adapters."
+      }
+    ]
+  },
+  "migration": [
+    "Move document/import files and update includes/target naming, preserving MusicDocumentTests and import fixtures.",
+    "Extract macOS main, lifecycle, windows and command routing into a UI library and small executable.",
+    "Prove musx mutation/undo and source-preserving save/reopen before committing a native writer API; document/save is explicitly deferred with no placeholder file.",
+    "Implement portable layout/display lists and native metric/drawing adapters with controlled font fixtures.",
+    "Implement portable performance/settings and AU auditioning; investigate NotePerformer compatibility without promising it.",
+    "Expose the four pinned Denigma export adapters with format-specific fidelity tests; retain mx/MNX model identities.",
+    "Prototype Windows framework/resources, then implement its separate UI/backend library against the same portable interfaces."
+  ],
+  "enumerations": {
+    "category": [
+      "library-source",
+      "public-header",
+      "build",
+      "test",
+      "test-data",
+      "tool",
+      "generated",
+      "vendored",
+      "data",
+      "example",
+      "documentation",
+      "license",
+      "ci",
+      "editor-config",
+      "agent-config",
+      "submodule",
+      "stray-artifact"
+    ],
+    "disposition": [
+      "dependency-api",
+      "dependency-implementation",
+      "dependency-support",
+      "not-provisioned"
+    ],
+    "use": [
+      "current",
+      "proposed",
+      "transitive",
+      "none"
+    ],
+    "finaleDisposition": [
+      "mapped",
+      "dependency-reuse",
+      "research-support",
+      "deferred",
+      "excluded",
+      "unknown"
+    ]
+  },
+  "supportingEvidence": [
+    {
+      "path": "docs/source-files/unplaced-data.md",
+      "disposition": "unknown",
+      "objects": 993,
+      "metadataSymbols": 942,
+      "reason": "Keep original unplaced-data ownership uncertainty; not additional recovered source files."
+    },
+    {
+      "path": "docs/source-files/record-layouts.md",
+      "disposition": "research-support",
+      "reason": "Observed binary layouts inform format analysis, not app ABI or source ownership."
+    },
+    {
+      "path": "docs/source-files/objective-c-classes.md",
+      "disposition": "research-support",
+      "reason": "Class relationships and selectors inform platform responsibilities, not original directories."
+    }
+  ]
+}
