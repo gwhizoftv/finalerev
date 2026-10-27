@@ -16,14 +16,14 @@ limit and the diagnostics. No save, editor, engraving or playback is provided.
 
 ## Source boundaries
 
-- `app/core/Document.{h,cpp}` owns session identity, title, read-only input and
+- `app/core/MusicDocument.{h,cpp}` owns session identity, title, read-only input and
   the public portable boundary. No platform types or upstream headers are public.
 - `app/integration/MusxImport.{h,cpp}` confines the pinned parser/reader APIs,
   starter construction and summary extraction. Global musxdom logger capture
   is serialized and restored after both success and failure.
-- `app/macos/main.mm` and `Info.plist.in` provide the AppKit welcome window,
+- `app/macos/FinaleAppDelegate.mm` and `Info.plist.in` provide the AppKit welcome window,
   native panels, menus and document windows. Cancel creates no session.
-- `tests/DocumentTests.cpp` exercises the same layer headlessly with synthetic
+- `tests/MusicDocumentTests.cpp` exercises the same layer headlessly with synthetic
   MUSX/FTMX, the licensed legacy fixture, source retention, invalid inputs and
   starter defaults/identities. An optional existing issue-12 fixture checks 341
   entries and entry 129 against the retained evaluation evidence.
@@ -32,6 +32,29 @@ limit and the diagnostics. No save, editor, engraving or playback is provided.
   `scripts/test_app_dependencies.py` checks ownership/provisioning safeguards.
 - `.github/workflows/core.yml` builds and tests the same core on Apple Clang
   and MSVC. The historical issue-46 manifest, harness and evidence are unchanged.
+
+### Finale source naming
+
+Use recovered Finale component names when our source has corresponding
+responsibilities, and keep its class name consistent with the filename. Use
+`.cpp` for portable C++ and `.mm` for Objective-C++; the directory boundaries
+remain ours. Keep descriptive names for integration adapters specific to our
+chosen libraries. Extend this mapping as functionality is implemented.
+
+| Our source | Recovered Finale reference | Current correspondence |
+| --- | --- | --- |
+| `app/core/MusicDocument.{h,cpp}` | [MusicDocument.mm](source-files/063-MusicDocument.mm.md) | Partial: owns the in-memory score session and Open/New operations. Our class is portable C++; Finale's Objective-C++ document also has window, save, undo and printing methods. |
+| `app/macos/FinaleAppDelegate.mm` | [FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) | Application launch, reopen and file-open callbacks. Our small implementation also contains `main`, menus, the welcome window and score windows. |
+| `app/integration/MusxImport.{h,cpp}` | No direct counterpart | Adapter for Denigma, musxdom and the legacy reader; retains its integration-specific name. |
+
+The Mac file currently also covers parts of
+[FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md),
+[MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) and
+[FinaleLaunchDialog.cpp](source-files/471-FinaleLaunchDialog.cpp.md). These
+remain together until their implementation warrants separate files. Matching
+names indicate responsibility mappings, not recovered implementations or
+complete feature coverage. The original directory tree is not established by
+the [source-file analysis](SOURCE-FILES.md#limits).
 
 ## Private repository inventory
 

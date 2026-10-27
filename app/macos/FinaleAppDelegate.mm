@@ -1,6 +1,6 @@
 #import <AppKit/AppKit.h>
 #import <UniformTypeIdentifiers/UniformTypeIdentifiers.h>
-#include "Document.h"
+#include "MusicDocument.h"
 #include <iostream>
 #include <sstream>
 
@@ -9,13 +9,13 @@ static NSString *text(const std::string& value) {
 }
 
 @interface ScoreWindow : NSWindowController <NSWindowDelegate> {
-    std::shared_ptr<const finalerev::Document> _document;
+    std::shared_ptr<const finalerev::MusicDocument> _document;
 }
-- (instancetype)initWithDocument:(std::shared_ptr<const finalerev::Document>)document;
+- (instancetype)initWithDocument:(std::shared_ptr<const finalerev::MusicDocument>)document;
 @end
 
 @implementation ScoreWindow
-- (instancetype)initWithDocument:(std::shared_ptr<const finalerev::Document>)document {
+- (instancetype)initWithDocument:(std::shared_ptr<const finalerev::MusicDocument>)document {
     NSWindow *window = [[NSWindow alloc] initWithContentRect:NSMakeRect(0, 0, 640, 420)
         styleMask:NSWindowStyleMaskTitled | NSWindowStyleMaskClosable | NSWindowStyleMaskMiniaturizable | NSWindowStyleMaskResizable
         backing:NSBackingStoreBuffered defer:NO];
@@ -61,14 +61,14 @@ static NSString *text(const std::string& value) {
 }
 @end
 
-@interface AppDelegate : NSObject <NSApplicationDelegate>
+@interface FinaleAppDelegate : NSObject <NSApplicationDelegate>
 @property(strong) NSWindow *welcome;
 @property(strong) NSMutableArray<ScoreWindow *> *documents;
 - (void)openDocument:(id)sender;
 - (void)newDocument:(id)sender;
 @end
 
-@implementation AppDelegate
+@implementation FinaleAppDelegate
 - (void)showError:(const std::exception&)error {
     NSAlert *alert = [[NSAlert alloc] init];
     alert.messageText = @"Could not open the score";
@@ -76,7 +76,7 @@ static NSString *text(const std::string& value) {
     [alert addButtonWithTitle:@"OK"];
     [alert runModal];
 }
-- (void)showDocument:(std::shared_ptr<const finalerev::Document>)document {
+- (void)showDocument:(std::shared_ptr<const finalerev::MusicDocument>)document {
     ScoreWindow *controller = [[ScoreWindow alloc] initWithDocument:std::move(document)];
     [self.documents addObject:controller];
     [controller showWindow:self];
@@ -84,7 +84,7 @@ static NSString *text(const std::string& value) {
 }
 - (void)openPath:(NSString *)path {
     try {
-        [self showDocument:finalerev::Document::open(std::filesystem::path(path.fileSystemRepresentation))];
+        [self showDocument:finalerev::MusicDocument::open(std::filesystem::path(path.fileSystemRepresentation))];
     } catch (const std::exception& error) {
         [self showError:error];
     }
@@ -114,7 +114,7 @@ static NSString *text(const std::string& value) {
     dialog.window.initialFirstResponder = title;
     if ([dialog runModal] != NSAlertFirstButtonReturn) return;
     try {
-        [self showDocument:finalerev::Document::create(title.stringValue.UTF8String ?: "")];
+        [self showDocument:finalerev::MusicDocument::create(title.stringValue.UTF8String ?: "")];
     } catch (const std::exception& error) {
         [self showError:error];
     }
@@ -188,7 +188,7 @@ int main(int argc, const char *argv[]) {
         // A direct binary smoke check uses exactly the same document layer as UI Open.
         if (argc == 3 && std::string_view(argv[1]) == "--inspect") {
             try {
-                auto document = finalerev::Document::open(argv[2]);
+                auto document = finalerev::MusicDocument::open(argv[2]);
                 const auto& s = document->summary();
                 std::cout << document->title() << ": " << s.staffIds.size() << " staves, "
                     << s.measureIds.size() << " measures, " << s.entryIds.size() << " entries; "
@@ -202,7 +202,7 @@ int main(int argc, const char *argv[]) {
         }
         NSApplication *app = [NSApplication sharedApplication];
         [app setActivationPolicy:NSApplicationActivationPolicyRegular];
-        AppDelegate *delegate = [[AppDelegate alloc] init];
+        FinaleAppDelegate *delegate = [[FinaleAppDelegate alloc] init];
         app.delegate = delegate;
         [app run];
     }

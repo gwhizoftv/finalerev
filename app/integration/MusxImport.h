@@ -1,5 +1,5 @@
 #pragma once
-#include "Document.h"
+#include "MusicDocument.h"
 #include <span>
 
 namespace finalerev::integration {
