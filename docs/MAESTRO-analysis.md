@@ -39,9 +39,10 @@ Only tools already used by this repository were run:
 - Maestro's own headless `maestro-script` CLI, run on a copy of the stock
   Tutorial 2a fixture to produce a Maestro-written `.musx`.
 
-An REA/Ghidra import of the arm64 slice was started with a snapshot
-(`rea inspect --provider ghidra --snapshot`); its results are not part of this
-document.
+An REA/Ghidra import of the arm64 slice (`rea inspect --provider ghidra
+--snapshot`) timed out after 30 minutes. A persistent Ghidra project for the
+slice now exists ([TOOLING.md](TOOLING.md#persistent-maestro-project)). Its
+analysis is not yet used in this document.
 
 Evidence is kept outside Git in `$FINALEREV_WORK/maestro/` (default
 `~/.local/share/finalerev/work/maestro/`): the analysis copy, the disassembly,
@@ -191,5 +192,6 @@ gzip.
    the oracle procedure in [PROCESS-RESULTS.md](PROCESS-RESULTS.md).
 2. Use `maestro-script eval` with `finale.*` as an independent cross-check of
    [ENIGMAXML-FIELDS.md](ENIGMAXML-FIELDS.md).
-3. Once the Ghidra snapshot completes, decompile `FinaleEnigmaWriter.write` to
-   record the order in which it writes records.
+3. Decompile `FinaleEnigmaWriter.write` from the persistent Ghidra project
+   ([TOOLING.md](TOOLING.md#persistent-maestro-project)) to record the order in
+   which it writes records.

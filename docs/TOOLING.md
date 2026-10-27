@@ -275,6 +275,85 @@ test -s "$verification/create.json" || exit 1
 test -s "$verification/verify.json" || exit 1
 ```
 
+### Persistent Maestro project
+
+Issue 47 keeps a second project for Maestro 0.9.116's arm64 slice
+([MAESTRO-analysis.md](MAESTRO-analysis.md)). REA's own import of that slice
+stopped at its 30-minute startup deadline, and each REA command would repeat it,
+so later decompiles reopen this project instead. The project is
+`$FINALEREV_WORK/ghidra/Maestro-0.9.116-arm64.gpr` with its `.rep/`, opened
+through the same `ghidra` symlink as above; the program is
+`/Maestro-0.9.116-arm64`. The slice was made with `lipo -thin arm64` from
+`/Applications/Maestrocopy.app/Contents/MacOS/Maestro`; the bundle is only read.
+
+`MaestroWorkspace.java` checks the program's stored SHA-256, architecture and
+completed analysis, then requires a function at each anchor with its original
+Swift symbol or a demangled name naming the method:
+`FinaleImport.decodeScoreDat(_:)` at `0x10040c1fc` and
+`FinaleExport.archive(enigmaXML:score:)` at `0x10039b3dc`. It bookmarks the
+first anchor, and the read-only reopen must find that bookmark. The default
+headless heap is 2 GB; this import used 16 GB. All analyzers stayed enabled.
+
+```bash
+# Run from the repository root, in bash.
+eval "$(scripts/finale-env.sh --exports)"
+maestro_slice="$FINALEREV_WORK/maestro/Maestro-0.9.116-arm64"
+printf '%s  %s\n' \
+  c59742334057e9e07be8593a9b2a19fac60af43281d681615a7efe56d3c687b6 /Applications/Maestrocopy.app/Contents/MacOS/Maestro \
+  a00700b0498dd1418030ffe4d5f12d9a0f2d4714c77881e9a8cea194e79700ff "$maestro_slice" \
+  | shasum -a 256 -c - || exit 1
+ghidra_alias="$HOME/Library/Application Support/finalerev/ghidra"
+[ "$ghidra_alias" -ef "$FINALEREV_WORK/ghidra" ] || exit 1
+verification="$(mktemp -d "$FINALEREV_WORK/ghidra/maestro-verification-XXXXXX")"
+export GHIDRA_HEADLESS_MAXMEM=16G
+if [ -f "$ghidra_alias/Maestro-0.9.116-arm64.gpr" ]; then
+  set -- -process Maestro-0.9.116-arm64 -noanalysis
+else
+  set -- -import "$maestro_slice" -analysisTimeoutPerFile 14400
+fi
+"$GHIDRA_INSTALL_DIR/support/analyzeHeadless" "$ghidra_alias" Maestro-0.9.116-arm64 \
+  "$@" -scriptPath "$PWD/scripts" -postScript MaestroWorkspace.java create "$verification/create.json" \
+  >"$verification/create.log" 2>&1 || exit 1
+test -s "$verification/create.json" || exit 1
+"$GHIDRA_INSTALL_DIR/support/analyzeHeadless" "$ghidra_alias" Maestro-0.9.116-arm64 \
+  -process Maestro-0.9.116-arm64 -noanalysis -readOnly -scriptPath "$PWD/scripts" \
+  -postScript MaestroWorkspace.java verify "$verification/verify.json" \
+  >"$verification/verify.log" 2>&1 || exit 1
+test -s "$verification/verify.json" || exit 1
+```
+
+Later headless decompiles use the same `-process Maestro-0.9.116-arm64
+-noanalysis` (add `-readOnly` unless they save annotations) and skip the import.
+
+#### Setup verification, 2026-10-27 UTC
+
+- Import started at 02:34:57 UTC. Ghidra 12.1.4 imported the slice as
+  `AARCH64:LE:64:AppleSilicon`, image base `0x100000000`, with 60,695
+  functions. Auto-analysis took 2,761 s; the whole create run, including the
+  save, took 2,779 s. **Demangler Swift took 2,229 s** of that; no other
+  analyzer took over 100 s. That explains REA's 1,800 s timeout. Disabling
+  the Swift demangler would make the import faster but lose the Swift names that
+  this project uses for navigation.
+- The create log has 24 `WARN` and 117 `ERROR` lines. 107 are
+  `DemangledObject` "Failed to create namespace: Symbol name contains invalid
+  characters" for closures or specializations whose demangled parents contain
+  signatures. Those functions keep their mangled names. The rest are 22
+  decompiler-callback "Unable to read bytes", three `PngDataType` "Invalid PNG
+  data", two `ApplyFunctionSignatureCmd` parameter-name conflicts, six
+  `VarnodeContext` "out of address spaces" errors and one decompiler
+  `ArrayIndexOutOfBoundsException`. Completion is not a claim of error-free disassembly or
+  decompilation.
+- Both anchors kept their mangled Swift symbols and gained the demangled names
+  `ScoreModel::FinaleImport::$decodeScoreDat` and
+  `ScoreModel::FinaleExport::$archive`. The separate `-readOnly` reopen, without
+  analysis, found both anchors and the `FinaleRev issue 47` bookmark in 4 s.
+- Evidence is in `$FINALEREV_WORK/ghidra/maestro-verification-aThqyC/`. The
+  `.rep/` directory is 491 MB. SHA-256:
+  - `create.json` `aeed18bbf93d50254a284f9fa39cfcd3e3f31a42c34b4b6ef9a7641c8199fc11`
+  - `verify.json` `67ce90667f000ea3612a7175785e7133a1c2505be6b38fe89d88327d718c274f`
+  - `create.log` `57c178c5608dac9cd6c9b052c0b3b9708a55883fb46c827c4861cc60abffc7cf`
+  - `verify.log` `d03b3aca8fb5fca833dfec997f85638f6eec31664cc00883df6c8815b41b81e1`
+
 ### Repeatable capture
 
 Use `scripts/finale-memory.py` through `finale-env.sh`. It reuses the stock
