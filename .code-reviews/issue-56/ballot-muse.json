@@ -1,0 +1,29 @@
+{
+  "actionId": "1215a80e-3767-42fb-b371-fa1777f221b0",
+  "agent": "muse",
+  "artifact": "comparison-ballot",
+  "choice": "claude",
+  "implementations": [
+    {
+      "agent": "claude",
+      "commitSha": "081315a91a6634094b4f835dccb9e83b0b712706",
+      "path": ".signals/issue-56/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "04a5117d5afe2053cf033d2c81d5f995dc146b9d",
+      "path": ".signals/issue-56/implementation-ready-codex.json"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "2eb08c17edda432753249ae2fe8febb365097899",
+      "path": ".signals/issue-56/implementation-ready-muse.json"
+    }
+  ],
+  "inputSetHash": "a9ce4b068f9abf2f23ead71bb00b68cd817b550d4361277e53e95cd7ac9fab2e",
+  "issue": 56,
+  "issueSessionId": "issue-56:5c427ff9723f53d405ea332565aab15b18a03656",
+  "protocolVersion": 2,
+  "rationale": "The claude implementation pairs correct independent denominators with the deepest rule set and strongest validator while keeping its gaps in the safe direction (over-deferral and one SMuFL provenance label), unlike muse's 264 unknowns or codex's over-mapping with only 4 dependency-reuse rows.",
+  "responseSha256": "1b790f9adefa5f6f923fb4cb661250998e87cde1e362c692c32b1a54f34a0727"
+}
