@@ -4,17 +4,16 @@ if(CMAKE_SOURCE_DIR STREQUAL CMAKE_BINARY_DIR)
   message(FATAL_ERROR "Use an out-of-source build: cmake --preset debug")
 endif()
 
-project(FinaleRev LANGUAGES CXX OBJC OBJCXX)
-
-if(NOT CMAKE_SYSTEM_NAME STREQUAL "Darwin")
-  message(FATAL_ERROR "This workspace currently requires macOS and Apple's SDK.")
+project(FinaleRev VERSION 0.1.0 LANGUAGES C CXX)
+if(APPLE)
+  enable_language(OBJC OBJCXX)
 endif()
 
 include(CTest)
 
-# Bootstrap verification only. Generate its tiny sources in the build directory
-# so the application source tree and targets can be designed through coord.
-if(BUILD_TESTING)
+# Retain the macOS language/linkage smoke check alongside the document tests.
+# Its generated sources stay in the build directory.
+if(BUILD_TESTING AND APPLE)
   find_library(FOUNDATION_FRAMEWORK Foundation REQUIRED)
   set(probe_dir "${CMAKE_CURRENT_BINARY_DIR}/toolchain-check")
   file(MAKE_DIRECTORY "${probe_dir}")
@@ -41,7 +40,7 @@ int main() {
 ]])
   add_executable(finalerev-toolchain-check
     "${probe_dir}/core.cpp" "${probe_dir}/foundation.m" "${probe_dir}/bridge.mm")
-  # C++17 matches existing extracted-header checks, not a future app decision.
+  # C++17 matches the existing extracted-header checks; the app uses C++23.
   set_target_properties(finalerev-toolchain-check PROPERTIES
     CXX_STANDARD 17 CXX_STANDARD_REQUIRED YES CXX_EXTENSIONS NO
     OBJCXX_STANDARD 17 OBJCXX_STANDARD_REQUIRED YES OBJCXX_EXTENSIONS NO)
@@ -50,3 +49,6 @@ int main() {
   target_link_libraries(finalerev-toolchain-check PRIVATE "${FOUNDATION_FRAMEWORK}")
   add_test(NAME native-toolchain COMMAND finalerev-toolchain-check)
 endif()
+
+include(cmake/AppDependencies.cmake)
+add_subdirectory(app)

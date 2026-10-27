@@ -1,0 +1,128 @@
+// Adapter settings match Denigma's musx_reader.h at the locked source revision.
+#define MUSX_USE_PUGIXML
+#include <musx/xml/PugiXmlImpl.h>
+#undef MUSX_USE_PUGIXML
+#include <musx/musx.h>
+#include <musx/factory/DocumentFactory.h>
+#include <musx/util/Logger.h>
+#include <finale_mus_reader/reader.h>
+#include <denigma/formats/enigmaxml.h>
+#include "MusxImport.h"
+#include <algorithm>
+#include <mutex>
+#include <sstream>
+#include <stdexcept>
+
+namespace finalerev::integration {
+using namespace musx::dom;
+using Parser = musx::xml::pugi::Document;
+using Logger = musx::util::Logger;
+
+class Model {
+public:
+    explicit Model(DocumentPtr doc) : document(std::move(doc)) {}
+    DocumentPtr document;
+};
+
+namespace {
+// musxdom's logger is global; serialize this adapter's calls and restore the
+// callback on success and failure so no callback outlives its destination.
+std::mutex importerMutex;
+struct LogCapture {
+    Logger::LogCallback previous = Logger::getCallback();
+    explicit LogCapture(std::vector<std::string>& messages) {
+        Logger::setCallback([&messages](auto level, const std::string& message) {
+            if (level != Logger::LogLevel::Verbose) messages.push_back(message);
+        });
+    }
+    ~LogCapture() { Logger::setCallback(previous); }
+};
+
+void finish(Loaded& loaded, DocumentPtr doc) {
+    auto& summary = loaded.summary;
+    for (const auto& staff : doc->getOthers()->getAllSources<others::Staff>()) {
+        // 32767 is Finale's floating-staff definition, not a score staff.
+        if (staff->getSourcePartId() == SCORE_PARTID && staff->getCmper() != 32767)
+            summary.staffIds.push_back(staff->getCmper());
+    }
+    for (const auto& measure : doc->getOthers()->getAllSources<others::Measure>()) {
+        if (measure->getSourcePartId() == SCORE_PARTID)
+            summary.measureIds.push_back(measure->getCmper());
+    }
+    doc->getEntries()->iterateRawEntries([&](const auto& entry) {
+        summary.entryIds.push_back(entry->getEntryNumber());
+        return true;
+    });
+    std::sort(summary.staffIds.begin(), summary.staffIds.end());
+    std::sort(summary.measureIds.begin(), summary.measureIds.end());
+    std::sort(summary.entryIds.begin(), summary.entryIds.end());
+    if (summary.staffIds.empty() || summary.measureIds.empty())
+        throw std::runtime_error("This file does not contain a score with staves and measures.");
+    auto staff = doc->getOthers()->get<others::Staff>(SCORE_PARTID, summary.staffIds.front());
+    auto measure = doc->getOthers()->get<others::Measure>(SCORE_PARTID, summary.measureIds.front());
+    summary.firstClef = staff->defaultClef;
+    summary.firstKey = measure->globalKeySig->key;
+    summary.firstBeats = measure->beats;
+    summary.firstBeatDuration = measure->divBeat;
+    loaded.model = std::make_shared<Model>(std::move(doc));
+}
+
+DocumentPtr parse(const std::string& xml) {
+    pugi::xml_document check;
+    if (!check.load_buffer(xml.data(), xml.size()) ||
+        std::string_view(check.document_element().name()) != "finale")
+        throw std::runtime_error("The score does not contain valid Finale EnigmaXML.");
+    return musx::factory::DocumentFactory::create<Parser>(xml);
+}
+}
+
+Loaded import(std::span<const std::uint8_t> bytes, const std::filesystem::path& path) {
+    std::lock_guard lock(importerMutex);
+    Loaded loaded;
+    LogCapture capture(loaded.diagnostics);
+    try {
+        if (bytes.size() >= 4 && bytes[0] == 'P' && bytes[1] == 'K' && bytes[2] == 3 && bytes[3] == 4) {
+            denigma::BufferRandomAccessReader input(std::as_bytes(bytes));
+            std::ostringstream xml;
+            denigma::formats::enigmaxml::Options options;
+            options.common.logCallback = [&](auto, auto message) { loaded.diagnostics.emplace_back(message); };
+            auto result = denigma::formats::enigmaxml::MusxToEnigmaXmlConverter().convert(input, xml, options);
+            for (const auto& diagnostic : result.diagnostics()) loaded.diagnostics.push_back(diagnostic.message);
+            if (!result) throw std::runtime_error("MUSX/FTMX archive extraction failed.");
+            loaded.xml = xml.str();
+            finish(loaded, parse(loaded.xml));
+        } else {
+            auto recognition = finale_mus_reader::recognize(bytes);
+            if (recognition.verdict != finale_mus_reader::MusRecognition::Candidate)
+                throw std::runtime_error("Not a supported Finale score, or the file is damaged. " + std::string(recognition.detail));
+            finale_mus_reader::ImportOptions options;
+            options.sourcePath = path;
+            finish(loaded, finale_mus_reader::Reader::read<Parser>(bytes, {}, options));
+        }
+    } catch (const std::exception& error) {
+        std::string message = error.what();
+        for (const auto& diagnostic : loaded.diagnostics) message += "\n" + diagnostic;
+        throw std::runtime_error(message);
+    }
+    loaded.diagnostics.insert(loaded.diagnostics.begin(),
+        "Import is read-only and may not interpret every Finale feature. Original bytes are retained; saving is not available.");
+    return loaded;
+}
+
+Loaded create() {
+    std::lock_guard lock(importerMutex);
+    Loaded loaded;
+    LogCapture capture(loaded.diagnostics);
+    // Construct only the starter records; no stock score or general writer.
+    loaded.xml = R"(<finale><options><clefOptions><clefDef index="0">
+      <adjust>-10</adjust><clefChar>38</clefChar><clefYDisp>-6</clefYDisp>
+      </clefDef></clefOptions></options><others>
+      <staffSpec cmper="1"><staffLines>5</staffLines><lineSpace>24</lineSpace><defaultClef>0</defaultClef></staffSpec>
+      <measSpec cmper="1"><keySig><key>0</key></keySig><beats>4</beats><divbeat>1024</divbeat>
+      <dispBeats>4</dispBeats><dispDivbeat>1024</dispDivbeat></measSpec>
+      </others><details><gfhold cmper1="1" cmper2="1"><clefID>0</clefID><clefPercent>100</clefPercent></gfhold></details>
+      <entries/></finale>)";
+    finish(loaded, parse(loaded.xml));
+    return loaded;
+}
+}

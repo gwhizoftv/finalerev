@@ -281,10 +281,9 @@ possible in platform-independent C++ for a later Windows port.** This extends
 issue #40's C++/Objective-C decision: Objective-C and Objective-C++ belong in
 the macOS UI and adapters; score behavior belongs in the portable core. Use
 CMake and Ninja, with Apple's Clang/macOS SDK and an optional generated Xcode
-project for the macOS application. The application source tree, targets, and
-implementation plan will be decided through coord. The initial workspace
-checks the macOS toolchain; it does not implement a replacement viewer, a
-portable core, or Windows support.
+project for the macOS application. The initial workspace checked the macOS
+toolchain. Issue 49 now adds the [native Open/New startup app](APP-STARTUP.md)
+and portable document core; rendering, editing and Windows UI remain deferred.
 
 The Swift package and investigation decoder are preserved in
 [archive/swift](../archive/swift/README.md). Swift is excluded from default
@@ -338,8 +337,9 @@ Mutation, derived-data invalidation and serialization still require design;
 these libraries are not a finished editor. If the proof requires a second
 complete authoritative score model or pervasive incompatible changes, compare
 an owned Finale-shaped model before committing the application to the library.
-No dependency, fork, UI framework or new persistence encoding is selected by
-this documentation update.
+Issue 49 adopts the evaluated imports at exact private source pins and uses
+AppKit for the macOS startup UI. It does not select a new persistence encoding
+or establish a general editing/writer contract.
 
 Build and validation requirements for the first functional core milestone:
 
@@ -354,9 +354,12 @@ Build and validation requirements for the first functional core milestone:
   timed performance events. Test backend contracts with test implementations;
   platform rendering and audio checks supplement these core tests.
 
-These are planned requirements. The current Darwin-only bootstrap and
-macOS analysis scripts do not establish portability; the bootstrap must be
-separated from the core build when those targets are introduced.
+The [startup application](APP-STARTUP.md) implements the first bounded document
+core: creation, import, source retention and identities. Its CMake core tests
+configure without Objective-C on Windows; the AppKit adapter and native
+toolchain probe are conditional on Apple. Editing, undo, serialization and
+playback contracts remain future work. See that page for executed validation
+and the exact private dependency provisioning/build commands.
 
 [Maestro](https://maestroscore.app/) is a useful product comparison: its
 [manual](https://maestroscore.app/manual/files/) describes Mac/Windows use,
@@ -595,9 +598,12 @@ ninja --version
 ```
 
 The shared [CMake presets](../CMakePresets.json) offer Debug and Release builds
-with Ninja, plus an Xcode generator. From the repository root:
+with Ninja, plus an Xcode generator. First authenticate and provision the
+private sources as described in [application setup](APP-STARTUP.md). From the
+repository root:
 
 ```bash
+python3 scripts/app-dependencies.py provision --network
 cmake --preset debug
 cmake --build --preset debug
 ctest --preset debug --no-tests=error
@@ -611,14 +617,13 @@ open build/xcode/FinaleRev.xcodeproj
 
 The initial `native-toolchain` CTest links a C++ object, an Objective-C object
 using Foundation, and an Objective-C++ caller, then checks the returned value.
-Its tiny sources are generated under the ignored build directory; the future
-application layout remains open. C++17 is used only for this probe and the
-existing extracted-header checks. The application language standard,
-deployment target, and distribution architectures remain coord decisions.
-The current CMake project requires Darwin and enables Objective-C globally.
-It is a bootstrap check, not the proposed portable build. The
-[core build requirements](#portable-c-core) call for independent C++ targets
-and conditional platform adapters when application implementation begins.
+Its tiny sources are generated under the ignored build directory. C++17 is
+used only for this probe and the extracted-header checks. The application
+and pinned dependencies use C++23. `finalerev-core` and its tests configure
+without Objective-C; AppKit and the toolchain probe are Apple-only targets.
+The [application validation](APP-STARTUP.md#validation-commands) documents
+the MSVC build and controlled creation/import tests. Distribution deployment
+targets and architectures remain later decisions.
 
 `build/debug/compile_commands.json` supports editor tooling. Generated Ninja
 files and Xcode projects are build outputs; edit CMake inputs and regenerate.
@@ -633,10 +638,13 @@ References: [CMake presets](https://cmake.org/cmake/help/latest/manual/cmake-pre
 
 ## 4. Remaining project decisions and milestones
 
-Define compatibility before implementing a writer. Writing `.musx` that
-Finale accepts is a nice to have, not a requirement; import of `.musx` and
-legacy `.mus` ([issue #51](https://github.com/gwhizoftv/finalerev/issues/51)) is
-the requirement ([PROCESS.md](PROCESS.md)). The `.musx` investigation needs an explicit source-version range
+Define compatibility before implementing a writer. Import of `.musx` and
+legacy `.mus` is the requirement ([PROCESS.md](PROCESS.md)). Legacy `.mus`
+import is available in the startup app, and
+[issue #51](https://github.com/gwhizoftv/finalerev/issues/51) tracks its
+corpus results. Writing `.musx` that Finale accepts is a nice to have, and
+legacy writing remains out of scope.
+The `.musx` investigation needs an explicit source-version range
 and representative scores. [PROCESS.md](PROCESS.md) turns gates 2–5 below into
 ordered steps with pass criteria and a results log. Extensions alone do not establish container
 layout, encoding, or version behavior. MusicXML can provide an interchange

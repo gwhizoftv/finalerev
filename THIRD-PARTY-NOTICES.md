@@ -108,3 +108,19 @@ software. Bravura glyph metadata has Steinberg's copyright notice and SIL OFL
 adoption. No fonts, mapping data, upstream source trees or owner scores are
 redistributed by this evaluation commit. The external source inventory retains
 the exact bytes and hashes of all these files.
+
+## Issue 49 startup application
+
+The application adopts the evaluated Denigma, musxdom and finale-mus-reader
+import APIs at the same commits, now held in independent private repositories.
+[The application lock](cmake/dependencies.json) retains all eleven sources,
+their notices, archive hashes, bundled data and conditional dependencies.
+[The setup inventory](docs/APP-STARTUP.md) lists the six private copies and
+their upstream URLs. The copyright and license notices above apply to this
+integration as well; private copying does not resolve the distinct provenance
+of MakeMusic mapping data or Bravura metadata.
+
+The controlled headless test constructs synthetic score bytes using Denigma's
+existing codec, zlib and minizip; it adds no application serializer. The legacy
+test reads the licensed upstream `F2000-empty.mus` fixture in the provisioned
+checkout. No score fixture or third-party source tree is committed here.

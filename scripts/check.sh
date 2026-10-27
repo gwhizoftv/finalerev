@@ -87,11 +87,11 @@ PYTHONDONTWRITEBYTECODE=1 python3 scripts/finale-memory.py --help >/dev/null || 
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_finale_fixtures.py || fail "fixture validator tests"
 node --test scripts/finale-gui.test.mjs || fail "GUI ownership guard tests"
 node --check scripts/rea-call-graph.mjs || fail "REA capture syntax"
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scripts -p 'test_app_dependencies.py' || fail "application dependency checks"
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_rea_call_graph.py || fail "REA graph normalization tests"
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/rea_call_graph.py check || fail "REA graph artifact checks"
 
-# Use the shared native workspace and presets; its generated probe checks all
-# three languages and their linked boundary without prescribing app structure.
+# The shared presets run the native language check and application core tests.
 cmake --preset debug || fail "CMake configure"
 cmake --build --preset debug || fail "native build"
 ctest --preset debug --no-tests=error || fail "native toolchain execution"
