@@ -1,0 +1,14 @@
+{
+  "actionId": "f53e16ce-da4c-4f19-b797-4424ec438a54",
+  "agent": "muse",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "c006dfabe0a152ef96cd9ac4ce6a21745482cd0738cc3e56b24872ae3157db6e",
+  "issue": 56,
+  "issueSessionId": "issue-56:5c427ff9723f53d405ea332565aab15b18a03656",
+  "protocolVersion": 2,
+  "rationale": "The claude revision passes both hermetic and full source-tree validation at the pinned trees with correct denominators and in-scope files, and its remaining gaps (over-deferral, one SMuFL provenance label) are safe-direction follow-ups that do not block adoption.",
+  "responseSha256": "7b06ccd03614d409dd891f49b494233bebbd7c1e62acabba2a94a3a9a47c5afb",
+  "revisionCommitSha": "600e80d6edfc052db082da6c94dc7b04e0f1bd0d",
+  "round": 1
+}

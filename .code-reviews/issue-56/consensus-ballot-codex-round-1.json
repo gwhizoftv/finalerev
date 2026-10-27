@@ -1,0 +1,14 @@
+{
+  "actionId": "0564bd0a-1944-4255-981b-bf42df6720e1",
+  "agent": "codex",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "c006dfabe0a152ef96cd9ac4ce6a21745482cd0738cc3e56b24872ae3157db6e",
+  "issue": 56,
+  "issueSessionId": "issue-56:5c427ff9723f53d405ea332565aab15b18a03656",
+  "protocolVersion": 2,
+  "rationale": "Approve revision 600e80d6edfc052db082da6c94dc7b04e0f1bd0d because the validator now rejects the reported traversal, case-collision, existing-file status and unsupported reuse cases, all four focused probes passed, and the scoped design and inventories remain structurally consistent.",
+  "responseSha256": "2b8228582ea9a36108bb954a6ec07a7efb27582da41df6c8113f52c337b6b9e9",
+  "revisionCommitSha": "600e80d6edfc052db082da6c94dc7b04e0f1bd0d",
+  "round": 1
+}

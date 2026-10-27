@@ -1,0 +1,14 @@
+{
+  "actionId": "cb63fbbd-ffa3-4e26-a456-0513a70d1aab",
+  "agent": "claude",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "c006dfabe0a152ef96cd9ac4ce6a21745482cd0738cc3e56b24872ae3157db6e",
+  "issue": 56,
+  "issueSessionId": "issue-56:5c427ff9723f53d405ea332565aab15b18a03656",
+  "protocolVersion": 2,
+  "rationale": "Revision 600e80d6 applies the consensus corrections within the approved paths, each with a check_regressions case: canonical and case-insensitively unique catalog paths, a disk check for proposed entries, and dependency evidence for every dependency-reuse record, which --structure-only now enforces as well; it keeps font_key.h as handwritten source with its provenance stated, and after the commit the full source_tree.py check and sh scripts/check.sh both passed.",
+  "responseSha256": "209023c56b98eab65a8ca615efea24c1055e962ea2589923ec4adfb6e0aadde5",
+  "revisionCommitSha": "600e80d6edfc052db082da6c94dc7b04e0f1bd0d",
+  "round": 1
+}
