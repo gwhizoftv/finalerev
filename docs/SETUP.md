@@ -612,14 +612,14 @@ ctest --preset debug --no-tests=error
 cmake --preset xcode
 cmake --build --preset xcode
 ctest --preset xcode --no-tests=error
-open build/xcode/FinaleRev.xcodeproj
+open build/xcode/Fluidic.xcodeproj
 ```
 
 The initial `native-toolchain` CTest links a C++ object, an Objective-C object
 using Foundation, and an Objective-C++ caller, then checks the returned value.
 Its tiny sources are generated under the ignored build directory. C++17 is
 used only for this probe and the extracted-header checks. The application
-and pinned dependencies use C++23. `finalerev-core` and its tests configure
+and pinned dependencies use C++23. `finalerev-document` and its tests configure
 without Objective-C; AppKit and the toolchain probe are Apple-only targets.
 The [application validation](APP-STARTUP.md#validation-commands) documents
 the MSVC build and controlled creation/import tests. Distribution deployment

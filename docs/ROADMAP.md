@@ -1,11 +1,11 @@
-# Roadmap: portable core, native playback and `.musx` coverage
+# Fluidic roadmap: application structure, native playback and `.musx` coverage
 
 This document records the portable-core and native playback direction and
 preserves the [archived Swift prototype's](../archive/swift/README.md)
-`.musx` coverage and unfinished steps. Issue #40 moves active development toward C++ and
-Objective-C; coord will decide the application structure and implementation
-plan. [PROCESS.md](PROCESS.md) records the Finale import/edit/create
-feasibility process.
+`.musx` coverage and unfinished steps. Active development uses C++ and
+Objective-C++; the [application structure](#application-structure) adopts the
+decisions in [SOURCE-TREE.md](SOURCE-TREE.md). [PROCESS.md](PROCESS.md) records
+the Finale import/edit/create feasibility process.
 
 ## Portable core and platform milestones
 
@@ -18,8 +18,9 @@ boundary and the denigma/musxdom model evaluation.
 
 1. **Separate the first functional core from the macOS shell.** Define C++
    interfaces for platform services and independent CMake core/test targets.
-   Keep Objective-C++ and Apple frameworks in macOS targets. The current
-   Darwin-only toolchain probe is bootstrap infrastructure, not that split.
+   Keep Objective-C++ and Apple frameworks in macOS targets. The Darwin-only
+   toolchain probe remains a language/linkage smoke check; the document split
+   is now implemented by `finalerev-document` and the macOS bundle.
 2. **Establish Windows core CI at that milestone.** Run the common headless
    fixtures under Apple Clang and MSVC. Verify record identities, edit/undo,
    serialization, controlled-font layout geometry and performance events
@@ -34,7 +35,72 @@ boundary and the denigma/musxdom model evaluation.
    that work; this direction does not yet select those dependencies or claim
    a working Windows application.
 
-These are future implementation gates, not executed build or test results.
+The [native startup](APP-STARTUP.md) already provides the portable Open/New
+document layer and macOS/Windows smoke CI. Stage 1 reorganizes that existing
+layer; it adds no editing, serialization, layout or performance capability.
+The broader fixture requirements and platform work above remain gates for
+those future features, not claims of executed tests. CI remains the small
+Debug build, document smoke tests and dependency verification described in
+[APP-STARTUP.md](APP-STARTUP.md#ci-scope).
+
+## Application structure
+
+The [source-tree design](SOURCE-TREE.md) assigns four portable libraries and
+separate native UI libraries, each with its own executable:
+
+| Folder | Target | Responsibility and current status |
+| --- | --- | --- |
+| `app/document/` | `finalerev-document` | Existing immutable session and `import/MusxImport`; the document registry and export adapters are future work. |
+| `app/editing/` | `finalerev-editing` | Planned commands, selection, undo/redo and note entry. |
+| `app/layout/` | `finalerev-layout` | Planned spacing, systems, pages, positioned-glyph display list, hit regions, glyph mapping and font-metrics interface. |
+| `app/playback/` | `finalerev-playback` | Planned repeat traversal, performance-event timeline, settings and backend interface. |
+| `app/macos/` | `Fluidic`, later `finalerev-macos-ui` | Existing single-source AppKit startup bundle; Stage 2 extracts its UI library. Drawing, printing and Audio Unit hosting follow their features. |
+| `app/windows/` | `finalerev-windows-ui` + `FluidicWin` | Planned native Windows application; UI framework, rendering and audio APIs remain open. |
+
+Portable libraries never depend on platform targets, neither UI library depends
+on the other, and the target graph stays acyclic. Platform-service interfaces
+live with their consumers: `layout/FontMetrics` and `playback/PlaybackBackend`.
+The session owns the musx DOM; future undo history and playback settings share
+its lifetime, while layout and performance events are derived data rebuilt
+after edits. Import dependencies remain private to the document target;
+portable features that need `musx::dom` link musx directly.
+
+Reuse guides the subsystem boundaries:
+
+- musx already supplies score records, so there is no duplicate `score/` model.
+  Editing remains gated by the
+  [mutation and writer proof](SETUP.md#22-native-document-and-editable-model-ownership).
+- `document/export/ScoreExport` will adapt Denigma's MusicXML, MNX, MuseScore
+  and SVG converters; mx and mnxdom stay behind Denigma. A `save/` subsystem
+  waits for the writer contract and preservation proof.
+- Layout produces `DisplayList` geometry; native views draw and print it.
+  There is no extra portable `render/` layer. Glyph mapping reuses
+  smufl_mapping, with font metrics supplied by each platform.
+- The old `core/` and `integration/` directories are replaced by document-owned
+  paths. Recovered Finale component names stay where responsibilities match;
+  adapter names describe the libraries they integrate.
+
+Issue 58 names the active application **Fluidic**: project, executable,
+bundle and visible UI. The specified `finalerev-*` library names, C++ namespaces,
+`FINALEREV_*` settings, repository names and stable bundle identifier
+`com.gwhizoftv.finalerev` remain. Stage 1 explicitly retains
+`finalerev::integration` for the internal import adapter; the folder move does
+not require an API rename.
+
+### Source-tree migration stages
+
+| Stage | Kind | Work and status |
+| ---: | --- | --- |
+| 1 | simple move | **Implemented in issue 58.** Move `app/core` and `app/integration` into `app/document` and `app/document/import`; rename the library/test targets to `finalerev-document` and `finalerev-document-tests`; split document and macOS CMake declarations. Import/New behavior and CI scope are unchanged. |
+| 2 | component extraction | Pending: extract `FinaleAppDelegate`, `FCMacDocumentController`, `MusicWindowController`, `FinaleLaunchDialog` and `ApplicationMenus` into `finalerev-macos-ui`; the Fluidic bundle keeps `main.mm`. |
+| 3 | dependency reuse | Pending: add `document/export/ScoreExport` over Denigma's MusicXML, MNX, MuseScore and SVG converters. |
+| 4 | new implementation | Pending: `EditCommand`, `UndoHistory`, `Selection` and `NoteEntry`, gated by the SETUP section 2.2 mutation/writer proof; design save/writer files there. |
+| 5 | new implementation | Pending: display list, page/system/notation layout, smufl_mapping glyph mapping and `FontMetrics`, then macOS `MusView` drawing and printing. |
+| 6 | new implementation | Pending: playback timeline, repeat traversal and settings, then the macOS Audio Unit backend. |
+| 7 | new implementation | Pending: Windows UI library and `FluidicWin` after the Windows framework decision. |
+
+These stages sequence the source-tree work; the owner gates above and the
+playback acceptance requirements below continue to apply.
 
 ## Native playback strategy
 

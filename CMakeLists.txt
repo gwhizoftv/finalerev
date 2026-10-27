@@ -4,7 +4,7 @@ if(CMAKE_SOURCE_DIR STREQUAL CMAKE_BINARY_DIR)
   message(FATAL_ERROR "Use an out-of-source build: cmake --preset debug")
 endif()
 
-project(FinaleRev VERSION 0.1.0 LANGUAGES C CXX)
+project(Fluidic VERSION 0.1.0 LANGUAGES C CXX)
 if(APPLE)
   enable_language(OBJC OBJCXX)
 endif()

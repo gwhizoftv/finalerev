@@ -1,4 +1,7 @@
-# finalerev
+# Fluidic
+
+Fluidic is the native application; the repository and research workspace keep
+the `finalerev` name.
 
 ## Development environment
 
@@ -45,12 +48,15 @@ python3 scripts/app-dependencies.py provision --network
 cmake --preset debug
 cmake --build --preset debug
 ctest --preset debug --no-tests=error
-open build/debug/FinaleRev.app
+open build/debug/Fluidic.app
 ```
 
 See [startup application setup and evidence](docs/APP-STARTUP.md) for dependency
 ownership, authentication, source updates, offline validation, MSVC commands,
-and a direct binary import check. `release` and `xcode` presets are also
+and a direct binary import check. Stage 1 of the
+[source-tree migration](docs/ROADMAP.md#source-tree-migration-stages) is complete:
+the document session and import adapter live in `app/document/`, with separate
+document and macOS CMake files. `release` and `xcode` presets are also
 available. `sh scripts/check.sh` runs the native tests and analysis-tooling
 checks; it does not build the Swift archive.
 
