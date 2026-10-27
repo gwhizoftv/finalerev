@@ -1,0 +1,225 @@
+# Native Open/New startup application (issue 49)
+
+The macOS application opens Finale MUSX, FTMX and legacy MUS into an immutable
+in-memory document. Its summary comes from musxdom's loaded records: score
+staff IDs (excluding the floating staff), score measure IDs and raw entry IDs.
+Linked-part measure overrides are not counted as extra score measures. A new
+document constructs one staff (ID 1), treble clef, C major, 4/4 and one empty
+measure (ID 1), with an optional session title. No stock score is copied.
+
+Original container bytes, extracted XML for MUSX/FTMX, the model and diagnostics
+live with the session. Import uses retained memory, not a second filesystem
+read. Legacy input keeps its original bytes and available reader diagnostics;
+the reader does not provide original EnigmaXML for a legacy binary. Successful
+import is not a claim that every feature is understood. The UI presents that
+limit and the diagnostics. No save, editor, engraving or playback is provided.
+
+## Source boundaries
+
+- `app/core/Document.{h,cpp}` owns session identity, title, read-only input and
+  the public portable boundary. No platform types or upstream headers are public.
+- `app/integration/MusxImport.{h,cpp}` confines the pinned parser/reader APIs,
+  starter construction and summary extraction. Global musxdom logger capture
+  is serialized and restored after both success and failure.
+- `app/macos/main.mm` and `Info.plist.in` provide the AppKit welcome window,
+  native panels, menus and document windows. Cancel creates no session.
+- `tests/DocumentTests.cpp` exercises the same layer headlessly with synthetic
+  MUSX/FTMX, the licensed legacy fixture, source retention, invalid inputs and
+  starter defaults/identities. An optional existing issue-12 fixture checks 341
+  entries and entry 129 against the retained evaluation evidence.
+- `cmake/AppDependencies.cmake`, `cmake/dependencies.json` and
+  `scripts/app-dependencies.py` select, provision and verify dependency sources.
+  `scripts/test_app_dependencies.py` checks ownership/provisioning safeguards.
+- `.github/workflows/core.yml` builds and tests the same core on Apple Clang
+  and MSVC. The historical issue-46 manifest, harness and evidence are unchanged.
+
+## Private repository inventory
+
+All six are independent private copies, not GitHub-network forks. Each has
+`finalerev` as its default/development branch at the evaluated commit below.
+Original branches/tags and complete reachable upstream history are retained.
+Source notices and vendored data remain in their upstream locations. Imported
+upstream Actions are disabled so their release/documentation workflows do not
+run as application workflows.
+
+| Private repository | Upstream | Initial commit |
+| --- | --- | --- |
+| [finalerev-denigma](https://github.com/gwhizoftv/finalerev-denigma) | openmusx/denigma | `d76250e70c67a70a356182837f7e22b81b4f8deb` |
+| [finalerev-musxdom](https://github.com/gwhizoftv/finalerev-musxdom) | openmusx/musxdom | `cfbc896e3375dda487266a43001b9a0a2c370bde` |
+| [finalerev-finale-mus-reader](https://github.com/gwhizoftv/finalerev-finale-mus-reader) | openmusx/finale-mus-reader | `f4b1a33c668ca76cb9b3bd58cbbf9f5ff3eba167` |
+| [finalerev-mnxdom](https://github.com/gwhizoftv/finalerev-mnxdom) | rpatters1/mnxdom | `e21521f6802d4f801bac75e5a7c2daef714bf846` |
+| [finalerev-smufl-mapping](https://github.com/gwhizoftv/finalerev-smufl-mapping) | openmusx/smufl-mapping | `0d40955ab3d7acf7b171026d7fc15befd6d5b830` |
+| [finalerev-mx](https://github.com/gwhizoftv/finalerev-mx) | webern/mx | `0d3dba28a188c3273c24d52f1b15f7b63bcca765` |
+
+`json-schema-validator` remains pinned to its evaluated public commit. Pugixml
+1.15, nlohmann/json 3.12.0, zlib 1.3.1 and FreeType 2.14.1 retain the evaluated
+archive URLs/checksums. The lock also inventories minizip, blast, legacy defaults,
+W3C MNX schema data, alternate vendored XML/test support and optional disabled
+dependencies. See [third-party notices](../THIRD-PARTY-NOTICES.md), especially
+the project-code versus third-party-data distinctions for smufl-mapping.
+
+## Provision and build
+
+Requirements: CMake >= 3.25, Ninja, Python >= 3.12, Git, GitHub CLI, and Apple
+Clang with the macOS SDK. Git LFS is needed for history copies if LFS objects
+exist. GitHub authentication must grant read access to all six private repos;
+repository creation additionally requires permission to create private repos
+under `gwhizoftv`. Do not put credentials in a lock, URL or CMake cache.
+
+```sh
+brew install cmake ninja python gh git-lfs
+gh auth login
+gh auth setup-git
+eval "$(scripts/finale-env.sh --exports)"
+# Owner setup only; safely reuses verified matching private destinations.
+python3 scripts/app-dependencies.py repositories --network
+# Fresh application sources, separate from every issue-46 checkout/build.
+python3 scripts/app-dependencies.py provision --network
+cmake --preset debug
+cmake --build --preset debug --parallel 2
+ctest --preset debug --no-tests=error
+open build/debug/FinaleRev.app
+```
+
+The default sources are `$FINALEREV_TOOLS/app-dependencies`; absent that variable,
+the base is `$HOME/.local/share/finalerev/tools`. Full-history copies and their
+`repositories.json` evidence live in the adjacent `app-dependencies-histories`.
+Application checkouts have private `origin`, public `upstream`, and detached
+HEADs at the lock. Repository creation checks destination privacy and the exact
+commit before reusing existing history, never changes visibility, and uses only
+non-destructive pushes. Existing developed branches are retained; conflicting
+upstream heads can be preserved under `upstream/`. Conflicting tags fail.
+There is no recurring mirror push.
+
+Provisioning downloads sources only when explicitly passed `--network`.
+A completed provision is safely verified on rerun; a partial or mismatched area
+fails and requires investigation or a new area, never an implicit reset. To use
+a different area, pass `--tools PATH` when provisioning and
+`-DFINALEREV_DEPENDENCIES=PATH` when configuring. CMake checks the lock, Git pins,
+origins, archive checksums and full source-file receipts before configuring.
+Missing or changed sources fail before FetchContent; there is no network fallback.
+The only accepted configure writes are the evaluated mx generated test header
+and zlib's byte-preserving `zconf.h` rename.
+
+All eleven source overrides use `FETCHCONTENT_SOURCE_DIR_*`, including Denigma's
+actual `MUSX` name. One `musx` target is required; the legacy `musxdom` fallback
+must remain unpopulated. The pugixml adapter is selected locally, matching
+Denigma. All six projects configure; the application links the actual import
+closure through CMake targets. It does not invoke unused exporters merely to
+pull every archive into the binary. `resolved-targets.txt` records the source
+and link selections. No issue-46 static library is reused.
+
+## CI scope
+
+Owner direction: keep CI lean until the application is much further along.
+Maintain the small Debug build and document smoke tests on macOS and Windows,
+plus dependency source verification. Add focused regression cases when needed;
+keep broad suites, corpus runs, GUI automation, sanitizers, benchmarks and
+additional build matrices out of routine CI for now. Revisit that scope with
+the owner when the application has matured.
+
+CI explicitly selects `document-core` and the macOS `native-toolchain` test.
+New CTest groups do not automatically expand CI. Pull requests, pushes to
+`main`, and manual dispatch run the workflow; feature-branch pushes do not
+duplicate PR runs. New runs cancel superseded runs for the same ref.
+The commands below remain available for targeted local validation and do not
+all run in CI.
+
+## Validation commands
+
+```sh
+python3 -m unittest discover -s scripts -p 'test_app_dependencies.py'
+sh scripts/check.sh
+python3 scripts/app-dependencies.py verify
+# Reuse the existing controlled fixture without copying it into Git:
+cmake --preset debug -DFINALEREV_MUSX_FIXTURE="$FINALEREV_WORK/issue-12/run-thki2svz/I12-tutorial-baseline.musx"
+cmake --build --preset debug --parallel 2
+ctest --preset debug --no-tests=error
+build/debug/FinaleRev.app/Contents/MacOS/FinaleRev --inspect "$FINALEREV_WORK/issue-12/run-thki2svz/I12-tutorial-baseline.musx"
+# Use a new external build directory each time:
+python3 scripts/app-dependencies.py offline-build --build "$FINALEREV_WORK/issue-49/offline-build" --fixture "$FINALEREV_WORK/issue-12/run-thki2svz/I12-tutorial-baseline.musx"
+```
+
+The offline command reuses issue 46's network-denial profile and command receipt
+helpers. Direct-IP TCP must work outside the profile and fail inside it, both
+directly and in a child. Fresh configure/build/CTest then run with networking
+denied. Separate source copies test missing/modified-source configure failures;
+the provisioned originals are never damaged. Logs and command receipts stay in
+the external build's `evidence/` directory.
+
+On Windows, from a Visual Studio 2026 developer environment with Python 3.12+
+and CMake >= 4.2 (the [VS 2026 generator](https://cmake.org/cmake/help/v4.2/generator/Visual%20Studio%2018%202026.html)):
+
+```powershell
+python scripts/app-dependencies.py provision --network --tools C:/finalerev-tools/app-dependencies
+cmake -S . -B build/windows -G "Visual Studio 18 2026" -A x64 -DFINALEREV_DEPENDENCIES=C:/finalerev-tools/app-dependencies
+cmake --build build/windows --config Debug --parallel 2
+ctest --test-dir build/windows -C Debug --output-on-failure --no-tests=error
+```
+
+CI uses `provision --network --public-baseline` because its repository-scoped
+token cannot read the other private repositories. This explicitly fetches the
+same public evaluated commits, records `provisionedFrom`, and configures private
+origins. It refuses any private revision that differs from `evaluatedCommit`.
+After a private dependency change, configure authenticated CI provisioning with
+access to the six repositories; do not relabel private changes as public baseline.
+
+## Deliberate dependency updates
+
+Use a separate working clone of the private repo, with `origin` pointing to its
+private URL and `upstream` to the original. Branch from `finalerev`; make and
+test any required change, then push the private commit without force. Update
+only that entry's `commit` in the application lock, recording `changeReason`
+and `verification` metadata beside it, including any changed transitive
+pins/checksums. Do not edit the historical
+issue-46 lock. Provision a new application source area and repeat core/import,
+offline and MSVC validation before adopting the new pin. Keep `patches` empty: all dependency changes
+must be committed to private Git, never applied as unrecorded working-tree
+patches. Keep `evaluatedCommit` as the historical baseline; the public CI
+provisioning option will then refuse the private pin as intended. Update the
+closure regression's expected changed pin/checksum as part of the reviewed update.
+
+For upstream updates, explicitly fetch `upstream`, review the selected commit
+and license/data changes, and merge or cherry-pick into a private development
+branch. Test it and update the application lock in the same reviewed way.
+Never track upstream HEAD implicitly or rewrite the private development branch.
+
+## Executed evidence
+
+Repository setup verified private visibility, independent-copy status, all
+history refs and each exact evaluated commit. No dependency source changes
+were needed. The first copies briefly ran inherited docs workflows on musxdom
+and mnxdom; their `gh-pages` branches advanced by descendants of the copied
+upstream branches. Those histories were preserved and upstream Actions are now
+disabled in all six copies. mx's historical attributes mention LFS, but
+`git lfs ls-files --all` found no referenced LFS objects. There are no submodules
+at the evaluated pins. Complete source receipts include license/data hashes.
+
+Apple Clang 21.0.0 on macOS arm64 completed the Debug configure/build and
+all three CTests (native toolchain, controlled document core, existing MUSX).
+The direct app binary and native File > Open both loaded
+`I12-tutorial-baseline.musx`: **3 staves, 32 measures, 341 entries, 89,317 original
+bytes retained**. Its SHA-256 remains
+`6414cb4aaf02fcd76e690db4828f08f60990a7c3bb807f3778cdab5f5df48e3b`.
+
+Fresh authenticated provisioning populated `app-dependencies` from the private
+URLs. A fresh external build at `$FINALEREV_WORK/issue-49/offline-build` passed
+configure, all 133 build steps and all three tests with networking denied.
+Direct/child canaries and missing/modified-source failures passed. All source
+receipts still verify after building. Five focused provisioning tests passed.
+
+Attended native UI checks passed: readable welcome buttons, New with an optional
+title and the real 1-staff/1-measure/0-entry summary, New cancellation, Open
+cancellation preserving the current window, File > Open, Cmd-O and Cmd-N,
+existing-file import and a malformed `.musx` error. Dismissing that error left
+the previously loaded document unchanged. The original score was not modified.
+The full `sh scripts/check.sh` suite passed, including the Debug presets and
+all three CTests. The first Windows CI attempt selected VS 2022 on a runner
+that provides VS 2026; the workflow now explicitly selects that runner and
+its matching generator. The [completed CI run](https://github.com/gwhizoftv/finalerev/actions/runs/40454544234)
+passed on macOS and Windows. MSVC 19.51.36260.0 with the VS 2026 x64
+generator configured without Objective-C, built the core and passed
+`document-core` (the same creation/identity, controlled MUSX/FTMX, legacy MUS
+and invalid-input cases). Both runners also passed post-build source verification.
+These results cover application sources at `9ba3c06`; subsequent changes only
+tighten repository-setup safety/tests and update documentation/comments.
