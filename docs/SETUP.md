@@ -638,8 +638,12 @@ References: [CMake presets](https://cmake.org/cmake/help/latest/manual/cmake-pre
 
 ## 4. Remaining project decisions and milestones
 
-Define compatibility before implementing a writer. Legacy `.mus` import is
-available in the startup app, but legacy writing remains out of scope.
+Define compatibility before implementing a writer. Import of `.musx` and
+legacy `.mus` is the requirement ([PROCESS.md](PROCESS.md)). Legacy `.mus`
+import is available in the startup app, and
+[issue #51](https://github.com/gwhizoftv/finalerev/issues/51) tracks its
+corpus results. Writing `.musx` that Finale accepts is a nice to have, and
+legacy writing remains out of scope.
 The `.musx` investigation needs an explicit source-version range
 and representative scores. [PROCESS.md](PROCESS.md) turns gates 2–5 below into
 ordered steps with pass criteria and a results log. Extensions alone do not establish container

@@ -123,7 +123,7 @@ not rely on a system zlib.
 | --- | --- | --- |
 | Goal for `.musx` | Import, edit and save a file Finale accepts, preserving data the app does not model (PROCESS.md parts A–C) | Convert into its own model; on export, generate a new `.musx` from the template and that model |
 | Source of format knowledge | Ghidra/REA on Finale, a field map from Finale's setters, and comparisons against Finale-saved files | No sign of binary analysis; musxdom/PDK names, the Finale template and the installed support files |
-| Legacy `.mus` | Out of scope | Supported back to Finale 1 and 2 (`EnigmaBinary`, Mark Adler's `blast` for compressed blocks, big-endian 2000-era layouts) |
+| Legacy `.mus` | In scope for import ([issue #51](https://github.com/gwhizoftv/finalerev/issues/51)), using openmusx/finale-mus-reader | Supported back to Finale 1 and 2 (`EnigmaBinary`, Mark Adler's `blast` for compressed blocks, big-endian 2000-era layouts) |
 | Language | C++ and Objective-C ([issue #40](https://github.com/gwhizoftv/finalerev/issues/40)) | Swift; Lua for scripting |
 | Fonts | Open question ([SETUP.md](SETUP.md) section 4) | Bundles the Finale fonts under the OFL |
 | Scripting | RGP Lua deferred | Lua with RGP Lua-style iterators (`eachentry`, `eachcell`) and raw `finale.*` record access |
@@ -186,6 +186,10 @@ gzip.
   a stored `score.dat` entry and the 1980 timestamps never occur in our corpus.
 
 ## Follow-up checks
+
+Checks 1 and 3 concern writing `.musx` for Finale, which is a nice to have, not
+a requirement ([PROCESS.md](PROCESS.md)). They are lower priority than import
+work. Check 3 is worth doing only if Finale is shown to depend on record order.
 
 1. Open `$FINALEREV_WORK/maestro/roundtrip/tutorial2a-maestro.musx` in
    `/Applications/Finalecopy.app` and record whether Finale accepts it, using
