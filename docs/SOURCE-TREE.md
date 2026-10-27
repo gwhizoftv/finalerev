@@ -295,13 +295,15 @@ the hermetic checks:
   exactly once.
 - Identifiers are unique and match the lock.
 - Every reference resolves.
-- Catalog paths lie in their target's folder.
+- Catalog paths are canonical, unique even on case-insensitive filesystems,
+  and lie in their target's folder.
 - Proposed paths avoid forbidden folder names and do not exist on disk.
+- Every `dependency-reuse` record cites the dependency paths that support it.
 - Every tracked file under `app/` and `tests/` has a current-to-proposed row.
 - The target graph is acyclic and keeps platforms separate.
 - The generated pages are current.
 
-Six deliberate corruptions must each fail with their own message. The full
+Ten deliberate corruptions must each fail with their own message. The full
 mode then regenerates everything from the pinned trees and requires identical
 tables, so a path deleted from the inventory is detected. `--structure-only`
 runs the hermetic checks alone, for environments without provisioned sources.

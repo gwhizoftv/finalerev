@@ -9,6 +9,7 @@ import csv
 import json
 import os
 from pathlib import Path
+import posixpath
 import re
 import subprocess
 import sys
@@ -478,10 +479,15 @@ def check_design(design):
             state[name] = "done"
     for name in targets:
         visit(name, [])
-    paths = set()
+    paths, folded = set(), set()
     for f in design["files"]:
-        require(f["path"] not in paths, f"Duplicate catalog path {f['path']}")
+        # Containment is a string-prefix check, so it is only meaningful for canonical paths.
+        require(f["path"] == posixpath.normpath(f["path"]) and not f["path"].startswith("/")
+                and ".." not in f["path"].split("/"), f"Non-canonical catalog path {f['path']}")
+        # Case-insensitive filesystems (default macOS and Windows) cannot hold both spellings.
+        require(f["path"].casefold() not in folded, f"Duplicate catalog path {f['path']}")
         paths.add(f["path"])
+        folded.add(f["path"].casefold())
         t = targets.get(f["target"])
         require(t is not None, f"{f['path']} names unknown target {f['target']}")
         require(f["path"].startswith(t["folder"] + "/"), f"Inconsistent target path: {f['path']} is outside {t['folder']}")
@@ -497,6 +503,8 @@ def check_design(design):
             segments = f["path"].split("/")[:-1]
             bad = FORBIDDEN.intersection(segments)
             require(not bad, f"Forbidden folder name {sorted(bad)} in proposed {f['path']}")
+            require(not (ROOT / f["path"]).exists(), f"Proposed path {f['path']} exists on disk")
+        # An existing file that moves must not collide with something already at its destination.
         require(f["path"] == current or not (ROOT / f["path"]).exists(), f"Proposed path {f['path']} exists on disk")
     tracked = sorted(git(ROOT, "ls-files", "-z", "app", "tests").decode().split("\0")[:-1])
     mapped = [c["path"] for c in design["currentFiles"]]
@@ -565,6 +573,8 @@ def check_structure(design, finale_text, dependency_text, crosswalk, page, index
             cited[ref].add(f["path"])
     for r in finale:
         require(r["disposition"] in FINALE_DISPOSITIONS and r["confidence"] in CONFIDENCE, f"{r['id']} has a bad enum")
+        require(r["disposition"] != "dependency-reuse" or split(r["dependencyRefs"]),
+                f"Invalid mapping reference: {r['id']} claims dependency-reuse without dependency evidence")
         files = set(split(r["files"]))
         for p in files:
             require(p in paths, f"Invalid mapping reference: {r['id']} maps to {p}")
@@ -611,7 +621,29 @@ def check_regressions(design, finale_text, dependency_text, index):
                  and any(platforms[d] == "portable" for d in t["dependsOn"]))
     lower = next(d for d in first["dependsOn"] if platforms[d] == "portable")
     next(t for t in cycle["targets"] if t["name"] == lower)["dependsOn"].append(first["name"])
+    deferred = next(i for i, line in enumerate(finale_lines) if "\tdeferred\t" in line)
+    unproved = finale_lines[deferred].split("\t")
+    unproved[FINALE_COLUMNS.index("disposition")] = "dependency-reuse"
+    unproved[FINALE_COLUMNS.index("dependencyRefs")] = ""
+
+    def with_file(path, **changes):
+        """Copy of the design with one catalog entry added (path given) or relabelled (changes given)."""
+        mutated = json.loads(json.dumps(design))
+        source = next(f for f in mutated["files"] if f["status"] == "proposed" and f["path"].endswith("CMakeLists.txt"))
+        if changes:
+            next(f for f in mutated["files"] if f["path"] == path).update(changes)
+        else:
+            mutated["files"].append(dict(source, path=path))
+        return mutated
+    folder = next(t["folder"] for t in design["targets"] if t["status"] == "existing" and t["folder"].count("/") == 1
+                  and any(f["target"] == t["name"] and f["status"] == "proposed" for f in design["files"]))
+    existing = next(f["path"] for f in design["files"] if f["status"] == "existing" and "currentPath" not in f)
     cases = [
+        (design, "".join(finale_lines[:deferred] + ["\t".join(unproved)] + finale_lines[deferred + 1:]),
+         dependency_text, "Invalid mapping reference"),
+        (with_file(folder + "/../macos/Injected.cpp"), finale_text, dependency_text, "Non-canonical catalog path"),
+        (with_file(folder + "/cmakelists.txt"), finale_text, dependency_text, "Duplicate catalog path"),
+        (with_file(existing, status="proposed"), finale_text, dependency_text, "Proposed path"),
         (design, "".join(finale_lines[:1] + finale_lines[2:]), dependency_text, "Missing inventory entry"),
         (design, finale_text, "".join(dep_lines + dep_lines[1:2]), "Duplicate source identifier"),
         (design, "".join(finale_lines[:mapped] + ["\t".join(broken_map)] + finale_lines[mapped + 1:]),
