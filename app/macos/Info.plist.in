@@ -3,7 +3,7 @@
 <plist version="1.0"><dict>
   <key>CFBundleExecutable</key><string>${MACOSX_BUNDLE_EXECUTABLE_NAME}</string>
   <key>CFBundleIdentifier</key><string>com.gwhizoftv.finalerev</string>
-  <key>CFBundleName</key><string>FinaleRev</string>
+  <key>CFBundleName</key><string>Fluidic</string>
   <key>CFBundlePackageType</key><string>APPL</string>
   <key>CFBundleVersion</key><string>1</string>
   <key>CFBundleShortVersionString</key><string>0.1.0</string>

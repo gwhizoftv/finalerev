@@ -1,5 +1,5 @@
 #include "MusicDocument.h"
-#include "../integration/MusxImport.h"
+#include "import/MusxImport.h"
 #include <fstream>
 #include <stdexcept>
 

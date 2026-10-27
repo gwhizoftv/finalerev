@@ -125,8 +125,8 @@ static NSString *text(const std::string& value) {
     NSMenu *menu = [[NSMenu alloc] init];
     NSMenuItem *appItem = [[NSMenuItem alloc] init];
     [menu addItem:appItem];
-    NSMenu *appMenu = [[NSMenu alloc] initWithTitle:@"FinaleRev"];
-    [appMenu addItemWithTitle:@"Quit FinaleRev" action:@selector(terminate:) keyEquivalent:@"q"];
+    NSMenu *appMenu = [[NSMenu alloc] initWithTitle:@"Fluidic"];
+    [appMenu addItemWithTitle:@"Quit Fluidic" action:@selector(terminate:) keyEquivalent:@"q"];
     appItem.submenu = appMenu;
     NSMenuItem *fileItem = [[NSMenuItem alloc] init];
     [menu addItem:fileItem];
@@ -154,8 +154,8 @@ static NSString *text(const std::string& value) {
         styleMask:NSWindowStyleMaskTitled | NSWindowStyleMaskClosable | NSWindowStyleMaskMiniaturizable
         backing:NSBackingStoreBuffered defer:NO];
     self.welcome.releasedWhenClosed = NO;
-    self.welcome.title = @"Welcome to FinaleRev";
-    NSTextField *heading = [NSTextField labelWithString:@"FinaleRev"];
+    self.welcome.title = @"Welcome to Fluidic";
+    NSTextField *heading = [NSTextField labelWithString:@"Fluidic"];
     heading.font = [NSFont boldSystemFontOfSize:28];
     NSTextField *subtitle = [NSTextField labelWithString:@"Open a Finale score or start a new one."];
     NSButton *open = [NSButton buttonWithTitle:@"Open Existing Score…" target:self action:@selector(openDocument:)];

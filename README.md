@@ -19,8 +19,9 @@ Objective-C++ implement the macOS UI and platform adapters. The
 [portability contract](docs/SETUP.md#portable-c-core) defines these boundaries
 and the required early Windows core tests.
 
-**CMake + Ninja** build a native AppKit startup application and an independent
-C++ document core. Open loads `.musx`, `.ftmx`, and legacy `.mus` into memory;
+**CMake + Ninja** build Fluidic, a native AppKit startup application, and an
+independent C++ document core (the `finalerev-document` library under
+`app/document`). Open loads `.musx`, `.ftmx`, and legacy `.mus` into memory;
 New creates a one-staff starter score. Document windows show actual imported
 counts and diagnostics. Engraving, editing, playback and saving are not implemented.
 The same headless core tests run on macOS and Windows CI; Windows UI is deferred.
@@ -45,7 +46,7 @@ python3 scripts/app-dependencies.py provision --network
 cmake --preset debug
 cmake --build --preset debug
 ctest --preset debug --no-tests=error
-open build/debug/FinaleRev.app
+open build/debug/Fluidic.app
 ```
 
 See [startup application setup and evidence](docs/APP-STARTUP.md) for dependency

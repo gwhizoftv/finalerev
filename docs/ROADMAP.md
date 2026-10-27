@@ -3,9 +3,38 @@
 This document records the portable-core and native playback direction and
 preserves the [archived Swift prototype's](../archive/swift/README.md)
 `.musx` coverage and unfinished steps. Issue #40 moves active development toward C++ and
-Objective-C; coord will decide the application structure and implementation
-plan. [PROCESS.md](PROCESS.md) records the Finale import/edit/create
+Objective-C. The application is named **Fluidic** (formerly FinaleRev; issue
+#58). [PROCESS.md](PROCESS.md) records the Finale import/edit/create
 feasibility process.
+
+## Application structure
+
+Issue #58 adopts the architecture decisions in
+[SOURCE-TREE.md](SOURCE-TREE.md), which remains the per-file map and the
+authority for build-target names:
+
+- Four portable libraries — `finalerev-document` (`app/document`), and later
+  `finalerev-editing`, `finalerev-layout` and `finalerev-playback` — plus two
+  platform UI libraries (`finalerev-macos-ui`, `finalerev-windows-ui`), each
+  platform with its own entry-point executable (`Fluidic`, later `FluidicWin`).
+- Portable targets never depend on a platform target, neither UI library
+  depends on the other, and the graph is acyclic. A platform service is an
+  interface in the portable subsystem that consumes it; upstream libraries
+  stay `PRIVATE` to `finalerev-document`.
+- Export is an adapter in `document/export` over Denigma's converters. There
+  is no `score/` layer, no portable `render/` layer, and no `save/` folder
+  until the [SETUP.md section 2.2](SETUP.md#22-native-document-and-editable-model-ownership)
+  mutation and writer proof designs one.
+
+The seven migration stages from SOURCE-TREE.md proceed in order. **Stage 1
+("simple move") is complete in issue #58:** `app/core` and `app/integration`
+moved to `app/document` and `app/document/import`, `finalerev-core` became
+`finalerev-document`, `finalerev-core-tests` became
+`finalerev-document-tests`, and `app/CMakeLists.txt` was split into
+`app/document/CMakeLists.txt` and `app/macos/CMakeLists.txt`, with the
+application renamed to Fluidic. Behaviour and CI scope were unchanged.
+Stages 2–7 (macOS component extraction, Denigma export, editing, layout,
+playback, and the Windows UI library) are not started.
 
 ## Portable core and platform milestones
 
