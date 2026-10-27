@@ -633,8 +633,10 @@ References: [CMake presets](https://cmake.org/cmake/help/latest/manual/cmake-pre
 
 ## 4. Remaining project decisions and milestones
 
-Define compatibility before implementing a writer. Legacy `.mus` is out of
-scope for now. The `.musx` investigation needs an explicit source-version range
+Define compatibility before implementing a writer. Writing `.musx` that
+Finale accepts is a nice to have, not a requirement; import of `.musx` and
+legacy `.mus` ([issue #51](https://github.com/gwhizoftv/finalerev/issues/51)) is
+the requirement ([PROCESS.md](PROCESS.md)). The `.musx` investigation needs an explicit source-version range
 and representative scores. [PROCESS.md](PROCESS.md) turns gates 2–5 below into
 ordered steps with pass criteria and a results log. Extensions alone do not establish container
 layout, encoding, or version behavior. MusicXML can provide an interchange

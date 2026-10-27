@@ -9,8 +9,19 @@ repository can do three things with Finale `.musx` files:
 
 Each part ends with one of three answers, each stated with its evidence:
 **feasible**, **feasible for a declared feature subset**, or **not feasible**.
-Legacy `.mus` files are out of scope for now. Template files (`.ftmx`) are
-included only where they are useful as corpus samples.
+Template files (`.ftmx`) are included only where they are useful as corpus
+samples.
+
+**Priorities.** Finale is end-of-life. The app serves Finale users who can no
+longer create scores or edit their older files as macOS and Windows outgrow the
+Finale versions that wrote them. **Import is the hard requirement**, and it
+covers legacy `.mus` files (Finale 2012 and earlier) as well as `.musx`
+([issue #51](https://github.com/gwhizoftv/finalerev/issues/51)). Editing and
+creating scores happen in the app's own format. Writing a `.musx` that Finale
+27 accepts (parts B and C) is a **nice to have**, not a requirement: useful for
+sharing with people who still run Finale, but it does not block a release. While
+Finale 27 still runs on this host, it remains the reference for what a file
+means and how it should look.
 
 Issue #10 executes this investigation for **Finale 2014 and later**, using the
 owner-selected Movie Score Mutations folder as well as stock samples. The
