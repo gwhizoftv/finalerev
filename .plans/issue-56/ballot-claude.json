@@ -1,0 +1,46 @@
+{
+  "actionId": "dc4223a3-1469-402d-883d-360775020167",
+  "agent": "claude",
+  "artifact": "plan-ballot",
+  "choice": "claude",
+  "inputSetHash": "065b1d04a2d06098d1c4aade43849aea42ecef61ed275da2b93ae5c7c25a1d40",
+  "issue": 56,
+  "issueSessionId": "issue-56:5c427ff9723f53d405ea332565aab15b18a03656",
+  "plans": [
+    {
+      "agent": "claude",
+      "commitSha": "8570810d9d5c1b07f45c37472c5c72c71e56fbed",
+      "path": ".plans/issue-56/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "1e177a30d7fb943f60dfc56b89c090a35c2a5c38",
+      "path": ".plans/issue-56/plan.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "0bd431bcab360a5f0963e0a32e4f127c721385b3",
+      "path": ".plans/issue-56/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "The claude plan is the only one that selects a reviewable architecture, derives the Finale denominator (635 ranges plus 9 debug-map units) and pinned-tree dependency inventory independently, and generates explicit dispositions from reviewed rules with minimal new surface, while its reviewed gaps (full-mode check in check.sh, null containment for XPCKeyDefines.cpp, evidence-conditional Markup reuse, mx generator/output provenance, enumerated or deferred export/save rows, namespace-first overrides for mixed ranges) are bounded corrections rather than the denominator or architecture rework muse and codex require.",
+  "responseSha256": "98cd596164b505d19233080307a3feb651ccb5e1fb54d7420b45b42fde2458ec",
+  "reviews": [
+    {
+      "agent": "claude",
+      "commitSha": "8394eb25d698f2b5e6efd07e5b17c274c0bb74f9",
+      "path": ".plans/issue-56/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "ff4551ab6bf5d7d08f31dd5d090d0395bac024aa",
+      "path": ".plans/issue-56/review.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "1a84d496c7550d176dee0b0298dcc991fe312f24",
+      "path": ".plans/issue-56/review.md"
+    }
+  ]
+}
