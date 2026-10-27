@@ -1,0 +1,2126 @@
+{
+  "schema_version": 1,
+  "issue": 46,
+  "baseline_commit": "bc2e33d36e63b0af85702bf5eecf5397184266cc",
+  "symbolic_locations": {
+    "tools_root": "$FINALEREV_TOOLS/openmusx-issue-46",
+    "work_root": "$FINALEREV_WORK/issue-46/<run>",
+    "historical_corpus_manifest": "$FINALEREV_WORK/issue-10/corpus/manifest.tsv",
+    "historical_issue_12_fixtures": "$FINALEREV_WORK/issue-12/run-thki2svz"
+  },
+  "dependency_closure": {
+    "git_repositories": [
+      {
+        "id": "denigma",
+        "name": "openmusx/denigma",
+        "url": "https://github.com/openmusx/denigma.git",
+        "commit": "d76250e70c67a70a356182837f7e22b81b4f8deb",
+        "tree": "fcb28dbf455e35fe049436a150ef4f61e05f018d",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2024-2026 Robert G. Patterson",
+        "role": "CLI and C++ conversion adapters (EnigmaXML, MSS, MusicXML, MNX, SVG)",
+        "direct": true
+      },
+      {
+        "id": "musxdom",
+        "name": "openmusx/musxdom",
+        "url": "https://github.com/openmusx/musxdom.git",
+        "commit": "cfbc896e3375dda487266a43001b9a0a2c370bde",
+        "tree": "9ec18a5fafb2aa287e1e92fb77eb053965d394bc",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2024-2026 Robert G. Patterson",
+        "role": "EnigmaXML C++20 DOM and DocumentFactory shared across denigma, finale-mus-reader, and probe",
+        "direct": true
+      },
+      {
+        "id": "finale-mus-reader",
+        "name": "openmusx/finale-mus-reader",
+        "url": "https://github.com/openmusx/finale-mus-reader.git",
+        "commit": "f4b1a33c668ca76cb9b3bd58cbbf9f5ff3eba167",
+        "tree": "c0fc970713bc487a21f189c623260ee0ae4fb946",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2026 Robert G. Patterson",
+        "role": "Legacy binary .mus reader populating musx::dom::Document",
+        "direct": true
+      },
+      {
+        "id": "mnxdom",
+        "name": "rpatters1/mnxdom",
+        "url": "https://github.com/rpatters1/mnxdom.git",
+        "commit": "e21521f6802d4f801bac75e5a7c2daef714bf846",
+        "tree": "45ca35dd42e9b1828a0169947fdf3c373fc509f9",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2025-2026 Robert G. Patterson",
+        "role": "MNX JSON DOM required by denigma_mnx",
+        "direct": true
+      },
+      {
+        "id": "smufl-mapping",
+        "name": "openmusx/smufl-mapping",
+        "url": "https://github.com/openmusx/smufl-mapping.git",
+        "commit": "0d40955ab3d7acf7b171026d7fc15befd6d5b830",
+        "tree": "80ad98f4afa340e5c246dd3315908e360e5d98ec",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2025-2026 Robert G. Patterson",
+        "role": "Legacy Finale font to SMuFL glyph mapping tables",
+        "direct": true
+      },
+      {
+        "id": "mx",
+        "name": "webern/mx",
+        "url": "https://github.com/webern/mx.git",
+        "commit": "0d3dba28a188c3273c24d52f1b15f7b63bcca765",
+        "tree": "95d93a0d8e12f529f831bd067699406b8eb25951",
+        "license": "MIT",
+        "copyright": "Copyright (c) Matthew James Briggs",
+        "role": "MusicXML C++ DOM required by denigma_musicxml",
+        "direct": true
+      },
+      {
+        "id": "json-schema-validator",
+        "name": "pboettch/json-schema-validator",
+        "url": "https://github.com/pboettch/json-schema-validator.git",
+        "commit": "c780404a84dd9ba978ba26bc58d17cb43fa7bc80",
+        "tree": "f491bf4dcfd3eb5fdd1726bab33b2160a2b7e969",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2016 Patrick Boettcher",
+        "role": "Transitive JSON Schema validator fetched by mnxdom",
+        "direct": false
+      }
+    ],
+    "archives": [
+      {
+        "id": "pugixml",
+        "name": "zeux/pugixml",
+        "version": "1.15",
+        "url": "https://github.com/zeux/pugixml/releases/download/v1.15/pugixml-1.15.tar.gz",
+        "sha256": "655ade57fa703fb421c2eb9a0113b5064bddb145d415dd1f88c79353d90d511a",
+        "sentinel": "src/pugixml.hpp",
+        "sentinel_sha256": "2555f950fd080e02ff16f36698ddf8d4a46d3a484b9337b4cbfc6300043be734",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2006-2025 Arseny Kapoulkine",
+        "role": "XML parser backend for denigma, musxdom, and finale-mus-reader"
+      },
+      {
+        "id": "nlohmann_json",
+        "name": "nlohmann/json",
+        "version": "3.12.0",
+        "url": "https://github.com/nlohmann/json/releases/download/v3.12.0/json.tar.xz",
+        "sha256": "42f6e95cad6ec532fd372391373363b62a14af6d771056dbfc86160e6dfff7aa",
+        "sentinel": "include/nlohmann/json.hpp",
+        "sentinel_sha256": "88d7eb42b19599cab48856576dd4ea52538df72ad7c57200c50de98bda246458",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2013-2025 Niels Lohmann",
+        "role": "JSON library for denigma, mnxdom, smufl-mapping, and json-schema-validator"
+      },
+      {
+        "id": "zlib",
+        "name": "madler/zlib",
+        "version": "1.3.1",
+        "url": "https://github.com/madler/zlib/releases/download/v1.3.1/zlib-1.3.1.tar.gz",
+        "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23",
+        "sentinel": "zlib.h",
+        "sentinel_sha256": "8a5579af72ea4f427ff00a4150f0ccb3fc5c1e4379f726e101133b1ab9fc600c",
+        "license": "Zlib (zlib) and Info-ZIP/zlib (contrib/minizip)",
+        "copyright": "Copyright (C) 1995-2024 Jean-loup Gailly and Mark Adler; contrib/minizip Copyright (C) 1998-2010 Gilles Vollant",
+        "role": "Deflate/gzip compression and contrib/minizip ZIP container reader/writer"
+      },
+      {
+        "id": "freetype",
+        "name": "freetype/freetype",
+        "version": "2.14.1",
+        "url": "https://download.savannah.gnu.org/releases/freetype/freetype-2.14.1.tar.xz",
+        "sha256": "32427e8c471ac095853212a37aef816c60b42052d4d9e48230bab3bdf2936ccc",
+        "sentinel": "CMakeLists.txt",
+        "sentinel_sha256": "92547ea2f7999851dd90ec3152738fa013fcdc1d431cd4649257b57390ac80da",
+        "license": "FTL or GPL-2.0-or-later",
+        "copyright": "Copyright (C) 1996-2025 David Turner, Robert Wilhelm, and Werner Lemberg",
+        "role": "Cross-platform glyph metrics and license table source in denigma"
+      }
+    ],
+    "vendored_components": [
+      {
+        "id": "blast",
+        "parent_repo": "finale-mus-reader",
+        "path": "src/finale-mus-reader/third_party/blast",
+        "license": "Zlib",
+        "copyright": "Copyright (C) 2003, 2012, 2013 Mark Adler",
+        "role": "PKWare DCL decompression for legacy Finale .mus files"
+      },
+      {
+        "id": "w3c-mnx-schema",
+        "parent_repo": "mnxdom",
+        "path": "src/mnxdom/third_party/w3c-mnx/mnx-schema.json",
+        "license": "W3C Community Final Specification Agreement / W3C Software and Document License",
+        "copyright": "Copyright (c) W3C Music Notation Community Group",
+        "role": "Embedded MNX JSON schema and example fixtures"
+      },
+      {
+        "id": "mx-vendored-pugixml",
+        "parent_repo": "mx",
+        "path": "src/mx/src/private/pugixml",
+        "version": "1.15",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2006-2025 Arseny Kapoulkine",
+        "role": "Vendored pugixml 1.15 inside webern/mx (bypassed when parent defines TARGET pugixml)"
+      },
+      {
+        "id": "musxdom-music-theory",
+        "parent_repo": "musxdom",
+        "path": "src/musxdom/src/music_theory",
+        "license": "MIT",
+        "copyright": "Copyright (c) 2024-2026 Robert G. Patterson",
+        "role": "Header-only diatonic/microtonal pitch and transposition helpers"
+      }
+    ],
+    "fixtures": [
+      {
+        "id": "f2000-empty-mus",
+        "source_repo": "finale-mus-reader",
+        "source_relpath": "tests/evidence/F2000/F2000-empty.mus",
+        "sha256": "1b80f1797e36762e76d981e8aa6f1103bb23db82726a7ac20b3743867ab2215a",
+        "size": 4715,
+        "license": "MIT",
+        "description": "MIT-licensed Finale 2000 empty score fixture from finale-mus-reader"
+      }
+    ]
+  },
+  "work_package_a_cmake_and_offline_build": {
+    "sandbox_profile": "tools/openmusx-evaluation/offline.sb",
+    "sandbox_network_block": {
+      "target_ip": "140.82.112.4",
+      "target_port": 443,
+      "exit_code": 42,
+      "blocked_by_sandbox": true,
+      "stdout": "BLOCKED_EPERM:[Errno 1] Operation not permitted",
+      "stderr": ""
+    },
+    "timings_sec": {
+      "configure": 3.346,
+      "build": 90.094,
+      "ctest": 2.706
+    },
+    "denigma_version": "denigma 4.0.0",
+    "single_musx_target_verified": true,
+    "legacy_mus_smoke": {
+      "fixture": "tests/evidence/F2000/F2000-empty.mus",
+      "sha256": "1b80f1797e36762e76d981e8aa6f1103bb23db82726a7ac20b3743867ab2215a",
+      "status": "ok",
+      "measures_count": 1,
+      "staves_count": 1
+    },
+    "const_barrier": {
+      "status": "ok",
+      "negative_mutation_rejected": true,
+      "positive_static_assert_accepted": true
+    },
+    "source_tree_hygiene": {
+      "unexpected_mutations": {},
+      "observed_expected_mutations": {},
+      "mx_configure_time_write": "src/private/mxtest/file/PathRoot.h",
+      "denigma_release_post_build_copy_hazard": "CMakeLists.txt lines 401-421 copy $<TARGET_FILE:denigma> into ${CMAKE_CURRENT_SOURCE_DIR}/denigma when CMAKE_BUILD_TYPE=Release"
+    },
+    "negative_source_guards": [
+      {
+        "case": "missing_git_repo",
+        "dependency": "mnxdom",
+        "exit_code": 1,
+        "rejected": true
+      },
+      {
+        "case": "wrong_git_commit",
+        "dependency": "smufl-mapping",
+        "exit_code": 1,
+        "rejected": true
+      },
+      {
+        "case": "dirty_git_tree",
+        "dependency": "smufl-mapping",
+        "exit_code": 1,
+        "rejected": true
+      },
+      {
+        "case": "corrupted_archive_sha256",
+        "dependency": "pugixml",
+        "exit_code": 1,
+        "rejected": true
+      },
+      {
+        "case": "modified_extracted_archive_tree",
+        "dependency": "pugixml",
+        "exit_code": 1,
+        "rejected": true
+      }
+    ],
+    "platform_audit": {
+      "musxdom": {
+        "macos": "-framework CoreFoundation (src/musx/dom/Document.cpp)",
+        "windows": "standard Win32 / C++20",
+        "linux": "standard C++20"
+      },
+      "finale_mus_reader": {
+        "macos": "-framework CoreFoundation (src/import/support/text_encoding.cpp)",
+        "windows": "Win32 MultiByteToWideChar / WideCharToMultiByte",
+        "linux": "Iconv::Iconv"
+      },
+      "denigma": {
+        "macos": "freetype + -framework CoreText -framework CoreFoundation (DENIGMA_USE_CORETEXT=1)",
+        "windows": "freetype + dwrite (DENIGMA_USE_DIRECTWRITE=1)",
+        "linux": "freetype + fontconfig (DENIGMA_USE_FONTCONFIG=1)"
+      }
+    }
+  },
+  "work_package_b_corpus_evaluation": {
+    "manifest_sha256": "4ca2b2a6f7cbf4d8bf22ab2b50c87f7a20da71f95f304b77a78a36054093efe4",
+    "total_rows": 641,
+    "system_rows": 368,
+    "user_stock_rows": 266,
+    "owner_rows": 7,
+    "elapsed_sec": 101.13,
+    "stage_summary": {
+      "extract": {
+        "total": 641,
+        "succeeded": 641,
+        "failed": 0,
+        "rows_with_warnings": 0,
+        "category_counts": {},
+        "failed_rows": []
+      },
+      "load": {
+        "total": 641,
+        "succeeded": 641,
+        "failed": 0,
+        "rows_with_warnings": 33,
+        "category_counts": {
+          "unknown_xml_element_warning": 6,
+          "other_warning": 27
+        },
+        "failed_rows": []
+      },
+      "mss": {
+        "total": 641,
+        "succeeded": 641,
+        "failed": 0,
+        "rows_with_warnings": 33,
+        "category_counts": {
+          "unknown_xml_element_warning": 6,
+          "other_warning": 27
+        },
+        "failed_rows": []
+      },
+      "musicxml": {
+        "total": 641,
+        "succeeded": 641,
+        "failed": 0,
+        "rows_with_warnings": 33,
+        "category_counts": {
+          "unknown_xml_element_warning": 6,
+          "other_warning": 27
+        },
+        "failed_rows": []
+      }
+    },
+    "historical_8_failures_comparison": [
+      {
+        "row_index": 76,
+        "row_id": "row-076",
+        "source_root": "system",
+        "sha256": "30d07924d20d8240a32014340cf723679723a5f9327925ed406a12c057197cb8",
+        "system_relpath": "Finale/Music Files/Tutorials/Tutorial 7c.musx",
+        "historical_denigma_3_1_0": {
+          "mss_export": "error",
+          "historical_error": "denigma 3.1.0 (--enigmaxml --mss): Staff 1 was not mapped to an instrument. (plus Layout for system 6 of part 1/3/4/6 is in an unknown state)"
+        },
+        "pinned_openmusx_issue_46": {
+          "cli_score_export": "ok",
+          "cli_all_parts_export": "ok (all score + 6 part .mss and .musicxml files written)",
+          "extract": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "load": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "mss": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "musicxml": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          }
+        }
+      },
+      {
+        "row_index": 152,
+        "row_id": "row-152",
+        "source_root": "system",
+        "sha256": "270df085a26962050c2e48681131d0c278827927124f932cfab8a4e2f80e44b1",
+        "system_relpath": "Finale 2014/Music Files/Tutorials/Tutorial 7c.musx",
+        "historical_denigma_3_1_0": {
+          "mss_export": "error",
+          "historical_error": "denigma 3.1.0 (--enigmaxml --mss): Staff 1 was not mapped to an instrument. (plus Layout for system 6 of part 1/3/4/6 is in an unknown state)"
+        },
+        "pinned_openmusx_issue_46": {
+          "cli_score_export": "ok",
+          "cli_all_parts_export": "ok (all score + 6 part .mss and .musicxml files written)",
+          "extract": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "load": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "mss": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "musicxml": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          }
+        }
+      },
+      {
+        "row_index": 230,
+        "row_id": "row-230",
+        "source_root": "system",
+        "sha256": "270df085a26962050c2e48681131d0c278827927124f932cfab8a4e2f80e44b1",
+        "system_relpath": "Finale 2014.5/Music Files/Tutorials/Tutorial 7c.musx",
+        "historical_denigma_3_1_0": {
+          "mss_export": "error",
+          "historical_error": "denigma 3.1.0 (--enigmaxml --mss): Staff 1 was not mapped to an instrument. (plus Layout for system 6 of part 1/3/4/6 is in an unknown state)"
+        },
+        "pinned_openmusx_issue_46": {
+          "cli_score_export": "ok",
+          "cli_all_parts_export": "ok (all score + 6 part .mss and .musicxml files written)",
+          "extract": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "load": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "mss": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "musicxml": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          }
+        }
+      },
+      {
+        "row_index": 305,
+        "row_id": "row-305",
+        "source_root": "system",
+        "sha256": "faa00161d5a9ebe83eec71233e75b1e4f580c7ebd3580161ddc8f582ac208f6a",
+        "system_relpath": "Finale 27/Music Files/Templates/Choir Templates/Show Choir.musx",
+        "historical_denigma_3_1_0": {
+          "mss_export": "error",
+          "historical_error": "denigma 3.1.0 (--enigmaxml --mss): Staff 8 was not mapped to an instrument. (plus Layout for system 20..24 of part 5 is in an unknown state)"
+        },
+        "pinned_openmusx_issue_46": {
+          "cli_score_export": "ok",
+          "cli_all_parts_export": "ok (all score + 7 part .mss and .musicxml files written)",
+          "extract": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "load": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "mss": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "musicxml": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          }
+        }
+      },
+      {
+        "row_index": 341,
+        "row_id": "row-341",
+        "source_root": "system",
+        "sha256": "2e9ab9742f037d400f68099676fe3ae6be096a3d6caa72121f66327143bfd8e1",
+        "system_relpath": "Finale 27/Music Files/Templates/Orchestral Templates/Pit Orchestra.musx",
+        "historical_denigma_3_1_0": {
+          "mss_export": "error",
+          "historical_error": "denigma 3.1.0 (--enigmaxml --mss): Staff 26 was not mapped to an instrument. (plus Layout for system 2..6 of part 20 is in an unknown state)"
+        },
+        "pinned_openmusx_issue_46": {
+          "cli_score_export": "ok",
+          "cli_all_parts_export": "in-memory MultiOutputConverter ok; CLI --all-parts fails writing 'Pit Orchestra.Piano/Vocal.mss' because part name 'Piano/Vocal' contains '/'",
+          "extract": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "load": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "mss": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "musicxml": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          }
+        }
+      },
+      {
+        "row_index": 366,
+        "row_id": "row-366",
+        "source_root": "system",
+        "sha256": "65c76f5a73ff62c645a598eb7829bb27f11db018c42b31107fe842b8b7962028",
+        "system_relpath": "Finale 27/Music Files/Tutorials/Tutorial 7c.musx",
+        "historical_denigma_3_1_0": {
+          "mss_export": "error",
+          "historical_error": "denigma 3.1.0 (--enigmaxml --mss): Staff 1 was not mapped to an instrument. (plus Layout for system 6 of part 1/3/4/6 is in an unknown state)"
+        },
+        "pinned_openmusx_issue_46": {
+          "cli_score_export": "ok",
+          "cli_all_parts_export": "ok (all score + 6 part .mss and .musicxml files written)",
+          "extract": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "load": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "mss": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "musicxml": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          }
+        }
+      },
+      {
+        "row_index": 595,
+        "row_id": "row-595",
+        "source_root": "user-stock",
+        "sha256": "faa00161d5a9ebe83eec71233e75b1e4f580c7ebd3580161ddc8f582ac208f6a",
+        "system_relpath": "Finale 27/Music Files/Templates/Choir Templates/Show Choir.musx",
+        "historical_denigma_3_1_0": {
+          "mss_export": "error",
+          "historical_error": "denigma 3.1.0 (--enigmaxml --mss): Staff 8 was not mapped to an instrument. (plus Layout for system 20..24 of part 5 is in an unknown state)"
+        },
+        "pinned_openmusx_issue_46": {
+          "cli_score_export": "ok",
+          "cli_all_parts_export": "ok (all score + 7 part .mss and .musicxml files written)",
+          "extract": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "load": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "mss": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "musicxml": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          }
+        }
+      },
+      {
+        "row_index": 631,
+        "row_id": "row-631",
+        "source_root": "user-stock",
+        "sha256": "2e9ab9742f037d400f68099676fe3ae6be096a3d6caa72121f66327143bfd8e1",
+        "system_relpath": "Finale 27/Music Files/Templates/Orchestral Templates/Pit Orchestra.musx",
+        "historical_denigma_3_1_0": {
+          "mss_export": "error",
+          "historical_error": "denigma 3.1.0 (--enigmaxml --mss): Staff 26 was not mapped to an instrument. (plus Layout for system 2..6 of part 20 is in an unknown state)"
+        },
+        "pinned_openmusx_issue_46": {
+          "cli_score_export": "ok",
+          "cli_all_parts_export": "in-memory MultiOutputConverter ok; CLI --all-parts fails writing 'Pit Orchestra.Piano/Vocal.mss' because part name 'Piano/Vocal' contains '/'",
+          "extract": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "load": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "mss": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          },
+          "musicxml": {
+            "status": "ok",
+            "error_count": 0,
+            "warning_count": 0,
+            "categories": [],
+            "errors": [],
+            "warnings": []
+          }
+        }
+      }
+    ]
+  },
+  "work_package_c_mutations_and_round_trip": {
+    "path_1_musxdom_in_memory": {
+      "verdict": "read_only_dom_for_core_instances",
+      "negative_compile_rejected": true,
+      "positive_compile_accepted": true,
+      "note_mutability_exception": "Entry::notes holds std::vector<std::shared_ptr<Note>> (non-const Note), whereas MusxInstance<T> is std::shared_ptr<const T> for Entry, Measure, TupletDef, Options, and Others records.",
+      "serializer_present": false
+    },
+    "path_2_enigmaxml_round_trip": {
+      "baseline_fixture": {
+        "name": "I12-tutorial-baseline.musx",
+        "sha256": "6414cb4aaf02fcd76e690db4828f08f60990a7c3bb807f3778cdab5f5df48e3b",
+        "decoded_xml_sha256": "1bac0ca580fc4f93f91d9d808b8f352f801deb5c6a76580b76c3929b4c906072",
+        "inspect": {
+          "entries": {
+            "129": {
+              "duration": 1024,
+              "notes": [
+                {
+                  "harm_alt": 0,
+                  "harm_lev": -3,
+                  "id": 1,
+                  "is_valid": true
+                }
+              ],
+              "num_notes": 1,
+              "tuplet_start": false
+            },
+            "130": {
+              "duration": 1536,
+              "notes": [
+                {
+                  "harm_alt": 0,
+                  "harm_lev": 0,
+                  "id": 1,
+                  "is_valid": true
+                }
+              ],
+              "num_notes": 1,
+              "tuplet_start": false
+            },
+            "131": {
+              "duration": 512,
+              "notes": [
+                {
+                  "harm_alt": 0,
+                  "harm_lev": -1,
+                  "id": 1,
+                  "is_valid": true
+                }
+              ],
+              "num_notes": 1,
+              "tuplet_start": false
+            },
+            "132": {
+              "duration": 1024,
+              "notes": [
+                {
+                  "harm_alt": 0,
+                  "harm_lev": 0,
+                  "id": 1,
+                  "is_valid": true
+                }
+              ],
+              "num_notes": 1,
+              "tuplet_start": false
+            },
+            "352": {
+              "duration": 512,
+              "notes": [
+                {
+                  "harm_alt": 0,
+                  "harm_lev": -10,
+                  "id": 1,
+                  "is_valid": true
+                }
+              ],
+              "num_notes": 1,
+              "tuplet_start": false
+            },
+            "353": {
+              "duration": 512,
+              "notes": [
+                {
+                  "harm_alt": 0,
+                  "harm_lev": -7,
+                  "id": 1,
+                  "is_valid": true
+                }
+              ],
+              "num_notes": 1,
+              "tuplet_start": false
+            },
+            "354": {
+              "duration": 512,
+              "notes": [
+                {
+                  "harm_alt": 0,
+                  "harm_lev": -6,
+                  "id": 1,
+                  "is_valid": true
+                }
+              ],
+              "num_notes": 1,
+              "tuplet_start": false
+            },
+            "355": {
+              "duration": 2048,
+              "notes": [
+                {
+                  "harm_alt": 0,
+                  "harm_lev": -5,
+                  "id": 1,
+                  "is_valid": true
+                }
+              ],
+              "num_notes": 1,
+              "tuplet_start": false
+            }
+          },
+          "measures": {
+            "part_0_cmper_1": {
+              "beats": 4,
+              "cmper": 1,
+              "div_beat": 1024,
+              "part_id": 0,
+              "positioning_mode": 4,
+              "source_part_id": 0,
+              "width": 136
+            },
+            "part_1_cmper_1": {
+              "beats": 4,
+              "cmper": 1,
+              "div_beat": 1024,
+              "part_id": 1,
+              "positioning_mode": 4,
+              "source_part_id": 1,
+              "width": 116
+            },
+            "part_2_cmper_1": {
+              "beats": 4,
+              "cmper": 1,
+              "div_beat": 1024,
+              "part_id": 2,
+              "positioning_mode": 3,
+              "source_part_id": 2,
+              "width": 168
+            }
+          },
+          "mode": "inspect-musx",
+          "status": "ok",
+          "tuplets": {},
+          "xml_bytes": 2539768,
+          "warning_or_error_messages": [],
+          "verbose_message_count": 106
+        }
+      },
+      "m0_noop_and_reencoded_controls": {
+        "noop_musx_sha256": "6414cb4aaf02fcd76e690db4828f08f60990a7c3bb807f3778cdab5f5df48e3b",
+        "reencoded_musx_sha256": "69b0cd193266ac8acc0bb13a448305279f0fe352cec00b9336c0a13af0e3874c",
+        "reencoded_xml_matches_baseline_exact": true,
+        "reencoded_model_matches_baseline_exact": true,
+        "container_preservation": {
+          "entries": [
+            {
+              "filename": "mimetype",
+              "compress_type": 0,
+              "original_sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae",
+              "repackaged_sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae",
+              "original_size": 34,
+              "repackaged_size": 34,
+              "unchanged": true
+            },
+            {
+              "filename": "META-INF/container.xml",
+              "compress_type": 8,
+              "original_sha256": "e7a6458765de7f984442efc6d28612de6beb679b50131b941cf18272f97ec6be",
+              "repackaged_sha256": "e7a6458765de7f984442efc6d28612de6beb679b50131b941cf18272f97ec6be",
+              "original_size": 252,
+              "repackaged_size": 252,
+              "unchanged": true
+            },
+            {
+              "filename": "NotationMetadata.xml",
+              "compress_type": 8,
+              "original_sha256": "07f84205214a9bd5a753574eea2208530de8e02a80794f205d7b2a7974088940",
+              "repackaged_sha256": "07f84205214a9bd5a753574eea2208530de8e02a80794f205d7b2a7974088940",
+              "original_size": 343,
+              "repackaged_size": 343,
+              "unchanged": true
+            },
+            {
+              "filename": "score.dat",
+              "compress_type": 8,
+              "original_sha256": "cabccce90d4f42719cbefe8f3a46674b55986d27662497ace9e333f021bafe72",
+              "repackaged_sha256": "545013d49b2a9e80d749dbaad27040b427248dea481f51494e35347486300d7c",
+              "original_size": 88440,
+              "repackaged_size": 78530,
+              "unchanged": false
+            }
+          ],
+          "output_sha256": "69b0cd193266ac8acc0bb13a448305279f0fe352cec00b9336c0a13af0e3874c",
+          "output_size": 79417
+        }
+      },
+      "m1_pitch_mutation": {
+        "target": "<entry entnum=\"129\"><note id=\"1\"><harmLev>-3 -> -2</harmLev>",
+        "matches_i12_pitch_edited_musical_content": true,
+        "i12_pitch_edited_sha256": "f79b2e7e35a720aab95931a2cf351a9b0bb782ebdd14f64bd3f8f920ab7a2e9f",
+        "i12_pitch_edited_xml_sha256": "2fb01e15af5ebbfe964e8e745bfc8a0373291495ce9a7b2f29aef4321865c5ae",
+        "mutated_xml_sha256": "e6e436dce66104195889ec37efb76b3ad1591e1fe6af839868ec1c313658559c",
+        "denigma_musx_sha256": "67f2235065b9b4da726ced5d4255846343cdf947a043bba6cd6ac3bfc324d159",
+        "preserved_musx_sha256": "1253370e590cba5d7c90bd84c43a27e7ef0924d9331844700f024c4d84aca7ff",
+        "undo_xml_sha256": "1bac0ca580fc4f93f91d9d808b8f352f801deb5c6a76580b76c3929b4c906072",
+        "undo_restores_exact_baseline_xml": true,
+        "undo_restores_exact_baseline_model": true,
+        "before_harm_lev": -3,
+        "after_denigma_harm_lev": -2,
+        "after_preserved_harm_lev": -2,
+        "after_undo_harm_lev": -3,
+        "reference_i12_harm_lev": -2,
+        "container_preservation": {
+          "entries": [
+            {
+              "filename": "mimetype",
+              "compress_type": 0,
+              "original_sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae",
+              "repackaged_sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae",
+              "original_size": 34,
+              "repackaged_size": 34,
+              "unchanged": true
+            },
+            {
+              "filename": "META-INF/container.xml",
+              "compress_type": 8,
+              "original_sha256": "e7a6458765de7f984442efc6d28612de6beb679b50131b941cf18272f97ec6be",
+              "repackaged_sha256": "e7a6458765de7f984442efc6d28612de6beb679b50131b941cf18272f97ec6be",
+              "original_size": 252,
+              "repackaged_size": 252,
+              "unchanged": true
+            },
+            {
+              "filename": "NotationMetadata.xml",
+              "compress_type": 8,
+              "original_sha256": "07f84205214a9bd5a753574eea2208530de8e02a80794f205d7b2a7974088940",
+              "repackaged_sha256": "07f84205214a9bd5a753574eea2208530de8e02a80794f205d7b2a7974088940",
+              "original_size": 343,
+              "repackaged_size": 343,
+              "unchanged": true
+            },
+            {
+              "filename": "score.dat",
+              "compress_type": 8,
+              "original_sha256": "cabccce90d4f42719cbefe8f3a46674b55986d27662497ace9e333f021bafe72",
+              "repackaged_sha256": "41d803fa57526a4a4bb9791d3c7685802fc6011e0020cd2eb0a6979c5d7b69b7",
+              "original_size": 88440,
+              "repackaged_size": 78532,
+              "unchanged": false
+            }
+          ],
+          "output_sha256": "1253370e590cba5d7c90bd84c43a27e7ef0924d9331844700f024c4d84aca7ff",
+          "output_size": 79419
+        },
+        "undo_container_preservation": {
+          "entries": [
+            {
+              "filename": "mimetype",
+              "compress_type": 0,
+              "original_sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae",
+              "repackaged_sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae",
+              "original_size": 34,
+              "repackaged_size": 34,
+              "unchanged": true
+            },
+            {
+              "filename": "META-INF/container.xml",
+              "compress_type": 8,
+              "original_sha256": "e7a6458765de7f984442efc6d28612de6beb679b50131b941cf18272f97ec6be",
+              "repackaged_sha256": "e7a6458765de7f984442efc6d28612de6beb679b50131b941cf18272f97ec6be",
+              "original_size": 252,
+              "repackaged_size": 252,
+              "unchanged": true
+            },
+            {
+              "filename": "NotationMetadata.xml",
+              "compress_type": 8,
+              "original_sha256": "07f84205214a9bd5a753574eea2208530de8e02a80794f205d7b2a7974088940",
+              "repackaged_sha256": "07f84205214a9bd5a753574eea2208530de8e02a80794f205d7b2a7974088940",
+              "original_size": 343,
+              "repackaged_size": 343,
+              "unchanged": true
+            },
+            {
+              "filename": "score.dat",
+              "compress_type": 8,
+              "original_sha256": "cabccce90d4f42719cbefe8f3a46674b55986d27662497ace9e333f021bafe72",
+              "repackaged_sha256": "545013d49b2a9e80d749dbaad27040b427248dea481f51494e35347486300d7c",
+              "original_size": 88440,
+              "repackaged_size": 78530,
+              "unchanged": false
+            }
+          ],
+          "output_sha256": "69b0cd193266ac8acc0bb13a448305279f0fe352cec00b9336c0a13af0e3874c",
+          "output_size": 79417
+        }
+      },
+      "m2_tuplet_mutation": {
+        "target": "<tupletDef entnum=\"352\" inci=\"0\"> (3:2 eighth triplet) + <entry entnum=\"352..355\">",
+        "matches_i12_tuplet_edited_musical_content": true,
+        "i12_tuplet_edited_sha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+        "i12_tuplet_edited_xml_sha256": "f7700cbfbb78d81e4619bdf1ea6fb0327ceadcffe0fc4d860928361a11520090",
+        "mutated_xml_sha256": "061a696d8f88579bfb4f67eb72d8f1c1db92107a6fced4d718c680b2f4b0ed57",
+        "denigma_musx_sha256": "02d1a3b84996f8e24d4d89108f5fb45d899389f9008f6c59d397968e0b5306ff",
+        "preserved_musx_sha256": "8a1936d57273768b4b9c72f5958681f855adaeb696f9bdedf3575fa6481cd62e",
+        "before_entry_352_duration": 512,
+        "after_denigma_entry_352_355_durations": [
+          512,
+          512,
+          512,
+          2048
+        ],
+        "after_preserved_entry_352_355_durations": [
+          512,
+          512,
+          512,
+          2048
+        ],
+        "after_tuplet_352": {
+          "display_duration": 512,
+          "display_number": 3,
+          "reference_duration": 512,
+          "reference_number": 2
+        },
+        "reference_i12_tuplet_352": {
+          "display_duration": 512,
+          "display_number": 3,
+          "reference_duration": 512,
+          "reference_number": 2
+        },
+        "container_preservation": {
+          "entries": [
+            {
+              "filename": "mimetype",
+              "compress_type": 0,
+              "original_sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae",
+              "repackaged_sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae",
+              "original_size": 34,
+              "repackaged_size": 34,
+              "unchanged": true
+            },
+            {
+              "filename": "META-INF/container.xml",
+              "compress_type": 8,
+              "original_sha256": "e7a6458765de7f984442efc6d28612de6beb679b50131b941cf18272f97ec6be",
+              "repackaged_sha256": "e7a6458765de7f984442efc6d28612de6beb679b50131b941cf18272f97ec6be",
+              "original_size": 252,
+              "repackaged_size": 252,
+              "unchanged": true
+            },
+            {
+              "filename": "NotationMetadata.xml",
+              "compress_type": 8,
+              "original_sha256": "07f84205214a9bd5a753574eea2208530de8e02a80794f205d7b2a7974088940",
+              "repackaged_sha256": "07f84205214a9bd5a753574eea2208530de8e02a80794f205d7b2a7974088940",
+              "original_size": 343,
+              "repackaged_size": 343,
+              "unchanged": true
+            },
+            {
+              "filename": "score.dat",
+              "compress_type": 8,
+              "original_sha256": "cabccce90d4f42719cbefe8f3a46674b55986d27662497ace9e333f021bafe72",
+              "repackaged_sha256": "4f49f1777559825b2d8c483c37ae5597e3edd3270f6fdf8254c3fc760877684e",
+              "original_size": 88440,
+              "repackaged_size": 78788,
+              "unchanged": false
+            }
+          ],
+          "output_sha256": "8a1936d57273768b4b9c72f5958681f855adaeb696f9bdedf3575fa6481cd62e",
+          "output_size": 79675
+        }
+      },
+      "m3_measure_width_and_part_override_mutation": {
+        "target": "<measSpec cmper=\"1\"> width 136 -> 240; <measSpec cmper=\"1\" part=\"2\" shared=\"true\"> width 168 -> 260",
+        "mutated_xml_sha256": "a893620ea410875b535caf26d42edbf1e4e560bb52725558e4eb66829d547c8a",
+        "denigma_musx_sha256": "593f8deb98964865ea1068a3ef112733cdb8b375ced2201f70800fa0941c3cde",
+        "preserved_musx_sha256": "2873f23273bb7a065c3bcb7804fb5dbdf5e3438d4a7b23788fdc06f5d1c34d1d",
+        "before_score_measure_1_width": 136,
+        "before_part_2_measure_1_width": 168,
+        "after_denigma_score_measure_1_width": 240,
+        "after_denigma_part_2_measure_1_width": 260,
+        "after_preserved_score_measure_1_width": 240,
+        "after_preserved_part_2_measure_1_width": 260,
+        "container_preservation": {
+          "entries": [
+            {
+              "filename": "mimetype",
+              "compress_type": 0,
+              "original_sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae",
+              "repackaged_sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae",
+              "original_size": 34,
+              "repackaged_size": 34,
+              "unchanged": true
+            },
+            {
+              "filename": "META-INF/container.xml",
+              "compress_type": 8,
+              "original_sha256": "e7a6458765de7f984442efc6d28612de6beb679b50131b941cf18272f97ec6be",
+              "repackaged_sha256": "e7a6458765de7f984442efc6d28612de6beb679b50131b941cf18272f97ec6be",
+              "original_size": 252,
+              "repackaged_size": 252,
+              "unchanged": true
+            },
+            {
+              "filename": "NotationMetadata.xml",
+              "compress_type": 8,
+              "original_sha256": "07f84205214a9bd5a753574eea2208530de8e02a80794f205d7b2a7974088940",
+              "repackaged_sha256": "07f84205214a9bd5a753574eea2208530de8e02a80794f205d7b2a7974088940",
+              "original_size": 343,
+              "repackaged_size": 343,
+              "unchanged": true
+            },
+            {
+              "filename": "score.dat",
+              "compress_type": 8,
+              "original_sha256": "cabccce90d4f42719cbefe8f3a46674b55986d27662497ace9e333f021bafe72",
+              "repackaged_sha256": "e8b960f9ae7ba2ba8c4677f5b1ffcccd9ba25dbbc32a0e1ae8eb50109c7ccb2c",
+              "original_size": 88440,
+              "repackaged_size": 78535,
+              "unchanged": false
+            }
+          ],
+          "output_sha256": "2873f23273bb7a065c3bcb7804fb5dbdf5e3438d4a7b23788fdc06f5d1c34d1d",
+          "output_size": 79422
+        },
+        "part_1_only_override_case": {
+          "target": "<measSpec cmper=\"1\" part=\"1\" shared=\"true\"> width 116 -> 132 (score=136, part 2=168 unchanged)",
+          "mutated_xml_sha256": "bd61c07c77acc5d3e01c1feff00a922d67dea7c6b562476dd79cb161ae7474d1",
+          "preserved_musx_sha256": "635b0dd3f04608cd05881b775389c657f02aa865cc77f6e1a5627ba47f3bf846",
+          "before_part_1_measure_1_width": 116,
+          "after_part_1_measure_1_width": 132,
+          "after_score_measure_1_width": 136,
+          "after_part_2_measure_1_width": 168,
+          "container_preservation": {
+            "entries": [
+              {
+                "filename": "mimetype",
+                "compress_type": 0,
+                "original_sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae",
+                "repackaged_sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae",
+                "original_size": 34,
+                "repackaged_size": 34,
+                "unchanged": true
+              },
+              {
+                "filename": "META-INF/container.xml",
+                "compress_type": 8,
+                "original_sha256": "e7a6458765de7f984442efc6d28612de6beb679b50131b941cf18272f97ec6be",
+                "repackaged_sha256": "e7a6458765de7f984442efc6d28612de6beb679b50131b941cf18272f97ec6be",
+                "original_size": 252,
+                "repackaged_size": 252,
+                "unchanged": true
+              },
+              {
+                "filename": "NotationMetadata.xml",
+                "compress_type": 8,
+                "original_sha256": "07f84205214a9bd5a753574eea2208530de8e02a80794f205d7b2a7974088940",
+                "repackaged_sha256": "07f84205214a9bd5a753574eea2208530de8e02a80794f205d7b2a7974088940",
+                "original_size": 343,
+                "repackaged_size": 343,
+                "unchanged": true
+              },
+              {
+                "filename": "score.dat",
+                "compress_type": 8,
+                "original_sha256": "cabccce90d4f42719cbefe8f3a46674b55986d27662497ace9e333f021bafe72",
+                "repackaged_sha256": "93850daccf274e6ff4c7d4b60674c5cf2db91ddbd0688b857722df5e07e8a071",
+                "original_size": 88440,
+                "repackaged_size": 78529,
+                "unchanged": false
+              }
+            ],
+            "output_sha256": "635b0dd3f04608cd05881b775389c657f02aa865cc77f6e1a5627ba47f3bf846",
+            "output_size": 79416
+          }
+        }
+      },
+      "m4_container_entry_preservation_audit": {
+        "fixture_row_id": "row-239",
+        "fixture_relpath": "Finale 27/Music Files/Document Styles/Band/Band.musx",
+        "fixture_sha256": "a850f28f5fb94aebddc6d1dc3dcd19667113d2d78356e9f673358d71f25064e7",
+        "original_entries": [
+          {
+            "filename": "mimetype",
+            "compress_type": 0,
+            "size": 34,
+            "sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae"
+          },
+          {
+            "filename": "META-INF/container.xml",
+            "compress_type": 8,
+            "size": 252,
+            "sha256": "e7a6458765de7f984442efc6d28612de6beb679b50131b941cf18272f97ec6be"
+          },
+          {
+            "filename": "NotationMetadata.xml",
+            "compress_type": 8,
+            "size": 348,
+            "sha256": "21814760a52a76fe1333fefc01e2a3577eaddc36c56dad6b1da5bf3844b79e4c"
+          },
+          {
+            "filename": "presets/10001.preset",
+            "compress_type": 8,
+            "size": 1077,
+            "sha256": "6d0b26e09dc08e664b00aebeaff990df749b9eb80c3e47653afec1669a6c69f1"
+          },
+          {
+            "filename": "presets/1.preset",
+            "compress_type": 8,
+            "size": 634,
+            "sha256": "01c6a8ec57a8fe03bb7cc404387f5e0540fd96d2c003d02d2a81c6b8f96b5721"
+          },
+          {
+            "filename": "score.dat",
+            "compress_type": 8,
+            "size": 106021,
+            "sha256": "7fdc17d9438cfa972a69cae319937617b4ca4c452d83df5996de7631909488f2"
+          }
+        ],
+        "denigma_repackaged_entries": [
+          {
+            "filename": "mimetype",
+            "compress_type": 0,
+            "size": 34,
+            "sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae"
+          },
+          {
+            "filename": "META-INF/container.xml",
+            "compress_type": 8,
+            "size": 246,
+            "sha256": "ccfd9012bfb765e06afbe94bb3bf89e50650046ce3dfbe9565e70ff4d0320509"
+          },
+          {
+            "filename": "NotationMetadata.xml",
+            "compress_type": 8,
+            "size": 331,
+            "sha256": "713579f038f35e0dc934dd8a2c27766b04f807de7bebec097283ad48e13bd7a4"
+          },
+          {
+            "filename": "score.dat",
+            "compress_type": 8,
+            "size": 106021,
+            "sha256": "7fdc17d9438cfa972a69cae319937617b4ca4c452d83df5996de7631909488f2"
+          }
+        ],
+        "preserved_repackaged_entries": [
+          {
+            "filename": "mimetype",
+            "compress_type": 0,
+            "size": 34,
+            "sha256": "e80115312c3cfa43ac9c0f5c51e6a9c6cdc27aed6a8e8a3810fcdbadd9c587ae"
+          },
+          {
+            "filename": "META-INF/container.xml",
+            "compress_type": 8,
+            "size": 252,
+            "sha256": "e7a6458765de7f984442efc6d28612de6beb679b50131b941cf18272f97ec6be"
+          },
+          {
+            "filename": "NotationMetadata.xml",
+            "compress_type": 8,
+            "size": 348,
+            "sha256": "21814760a52a76fe1333fefc01e2a3577eaddc36c56dad6b1da5bf3844b79e4c"
+          },
+          {
+            "filename": "presets/10001.preset",
+            "compress_type": 8,
+            "size": 1077,
+            "sha256": "6d0b26e09dc08e664b00aebeaff990df749b9eb80c3e47653afec1669a6c69f1"
+          },
+          {
+            "filename": "presets/1.preset",
+            "compress_type": 8,
+            "size": 634,
+            "sha256": "01c6a8ec57a8fe03bb7cc404387f5e0540fd96d2c003d02d2a81c6b8f96b5721"
+          },
+          {
+            "filename": "score.dat",
+            "compress_type": 8,
+            "size": 92102,
+            "sha256": "0e516847ab01ef434ac083c98b5125e213d1cbfd238112812fc93a9080962642"
+          }
+        ],
+        "entries_dropped_by_denigma": [
+          "presets/10001.preset",
+          "presets/1.preset"
+        ],
+        "preserved_all_entries": true,
+        "denigma_rewrote_notation_metadata": true,
+        "denigma_notation_metadata_creator": "denigma 4.0.0 reverse export"
+      }
+    }
+  },
+  "work_package_d_oracle_and_decision": {
+    "oracle": {
+      "status": "ok",
+      "historical_finale_27_reference_equivalence": {
+        "pitch_mutation_matches_finale_saved_i12": true,
+        "tuplet_mutation_matches_finale_saved_i12": true
+      },
+      "cases": [
+        {
+          "id": "noop",
+          "input_musx_sha256": "6414cb4aaf02fcd76e690db4828f08f60990a7c3bb807f3778cdab5f5df48e3b",
+          "resaved_exists": true,
+          "oracle_status": "passed_bounded_native_save",
+          "resaved_musx_sha256": "2073d679e189bf7147489298bc9ac1b67af563cc4b88563def043736170f3f9d",
+          "resaved_xml_sha256": "977a7fa476b54f11331d5133ecedee22ea83729445d701d498420eee2b1d5b13",
+          "normalized_xml_matches_input_except_modified_date": true,
+          "resaved_inspect": {
+            "entries": {
+              "129": {
+                "duration": 1024,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -3,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "130": {
+                "duration": 1536,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": 0,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "131": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -1,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "132": {
+                "duration": 1024,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": 0,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "352": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -10,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "353": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -7,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "354": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -6,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "355": {
+                "duration": 2048,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -5,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              }
+            },
+            "measures": {
+              "part_0_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 0,
+                "positioning_mode": 4,
+                "source_part_id": 0,
+                "width": 136
+              },
+              "part_1_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 1,
+                "positioning_mode": 4,
+                "source_part_id": 1,
+                "width": 116
+              },
+              "part_2_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 2,
+                "positioning_mode": 3,
+                "source_part_id": 2,
+                "width": 168
+              }
+            },
+            "mode": "inspect-musx",
+            "status": "ok",
+            "tuplets": {},
+            "xml_bytes": 2539768,
+            "warning_or_error_messages": [],
+            "verbose_message_count": 106
+          }
+        },
+        {
+          "id": "reencoded",
+          "input_musx_sha256": "69b0cd193266ac8acc0bb13a448305279f0fe352cec00b9336c0a13af0e3874c",
+          "resaved_exists": true,
+          "oracle_status": "passed_bounded_native_save",
+          "resaved_musx_sha256": "e06e67728e1a21aedef79e391ea54d4b1f086ee5a9e31a72979558605ba1eca1",
+          "resaved_xml_sha256": "977a7fa476b54f11331d5133ecedee22ea83729445d701d498420eee2b1d5b13",
+          "normalized_xml_matches_input_except_modified_date": true,
+          "resaved_inspect": {
+            "entries": {
+              "129": {
+                "duration": 1024,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -3,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "130": {
+                "duration": 1536,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": 0,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "131": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -1,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "132": {
+                "duration": 1024,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": 0,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "352": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -10,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "353": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -7,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "354": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -6,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "355": {
+                "duration": 2048,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -5,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              }
+            },
+            "measures": {
+              "part_0_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 0,
+                "positioning_mode": 4,
+                "source_part_id": 0,
+                "width": 136
+              },
+              "part_1_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 1,
+                "positioning_mode": 4,
+                "source_part_id": 1,
+                "width": 116
+              },
+              "part_2_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 2,
+                "positioning_mode": 3,
+                "source_part_id": 2,
+                "width": 168
+              }
+            },
+            "mode": "inspect-musx",
+            "status": "ok",
+            "tuplets": {},
+            "xml_bytes": 2539768,
+            "warning_or_error_messages": [],
+            "verbose_message_count": 106
+          }
+        },
+        {
+          "id": "pitch",
+          "input_musx_sha256": "1253370e590cba5d7c90bd84c43a27e7ef0924d9331844700f024c4d84aca7ff",
+          "resaved_exists": true,
+          "oracle_status": "passed_bounded_native_save",
+          "resaved_musx_sha256": "35db92b35d04adbe7f38e16e8d5d7eefb006c3a44dea19b537c2c614bb13399a",
+          "resaved_xml_sha256": "16c2b28756d2a0bbaf19e01df67ebfbfd730614fd7af8338704787e3400bfcbb",
+          "normalized_xml_matches_input_except_modified_date": true,
+          "resaved_inspect": {
+            "entries": {
+              "129": {
+                "duration": 1024,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -2,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "130": {
+                "duration": 1536,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": 0,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "131": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -1,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "132": {
+                "duration": 1024,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": 0,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "352": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -10,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "353": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -7,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "354": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -6,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "355": {
+                "duration": 2048,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -5,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              }
+            },
+            "measures": {
+              "part_0_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 0,
+                "positioning_mode": 4,
+                "source_part_id": 0,
+                "width": 136
+              },
+              "part_1_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 1,
+                "positioning_mode": 4,
+                "source_part_id": 1,
+                "width": 116
+              },
+              "part_2_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 2,
+                "positioning_mode": 3,
+                "source_part_id": 2,
+                "width": 168
+              }
+            },
+            "mode": "inspect-musx",
+            "status": "ok",
+            "tuplets": {},
+            "xml_bytes": 2539768,
+            "warning_or_error_messages": [],
+            "verbose_message_count": 106
+          }
+        },
+        {
+          "id": "undo",
+          "input_musx_sha256": "69b0cd193266ac8acc0bb13a448305279f0fe352cec00b9336c0a13af0e3874c",
+          "resaved_exists": true,
+          "oracle_status": "passed_bounded_native_save",
+          "resaved_musx_sha256": "d98e0e2252cfb74447d436f3ed8cf92fd02bea064a99f741aa5c7a60ce38a78c",
+          "resaved_xml_sha256": "977a7fa476b54f11331d5133ecedee22ea83729445d701d498420eee2b1d5b13",
+          "normalized_xml_matches_input_except_modified_date": true,
+          "resaved_inspect": {
+            "entries": {
+              "129": {
+                "duration": 1024,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -3,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "130": {
+                "duration": 1536,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": 0,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "131": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -1,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "132": {
+                "duration": 1024,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": 0,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "352": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -10,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "353": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -7,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "354": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -6,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "355": {
+                "duration": 2048,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -5,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              }
+            },
+            "measures": {
+              "part_0_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 0,
+                "positioning_mode": 4,
+                "source_part_id": 0,
+                "width": 136
+              },
+              "part_1_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 1,
+                "positioning_mode": 4,
+                "source_part_id": 1,
+                "width": 116
+              },
+              "part_2_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 2,
+                "positioning_mode": 3,
+                "source_part_id": 2,
+                "width": 168
+              }
+            },
+            "mode": "inspect-musx",
+            "status": "ok",
+            "tuplets": {},
+            "xml_bytes": 2539768,
+            "warning_or_error_messages": [],
+            "verbose_message_count": 106
+          }
+        },
+        {
+          "id": "part_1_width",
+          "input_musx_sha256": "635b0dd3f04608cd05881b775389c657f02aa865cc77f6e1a5627ba47f3bf846",
+          "resaved_exists": true,
+          "oracle_status": "passed_with_native_part_layout_materialization",
+          "resaved_musx_sha256": "89a7d389378a2b842006eef52368fd7aac73e3e61b9a51ec2d3549f5dd30dab0",
+          "resaved_xml_sha256": "312a0c2318611cf77256fbdcd56e212916c147a73aa4669a3e3070ca3140b5bb",
+          "normalized_xml_matches_input_except_modified_date": false,
+          "resaved_inspect": {
+            "entries": {
+              "129": {
+                "duration": 1024,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -3,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "130": {
+                "duration": 1536,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": 0,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "131": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -1,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "132": {
+                "duration": 1024,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": 0,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "352": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -10,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "353": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -7,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "354": {
+                "duration": 512,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -6,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              },
+              "355": {
+                "duration": 2048,
+                "notes": [
+                  {
+                    "harm_alt": 0,
+                    "harm_lev": -5,
+                    "id": 1,
+                    "is_valid": true
+                  }
+                ],
+                "num_notes": 1,
+                "tuplet_start": false
+              }
+            },
+            "measures": {
+              "part_0_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 0,
+                "positioning_mode": 4,
+                "source_part_id": 0,
+                "width": 136
+              },
+              "part_1_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 1,
+                "positioning_mode": 4,
+                "source_part_id": 1,
+                "width": 132
+              },
+              "part_2_cmper_1": {
+                "beats": 4,
+                "cmper": 1,
+                "div_beat": 1024,
+                "part_id": 2,
+                "positioning_mode": 3,
+                "source_part_id": 2,
+                "width": 168
+              }
+            },
+            "mode": "inspect-musx",
+            "status": "ok",
+            "tuplets": {},
+            "xml_bytes": 2528135,
+            "warning_or_error_messages": [],
+            "verbose_message_count": 106
+          },
+          "viewed_control_musx_sha256": "1960e2e2bb4c0641ef40937d1aadab165dc5ea3169c4fc5c1c9e699683b5482d",
+          "viewed_control_xml_sha256": "ccb24ede17ffbde06ed22c211ad39989e6ab7fe6230fcef99174d3fe3df9f7a1",
+          "native_part_layout_note": "Viewing linked parts in Finale 27 before Save As materializes 344 part-specific layout/voicing elements compared to an unviewed baseline; when compared against the identically viewed control (I46-noop-viewed-native.musx), only measSpec[@cmper='1'][@part='1']/width (116 -> 132) and first Voice system horzPercent (11109 -> 11018) differ."
+        }
+      ]
+    },
+    "adoption_matrix": {
+      "musxdom": {
+        "decision": "adopt_with_boundary",
+        "role": "Primary read/query/validation C++20 DOM for EnigmaXML and legacy .mus documents.",
+        "boundary": "Read-only for MusxInstance<T> (std::shared_ptr<const T>) with no XML serializer; mutations must operate on EnigmaXML before/after musxdom validation."
+      },
+      "finale_mus_reader": {
+        "decision": "adopt_with_boundary",
+        "role": "Legacy binary .mus (1988-2012) importer populating musx::dom::Document.",
+        "boundary": "Shares parent musx and zlibstatic targets; requires CoreFoundation on macOS, Win32 on Windows, iconv on Linux."
+      },
+      "denigma": {
+        "decision": "adopt_with_boundary",
+        "role": "Reference converter and harness tool for EnigmaXML extraction, MuseScore style (.mss), MusicXML, MNX, and SVG export.",
+        "boundary": "Keep out of default build; denigma --musx drops non-core ZIP entries (presets/*.preset, images/*) and rewrites NotationMetadata.xml, so production .musx writers must use a container-preserving ZIP repackager."
+      },
+      "mnxdom": {
+        "decision": "reference_only_transitive",
+        "role": "Pinned transitive dependency for denigma_mnx."
+      },
+      "smufl_mapping": {
+        "decision": "adopt_as_transitive_table",
+        "role": "Pinned transitive legacy font-to-SMuFL glyph mapping library used by denigma and musxdom."
+      },
+      "mx": {
+        "decision": "reference_only_transitive",
+        "role": "Pinned transitive MusicXML DOM for denigma_musicxml (writes PathRoot.h into source tree at configure time when MX_API=ON)."
+      },
+      "json_schema_validator": {
+        "decision": "reference_only_transitive",
+        "role": "Pinned transitive JSON Schema validator for mnxdom."
+      }
+    }
+  },
+  "prepared_fixtures": {
+    "I12-tutorial-baseline.musx": {
+      "sha256": "6414cb4aaf02fcd76e690db4828f08f60990a7c3bb807f3778cdab5f5df48e3b",
+      "size": 89317
+    },
+    "I12-pitch-edited.musx": {
+      "sha256": "f79b2e7e35a720aab95931a2cf351a9b0bb782ebdd14f64bd3f8f920ab7a2e9f",
+      "size": 89324
+    },
+    "I12-tuplet-edited.musx": {
+      "sha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+      "size": 89844
+    }
+  }
+}

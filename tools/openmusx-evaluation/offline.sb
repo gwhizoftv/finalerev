@@ -1,0 +1,6 @@
+(version 1)
+;; Issue #46 offline build enforcement profile.
+;; Allows local process execution and filesystem access, while denying all
+;; outbound/inbound network operations across the entire child process tree.
+(allow default)
+(deny network*)
