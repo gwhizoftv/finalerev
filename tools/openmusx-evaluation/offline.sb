@@ -1,0 +1,4 @@
+(version 1)
+; Network isolation, not a filesystem sandbox: compilers need system SDK files.
+(allow default)
+(deny network*)

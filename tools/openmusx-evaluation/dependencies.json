@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Issue 46 evaluation only; no application dependencies adopted",
+  "sources": [
+    {"id":"denigma","kind":"git","url":"https://github.com/openmusx/denigma.git","commit":"d76250e70c67a70a356182837f7e22b81b4f8deb","license":"MIT","patches":[]},
+    {"id":"musx","kind":"git","url":"https://github.com/openmusx/musxdom.git","commit":"cfbc896e3375dda487266a43001b9a0a2c370bde","license":"MIT","patches":[]},
+    {"id":"finale_mus_reader","kind":"git","url":"https://github.com/openmusx/finale-mus-reader.git","commit":"f4b1a33c668ca76cb9b3bd58cbbf9f5ff3eba167","license":"MIT","patches":[]},
+    {"id":"mnxdom","kind":"git","url":"https://github.com/rpatters1/mnxdom.git","commit":"e21521f6802d4f801bac75e5a7c2daef714bf846","license":"MIT","patches":[]},
+    {"id":"smufl_mapping","kind":"git","url":"https://github.com/openmusx/smufl-mapping.git","commit":"0d40955ab3d7acf7b171026d7fc15befd6d5b830","license":"MIT","patches":[]},
+    {"id":"mx","kind":"git","url":"https://github.com/webern/mx","commit":"0d3dba28a188c3273c24d52f1b15f7b63bcca765","license":"MIT","patches":[]},
+    {"id":"json_schema_validator","kind":"git","url":"https://github.com/pboettch/json-schema-validator","commit":"c780404a84dd9ba978ba26bc58d17cb43fa7bc80","license":"MIT","patches":[]},
+    {"id":"pugixml","kind":"archive","url":"https://github.com/zeux/pugixml/releases/download/v1.15/pugixml-1.15.tar.gz","sha256":"655ade57fa703fb421c2eb9a0113b5064bddb145d415dd1f88c79353d90d511a","license":"MIT","hashAuthority":"finale-mus-reader/cmake/ReaderDependencies.cmake at the fixed reader pin","patches":[]},
+    {"id":"nlohmann_json","kind":"archive","url":"https://github.com/nlohmann/json/releases/download/v3.12.0/json.tar.xz","sha256":"42f6e95cad6ec532fd372391373363b62a14af6d771056dbfc86160e6dfff7aa","license":"MIT","patches":[]},
+    {"id":"zlib","kind":"archive","url":"https://github.com/madler/zlib/releases/download/v1.3.1/zlib-1.3.1.tar.gz","sha256":"9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23","license":"Zlib","patches":[]},
+    {"id":"freetype","kind":"archive","url":"https://download-mirror.savannah.gnu.org/releases/freetype/freetype-2.14.1.tar.xz","sha256":"32427e8c471ac095853212a37aef816c60b42052d4d9e48230bab3bdf2936ccc","license":"FTL OR GPL-2.0-only; evaluation uses FTL","patches":[]}
+  ],
+  "vendored": [
+    {"source":"zlib","path":"contrib/minizip","role":"Denigma archive IO","notice":"contrib/minizip/MiniZip64_info.txt"},
+    {"source":"finale_mus_reader","path":"third_party/blast","role":"legacy decompression","notice":"third_party/blast/blast.c"},
+    {"source":"finale_mus_reader","path":"src/defaults","role":"embedded legacy import defaults","notice":"LICENSE"},
+    {"source":"mnxdom","path":"third_party/w3c-mnx","role":"schema/examples data; required during configure","notice":"retained inventory records all license and provenance files"},
+    {"source":"mx","path":"src/private/pugixml","role":"vendored alternate XML backend; shared pugixml target is selected","notice":"src/private/pugixml/pugixml.hpp"},
+    {"source":"mx","path":"src/private/cpul","role":"configured upstream test support; not selected for build","notice":"retained inventory records all license files"}
+  ],
+  "conditionalNotProvisioned": [
+    {"name":"googletest/Catch2/tinyxml2","condition":"upstream tests disabled"},
+    {"name":"w3c/smufl generator inputs","condition":"SMUFL_MAPPING_USE_PREGENERATED_HEADERS=ON"},
+    {"name":"HarfBuzz/Brotli/bzip2/libpng/FreeType zlib support","condition":"Denigma disables these FreeType optional dependencies"}
+  ],
+  "legacyFixture": {
+    "source":"finale_mus_reader",
+    "path":"tests/evidence/F2000/F2000-empty.mus",
+    "sha256":"1b80f1797e36762e76d981e8aa6f1103bb23db82726a7ac20b3743867ab2215a",
+    "license":"MIT; copyright 2026 Robert Patterson",
+    "provenance":["LICENSE","tests/evidence/README.md","tests/evidence/F2000/provenance.txt"]
+  },
+  "options": {
+    "CMAKE_BUILD_TYPE":"Debug", "CMAKE_CXX_STANDARD":23,
+    "denigma_BUILD_CLI":true, "denigma_BUILD_TESTING":false,
+    "denigma_BUILD_WASM":false, "denigma_BUILD_DOCS":false,
+    "denigma_BUILD_GAP_REPORT":true, "musx_BUILD_TESTING":false,
+    "mnxdom_BUILD_TESTING":false, "smufl_mapping_BUILD_TESTING":false,
+    "SMUFL_MAPPING_USE_PREGENERATED_HEADERS":true,
+    "MUSX_USE_PUGIXML":false,
+    "xmlBackend":"pugixml adapter enabled locally at include, matching Denigma musx_reader.h",
+    "FINALE_MUS_READER_INSTRUMENTATION":"OFF"
+  }
+}

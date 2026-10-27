@@ -67,3 +67,44 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Issue 46 isolated C++ evaluation
+
+The opt-in consumer in `tools/openmusx-evaluation/` downloads no sources during
+the application build and adds no application dependency. Its exact source URLs,
+commits, archive checksums, conditional dependencies and fixture provenance are
+in `tools/openmusx-evaluation/dependencies.json`. Sources, binaries, scores and
+their complete notices remain in the external evaluation directory.
+
+The evaluator calls Denigma's existing codec header and public conversion APIs,
+musxdom's model/parser APIs, and finale-mus-reader's import API. It does not
+implement a second copy of their codec. Retain the MIT permission and warranty
+text above with these copyright notices for the selected sources:
+
+- denigma: Copyright (c) 2025 Robert G. Patterson, Chris Roode; codec file
+  Copyright (C) 2024, Robert Patterson, crediting Deguerre.
+- musxdom, mnxdom and smufl-mapping: Copyright (c) 2025 Robert G. Patterson.
+- finale-mus-reader: Copyright (c) 2026 Robert Patterson. Its
+  `tests/evidence/README.md` and `F2000/provenance.txt` identify the selected
+  authored `F2000-empty.mus` fixture; it is covered by that project's MIT license.
+- mx: Copyright (c) 2017 Matthew James Briggs.
+- json-schema-validator: Copyright (c) 2016 Patrick Boettcher.
+
+Other external dependencies retain their own notices: pugixml 1.15 and
+nlohmann/json 3.12.0 (MIT); zlib 1.3.1 and its minizip contribution; reader's
+vendored blast decompressor; and FreeType 2.14.1 (this evaluation selects its
+FreeType License option, `docs/FTL.TXT`, rather than the alternative GPL option).
+mx contains another pugixml 1.15 source copy; the measured build instead links
+the shared pinned pugixml target. Its unbuilt test support has separate notices.
+mnxdom includes a W3C MNX schema/example snapshot with its own
+`third_party/w3c-mnx/UPSTREAM_COMMIT` provenance; the project MIT label alone is
+not a claim about every third-party data file.
+
+In particular, smufl-mapping's `LICENSE` explicitly limits MIT to its own work.
+Its `NOTICE.md` identifies MakeMusic-sourced mapping data and
+`glyphnamesFinale.json`, which is an application resource rather than OFL font
+software. Bravura glyph metadata has Steinberg's copyright notice and SIL OFL
+1.1 (`OFL.txt`). These distinctions remain a distribution review item before
+adoption. No fonts, mapping data, upstream source trees or owner scores are
+redistributed by this evaluation commit. The external source inventory retains
+the exact bytes and hashes of all these files.
