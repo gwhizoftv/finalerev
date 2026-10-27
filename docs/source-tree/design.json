@@ -20,7 +20,7 @@
       "status": "existing",
       "dependsOn": [],
       "external": ["musx", "finale_mus_reader", "denigma", "pugixml"],
-      "responsibility": "Document session, open-document registry and the import/export adapters over the pinned readers and converters. Exists today as finalerev-core (app/core + app/integration)."
+      "responsibility": "Document session and import adapters, implemented in app/document since stage 1; the open-document registry and export adapters remain proposed."
     },
     {
       "name": "finalerev-editing",
@@ -63,14 +63,14 @@
       "responsibility": "Objective-C++ macOS UI library: application lifecycle, document controller, windows, score view, menus, dialogs and platform services (drawing, fonts, printing, Audio Unit playback)."
     },
     {
-      "name": "FinaleRev",
+      "name": "Fluidic",
       "folder": "app/macos",
       "kind": "macos-bundle-executable",
       "platform": "macos",
       "status": "existing",
       "dependsOn": ["finalerev-macos-ui"],
       "external": ["AppKit"],
-      "responsibility": "macOS application bundle and entry point only. Today it compiles FinaleAppDelegate.mm directly and links finalerev-core."
+      "responsibility": "Stage 1 macOS bundle compiles FinaleAppDelegate.mm directly and links finalerev-document; stage 2 will extract finalerev-macos-ui and leave only the entry point in the bundle."
     },
     {
       "name": "finalerev-windows-ui",
@@ -83,14 +83,14 @@
       "responsibility": "Separate Windows UI library with the same responsibilities as the macOS library. Framework (Win32 with Direct2D/DirectWrite or WinUI 3) is an open decision; no Windows file name is recovered evidence."
     },
     {
-      "name": "FinaleRevWin",
+      "name": "FluidicWin",
       "folder": "app/windows",
       "kind": "windows-executable",
       "platform": "windows",
       "status": "proposed",
       "dependsOn": ["finalerev-windows-ui"],
       "external": [],
-      "responsibility": "Windows entry point only (output name FinaleRev.exe)."
+      "responsibility": "Windows entry point only (output name Fluidic.exe)."
     },
     {
       "name": "finalerev-document-tests",
@@ -100,7 +100,7 @@
       "status": "existing",
       "dependsOn": ["finalerev-document"],
       "external": ["denigma"],
-      "responsibility": "Headless CTest coverage of the document layer. Exists today as finalerev-core-tests."
+      "responsibility": "Headless CTest coverage of the document layer, declared in app/document/CMakeLists.txt since stage 1."
     }
   ],
   "files": [
@@ -110,7 +110,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "build",
-      "responsibility": "Adds the subsystem folders and platform UI folders; today it declares finalerev-core, FinaleRev and the test target directly.",
+      "responsibility": "Adds the document subdirectory and, on Apple platforms, the macos subdirectory; subsystem CMake files own their targets.",
       "finaleRefs": [],
       "dependencyRefs": [],
       "entryPoints": [],
@@ -121,10 +121,10 @@
     {
       "path": "app/document/CMakeLists.txt",
       "target": "finalerev-document",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "build",
-      "responsibility": "Declares finalerev-document with musx, finale_mus_reader, denigma and pugixml as PRIVATE dependencies so no upstream header becomes public.",
+      "responsibility": "Declares finalerev-document and its BUILD_TESTING-gated tests; musx, finale_mus_reader, denigma and pugixml remain PRIVATE document dependencies.",
       "finaleRefs": [],
       "dependencyRefs": [],
       "entryPoints": [],
@@ -136,7 +136,6 @@
       "path": "app/document/MusicDocument.h",
       "target": "finalerev-document",
       "status": "existing",
-      "currentPath": "app/core/MusicDocument.h",
       "platform": "portable",
       "implementation": "app",
       "responsibility": "Public portable session type finalerev::MusicDocument: title, source path, retained original bytes and EnigmaXML, summary and diagnostics; holds the loaded musx DOM privately.",
@@ -151,7 +150,6 @@
       "path": "app/document/MusicDocument.cpp",
       "target": "finalerev-document",
       "status": "existing",
-      "currentPath": "app/core/MusicDocument.cpp",
       "platform": "portable",
       "implementation": "app",
       "responsibility": "Session open/create, delegating container and model work to import/MusxImport.",
@@ -194,22 +192,20 @@
       "path": "app/document/import/MusxImport.h",
       "target": "finalerev-document",
       "status": "existing",
-      "currentPath": "app/integration/MusxImport.h",
       "platform": "portable",
       "implementation": "adapter",
-      "responsibility": "Internal adapter interface: Loaded result, import of MUSX/FTMX/legacy MUS bytes and starter-document creation.",
+      "responsibility": "Internal adapter interface: Loaded result, import of MUSX/FTMX/legacy MUS bytes and starter-document creation. Stage 1 retains finalerev::integration to avoid an unnecessary API rename.",
       "finaleRefs": ["finale:range:553:MarkupFileRead.cpp"],
       "dependencyRefs": [],
       "entryPoints": ["finalerev::integration::import", "finalerev::integration::create"],
       "dependsOn": ["app/document/MusicDocument.h"],
       "confidence": "high",
-      "questions": ["The namespace finalerev::integration may become finalerev::document when the file moves; that rename is part of stage 1."]
+      "questions": []
     },
     {
       "path": "app/document/import/MusxImport.cpp",
       "target": "finalerev-document",
       "status": "existing",
-      "currentPath": "app/integration/MusxImport.cpp",
       "platform": "portable",
       "implementation": "adapter",
       "responsibility": "Confines Denigma container extraction, musx DocumentFactory parsing with the pugixml backend, finale_mus_reader legacy reading and serialized logger capture.",
@@ -669,10 +665,10 @@
     {
       "path": "app/macos/CMakeLists.txt",
       "target": "finalerev-macos-ui",
-      "status": "proposed",
+      "status": "existing",
       "platform": "macos",
       "implementation": "build",
-      "responsibility": "Declares finalerev-macos-ui (OBJCXX) and the FinaleRev bundle; only this folder enables Objective-C++ and Apple frameworks.",
+      "responsibility": "Declares the Fluidic bundle with AppKit and UniformTypeIdentifiers; stage 2 will add finalerev-macos-ui. Root language setup and the Apple-only toolchain probe remain unchanged in stage 1.",
       "finaleRefs": [],
       "dependencyRefs": [],
       "entryPoints": [],
@@ -682,7 +678,7 @@
     },
     {
       "path": "app/macos/main.mm",
-      "target": "FinaleRev",
+      "target": "Fluidic",
       "status": "proposed",
       "platform": "macos",
       "implementation": "app",
@@ -696,7 +692,7 @@
     },
     {
       "path": "app/macos/Info.plist.in",
-      "target": "FinaleRev",
+      "target": "Fluidic",
       "status": "existing",
       "platform": "macos",
       "implementation": "build",
@@ -966,7 +962,7 @@
       "status": "proposed",
       "platform": "windows",
       "implementation": "build",
-      "responsibility": "Declares finalerev-windows-ui and FinaleRevWin; only this folder uses the Windows SDK.",
+      "responsibility": "Declares finalerev-windows-ui and FluidicWin; only this folder uses the Windows SDK.",
       "finaleRefs": [],
       "dependencyRefs": [],
       "entryPoints": [],
@@ -977,7 +973,7 @@
     },
     {
       "path": "app/windows/WinMain.cpp",
-      "target": "FinaleRevWin",
+      "target": "FluidicWin",
       "status": "proposed",
       "platform": "windows",
       "implementation": "app",
@@ -1246,28 +1242,30 @@
     }
   ],
   "currentFiles": [
-    {"path": "app/CMakeLists.txt", "proposed": ["app/CMakeLists.txt", "app/document/CMakeLists.txt", "app/macos/CMakeLists.txt"], "change": "component extraction: target declarations move to subsystem CMakeLists files; finalerev-core becomes finalerev-document", "stage": 1},
-    {"path": "app/core/MusicDocument.h", "proposed": ["app/document/MusicDocument.h"], "change": "simple move", "stage": 1},
-    {"path": "app/core/MusicDocument.cpp", "proposed": ["app/document/MusicDocument.cpp"], "change": "simple move", "stage": 1},
-    {"path": "app/integration/MusxImport.h", "proposed": ["app/document/import/MusxImport.h"], "change": "simple move", "stage": 1},
-    {"path": "app/integration/MusxImport.cpp", "proposed": ["app/document/import/MusxImport.cpp"], "change": "simple move", "stage": 1},
+    {"path": "app/CMakeLists.txt", "proposed": ["app/CMakeLists.txt"], "change": "retained after stage 1 split", "stage": 0},
+    {"path": "app/document/CMakeLists.txt", "proposed": ["app/document/CMakeLists.txt"], "change": "retained; document and test targets implemented in stage 1", "stage": 0},
+    {"path": "app/macos/CMakeLists.txt", "proposed": ["app/macos/CMakeLists.txt"], "change": "stage 2 adds finalerev-macos-ui to the existing bundle declarations", "stage": 2},
+    {"path": "app/document/MusicDocument.h", "proposed": ["app/document/MusicDocument.h"], "change": "retained after stage 1 move", "stage": 0},
+    {"path": "app/document/MusicDocument.cpp", "proposed": ["app/document/MusicDocument.cpp"], "change": "retained after stage 1 move", "stage": 0},
+    {"path": "app/document/import/MusxImport.h", "proposed": ["app/document/import/MusxImport.h"], "change": "retained after stage 1 move", "stage": 0},
+    {"path": "app/document/import/MusxImport.cpp", "proposed": ["app/document/import/MusxImport.cpp"], "change": "retained after stage 1 move", "stage": 0},
     {"path": "app/macos/FinaleAppDelegate.mm", "proposed": ["app/macos/main.mm", "app/macos/FinaleAppDelegate.h", "app/macos/FinaleAppDelegate.mm", "app/macos/FCMacDocumentController.mm", "app/macos/MusicWindowController.mm", "app/macos/FinaleLaunchDialog.mm", "app/macos/ApplicationMenus.mm"], "change": "component extraction", "stage": 2},
     {"path": "app/macos/Info.plist.in", "proposed": ["app/macos/Info.plist.in"], "change": "retained", "stage": 0},
-    {"path": "tests/MusicDocumentTests.cpp", "proposed": ["tests/MusicDocumentTests.cpp"], "change": "retained; include paths follow stage 1", "stage": 1}
+    {"path": "tests/MusicDocumentTests.cpp", "proposed": ["tests/MusicDocumentTests.cpp"], "change": "retained; stage 1 links finalerev-document", "stage": 0}
   ],
   "migration": [
-    {"stage": 1, "kind": "simple move", "summary": "Move app/core and app/integration into app/document and app/document/import; rename finalerev-core to finalerev-document and finalerev-core-tests to finalerev-document-tests; split app/CMakeLists.txt. Behaviour and CI scope unchanged."},
-    {"stage": 2, "kind": "component extraction", "summary": "Split FinaleAppDelegate.mm into main.mm, FinaleAppDelegate, FCMacDocumentController, MusicWindowController, FinaleLaunchDialog and ApplicationMenus inside a finalerev-macos-ui library; FinaleRev keeps only main.mm."},
+    {"stage": 1, "kind": "simple move", "summary": "Completed in issue 58: moved app/core and app/integration into app/document and app/document/import; renamed finalerev-core to finalerev-document and finalerev-core-tests to finalerev-document-tests; split document and macOS CMake declarations. Behaviour and CI scope unchanged; finalerev::integration retained by decision."},
+    {"stage": 2, "kind": "component extraction", "summary": "Split FinaleAppDelegate.mm into main.mm, FinaleAppDelegate, FCMacDocumentController, MusicWindowController, FinaleLaunchDialog and ApplicationMenus inside a finalerev-macos-ui library; Fluidic keeps only main.mm."},
     {"stage": 3, "kind": "dependency reuse", "summary": "Add document/export/ScoreExport over Denigma's MusicXML, MNX, MuseScore and SVG converters."},
     {"stage": 4, "kind": "new implementation", "summary": "Editing: EditCommand, UndoHistory, Selection and NoteEntry, gated by the SETUP.md section 2.2 mutation and writer proof; save/writer files are designed there."},
     {"stage": 5, "kind": "new implementation", "summary": "Layout display list, page/system/notation layout, glyph mapping over smufl_mapping, FontMetrics, then MusView drawing and printing on macOS."},
     {"stage": 6, "kind": "new implementation", "summary": "Playback timeline, repeat traversal and settings, then the macOS Audio Unit backend."},
-    {"stage": 7, "kind": "new implementation", "summary": "Windows UI library and FinaleRevWin after the Windows framework decision."}
+    {"stage": 7, "kind": "new implementation", "summary": "Windows UI library and FluidicWin after the Windows framework decision."}
   ],
   "families": {
-    "telemetry": {"disposition": "excluded", "confidence": "high", "reason": "Usage tracking and event publishing; not planned for FinaleRev."},
+    "telemetry": {"disposition": "excluded", "confidence": "high", "reason": "Usage tracking and event publishing; not planned for Fluidic."},
     "third-party": {"disposition": "excluded", "confidence": "high", "reason": "Statically compiled third-party component (THIRD-PARTY.md); not our code and not reused from the binary."},
-    "unit-test-framework": {"disposition": "excluded", "confidence": "high", "reason": "Finale's CppUnitLite framework copy; FinaleRev tests use CTest and Python unittest."},
+    "unit-test-framework": {"disposition": "excluded", "confidence": "high", "reason": "Finale's CppUnitLite framework copy; Fluidic tests use CTest and Python unittest."},
     "finale-tests": {"disposition": "research-support", "confidence": "medium", "reason": "Finale's own test cases and helpers; evidence for future fixtures only."},
     "plugin-host": {"disposition": "excluded", "confidence": "medium", "reason": "Plogue, VST and internal-synth hosting; replaced by the Audio Unit direction in ROADMAP.md."},
     "registration": {"disposition": "excluded", "confidence": "medium", "reason": "Registration, licensing or online sharing service; outside the planned application."},
