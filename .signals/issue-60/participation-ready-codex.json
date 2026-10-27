@@ -1,0 +1,9 @@
+{
+  "protocolVersion": 1,
+  "issue": 60,
+  "issueSessionId": "issue-60:182e6614c5046c87478e8c5b1813a6fc18e37d5d",
+  "agent": "codex",
+  "artifact": "participation-ready",
+  "baselineSha": "182e6614c5046c87478e8c5b1813a6fc18e37d5d",
+  "automationDigest": "623a867e2e960ea6bf717417eb4346832068875119a7c0efb33915ce06fa03ad"
+}
