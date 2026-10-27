@@ -1,0 +1,46 @@
+{
+  "actionId": "1f9dffbf-f4f5-4d1d-b36e-e087576512eb",
+  "agent": "codex",
+  "artifact": "plan-ballot",
+  "choice": "codex",
+  "inputSetHash": "69170f0fd2736212e663ad9e7bfa3c0f0f8557ed54d1a9a3b70950cc49b016ba",
+  "issue": 58,
+  "issueSessionId": "issue-58:04ddccd7e2308508e8b84928499e6a5a256701bb",
+  "plans": [
+    {
+      "agent": "claude",
+      "commitSha": "b05018fe57fbfc34f4633872371f102edd784287",
+      "path": ".plans/issue-58/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "336cb2ec247bfcaf6f3fd8cc81041ac977c7c7c9",
+      "path": ".plans/issue-58/plan.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "e9ea279e9b9ab619d65526def9863f0916e0a1e8",
+      "path": ".plans/issue-58/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Codex provides the smallest complete Stage 1 plan with both CMake splits, correct tracked-path mapping and focused reuse of existing tests, with the retained integration namespace recorded as a settled catalog decision and the roadmap's owner gates preserved.",
+  "responseSha256": "4221ad767e5053783a5fc9ecc8e11edbba6a19857aa4c36fd962c60982f7d993",
+  "reviews": [
+    {
+      "agent": "claude",
+      "commitSha": "6f1686f880a6b65fe3fca04a39a659e686919c14",
+      "path": ".plans/issue-58/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "9930538482ddbc45c209b9ae27e6d966ff327239",
+      "path": ".plans/issue-58/review.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "30e517f77af78d77aaf5f9ac7f7e5c1c578b412f",
+      "path": ".plans/issue-58/review.md"
+    }
+  ]
+}

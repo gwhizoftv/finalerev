@@ -1,0 +1,46 @@
+{
+  "actionId": "ccb6793b-e914-4396-ba18-abad299602db",
+  "agent": "claude",
+  "artifact": "plan-ballot",
+  "choice": "codex",
+  "inputSetHash": "69170f0fd2736212e663ad9e7bfa3c0f0f8557ed54d1a9a3b70950cc49b016ba",
+  "issue": 58,
+  "issueSessionId": "issue-58:04ddccd7e2308508e8b84928499e6a5a256701bb",
+  "plans": [
+    {
+      "agent": "claude",
+      "commitSha": "b05018fe57fbfc34f4633872371f102edd784287",
+      "path": ".plans/issue-58/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "336cb2ec247bfcaf6f3fd8cc81041ac977c7c7c9",
+      "path": ".plans/issue-58/plan.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "e9ea279e9b9ab619d65526def9863f0916e0a1e8",
+      "path": ".plans/issue-58/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Codex's plan is the only one with no blocking finding in any of the three reviews: it replaces currentFiles correctly, covers both catalogued stage 1 CMake files, keeps the prescribed finalerev-document target names and CTest/CI scope, and its remaining issues (the stale MusxImport namespace question and the ROADMAP milestone wording) are small corrections, whereas muse's plan fails the source-tree validator and claude's would not compile as written.",
+  "responseSha256": "e2743138bf71160ac48a883713a0c35f55c06936c21776c5123c7820493b7121",
+  "reviews": [
+    {
+      "agent": "claude",
+      "commitSha": "6f1686f880a6b65fe3fca04a39a659e686919c14",
+      "path": ".plans/issue-58/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "9930538482ddbc45c209b9ae27e6d966ff327239",
+      "path": ".plans/issue-58/review.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "30e517f77af78d77aaf5f9ac7f7e5c1c578b412f",
+      "path": ".plans/issue-58/review.md"
+    }
+  ]
+}
