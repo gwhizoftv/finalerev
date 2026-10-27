@@ -87,6 +87,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 scripts/finale-memory.py --help >/dev/null || 
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_finale_fixtures.py || fail "fixture validator tests"
 node --test scripts/finale-gui.test.mjs || fail "GUI ownership guard tests"
 node --check scripts/rea-call-graph.mjs || fail "REA capture syntax"
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scripts -p 'test_app_dependencies.py' || fail "application dependency checks"
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_rea_call_graph.py || fail "REA graph normalization tests"
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/rea_call_graph.py check || fail "REA graph artifact checks"
 

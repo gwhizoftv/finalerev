@@ -4,17 +4,16 @@ if(CMAKE_SOURCE_DIR STREQUAL CMAKE_BINARY_DIR)
   message(FATAL_ERROR "Use an out-of-source build: cmake --preset debug")
 endif()
 
-project(FinaleRev LANGUAGES CXX OBJC OBJCXX)
-
-if(NOT CMAKE_SYSTEM_NAME STREQUAL "Darwin")
-  message(FATAL_ERROR "This workspace currently requires macOS and Apple's SDK.")
+project(FinaleRev VERSION 0.1.0 LANGUAGES C CXX)
+if(APPLE)
+  enable_language(OBJC OBJCXX)
 endif()
 
 include(CTest)
 
 # Bootstrap verification only. Generate its tiny sources in the build directory
 # so the application source tree and targets can be designed through coord.
-if(BUILD_TESTING)
+if(BUILD_TESTING AND APPLE)
   find_library(FOUNDATION_FRAMEWORK Foundation REQUIRED)
   set(probe_dir "${CMAKE_CURRENT_BINARY_DIR}/toolchain-check")
   file(MAKE_DIRECTORY "${probe_dir}")
@@ -50,3 +49,6 @@ int main() {
   target_link_libraries(finalerev-toolchain-check PRIVATE "${FOUNDATION_FRAMEWORK}")
   add_test(NAME native-toolchain COMMAND finalerev-toolchain-check)
 endif()
+
+include(cmake/AppDependencies.cmake)
+add_subdirectory(app)

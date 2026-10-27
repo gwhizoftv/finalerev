@@ -19,11 +19,11 @@ Objective-C++ implement the macOS UI and platform adapters. The
 [portability contract](docs/SETUP.md#portable-c-core) defines these boundaries
 and the required early Windows core tests.
 
-**CMake + Ninja** currently build a macOS toolchain check with Apple's
-Clang/macOS SDK; CMake can also generate an Xcode project. Independent core
-targets and Windows CI are planned, not implemented. The application source
-tree, targets, and implementation plan will be decided through coord. There
-is no replacement application yet.
+**CMake + Ninja** build a native AppKit startup application and an independent
+C++ document core. Open loads `.musx`, `.ftmx`, and legacy `.mus` into memory;
+New creates a one-staff starter score. Document windows show actual imported
+counts and diagnostics. Engraving, editing, playback and saving are not implemented.
+The same headless core tests run on macOS and Windows CI; Windows UI is deferred.
 
 The [playback strategy](docs/ROADMAP.md#native-playback-strategy) is **Audio
 Units (AU) on macOS**: Apple's sampler for initial auditioning and planned
@@ -34,19 +34,25 @@ performance events, instrument routing, and saved plug-in state. The portable
 core owns the musical timeline; a later Windows audio backend will consume
 the same events.
 
-Install the build tools with `brew install cmake ninja`, then run:
+Install the build tools with `brew install cmake ninja python gh git-lfs`.
+Authenticate Git for the six private dependency repositories, then provision
+their pinned sources outside this checkout (the only network build step):
 
 ```bash
+gh auth login
+gh auth setup-git
+python3 scripts/app-dependencies.py provision --network
 cmake --preset debug
 cmake --build --preset debug
 ctest --preset debug --no-tests=error
+open build/debug/FinaleRev.app
 ```
 
-`release` and `xcode` presets are also available. The initial target is a small
-C++/Objective-C/Objective-C++ compile, link, and execution check. Run
-`sh scripts/check.sh` to include the analysis-tooling checks. It does not build
-the Swift archive. See
-[the current setup direction](docs/SETUP.md#2-decide-the-new-app-language).
+See [startup application setup and evidence](docs/APP-STARTUP.md) for dependency
+ownership, authentication, source updates, offline validation, MSVC commands,
+and a direct binary import check. `release` and `xcode` presets are also
+available. `sh scripts/check.sh` runs the native tests and analysis-tooling
+checks; it does not build the Swift archive.
 
 ## Archived Swift prototype
 

@@ -1,0 +1,39 @@
+name: Portable document core
+on:
+  push:
+    branches: [main, 'issue-49/**']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  core:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Provision evaluated sources
+        shell: bash
+        run: |
+          git config --global core.autocrlf false
+          python scripts/app-dependencies.py provision --network --public-baseline --tools "$RUNNER_TEMP/app-dependencies"
+      - name: Configure macOS
+        if: runner.os == 'macOS'
+        run: cmake --preset debug -DFINALEREV_DEPENDENCIES="$RUNNER_TEMP/app-dependencies"
+      - name: Configure MSVC headless
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: cmake -S . -B build/debug -G "Visual Studio 17 2022" -A x64 -DFINALEREV_DEPENDENCIES="$env:RUNNER_TEMP/app-dependencies" -DBUILD_TESTING=ON
+      - name: Build
+        run: cmake --build build/debug --config Debug --parallel 2
+      - name: Test identical document cases
+        run: ctest --test-dir build/debug -C Debug --output-on-failure --no-tests=error
+      - name: Verify sources after configure/build
+        shell: bash
+        run: python scripts/app-dependencies.py verify --tools "$RUNNER_TEMP/app-dependencies"

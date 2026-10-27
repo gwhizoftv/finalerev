@@ -354,9 +354,12 @@ Build and validation requirements for the first functional core milestone:
   timed performance events. Test backend contracts with test implementations;
   platform rendering and audio checks supplement these core tests.
 
-These are planned requirements. The current Darwin-only bootstrap and
-macOS analysis scripts do not establish portability; the bootstrap must be
-separated from the core build when those targets are introduced.
+The [startup application](APP-STARTUP.md) implements the first bounded document
+core: creation, import, source retention and identities. Its CMake core tests
+configure without Objective-C on Windows; the AppKit adapter and native
+toolchain probe are conditional on Apple. Editing, undo, serialization and
+playback contracts remain future work. See that page for executed validation
+and the exact private dependency provisioning/build commands.
 
 [Maestro](https://maestroscore.app/) is a useful product comparison: its
 [manual](https://maestroscore.app/manual/files/) describes Mac/Windows use,
