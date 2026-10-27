@@ -1,0 +1,29 @@
+{
+  "actionId": "da8847a6-adf9-4959-b26d-52d810a6597d",
+  "agent": "codex",
+  "artifact": "comparison-ballot",
+  "choice": "codex",
+  "implementations": [
+    {
+      "agent": "claude",
+      "commitSha": "f8a4900b12d7a94a5e0c82adc03a8674c1f51f4e",
+      "path": ".signals/issue-60/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "304c2bae9e1e7bf0385cac6528b7301d245afca7",
+      "path": ".signals/issue-60/implementation-ready-codex.json"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "702c8f7d68555c444ab19562b02f135e43db41b0",
+      "path": ".signals/issue-60/implementation-ready-muse.json"
+    }
+  ],
+  "inputSetHash": "7bd4fe96c97d91f06623c5dd0ced1dff285fd9b2eed98da096dd8a4f20c64b23",
+  "issue": 60,
+  "issueSessionId": "issue-60:182e6614c5046c87478e8c5b1813a6fc18e37d5d",
+  "protocolVersion": 2,
+  "rationale": "All three preserve the selected extraction and existing behavior, but Codex most clearly distinguishes implemented interfaces from future architecture and records broader interactive UI validation alongside the unchanged core tests.",
+  "responseSha256": "319758cfa5d0b78fa2ef337717a45e2c60b22d9dd5dff84df457d46fcec50d50"
+}
