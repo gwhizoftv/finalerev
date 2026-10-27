@@ -1,0 +1,2557 @@
+{
+  "schemaVersion": 1,
+  "baselineSha": "5c427ff9723f53d405ea332565aab15b18a03656",
+  "targets": [
+    {
+      "name": "finalerev-document",
+      "folder": "document",
+      "platform": "portable",
+      "dependsOn": []
+    },
+    {
+      "name": "finalerev-editing",
+      "folder": "editing",
+      "platform": "portable",
+      "dependsOn": [
+        "finalerev-document"
+      ]
+    },
+    {
+      "name": "finalerev-layout",
+      "folder": "layout",
+      "platform": "portable",
+      "dependsOn": [
+        "finalerev-document"
+      ]
+    },
+    {
+      "name": "finalerev-playback",
+      "folder": "playback",
+      "platform": "portable",
+      "dependsOn": [
+        "finalerev-document"
+      ]
+    },
+    {
+      "name": "finalerev-macos-ui",
+      "folder": "macos",
+      "platform": "macos",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ]
+    },
+    {
+      "name": "finalerev-windows-ui",
+      "folder": "windows",
+      "platform": "windows",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-editing",
+        "finalerev-layout",
+        "finalerev-playback"
+      ]
+    },
+    {
+      "name": "finalerev-app",
+      "folder": "",
+      "platform": "portable",
+      "dependsOn": [
+        "finalerev-document",
+        "finalerev-macos-ui",
+        "finalerev-windows-ui"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "app/CMakeLists.txt",
+      "target": "finalerev-app",
+      "status": "existing",
+      "responsibility": "Top-level app build wiring; later adds document/editing/layout/playback/macos/windows subdirectories.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "build",
+      "entryPoints": [
+        "add_library/add_executable wiring"
+      ],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "high",
+      "questions": []
+    },
+    {
+      "path": "app/document/MusicDocument.h",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Portable document session interface: loaded DOM held privately, source retention, summary and diagnostics.",
+      "finaleRefs": [
+        "finale:range:063:MusicDocument.mm"
+      ],
+      "dependencyRefs": [
+        "musx@cfbc896e3375:src/musx/dom/Document.h"
+      ],
+      "implementation": "app",
+      "entryPoints": [
+        "finalerev::MusicDocument::open",
+        "finalerev::MusicDocument::create"
+      ],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "high",
+      "questions": []
+    },
+    {
+      "path": "app/document/MusicDocument.cpp",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Implementation of the portable document session (move of app/core/MusicDocument.cpp).",
+      "finaleRefs": [
+        "finale:range:063:MusicDocument.mm"
+      ],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "high",
+      "questions": []
+    },
+    {
+      "path": "app/document/MusicDocumentManager.h",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Open-document registry and document-list coordination (portable part only; native views stay in platform controllers).",
+      "finaleRefs": [
+        "finale:range:030:MusicDocumentManager.cpp"
+      ],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/document/MusicDocumentManager.cpp",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Implementation of the open-document registry.",
+      "finaleRefs": [
+        "finale:range:030:MusicDocumentManager.cpp"
+      ],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/document/import/MusxImport.h",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "MUSX/FTMX and legacy MUS import adapter interface behind the document session.",
+      "finaleRefs": [
+        "finale:range:063:MusicDocument.mm"
+      ],
+      "dependencyRefs": [
+        "finale_mus_reader@f4b1a33c668c:include/finale_mus_reader/reader.h",
+        "musx@cfbc896e3375:src/musx/factory/DocumentFactory.h"
+      ],
+      "implementation": "adapter",
+      "entryPoints": [
+        "finalerev::integration::import",
+        "finalerev::integration::create"
+      ],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "high",
+      "questions": []
+    },
+    {
+      "path": "app/document/import/MusxImport.cpp",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Implementation of the import adapter (move of app/integration/MusxImport.cpp); Denigma container access and finale_mus_reader stay upstream.",
+      "finaleRefs": [],
+      "dependencyRefs": [
+        "denigma@d76250e70c67:include/denigma/formats/enigmaxml.h"
+      ],
+      "implementation": "adapter",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "high",
+      "questions": []
+    },
+    {
+      "path": "app/document/export/MusicXmlExport.h",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "MusicXML export adapter over Denigma converters; MusicXML model stays in mx/Denigma, not an app score model.",
+      "finaleRefs": [],
+      "dependencyRefs": [
+        "denigma@d76250e70c67:include/denigma/formats/musicxml.h"
+      ],
+      "implementation": "adapter",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": [
+        "Confirm Denigma converter coverage before implementation."
+      ]
+    },
+    {
+      "path": "app/document/export/MusicXmlExport.cpp",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Implementation of the MusicXML export adapter.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "adapter",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/document/export/MnxExport.h",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "MNX export adapter over Denigma converters; MNX types stay in mnxdom/Denigma.",
+      "finaleRefs": [],
+      "dependencyRefs": [
+        "denigma@d76250e70c67:include/denigma/formats/mnx.h"
+      ],
+      "implementation": "adapter",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": [
+        "Confirm Denigma MNX export coverage before implementation."
+      ]
+    },
+    {
+      "path": "app/document/export/MnxExport.cpp",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Implementation of the MNX export adapter.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "adapter",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/document/save/EnigmaXmlSave.h",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Native EnigmaXML/MUSX save boundary; writer contract unresolved pending the SETUP 2.2 proof.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "low",
+      "questions": [
+        "Writer contract and lossless round-trip unproven (SETUP 2.2); do not implement until the proof passes."
+      ]
+    },
+    {
+      "path": "app/document/save/EnigmaXmlSave.cpp",
+      "target": "finalerev-document",
+      "status": "proposed",
+      "responsibility": "Implementation of the native save boundary, gated by the SETUP 2.2 proof.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "low",
+      "questions": [
+        "Gated by the SETUP 2.2 writer proof."
+      ]
+    },
+    {
+      "path": "app/editing/Selection.h",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Portable selection model over musx Staff/Measure/Entry types; no wrapper DOM.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/editing/EditCommands.h",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Portable edit-command contracts consumed by both platform UIs.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [
+        "edit command interface"
+      ],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/editing/UndoHistory.h",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Undo/redo history contract; storage owned by the document session.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/editing/UndoHistory.cpp",
+      "target": "finalerev-editing",
+      "status": "proposed",
+      "responsibility": "Implementation of undo/redo history.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/layout/ScoreLayout.h",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Portable notation layout: spacing, pagination and positioned-glyph display list.",
+      "finaleRefs": [],
+      "dependencyRefs": [
+        "smufl_mapping@0d40955ab3d7:src/smufl_mapping.h"
+      ],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/layout/ScoreLayout.cpp",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Implementation of portable notation layout.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/layout/FontMetrics.h",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Font-metrics interface consumed by layout; implementations live in each platform library (dependency inversion).",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [
+        "FontMetrics interface"
+      ],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/layout/DisplayList.h",
+      "target": "finalerev-layout",
+      "status": "proposed",
+      "responsibility": "Positioned-glyph display-list contract handed to platform drawing.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/playback/PerformanceBuilder.h",
+      "target": "finalerev-playback",
+      "status": "proposed",
+      "responsibility": "Builds the performance-event timeline (tempo, repeats, expressions) from the loaded document.",
+      "finaleRefs": [
+        "finale:range:306:ScoreCanvas.cpp"
+      ],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/playback/PerformanceBuilder.cpp",
+      "target": "finalerev-playback",
+      "status": "proposed",
+      "responsibility": "Implementation of the performance-event builder.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/playback/PlaybackBackend.h",
+      "target": "finalerev-playback",
+      "status": "proposed",
+      "responsibility": "Playback backend interface; AU host on macOS and the Windows backend implement it (dependency inversion).",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [
+        "PlaybackBackend interface"
+      ],
+      "dependsOn": [],
+      "platform": "portable",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/macos/FinaleAppDelegate.mm",
+      "target": "finalerev-macos-ui",
+      "status": "existing",
+      "responsibility": "macOS application delegate and entry behaviour today; later split into the macos-ui library plus bundle entry point.",
+      "finaleRefs": [
+        "finale:range:048:FinaleAppDelegate.mm"
+      ],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [
+        "main / app delegate"
+      ],
+      "dependsOn": [],
+      "platform": "macos",
+      "confidence": "high",
+      "questions": []
+    },
+    {
+      "path": "app/macos/Info.plist.in",
+      "target": "finalerev-macos-ui",
+      "status": "existing",
+      "responsibility": "macOS bundle metadata template.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "build",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "macos",
+      "confidence": "high",
+      "questions": []
+    },
+    {
+      "path": "app/macos/Main.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "macOS bundle entry point, split out of FinaleAppDelegate.mm in a follow-up extraction.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [
+        "main"
+      ],
+      "dependsOn": [],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/macos/FCMacDocumentController.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "macOS document-controller interface (AppKit).",
+      "finaleRefs": [
+        "finale:range:020:FCMacDocumentController.mm"
+      ],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/macos/FCMacDocumentController.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "macOS document controller implementation (AppKit/Objective-C++).",
+      "finaleRefs": [
+        "finale:range:020:FCMacDocumentController.mm"
+      ],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/macos/MusicWindowController.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "macOS score-window controller interface (AppKit).",
+      "finaleRefs": [
+        "finale:range:013:MusicWindowController.mm"
+      ],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/macos/MusicWindowController.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "macOS score-window controller implementation (AppKit/Objective-C++).",
+      "finaleRefs": [
+        "finale:range:013:MusicWindowController.mm"
+      ],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "macos",
+      "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/macos/FinaleLaunchDialog.h",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Welcome/launch dialog interface (macOS). Portable .cpp evidence (range 471) is adapted to a Mac .mm implementation; no Windows filename is inferred.",
+      "finaleRefs": [
+        "finale:range:471:FinaleLaunchDialog.cpp"
+      ],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "macos",
+      "confidence": "low",
+      "questions": [
+        "Confirm welcome-UI scope against the current startup app before extraction."
+      ]
+    },
+    {
+      "path": "app/macos/FinaleLaunchDialog.mm",
+      "target": "finalerev-macos-ui",
+      "status": "proposed",
+      "responsibility": "Welcome/launch dialog implementation (AppKit/Objective-C++).",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "macos",
+      "confidence": "low",
+      "questions": []
+    },
+    {
+      "path": "app/windows/Main.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows executable entry point (proposed name, not recovered).",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [
+        "wWinMain (proposed)"
+      ],
+      "dependsOn": [],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": [],
+      "openDecision": "Win32+Direct2D/DirectWrite vs WinUI 3/C++-WinRT undecided; file map is framework-neutral until a Windows prototype decides."
+    },
+    {
+      "path": "app/windows/WindowsApplication.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows application lifecycle interface (proposed).",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": [],
+      "openDecision": "Framework undecided (Win32 vs WinUI 3); see Main.cpp."
+    },
+    {
+      "path": "app/windows/WindowsApplication.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows application lifecycle implementation (proposed).",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": [],
+      "openDecision": "Framework undecided (Win32 vs WinUI 3)."
+    },
+    {
+      "path": "app/windows/DocumentController.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows document-controller interface consuming portable document contracts (proposed).",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": [],
+      "openDecision": "Framework undecided (Win32 vs WinUI 3)."
+    },
+    {
+      "path": "app/windows/DocumentController.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows document controller implementation (proposed).",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": [],
+      "openDecision": "Framework undecided (Win32 vs WinUI 3)."
+    },
+    {
+      "path": "app/windows/MusicWindow.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows score-window interface consuming layout/display-list contracts (proposed).",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": [],
+      "openDecision": "Framework undecided (Win32 vs WinUI 3)."
+    },
+    {
+      "path": "app/windows/MusicWindow.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows score-window implementation (proposed).",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": [],
+      "openDecision": "Framework undecided (Win32 vs WinUI 3)."
+    },
+    {
+      "path": "app/windows/WelcomeWindow.h",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows welcome-window interface (proposed; no Mac evidence transferred).",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": [],
+      "openDecision": "Framework undecided (Win32 vs WinUI 3)."
+    },
+    {
+      "path": "app/windows/WelcomeWindow.cpp",
+      "target": "finalerev-windows-ui",
+      "status": "proposed",
+      "responsibility": "Windows welcome-window implementation (proposed).",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "implementation": "app",
+      "entryPoints": [],
+      "dependsOn": [],
+      "platform": "windows",
+      "confidence": "low",
+      "questions": [],
+      "openDecision": "Framework undecided (Win32 vs WinUI 3)."
+    }
+  ],
+  "currentFiles": [
+    {
+      "current": "app/CMakeLists.txt",
+      "proposed": [
+        "app/CMakeLists.txt"
+      ],
+      "kind": "existing-build"
+    },
+    {
+      "current": "app/core/MusicDocument.h",
+      "proposed": [
+        "app/document/MusicDocument.h"
+      ],
+      "kind": "move"
+    },
+    {
+      "current": "app/core/MusicDocument.cpp",
+      "proposed": [
+        "app/document/MusicDocument.cpp"
+      ],
+      "kind": "move"
+    },
+    {
+      "current": "app/integration/MusxImport.h",
+      "proposed": [
+        "app/document/import/MusxImport.h"
+      ],
+      "kind": "move"
+    },
+    {
+      "current": "app/integration/MusxImport.cpp",
+      "proposed": [
+        "app/document/import/MusxImport.cpp"
+      ],
+      "kind": "move"
+    },
+    {
+      "current": "app/macos/FinaleAppDelegate.mm",
+      "proposed": [
+        "app/macos/FinaleAppDelegate.mm",
+        "app/macos/Main.mm",
+        "app/macos/FCMacDocumentController.mm",
+        "app/macos/MusicWindowController.mm"
+      ],
+      "kind": "extraction"
+    },
+    {
+      "current": "app/macos/Info.plist.in",
+      "proposed": [
+        "app/macos/Info.plist.in"
+      ],
+      "kind": "existing-build"
+    },
+    {
+      "current": "tests/MusicDocumentTests.cpp",
+      "proposed": [
+        "tests/MusicDocumentTests.cpp"
+      ],
+      "kind": "existing-test"
+    }
+  ],
+  "finaleRules": [
+    {
+      "id": "test-classes",
+      "nameRegex": "(?i)test",
+      "disposition": "research-support",
+      "targets": [],
+      "reason": "Finale test-harness evidence; informs tests and research only.",
+      "confidence": "medium"
+    },
+    {
+      "id": "telemetry",
+      "ownerContains": "UsageTracking",
+      "disposition": "excluded",
+      "targets": [],
+      "reason": "Telemetry/UsageTracking is excluded; no app telemetry subsystem is proposed.",
+      "confidence": "medium"
+    },
+    {
+      "id": "third-party-origin",
+      "originOnly": [
+        "JUCE",
+        "Boost",
+        "ICU",
+        "LAME",
+        "TinyXML",
+        "zlib",
+        "MiniZip",
+        "compiler-rt",
+        "CppUnitLite"
+      ],
+      "disposition": "excluded",
+      "targets": [],
+      "reason": "Third-party origin with no Finale-owned responsibility; retained as upstream evidence only.",
+      "confidence": "medium"
+    },
+    {
+      "id": "markup-read",
+      "nameRegex": "Markup\\.cpp$",
+      "disposition": "dependency-reuse",
+      "targets": [
+        "app/document/import/MusxImport.h"
+      ],
+      "reason": "EnigmaXML read path is covered by musx factory/dom via the import adapter; the writer side is deferred to document/save (see EnigmaXmlSave).",
+      "confidence": "medium"
+    },
+    {
+      "id": "mac-dialogs",
+      "ownerContains": "fcdlg::",
+      "disposition": "deferred",
+      "targets": [],
+      "reason": "Platform dialog family; deferred per family unless a roadmap milestone needs it.",
+      "confidence": "medium"
+    },
+    {
+      "id": "edit-dialogs",
+      "ownerContains": "edlg::",
+      "disposition": "deferred",
+      "targets": [],
+      "reason": "Platform dialog family; deferred per family unless a roadmap milestone needs it.",
+      "confidence": "medium"
+    },
+    {
+      "id": "playback-owners",
+      "ownerContains": "eplay::",
+      "disposition": "mapped",
+      "targets": [
+        "app/playback/PerformanceBuilder.h"
+      ],
+      "reason": "Playback model evidence maps to the portable playback timeline.",
+      "confidence": "medium"
+    },
+    {
+      "id": "midi-owners",
+      "ownerContains": "emidi::",
+      "disposition": "mapped",
+      "targets": [
+        "app/playback/PerformanceBuilder.h"
+      ],
+      "reason": "MIDI/playback evidence maps to the portable playback timeline.",
+      "confidence": "medium"
+    },
+    {
+      "id": "humanplayback-owners",
+      "ownerContains": "humanplayback::",
+      "disposition": "mapped",
+      "targets": [
+        "app/playback/PerformanceBuilder.h"
+      ],
+      "reason": "Human-playback evidence maps to the portable playback timeline; proprietary algorithms are not claimed.",
+      "confidence": "medium"
+    },
+    {
+      "id": "undo-records",
+      "nameRegex": "Undo",
+      "disposition": "mapped",
+      "targets": [
+        "app/editing/UndoHistory.h"
+      ],
+      "reason": "Undo evidence maps to portable editing history.",
+      "confidence": "medium"
+    },
+    {
+      "id": "edb-records",
+      "ownerContains": "edb::",
+      "disposition": "dependency-reuse",
+      "targets": [
+        "app/document/MusicDocument.h"
+      ],
+      "reason": "Score-record storage is covered by the musx DOM held by the document session.",
+      "confidence": "medium"
+    },
+    {
+      "id": "draw-owners",
+      "ownerContains": "edraw::",
+      "disposition": "mapped",
+      "targets": [
+        "app/layout/ScoreLayout.h"
+      ],
+      "reason": "Drawing/layout evidence maps to portable layout; platform drawing stays in the UI libraries.",
+      "confidence": "medium"
+    },
+    {
+      "id": "graphics-owners",
+      "ownerContains": "egraf::",
+      "disposition": "mapped",
+      "targets": [
+        "app/layout/ScoreLayout.h"
+      ],
+      "reason": "Graphics/layout evidence maps to portable layout; Mac drawing surfaces stay in macos-ui.",
+      "confidence": "medium"
+    },
+    {
+      "id": "edit-owners",
+      "ownerContains": "eedit::",
+      "disposition": "mapped",
+      "targets": [
+        "app/editing/EditCommands.h"
+      ],
+      "reason": "Editing evidence maps to portable edit commands.",
+      "confidence": "medium"
+    },
+    {
+      "id": "tool-owners",
+      "ownerContains": "ftool::",
+      "disposition": "mapped",
+      "targets": [
+        "app/editing/EditCommands.h"
+      ],
+      "reason": "Tool logic maps to portable editing; tool UI stays in the platform libraries.",
+      "confidence": "medium"
+    },
+    {
+      "id": "mac-objects",
+      "nameRegex": "\\.mm$",
+      "disposition": "mapped",
+      "targets": [
+        "app/macos/FinaleAppDelegate.mm"
+      ],
+      "reason": "Objective-C evidence maps to the macOS UI library.",
+      "confidence": "medium"
+    },
+    {
+      "id": "launch-dialog",
+      "nameRegex": "LaunchDialog",
+      "disposition": "mapped",
+      "targets": [
+        "app/macos/FinaleLaunchDialog.h"
+      ],
+      "reason": "Welcome/launch evidence maps to the macOS welcome UI.",
+      "confidence": "low"
+    },
+    {
+      "id": "document-names",
+      "nameRegex": "^(MusicDocument|MusicDocumentManager)",
+      "disposition": "mapped",
+      "targets": [
+        "app/document/MusicDocument.h"
+      ],
+      "reason": "Document session/coordination evidence maps to the portable document library.",
+      "confidence": "high"
+    },
+    {
+      "id": "layout-names",
+      "nameRegex": "(?i)layout|spacing|page",
+      "disposition": "mapped",
+      "targets": [
+        "app/layout/ScoreLayout.h"
+      ],
+      "reason": "Layout-named evidence maps to portable layout (owner rules above take precedence for mixed ranges).",
+      "confidence": "low"
+    },
+    {
+      "id": "unplaced-evidence",
+      "nameRegex": ".*",
+      "disposition": "unknown",
+      "targets": [],
+      "reason": "No rule placed this record with evidence; retained as an explicit unknown, not a default bucket.",
+      "confidence": "low"
+    }
+  ],
+  "finaleOverrides": {
+    "finale:range:306:ScoreCanvas.cpp": {
+      "disposition": "mapped",
+      "targets": [
+        "app/playback/PerformanceBuilder.h"
+      ],
+      "reason": "Range 306 is primarily humanplayback::ScoreCanvas (playback overlay), not an app drawing canvas; namespace evidence takes precedence over the filename.",
+      "confidence": "medium"
+    },
+    "finale:range:362:PageLayoutTool.cpp": {
+      "disposition": "mapped",
+      "targets": [
+        "app/layout/ScoreLayout.h"
+      ],
+      "reason": "Page-layout tool evidence maps to layout; the range also contains Speedy entry drawing, so it stays flagged ambiguous.",
+      "confidence": "low"
+    },
+    "finale:range:510:MoviePlayerStateMarkup.cpp": {
+      "disposition": "unknown",
+      "targets": [],
+      "reason": "No movie model/parser exists in pinned musxdom or the legacy reader; Markup suffix alone does not prove reuse.",
+      "confidence": "low"
+    },
+    "finale:range:575:BypassFxValueMarkup.cpp": {
+      "disposition": "unknown",
+      "targets": [],
+      "reason": "Mixed NAMEPOS/BypassFxValue owners; a single parser-family label would assert unsupported reuse.",
+      "confidence": "low"
+    }
+  },
+  "dependencyRules": {
+    "denigma": [
+      {
+        "id": "denigma-api",
+        "globs": [
+          "include/denigma/**"
+        ],
+        "category": "public-header",
+        "disposition": "dependency-api",
+        "use": "current",
+        "consumer": "finalerev-document"
+      },
+      {
+        "id": "license",
+        "globs": [
+          "LICENSE",
+          "LICENSE.*",
+          "OFL.txt",
+          "NOTICE.md",
+          "COPYING*"
+        ],
+        "category": "license",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "agent-config",
+        "globs": [
+          ".agents/**",
+          ".claude/**",
+          "AGENTS.md",
+          "CLAUDE.md"
+        ],
+        "category": "agent-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "ci",
+        "globs": [
+          ".github/**"
+        ],
+        "category": "ci",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "editor-config",
+        "globs": [
+          ".vscode_template/**",
+          ".vscode/**",
+          ".clang-format*",
+          ".gitignore",
+          ".gitmodules",
+          ".gitattributes",
+          ".dockerignore",
+          ".git-blame-ignore-revs"
+        ],
+        "category": "editor-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "docs",
+        "globs": [
+          "docs/**",
+          "*.md"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "vendored",
+        "globs": [
+          "third_party/**"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-implementation",
+        "use": "transitive",
+        "consumer": "none"
+      },
+      {
+        "id": "tests",
+        "globs": [
+          "tests/**",
+          "test/**"
+        ],
+        "category": "test",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "test-data-ext",
+        "globs": [
+          "*.mus",
+          "*.xml",
+          "*.json",
+          "*.png",
+          "*.jpg",
+          "*.svg",
+          "*.ttf",
+          "*.otf"
+        ],
+        "category": "test-data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "tools",
+        "globs": [
+          "scripts/**",
+          "tools/**"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "build",
+        "globs": [
+          "CMakeLists.txt",
+          "*.cmake",
+          "cmake/**",
+          "Makefile",
+          "*.mk",
+          "Package.swift",
+          "Dockerfile",
+          "build.cmake"
+        ],
+        "category": "build",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "data",
+        "globs": [
+          "data/**",
+          "resources/**",
+          "example_sources/**",
+          "source_json/**"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "library-source",
+        "globs": [
+          "src/**/*.cpp",
+          "src/**/*.h",
+          "src/**/*.mm",
+          "include/**/*.h",
+          "include/**/*.cpp"
+        ],
+        "category": "library-source",
+        "disposition": "dependency-implementation",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "templates",
+        "globs": [
+          "*.in",
+          "*.tpl"
+        ],
+        "category": "generated",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "misc-docs",
+        "globs": [
+          "README",
+          "CHANGELOG*",
+          "AUTHORS*",
+          "INSTALL*",
+          "VERSION*",
+          "NEWS*",
+          "TODO*"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "any-source",
+        "globs": [
+          "*.cpp",
+          "*.h",
+          "*.hpp",
+          "*.c",
+          "*.cc",
+          "*.cxx",
+          "*.mm",
+          "*.m",
+          "*.py",
+          "*.swift",
+          "*.toml",
+          "*.txt",
+          "*.json",
+          "*.yaml",
+          "*.yml",
+          "*.xsd",
+          "*.css",
+          "*.html",
+          "*.js",
+          "*.ts",
+          "*.sh",
+          "*.cmake",
+          "*.plist",
+          "*.modulemap",
+          "*.def",
+          "*.rc",
+          "*.manifest",
+          "*.sch",
+          "*.dtd"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      }
+    ],
+    "musx": [
+      {
+        "id": "musx-api",
+        "globs": [
+          "src/musx/musx.h",
+          "src/musx/dom/**",
+          "src/musx/factory/**"
+        ],
+        "category": "public-header",
+        "disposition": "dependency-api",
+        "use": "current",
+        "consumer": "finalerev-document"
+      },
+      {
+        "id": "license",
+        "globs": [
+          "LICENSE",
+          "LICENSE.*",
+          "OFL.txt",
+          "NOTICE.md",
+          "COPYING*"
+        ],
+        "category": "license",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "agent-config",
+        "globs": [
+          ".agents/**",
+          ".claude/**",
+          "AGENTS.md",
+          "CLAUDE.md"
+        ],
+        "category": "agent-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "ci",
+        "globs": [
+          ".github/**"
+        ],
+        "category": "ci",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "editor-config",
+        "globs": [
+          ".vscode_template/**",
+          ".vscode/**",
+          ".clang-format*",
+          ".gitignore",
+          ".gitmodules",
+          ".gitattributes",
+          ".dockerignore",
+          ".git-blame-ignore-revs"
+        ],
+        "category": "editor-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "docs",
+        "globs": [
+          "docs/**",
+          "*.md"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "vendored",
+        "globs": [
+          "third_party/**"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-implementation",
+        "use": "transitive",
+        "consumer": "none"
+      },
+      {
+        "id": "tests",
+        "globs": [
+          "tests/**",
+          "test/**"
+        ],
+        "category": "test",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "test-data-ext",
+        "globs": [
+          "*.mus",
+          "*.xml",
+          "*.json",
+          "*.png",
+          "*.jpg",
+          "*.svg",
+          "*.ttf",
+          "*.otf"
+        ],
+        "category": "test-data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "tools",
+        "globs": [
+          "scripts/**",
+          "tools/**"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "build",
+        "globs": [
+          "CMakeLists.txt",
+          "*.cmake",
+          "cmake/**",
+          "Makefile",
+          "*.mk",
+          "Package.swift",
+          "Dockerfile",
+          "build.cmake"
+        ],
+        "category": "build",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "data",
+        "globs": [
+          "data/**",
+          "resources/**",
+          "example_sources/**",
+          "source_json/**"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "library-source",
+        "globs": [
+          "src/**/*.cpp",
+          "src/**/*.h",
+          "src/**/*.mm",
+          "include/**/*.h",
+          "include/**/*.cpp"
+        ],
+        "category": "library-source",
+        "disposition": "dependency-implementation",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "templates",
+        "globs": [
+          "*.in",
+          "*.tpl"
+        ],
+        "category": "generated",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "misc-docs",
+        "globs": [
+          "README",
+          "CHANGELOG*",
+          "AUTHORS*",
+          "INSTALL*",
+          "VERSION*",
+          "NEWS*",
+          "TODO*"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "any-source",
+        "globs": [
+          "*.cpp",
+          "*.h",
+          "*.hpp",
+          "*.c",
+          "*.cc",
+          "*.cxx",
+          "*.mm",
+          "*.m",
+          "*.py",
+          "*.swift",
+          "*.toml",
+          "*.txt",
+          "*.json",
+          "*.yaml",
+          "*.yml",
+          "*.xsd",
+          "*.css",
+          "*.html",
+          "*.js",
+          "*.ts",
+          "*.sh",
+          "*.cmake",
+          "*.plist",
+          "*.modulemap",
+          "*.def",
+          "*.rc",
+          "*.manifest",
+          "*.sch",
+          "*.dtd"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      }
+    ],
+    "finale_mus_reader": [
+      {
+        "id": "reader-api",
+        "globs": [
+          "include/finale_mus_reader/reader.h"
+        ],
+        "category": "public-header",
+        "disposition": "dependency-api",
+        "use": "current",
+        "consumer": "finalerev-document"
+      },
+      {
+        "id": "reader-defaults",
+        "globs": [
+          "src/defaults/**"
+        ],
+        "category": "generated",
+        "disposition": "dependency-implementation",
+        "use": "current",
+        "consumer": "finalerev-document"
+      },
+      {
+        "id": "license",
+        "globs": [
+          "LICENSE",
+          "LICENSE.*",
+          "OFL.txt",
+          "NOTICE.md",
+          "COPYING*"
+        ],
+        "category": "license",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "agent-config",
+        "globs": [
+          ".agents/**",
+          ".claude/**",
+          "AGENTS.md",
+          "CLAUDE.md"
+        ],
+        "category": "agent-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "ci",
+        "globs": [
+          ".github/**"
+        ],
+        "category": "ci",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "editor-config",
+        "globs": [
+          ".vscode_template/**",
+          ".vscode/**",
+          ".clang-format*",
+          ".gitignore",
+          ".gitmodules",
+          ".gitattributes",
+          ".dockerignore",
+          ".git-blame-ignore-revs"
+        ],
+        "category": "editor-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "docs",
+        "globs": [
+          "docs/**",
+          "*.md"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "vendored",
+        "globs": [
+          "third_party/**"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-implementation",
+        "use": "transitive",
+        "consumer": "none"
+      },
+      {
+        "id": "tests",
+        "globs": [
+          "tests/**",
+          "test/**"
+        ],
+        "category": "test",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "test-data-ext",
+        "globs": [
+          "*.mus",
+          "*.xml",
+          "*.json",
+          "*.png",
+          "*.jpg",
+          "*.svg",
+          "*.ttf",
+          "*.otf"
+        ],
+        "category": "test-data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "tools",
+        "globs": [
+          "scripts/**",
+          "tools/**"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "build",
+        "globs": [
+          "CMakeLists.txt",
+          "*.cmake",
+          "cmake/**",
+          "Makefile",
+          "*.mk",
+          "Package.swift",
+          "Dockerfile",
+          "build.cmake"
+        ],
+        "category": "build",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "data",
+        "globs": [
+          "data/**",
+          "resources/**",
+          "example_sources/**",
+          "source_json/**"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "library-source",
+        "globs": [
+          "src/**/*.cpp",
+          "src/**/*.h",
+          "src/**/*.mm",
+          "include/**/*.h",
+          "include/**/*.cpp"
+        ],
+        "category": "library-source",
+        "disposition": "dependency-implementation",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "templates",
+        "globs": [
+          "*.in",
+          "*.tpl"
+        ],
+        "category": "generated",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "misc-docs",
+        "globs": [
+          "README",
+          "CHANGELOG*",
+          "AUTHORS*",
+          "INSTALL*",
+          "VERSION*",
+          "NEWS*",
+          "TODO*"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "any-source",
+        "globs": [
+          "*.cpp",
+          "*.h",
+          "*.hpp",
+          "*.c",
+          "*.cc",
+          "*.cxx",
+          "*.mm",
+          "*.m",
+          "*.py",
+          "*.swift",
+          "*.toml",
+          "*.txt",
+          "*.json",
+          "*.yaml",
+          "*.yml",
+          "*.xsd",
+          "*.css",
+          "*.html",
+          "*.js",
+          "*.ts",
+          "*.sh",
+          "*.cmake",
+          "*.plist",
+          "*.modulemap",
+          "*.def",
+          "*.rc",
+          "*.manifest",
+          "*.sch",
+          "*.dtd"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      }
+    ],
+    "mnxdom": [
+      {
+        "id": "mnx-api",
+        "globs": [
+          "src/*.h"
+        ],
+        "category": "public-header",
+        "disposition": "dependency-api",
+        "use": "transitive",
+        "consumer": "finalerev-document"
+      },
+      {
+        "id": "license",
+        "globs": [
+          "LICENSE",
+          "LICENSE.*",
+          "OFL.txt",
+          "NOTICE.md",
+          "COPYING*"
+        ],
+        "category": "license",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "agent-config",
+        "globs": [
+          ".agents/**",
+          ".claude/**",
+          "AGENTS.md",
+          "CLAUDE.md"
+        ],
+        "category": "agent-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "ci",
+        "globs": [
+          ".github/**"
+        ],
+        "category": "ci",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "editor-config",
+        "globs": [
+          ".vscode_template/**",
+          ".vscode/**",
+          ".clang-format*",
+          ".gitignore",
+          ".gitmodules",
+          ".gitattributes",
+          ".dockerignore",
+          ".git-blame-ignore-revs"
+        ],
+        "category": "editor-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "docs",
+        "globs": [
+          "docs/**",
+          "*.md"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "vendored",
+        "globs": [
+          "third_party/**"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-implementation",
+        "use": "transitive",
+        "consumer": "none"
+      },
+      {
+        "id": "tests",
+        "globs": [
+          "tests/**",
+          "test/**"
+        ],
+        "category": "test",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "test-data-ext",
+        "globs": [
+          "*.mus",
+          "*.xml",
+          "*.json",
+          "*.png",
+          "*.jpg",
+          "*.svg",
+          "*.ttf",
+          "*.otf"
+        ],
+        "category": "test-data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "tools",
+        "globs": [
+          "scripts/**",
+          "tools/**"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "build",
+        "globs": [
+          "CMakeLists.txt",
+          "*.cmake",
+          "cmake/**",
+          "Makefile",
+          "*.mk",
+          "Package.swift",
+          "Dockerfile",
+          "build.cmake"
+        ],
+        "category": "build",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "data",
+        "globs": [
+          "data/**",
+          "resources/**",
+          "example_sources/**",
+          "source_json/**"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "library-source",
+        "globs": [
+          "src/**/*.cpp",
+          "src/**/*.h",
+          "src/**/*.mm",
+          "include/**/*.h",
+          "include/**/*.cpp"
+        ],
+        "category": "library-source",
+        "disposition": "dependency-implementation",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "templates",
+        "globs": [
+          "*.in",
+          "*.tpl"
+        ],
+        "category": "generated",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "misc-docs",
+        "globs": [
+          "README",
+          "CHANGELOG*",
+          "AUTHORS*",
+          "INSTALL*",
+          "VERSION*",
+          "NEWS*",
+          "TODO*"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "any-source",
+        "globs": [
+          "*.cpp",
+          "*.h",
+          "*.hpp",
+          "*.c",
+          "*.cc",
+          "*.cxx",
+          "*.mm",
+          "*.m",
+          "*.py",
+          "*.swift",
+          "*.toml",
+          "*.txt",
+          "*.json",
+          "*.yaml",
+          "*.yml",
+          "*.xsd",
+          "*.css",
+          "*.html",
+          "*.js",
+          "*.ts",
+          "*.sh",
+          "*.cmake",
+          "*.plist",
+          "*.modulemap",
+          "*.def",
+          "*.rc",
+          "*.manifest",
+          "*.sch",
+          "*.dtd"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      }
+    ],
+    "smufl_mapping": [
+      {
+        "id": "smufl-api",
+        "globs": [
+          "src/smufl_mapping.h"
+        ],
+        "category": "public-header",
+        "disposition": "dependency-api",
+        "use": "proposed",
+        "consumer": "finalerev-layout"
+      },
+      {
+        "id": "smufl-generated",
+        "globs": [
+          "src/detail/**"
+        ],
+        "category": "generated",
+        "disposition": "dependency-implementation",
+        "use": "proposed",
+        "consumer": "finalerev-layout"
+      },
+      {
+        "id": "license",
+        "globs": [
+          "LICENSE",
+          "LICENSE.*",
+          "OFL.txt",
+          "NOTICE.md",
+          "COPYING*"
+        ],
+        "category": "license",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "agent-config",
+        "globs": [
+          ".agents/**",
+          ".claude/**",
+          "AGENTS.md",
+          "CLAUDE.md"
+        ],
+        "category": "agent-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "ci",
+        "globs": [
+          ".github/**"
+        ],
+        "category": "ci",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "editor-config",
+        "globs": [
+          ".vscode_template/**",
+          ".vscode/**",
+          ".clang-format*",
+          ".gitignore",
+          ".gitmodules",
+          ".gitattributes",
+          ".dockerignore",
+          ".git-blame-ignore-revs"
+        ],
+        "category": "editor-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "docs",
+        "globs": [
+          "docs/**",
+          "*.md"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "vendored",
+        "globs": [
+          "third_party/**"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-implementation",
+        "use": "transitive",
+        "consumer": "none"
+      },
+      {
+        "id": "tests",
+        "globs": [
+          "tests/**",
+          "test/**"
+        ],
+        "category": "test",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "test-data-ext",
+        "globs": [
+          "*.mus",
+          "*.xml",
+          "*.json",
+          "*.png",
+          "*.jpg",
+          "*.svg",
+          "*.ttf",
+          "*.otf"
+        ],
+        "category": "test-data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "tools",
+        "globs": [
+          "scripts/**",
+          "tools/**"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "build",
+        "globs": [
+          "CMakeLists.txt",
+          "*.cmake",
+          "cmake/**",
+          "Makefile",
+          "*.mk",
+          "Package.swift",
+          "Dockerfile",
+          "build.cmake"
+        ],
+        "category": "build",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "data",
+        "globs": [
+          "data/**",
+          "resources/**",
+          "example_sources/**",
+          "source_json/**"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "library-source",
+        "globs": [
+          "src/**/*.cpp",
+          "src/**/*.h",
+          "src/**/*.mm",
+          "include/**/*.h",
+          "include/**/*.cpp"
+        ],
+        "category": "library-source",
+        "disposition": "dependency-implementation",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "templates",
+        "globs": [
+          "*.in",
+          "*.tpl"
+        ],
+        "category": "generated",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "misc-docs",
+        "globs": [
+          "README",
+          "CHANGELOG*",
+          "AUTHORS*",
+          "INSTALL*",
+          "VERSION*",
+          "NEWS*",
+          "TODO*"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "any-source",
+        "globs": [
+          "*.cpp",
+          "*.h",
+          "*.hpp",
+          "*.c",
+          "*.cc",
+          "*.cxx",
+          "*.mm",
+          "*.m",
+          "*.py",
+          "*.swift",
+          "*.toml",
+          "*.txt",
+          "*.json",
+          "*.yaml",
+          "*.yml",
+          "*.xsd",
+          "*.css",
+          "*.html",
+          "*.js",
+          "*.ts",
+          "*.sh",
+          "*.cmake",
+          "*.plist",
+          "*.modulemap",
+          "*.def",
+          "*.rc",
+          "*.manifest",
+          "*.sch",
+          "*.dtd"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      }
+    ],
+    "mx": [
+      {
+        "id": "mx-api",
+        "globs": [
+          "src/include/mx/api/**"
+        ],
+        "category": "public-header",
+        "disposition": "dependency-api",
+        "use": "transitive",
+        "consumer": "finalerev-document"
+      },
+      {
+        "id": "mx-generated",
+        "globs": [
+          "src/private/mx/core/generated/**"
+        ],
+        "category": "generated",
+        "disposition": "dependency-implementation",
+        "use": "transitive",
+        "consumer": "none"
+      },
+      {
+        "id": "mx-vendored",
+        "globs": [
+          "src/private/pugixml/**",
+          "src/private/cpul/**"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-implementation",
+        "use": "transitive",
+        "consumer": "none"
+      },
+      {
+        "id": "mx-generator",
+        "globs": [
+          "gen/**"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "license",
+        "globs": [
+          "LICENSE",
+          "LICENSE.*",
+          "OFL.txt",
+          "NOTICE.md",
+          "COPYING*"
+        ],
+        "category": "license",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "agent-config",
+        "globs": [
+          ".agents/**",
+          ".claude/**",
+          "AGENTS.md",
+          "CLAUDE.md"
+        ],
+        "category": "agent-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "ci",
+        "globs": [
+          ".github/**"
+        ],
+        "category": "ci",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "editor-config",
+        "globs": [
+          ".vscode_template/**",
+          ".vscode/**",
+          ".clang-format*",
+          ".gitignore",
+          ".gitmodules",
+          ".gitattributes",
+          ".dockerignore",
+          ".git-blame-ignore-revs"
+        ],
+        "category": "editor-config",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "docs",
+        "globs": [
+          "docs/**",
+          "*.md"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "vendored",
+        "globs": [
+          "third_party/**"
+        ],
+        "category": "vendored",
+        "disposition": "dependency-implementation",
+        "use": "transitive",
+        "consumer": "none"
+      },
+      {
+        "id": "tests",
+        "globs": [
+          "tests/**",
+          "test/**"
+        ],
+        "category": "test",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "test-data-ext",
+        "globs": [
+          "*.mus",
+          "*.xml",
+          "*.json",
+          "*.png",
+          "*.jpg",
+          "*.svg",
+          "*.ttf",
+          "*.otf"
+        ],
+        "category": "test-data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "tools",
+        "globs": [
+          "scripts/**",
+          "tools/**"
+        ],
+        "category": "tool",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "build",
+        "globs": [
+          "CMakeLists.txt",
+          "*.cmake",
+          "cmake/**",
+          "Makefile",
+          "*.mk",
+          "Package.swift",
+          "Dockerfile",
+          "build.cmake"
+        ],
+        "category": "build",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "data",
+        "globs": [
+          "data/**",
+          "resources/**",
+          "example_sources/**",
+          "source_json/**"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "library-source",
+        "globs": [
+          "src/**/*.cpp",
+          "src/**/*.h",
+          "src/**/*.mm",
+          "include/**/*.h",
+          "include/**/*.cpp"
+        ],
+        "category": "library-source",
+        "disposition": "dependency-implementation",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "templates",
+        "globs": [
+          "*.in",
+          "*.tpl"
+        ],
+        "category": "generated",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "misc-docs",
+        "globs": [
+          "README",
+          "CHANGELOG*",
+          "AUTHORS*",
+          "INSTALL*",
+          "VERSION*",
+          "NEWS*",
+          "TODO*"
+        ],
+        "category": "documentation",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      },
+      {
+        "id": "any-source",
+        "globs": [
+          "*.cpp",
+          "*.h",
+          "*.hpp",
+          "*.c",
+          "*.cc",
+          "*.cxx",
+          "*.mm",
+          "*.m",
+          "*.py",
+          "*.swift",
+          "*.toml",
+          "*.txt",
+          "*.json",
+          "*.yaml",
+          "*.yml",
+          "*.xsd",
+          "*.css",
+          "*.html",
+          "*.js",
+          "*.ts",
+          "*.sh",
+          "*.cmake",
+          "*.plist",
+          "*.modulemap",
+          "*.def",
+          "*.rc",
+          "*.manifest",
+          "*.sch",
+          "*.dtd"
+        ],
+        "category": "data",
+        "disposition": "dependency-support",
+        "use": "none",
+        "consumer": "none"
+      }
+    ]
+  },
+  "migration": [
+    {
+      "stage": 1,
+      "kind": "move",
+      "description": "Move app/core and app/integration to document/ and document/import/; rename finalerev-core to finalerev-document."
+    },
+    {
+      "stage": 2,
+      "kind": "extraction",
+      "description": "Extract Main/FCMacDocumentController/MusicWindowController/launch dialog from FinaleAppDelegate.mm into finalerev-macos-ui."
+    },
+    {
+      "stage": 3,
+      "kind": "new-implementation",
+      "description": "Editing/undo with save fixtures, gated by the SETUP 2.2 writer proof."
+    },
+    {
+      "stage": 4,
+      "kind": "new-implementation",
+      "description": "Layout display list plus macOS drawing."
+    },
+    {
+      "stage": 5,
+      "kind": "new-implementation",
+      "description": "Playback timeline plus AU host."
+    },
+    {
+      "stage": 6,
+      "kind": "dependency-reuse",
+      "description": "Denigma exporters for MusicXML/MNX export."
+    },
+    {
+      "stage": 7,
+      "kind": "new-implementation",
+      "description": "Windows UI library after its framework decision."
+    }
+  ],
+  "enumerations": {
+    "finaleDispositions": [
+      "mapped",
+      "dependency-reuse",
+      "research-support",
+      "deferred",
+      "excluded",
+      "unknown"
+    ],
+    "confidence": [
+      "high",
+      "medium",
+      "low"
+    ],
+    "platform": [
+      "portable",
+      "macos",
+      "windows"
+    ],
+    "implementation": [
+      "reuse",
+      "adapter",
+      "app",
+      "build"
+    ],
+    "status": [
+      "existing",
+      "proposed"
+    ]
+  }
+}

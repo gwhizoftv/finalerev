@@ -69,7 +69,7 @@ case "$snippet" in *"\"$tmp/tools/rea/node_modules/.bin/rea\""*) ;; *) fail "--m
 case "$snippet" in *'"mcp"'*) ;; *) fail "--mcp-snippet lacks the mcp argument" ;; esac
 
 # Relative Markdown links in the docs resolve, and README.md links the process.
-for doc in README.md THIRD-PARTY-NOTICES.md archive/swift/README.md docs/*.md; do
+for doc in README.md THIRD-PARTY-NOTICES.md archive/swift/README.md docs/*.md docs/source-tree/*.md; do
   for link in $(grep -oE '\]\([^)]+\)' "$doc" | sed 's/^](//; s/)$//; s/#.*//'); do
     case "$link" in ''|http://*|https://*|mailto:*) continue ;; esac
     [ -e "$(dirname "$doc")/$link" ] || fail "$doc links missing $link"
@@ -81,6 +81,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 scripts/source_files.py --structure-only || fa
 PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scripts -p 'test_source_origins.py' || fail "component origin regressions"
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/call_graph.py --structure-only || fail "call-graph readback checks"
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/markup_fields.py --structure-only || fail "EnigmaXML field-map checks"
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/source_tree.py || fail "source-tree map checks"
 
 # Investigation checks use synthetic data and a fake UI; never drive the desktop.
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/finale-memory.py --help >/dev/null || fail "memory capture helper imports/CLI"
