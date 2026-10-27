@@ -85,6 +85,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 scripts/markup_fields.py --structure-only || f
 # Investigation checks use synthetic data and a fake UI; never drive the desktop.
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/finale-memory.py --help >/dev/null || fail "memory capture helper imports/CLI"
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_finale_fixtures.py || fail "fixture validator tests"
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/test_mus_corpus.py || fail "legacy .mus sample checks"
 node --test scripts/finale-gui.test.mjs || fail "GUI ownership guard tests"
 node --check scripts/rea-call-graph.mjs || fail "REA capture syntax"
 PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s scripts -p 'test_app_dependencies.py' || fail "application dependency checks"
