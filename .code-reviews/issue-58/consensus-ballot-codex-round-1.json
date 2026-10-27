@@ -1,0 +1,14 @@
+{
+  "actionId": "c89606c9-5936-4d65-ba06-84c5ecfa17a6",
+  "agent": "codex",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "70018f0d216c87bb186b560392e498243fd9ed5102b0c5bba349ccfb1c00f97e",
+  "issue": 58,
+  "issueSessionId": "issue-58:04ddccd7e2308508e8b84928499e6a5a256701bb",
+  "protocolVersion": 2,
+  "rationale": "Revision 303a85fa84660a0a78eada4c16a11721c331f650 correctly identifies Fluidic as the current CMake owner and distinguishes its implemented direct-document link from the planned Stage 2 UI dependency, preserving the reviewed Stage 1 behavior and recorded focused validation.",
+  "responseSha256": "8b658236345cf04f14daed10bf0d54ad368bbaf8467a3263dc7209e51d2907cb",
+  "revisionCommitSha": "303a85fa84660a0a78eada4c16a11721c331f650",
+  "round": 1
+}
