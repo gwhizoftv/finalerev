@@ -1,0 +1,34 @@
+{
+  "actionId": "cd94185c-68cd-431e-a4af-06090ba5f508",
+  "agent": "antigravity",
+  "artifact": "comparison-ballot",
+  "choice": "codex",
+  "implementations": [
+    {
+      "agent": "antigravity",
+      "commitSha": "02094efcaf867453ff43cf2b0e6e8f3fac71593d",
+      "path": ".signals/issue-46/implementation-ready-antigravity.json"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "7e8cdd610df4abe1db0cd1cbea98bb237ed56895",
+      "path": ".signals/issue-46/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "db535127402c323584d822a17049d5bb7e655d8b",
+      "path": ".signals/issue-46/implementation-ready-codex.json"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "f639723ef2e75ef46d06fe83f8a813497e929e33",
+      "path": ".signals/issue-46/implementation-ready-muse.json"
+    }
+  ],
+  "inputSetHash": "3dddda55e0adeb1d378b66030b9802a40a42f9a5c5004428bcfafba9bf90a9bf",
+  "issue": 46,
+  "issueSessionId": "issue-46:bc2e33d36e63b0af85702bf5eecf5397184266cc",
+  "protocolVersion": 2,
+  "rationale": "Codex (db535127402c323584d822a17049d5bb7e655d8b) best fulfills the selected plan by directly reusing scripts/finale-fixtures.py and MusxKit, enforcing full file-tree SHA-256 source verification during CMake configure under sandbox-exec, implementing Expat byte-offset XML lexical edits and raw ZIP32 local-header rewrites, and completing all 641-row corpus, mutation, and Finale 27 reopen/Save-As oracle verifications without leaking host paths.",
+  "responseSha256": "28892ca16ba1713e249d1494f6030436c3650ba18e87bad70fc1007d95fc5a85"
+}
