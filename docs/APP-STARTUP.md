@@ -16,7 +16,8 @@ limit and the diagnostics. No save, editor, engraving or playback is provided.
 
 ## Source boundaries
 
-Issue 58 names the app Fluidic and completes the Stage 1 document move. The
+Issue 58 names the app Fluidic and completes the Stage 1 document move.
+Issue 60 completes the Stage 2 macOS UI extraction. The
 repository, `FINALEREV_*` configuration and bundle identifier
 `com.gwhizoftv.finalerev` keep their existing identities. The internal adapter
 namespace remains `finalerev::integration`; this is a settled Stage 1 choice.
@@ -26,12 +27,20 @@ namespace remains `finalerev::integration`; this is a settled Stage 1 choice.
 - `app/document/import/MusxImport.{h,cpp}` confines the pinned parser/reader APIs,
   starter construction and summary extraction. Global musxdom logger capture
   is serialized and restored after both success and failure.
-- `app/macos/FinaleAppDelegate.mm` and `Info.plist.in` provide the AppKit welcome window,
-  native panels, menus and document windows. Cancel creates no session.
+- `app/macos/main.mm` owns the application entry point and `--inspect` path.
+  `FinaleAppDelegate` handles lifecycle callbacks; `FCMacDocumentController`
+  owns native panels and score-window controllers; `MusicWindowController`
+  displays the session summary; `FinaleLaunchDialog` builds the welcome
+  window; and `ApplicationMenus` builds the menus. Cancel creates no session.
+  The document controller is an NSObject over the existing portable session,
+  and `Info.plist.in` retains the bundle identity and document types.
 - `app/CMakeLists.txt` adds the document and Apple-only macOS directories.
   `app/document/CMakeLists.txt` owns `finalerev-document` and
-  `finalerev-document-tests`; `app/macos/CMakeLists.txt` owns the Fluidic bundle.
-  The delegate remains a single source file until Stage 2.
+  `finalerev-document-tests`; `app/macos/CMakeLists.txt` owns the static
+  `finalerev-macos-ui` library and the Fluidic bundle. The bundle directly
+  links only that library, whose public document and AppKit dependencies
+  supply its headers and the inspection path. UniformTypeIdentifiers stays
+  private to the UI library.
 - `tests/MusicDocumentTests.cpp` exercises the same layer headlessly with synthetic
   MUSX/FTMX, the licensed legacy fixture, source retention, invalid inputs and
   starter defaults/identities. An optional existing issue-12 fixture checks 341
@@ -53,15 +62,15 @@ chosen libraries. Extend this mapping as functionality is implemented.
 | Our source | Recovered Finale reference | Current correspondence |
 | --- | --- | --- |
 | `app/document/MusicDocument.{h,cpp}` | [MusicDocument.mm](source-files/063-MusicDocument.mm.md) | Partial: owns the in-memory score session and Open/New operations. Our class is portable C++; Finale's Objective-C++ document also has window, save, undo and printing methods. |
-| `app/macos/FinaleAppDelegate.mm` | [FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) | Application launch, reopen and file-open callbacks. Our small implementation also contains `main`, menus, the welcome window and score windows. |
+| `app/macos/FinaleAppDelegate.{h,mm}` | [FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) | Application launch, reopen and file-open callbacks. |
+| `app/macos/FCMacDocumentController.{h,mm}` | [FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md) | Open/New panels, error alerts and score-window ownership; NSObject over the portable session. |
+| `app/macos/MusicWindowController.{h,mm}` | [MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) | Read-only summary windows and their session lifetime. |
+| `app/macos/FinaleLaunchDialog.{h,mm}` | [FinaleLaunchDialog.cpp](source-files/471-FinaleLaunchDialog.cpp.md) | AppKit welcome window; our `.mm` replaces the corresponding role of Finale's portable dialog. |
+| `app/macos/ApplicationMenus.{h,mm}` | [MenuUtilities.cpp](source-files/055-MenuUtilities.cpp.md), [DOMENUCOMMAND.CPP](source-files/019-DOMENUCOMMAND.CPP.md) | App, File and Edit menus with native target/action dispatch. |
+| `app/macos/main.mm` | No direct counterpart | Bundle entry point and unchanged direct-binary inspection. |
 | `app/document/import/MusxImport.{h,cpp}` | No direct counterpart | Adapter for Denigma, musxdom and the legacy reader; retains its integration-specific name. |
 
-The Mac file currently also covers parts of
-[FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md),
-[MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) and
-[FinaleLaunchDialog.cpp](source-files/471-FinaleLaunchDialog.cpp.md). These
-remain together until their implementation warrants separate files. Matching
-names indicate responsibility mappings, not recovered implementations or
+Matching names indicate responsibility mappings, not recovered implementations or
 complete feature coverage. The original directory tree is not established by
 the [source-file analysis](SOURCE-FILES.md#limits). The
 [proposed source tree](SOURCE-TREE.md) gives the complete planned map,
@@ -275,3 +284,38 @@ verification passed after the build, and relative links in the five edited
 Markdown guides resolved. These are focused local results; the full project
 gate belongs to coordinator acceptance. No new Windows, attended GUI or
 optional existing-MUSX result is claimed for this change.
+
+## Stage 2 validation (issue 60)
+
+On 2026-10-27, `cmake --preset debug` and `cmake --build --preset debug
+--parallel 2` passed with the extracted `finalerev-macos-ui` static library and
+the `main.mm`-only Fluidic bundle. The compile database assigns all five
+component implementations to the library and only `main.mm` to Fluidic, with
+ARC and C++23 on each. `nm -U` confirmed all five Objective-C class symbols in
+the linked executable. The generated plist preserves the Fluidic name and
+executable, `com.gwhizoftv.finalerev`, and MUSX/FTMX/MUS document extensions.
+
+`ctest --preset debug --no-tests=error` passed all three configured cases:
+`native-toolchain`, `document-core`, and the previously configured optional
+`document-existing-musx`. Running the bundle's `--inspect` on the licensed
+`F2000-empty.mus` fixture exactly matched the pre-extraction build's exit code,
+stdout and stderr: one staff, one measure, zero entries, and 8,200 retained
+bytes, with the same import diagnostic. The `main` body itself is unchanged.
+
+The source-tree guard first rejected the new files still marked proposed,
+then rejected the new current-file entries before their files were staged.
+After updating and staging the thirteen macOS paths, both
+`python3 scripts/source_tree.py --structure-only` and the full
+`python3 scripts/source_tree.py` passed, including their corruption checks.
+Regeneration left both TSV inventories and CROSSWALK byte-identical.
+`python3 scripts/app-dependencies.py verify` passed after the build, and
+relative links in the three edited guides resolve.
+
+An interactive AppKit smoke check through Computer Use verified the welcome
+Open/New buttons, cancellation of both dialogs, Command-N/Command-O/Command-W,
+a titled new score with the starter summary, the malformed-file error alert,
+and opening a disposable copy of the legacy fixture with its counts, retained
+bytes and diagnostic displayed. Both disposable score windows were closed,
+and the smoke-test app was quit. Reopen-position behavior was not independently
+verified. These are local results; no new MSVC or coordinator acceptance
+result is claimed, and no GUI automation was added to the test suite.
