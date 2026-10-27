@@ -7,7 +7,8 @@ from the [Finale source-file research](SOURCE-FILES.md), the
 and all six imported repositories at the exact commits in
 [cmake/dependencies.json](../cmake/dependencies.json). Issue 58 implements
 migration Stage 1: the document/import move, subsystem CMake split and Fluidic
-product name. Later stages remain a design; paths marked proposed do not exist
+product name. Issue 60 implements Stage 2: the macOS component extraction.
+Later stages remain a design; paths marked proposed do not exist
 in the working tree.
 
 The page has three parts. The decisions and their reasons come first. The
@@ -50,6 +51,13 @@ and `finalerev-core-tests`.
 each have a CMake file, bringing `app/` to nine tracked files. The targets are
 `finalerev-document`, `Fluidic` and `finalerev-document-tests`; the same test
 source and CTest names are retained. The delegate has not yet been split.
+
+**Observed after Stage 2 (issue 60).** `app/macos` now holds thirteen tracked
+files: the five extracted components (`FinaleAppDelegate`,
+`FCMacDocumentController`, `MusicWindowController`, `FinaleLaunchDialog` and
+`ApplicationMenus`, each as a header/implementation pair), `main.mm`,
+`CMakeLists.txt` and `Info.plist.in`. The `finalerev-macos-ui` static library
+owns the components and `Fluidic` compiles only `main.mm`.
 
 **Observed.** The research names 634 source files through their static
 initializers, plus one unnamed range after the last initializer. It also names
@@ -151,10 +159,10 @@ the current build where it differs:
 | Stage | Fluidic source | Direct application-library dependency |
 | --- | --- | --- |
 | 1, implemented | `FinaleAppDelegate.mm` | `finalerev-document` |
-| 2, planned | `main.mm` | `finalerev-macos-ui` (not yet implemented) |
+| 2, implemented | `main.mm` | `finalerev-macos-ui` |
 
 The existing `app/macos/CMakeLists.txt` is catalogued under `Fluidic`, the
-bundle it currently declares. Stage 2 will add the UI library to that same
+bundle it currently declares. Stage 2 added the UI library to that same
 file. Its planned bundle-to-UI dependency remains in the graph below so the
 validator continues to check that architectural boundary.
 
@@ -200,11 +208,11 @@ flowchart TD
 
 ### macOS (`finalerev-macos-ui`, `Fluidic`)
 
-**Proposed for Stage 2.** The Objective-C++ UI library will own AppKit
-implementation, leaving `main.mm` and `Info.plist.in` in the `Fluidic` bundle.
-Today `app/macos/CMakeLists.txt` declares the existing single-source bundle
-and its frameworks; root language setup and the Apple-only toolchain probe
-remain in place. The UI library is not yet implemented.
+**Implemented in Stage 2 (issue 60).** The Objective-C++ UI library owns the
+AppKit implementation, leaving `main.mm` and `Info.plist.in` in the `Fluidic`
+bundle. `app/macos/CMakeLists.txt` declares the `finalerev-macos-ui` library
+and the bundle; root language setup and the Apple-only toolchain probe
+remain in place. The remaining rows of this table stay proposed.
 
 | Responsibility | Files | Portable interfaces consumed | Evidence |
 | --- | --- | --- | --- |
@@ -449,8 +457,8 @@ Generated from [design.json](source-tree/design.json) and the two crosswalk tabl
 | `finalerev-editing` | `app/editing` | static-library | portable | proposed | `finalerev-document` | musx | Edit commands, selection and undo/redo over the document's musx DOM. Gated by the SETUP.md section 2.2 mutation and writer proof. |
 | `finalerev-layout` | `app/layout` | static-library | portable | proposed | `finalerev-document` | musx, smufl_mapping | Engraving: spacing, systems, pages, positioned-glyph display list, hit regions, glyph mapping and the font-metrics interface that platforms implement. |
 | `finalerev-playback` | `app/playback` | static-library | portable | proposed | `finalerev-document` | musx | Repeat traversal, tempo and the performance-event timeline, document playback settings and the backend interface that platforms implement. |
-| `finalerev-macos-ui` | `app/macos` | static-library | macos | proposed | `finalerev-document`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | AppKit, UniformTypeIdentifiers, CoreText, CoreGraphics, AVFAudio | Objective-C++ macOS UI library: application lifecycle, document controller, windows, score view, menus, dialogs and platform services (drawing, fonts, printing, Audio Unit playback). |
-| `Fluidic` | `app/macos` | macos-bundle-executable | macos | existing | `finalerev-macos-ui` | AppKit | Existing Stage 1 bundle compiles FinaleAppDelegate.mm and directly links finalerev-document, AppKit and UniformTypeIdentifiers. Depends on records the planned Stage 2 finalerev-macos-ui library, which does not exist yet; the bundle will then keep only main.mm. |
+| `finalerev-macos-ui` | `app/macos` | static-library | macos | existing | `finalerev-document`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | AppKit, UniformTypeIdentifiers, CoreText, CoreGraphics, AVFAudio | Objective-C++ macOS UI library: application lifecycle, document controller, score windows, welcome window and menus, implemented in stage 2 (issue 60). Score view, dialogs, drawing, fonts, printing and Audio Unit playback remain proposed. |
+| `Fluidic` | `app/macos` | macos-bundle-executable | macos | existing | `finalerev-macos-ui` | AppKit | Bundle entry point: compiles main.mm and links finalerev-macos-ui (stage 2). |
 | `finalerev-windows-ui` | `app/windows` | static-library | windows | proposed | `finalerev-document`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | Windows SDK (UI framework is an open decision) | Separate Windows UI library with the same responsibilities as the macOS library. Framework (Win32 with Direct2D/DirectWrite or WinUI 3) is an open decision; no Windows file name is recovered evidence. |
 | `FluidicWin` | `app/windows` | windows-executable | windows | proposed | `finalerev-windows-ui` |  | Windows entry point only (output name Fluidic.exe). |
 | `finalerev-document-tests` | `tests` | test-executable | portable | existing | `finalerev-document` | denigma | Headless CTest coverage of the document layer, declared in app/document/CMakeLists.txt since stage 1. |
@@ -527,16 +535,16 @@ Every existing or proposed application file, by build target. *Implementation* i
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `app/macos/FinaleAppDelegate.h` | proposed | app | Application delegate interface. | [048 FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) |  | `FinaleAppDelegate`; AppKit | high |
-| `app/macos/FinaleAppDelegate.mm` | existing | app | Launch, reopen and file-open callbacks. Today the file also holds main, menus, the welcome window and score windows; those move out in stage 2. | [048 FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) |  | `-[FinaleAppDelegate applicationDidFinishLaunching:]`; app/document/MusicDocument.h, AppKit | high |
-| `app/macos/FCMacDocumentController.h` | proposed | app | NSDocumentController subclass interface. | [020 FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md) |  | `FCMacDocumentController`; AppKit | high |
-| `app/macos/FCMacDocumentController.mm` | proposed | app | Open/New panels, recent documents and the bridge from AppKit documents to MusicDocumentManager. | [020 FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md) |  | app/document/MusicDocumentManager.h | high |
-| `app/macos/MusicWindowController.h` | proposed | app | Score window controller interface. | [013 MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) |  | `MusicWindowController`; AppKit | high |
-| `app/macos/MusicWindowController.mm` | proposed | app | Score window lifetime, title and its MusView; holds a shared_ptr to the session. | [013 MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) |  | app/macos/MusView.h | high |
-| `app/macos/FinaleLaunchDialog.h` | proposed | app | Welcome/startup window interface. | [471 FinaleLaunchDialog.cpp](source-files/471-FinaleLaunchDialog.cpp.md) |  | `FinaleLaunchDialog`; AppKit | medium |
-| `app/macos/FinaleLaunchDialog.mm` | proposed | app | Welcome window with Open/New; Objective-C++ adaptation of Finale's portable fcdlg::FinaleLaunchDialog. | [471 FinaleLaunchDialog.cpp](source-files/471-FinaleLaunchDialog.cpp.md) |  | app/macos/FCMacDocumentController.h | medium; Finale's file is .cpp (fcdlg dialog framework); ours is AppKit .mm, and the Windows welcome window is separate. |
-| `app/macos/ApplicationMenus.h` | proposed | app | Main menu construction and dispatch of menu commands to editing and document operations. | [055 MenuUtilities.cpp](source-files/055-MenuUtilities.cpp.md), [019 DOMENUCOMMAND.CPP](source-files/019-DOMENUCOMMAND.CPP.md) |  | AppKit | medium |
-| `app/macos/ApplicationMenus.mm` | proposed | app | Menu implementation, extracted from FinaleAppDelegate.mm. | [055 MenuUtilities.cpp](source-files/055-MenuUtilities.cpp.md) |  | app/macos/ApplicationMenus.h | medium |
+| `app/macos/FinaleAppDelegate.h` | existing | app | Application delegate interface. | [048 FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) |  | `FinaleAppDelegate`; AppKit | high |
+| `app/macos/FinaleAppDelegate.mm` | existing | app | Launch, reopen and file-open callbacks; composes FCMacDocumentController, FinaleLaunchDialog and ApplicationMenus. | [048 FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) |  | `-[FinaleAppDelegate applicationDidFinishLaunching:]`; app/macos/FinaleAppDelegate.h, app/macos/FCMacDocumentController.h, app/macos/FinaleLaunchDialog.h, app/macos/ApplicationMenus.h, AppKit | high |
+| `app/macos/FCMacDocumentController.h` | existing | app | Document controller interface: Open/New actions and file opening. It is an NSObject subclass; NSDocumentController and recent documents wait for NSDocument-backed saving. | [020 FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md) |  | `FCMacDocumentController`; AppKit | high |
+| `app/macos/FCMacDocumentController.mm` | existing | app | Open/New panels, error alerts and score-window ownership over MusicDocument. The MusicDocumentManager bridge waits for that registry. | [020 FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md) |  | app/document/MusicDocument.h, app/macos/MusicWindowController.h, UniformTypeIdentifiers | high |
+| `app/macos/MusicWindowController.h` | existing | app | Score window controller interface. | [013 MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) |  | `MusicWindowController`; AppKit, app/document/MusicDocument.h | high |
+| `app/macos/MusicWindowController.mm` | existing | app | Score window lifetime, title and session summary as text until MusView exists; holds a shared_ptr to the session. | [013 MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) |  | app/document/MusicDocument.h | high |
+| `app/macos/FinaleLaunchDialog.h` | existing | app | Welcome/startup window interface. | [471 FinaleLaunchDialog.cpp](source-files/471-FinaleLaunchDialog.cpp.md) |  | `FinaleLaunchDialog`; AppKit | medium |
+| `app/macos/FinaleLaunchDialog.mm` | existing | app | Welcome window with Open/New; Objective-C++ adaptation of Finale's portable fcdlg::FinaleLaunchDialog. | [471 FinaleLaunchDialog.cpp](source-files/471-FinaleLaunchDialog.cpp.md) |  | app/macos/FCMacDocumentController.h | medium; Finale's file is .cpp (fcdlg dialog framework); ours is AppKit .mm, and the Windows welcome window is separate. |
+| `app/macos/ApplicationMenus.h` | existing | app | Main menu construction and dispatch of menu commands to editing and document operations. | [055 MenuUtilities.cpp](source-files/055-MenuUtilities.cpp.md), [019 DOMENUCOMMAND.CPP](source-files/019-DOMENUCOMMAND.CPP.md) |  | AppKit | medium |
+| `app/macos/ApplicationMenus.mm` | existing | app | Menu implementation, extracted from FinaleAppDelegate.mm. | [055 MenuUtilities.cpp](source-files/055-MenuUtilities.cpp.md) |  | app/macos/ApplicationMenus.h | medium |
 | `app/macos/MusView.h` | proposed | app | Score view interface: scrolling, zoom, input events. | [027 MusView.mm](source-files/027-MusView.mm.md) |  | `MusView`; AppKit | medium |
 | `app/macos/MusView.mm` | proposed | app | Draws the layout display list with Core Graphics/Core Text and turns pointer and key events into hit tests and edit commands. | [027 MusView.mm](source-files/027-MusView.mm.md), [066 HardwareRoutines.mm](source-files/066-HardwareRoutines.mm.md) |  | app/layout/DisplayList.h, app/layout/HitTesting.h, app/editing/Selection.h | medium |
 | `app/macos/CoreTextFontMetrics.h` | proposed | app | Core Text implementation of layout/FontMetrics. |  |  | app/layout/FontMetrics.h, CoreText | medium |
@@ -550,8 +558,8 @@ Every existing or proposed application file, by build target. *Implementation* i
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `app/macos/CMakeLists.txt` | existing | build | Declares the Fluidic bundle with AppKit and UniformTypeIdentifiers; stage 2 will add finalerev-macos-ui. Root language setup and the Apple-only toolchain probe remain unchanged in stage 1. |  |  |  | high |
-| `app/macos/main.mm` | proposed | app | NSApplicationMain entry point, extracted from FinaleAppDelegate.mm. |  |  | `main`; app/macos/FinaleAppDelegate.h | high |
+| `app/macos/CMakeLists.txt` | existing | build | Declares the finalerev-macos-ui static library and the Fluidic bundle (stage 2). |  |  |  | high |
+| `app/macos/main.mm` | existing | app | NSApplication entry point and the --inspect smoke path, extracted from FinaleAppDelegate.mm. |  |  | `main`; app/macos/FinaleAppDelegate.h, app/document/MusicDocument.h | high |
 | `app/macos/Info.plist.in` | existing | build | Bundle metadata and document types. |  |  |  | high |
 
 #### `finalerev-windows-ui`
@@ -594,12 +602,22 @@ Every existing or proposed application file, by build target. *Implementation* i
 | --- | --- | --- | ---: |
 | `app/CMakeLists.txt` | `app/CMakeLists.txt` | retained after stage 1 split | 0 |
 | `app/document/CMakeLists.txt` | `app/document/CMakeLists.txt` | retained; document and test targets implemented in stage 1 | 0 |
-| `app/macos/CMakeLists.txt` | `app/macos/CMakeLists.txt` | stage 2 adds finalerev-macos-ui to the existing bundle declarations | 2 |
+| `app/macos/CMakeLists.txt` | `app/macos/CMakeLists.txt` | retained after stage 2 extraction | 0 |
 | `app/document/MusicDocument.h` | `app/document/MusicDocument.h` | retained after stage 1 move | 0 |
 | `app/document/MusicDocument.cpp` | `app/document/MusicDocument.cpp` | retained after stage 1 move | 0 |
 | `app/document/import/MusxImport.h` | `app/document/import/MusxImport.h` | retained after stage 1 move | 0 |
 | `app/document/import/MusxImport.cpp` | `app/document/import/MusxImport.cpp` | retained after stage 1 move | 0 |
-| `app/macos/FinaleAppDelegate.mm` | `app/macos/main.mm`, `app/macos/FinaleAppDelegate.h`, `app/macos/FinaleAppDelegate.mm`, `app/macos/FCMacDocumentController.mm`, `app/macos/MusicWindowController.mm`, `app/macos/FinaleLaunchDialog.mm`, `app/macos/ApplicationMenus.mm` | component extraction | 2 |
+| `app/macos/FinaleAppDelegate.mm` | `app/macos/FinaleAppDelegate.mm` | retained after stage 2 extraction | 0 |
+| `app/macos/main.mm` | `app/macos/main.mm` | extracted from FinaleAppDelegate.mm in stage 2 | 2 |
+| `app/macos/FinaleAppDelegate.h` | `app/macos/FinaleAppDelegate.h` | extracted from FinaleAppDelegate.mm in stage 2 | 2 |
+| `app/macos/FCMacDocumentController.h` | `app/macos/FCMacDocumentController.h` | extracted from FinaleAppDelegate.mm in stage 2 | 2 |
+| `app/macos/FCMacDocumentController.mm` | `app/macos/FCMacDocumentController.mm` | extracted from FinaleAppDelegate.mm in stage 2 | 2 |
+| `app/macos/MusicWindowController.h` | `app/macos/MusicWindowController.h` | extracted from FinaleAppDelegate.mm in stage 2 | 2 |
+| `app/macos/MusicWindowController.mm` | `app/macos/MusicWindowController.mm` | extracted from FinaleAppDelegate.mm in stage 2 | 2 |
+| `app/macos/FinaleLaunchDialog.h` | `app/macos/FinaleLaunchDialog.h` | extracted from FinaleAppDelegate.mm in stage 2 | 2 |
+| `app/macos/FinaleLaunchDialog.mm` | `app/macos/FinaleLaunchDialog.mm` | extracted from FinaleAppDelegate.mm in stage 2 | 2 |
+| `app/macos/ApplicationMenus.h` | `app/macos/ApplicationMenus.h` | extracted from FinaleAppDelegate.mm in stage 2 | 2 |
+| `app/macos/ApplicationMenus.mm` | `app/macos/ApplicationMenus.mm` | extracted from FinaleAppDelegate.mm in stage 2 | 2 |
 | `app/macos/Info.plist.in` | `app/macos/Info.plist.in` | retained | 0 |
 | `tests/MusicDocumentTests.cpp` | `tests/MusicDocumentTests.cpp` | retained; stage 1 links finalerev-document | 0 |
 
@@ -608,7 +626,7 @@ Every existing or proposed application file, by build target. *Implementation* i
 | Stage | Kind | Work |
 | ---: | --- | --- |
 | 1 | simple move | Completed in issue 58: moved app/core and app/integration into app/document and app/document/import; renamed finalerev-core to finalerev-document and finalerev-core-tests to finalerev-document-tests; split document and macOS CMake declarations. Behaviour and CI scope unchanged; finalerev::integration retained by decision. |
-| 2 | component extraction | Split FinaleAppDelegate.mm into main.mm, FinaleAppDelegate, FCMacDocumentController, MusicWindowController, FinaleLaunchDialog and ApplicationMenus inside a finalerev-macos-ui library; Fluidic keeps only main.mm. |
+| 2 | component extraction | Completed in issue 60: split FinaleAppDelegate.mm into main.mm, FinaleAppDelegate, FCMacDocumentController, MusicWindowController, FinaleLaunchDialog and ApplicationMenus inside a finalerev-macos-ui library; Fluidic keeps only main.mm. |
 | 3 | dependency reuse | Add document/export/ScoreExport over Denigma's MusicXML, MNX, MuseScore and SVG converters. |
 | 4 | new implementation | Editing: EditCommand, UndoHistory, Selection and NoteEntry, gated by the SETUP.md section 2.2 mutation and writer proof; save/writer files are designed there. |
 | 5 | new implementation | Layout display list, page/system/notation layout, glyph mapping over smufl_mapping, FontMetrics, then MusView drawing and printing on macOS. |
