@@ -1,0 +1,14 @@
+{
+  "actionId": "ad8fbd7a-0485-46bb-8d36-e5c3c2872043",
+  "agent": "muse",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "5221d9176e05e92c2fd12f6a1f0fb033c9d54f51bb680eca22baf09b7f6027a0",
+  "issue": 60,
+  "issueSessionId": "issue-60:182e6614c5046c87478e8c5b1813a6fc18e37d5d",
+  "protocolVersion": 2,
+  "rationale": "The codex revision preserves the verified Stage 2 extraction with its build, CTest, inspect, source-tree and interactive GUI evidence intact and introduces no scope beyond the approved paths.",
+  "responseSha256": "08ff3576ee93691704d661f754d9548c139bdfa2aac236df115bc440b0e29702",
+  "revisionCommitSha": "d99a53da62d6c01e38cf39a5a56605eab4f9188c",
+  "round": 1
+}
