@@ -1,9 +1,13 @@
 name: Portable document core
+# Keep CI to this small smoke-test baseline until the app is much further along.
 on:
   push:
-    branches: [main, 'issue-49/**']
+    branches: [main]
   pull_request:
   workflow_dispatch:
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:
@@ -32,8 +36,8 @@ jobs:
         run: cmake -S . -B build/debug -G "Visual Studio 18 2026" -A x64 -DFINALEREV_DEPENDENCIES="$env:RUNNER_TEMP/app-dependencies" -DBUILD_TESTING=ON
       - name: Build
         run: cmake --build build/debug --config Debug --parallel 2
-      - name: Test identical document cases
-        run: ctest --test-dir build/debug -C Debug --output-on-failure --no-tests=error
+      - name: Test core smoke cases
+        run: ctest --test-dir build/debug -C Debug --output-on-failure --no-tests=error -R "^(document-core|native-toolchain)$"
       - name: Verify sources after configure/build
         shell: bash
         run: python scripts/app-dependencies.py verify --tools "$RUNNER_TEMP/app-dependencies"

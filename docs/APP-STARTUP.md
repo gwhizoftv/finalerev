@@ -109,6 +109,22 @@ closure through CMake targets. It does not invoke unused exporters merely to
 pull every archive into the binary. `resolved-targets.txt` records the source
 and link selections. No issue-46 static library is reused.
 
+## CI scope
+
+Owner direction: keep CI lean until the application is much further along.
+Maintain the small Debug build and document smoke tests on macOS and Windows,
+plus dependency source verification. Add focused regression cases when needed;
+keep broad suites, corpus runs, GUI automation, sanitizers, benchmarks and
+additional build matrices out of routine CI for now. Revisit that scope with
+the owner when the application has matured.
+
+CI explicitly selects `document-core` and the macOS `native-toolchain` test.
+New CTest groups do not automatically expand CI. Pull requests, pushes to
+`main`, and manual dispatch run the workflow; feature-branch pushes do not
+duplicate PR runs. New runs cancel superseded runs for the same ref.
+The commands below remain available for targeted local validation and do not
+all run in CI.
+
 ## Validation commands
 
 ```sh
