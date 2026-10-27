@@ -36,8 +36,9 @@ boundary and the denigma/musxdom model evaluation.
    a working Windows application.
 
 The [native startup](APP-STARTUP.md) already provides the portable Open/New
-document layer and macOS/Windows smoke CI. Stage 1 reorganizes that existing
-layer; it adds no editing, serialization, layout or performance capability.
+document layer and macOS/Windows smoke CI. Stages 1 and 2 reorganize that
+existing layer and its macOS UI; they add no editing, serialization, layout or
+performance capability.
 The broader fixture requirements and platform work above remain gates for
 those future features, not claims of executed tests. CI remains the small
 Debug build, document smoke tests and dependency verification described in
@@ -54,7 +55,7 @@ separate native UI libraries, each with its own executable:
 | `app/editing/` | `finalerev-editing` | Planned commands, selection, undo/redo and note entry. |
 | `app/layout/` | `finalerev-layout` | Planned spacing, systems, pages, positioned-glyph display list, hit regions, glyph mapping and font-metrics interface. |
 | `app/playback/` | `finalerev-playback` | Planned repeat traversal, performance-event timeline, settings and backend interface. |
-| `app/macos/` | `Fluidic`, later `finalerev-macos-ui` | Existing single-source AppKit startup bundle; Stage 2 extracts its UI library. Drawing, printing and Audio Unit hosting follow their features. |
+| `app/macos/` | `finalerev-macos-ui` + `Fluidic` | Existing AppKit startup UI: since Stage 2 the library holds the delegate, document controller, score and welcome windows and menus, and the bundle compiles only `main.mm`. Drawing, printing and Audio Unit hosting follow their features. |
 | `app/windows/` | `finalerev-windows-ui` + `FluidicWin` | Planned native Windows application; UI framework, rendering and audio APIs remain open. |
 
 Portable libraries never depend on platform targets, neither UI library depends
@@ -92,7 +93,7 @@ not require an API rename.
 | Stage | Kind | Work and status |
 | ---: | --- | --- |
 | 1 | simple move | **Implemented in issue 58.** Move `app/core` and `app/integration` into `app/document` and `app/document/import`; rename the library/test targets to `finalerev-document` and `finalerev-document-tests`; split document and macOS CMake declarations. Import/New behavior and CI scope are unchanged. |
-| 2 | component extraction | Pending: extract `FinaleAppDelegate`, `FCMacDocumentController`, `MusicWindowController`, `FinaleLaunchDialog` and `ApplicationMenus` into `finalerev-macos-ui`; the Fluidic bundle keeps `main.mm`. |
+| 2 | component extraction | **Implemented in issue 60.** Extract `FinaleAppDelegate`, `FCMacDocumentController`, `MusicWindowController`, `FinaleLaunchDialog` and `ApplicationMenus` into `finalerev-macos-ui`; the Fluidic bundle keeps `main.mm`. Open/New, window, menu and `--inspect` behavior and CI scope are unchanged. |
 | 3 | dependency reuse | Pending: add `document/export/ScoreExport` over Denigma's MusicXML, MNX, MuseScore and SVG converters. |
 | 4 | new implementation | Pending: `EditCommand`, `UndoHistory`, `Selection` and `NoteEntry`, gated by the SETUP section 2.2 mutation/writer proof; design save/writer files there. |
 | 5 | new implementation | Pending: display list, page/system/notation layout, smufl_mapping glyph mapping and `FontMetrics`, then macOS `MusView` drawing and printing. |
