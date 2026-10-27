@@ -1,0 +1,2464 @@
+{
+  "counts": {
+    "model": {
+      "failed": 0,
+      "passed": 71,
+      "timeout": 0
+    },
+    "musicxml": {
+      "failed": 5,
+      "passed": 66,
+      "timeout": 0
+    }
+  },
+  "denigmaCommit": "d76250e70c67a70a356182837f7e22b81b4f8deb",
+  "inventory": {
+    "emptySkipped": 5378,
+    "files": 15112,
+    "unique": 3264,
+    "uniqueByOrigin": {
+      "archived": 2277,
+      "installed": 987
+    },
+    "uniqueByVersion": {
+      "Finale 2000": 15,
+      "Finale 2001": 131,
+      "Finale 2002": 790,
+      "Finale 2003": 84,
+      "Finale 2004": 41,
+      "Finale 2004b": 14,
+      "Finale 2005": 83,
+      "Finale 2006": 364,
+      "Finale 2007": 251,
+      "Finale 2008": 87,
+      "Finale 2009": 77,
+      "Finale 2010": 192,
+      "Finale 2012": 1073,
+      "Finale 97": 61,
+      "unknown": 1
+    }
+  },
+  "issue": 51,
+  "perVersion": 5,
+  "readerCommit": "f4b1a33c668ca76cb9b3bd58cbbf9f5ff3eba167",
+  "rows": [
+    {
+      "origin": "archived",
+      "sha256": "bc4c55d5d1d9622ea1e844ec4ffc83354c3c8d9bd55f9eed3ed942fabc5a04da",
+      "size": 97801,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 0,
+            "frameHolds": 0,
+            "measures": 8,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 115,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.186,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 8,
+            "notes": 16,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.237,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2000"
+    },
+    {
+      "origin": "archived",
+      "sha256": "fab429c92864ea7713d216a25b005d4b8d294b8a3451f2f84859f1a97016f20a",
+      "size": 104668,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 80,
+            "frameHolds": 16,
+            "measures": 16,
+            "tuplets": 6
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 114,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.189,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 16,
+            "notes": 80,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.241,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2000"
+    },
+    {
+      "origin": "archived",
+      "sha256": "776133f9be3894ef0d71c306fe4c6178b4204bb9ec0dde931fd0054bf787ca6e",
+      "size": 110884,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 130,
+            "frameHolds": 32,
+            "measures": 16,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 115,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.18,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 16,
+            "notes": 176,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.242,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2000"
+    },
+    {
+      "origin": "archived",
+      "sha256": "cab158e0326ee6ef0a6c7ec55da396f49534d732447872ffb26075477d6cf3cb",
+      "size": 145528,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 603,
+            "frameHolds": 167,
+            "measures": 102,
+            "tuplets": 11
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 136,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.239,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 102,
+            "notes": 808,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.399,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2000"
+    },
+    {
+      "origin": "archived",
+      "sha256": "70b8e129c5764c4496a1000dabd95fa1ff46744137a0f5309f59cc39cd8f4b6b",
+      "size": 332514,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 2131,
+            "frameHolds": 292,
+            "measures": 72,
+            "tuplets": 37
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 144,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.404,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 72,
+            "notes": 1543,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.618,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2000"
+    },
+    {
+      "origin": "archived",
+      "sha256": "c24d0e279b069550dee409d9be8b8f0a9a286563e2a4bcca84bfa3ddacf3c080",
+      "size": 27753,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 0,
+            "frameHolds": 0,
+            "measures": 8,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 115,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.19,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 8,
+            "notes": 16,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.185,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2001"
+    },
+    {
+      "origin": "archived",
+      "sha256": "ee7cd58bc49052aab10105debf830d8aad1d5c9491c7e4487733a9dd1fba378a",
+      "size": 56588,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 65,
+            "frameHolds": 15,
+            "measures": 27,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 2,
+            "verbose": 114,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.184,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 27,
+            "notes": 89,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.24,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2001"
+    },
+    {
+      "origin": "archived",
+      "sha256": "08e9a1073f907481cbb91ddc2a8cfe23751dec006f03552cfb7d2ed64e49fddb",
+      "size": 60389,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 336,
+            "frameHolds": 41,
+            "measures": 42,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 2,
+            "verbose": 114,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.241,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 42,
+            "notes": 337,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.346,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2001"
+    },
+    {
+      "origin": "archived",
+      "sha256": "c43de66575622204429809c07cf8e8337a71ea42b9d0e2ce9eafab83888c3063",
+      "size": 87678,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 675,
+            "frameHolds": 49,
+            "measures": 26,
+            "tuplets": 29
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 2,
+            "verbose": 125,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.289,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 26,
+            "notes": 447,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.335,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2001"
+    },
+    {
+      "origin": "archived",
+      "sha256": "c0c2d73ecc3f6b3040acfbeed08072702906dc1528d0f1ad7cc00215f3d46347",
+      "size": 133147,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 3821,
+            "frameHolds": 815,
+            "measures": 242,
+            "tuplets": 21
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 3,
+            "verbose": 153,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.556,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "elapsedSeconds": 0.61,
+          "status": "failed",
+          "stderrTail": [
+            "The score's layout has not been fully calculated.",
+            "Part 0 has an uncalculated page layout; dropping 61 system lock(s) rather than exporting system breaks that do not match its systems.",
+            "Assertion failed: (!(!shape)), function processSmartShapesForStaff, file musicxml_smartshapes.cpp, line 927."
+          ]
+        }
+      },
+      "version": "Finale 2001"
+    },
+    {
+      "origin": "archived",
+      "sha256": "50f976ed4c1e7ddf3b702f4e5dc3c6b3317777acac2bacf00b59afe7531603f3",
+      "size": 3087,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 13,
+            "frameHolds": 6,
+            "measures": 8,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 115,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.186,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 8,
+            "notes": 8,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.185,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2002"
+    },
+    {
+      "origin": "archived",
+      "sha256": "f6da92cd11460d146fd5222bbc76a30aca096bca0df121fb5d47deb749a36616",
+      "size": 3476,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 33,
+            "frameHolds": 9,
+            "measures": 9,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 115,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.179,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 9,
+            "notes": 33,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.181,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2002"
+    },
+    {
+      "origin": "archived",
+      "sha256": "73b46806588d727f0919ebf39dbe9474a47fb731bfe4f3bb4d161e80dd3fe32c",
+      "size": 4069,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 85,
+            "frameHolds": 8,
+            "measures": 8,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 115,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.182,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 8,
+            "notes": 85,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.187,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2002"
+    },
+    {
+      "origin": "archived",
+      "sha256": "5e1412034bf86f390ecf7dbfbe42341f0d666553b35aa6567cb1a09f5fc4f594",
+      "size": 4396,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 113,
+            "frameHolds": 8,
+            "measures": 8,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 115,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.18,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 8,
+            "notes": 113,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.238,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2002"
+    },
+    {
+      "origin": "archived",
+      "sha256": "7f34f69214942b4ea1b517e972c9264043ae3519ff1483e41bd3b80c774dac84",
+      "size": 148840,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 4699,
+            "frameHolds": 784,
+            "measures": 223,
+            "tuplets": 7
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 2,
+            "verbose": 174,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.612,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 223,
+            "notes": 6584,
+            "parts": 3
+          },
+          "elapsedSeconds": 1.708,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2002"
+    },
+    {
+      "origin": "archived",
+      "sha256": "c045a86b5cca00207f456a3193277c9a8920804c7bf86ab16b0c3e928562d22f",
+      "size": 3368,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 0,
+            "frameHolds": 0,
+            "measures": 9,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 114,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.184,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 1,
+            "notes": 0,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.185,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2003"
+    },
+    {
+      "origin": "archived",
+      "sha256": "ba542a5a7bc9680fc338496965e8fb1b7cce18bbc209453c1f6bad6feec1dd2c",
+      "size": 59749,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 15,
+            "frameHolds": 4,
+            "measures": 4,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 112,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.184,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 4,
+            "notes": 19,
+            "parts": 2
+          },
+          "elapsedSeconds": 0.241,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2003"
+    },
+    {
+      "origin": "archived",
+      "sha256": "da264a8daeb0c33617dbe34781adcd33c3523b4c9c710f1faec98312ad7ceca2",
+      "size": 75224,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 919,
+            "frameHolds": 101,
+            "measures": 55,
+            "tuplets": 16
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 141,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.296,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 55,
+            "notes": 1588,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.613,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2003"
+    },
+    {
+      "origin": "archived",
+      "sha256": "7cc541bf770d9f2c6f34b8d484a9565b86e752648549f88ba71e2828b9ac514c",
+      "size": 100255,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 1225,
+            "frameHolds": 162,
+            "measures": 42,
+            "tuplets": 180
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 113,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.343,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 42,
+            "notes": 1702,
+            "parts": 3
+          },
+          "elapsedSeconds": 0.624,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2003"
+    },
+    {
+      "origin": "archived",
+      "sha256": "8966a9e0cdaadab9ca2675faf64f5f9cfffc6e24e393f02825d43703a79eca7c",
+      "size": 159970,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 5925,
+            "frameHolds": 697,
+            "measures": 190,
+            "tuplets": 48
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 3,
+            "verbose": 114,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.677,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 190,
+            "notes": 7697,
+            "parts": 2
+          },
+          "elapsedSeconds": 1.884,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2003"
+    },
+    {
+      "origin": "archived",
+      "sha256": "dc540cb1f7d8edf7c188c50ec2c9a73fde27c8ee5c09d3510e571d01a5e4e409",
+      "size": 29300,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 0,
+            "frameHolds": 0,
+            "measures": 8,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 113,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.193,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 8,
+            "notes": 16,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.236,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2004"
+    },
+    {
+      "origin": "archived",
+      "sha256": "3daabe596687b4c7a10a2ef9ce6525a2e1670ee6ae7b696b3a143ac8ad6e0f03",
+      "size": 40005,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 705,
+            "frameHolds": 64,
+            "measures": 24,
+            "tuplets": 2
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 134,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.244,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 24,
+            "notes": 893,
+            "parts": 2
+          },
+          "elapsedSeconds": 0.352,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2004"
+    },
+    {
+      "origin": "archived",
+      "sha256": "893fc814c03faf49636b3aff4f4476284e6c0c249bb1c28ac3967e0436bb9792",
+      "size": 66258,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 243,
+            "frameHolds": 26,
+            "measures": 31,
+            "tuplets": 24
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 115,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.245,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 31,
+            "notes": 413,
+            "parts": 3
+          },
+          "elapsedSeconds": 0.294,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2004"
+    },
+    {
+      "origin": "archived",
+      "sha256": "e7f00b16f84f793f28ebe5ae25851be6c6d8c6618f16ef89c3f9645a8edb31e0",
+      "size": 82530,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 1444,
+            "frameHolds": 186,
+            "measures": 33,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 112,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.351,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 33,
+            "notes": 1676,
+            "parts": 8
+          },
+          "elapsedSeconds": 0.634,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2004"
+    },
+    {
+      "origin": "archived",
+      "sha256": "30de0b9ee10e80bedc27795e45e25c375f1e927861b10051dea0f28544fd5812",
+      "size": 150401,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 4699,
+            "frameHolds": 784,
+            "measures": 223,
+            "tuplets": 7
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 172,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.621,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 223,
+            "notes": 6584,
+            "parts": 2
+          },
+          "elapsedSeconds": 1.739,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2004"
+    },
+    {
+      "origin": "archived",
+      "sha256": "3d5245d7952111fcbcfb9fabc0d4eb4ce7f2c98f0c58c10a0c0c4eaeb23c3e69",
+      "size": 63147,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 127,
+            "frameHolds": 9,
+            "measures": 8,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 113,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.183,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 8,
+            "notes": 67,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.236,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2004b"
+    },
+    {
+      "origin": "archived",
+      "sha256": "028e7477b52bca8dc02def47692b3d10d37b93ce3bd32e017677131a20efda84",
+      "size": 64650,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 215,
+            "frameHolds": 18,
+            "measures": 9,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 113,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.241,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 9,
+            "notes": 236,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.298,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2004b"
+    },
+    {
+      "origin": "archived",
+      "sha256": "08f2e1b9b1ead367d3d274ba25ca87813b93e9d14c09511f397f003ce54a4009",
+      "size": 65526,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 195,
+            "frameHolds": 16,
+            "measures": 8,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 113,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.249,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 8,
+            "notes": 128,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.294,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2004b"
+    },
+    {
+      "origin": "archived",
+      "sha256": "1249ca5d44e8779af985270380bd1ad3431f780c1555994da5b7326973e88c27",
+      "size": 302824,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 10510,
+            "frameHolds": 2692,
+            "measures": 235,
+            "tuplets": 343
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 114,
+            "warning": 0
+          },
+          "elapsedSeconds": 1.314,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 235,
+            "notes": 14132,
+            "parts": 18
+          },
+          "elapsedSeconds": 4.819,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2004b"
+    },
+    {
+      "origin": "archived",
+      "sha256": "4f26795b59e75fdaf6bbdcac7c71e75ab0603dee882b44a369f6495bd3f02f49",
+      "size": 320011,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 11282,
+            "frameHolds": 2789,
+            "measures": 242,
+            "tuplets": 345
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 114,
+            "warning": 0
+          },
+          "elapsedSeconds": 1.413,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 242,
+            "notes": 14970,
+            "parts": 18
+          },
+          "elapsedSeconds": 5.079,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2004b"
+    },
+    {
+      "origin": "archived",
+      "sha256": "c82b9d1ccf88c817c3a64d77c94de2e9c712cf4246582b0dbe1e8f5b00e4c82c",
+      "size": 28432,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 196,
+            "frameHolds": 38,
+            "measures": 38,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 112,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.177,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 38,
+            "notes": 216,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.236,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2005"
+    },
+    {
+      "origin": "archived",
+      "sha256": "54dbf2b2cf2812ec27beb5dbcd6a9a24fee70cc22fb5425e87643c49837c8329",
+      "size": 63160,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 127,
+            "frameHolds": 9,
+            "measures": 8,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 113,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.235,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 8,
+            "notes": 67,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.239,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2005"
+    },
+    {
+      "origin": "archived",
+      "sha256": "6061373b978ee32d3f49d0a6aaa1493ad7cadd628ed25a4207db4e4471d163f2",
+      "size": 69104,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 422,
+            "frameHolds": 38,
+            "measures": 22,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 113,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.24,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 22,
+            "notes": 308,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.303,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2005"
+    },
+    {
+      "origin": "archived",
+      "sha256": "db2a7293c0f7d0c7b625f4dcdfe44b722e57aea8f34b753611c9eb84bd0546e5",
+      "size": 99616,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 62,
+            "frameHolds": 18,
+            "measures": 18,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 112,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.266,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 18,
+            "notes": 62,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.299,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2005"
+    },
+    {
+      "origin": "archived",
+      "sha256": "aa54dc6fc2450b81e19dc4198a0d989f1c9775435a3841cc78e59bcdfedd5099",
+      "size": 413571,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 12294,
+            "frameHolds": 3049,
+            "measures": 225,
+            "tuplets": 599
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 2,
+            "verbose": 231,
+            "warning": 0
+          },
+          "elapsedSeconds": 1.654,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 225,
+            "notes": 16290,
+            "parts": 18
+          },
+          "elapsedSeconds": 5.478,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2005"
+    },
+    {
+      "origin": "archived",
+      "sha256": "c18ab72c477c8e6869010361075dd987c67729d9b976a2403536ddf72940743b",
+      "size": 4322,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 65,
+            "frameHolds": 8,
+            "measures": 4,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 113,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.185,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 4,
+            "notes": 49,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.184,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2006"
+    },
+    {
+      "origin": "archived",
+      "sha256": "502dcbc0e5adbdf5dfa88182e9230602ca36c757cfaa01bb8f9d108f9183a943",
+      "size": 55797,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 47,
+            "frameHolds": 8,
+            "measures": 4,
+            "tuplets": 9
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 112,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.241,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 4,
+            "notes": 31,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.293,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2006"
+    },
+    {
+      "origin": "archived",
+      "sha256": "5577bce6505a6cfa4aff9e53abb25638e05e5a12a4b2c1b4df23b873fe032df6",
+      "size": 56188,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 71,
+            "frameHolds": 10,
+            "measures": 5,
+            "tuplets": 16
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 112,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.239,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 5,
+            "notes": 49,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.298,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2006"
+    },
+    {
+      "origin": "archived",
+      "sha256": "970402e4be834413f50d27ad65e08e2a39752c0f6727cd1f8da8eda8250ad9cd",
+      "size": 57888,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 183,
+            "frameHolds": 26,
+            "measures": 13,
+            "tuplets": 26
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 112,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.253,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 13,
+            "notes": 119,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.293,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2006"
+    },
+    {
+      "origin": "archived",
+      "sha256": "8c2e9cfe0a625b6d04dfe0d01acbef589fb9cda171ee9ae3aae87abe8e3dc3bd",
+      "size": 847422,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 15466,
+            "frameHolds": 4340,
+            "measures": 273,
+            "tuplets": 688
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 114,
+            "warning": 0
+          },
+          "elapsedSeconds": 2.406,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 273,
+            "notes": 18930,
+            "parts": 18
+          },
+          "elapsedSeconds": 7.054,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2006"
+    },
+    {
+      "origin": "archived",
+      "sha256": "8f82888528d560bd23ce229f0f5fba9c4693a88b2db8b99965e10bb5fa5bf30c",
+      "size": 3644,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 45,
+            "frameHolds": 14,
+            "measures": 8,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 112,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.168,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 8,
+            "notes": 8,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.194,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2007"
+    },
+    {
+      "origin": "archived",
+      "sha256": "0abcdf94c4426e342efc42f2891e5629a0d8bfc824f04d55a73b2f5940940fd3",
+      "size": 4256,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 72,
+            "frameHolds": 20,
+            "measures": 10,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 112,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.145,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 10,
+            "notes": 36,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.188,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2007"
+    },
+    {
+      "origin": "archived",
+      "sha256": "a1f47d7a98bef55a0cb63a04c6692cca0ffea51ba4451fd78cb34c3c90e97453",
+      "size": 4682,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 119,
+            "frameHolds": 30,
+            "measures": 16,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 112,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.186,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 16,
+            "notes": 63,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.187,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2007"
+    },
+    {
+      "origin": "archived",
+      "sha256": "6a72fdc34ad742304530a7e625b5b4f0941c32d1eef4996595825de05a985091",
+      "size": 62865,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 1059,
+            "frameHolds": 129,
+            "measures": 20,
+            "tuplets": 37
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 121,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.467,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 20,
+            "notes": 856,
+            "parts": 4
+          },
+          "elapsedSeconds": 0.408,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2007"
+    },
+    {
+      "origin": "archived",
+      "sha256": "ad866421cabf72937c406b9e1ad1768a02adf1356c27055e71eded47b102516f",
+      "size": 723141,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 9053,
+            "frameHolds": 2051,
+            "measures": 3912,
+            "tuplets": 1198
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 270,
+            "warning": 0
+          },
+          "elapsedSeconds": 2.307,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 192,
+            "notes": 11159,
+            "parts": 23
+          },
+          "elapsedSeconds": 6.124,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2007"
+    },
+    {
+      "origin": "archived",
+      "sha256": "3cc10770e8ed085e3fd35974bda807d0631404b3b4f9cf0d767c3a5c61eb2a53",
+      "size": 20352,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 20,
+            "frameHolds": 5,
+            "measures": 5,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 112,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.188,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 5,
+            "notes": 5,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.186,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2008"
+    },
+    {
+      "origin": "archived",
+      "sha256": "5232f3cce9f9d77b1388e068da5941ec3f0cff5c6c9b4eb628e6538a177334fc",
+      "size": 74903,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 823,
+            "frameHolds": 88,
+            "measures": 24,
+            "tuplets": 2
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 122,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.233,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 24,
+            "notes": 899,
+            "parts": 2
+          },
+          "elapsedSeconds": 0.475,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2008"
+    },
+    {
+      "origin": "archived",
+      "sha256": "9d6937f47f0cf2ab35546d8d52b94770927e502ac08535d90718b08079a8a34c",
+      "size": 106763,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 563,
+            "frameHolds": 136,
+            "measures": 36,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 122,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.237,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 36,
+            "notes": 523,
+            "parts": 2
+          },
+          "elapsedSeconds": 0.343,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2008"
+    },
+    {
+      "origin": "archived",
+      "sha256": "39de2d13a0f759085a98415c70aefea6aa2b7193e5a01ada39b4e46cf1bab621",
+      "size": 396237,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 13419,
+            "frameHolds": 2396,
+            "measures": 3222,
+            "tuplets": 59
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 116,
+            "warning": 0
+          },
+          "elapsedSeconds": 1.815,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "elapsedSeconds": 1.547,
+          "status": "failed",
+          "stderrTail": [
+            "Fret instrument 27 specifies 19 frets but has 20 diatonic fret steps specified.",
+            "Assertion failed: (!(!shape)), function processSmartShapesForStaff, file musicxml_smartshapes.cpp, line 927."
+          ]
+        }
+      },
+      "version": "Finale 2008"
+    },
+    {
+      "origin": "archived",
+      "sha256": "6e257abe771fb40f795125a2cd5ccc1920e0390d89d54aca7f6096d3f07c0525",
+      "size": 1029534,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 15472,
+            "frameHolds": 4340,
+            "measures": 273,
+            "tuplets": 688
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 114,
+            "warning": 0
+          },
+          "elapsedSeconds": 1.869,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 273,
+            "notes": 18930,
+            "parts": 18
+          },
+          "elapsedSeconds": 6.452,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2008"
+    },
+    {
+      "origin": "archived",
+      "sha256": "0e3922740605b08d5e704f39cd21e7686c12b8e7ff93b695300824561b0fa241",
+      "size": 21033,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 20,
+            "frameHolds": 5,
+            "measures": 5,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 112,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.186,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 5,
+            "notes": 5,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.184,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2009"
+    },
+    {
+      "origin": "archived",
+      "sha256": "684f6a4390564d355d8f69b9f96c73b34195180c68ad688c55cf4de06985d52c",
+      "size": 57909,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 875,
+            "frameHolds": 75,
+            "measures": 25,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 113,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.239,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 25,
+            "notes": 745,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.369,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2009"
+    },
+    {
+      "origin": "archived",
+      "sha256": "2f77d618ec1d9766c6aa523c8a74ccabe339098a8312f629de9a9c63699ed8ae",
+      "size": 89316,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 1986,
+            "frameHolds": 403,
+            "measures": 945,
+            "tuplets": 153
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 116,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.425,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 35,
+            "notes": 2599,
+            "parts": 16
+          },
+          "elapsedSeconds": 1.281,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2009"
+    },
+    {
+      "origin": "archived",
+      "sha256": "b0de264049f65c6a0afe945955ce20da5c37be2356f1d8972548939944752067",
+      "size": 98698,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 853,
+            "frameHolds": 75,
+            "measures": 25,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 113,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.239,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 25,
+            "notes": 514,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.344,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2009"
+    },
+    {
+      "origin": "archived",
+      "sha256": "6f579e523c0816d9109f3ed9bbf9af91548676dd2918448054fe38f11f84d5ed",
+      "size": 858699,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 16782,
+            "frameHolds": 2892,
+            "measures": 5496,
+            "tuplets": 1271
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 223,
+            "warning": 0
+          },
+          "elapsedSeconds": 2.2,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "elapsedSeconds": 2.627,
+          "status": "failed",
+          "stderrTail": [
+            "Assertion failed: (!(!shape)), function processSmartShapesForStaff, file musicxml_smartshapes.cpp, line 927."
+          ]
+        }
+      },
+      "version": "Finale 2009"
+    },
+    {
+      "origin": "archived",
+      "sha256": "7d7311bb151cef348abc9b6f0cb84c49826f2458f357193e4ba5bd530b95157f",
+      "size": 32566,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 1167,
+            "frameHolds": 373,
+            "measures": 99,
+            "tuplets": 6
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 125,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.243,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 99,
+            "notes": 1608,
+            "parts": 2
+          },
+          "elapsedSeconds": 0.46,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2010"
+    },
+    {
+      "origin": "archived",
+      "sha256": "233f2e476b7a34f2754b65fa8f87305d8e15ca60c283c3d27e3c8a9bd78d8ce8",
+      "size": 65508,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 1466,
+            "frameHolds": 291,
+            "measures": 77,
+            "tuplets": 16
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 130,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.297,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 77,
+            "notes": 1167,
+            "parts": 2
+          },
+          "elapsedSeconds": 0.499,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2010"
+    },
+    {
+      "origin": "archived",
+      "sha256": "c38a7a3ba39b9a8ce62599615ed777fa2828d0cd3d7800e884706e39366759ce",
+      "size": 190873,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 15061,
+            "frameHolds": 1189,
+            "measures": 2471,
+            "tuplets": 162
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 566,
+            "warning": 0
+          },
+          "elapsedSeconds": 1.277,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "elapsedSeconds": 1.078,
+          "status": "failed",
+          "stderrTail": [
+            "The score's layout has not been fully calculated.",
+            "Assertion failed: (!(!shape)), function processSmartShapesForStaff, file musicxml_smartshapes.cpp, line 927."
+          ]
+        }
+      },
+      "version": "Finale 2010"
+    },
+    {
+      "origin": "archived",
+      "sha256": "654abd11a2325e007337d6a0ba43b0950b0ed7d75e0358b3f5d1bc25b734c694",
+      "size": 231672,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 15340,
+            "frameHolds": 2509,
+            "measures": 265,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 115,
+            "warning": 0
+          },
+          "elapsedSeconds": 1.543,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 265,
+            "notes": 534,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.762,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2010"
+    },
+    {
+      "origin": "archived",
+      "sha256": "1ba92ca48f576fc0aa8c16fed0ea97db52eef07e9a3c3c9e61496d9a52062b7f",
+      "size": 1125724,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 23231,
+            "frameHolds": 2090,
+            "measures": 3432,
+            "tuplets": 151
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 1,
+            "verbose": 188,
+            "warning": 0
+          },
+          "elapsedSeconds": 1.882,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "elapsedSeconds": 2.057,
+          "status": "failed",
+          "stderrTail": [
+            "The score's layout has not been fully calculated.",
+            "Assertion failed: (!(!shape)), function processSmartShapesForStaff, file musicxml_smartshapes.cpp, line 927."
+          ]
+        }
+      },
+      "version": "Finale 2010"
+    },
+    {
+      "origin": "installed",
+      "sha256": "fc994e80a92d2176f2adc7ba3eb1f65cd4436ca07f35bf2508758dc14cbbfce7",
+      "size": 6294,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 4,
+            "frameHolds": 1,
+            "measures": 1,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 114,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.181,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 1,
+            "notes": 1,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.183,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2012"
+    },
+    {
+      "origin": "installed",
+      "sha256": "2b59025528100f0d19535883eedd020860353e1f5ae8b6ae60f0b004bb7e35ff",
+      "size": 41232,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 112,
+            "frameHolds": 14,
+            "measures": 7,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 115,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.182,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 7,
+            "notes": 56,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.241,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2012"
+    },
+    {
+      "origin": "installed",
+      "sha256": "182fe9a1c8e73c229acd039ac2cc3b138497d9436e1344d47a68a8c4b94aec51",
+      "size": 45875,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 304,
+            "frameHolds": 65,
+            "measures": 37,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 113,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.189,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 37,
+            "notes": 165,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.24,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2012"
+    },
+    {
+      "origin": "installed",
+      "sha256": "357bb48ab63ad0985fb79539bfd0ad905c4a00fe40d8d0f777d2992e494e86b8",
+      "size": 50912,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 678,
+            "frameHolds": 125,
+            "measures": 68,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 113,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.243,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 68,
+            "notes": 417,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.297,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2012"
+    },
+    {
+      "origin": "archived",
+      "sha256": "fae7e76696ec9671bd449ef91edb3e4bf08ab5da1bb65553fe83824ae80bb249",
+      "size": 335472,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 15135,
+            "frameHolds": 3628,
+            "measures": 8161,
+            "tuplets": 188
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 113,
+            "warning": 0
+          },
+          "elapsedSeconds": 2.419,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 298,
+            "notes": 19381,
+            "parts": 27
+          },
+          "elapsedSeconds": 9.378,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 2012"
+    },
+    {
+      "origin": "archived",
+      "sha256": "7335008bccb0103b4664d3be1a7f86baac46d45e33b76b140f2b3af7f2c0f3fd",
+      "size": 34722,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 148,
+            "frameHolds": 40,
+            "measures": 37,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 130,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.187,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 37,
+            "notes": 276,
+            "parts": 2
+          },
+          "elapsedSeconds": 0.24,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 97"
+    },
+    {
+      "origin": "archived",
+      "sha256": "c2a6bee5f93262df9c1bf662d1344f43bf8334d19ff2191efc356dc3d801ee16",
+      "size": 78498,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 146,
+            "frameHolds": 38,
+            "measures": 38,
+            "tuplets": 1
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 114,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.189,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 38,
+            "notes": 167,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.239,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 97"
+    },
+    {
+      "origin": "archived",
+      "sha256": "d1bab84c2e56f4f07b4a1e868f6897f7b0dd3868401859ee9b21e11e8e779548",
+      "size": 90292,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 411,
+            "frameHolds": 77,
+            "measures": 42,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 114,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.186,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 42,
+            "notes": 498,
+            "parts": 2
+          },
+          "elapsedSeconds": 0.295,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 97"
+    },
+    {
+      "origin": "archived",
+      "sha256": "19933d0e722e7f4bff349787291650c534ea83633b8249bbc503d49badd6487d",
+      "size": 108955,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 602,
+            "frameHolds": 175,
+            "measures": 95,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 115,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.214,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 95,
+            "notes": 1017,
+            "parts": 1
+          },
+          "elapsedSeconds": 0.355,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 97"
+    },
+    {
+      "origin": "archived",
+      "sha256": "3ee2794388e2c157ec36999dcfa3873fcc434684629427937c288c96fb146232",
+      "size": 137878,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 1064,
+            "frameHolds": 238,
+            "measures": 122,
+            "tuplets": 0
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 114,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.294,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 122,
+            "notes": 1667,
+            "parts": 2
+          },
+          "elapsedSeconds": 0.515,
+          "status": "passed"
+        }
+      },
+      "version": "Finale 97"
+    },
+    {
+      "origin": "archived",
+      "sha256": "84c6f466fc483bae4b769f28bca1fb14a2b9d7986a253ce49e8ef23e2eac3450",
+      "size": 147392,
+      "stages": {
+        "model": {
+          "counts": {
+            "entries": 4699,
+            "frameHolds": 784,
+            "measures": 223,
+            "tuplets": 7
+          },
+          "diagnostics": {
+            "error": 0,
+            "info": 0,
+            "verbose": 114,
+            "warning": 0
+          },
+          "elapsedSeconds": 0.624,
+          "messages": [],
+          "status": "passed"
+        },
+        "musicxml": {
+          "counts": {
+            "measures": 223,
+            "notes": 6584,
+            "parts": 3
+          },
+          "elapsedSeconds": 1.747,
+          "status": "passed"
+        }
+      },
+      "version": "unknown"
+    }
+  ],
+  "tools": {
+    "denigma": {
+      "sha256": "8c29abfcd32f1b604411198defe7bc7cbe2630818b7e9a79fd8afdaa00791f68",
+      "version": "denigma 4.0.0"
+    },
+    "probe": {
+      "sha256": "293ab97a4a14f05782fd0dd2808bc1c1680248959e867dc1382f66ffe26bebb4"
+    }
+  }
+}

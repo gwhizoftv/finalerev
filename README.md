@@ -68,6 +68,7 @@ The [component inventory](docs/THIRD-PARTY.md) records function origins, importe
 The [call graph](docs/call-graphs/graphml/README.md) records every call site found in the LLVM disassembly as GraphML, with shared comparison tables.
 The [class pages](docs/CLASSES.md) give each class as a draft C++ header, with slots for the names and types the binary does not record; `python3 scripts/source_files.py --headers OUTDIR` extracts them as compilable files.
 The [EnigmaXML field map](docs/ENIGMAXML-FIELDS.md) ties each tag Finale reads to the class, offset, width and conversion its setter stores, cross-checked against the writer.
+The [legacy `.mus` import sample](docs/MUS-IMPORT.md) records the open-source reader's results on 71 files saved by Finale 97 through 2012.
 The [glossary](docs/GLOSSARY.md) explains the abbreviations, prefixes, units and record keys those names and the file format use, with an evidence level for each.
 
 [docs/PROCESS.md](docs/PROCESS.md) is the process for deciding whether a new app
