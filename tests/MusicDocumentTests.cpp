@@ -1,4 +1,4 @@
-#include "Document.h"
+#include "MusicDocument.h"
 #include <score_encoder/score_encoder.h>
 #include <zip.h>
 #include <zlib.h>
@@ -8,7 +8,7 @@
 #include <iostream>
 #include <stdexcept>
 
-using finalerev::Document;
+using finalerev::MusicDocument;
 namespace fs = std::filesystem;
 static void require(bool ok, const char* message) {
     if (!ok) throw std::runtime_error(message);
@@ -19,7 +19,7 @@ static std::vector<std::uint8_t> read(const fs::path& path) {
     return {std::istreambuf_iterator<char>(file), {}};
 }
 static void rejects(const fs::path& path) {
-    try { Document::open(path); }
+    try { MusicDocument::open(path); }
     catch (const std::exception&) { return; }
     throw std::runtime_error("Invalid input was accepted");
 }
@@ -57,7 +57,7 @@ int main(int argc, char** argv) {
     try {
         if (argc == 3 && std::string_view(argv[1]) == "--existing") {
             auto before = read(argv[2]);
-            auto doc = Document::open(argv[2]);
+            auto doc = MusicDocument::open(argv[2]);
             require(doc->originalBytes() == before && read(argv[2]) == before, "Original was not preserved");
             require(!doc->sourceXml().empty(), "No decoded XML retained");
             const auto& s = doc->summary();
@@ -68,8 +68,8 @@ int main(int argc, char** argv) {
             return 0;
         }
         require(argc == 2, "Usage: core-tests LEGACY_FIXTURE");
-        auto first = Document::create("First score");
-        auto second = Document::create();
+        auto first = MusicDocument::create("First score");
+        auto second = MusicDocument::create();
         require(first.get() != second.get() && first->title() == "First score" && second->title() == "Untitled", "Document identity/title");
         require(first->isNew() && first->originalBytes().empty(), "New document source identity");
         const auto& s = first->summary();
@@ -88,7 +88,7 @@ int main(int argc, char** argv) {
           <isValid/><isNote/><note id="1"><harmLev>0</harmLev><harmAlt>0</harmAlt><isValid/></note></entry></entries></finale>)";
         container(score, xml);
         auto bytes = read(score);
-        auto doc = Document::open(score);
+        auto doc = MusicDocument::open(score);
         require(doc->summary().staffIds == std::vector<int>{42} && doc->summary().measureIds == std::vector<int>{7}
             && doc->summary().entryIds == std::vector<int>{129}, "Imported source identities");
         require(doc->summary().firstBeats == 3 && doc->summary().firstBeatDuration == 512, "Import is not starter defaults");
@@ -96,14 +96,14 @@ int main(int argc, char** argv) {
         require(doc->diagnostics().size() > 1, "Unsupported data diagnostic missing");
         auto unicodePath = scratch.path / fs::path(u8"score-é.ftmx");
         fs::copy_file(score, unicodePath);
-        require(Document::open(unicodePath)->summary().entryIds == std::vector<int>{129}, "FTMX/Unicode path import");
+        require(MusicDocument::open(unicodePath)->summary().entryIds == std::vector<int>{129}, "FTMX/Unicode path import");
         fs::copy_file(score, scratch.path / "content.mus");
-        require(Document::open(scratch.path / "content.mus")->sourceXml() == xml, "Content detection used extension");
+        require(MusicDocument::open(scratch.path / "content.mus")->sourceXml() == xml, "Content detection used extension");
         fs::remove(score);
         require(doc->originalBytes() == bytes && doc->sourceXml() == xml, "Document depends on source file lifetime");
 
         auto legacyBefore = read(argv[1]);
-        auto legacy = Document::open(argv[1]);
+        auto legacy = MusicDocument::open(argv[1]);
         require(!legacy->summary().staffIds.empty() && !legacy->summary().measureIds.empty(), "Legacy import empty");
         require(legacy->originalBytes() == legacyBefore && read(argv[1]) == legacyBefore, "Legacy source retention");
         auto bad = scratch.path / "malformed.musx";

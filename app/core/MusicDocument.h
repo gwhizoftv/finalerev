@@ -20,10 +20,10 @@ struct Summary {
 
 // Immutable startup session: model, original container and decoded XML live
 // together. No serializer, editing API or platform objects cross this boundary.
-class Document {
+class MusicDocument {
 public:
-    static std::shared_ptr<const Document> open(const std::filesystem::path& path);
-    static std::shared_ptr<const Document> create(std::string title = {});
+    static std::shared_ptr<const MusicDocument> open(const std::filesystem::path& path);
+    static std::shared_ptr<const MusicDocument> create(std::string title = {});
     const std::string& title() const { return title_; }
     const std::filesystem::path& sourcePath() const { return path_; }
     const Summary& summary() const { return summary_; }
@@ -32,7 +32,7 @@ public:
     const std::string& sourceXml() const { return xml_; }
     bool isNew() const { return path_.empty(); }
 private:
-    Document() = default;
+    MusicDocument() = default;
     std::string title_;
     std::filesystem::path path_;
     Summary summary_;

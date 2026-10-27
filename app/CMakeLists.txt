@@ -1,4 +1,4 @@
-add_library(finalerev-core core/Document.cpp integration/MusxImport.cpp)
+add_library(finalerev-core core/MusicDocument.cpp integration/MusxImport.cpp)
 target_include_directories(finalerev-core PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}/core")
 target_link_libraries(finalerev-core PRIVATE musx finale_mus_reader::finale_mus_reader denigma::enigmaxml pugixml)
 if(MSVC)
@@ -11,7 +11,7 @@ endif()
 if(APPLE)
   find_library(APPKIT_FRAMEWORK AppKit REQUIRED)
   find_library(UTI_FRAMEWORK UniformTypeIdentifiers REQUIRED)
-  add_executable(FinaleRev MACOSX_BUNDLE macos/main.mm)
+  add_executable(FinaleRev MACOSX_BUNDLE macos/FinaleAppDelegate.mm)
   set_target_properties(FinaleRev PROPERTIES
     OBJCXX_STANDARD 23 OBJCXX_STANDARD_REQUIRED YES OBJCXX_EXTENSIONS NO
     MACOSX_BUNDLE_INFO_PLIST "${CMAKE_CURRENT_SOURCE_DIR}/macos/Info.plist.in"
@@ -21,7 +21,7 @@ if(APPLE)
 endif()
 
 if(BUILD_TESTING)
-  add_executable(finalerev-core-tests "${PROJECT_SOURCE_DIR}/tests/DocumentTests.cpp")
+  add_executable(finalerev-core-tests "${PROJECT_SOURCE_DIR}/tests/MusicDocumentTests.cpp")
   target_link_libraries(finalerev-core-tests PRIVATE finalerev-core denigma_minizip)
   target_include_directories(finalerev-core-tests PRIVATE "${FINALEREV_DEPENDENCIES}/src/denigma/src")
   add_test(NAME document-core COMMAND finalerev-core-tests
