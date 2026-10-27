@@ -34,12 +34,12 @@ def repositories(area):
         if 'upstream' not in item:
             continue
         name = item['url'].removeprefix('https://github.com/').removesuffix('.git')
+        description = 'Private application dependency; upstream: ' + item['upstream']
         result = subprocess.run(['gh', 'api', 'repos/' + name], capture_output=True, text=True)
         created = False
         if result.returncode:
             e.require('HTTP 404' in result.stderr, result.stderr)
-            run('gh', 'repo', 'create', name, '--private', '--description',
-                'Private application dependency; upstream: ' + item['upstream'])
+            run('gh', 'repo', 'create', name, '--private', '--description', description)
             created = True
         meta = json.loads(run('gh', 'api', 'repos/' + name))
         e.require(meta['private'] and not meta['fork'], f'Refusing non-private or network fork: {name}')
@@ -48,8 +48,12 @@ def repositories(area):
         has_refs = bool(run('git', 'ls-remote', '--refs', item['url']))
         if not created and has_refs:
             run('gh', 'api', f"repos/{name}/commits/{item['commit']}", '--jq', '.sha')
+        elif not created:
+            e.require(meta.get('description') == description, 'Refusing unrelated empty destination: ' + name)
         # Imported upstream release/docs workflows must not run on our copies.
-        run('gh', 'api', '--method', 'PUT', f'repos/{name}/actions/permissions', '-F', 'enabled=false')
+        # A rerun must not disable CI deliberately installed on a developed copy.
+        if created or not has_refs:
+            run('gh', 'api', '--method', 'PUT', f'repos/{name}/actions/permissions', '-F', 'enabled=false')
         clone = area / item['id']
         if not clone.exists():
             run('git', 'clone', '--bare', item['upstream'], clone)

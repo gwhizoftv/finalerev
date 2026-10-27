@@ -76,8 +76,8 @@ The [class pages](docs/CLASSES.md) give each class as a draft C++ header, with s
 The [EnigmaXML field map](docs/ENIGMAXML-FIELDS.md) ties each tag Finale reads to the class, offset, width and conversion its setter stores, cross-checked against the writer.
 The [glossary](docs/GLOSSARY.md) explains the abbreviations, prefixes, units and record keys those names and the file format use, with an evidence level for each.
 
-[docs/PROCESS.md](docs/PROCESS.md) is the process for deciding whether a new app
-can import, edit and create Finale `.musx` files. Legacy `.mus` is out of scope
-for now. [The issue #10 results](docs/PROCESS-RESULTS.md) record the executed
+[docs/PROCESS.md](docs/PROCESS.md) records the `.musx` feasibility process.
+The native startup app also supports legacy `.mus` import; legacy writing is
+deferred. [The issue #10 results](docs/PROCESS-RESULTS.md) record the executed
 corpus, codec, static-analysis and write experiments, including failed cases
 and remaining acceptance checks. The archived app remains read-only.

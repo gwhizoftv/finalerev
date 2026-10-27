@@ -43,6 +43,15 @@ class DependencyTests(unittest.TestCase):
                 d.provision(Path(tmp) / 'new', public_baseline=True)
             provision.assert_not_called()
 
+    def test_unrelated_empty_private_destination_refused_before_mutation(self):
+        result = subprocess.CompletedProcess([], 0, '{}', '')
+        with tempfile.TemporaryDirectory() as tmp, patch.object(d.subprocess, 'run', return_value=result), \
+                patch.object(d, 'run', side_effect=[json.dumps({'private': True, 'fork': False, 'description': 'unrelated'}), '']) as run:
+            with self.assertRaisesRegex(ValueError, 'unrelated empty destination'):
+                d.repositories(Path(tmp))
+            self.assertEqual(run.call_count, 2)
+            self.assertEqual(run.call_args.args[:3], ('git', 'ls-remote', '--refs'))
+
     def test_existing_bad_sources_refused_without_reprovisioning(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(d.e, 'verify_sources', side_effect=ValueError('changed')), \
                 patch.object(d.e, 'provision') as provision:

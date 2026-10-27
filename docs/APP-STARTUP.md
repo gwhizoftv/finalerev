@@ -153,12 +153,15 @@ access to the six repositories; do not relabel private changes as public baselin
 Use a separate working clone of the private repo, with `origin` pointing to its
 private URL and `upstream` to the original. Branch from `finalerev`; make and
 test any required change, then push the private commit without force. Update
-only that entry's `commit` and `patches` explanation in the application lock,
-including any changed transitive pins/checksums. Do not edit the historical
+only that entry's `commit` in the application lock, recording `changeReason`
+and `verification` metadata beside it, including any changed transitive
+pins/checksums. Do not edit the historical
 issue-46 lock. Provision a new application source area and repeat core/import,
-offline and MSVC validation before adopting the new pin. The evaluated helper
-currently permits only empty `patches`; support for a changed dependency must
-include an explicit validation policy update rather than silently accepting it.
+offline and MSVC validation before adopting the new pin. Keep `patches` empty: all dependency changes
+must be committed to private Git, never applied as unrecorded working-tree
+patches. Keep `evaluatedCommit` as the historical baseline; the public CI
+provisioning option will then refuse the private pin as intended. Update the
+closure regression's expected changed pin/checksum as part of the reviewed update.
 
 For upstream updates, explicitly fetch `upstream`, review the selected commit
 and license/data changes, and merge or cherry-pick into a private development
@@ -187,7 +190,7 @@ Fresh authenticated provisioning populated `app-dependencies` from the private
 URLs. A fresh external build at `$FINALEREV_WORK/issue-49/offline-build` passed
 configure, all 133 build steps and all three tests with networking denied.
 Direct/child canaries and missing/modified-source failures passed. All source
-receipts still verify after building. Four focused provisioning tests passed.
+receipts still verify after building. Five focused provisioning tests passed.
 
 Attended native UI checks passed: readable welcome buttons, New with an optional
 title and the real 1-staff/1-measure/0-entry summary, New cancellation, Open
@@ -197,4 +200,10 @@ the previously loaded document unchanged. The original score was not modified.
 The full `sh scripts/check.sh` suite passed, including the Debug presets and
 all three CTests. The first Windows CI attempt selected VS 2022 on a runner
 that provides VS 2026; the workflow now explicitly selects that runner and
-its matching generator. MSVC build/test results are recorded when complete.
+its matching generator. The [completed CI run](https://github.com/gwhizoftv/finalerev/actions/runs/40454544234)
+passed on macOS and Windows. MSVC 19.51.36260.0 with the VS 2026 x64
+generator configured without Objective-C, built the core and passed
+`document-core` (the same creation/identity, controlled MUSX/FTMX, legacy MUS
+and invalid-input cases). Both runners also passed post-build source verification.
+These results cover application sources at `9ba3c06`; subsequent changes only
+tighten repository-setup safety/tests and update documentation/comments.
