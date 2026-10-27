@@ -75,6 +75,7 @@ The [call graph](docs/call-graphs/graphml/README.md) records every call site fou
 The [class pages](docs/CLASSES.md) give each class as a draft C++ header, with slots for the names and types the binary does not record; `python3 scripts/source_files.py --headers OUTDIR` extracts them as compilable files.
 The [EnigmaXML field map](docs/ENIGMAXML-FIELDS.md) ties each tag Finale reads to the class, offset, width and conversion its setter stores, cross-checked against the writer.
 The [legacy `.mus` import sample](docs/MUS-IMPORT.md) records the open-source reader's results on 71 files saved by Finale 97 through 2012.
+The [proposed source tree](docs/SOURCE-TREE.md) maps the research and all six imported repositories to the planned application folders, macOS and Windows UI libraries and build targets, with a checked crosswalk.
 The [glossary](docs/GLOSSARY.md) explains the abbreviations, prefixes, units and record keys those names and the file format use, with an evidence level for each.
 
 [docs/PROCESS.md](docs/PROCESS.md) records the `.musx` feasibility process.
