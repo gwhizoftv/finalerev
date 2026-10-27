@@ -1,13 +1,14 @@
 # Proposed application source tree
 
-This is the complete proposed folder and file map for FinaleRev, made for
+This is the complete proposed folder and file map for Fluidic, made for
 [issue 56](https://github.com/gwhizoftv/finalerev/issues/56). It is derived
 from the [Finale source-file research](SOURCE-FILES.md), the
 [class research](CLASSES.md), the [score-structure guide](SCORE-STRUCTURE.md)
 and all six imported repositories at the exact commits in
-[cmake/dependencies.json](../cmake/dependencies.json). It is a design, not a
-change to the application: no source file is moved, and no proposed file or
-folder exists in the working tree.
+[cmake/dependencies.json](../cmake/dependencies.json). Migration stage 1 is
+implemented (issue 58): the document layer lives in `app/document/`, and
+`app/document/CMakeLists.txt` and `app/macos/CMakeLists.txt` declare its targets.
+Every file still marked *proposed* does not exist in the working tree.
 
 The page has three parts. The decisions and their reasons come first. The
 [generated map](#generated-map) follows: the full tree, build targets, the
@@ -41,7 +42,11 @@ one test:
 - `tests/MusicDocumentTests.cpp`.
 
 The targets are `finalerev-core`, the macOS-only `FinaleRev` bundle and
-`finalerev-core-tests`.
+`finalerev-core-tests`. Stage 1 (issue 58) moved the four document files to
+`app/document/` and `app/document/import/`, split `app/CMakeLists.txt` into the
+document and macOS folders, and renamed the targets `finalerev-document` and
+`finalerev-document-tests`. The same issue renamed the application, its bundle and
+its CMake project to Fluidic.
 
 **Observed.** The research names 634 source files through their static
 initializers, plus one unnamed range after the last initializer. It also names
@@ -66,12 +71,12 @@ its own entry-point executable:
 
 | Folder | Target | Responsibility |
 | --- | --- | --- |
-| `app/document/` | `finalerev-document` | Session, open-document registry, and import/export adapters in `import/` and `export/`. Today's `finalerev-core`. |
+| `app/document/` | `finalerev-document` | Session, open-document registry, and import/export adapters in `import/` and `export/`. Formerly `finalerev-core`; in place since stage 1. |
 | `app/editing/` | `finalerev-editing` | Edit commands, selection, undo/redo. |
 | `app/layout/` | `finalerev-layout` | Spacing, systems, pages, the positioned-glyph display list, hit regions, glyph mapping and the font-metrics interface. |
 | `app/playback/` | `finalerev-playback` | Repeat traversal, the performance-event timeline, playback settings and the backend interface. |
-| `app/macos/` | `finalerev-macos-ui` + `FinaleRev` | AppKit/Objective-C++ application, windows, views, menus, dialogs, drawing, printing and Audio Unit host. |
-| `app/windows/` | `finalerev-windows-ui` + `FinaleRevWin` | The separate Windows application; framework open. |
+| `app/macos/` | `finalerev-macos-ui` + `Fluidic` | AppKit/Objective-C++ application, windows, views, menus, dialogs, drawing, printing and Audio Unit host. |
+| `app/windows/` | `finalerev-windows-ui` + `FluidicWin` | The separate Windows application; framework open. |
 
 ### What changed from the issue's initial proposal
 
@@ -132,8 +137,8 @@ behaviour.
 flowchart TD
   macui["finalerev-macos-ui<br/>AppKit, Core Text, AVFAudio"] --> editing & layout & playback & document
   winui["finalerev-windows-ui<br/>framework open"] --> editing & layout & playback & document
-  macexe["FinaleRev (main.mm)"] --> macui
-  winexe["FinaleRevWin (WinMain.cpp)"] --> winui
+  macexe["Fluidic (main.mm)"] --> macui
+  winexe["FluidicWin (WinMain.cpp)"] --> winui
   editing["finalerev-editing"] --> document
   layout["finalerev-layout"] --> document
   playback["finalerev-playback"] --> document
@@ -168,10 +173,10 @@ flowchart TD
 
 ## Platform UI libraries
 
-### macOS (`finalerev-macos-ui`, `FinaleRev`)
+### macOS (`finalerev-macos-ui`, `Fluidic`)
 
 **Proposed.** The library is Objective-C++ and the only place that enables
-`OBJCXX` and Apple frameworks. The `FinaleRev` bundle keeps only `main.mm` and
+`OBJCXX` and Apple frameworks. The `Fluidic` bundle keeps only `main.mm` and
 `Info.plist.in`.
 
 | Responsibility | Files | Portable interfaces consumed | Evidence |
@@ -187,7 +192,7 @@ flowchart TD
 | Playback | `AudioUnitPlaybackBackend.{h,mm}` | `PlaybackBackend`, `PerformanceTimeline` | ranges 012, 021; [ROADMAP](ROADMAP.md#native-playback-strategy) |
 | Dialogs | added with each feature | the feature's portable operations | 84 dialog records are `deferred` in the crosswalk |
 
-### Windows (`finalerev-windows-ui`, `FinaleRevWin`)
+### Windows (`finalerev-windows-ui`, `FluidicWin`)
 
 **Proposed, with an open framework decision.** The Windows library covers the
 same responsibilities and consumes the same portable interfaces. Every Windows
@@ -413,15 +418,15 @@ Generated from [design.json](source-tree/design.json) and the two crosswalk tabl
 | Target | Folder | Kind | Platform | Status | Depends on | External | Responsibility |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `app-build` | `app` | cmake-directory | portable | existing |  |  | Top-level application build directory. Adds the subsystem folders and owns no sources. |
-| `finalerev-document` | `app/document` | static-library | portable | existing |  | musx, finale_mus_reader, denigma, pugixml | Document session, open-document registry and the import/export adapters over the pinned readers and converters. Exists today as finalerev-core (app/core + app/integration). |
+| `finalerev-document` | `app/document` | static-library | portable | existing |  | musx, finale_mus_reader, denigma, pugixml | Document session, open-document registry and the import/export adapters over the pinned readers and converters. |
 | `finalerev-editing` | `app/editing` | static-library | portable | proposed | `finalerev-document` | musx | Edit commands, selection and undo/redo over the document's musx DOM. Gated by the SETUP.md section 2.2 mutation and writer proof. |
 | `finalerev-layout` | `app/layout` | static-library | portable | proposed | `finalerev-document` | musx, smufl_mapping | Engraving: spacing, systems, pages, positioned-glyph display list, hit regions, glyph mapping and the font-metrics interface that platforms implement. |
 | `finalerev-playback` | `app/playback` | static-library | portable | proposed | `finalerev-document` | musx | Repeat traversal, tempo and the performance-event timeline, document playback settings and the backend interface that platforms implement. |
 | `finalerev-macos-ui` | `app/macos` | static-library | macos | proposed | `finalerev-document`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | AppKit, UniformTypeIdentifiers, CoreText, CoreGraphics, AVFAudio | Objective-C++ macOS UI library: application lifecycle, document controller, windows, score view, menus, dialogs and platform services (drawing, fonts, printing, Audio Unit playback). |
-| `FinaleRev` | `app/macos` | macos-bundle-executable | macos | existing | `finalerev-macos-ui` | AppKit | macOS application bundle and entry point only. Today it compiles FinaleAppDelegate.mm directly and links finalerev-core. |
+| `Fluidic` | `app/macos` | macos-bundle-executable | macos | existing | `finalerev-macos-ui` | AppKit | macOS application bundle and entry point only. Today it compiles FinaleAppDelegate.mm directly and links finalerev-document; stage 2 reduces it to main.mm. |
 | `finalerev-windows-ui` | `app/windows` | static-library | windows | proposed | `finalerev-document`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | Windows SDK (UI framework is an open decision) | Separate Windows UI library with the same responsibilities as the macOS library. Framework (Win32 with Direct2D/DirectWrite or WinUI 3) is an open decision; no Windows file name is recovered evidence. |
-| `FinaleRevWin` | `app/windows` | windows-executable | windows | proposed | `finalerev-windows-ui` |  | Windows entry point only (output name FinaleRev.exe). |
-| `finalerev-document-tests` | `tests` | test-executable | portable | existing | `finalerev-document` | denigma | Headless CTest coverage of the document layer. Exists today as finalerev-core-tests. |
+| `FluidicWin` | `app/windows` | windows-executable | windows | proposed | `finalerev-windows-ui` |  | Windows entry point only (output name Fluidic.exe). |
+| `finalerev-document-tests` | `tests` | test-executable | portable | existing | `finalerev-document` | denigma | Headless CTest coverage of the document layer. |
 
 ### File catalog
 
@@ -431,19 +436,19 @@ Every existing or proposed application file, by build target. *Implementation* i
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `app/CMakeLists.txt` | existing | build | Adds the subsystem folders and platform UI folders; today it declares finalerev-core, FinaleRev and the test target directly. |  |  | cmake/AppDependencies.cmake | high |
+| `app/CMakeLists.txt` | existing | build | Adds the subsystem folders and platform UI folders; today these are document/ and, on Apple platforms, macos/. |  |  | cmake/AppDependencies.cmake | high |
 
 #### `finalerev-document`
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `app/document/CMakeLists.txt` | proposed | build | Declares finalerev-document with musx, finale_mus_reader, denigma and pugixml as PRIVATE dependencies so no upstream header becomes public. |  |  |  | high |
-| `app/document/MusicDocument.h` | existing (now `app/core/MusicDocument.h`) | app | Public portable session type finalerev::MusicDocument: title, source path, retained original bytes and EnigmaXML, summary and diagnostics; holds the loaded musx DOM privately. | [063 MusicDocument.mm](source-files/063-MusicDocument.mm.md) |  | `finalerev::MusicDocument::open`, `finalerev::MusicDocument::create`; C++ standard library only | high; Whether editing receives the musx DOM by const accessor or through an edit session is decided with the SETUP.md section 2.2 proof. |
-| `app/document/MusicDocument.cpp` | existing (now `app/core/MusicDocument.cpp`) | app | Session open/create, delegating container and model work to import/MusxImport. | [063 MusicDocument.mm](source-files/063-MusicDocument.mm.md) |  | app/document/import/MusxImport.h | high |
+| `app/document/CMakeLists.txt` | existing | build | Declares finalerev-document with musx, finale_mus_reader, denigma and pugixml as PRIVATE dependencies so no upstream header becomes public, and its finalerev-document-tests CTest target. |  |  |  | high |
+| `app/document/MusicDocument.h` | existing | app | Public portable session type finalerev::MusicDocument: title, source path, retained original bytes and EnigmaXML, summary and diagnostics; holds the loaded musx DOM privately. | [063 MusicDocument.mm](source-files/063-MusicDocument.mm.md) |  | `finalerev::MusicDocument::open`, `finalerev::MusicDocument::create`; C++ standard library only | high; Whether editing receives the musx DOM by const accessor or through an edit session is decided with the SETUP.md section 2.2 proof. |
+| `app/document/MusicDocument.cpp` | existing | app | Session open/create, delegating container and model work to import/MusxImport. | [063 MusicDocument.mm](source-files/063-MusicDocument.mm.md) |  | app/document/import/MusxImport.h | high |
 | `app/document/MusicDocumentManager.h` | proposed | app | Registry of open sessions and the active-document notifications that platform document controllers observe. | [030 MusicDocumentManager.cpp](source-files/030-MusicDocumentManager.cpp.md) |  | `finalerev::MusicDocumentManager`; app/document/MusicDocument.h | medium; Finale's range 030 is dominated by boost::signals2 code; the notification mechanism is our choice, not recovered behaviour. |
 | `app/document/MusicDocumentManager.cpp` | proposed | app | Implementation of the open-document registry. | [030 MusicDocumentManager.cpp](source-files/030-MusicDocumentManager.cpp.md) |  | app/document/MusicDocumentManager.h | medium |
-| `app/document/import/MusxImport.h` | existing (now `app/integration/MusxImport.h`) | adapter | Internal adapter interface: Loaded result, import of MUSX/FTMX/legacy MUS bytes and starter-document creation. | [553 MarkupFileRead.cpp](source-files/553-MarkupFileRead.cpp.md) |  | `finalerev::integration::import`, `finalerev::integration::create`; app/document/MusicDocument.h | high; The namespace finalerev::integration may become finalerev::document when the file moves; that rename is part of stage 1. |
-| `app/document/import/MusxImport.cpp` | existing (now `app/integration/MusxImport.cpp`) | adapter | Confines Denigma container extraction, musx DocumentFactory parsing with the pugixml backend, finale_mus_reader legacy reading and serialized logger capture. | [553 MarkupFileRead.cpp](source-files/553-MarkupFileRead.cpp.md) | `denigma@d76250e70c67:include/denigma/formats/enigmaxml.h`, `musx@cfbc896e3375:src/musx/musx.h`, `musx@cfbc896e3375:src/musx/factory/DocumentFactory.h`, `musx@cfbc896e3375:src/musx/xml/PugiXmlImpl.h`, `musx@cfbc896e3375:src/musx/util/Logger.h`, `finale_mus_reader@f4b1a33c668c:include/finale_mus_reader/reader.h` | denigma::enigmaxml, musx, finale_mus_reader, pugixml | high |
+| `app/document/import/MusxImport.h` | existing | adapter | Internal adapter interface: Loaded result, import of MUSX/FTMX/legacy MUS bytes and starter-document creation. | [553 MarkupFileRead.cpp](source-files/553-MarkupFileRead.cpp.md) |  | `finalerev::integration::import`, `finalerev::integration::create`; app/document/MusicDocument.h | high; Stage 1 moved the file without renaming its namespace; finalerev::integration stays until the adapter API next changes. |
+| `app/document/import/MusxImport.cpp` | existing | adapter | Confines Denigma container extraction, musx DocumentFactory parsing with the pugixml backend, finale_mus_reader legacy reading and serialized logger capture. | [553 MarkupFileRead.cpp](source-files/553-MarkupFileRead.cpp.md) | `denigma@d76250e70c67:include/denigma/formats/enigmaxml.h`, `musx@cfbc896e3375:src/musx/musx.h`, `musx@cfbc896e3375:src/musx/factory/DocumentFactory.h`, `musx@cfbc896e3375:src/musx/xml/PugiXmlImpl.h`, `musx@cfbc896e3375:src/musx/util/Logger.h`, `finale_mus_reader@f4b1a33c668c:include/finale_mus_reader/reader.h` | denigma::enigmaxml, musx, finale_mus_reader, pugixml | high |
 | `app/document/export/ScoreExport.h` | proposed | adapter | Export of an open document to MusicXML, MNX, MuseScore or SVG with one portable options type; no MNX or MusicXML model is exposed to the UI. |  | `denigma@d76250e70c67:include/denigma/conversion.h` | `finalerev::exportDocument (proposed)`; app/document/MusicDocument.h | medium; Finale's MusicXML export lives in the bundled MusicXML.bundle, which was not analyzed; no range informs this file. |
 | `app/document/export/ScoreExport.cpp` | proposed | adapter | Calls Denigma's converters on the retained EnigmaXML; mx and mnxdom stay behind Denigma. |  | `denigma@d76250e70c67:include/denigma/formats/musicxml.h`, `denigma@d76250e70c67:include/denigma/formats/mnx.h`, `denigma@d76250e70c67:include/denigma/formats/mss.h`, `denigma@d76250e70c67:include/denigma/formats/svg.h` | denigma formats targets | medium; Whether SVG export belongs here or with layout output is decided when layout exists. |
 
@@ -495,7 +500,7 @@ Every existing or proposed application file, by build target. *Implementation* i
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `app/macos/CMakeLists.txt` | proposed | build | Declares finalerev-macos-ui (OBJCXX) and the FinaleRev bundle; only this folder enables Objective-C++ and Apple frameworks. |  |  |  | high |
+| `app/macos/CMakeLists.txt` | existing | build | Declares the Fluidic bundle, and from stage 2 the finalerev-macos-ui (OBJCXX) library; only this folder enables Objective-C++ and Apple frameworks. |  |  |  | high |
 | `app/macos/FinaleAppDelegate.h` | proposed | app | Application delegate interface. | [048 FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) |  | `FinaleAppDelegate`; AppKit | high |
 | `app/macos/FinaleAppDelegate.mm` | existing | app | Launch, reopen and file-open callbacks. Today the file also holds main, menus, the welcome window and score windows; those move out in stage 2. | [048 FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) |  | `-[FinaleAppDelegate applicationDidFinishLaunching:]`; app/document/MusicDocument.h, AppKit | high |
 | `app/macos/FCMacDocumentController.h` | proposed | app | NSDocumentController subclass interface. | [020 FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md) |  | `FCMacDocumentController`; AppKit | high |
@@ -515,7 +520,7 @@ Every existing or proposed application file, by build target. *Implementation* i
 | `app/macos/AudioUnitPlaybackBackend.h` | proposed | app | Implements playback/PlaybackBackend with AVAudioEngine, AVAudioUnitSampler and hosted AU instruments. | [012 AUEditWindowCocoaController.mm](source-files/012-AUEditWindowCocoaController.mm.md), [021 AudioUnitSetup.cpp](source-files/021-AudioUnitSetup.cpp.md) |  | app/playback/PlaybackBackend.h, AVFAudio | medium; NotePerformer compatibility with our host is unverified (ROADMAP.md). |
 | `app/macos/AudioUnitPlaybackBackend.mm` | proposed | app | AU host implementation. | [021 AudioUnitSetup.cpp](source-files/021-AudioUnitSetup.cpp.md) |  | app/macos/AudioUnitPlaybackBackend.h | medium |
 
-#### `FinaleRev`
+#### `Fluidic`
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -526,7 +531,7 @@ Every existing or proposed application file, by build target. *Implementation* i
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `app/windows/CMakeLists.txt` | proposed | build | Declares finalerev-windows-ui and FinaleRevWin; only this folder uses the Windows SDK. |  |  |  | medium; Open decision: UI framework (Win32 with Direct2D/DirectWrite, or WinUI 3/C++/WinRT) decides resources and packaging files. |
+| `app/windows/CMakeLists.txt` | proposed | build | Declares finalerev-windows-ui and FluidicWin; only this folder uses the Windows SDK. |  |  |  | medium; Open decision: UI framework (Win32 with Direct2D/DirectWrite, or WinUI 3/C++/WinRT) decides resources and packaging files. |
 | `app/windows/WindowsApplication.h` | proposed | app | Application lifecycle and command-line/file activation. |  |  | app/document/MusicDocumentManager.h | low; Open decision: Framework choice; name is a proposal, not recovered from Finale for Windows. |
 | `app/windows/WindowsApplication.cpp` | proposed | app | Application lifecycle implementation. |  |  | app/windows/WindowsApplication.h | low; Open decision: Framework choice. |
 | `app/windows/DocumentController.h` | proposed | app | Open/Save dialogs, recent files and the bridge to MusicDocumentManager. |  |  | app/document/MusicDocumentManager.h | low; Open decision: Framework choice. |
@@ -544,7 +549,7 @@ Every existing or proposed application file, by build target. *Implementation* i
 | `app/windows/WindowsPlaybackBackend.h` | proposed | app | Implements playback/PlaybackBackend for Windows audio and plug-in hosting. |  |  | app/playback/PlaybackBackend.h | low; Open decision: Audio API and plug-in format are not selected (ROADMAP.md). |
 | `app/windows/WindowsPlaybackBackend.cpp` | proposed | app | Windows playback backend implementation. |  |  | app/windows/WindowsPlaybackBackend.h | low; Open decision: Audio API and plug-in format. |
 
-#### `FinaleRevWin`
+#### `FluidicWin`
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -560,26 +565,28 @@ Every existing or proposed application file, by build target. *Implementation* i
 
 | Current path | Proposed path(s) | Change | Stage |
 | --- | --- | --- | ---: |
-| `app/CMakeLists.txt` | `app/CMakeLists.txt`, `app/document/CMakeLists.txt`, `app/macos/CMakeLists.txt` | component extraction: target declarations move to subsystem CMakeLists files; finalerev-core becomes finalerev-document | 1 |
-| `app/core/MusicDocument.h` | `app/document/MusicDocument.h` | simple move | 1 |
-| `app/core/MusicDocument.cpp` | `app/document/MusicDocument.cpp` | simple move | 1 |
-| `app/integration/MusxImport.h` | `app/document/import/MusxImport.h` | simple move | 1 |
-| `app/integration/MusxImport.cpp` | `app/document/import/MusxImport.cpp` | simple move | 1 |
+| `app/CMakeLists.txt` | `app/CMakeLists.txt` | retained; later stages add their subsystem folders | 0 |
+| `app/document/CMakeLists.txt` | `app/document/CMakeLists.txt` | retained | 0 |
+| `app/document/MusicDocument.h` | `app/document/MusicDocument.h` | retained | 0 |
+| `app/document/MusicDocument.cpp` | `app/document/MusicDocument.cpp` | retained | 0 |
+| `app/document/import/MusxImport.h` | `app/document/import/MusxImport.h` | retained | 0 |
+| `app/document/import/MusxImport.cpp` | `app/document/import/MusxImport.cpp` | retained | 0 |
+| `app/macos/CMakeLists.txt` | `app/macos/CMakeLists.txt` | component extraction: adds the finalerev-macos-ui library | 2 |
 | `app/macos/FinaleAppDelegate.mm` | `app/macos/main.mm`, `app/macos/FinaleAppDelegate.h`, `app/macos/FinaleAppDelegate.mm`, `app/macos/FCMacDocumentController.mm`, `app/macos/MusicWindowController.mm`, `app/macos/FinaleLaunchDialog.mm`, `app/macos/ApplicationMenus.mm` | component extraction | 2 |
 | `app/macos/Info.plist.in` | `app/macos/Info.plist.in` | retained | 0 |
-| `tests/MusicDocumentTests.cpp` | `tests/MusicDocumentTests.cpp` | retained; include paths follow stage 1 | 1 |
+| `tests/MusicDocumentTests.cpp` | `tests/MusicDocumentTests.cpp` | retained | 0 |
 
 ### Migration stages
 
 | Stage | Kind | Work |
 | ---: | --- | --- |
-| 1 | simple move | Move app/core and app/integration into app/document and app/document/import; rename finalerev-core to finalerev-document and finalerev-core-tests to finalerev-document-tests; split app/CMakeLists.txt. Behaviour and CI scope unchanged. |
-| 2 | component extraction | Split FinaleAppDelegate.mm into main.mm, FinaleAppDelegate, FCMacDocumentController, MusicWindowController, FinaleLaunchDialog and ApplicationMenus inside a finalerev-macos-ui library; FinaleRev keeps only main.mm. |
+| 1 | simple move | Done in issue 58: moved app/core and app/integration into app/document and app/document/import; renamed finalerev-core to finalerev-document and finalerev-core-tests to finalerev-document-tests; split app/CMakeLists.txt into app/document and app/macos. Behaviour and CI scope unchanged. |
+| 2 | component extraction | Split FinaleAppDelegate.mm into main.mm, FinaleAppDelegate, FCMacDocumentController, MusicWindowController, FinaleLaunchDialog and ApplicationMenus inside a finalerev-macos-ui library; Fluidic keeps only main.mm. |
 | 3 | dependency reuse | Add document/export/ScoreExport over Denigma's MusicXML, MNX, MuseScore and SVG converters. |
 | 4 | new implementation | Editing: EditCommand, UndoHistory, Selection and NoteEntry, gated by the SETUP.md section 2.2 mutation and writer proof; save/writer files are designed there. |
 | 5 | new implementation | Layout display list, page/system/notation layout, glyph mapping over smufl_mapping, FontMetrics, then MusView drawing and printing on macOS. |
 | 6 | new implementation | Playback timeline, repeat traversal and settings, then the macOS Audio Unit backend. |
-| 7 | new implementation | Windows UI library and FinaleRevWin after the Windows framework decision. |
+| 7 | new implementation | Windows UI library and FluidicWin after the Windows framework decision. |
 
 ### Coverage
 
@@ -622,11 +629,11 @@ Every record that is not mapped to a catalog file, grouped by family. Reasons an
 | runtime-support | excluded |  | General string, encoding, assertion, debug or utility support; replaced by the C++ standard library and upstream utilities, no app file proposed. | 19: `SCPTUTIL.CPP`, `Utilities.cpp`, `ABORT.CPP`, `STRUTIL.CPP`, `INTERNTL.CPP`, `UniversalString.cpp`, `DynString.cpp`, `TextEncoding.cpp`, `DataBlock.cpp`, `Rex.cpp`, `FinUnicode.cpp`, `MMUTIL.CPP`, `FDEBUG.CPP`, `ahString.cpp`, `FinAssert.cpp`, `ResourceStringHolder.cpp`, `EXDATA.CPP`, `PiechaudHelpers.cpp`, `EXUTILS.CPP` |
 | score-manager | deferred | finalerev-playback | Score Manager instruments and playback assignments; settings model in playback/, UI in each platform library. | 9: `FCMixerWindowController.mm`, `ScoreManagerInstrumentsView.cpp`, `ChangeInstrumentsController.mm`, `ScoreManagerTree.cpp`, `ScoreManagerInstrumentsController.cpp`, `UniversalInstrument.cpp`, `ScoreManagerStaffItem.mm`, `ScoreManagerViewMac.mm`, `ScoreManagerDlgMac.mm` |
 | tail | unknown |  | Functions after the last static initializer have no file name; ownership is mixed. | 1: `after-last-initializer` |
-| telemetry | excluded |  | Usage tracking and event publishing; not planned for FinaleRev. | 12: `UsageTrackingPref.cpp`, `PerformanceLogger.cpp`, `EventTrackingStrings.cpp`, `XPCEvent.cpp`, `EventTrackingSuppressor.cpp`, `UsageTrackingException.cpp`, `UsageTrackingPref.cpp`, `XPCKeyDefines.cpp`, `XPCServiceInterface.cpp`, `MacXPCEventPublisher.cpp`, `EventManager.cpp`, `Event.cpp` |
+| telemetry | excluded |  | Usage tracking and event publishing; not planned for Fluidic. | 12: `UsageTrackingPref.cpp`, `PerformanceLogger.cpp`, `EventTrackingStrings.cpp`, `XPCEvent.cpp`, `EventTrackingSuppressor.cpp`, `UsageTrackingException.cpp`, `UsageTrackingPref.cpp`, `XPCKeyDefines.cpp`, `XPCServiceInterface.cpp`, `MacXPCEventPublisher.cpp`, `EventManager.cpp`, `Event.cpp` |
 | text | deferred | finalerev-layout | Text blocks, lyrics and text editing; text layout in layout/, text edits in editing/. | 5: `STYTEXT.CPP`, `TXSCRLLR.CPP`, `EDTEXT.CPP`, `TEXTBLOK.CPP`, `LYRICS.CPP` |
 | third-party | excluded |  | Statically compiled third-party component (THIRD-PARTY.md); not our code and not reused from the binary. | 4: `juce_audio_formats.mm`, `TestResult.cpp`, `juce_audio_basics.mm`, `juce_core.mm` |
 | tools | deferred | finalerev-editing | Finale tool routines; the edit operation belongs in editing/, pointer and keyboard handling in each platform UI library. | 52: `HANDGRABBERTOOLHANDLER.CPP`, `CHTYPE.CPP`, `IMRKROTS.CPP`, `ArticulationChar.cpp`, `MKCHSTUP.CPP`, `LEGALDUR.CPP`, `LYROTS.CPP`, `SMRTROTS.CPP`, `ENDRPTS.CPP`, `DCDCARAT.CPP`, `CHRDPROC.CPP`, `LOCKSYLL.CPP`, `CLEFROTS.CPP`, `SPFRAME.CPP`, `DRUMMAP.CPP`, `DURATION.CPP`, `CCPIROTS.CPP`, `StaffToolUtil.cpp`, `ChordMouse.cpp`, `MMROTS.CPP`, `TIROTS.CPP`, `LyricMouse.cpp`, `MSROTS.CPP`, `STROTS.CPP`, `MARKERS.CPP`, `DYNROTS.CPP`, `GRAFPROC.CPP`, `EMROTS.CPP`, `CHDLKYNO.CPP`, `DYNAMICS.CPP`, `LyricOnPageEdit.cpp`, `WordExtensions.cpp`, `BCROTS.CPP`, `PercussionConversion.CPP`, `FNGRBRD.CPP`, `ToolManager.cpp`, `SPWIND.CPP`, `TPROTS.CPP`, `PROCARAT.CPP`, `TXDESDLG.CPP`, `PercNotation.cpp`, `SEROTS.CPP`, `CHROTS.CPP`, `ARTIC.CPP`, `DCROTS.CPP`, `BEATCHRT.CPP`, `TBROTS.CPP`, `USTROTS.CPP`, `RPROTS.CPP`, `DYEXPASG.CPP`, `PRNTMNUM.CPP`, `StaffTool.cpp` |
-| unit-test-framework | excluded |  | Finale's CppUnitLite framework copy; FinaleRev tests use CTest and Python unittest. | 2: `Test.cpp`, `TestRegistry.cpp` |
+| unit-test-framework | excluded |  | Finale's CppUnitLite framework copy; Fluidic tests use CTest and Python unittest. | 2: `Test.cpp`, `TestRegistry.cpp` |
 | unknown | unknown |  | Abbreviated name and mixed owners give no reliable responsibility. | 4: `findata.cpp`, `FETCHTCD.CPP`, `FINEXMAN.CPP`, `SERCHIL.CPP` |
 
 **Dependency paths:** 8256 tracked entries at the locked commits.

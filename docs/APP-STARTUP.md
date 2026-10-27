@@ -1,11 +1,12 @@
 # Native Open/New startup application (issue 49)
 
-The macOS application opens Finale MUSX, FTMX and legacy MUS into an immutable
-in-memory document. Its summary comes from musxdom's loaded records: score
-staff IDs (excluding the floating staff), score measure IDs and raw entry IDs.
-Linked-part measure overrides are not counted as extra score measures. A new
-document constructs one staff (ID 1), treble clef, C major, 4/4 and one empty
-measure (ID 1), with an optional session title. No stock score is copied.
+The macOS application, Fluidic (named FinaleRev before issue 58), opens Finale
+MUSX, FTMX and legacy MUS into an immutable in-memory document. Its summary
+comes from musxdom's loaded records: score staff IDs (excluding the floating
+staff), score measure IDs and raw entry IDs. Linked-part measure overrides are
+not counted as extra score measures. A new document constructs one staff (ID 1),
+treble clef, C major, 4/4 and one empty measure (ID 1), with an optional session
+title. No stock score is copied.
 
 Original container bytes, extracted XML for MUSX/FTMX, the model and diagnostics
 live with the session. Import uses retained memory, not a second filesystem
@@ -16,9 +17,9 @@ limit and the diagnostics. No save, editor, engraving or playback is provided.
 
 ## Source boundaries
 
-- `app/core/MusicDocument.{h,cpp}` owns session identity, title, read-only input and
+- `app/document/MusicDocument.{h,cpp}` owns session identity, title, read-only input and
   the public portable boundary. No platform types or upstream headers are public.
-- `app/integration/MusxImport.{h,cpp}` confines the pinned parser/reader APIs,
+- `app/document/import/MusxImport.{h,cpp}` confines the pinned parser/reader APIs,
   starter construction and summary extraction. Global musxdom logger capture
   is serialized and restored after both success and failure.
 - `app/macos/FinaleAppDelegate.mm` and `Info.plist.in` provide the AppKit welcome window,
@@ -27,6 +28,9 @@ limit and the diagnostics. No save, editor, engraving or playback is provided.
   MUSX/FTMX, the licensed legacy fixture, source retention, invalid inputs and
   starter defaults/identities. An optional existing issue-12 fixture checks 341
   entries and entry 129 against the retained evaluation evidence.
+- `app/CMakeLists.txt` adds `app/document/CMakeLists.txt`, which declares
+  `finalerev-document` and its `finalerev-document-tests` CTest target, and, on
+  Apple platforms, `app/macos/CMakeLists.txt`, which declares the `Fluidic` bundle.
 - `cmake/AppDependencies.cmake`, `cmake/dependencies.json` and
   `scripts/app-dependencies.py` select, provision and verify dependency sources.
   `scripts/test_app_dependencies.py` checks ownership/provisioning safeguards.
@@ -43,9 +47,9 @@ chosen libraries. Extend this mapping as functionality is implemented.
 
 | Our source | Recovered Finale reference | Current correspondence |
 | --- | --- | --- |
-| `app/core/MusicDocument.{h,cpp}` | [MusicDocument.mm](source-files/063-MusicDocument.mm.md) | Partial: owns the in-memory score session and Open/New operations. Our class is portable C++; Finale's Objective-C++ document also has window, save, undo and printing methods. |
+| `app/document/MusicDocument.{h,cpp}` | [MusicDocument.mm](source-files/063-MusicDocument.mm.md) | Partial: owns the in-memory score session and Open/New operations. Our class is portable C++; Finale's Objective-C++ document also has window, save, undo and printing methods. |
 | `app/macos/FinaleAppDelegate.mm` | [FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) | Application launch, reopen and file-open callbacks. Our small implementation also contains `main`, menus, the welcome window and score windows. |
-| `app/integration/MusxImport.{h,cpp}` | No direct counterpart | Adapter for Denigma, musxdom and the legacy reader; retains its integration-specific name. |
+| `app/document/import/MusxImport.{h,cpp}` | No direct counterpart | Adapter for Denigma, musxdom and the legacy reader; retains its integration-specific name. |
 
 The Mac file currently also covers parts of
 [FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md),
@@ -103,7 +107,7 @@ python3 scripts/app-dependencies.py provision --network
 cmake --preset debug
 cmake --build --preset debug --parallel 2
 ctest --preset debug --no-tests=error
-open build/debug/FinaleRev.app
+open build/debug/Fluidic.app
 ```
 
 The default sources are `$FINALEREV_TOOLS/app-dependencies`; absent that variable,
@@ -160,7 +164,7 @@ python3 scripts/app-dependencies.py verify
 cmake --preset debug -DFINALEREV_MUSX_FIXTURE="$FINALEREV_WORK/issue-12/run-thki2svz/I12-tutorial-baseline.musx"
 cmake --build --preset debug --parallel 2
 ctest --preset debug --no-tests=error
-build/debug/FinaleRev.app/Contents/MacOS/FinaleRev --inspect "$FINALEREV_WORK/issue-12/run-thki2svz/I12-tutorial-baseline.musx"
+build/debug/Fluidic.app/Contents/MacOS/Fluidic --inspect "$FINALEREV_WORK/issue-12/run-thki2svz/I12-tutorial-baseline.musx"
 # Use a new external build directory each time:
 python3 scripts/app-dependencies.py offline-build --build "$FINALEREV_WORK/issue-49/offline-build" --fixture "$FINALEREV_WORK/issue-12/run-thki2svz/I12-tutorial-baseline.musx"
 ```
