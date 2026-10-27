@@ -131,11 +131,12 @@ denied. Separate source copies test missing/modified-source configure failures;
 the provisioned originals are never damaged. Logs and command receipts stay in
 the external build's `evidence/` directory.
 
-On Windows, from a Visual Studio 2022 developer environment with Python 3.12+:
+On Windows, from a Visual Studio 2026 developer environment with Python 3.12+
+and CMake >= 4.2 (the [VS 2026 generator](https://cmake.org/cmake/help/v4.2/generator/Visual%20Studio%2018%202026.html)):
 
 ```powershell
 python scripts/app-dependencies.py provision --network --tools C:/finalerev-tools/app-dependencies
-cmake -S . -B build/windows -G "Visual Studio 17 2022" -A x64 -DFINALEREV_DEPENDENCIES=C:/finalerev-tools/app-dependencies
+cmake -S . -B build/windows -G "Visual Studio 18 2026" -A x64 -DFINALEREV_DEPENDENCIES=C:/finalerev-tools/app-dependencies
 cmake --build build/windows --config Debug --parallel 2
 ctest --test-dir build/windows -C Debug --output-on-failure --no-tests=error
 ```
@@ -193,4 +194,7 @@ title and the real 1-staff/1-measure/0-entry summary, New cancellation, Open
 cancellation preserving the current window, File > Open, Cmd-O and Cmd-N,
 existing-file import and a malformed `.musx` error. Dismissing that error left
 the previously loaded document unchanged. The original score was not modified.
-MSVC CI and the full repository check are recorded when complete.
+The full `sh scripts/check.sh` suite passed, including the Debug presets and
+all three CTests. The first Windows CI attempt selected VS 2022 on a runner
+that provides VS 2026; the workflow now explicitly selects that runner and
+its matching generator. MSVC build/test results are recorded when complete.

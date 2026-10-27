@@ -10,6 +10,7 @@ import subprocess
 import sys
 import tempfile
 
+sys.dont_write_bytecode = True
 spec = importlib.util.spec_from_file_location('evaluation', Path(__file__).with_name('openmusx-evaluation.py'))
 e = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(e)

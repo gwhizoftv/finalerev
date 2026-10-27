@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-latest, windows-latest]
+        os: [macos-latest, windows-2025-vs2026]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -29,7 +29,7 @@ jobs:
       - name: Configure MSVC headless
         if: runner.os == 'Windows'
         shell: pwsh
-        run: cmake -S . -B build/debug -G "Visual Studio 17 2022" -A x64 -DFINALEREV_DEPENDENCIES="$env:RUNNER_TEMP/app-dependencies" -DBUILD_TESTING=ON
+        run: cmake -S . -B build/debug -G "Visual Studio 18 2026" -A x64 -DFINALEREV_DEPENDENCIES="$env:RUNNER_TEMP/app-dependencies" -DBUILD_TESTING=ON
       - name: Build
         run: cmake --build build/debug --config Debug --parallel 2
       - name: Test identical document cases
