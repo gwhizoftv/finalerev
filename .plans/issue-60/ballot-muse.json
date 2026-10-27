@@ -1,0 +1,46 @@
+{
+  "actionId": "38d2174f-f902-49dc-94f8-db3dd2fce404",
+  "agent": "muse",
+  "artifact": "plan-ballot",
+  "choice": "claude",
+  "inputSetHash": "fce01a180899731a38f113ac14f84166a4b17404f15ed1dbca1729fdcae5849d",
+  "issue": 60,
+  "issueSessionId": "issue-60:182e6614c5046c87478e8c5b1813a6fc18e37d5d",
+  "plans": [
+    {
+      "agent": "claude",
+      "commitSha": "894b4283d2358e6b6a1c6a09b81d1a8a5e2866cf",
+      "path": ".plans/issue-60/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "f68e83404be6c105faa8060c0ffcfa101fb40948",
+      "path": ".plans/issue-60/plan.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "29414af0f29bb102f8c5094badd43435bb56e09b",
+      "path": ".plans/issue-60/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Claude's plan is the smallest behaviour-preserving extraction with no new API or test surface, and its staging and catalog-dependency gaps are small corrections, whereas muse has a blocking currentFiles failure and codex adds an inspect API plus a contradictory CTest output specification.",
+  "responseSha256": "935703ff245d634f84e889a260f0405ab0c70fab96a7a63e0bc462fe7242f311",
+  "reviews": [
+    {
+      "agent": "claude",
+      "commitSha": "ae3f0c8d3adbea0a4509ce53e36b4167b61e74f3",
+      "path": ".plans/issue-60/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "d05f107a5babd1bdefc6e7ea03c7708d8ec1b04d",
+      "path": ".plans/issue-60/review.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "83517a7cf64b8e6884c2edf6ec90984d60b61bc0",
+      "path": ".plans/issue-60/review.md"
+    }
+  ]
+}
