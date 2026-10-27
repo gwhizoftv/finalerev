@@ -17,17 +17,22 @@ and Windows validation remain adoption work.
 
 Executed on 2026-10-26. [The machine index](openmusx-evaluation/evidence.json)
 contains every original row, output identities, stage counts, all eight historical
-regression rows, hashes, command-receipt paths and native-save results. Private
+regression rows, hashes, receipt-ledger paths and native-save results. Private
 artifacts are under:
 
 ```text
 $FINALEREV_WORK/issue-46/codex-run-364neyt1
+$FINALEREV_WORK/issue-46/codex-run-g0cnz2zv
 $FINALEREV_TOOLS/openmusx-issue-46/codex-3872539d
 ```
 
-The first directory contains `run.json`, build logs, CMake trace/file API/compile
+The original run contains `run.json`, build logs, CMake trace/file API/compile
 commands, per-row XML and exports, all diagnostics, mutation models, complete
-raw differences, screenshots and AX observations. The second contains original
+raw differences, screenshots and AX observations. The revision run contains a
+fresh build and new native-save comparisons; `reused-evidence.json` binds its
+unchanged corpus, mutation and attended observations to product commit
+`db535127402c323584d822a17049d5bb7e655d8b` and the original harness hashes.
+It links to the original large artifacts without modifying them. The tools directory contains original
 archives, detached source checkouts, complete file hashes and provisioning logs.
 No scores, fonts, screenshots or private document titles are committed.
 
@@ -38,7 +43,11 @@ matched before and after evaluation. Duplicates are separate rows. This is not a
 new filesystem sample, and export syntax success does not prove musical fidelity.
 
 The selected plan is `03444e53909ffa22582a2b968544abb8d8f1b577`.
-The harness file hashes in the index identify the tested evaluator; the
+The current harness hashes identify the revised build/verifier; `reusedEvidence`
+identifies the earlier harness that produced the retained corpus and GUI inputs.
+The compact index hashes external `command-receipts.json` and
+`reused-command-receipts.json` ledgers rather than embedding thousands of receipts;
+every corpus row and its detailed result hash remains committed. The
 implementation-ready signal pins its eventual product commit. The earlier
 planning revision in `run.json` is the starting checkout, not a claim that the
 uncommitted evaluator existed in that revision.
@@ -81,6 +90,10 @@ Musxdom's global pugixml option remains OFF. The probe enables the adapter local
 at include time, matching Denigma's own reader header. The header-only codec is
 reused through an explicit private Denigma source include; that source-layout
 coupling is a limitation, not an exported writer API.
+The fixed-pin evaluation deliberately reuses this primitive instead of adding a
+second codec. The revision's renamed-codec negative case verifies that moving
+the private header fails at source verification with its exact path before
+upstream compilation. A future pin would require re-evaluation of this coupling.
 
 ## Build and offline proof
 
@@ -109,6 +122,17 @@ Native arm64 Debug, C++23, Apple Clang 21.0.0 (`clang-2100.1.1.101`), macOS
   passed with access to its external report directory; the earlier sandboxed
   attempt could not write its doctor reports. Product commit/push hook checks
   are separate from these opt-in experiments.
+
+The original build above remains historical evidence, including its verifier
+correction. Revision round 1 completed the final `offline-build --negative-sources`
+command in the fresh `codex-run-g0cnz2zv` directory: 320 build steps in 211 seconds,
+all three CTests passed, and missing-source, modified-source and renamed-codec
+configurations failed at the intended source guards. Direct-IP connectivity
+succeeded outside the sandbox and was denied with `EPERM` in the sandbox and
+its child process. `build-harness.json` captures
+the driver, tests, consumer, probe and sandbox hashes before starting; finalization
+confirmed those files stayed unchanged. This closes the cross-revision
+receipt-finalization gap rather than relabeling the original build as a new run.
 
 Musx/reader link CoreFoundation for platform string conversion. MSS's text
 metrics use CoreText and FreeType on macOS; upstream Windows paths use Win32
@@ -181,6 +205,9 @@ The normal `MusxInstance<TupletDef>` is `shared_ptr<const TupletDef>`: compiling
 assignment to `referenceNumber` fails specifically because `operator->` returns
 a const value. The same probe compiles and runs without that negative macro.
 No `const_cast`, internal pointer escape or upstream patch was used.
+This public-note experiment was already executed in the selected implementation;
+the const assertion applies to the stated finalized tuplet handle, not to every
+object reachable from the model.
 
 Timing starts from accepted issue-12 tuplet entry 352/incidence 0, 3:2 eighths.
 The bounded `refNum 2 -> 3` source edit reconstructs a 3:3 model. Entries 352–354
@@ -240,6 +267,22 @@ score/other-part controls are independently verified. All raw XML and container
 differences remain available, including metadata, payload and entry-order changes.
 These specific allowances are not a reusable layout-loss exemption.
 
+Revision round 1 also compares complete container inventories before deciding
+the raw verdict: names/order, archive and entry comments, local/central extra
+fields, metadata, and decoded/compressed payload hashes. Only the intentional
+`score.dat` content and its derived CRC/sizes are owned by the separate full XML
+comparison. An unchanged XML document with a changed opaque payload, metadata,
+compression, missing entry or reordered entries cannot pass automatically.
+Rechecking the five existing native outputs finds exactly four container
+differences per case: the ZIP timestamps of `mimetype`, `META-INF/container.xml`,
+`NotationMetadata.xml` and `score.dat` change to that case's observed Save As time.
+All non-score payloads, compressed bytes and other recorded metadata agree.
+The unchanged native-save control exhibits the same timestamp rewrite.
+The manual review records these exact per-case differences and binds each
+verdict to input/native hashes, complete XML/container comparison hashes, and
+the observations hash. Raw results remain `not-proven`; reviewed bounded results
+are separate and do not turn arbitrary native differences into a pass.
+
 ## Reproduce and interpret failures
 
 Initialize `scripts/finale-env.sh` as documented in [SETUP.md](SETUP.md). Use a
@@ -261,9 +304,9 @@ Run the attended native-save cases using `scripts/finale-gui.mjs`, record actual
 `oracle-observations.json` with Save As paths, screenshots, AX states and controls,
 then run `verify-oracle --run "$RUN"`. Missing observations stay blocked; no GUI
 result is fabricated by the driver. Inspect every raw difference and run an
-identical unchanged control before recording a bounded review. `corpus-cli` is
-only for replaying this run's documented initial CLI-extension mistake; normal
-`corpus` now uses the correct suffix. The index and validation commands are:
+identical unchanged control before recording a bounded review. The one-off
+`corpus-cli` recovery subcommand has been removed; its original receipts remain
+available, and `corpus` uses the correct suffix. The index and validation commands are:
 
 ```sh
 python3 scripts/openmusx-evaluation.py index --run "$RUN" --output /path/to/new-evidence.json
@@ -273,6 +316,11 @@ python3 scripts/openmusx-evaluation.py check-evidence /path/to/new-evidence.json
 Existing evidence is never silently overwritten by the normal commands. A
 failed configure, missing source or offline canary must be investigated and
 retained; do not change pins or call provision as an offline fallback.
+Index validation requires all six stages and all four status categories,
+reconciles every count with the 641 rows, rejects unknown/negative statuses or
+counts, and rejects `/Users/` and `/Volumes/` paths in any committed field.
+The ten focused tests include equal-XML container corruption and missing-stage,
+unknown-status, wrong-count and host-path regressions in the existing test file.
 
 ## Decision and next bounded issue
 

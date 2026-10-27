@@ -40,6 +40,8 @@ spec.loader.exec_module(fixtures)
 sha, write_json, external = fixtures.sha, fixtures.write_json, fixtures.external
 NS = fixtures.NS
 CORPUS_HASH = '4ca2b2a6f7cbf4d8bf22ab2b50c87f7a20da71f95f304b77a78a36054093efe4'
+STAGES = {'extract', 'xml', 'load', 'mss', 'musicxml', 'cli'}
+STATES = {'passed', 'failed', 'timeout', 'not-run'}
 FIXTURE_HASHES = {
     'I12-tutorial-baseline.musx': '6414cb4aaf02fcd76e690db4828f08f60990a7c3bb807f3778cdab5f5df48e3b',
     'I12-pitch-edited.musx': 'f79b2e7e35a720aab95931a2cf351a9b0bb782ebdd14f64bd3f8f920ab7a2e9f',
@@ -54,6 +56,11 @@ def require(ok, message):
 
 def read_json(path):
     return json.loads(Path(path).read_text())
+
+
+def harness_files():
+    return {str(p.relative_to(REPO)): sha(p) for p in [Path(__file__),
+        REPO / 'scripts/test_openmusx_evaluation.py', AREA / 'CMakeLists.txt', AREA / 'probe.cpp', AREA / 'offline.sb']}
 
 
 def lock_data(path=LOCK):
@@ -220,6 +227,7 @@ def offline_build(run, negatives):
     verify_sources(config['tools'])
     build = run / 'build'
     require(not build.exists(), 'Offline build requires a fresh build directory')
+    write_json(run / 'build-harness.json', harness_files())
     logs = run / 'build-logs'
     sandbox = ['/usr/bin/sandbox-exec', '-f', str(AREA / 'offline.sb')]
     # A denied direct-IP connect distinguishes enforcement from DNS/offline failure.
@@ -253,7 +261,7 @@ def offline_build(run, negatives):
     # Fresh configurations with private source-root copies; never damage the real inputs.
     results = []
     if negatives:
-        for case in ('missing', 'modified'):
+        for case in ('missing', 'modified', 'codec-missing'):
             target = run / ('negative-' + case)
             source_tools = Path(config['tools'])
             shutil.copytree(source_tools, target, symlinks=True)
@@ -262,7 +270,10 @@ def offline_build(run, negatives):
                 item['path'] = str(target / 'src' / item['id'])
             (target / 'provision.json').write_text(json.dumps(receipt))
             victim = target / 'src/musx'
-            if case == 'missing':
+            if case == 'codec-missing':
+                codec = target / 'src/denigma/src/score_encoder/score_encoder.h'
+                codec.rename(codec.with_suffix('.moved'))
+            elif case == 'missing':
                 shutil.rmtree(victim)
             else:
                 with (victim / 'CMakeLists.txt').open('a') as stream:
@@ -270,7 +281,8 @@ def offline_build(run, negatives):
             row = command(sandbox + base + ['-DOPENMUSX_TOOLS=' + str(target), '-B', str(run / ('build-' + case))],
                           logs, 'negative-' + case, 300)
             error = Path(row['stderr']).read_text()
-            require(row['status'] == 'failed' and 'musx' in error and 'Provisioned source verification failed' in error,
+            expected = 'score_encoder/score_encoder.h' if case == 'codec-missing' else 'musx'
+            require(row['status'] == 'failed' and expected in error and 'Provisioned source verification failed' in error,
                     'Source negative did not fail at the intended guard')
             results.append(row)
     record_build(run)
@@ -280,6 +292,8 @@ def offline_build(run, negatives):
 def record_build(run):
     """Record existing immutable command receipts after checking post-configure sources."""
     config = read_json(run / 'run.json')
+    harness = read_json(run / 'build-harness.json')
+    require(harness == harness_files(), 'Harness changed during the offline build; use a fresh run')
     logs = run / 'build-logs'
     configure, built, tests = [read_json(logs / (name + '.command.json')) for name in ('configure', 'build', 'ctest')]
     require(configure['status'] == built['status'] == 'passed', 'Cannot record a failed build as successful')
@@ -288,6 +302,7 @@ def record_build(run):
     generated = Path(config['tools']) / 'src/mx/src/private/mxtest/file/PathRoot.h'
     write_json(run / 'build-result.json', {'status': 'passed' if tests['status'] == 'passed' else 'failed',
                'configure': configure, 'build': built, 'ctest': tests, 'negativeSources': results,
+               'harnessFiles': harness,
                'generatedMxHeaderSha256': sha(generated),
                'zlibConfigureRename': {'from': 'zconf.h', 'to': 'zconf.h.included',
                    'sha256': sha(Path(config['tools']) / 'src/zlib/zconf.h.included')},
@@ -491,40 +506,10 @@ def corpus(run, workers=2):
 def validate_rows(rows):
     require(len(rows) == 641 and {r['id'] for r in rows} == {f'row-{i:04d}' for i in range(1, 642)}, 'Lost/duplicate corpus rows')
     for row in rows:
-        require(set(row['stages']) == {'extract', 'xml', 'load', 'mss', 'musicxml', 'cli'}, 'Missing stage')
-        require(all(s['status'] in ('passed', 'failed', 'timeout', 'not-run') for s in row['stages'].values()), 'Unknown stage status')
+        require(set(row['stages']) == STAGES, 'Missing stage')
+        require(all(s['status'] in STATES for s in row['stages'].values()), 'Unknown stage status')
         if row.get('integrity') != 'passed':
             require(all(s['status'] == 'not-run' for s in row['stages'].values()), 'Invalid input claimed as processed')
-
-
-def corpus_cli(run):
-    """Replay CLI-only trials after the documented .xml extension harness error."""
-    run = external(run)
-    rows = read_json(run / 'corpus-result.json')
-    cli = run / 'build/denigma/build/Debug/denigma'
-    def one(row):
-        directory = run / 'corpus' / row['id']
-        require(row['integrity'] == 'passed', 'Cannot replay invalid input')
-        require(sha(row['input']['copy']) == row['sha256'], 'Replay input changed')
-        row['initialCliTrial'] = row['stages']['cli']
-        result = command([str(cli), 'export', row['input']['copy'], '--enigmaxml', str(directory / 'cli.enigmaxml'),
-                          '--mss', str(directory / 'cli.mss')], directory, 'cli-corrected')
-        if result['status'] == 'passed':
-            try:
-                require(ET.parse(directory / 'cli.enigmaxml').getroot().tag == NS + 'finale', 'Wrong EnigmaXML root')
-                outputs = list(directory.glob('cli*.mss'))
-                require(outputs and all(ET.parse(p).getroot().tag == 'museScore' for p in outputs), 'Missing/invalid MSS output')
-            except (OSError, ET.ParseError, ValueError) as error:
-                result.update(status='failed', artifactError=str(error))
-        row['stages']['cli'] = result
-        (directory / 'result.json').rename(directory / 'result.initial.json')
-        row['artifacts'] = {str(p.relative_to(directory)): sha(p) for p in directory.rglob('*') if p.is_file()}
-        write_json(directory / 'result.json', row)
-        return row
-    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
-        rows = list(pool.map(one, rows))
-    (run / 'corpus-result.json').rename(run / 'corpus-result.initial.json')
-    write_json(run / 'corpus-result.json', rows)
 
 
 def full_comparison(expected, actual):
@@ -547,6 +532,45 @@ def validate_exports(mode, outputs):
             require(declared and declared == actual and len(actual) == len(set(actual)), 'Missing/duplicate/unbound MusicXML part identities')
             identities.append({'root':root.tag, 'parts':actual})
     return identities
+
+
+def compare_containers(before, after):
+    """Retain complete ZIP inventories; only score.dat payload/size/CRC may change implicitly."""
+    snapshots = []
+    for path in (before, after):
+        raw = Path(path).read_bytes()
+        with zipfile.ZipFile(io.BytesIO(raw)) as archive:
+            require(len(archive.namelist()) == len(set(archive.namelist())), 'Duplicate ZIP entry identity')
+            entries = {}
+            for info in archive.infolist():
+                name_size, extra_size = struct.unpack_from('<2H', raw, info.header_offset + 26)
+                start = info.header_offset + 30 + name_size + extra_size
+                entries[info.filename] = {
+                    **{key: getattr(info, key) for key in ('compress_type', 'flag_bits', 'date_time',
+                        'create_system', 'create_version', 'extract_version', 'internal_attr', 'external_attr',
+                        'CRC', 'file_size', 'compress_size')},
+                    'extra': info.extra.hex(), 'comment': info.comment.hex(),
+                    'localExtra': raw[start - extra_size:start].hex(),
+                    'payloadSha256': hashlib.sha256(archive.read(info)).hexdigest(),
+                    'compressedSha256': hashlib.sha256(raw[start:start + info.compress_size]).hexdigest()}
+            snapshots.append({'names': archive.namelist(), 'comment': archive.comment.hex(), 'entries': entries})
+    a, b = snapshots
+    differences = []
+    def compare(path, x, y):
+        if x != y:
+            differences.append({'path': path, 'before': x, 'after': y})
+    for key in ('names', 'comment'):
+        compare(key, a[key], b[key])
+    for name in sorted(a['entries'].keys() | b['entries'].keys()):
+        x, y = a['entries'].get(name), b['entries'].get(name)
+        if x is None or y is None:
+            compare(name, x, y)
+            continue
+        for key in x:
+            if name == 'score.dat' and key in ('payloadSha256', 'compressedSha256', 'CRC', 'file_size', 'compress_size'):
+                continue  # Complete decoded score comparison owns these intentional rewrite bytes.
+            compare(name + '/' + key, x[key], y[key])
+    return {'before': a, 'after': b, 'differences': differences}
 
 
 def verify_oracle(run):
@@ -574,21 +598,16 @@ def verify_oracle(run):
         expected = (run / 'mutations' / case / 'expected.xml').read_bytes()
         comparison = full_comparison(expected, actual)
         write_json(directory / 'complete-differences.json', comparison)
-        containers = {}
-        with zipfile.ZipFile(generated[case]['path']) as a, zipfile.ZipFile(saved) as b:
-            containers = {'beforeNames': a.namelist(), 'afterNames': b.namelist(),
-                'payloads': {name: {'before': hashlib.sha256(a.read(name)).hexdigest() if name in a.namelist() else None,
-                                    'after': hashlib.sha256(b.read(name)).hexdigest() if name in b.namelist() else None}
-                             for name in set(a.namelist()) | set(b.namelist())},
-                'metadata': {side: [{'name': i.filename, 'compression': i.compress_type, 'flags': i.flag_bits,
-                                     'date': i.date_time, 'extra': i.extra.hex(), 'comment': i.comment.hex(),
-                                     'attributes': i.external_attr, 'crc': i.CRC} for i in z.infolist()]
-                             for side, z in [('before', a), ('after', b)]}}
+        containers = compare_containers(generated[case]['path'], saved)
         write_json(directory / 'container-differences.json', containers)
         # Retain every native rewrite. No automatic layout allowlist is inferred from other issues.
-        results[case] = {'status': 'passed' if not comparison['differences'] and entry.get('controlsPassed') is True else 'not-proven',
+        results[case] = {'status': 'passed' if not comparison['differences'] and not containers['differences']
+                        and entry.get('controlsPassed') is True else 'not-proven',
+            'inputSha256': sha(generated[case]['path']),
             'nativeSaveSha256': sha(saved), 'rawDifferenceCount': len(comparison['differences']),
+            'containerDifferenceCount': len(containers['differences']),
             'differenceArtifact': str(directory / 'complete-differences.json'),
+            'containerArtifact': str(directory / 'container-differences.json'),
             'observation': entry, 'reason': 'Full raw native-save differences retained; unexplained changes are not waived'}
     write_json(run / 'oracle-result.json', results)
     return results
@@ -619,11 +638,16 @@ def index_evidence(run, output):
                                 'current': record['stages']})
     require(len(regressions) == 8, 'Historical eight-row comparison incomplete')
     counts = {stage: {state: sum(r['stages'][stage] == state for r in compact)
-                     for state in ('passed', 'failed', 'timeout', 'not-run')} for stage in compact[0]['stages']}
+                     for state in sorted(STATES)} for stage in sorted(STAGES)}
     sources = lock_data()
     artifacts = {str(p.relative_to(run)): sha(p) for p in run.rglob('*.command.json')}
+    ledger = run / 'command-receipts.json'
+    write_json(ledger, artifacts)
+    receipt_count = len(artifacts)
+    artifacts = {'command-receipts.json': sha(ledger)}
     for name in ('cmake-trace.jsonl','build/compile_commands.json','build/resolved-targets.txt','oracle-observations.json',
-                 'oracle/noop-viewed/part-comparison.json','build-audit.json'):
+                 'oracle/noop-viewed/part-comparison.json','build-audit.json',
+                 'reused-evidence.json','reused-command-receipts.json','build-harness.json'):
         if (run/name).is_file(): artifacts[name] = sha(run/name)
     for name in ('build-result.json', 'network-proof.json', 'mutation-result.json', 'semantics-result.json', 'oracle-result.json'):
         artifacts[name] = sha(run / name)
@@ -633,6 +657,13 @@ def index_evidence(run, output):
                 reviewed['matchedControlSha256'] == sha(run/'oracle/noop-viewed/native.xml') and
                 reviewed['matchedComparisonSha256'] == sha(run/'oracle/noop-viewed/part-comparison.json'), 'Reviewed oracle evidence changed')
         artifacts['oracle-reviewed.json'] = sha(run/'oracle-reviewed.json')
+        for case, review in reviewed['review'].items():
+            result = read_json(run / 'oracle-result.json')[case]
+            bindings = {'inputSha256': result['inputSha256'], 'nativeSaveSha256': result['nativeSaveSha256'],
+                        'xmlDifferencesSha256': sha(result['differenceArtifact']),
+                        'containerDifferencesSha256': sha(result['containerArtifact']),
+                        'observationsSha256': sha(run / 'oracle-observations.json')}
+            require(review.get('bindings') == bindings and review.get('containerReason'), 'Unbound native-save review: ' + case)
     result = {'schemaVersion': 1, 'issue': 46, 'runId': run.name,
               'externalRoot': '$FINALEREV_WORK/issue-46/' + run.name,
               'lockSha256': sha(LOCK), 'sources': [{k: i[k] for k in ('id', 'url', 'commit', 'sha256') if k in i} for i in sources['sources']],
@@ -640,11 +671,12 @@ def index_evidence(run, output):
               'build': read_json(run / 'build-result.json')['status'],
               'mutationCases': {k: {f: v[f] for f in ('status', 'sourceSha256', 'archiveSha256', 'xmlSha256', 'byteIdenticalArchive', 'semanticDifferenceCount')}
                                 for k, v in read_json(run / 'mutation-result.json')['cases'].items()},
-              'oracle': {k: {f: v[f] for f in ('status', 'reason', 'nativeSaveSha256', 'rawDifferenceCount') if f in v}
+              'oracle': {k: {f: v[f] for f in ('status', 'reason', 'inputSha256', 'nativeSaveSha256', 'rawDifferenceCount', 'containerDifferenceCount') if f in v}
                          for k, v in read_json(run / 'oracle-result.json').items()},
-              'reviewedNativeSaves': {k:{'status':v['status'],'reason':v['reason']} for k,v in reviewed['review'].items()} if reviewed else {},
-              'commandReceipts': artifacts,
-              'harnessFiles': {str(p.relative_to(REPO)): sha(p) for p in [Path(__file__), REPO/'scripts/test_openmusx_evaluation.py', AREA / 'CMakeLists.txt', AREA / 'probe.cpp', AREA / 'offline.sb']}}
+              'reviewedNativeSaves': {k:{f:v[f] for f in ('status','reason','containerReason','bindings')} for k,v in reviewed['review'].items()} if reviewed else {},
+              'artifacts': artifacts, 'commandReceiptCount': receipt_count,
+              'reusedEvidence': read_json(run/'reused-evidence.json') if (run/'reused-evidence.json').exists() else None,
+              'harnessFiles': harness_files()}
     output.parent.mkdir(parents=True, exist_ok=True)
     write_json(output, result)
     check_evidence(output)
@@ -652,10 +684,15 @@ def index_evidence(run, output):
 
 def check_evidence(path):
     data = read_json(path)
+    require(all(prefix not in json.dumps(data) for prefix in ('/Users/', '/Volumes/')), 'Private host path in evidence')
     require(data['lockSha256'] == sha(LOCK) and data['corpusManifestSha256'] == CORPUS_HASH, 'Evidence pins changed')
     rows = data['rows']
     require(len(rows) == 641 and {r['id'] for r in rows} == {f'row-{i:04d}' for i in range(1, 642)}, 'Evidence lost corpus rows')
+    require(set(data['counts']) == STAGES, 'Missing aggregate stage')
+    for row in rows:
+        require(set(row['stages']) == STAGES and set(row['stages'].values()) <= STATES, 'Missing/unknown row stage status')
     for stage, counts in data['counts'].items():
+        require(set(counts) == STATES and all(type(n) is int and n >= 0 for n in counts.values()), 'Missing/invalid aggregate state')
         require(sum(counts.values()) == 641 and all(count == sum(r['stages'][stage] == state for r in rows)
                 for state, count in counts.items()), 'False aggregate status')
     require(len(data['historicalRegressions']) == 8, 'Missing historical regression')
@@ -873,8 +910,6 @@ def main():
     p.add_argument('--workers', type=int, default=2)
     p = subs.add_parser('mutations')
     p.add_argument('--run', type=Path, required=True)
-    p = subs.add_parser('corpus-cli')
-    p.add_argument('--run', type=Path, required=True)
     p = subs.add_parser('semantics')
     p.add_argument('--run', type=Path, required=True)
     p = subs.add_parser('verify-oracle')
@@ -897,8 +932,6 @@ def main():
         corpus(args.run, args.workers)
     elif args.command == 'mutations':
         mutations(args.run)
-    elif args.command == 'corpus-cli':
-        corpus_cli(args.run)
     elif args.command == 'semantics':
         semantics(args.run)
     elif args.command == 'verify-oracle':

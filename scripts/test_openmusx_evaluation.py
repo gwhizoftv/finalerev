@@ -116,6 +116,69 @@ class AccountingTests(unittest.TestCase):
             self.assertEqual(len(result), 5)
             self.assertTrue(all(x['status'] == 'blocked' for x in result.values()))
 
+    def test_oracle_container_changes_cannot_pass_equal_xml(self):
+        for change in ('none', 'payload', 'removed', 'order', 'metadata', 'comment', 'compressed'):
+            with self.subTest(change=change), tempfile.TemporaryDirectory() as tmp:
+                run = Path(tmp)
+                directory = run / 'mutations/noop'
+                directory.mkdir(parents=True)
+                xml = PreservationTests.xml
+                (directory / 'expected.xml').write_bytes(xml)
+                original, saved = directory / 'input.musx', directory / 'native.musx'
+                for target in (original, saved):
+                    entries = [('score.dat', b'score'), ('opaque.bin', b'abcde' * 10000)]
+                    if target == saved:
+                        if change == 'payload': entries[1] = ('opaque.bin', b'corrupted')
+                        if change == 'removed': entries.pop()
+                        if change == 'order': entries.reverse()
+                    with zipfile.ZipFile(target, 'w') as archive:
+                        if target == saved and change == 'comment': archive.comment = b'changed'
+                        for name, payload in entries:
+                            info = zipfile.ZipInfo(name)
+                            info.compress_type = zipfile.ZIP_DEFLATED
+                            if target == saved and change == 'metadata': info.comment = b'changed'
+                            archive.writestr(info, payload, compresslevel=1 if target == saved and change == 'compressed' else 9)
+                observation = directory / 'observation.txt'
+                observation.write_text('synthetic observation placeholder')
+                e.write_json(run / 'mutation-result.json', {'cases': {'noop': {'path': str(original)}}})
+                e.write_json(run / 'oracle-observations.json', {'noop': {'saveAs': str(saved),
+                    'screenshots': [str(observation)], 'axStates': [str(observation)], 'controlsPassed': True}})
+                def extract(run, mode, source, target, directory, name):
+                    target.write_bytes(xml)
+                    return {'status': 'passed'}
+                def reference(argv, directory, name):
+                    Path(argv[-1]).write_bytes(xml)
+                    return {'status': 'passed'}
+                with patch.object(e, 'probe', extract), patch.object(e, 'command', reference):
+                    result = e.verify_oracle(run)['noop']
+                self.assertEqual(result['status'], 'passed' if change == 'none' else 'not-proven')
+                self.assertEqual(result['rawDifferenceCount'], 0)
+                self.assertEqual(result['containerDifferenceCount'] == 0, change == 'none')
+
+    def test_evidence_requires_all_stages_states_counts_and_private_path_guard(self):
+        rows = [{'id': f'row-{i:04d}', 'stages': {stage: 'passed' for stage in e.STAGES}} for i in range(1, 642)]
+        valid = {'lockSha256': e.sha(e.LOCK), 'corpusManifestSha256': e.CORPUS_HASH, 'rows': rows,
+                 'counts': {stage: {state: 641 if state == 'passed' else 0 for state in e.STATES} for stage in e.STAGES},
+                 'historicalRegressions': list(range(8)), 'harnessFiles': e.harness_files()}
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'index.json'
+            path.write_text(json.dumps(valid))
+            e.check_evidence(path)
+            for defect in ('stage', 'row', 'unknown', 'state', 'count', 'negative', 'users', 'volumes'):
+                with self.subTest(defect=defect):
+                    broken = copy.deepcopy(valid)
+                    if defect == 'stage':
+                        del broken['counts']['musicxml']
+                        for row in broken['rows']: del row['stages']['musicxml']
+                    elif defect == 'row': del broken['rows'][0]['stages']['musicxml']
+                    elif defect == 'unknown': broken['rows'][0]['stages']['musicxml'] = 'invented'
+                    elif defect == 'state': del broken['counts']['musicxml']['failed']
+                    elif defect == 'count': broken['counts']['musicxml'].update(passed=640, failed=1)
+                    elif defect == 'negative': broken['counts']['musicxml'].update(passed=642, failed=-1)
+                    else: broken['unconstrained'] = '/Users/private/score' if defect == 'users' else '/Volumes/private/score'
+                    path.write_text(json.dumps(broken))
+                    with self.assertRaises(ValueError): e.check_evidence(path)
+
     def test_source_guard_rejects_missing_modified_revision_and_archive(self):
         for failure in ('missing', 'modified', 'revision', 'archive'):
             with self.subTest(failure=failure), tempfile.TemporaryDirectory() as tmp:
