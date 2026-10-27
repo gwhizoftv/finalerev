@@ -50,7 +50,7 @@ and `finalerev-core-tests`.
 `app/document/import/MusxImport.{h,cpp}`. The document and macOS directories
 each have a CMake file, bringing `app/` to nine tracked files. The targets are
 `finalerev-document`, `Fluidic` and `finalerev-document-tests`; the same test
-source and CTest names are retained. The delegate has not yet been split.
+source and CTest names are retained.
 
 **Observed after Stage 2 (issue 60).** The five macOS components now live in
 `finalerev-macos-ui`: `FinaleAppDelegate`, `FCMacDocumentController`,

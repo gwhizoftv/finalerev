@@ -2,6 +2,7 @@
 #import "MusicWindowController.h"
 #import <UniformTypeIdentifiers/UniformTypeIdentifiers.h>
 #include "MusicDocument.h"
+#include <exception>
 #include <utility>
 
 @interface FCMacDocumentController ()

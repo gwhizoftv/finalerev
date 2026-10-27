@@ -319,3 +319,9 @@ bytes and diagnostic displayed. Both disposable score windows were closed,
 and the smoke-test app was quit. Reopen-position behavior was not independently
 verified. These are local results; no new MSVC or coordinator acceptance
 result is claimed, and no GUI automation was added to the test suite.
+
+Revision round 1 adds the explicit `<exception>` include used by the document
+controller and removes the stale Stage 1 delegate sentence from SOURCE-TREE.
+The Debug preset build, all three configured CTests and the hermetic source-tree
+check passed again on 2026-10-27. No runtime logic changed, and the interactive
+checks above were not repeated for this revision.
