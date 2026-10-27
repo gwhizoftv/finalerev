@@ -1,0 +1,14 @@
+{
+  "actionId": "2297e595-d564-4710-b4ed-2157b41c6102",
+  "agent": "codex",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "55e94d9c97d0fafa233e8776b01ce296f4a13bcac17c1da3c481f6f5957e4557",
+  "issue": 46,
+  "issueSessionId": "issue-46:bc2e33d36e63b0af85702bf5eecf5397184266cc",
+  "protocolVersion": 2,
+  "rationale": "Revision a29474c2410f5a653f10d37ba98760f14886534e closes the container and stage-validation defects, binds reviewed native changes to exact evidence, and passes the fresh offline build, focused regressions and required checks while retaining all 641 corpus rows and bounded adoption claims.",
+  "responseSha256": "6091c0b3d53e914bec880cc13926712a02bb8fc2fbc86d4277c3481d86d4605d",
+  "revisionCommitSha": "a29474c2410f5a653f10d37ba98760f14886534e",
+  "round": 1
+}

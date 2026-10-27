@@ -1,0 +1,14 @@
+{
+  "actionId": "d53894c4-280d-49a0-9316-181d05ac0941",
+  "agent": "claude",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "55e94d9c97d0fafa233e8776b01ce296f4a13bcac17c1da3c481f6f5957e4557",
+  "issue": 46,
+  "issueSessionId": "issue-46:bc2e33d36e63b0af85702bf5eecf5397184266cc",
+  "protocolVersion": 2,
+  "rationale": "Revision a29474c2 closes my comparison findings: a fresh offline-build --negative-sources run (codex-run-g0cnz2zv) passed configure/build/CTest with missing, modified and renamed-codec negatives rejected and direct-IP EPERM proof, its pre-run harness hashes match the committed driver, tests, consumer, probe and sandbox, the corpus-cli replay command is removed, and the oracle now checks full container inventories with only per-case ZIP timestamp differences, matching the unchanged control.",
+  "responseSha256": "ba017d3c85d77564d3a1d1ff18da0262b140adbb95db39f34a9cfc9b77741c9c",
+  "revisionCommitSha": "a29474c2410f5a653f10d37ba98760f14886534e",
+  "round": 1
+}

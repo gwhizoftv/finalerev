@@ -1,0 +1,14 @@
+{
+  "actionId": "9b0f5e16-6639-4656-9a4b-61acd82db7a3",
+  "agent": "muse",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "55e94d9c97d0fafa233e8776b01ce296f4a13bcac17c1da3c481f6f5957e4557",
+  "issue": 46,
+  "issueSessionId": "issue-46:bc2e33d36e63b0af85702bf5eecf5397184266cc",
+  "protocolVersion": 2,
+  "rationale": "Revision round 1 closes the identified gaps with a fresh offline-build negative-source run, a renamed-codec source guard, and complete container-inventory comparison, while honestly keeping raw oracle results not-proven separate from the reviewed bounded verdicts.",
+  "responseSha256": "8c3182e3c0adba2445b425b057df7fce8c13b8029ec3d43d44e42787180c7207",
+  "revisionCommitSha": "a29474c2410f5a653f10d37ba98760f14886534e",
+  "round": 1
+}
