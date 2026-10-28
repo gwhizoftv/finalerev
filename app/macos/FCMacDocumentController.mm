@@ -5,6 +5,8 @@
 #include <exception>
 #include <utility>
 
+using finalerev::localization::TextId;
+
 @interface FCMacDocumentController ()
 @property(strong) NSMutableArray<MusicWindowController *> *documents;
 @end
@@ -18,9 +20,9 @@
 }
 - (void)showError:(const std::exception&)error {
     NSAlert *alert = [[NSAlert alloc] init];
-    alert.messageText = @"Could not open the score";
+    alert.messageText = FCText(TextId::OpenErrorTitle);
     alert.informativeText = FCStringWithUTF8(error.what());
-    [alert addButtonWithTitle:@"OK"];
+    [alert addButtonWithTitle:FCText(TextId::ButtonOK)];
     [alert runModal];
 }
 - (void)showDocument:(std::shared_ptr<const finalerev::MusicDocument>)document {
@@ -39,8 +41,8 @@
 - (void)openDocument:(id)sender {
     (void)sender;
     NSOpenPanel *panel = [NSOpenPanel openPanel];
-    panel.title = @"Open Existing Score";
-    panel.prompt = @"Open";
+    panel.title = FCText(TextId::OpenPanelTitle);
+    panel.prompt = FCText(TextId::OpenPanelPrompt);
     panel.canChooseDirectories = NO;
     panel.allowsMultipleSelection = NO;
     panel.allowedContentTypes = @[[UTType typeWithFilenameExtension:@"musx"],
@@ -50,13 +52,13 @@
 - (void)newDocument:(id)sender {
     (void)sender;
     NSAlert *dialog = [[NSAlert alloc] init];
-    dialog.messageText = @"New Score";
-    dialog.informativeText = @"One staff, treble clef, C major, 4/4, and one empty measure.\nCreated in memory; saving is not available yet.";
-    [dialog addButtonWithTitle:@"Create"];
-    [dialog addButtonWithTitle:@"Cancel"];
+    dialog.messageText = FCText(TextId::NewScoreTitle);
+    dialog.informativeText = FCText(TextId::NewScoreDetails);
+    [dialog addButtonWithTitle:FCText(TextId::ButtonCreate)];
+    [dialog addButtonWithTitle:FCText(TextId::ButtonCancel)];
     NSTextField *title = [[NSTextField alloc] initWithFrame:NSMakeRect(0, 0, 300, 26)];
-    title.placeholderString = @"Title (optional)";
-    title.accessibilityLabel = @"Score title";
+    title.placeholderString = FCText(TextId::NewScoreTitlePlaceholder);
+    title.accessibilityLabel = FCText(TextId::NewScoreTitleAccessibility);
     dialog.accessoryView = title;
     dialog.window.initialFirstResponder = title;
     if ([dialog runModal] != NSAlertFirstButtonReturn) return;

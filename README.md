@@ -27,6 +27,8 @@ C++ document core. Open loads `.musx`, `.ftmx`, and legacy `.mus` into memory;
 New creates a one-staff starter score. Document windows show actual imported
 counts and diagnostics. Engraving, editing, playback and saving are not implemented.
 The same headless core tests run on macOS and Windows CI; Windows UI is deferred.
+The app is localized in English, Spanish and Italian. All user-visible strings go
+through the portable catalog under the [localization requirements](docs/LOCALIZATION.md).
 
 The [playback strategy](docs/ROADMAP.md#native-playback-strategy) is **Audio
 Units (AU) on macOS**: Apple's sampler for initial auditioning and planned

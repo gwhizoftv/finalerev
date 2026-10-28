@@ -1,3 +1,4 @@
+add_subdirectory(localization)
 add_subdirectory(document)
 
 if(APPLE)

@@ -1,4 +1,5 @@
 #include "MusicDocument.h"
+#include "Localization.h"
 #include <score_encoder/score_encoder.h>
 #include <zip.h>
 #include <zlib.h>
@@ -6,9 +7,11 @@
 #include <chrono>
 #include <fstream>
 #include <iostream>
+#include <set>
 #include <stdexcept>
 
 using finalerev::MusicDocument;
+namespace l10n = finalerev::localization;
 namespace fs = std::filesystem;
 static void require(bool ok, const char* message) {
     if (!ok) throw std::runtime_error(message);
@@ -29,6 +32,73 @@ struct Scratch {
     Scratch() { require(fs::create_directory(path), "Cannot create test directory"); }
     ~Scratch() { std::error_code error; fs::remove_all(path, error); }
 };
+
+static bool validUtf8(std::string_view text) {
+    for (std::size_t i = 0; i < text.size();) {
+        const auto lead = static_cast<unsigned char>(text[i]);
+        const std::size_t length = lead < 0x80 ? 1 : lead >= 0xC2 && lead < 0xE0 ? 2
+            : lead >= 0xE0 && lead < 0xF0 ? 3 : lead >= 0xF0 && lead < 0xF5 ? 4 : 0;
+        if (length == 0 || i + length > text.size()) return false;
+        std::uint32_t code = length == 1 ? lead : lead & (0x7F >> length);
+        for (std::size_t k = 1; k < length; ++k) {
+            const auto next = static_cast<unsigned char>(text[i + k]);
+            if ((next & 0xC0) != 0x80) return false;
+            code = (code << 6) | (next & 0x3F);
+        }
+        if ((length == 3 && code < 0x800) || (length == 4 && (code < 0x10000 || code > 0x10FFFF))
+            || (code >= 0xD800 && code <= 0xDFFF)) return false;
+        i += length;
+    }
+    return true;
+}
+static std::set<std::string> placeholders(std::string_view text) {
+    std::set<std::string> found;
+    for (std::size_t i = 0; i + 2 < text.size(); ++i)
+        if (text[i] == '{' && text[i + 1] >= '0' && text[i + 1] <= '9' && text[i + 2] == '}')
+            found.emplace(text.substr(i, 3));
+    return found;
+}
+static l10n::Language matched(std::vector<std::string> tags) { return l10n::matchLanguage(tags); }
+
+// Every shipped language covers every ID once, with valid UTF-8 and the English
+// placeholders; core text follows the process language.
+static void localization(const fs::path& missing) {
+    using l10n::Language;
+    using l10n::TextId;
+    std::set<std::string_view> tags;
+    for (auto language : l10n::languages()) {
+        const auto table = l10n::translations(language);
+        for (int id = 0; id < static_cast<int>(TextId::Count); ++id) {
+            const auto count = std::count_if(table.begin(), table.end(),
+                [id](const auto& t) { return static_cast<int>(t.id) == id; });
+            require(count == 1, "Catalog entry missing or duplicated");
+            const auto text = l10n::text(static_cast<TextId>(id), language);
+            require(!text.empty() && validUtf8(text), "Catalog text empty or invalid UTF-8");
+            require(placeholders(text) == placeholders(l10n::text(static_cast<TextId>(id), Language::English)),
+                "Catalog placeholders differ from English");
+        }
+        require(table.size() == static_cast<std::size_t>(TextId::Count), "Catalog has out-of-range entries");
+        require(tags.insert(l10n::languageTag(language)).second, "Duplicate language tag");
+        require(matched({std::string(l10n::languageTag(language))}) == language, "Language tag round trip");
+    }
+    require(matched({"es-MX"}) == Language::Spanish && matched({"it_IT"}) == Language::Italian
+        && matched({"IT-ch"}) == Language::Italian && matched({"ja-JP", "it"}) == Language::Italian,
+        "Supported language matching");
+    require(matched({"zh-Hans-CN"}) == Language::English && matched({"est"}) == Language::English
+        && matched({}) == Language::English, "Unsupported language fallback");
+    require(l10n::format(TextId::MenuQuitApp, {"楽譜"}, Language::Spanish) == "Salir de 楽譜"
+        && l10n::format(TextId::MenuQuitApp, {"楽譜"}, Language::Italian) == "Esci da 楽譜"
+        && l10n::format(TextId::SummaryMeasures, {"7"}, Language::English) == "Measures: 7",
+        "Placeholder formatting");
+
+    l10n::setLanguage(Language::Italian);
+    require(MusicDocument::create()->title() == "Senza titolo", "Localized default title");
+    std::string message;
+    try { MusicDocument::open(missing); } catch (const std::exception& error) { message = error.what(); }
+    require(message == l10n::text(TextId::ErrorCannotRead, Language::Italian), "Localized core error");
+    l10n::setLanguage(Language::English);
+    require(MusicDocument::create()->title() == "Untitled", "English default restored");
+}
 
 // Test-only controlled container using the evaluated upstream codec and ZIP
 // helpers. This is not an application Save API or a committed source score.
@@ -116,7 +186,8 @@ int main(int argc, char** argv) {
         rejects(scratch.path / "missing.musx");
         rejects(scratch.path);
         require(first->summary().measureIds == std::vector<int>{1}, "Failed open changed existing session");
-        std::cout << "PASS: new defaults/identities, controlled MUSX/FTMX, retained source/diagnostics, legacy MUS, invalid input\n";
+        localization(scratch.path / "missing.musx");
+        std::cout << "PASS: new defaults/identities, controlled MUSX/FTMX, retained source/diagnostics, legacy MUS, invalid input, localization\n";
         return 0;
     } catch (const std::exception& error) {
         std::cerr << "FAIL: " << error.what() << '\n';

@@ -1,6 +1,6 @@
 add_library(finalerev-document MusicDocument.cpp import/MusxImport.cpp)
 target_include_directories(finalerev-document PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
-target_link_libraries(finalerev-document PRIVATE musx finale_mus_reader::finale_mus_reader denigma::enigmaxml pugixml)
+target_link_libraries(finalerev-document PRIVATE finalerev-localization musx finale_mus_reader::finale_mus_reader denigma::enigmaxml pugixml)
 if(MSVC)
   target_compile_options(finalerev-document PRIVATE /W4 /utf-8 /bigobj /Zc:__cplusplus /Zc:preprocessor)
   target_compile_definitions(finalerev-document PRIVATE NOMINMAX)
@@ -10,7 +10,11 @@ endif()
 
 if(BUILD_TESTING)
   add_executable(finalerev-document-tests "${PROJECT_SOURCE_DIR}/tests/MusicDocumentTests.cpp")
-  target_link_libraries(finalerev-document-tests PRIVATE finalerev-document denigma_minizip)
+  target_link_libraries(finalerev-document-tests PRIVATE finalerev-document finalerev-localization denigma_minizip)
+  if(MSVC)
+    # The tests compare UTF-8 literals, including non-Western text.
+    target_compile_options(finalerev-document-tests PRIVATE /utf-8)
+  endif()
   target_include_directories(finalerev-document-tests PRIVATE "${FINALEREV_DEPENDENCIES}/src/denigma/src")
   add_test(NAME document-core COMMAND finalerev-document-tests
     "${FINALEREV_DEPENDENCIES}/src/finale_mus_reader/tests/evidence/F2000/F2000-empty.mus")

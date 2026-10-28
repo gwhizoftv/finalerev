@@ -34,7 +34,13 @@ namespace remains `finalerev::integration`; this is a settled Stage 1 choice.
   window; and `ApplicationMenus` builds the menus. Cancel creates no session.
   The document controller is an NSObject over the existing portable session,
   and `Info.plist.in` retains the bundle identity and document types.
-- `app/CMakeLists.txt` adds the document and Apple-only macOS directories.
+- `app/localization/` (`finalerev-localization`, issue 62) holds every
+  user-visible string as a `TextId`, with English, Spanish and Italian UTF-8
+  tables. Both the document core and the macOS UI use it; the macOS UI goes
+  through `FCText`. `Info.plist.in` declares `en`, `es` and `it`, and
+  `es.lproj`/`it.lproj` translate the Finder document kind. See the
+  [localization requirements](LOCALIZATION.md).
+- `app/CMakeLists.txt` adds the localization, document and Apple-only macOS directories.
   `app/document/CMakeLists.txt` owns `finalerev-document` and
   `finalerev-document-tests`; `app/macos/CMakeLists.txt` owns the static
   `finalerev-macos-ui` library and the Fluidic bundle. The bundle directly
@@ -325,3 +331,51 @@ controller and removes the stale Stage 1 delegate sentence from SOURCE-TREE.
 The Debug preset build, all three configured CTests and the hermetic source-tree
 check passed again on 2026-10-27. No runtime logic changed, and the interactive
 checks above were not repeated for this revision.
+
+## Localization validation (issue 62)
+
+On 2026-10-28 these checks passed locally:
+
+- **Build and tests:** `cmake --preset debug`, `cmake --build --preset debug`
+  and `ctest --preset debug --no-tests=error` passed `native-toolchain` and
+  `document-core` (2/2). The optional existing-MUSX test is not configured in
+  this checkout.
+- **Catalog tests:** `document-core` now checks:
+  - every `TextId` appears exactly once per language, as valid UTF-8 with
+    the English placeholders;
+  - language matching, including `es-MX`, `it_IT`, `ja-JP`, `zh-Hans-CN` and
+    the `est` prefix boundary;
+  - `{0}` substitution of `楽譜`;
+  - the Italian default title and Italian core error, then restoring English.
+
+  Removing the `{0}` from the Italian `MenuQuitApp` entry made the test fail
+  with "Catalog placeholders differ from English". The restored file passed
+  again.
+- **`--inspect`:** running it on `F2000-empty.mus` exited 0 with empty
+  stderr. Its stdout was byte-identical to the output that the
+  pre-localization literals produce: one staff, one measure, zero entries,
+  8200 retained bytes and the English import notice.
+- **Bundle:** `plutil -lint` passed for the built `Info.plist` and both
+  `InfoPlist.strings`. The bundle contains `Resources/es.lproj` and
+  `Resources/it.lproj`, and declares `CFBundleDevelopmentRegion` `en` and
+  `CFBundleLocalizations` `en`, `es` and `it`.
+- **Source tree:** `python3 scripts/source_tree.py --write`,
+  `--structure-only` and the full check passed. `CROSSWALK.md` and both TSVs
+  kept their committed blob hashes. `python3 scripts/app-dependencies.py
+  verify` passed, and relative links in the edited guides resolve.
+
+The app was launched with process-only `-AppleLanguages` arguments, and the
+menu bar and welcome window were read through System Events:
+
+- **Spanish:** Archivo, Edición, Salir de Fluidic, and AppKit's own "Salir y
+  cerrar todas las ventanas". The window title is "Te damos la bienvenida a
+  Fluidic".
+- **Italian:** File, Modifica, Esci da Fluidic and "Esci e chiudi tutte le
+  finestre". The window title is "Ti diamo il benvenuto in Fluidic".
+- **Japanese** (unsupported): the English titles.
+- **Welcome window:** in Spanish and Italian the widest element was 305 pt in
+  the 460 pt window.
+
+The New dialog, Open panel, error alert and score window were not checked
+interactively in the translated languages. No MSVC or coordinator acceptance
+result is claimed.
