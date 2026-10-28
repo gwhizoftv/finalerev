@@ -28,6 +28,9 @@ New creates a one-staff starter score. Document windows show actual imported
 counts and diagnostics. Engraving, editing, playback and saving are not implemented.
 The same headless core tests run on macOS and Windows CI; Windows UI is deferred.
 
+User-visible application strings must use the shared English, Spanish and Italian
+catalog; follow the [localization requirements](docs/LOCALIZATION.md) for new text.
+
 The [playback strategy](docs/ROADMAP.md#native-playback-strategy) is **Audio
 Units (AU) on macOS**: Apple's sampler for initial auditioning and planned
 **NotePerformer** integration for expressive performance. NotePerformer

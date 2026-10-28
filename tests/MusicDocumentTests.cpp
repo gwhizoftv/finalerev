@@ -1,11 +1,14 @@
 #include "MusicDocument.h"
+#include "Localization.h"
 #include <score_encoder/score_encoder.h>
 #include <zip.h>
 #include <zlib.h>
 #include <algorithm>
+#include <array>
 #include <chrono>
 #include <fstream>
 #include <iostream>
+#include <set>
 #include <stdexcept>
 
 using finalerev::MusicDocument;
@@ -51,6 +54,98 @@ static void container(const fs::path& path, const std::string& xml) {
     require(zipWriteInFileInZip(zip, encoded.data(), static_cast<unsigned>(encoded.size())) == ZIP_OK, "ZIP write");
     require(zipCloseFileInZip(zip) == ZIP_OK, "ZIP close member");
     require(zipClose(zip, nullptr) == ZIP_OK, "ZIP close");
+}
+
+static void localization(const fs::path& missing) {
+    using namespace finalerev::localization;
+    const auto validUTF8 = [](std::string_view value) {
+        for (std::size_t i = 0; i < value.size();) {
+            auto codepoint = static_cast<unsigned char>(value[i++]);
+            if (codepoint < 0x80) continue;
+            unsigned remaining;
+            unsigned minimum;
+            std::uint32_t decoded;
+            if (codepoint >= 0xc2 && codepoint <= 0xdf) {
+                remaining = 1; minimum = 0x80; decoded = codepoint & 0x1f;
+            } else if (codepoint >= 0xe0 && codepoint <= 0xef) {
+                remaining = 2; minimum = 0x800; decoded = codepoint & 0x0f;
+            } else if (codepoint >= 0xf0 && codepoint <= 0xf4) {
+                remaining = 3; minimum = 0x10000; decoded = codepoint & 0x07;
+            } else return false;
+            if (value.size() - i < remaining) return false;
+            while (remaining--) {
+                const auto next = static_cast<unsigned char>(value[i++]);
+                if ((next & 0xc0) != 0x80) return false;
+                decoded = (decoded << 6) | (next & 0x3f);
+            }
+            if (decoded < minimum || decoded > 0x10ffff ||
+                (decoded >= 0xd800 && decoded <= 0xdfff)) return false;
+        }
+        return true;
+    };
+    require(validUTF8("楽譜 中文 𝄞"), "Valid Unicode rejected");
+    for (const auto bad : {"\xc0\xaf", "\xe0\x80\x80", "\xed\xa0\x80", "\xf4\x90\x80\x80", "\xe3\x81", "\x80"})
+        require(!validUTF8(bad), "Invalid UTF-8 accepted by catalog validator");
+    const auto placeholders = [](std::string_view value) {
+        std::set<char> result;
+        for (std::size_t i = 0; i < value.size(); ++i) {
+            if (value[i] == '{') {
+                require(i + 2 < value.size() && value[i + 1] >= '0' && value[i + 1] <= '9' &&
+                        value[i + 2] == '}', "Malformed catalog placeholder");
+                result.insert(value[i + 1]);
+                i += 2;
+            } else require(value[i] != '}', "Unmatched catalog brace");
+        }
+        return result;
+    };
+    require(!languages().empty() && languages().front() == Language::English, "Missing source language");
+    std::set<std::string_view> tags;
+    for (const auto language : languages()) {
+        const auto tag = languageTag(language);
+        require(!tag.empty() && tags.insert(tag).second, "Duplicate/empty language tag");
+        const std::vector<std::string> preference{std::string(tag)};
+        require(matchLanguage(preference) == language, "Supported language cannot be selected");
+        std::array<unsigned, static_cast<std::size_t>(TextId::Count)> seen{};
+        for (const auto& entry : translations(language)) {
+            const auto id = static_cast<std::size_t>(entry.id);
+            require(id < seen.size(), "Catalog ID out of range");
+            require(++seen[id] == 1, "Duplicate catalog ID");
+            require(!entry.text.empty() && validUTF8(entry.text), "Empty or invalid UTF-8 translation");
+            require(placeholders(entry.text) == placeholders(text(entry.id, Language::English)),
+                    "Translated placeholders differ from English");
+        }
+        require(std::all_of(seen.begin(), seen.end(), [](auto n) { return n == 1; }), "Incomplete language catalog");
+    }
+    const auto matches = [](std::initializer_list<std::string> tags, Language expected) {
+        require(matchLanguage(std::span<const std::string>(tags.begin(), tags.size())) == expected,
+                "Preferred language matching/fallback");
+    };
+    matches({"es-MX"}, Language::Spanish);
+    matches({"it_IT"}, Language::Italian);
+    matches({"IT-ch"}, Language::Italian);
+    matches({"ja-JP", "it"}, Language::Italian);
+    matches({"it", "es"}, Language::Italian);
+    matches({"zh-Hans-CN"}, Language::English);
+    matches({"est"}, Language::English);
+    matches({}, Language::English);
+    require(format(TextId::MenuQuitApp, {"楽譜"}, Language::Spanish) == "Salir de 楽譜", "Spanish CJK formatting");
+    require(format(TextId::MenuQuitApp, {"楽譜"}, Language::Italian) == "Esci da 楽譜", "Italian CJK formatting");
+    require(format(TextId::SummaryMeasures, {"7"}, Language::English) == "Measures: 7", "English count formatting");
+    require(format(TextId::MenuQuitApp, {"{0} 中文 𝄞"}, Language::Spanish) == "Salir de {0} 中文 𝄞",
+            "Formatting changed argument bytes");
+    require(format(TextId::MenuQuitApp, {}, Language::English) == "Quit {0}", "Missing argument changed template");
+
+    setLanguage(Language::Italian);
+    require(MusicDocument::create()->title() == "Senza titolo", "Localized default document title");
+    bool rejected = false;
+    try { MusicDocument::open(missing); }
+    catch (const std::runtime_error& error) {
+        rejected = true;
+        require(error.what() == text(TextId::ErrorCannotRead, Language::Italian), "Localized core error");
+    }
+    require(rejected, "Missing score accepted during localization check");
+    setLanguage(Language::English);
+    require(MusicDocument::create()->title() == "Untitled", "English default was not restored");
 }
 
 int main(int argc, char** argv) {
@@ -116,7 +211,8 @@ int main(int argc, char** argv) {
         rejects(scratch.path / "missing.musx");
         rejects(scratch.path);
         require(first->summary().measureIds == std::vector<int>{1}, "Failed open changed existing session");
-        std::cout << "PASS: new defaults/identities, controlled MUSX/FTMX, retained source/diagnostics, legacy MUS, invalid input\n";
+        localization(scratch.path / "missing.musx");
+        std::cout << "PASS: new defaults/identities, controlled MUSX/FTMX, retained source/diagnostics, legacy MUS, invalid input, localization\n";
         return 0;
     } catch (const std::exception& error) {
         std::cerr << "FAIL: " << error.what() << '\n';

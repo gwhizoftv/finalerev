@@ -14,6 +14,39 @@ the reader does not provide original EnigmaXML for a legacy binary. Successful
 import is not a claim that every feature is understood. The UI presents that
 limit and the diagnostics. No save, editor, engraving or playback is provided.
 
+## Localization validation (issue 62)
+
+On 2026-10-28, the Debug configure/build and focused
+`ctest --preset debug --no-tests=error -R '^document-core$'` passed. The existing
+test now checks all 39 IDs in English, Spanish and Italian for completeness,
+UTF-8 validity and placeholder parity, preferred-language matching/fallback,
+Japanese/Chinese/supplementary-character argument preservation, and localized
+core titles/errors. The initial sandboxed configure could not write mx's declared
+generated `PathRoot.h`; the authorized configure retry succeeded, and
+`python3 scripts/app-dependencies.py verify` passed after the build.
+
+Source-tree regeneration preserved `CROSSWALK.md` and both TSV inventories byte
+for byte, and `python3 scripts/source_tree.py --structure-only` passed. `plutil
+-lint` accepted the built bundle plist and both localized document-kind tables;
+the built bundle declares `en`, `es` and `it` with development region `en`.
+The licensed `F2000-empty.mus` `--inspect` exit code, stdout and stderr exactly
+matched the pre-change binary, including its English import notice.
+
+Interactive Computer Use checks launched this build with process-only
+`-AppleLanguages '(es)'`, `'(it)'` and `'(ja)'` arguments. Spanish and Italian
+menus, welcome text, New instructions/buttons/accessibility labels and Open
+panels were translated. The welcome windows fit their current text. Creating
+the title `楽譜 中文 𝄞` in Spanish preserved and displayed it; creating an unnamed
+score in Italian produced `Senza titolo` and an Italian summary. The Japanese
+language preference displayed the English fallback. Disposable windows were
+closed and the test instances quit; no persistent language preference was
+changed. Pasted Unicode input was checked, not an IME composition sequence.
+
+These are local macOS results, not new MSVC or coordinator acceptance results.
+The existing Windows CI job includes the portable localization checks through
+`document-core`. Initial translation review and the other limits are recorded in
+[LOCALIZATION.md](LOCALIZATION.md).
+
 ## Source boundaries
 
 Issue 58 names the app Fluidic and completes the Stage 1 document move.
@@ -27,6 +60,12 @@ namespace remains `finalerev::integration`; this is a settled Stage 1 choice.
 - `app/document/import/MusxImport.{h,cpp}` confines the pinned parser/reader APIs,
   starter construction and summary extraction. Global musxdom logger capture
   is serialized and restored after both success and failure.
+- `app/localization/` owns the shared English, Spanish and Italian UTF-8 text
+  catalogs, language matching and positional formatting. The macOS delegate
+  selects the bundle's preferred language before creating menus. `FCText` uses
+  the existing UTF-8 bridge, and `Info.plist.in` plus the `.lproj/InfoPlist.strings`
+  resources declare the supported languages and localize document-kind metadata.
+  The [localization requirements](LOCALIZATION.md) govern new user-visible text.
 - `app/macos/main.mm` owns the application entry point and `--inspect` path.
   `FinaleAppDelegate` handles lifecycle callbacks; `FCMacDocumentController`
   owns native panels and score-window controllers; `MusicWindowController`

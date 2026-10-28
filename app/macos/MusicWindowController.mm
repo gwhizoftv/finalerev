@@ -3,8 +3,18 @@
 #include <sstream>
 #include <utility>
 
+using finalerev::localization::TextId;
+namespace localization = finalerev::localization;
+
 NSString *FCStringWithUTF8(const std::string& value) {
-    return [[NSString alloc] initWithBytes:value.data() length:value.size() encoding:NSUTF8StringEncoding] ?: @"Invalid text encoding";
+    NSString *result = [[NSString alloc] initWithBytes:value.data() length:value.size() encoding:NSUTF8StringEncoding];
+    if (result) return result;
+    const auto fallback = localization::text(TextId::InvalidTextEncoding);
+    return [[NSString alloc] initWithBytes:fallback.data() length:fallback.size() encoding:NSUTF8StringEncoding];
+}
+
+NSString *FCText(TextId id, std::initializer_list<std::string_view> args) {
+    return FCStringWithUTF8(localization::format(id, args));
 }
 
 @implementation MusicWindowController {
@@ -22,15 +32,16 @@ NSString *FCStringWithUTF8(const std::string& value) {
         const auto& summary = _document->summary();
         std::ostringstream description;
         description << _document->title() << "\n\n"
-            << "Score staves: " << summary.staffIds.size() << "\nMeasures: " << summary.measureIds.size()
-            << "\nEntries: " << summary.entryIds.size() << "\n\n";
+            << localization::format(TextId::SummaryStaves, {std::to_string(summary.staffIds.size())}) << "\n"
+            << localization::format(TextId::SummaryMeasures, {std::to_string(summary.measureIds.size())}) << "\n"
+            << localization::format(TextId::SummaryEntries, {std::to_string(summary.entryIds.size())}) << "\n\n";
         if (_document->isNew()) {
-            description << "Untitled in-memory document\nOne staff · Treble clef · C major · 4/4\nOne empty measure\n\nSaving is not available in this version.\n";
+            description << localization::text(TextId::SummaryNewDocument) << "\n";
         } else {
-            description << "Loaded in memory\nOriginal source retained: " << _document->originalBytes().size() << " bytes\n";
+            description << localization::format(TextId::SummaryLoaded, {std::to_string(_document->originalBytes().size())}) << "\n";
         }
         if (!_document->diagnostics().empty()) {
-            description << "\nImport notes\n";
+            description << "\n" << localization::text(TextId::SummaryImportNotes) << "\n";
             for (const auto& diagnostic : _document->diagnostics()) description << diagnostic << "\n";
         }
         NSScrollView *scroll = [[NSScrollView alloc] initWithFrame:window.contentView.bounds];
