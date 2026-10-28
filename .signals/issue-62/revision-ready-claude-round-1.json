@@ -4,26 +4,11 @@
   "issueSessionId": "issue-62:c2e67f9a2a79879239e1ab02e6bf99dd2f89f006",
   "agent": "claude",
   "inputSetHash": "ec33ee9b25a609fdc11f07ac31d42645b2b41b3a8fdf56969d1c3a7abd9d6c58",
-  "artifact": "plan-amendment-request",
-  "actionId": "53cd44cf-d00d-4075-87c2-acef11e4fcaf",
-  "scopeHash": "462d6a7a6edda08f5cc14b638486f155c9a29dce02ebe8b4a00209215a9af764",
-  "explanation": "The owner directed this revision to replace the plan's custom catalog with ICU4C, the internationalization library the issue's non-Western-script goal calls for. The selected plan rejected ICU, so its map omits the build integration a pinned ICU source needs. Without these files ICU is either unbuilt or taken from an unverified host install, and the existing dependency test fails once cmake/dependencies.json pins ICU. The revision's own .github/workflows/core.yml change (an extra relocated-executable CI step) is not needed and is withdrawn: the existing CI job already builds ICU and runs document-core on macOS and Windows.",
-  "additionalPaths": [
-    {
-      "path": "cmake/ICU.cmake",
-      "reason": "Defines the ICU::uc, ICU::i18n and ICU::data imported targets from the verified source pin (static on macOS, x64 DLLs on Windows), the build step that produces them and the genrb/pkgdata/genccode tools that compile the resource bundles. Without it finalerev-localization has no ICU to link."
-    },
-    {
-      "path": "cmake/AppDependencies.cmake",
-      "reason": "One added include of cmake/ICU.cmake after source verification, so ICU targets come from the verified pin like every other application dependency, without a network or host lookup."
-    },
-    {
-      "path": "scripts/build_icu.py",
-      "reason": "ICU4C builds with autotools on macOS and MSBuild on Windows, not CMake. This adapter runs that build offline into the build tree and refuses to write into the verified source tree, which keeps app-dependencies verify passing after the build."
-    },
-    {
-      "path": "scripts/test_app_dependencies.py",
-      "reason": "Its existing test asserts that the application lock has exactly as many sources as the historical lock, so it fails once cmake/dependencies.json adds ICU. The change pins the ICU entry and SHA-256, and adds a test that build_icu.py refuses to build inside verified sources."
-    }
+  "artifact": "revision-ready",
+  "round": 1,
+  "revisedBranchHead": "98053c53c1606bf58528c6e85f4dc9e9b757457f",
+  "scopeHash": "4f7e8bd35edd6f3c118653b2a30d0094c2caf236f767b10a6508c73c2a7913fe",
+  "basedOn": [
+    "5d146ebadc750731ce9baf0abd26ae04e5033fed"
   ]
 }
