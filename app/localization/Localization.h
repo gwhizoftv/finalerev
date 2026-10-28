@@ -60,8 +60,11 @@ struct Translation {
 
 std::span<const Language> languages();
 std::string_view languageTag(Language language);
-// BCP 47 tags in preference order; '_' and case are accepted. A supported tag
-// matches itself or any longer tag it prefixes ("es" matches "es-MX").
+// BCP 47 tags compare ignoring ASCII case and '_' versus '-'. A supported tag
+// matches itself or any longer tag it prefixes on a subtag boundary, so "es"
+// matches "es-MX" and "zh-Hans" matches "zh_hans_CN"; "es" does not match "est".
+bool tagMatches(std::string_view preferred, std::string_view supported);
+// The first preferred tag matching a supported language wins; English otherwise.
 Language matchLanguage(std::span<const std::string> preferredTags);
 // Process-wide language, set once by the platform at launch.
 void setLanguage(Language language);

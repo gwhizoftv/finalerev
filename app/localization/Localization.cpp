@@ -32,14 +32,16 @@ std::string_view languageTag(Language language) {
     return "en";
 }
 
+bool tagMatches(std::string_view preferred, std::string_view supported) {
+    const auto tag = normalized(preferred);
+    const auto prefix = normalized(supported);
+    return tag == prefix || (tag.size() > prefix.size() && tag.starts_with(prefix) && tag[prefix.size()] == '-');
+}
+
 Language matchLanguage(std::span<const std::string> preferredTags) {
     for (const auto& preferred : preferredTags) {
-        const auto tag = normalized(preferred);
-        for (const auto& info : languageInfo) {
-            if (tag == info.tag || (tag.size() > info.tag.size() && tag.starts_with(info.tag)
-                    && tag[info.tag.size()] == '-'))
-                return info.language;
-        }
+        for (const auto& info : languageInfo)
+            if (tagMatches(preferred, info.tag)) return info.language;
     }
     return Language::English;
 }

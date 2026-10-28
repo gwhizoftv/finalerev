@@ -377,5 +377,53 @@ menu bar and welcome window were read through System Events:
   the 460 pt window.
 
 The New dialog, Open panel, error alert and score window were not checked
-interactively in the translated languages. No MSVC or coordinator acceptance
-result is claimed.
+interactively in the translated languages in this first pass; revision round 1
+below covers them. No MSVC or coordinator acceptance result is claimed.
+
+Revision round 1 made three changes:
+
+- **Language matching:** `tagMatches` normalizes the supported tag as well as
+  the preferred one, so a future script-qualified tag such as `zh-Hans`
+  matches `zh-Hans`, `zh-Hans-CN` and `ZH_hans_cn`.
+- **Catalog checks:** the test reads each raw table entry, so the English
+  fallback can no longer hide an empty translation. It also rejects stray or
+  malformed braces and self-tests its UTF-8 validator against six invalid
+  sequences.
+- **More test cases:** preference order between two supported languages,
+  that substituted `{0}` text is not expanded again, and that a missing
+  argument leaves the template intact.
+
+On 2026-10-28 these checks passed:
+
+- **Build and tests:** the Debug build and both CTests (2/2).
+- **Mutation checks:** each change below made `document-core` fail with the
+  message shown; each file was restored and the tests passed again.
+  - an empty Italian `MenuNew` entry: "Catalog text empty or invalid UTF-8";
+  - a stray `}` in Italian `MenuQuitApp`: "Unmatched catalog brace";
+  - the old matcher that normalized only the preferred tag: "Script tag
+    matching".
+
+The app was again launched with process-only `-AppleLanguages`, and its
+windows were read through System Events:
+
+- **Spanish:**
+  - the New dialog ("Nueva partitura", its details, Cancelar/Crear,
+    placeholder "Título (opcional)", accessibility label "Título de la
+    partitura");
+  - the new score window ("Sin título" with the Spanish summary);
+  - the Open panel title "Abrir partitura existente";
+  - opening a malformed file gave the alert "No se ha podido abrir la
+    partitura" with Aceptar.
+
+  A one-time screen capture showed the Open panel's Cancelar/Abrir buttons
+  and Spanish sidebar. It was deleted right away, because it also captured
+  unrelated windows.
+- **Italian:**
+  - the New dialog (Annulla/Crea, "Titolo (facoltativo)", "Titolo della
+    partitura");
+  - the score window ("Senza titolo" with the Italian summary);
+  - the Open panel title "Apri partitura esistente";
+  - the error alert "Impossibile aprire la partitura" with OK.
+
+The Open panel's own buttons in Italian were not read, because AppKit draws
+them out of process.

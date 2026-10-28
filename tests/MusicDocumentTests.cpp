@@ -51,11 +51,19 @@ static bool validUtf8(std::string_view text) {
     }
     return true;
 }
+// Braces may appear only as {0}..{9}; anything else is a malformed placeholder.
 static std::set<std::string> placeholders(std::string_view text) {
     std::set<std::string> found;
-    for (std::size_t i = 0; i + 2 < text.size(); ++i)
-        if (text[i] == '{' && text[i + 1] >= '0' && text[i + 1] <= '9' && text[i + 2] == '}')
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == '{') {
+            require(i + 2 < text.size() && text[i + 1] >= '0' && text[i + 1] <= '9' && text[i + 2] == '}',
+                "Malformed catalog placeholder");
             found.emplace(text.substr(i, 3));
+            i += 2;
+        } else {
+            require(text[i] != '}', "Unmatched catalog brace");
+        }
+    }
     return found;
 }
 static l10n::Language matched(std::vector<std::string> tags) { return l10n::matchLanguage(tags); }
@@ -65,6 +73,9 @@ static l10n::Language matched(std::vector<std::string> tags) { return l10n::matc
 static void localization(const fs::path& missing) {
     using l10n::Language;
     using l10n::TextId;
+    require(validUtf8("楽譜 中文 𝄞"), "UTF-8 validator rejects valid text");
+    for (const auto bad : {"\xC0\xAF", "\xE0\x80\x80", "\xED\xA0\x80", "\xF4\x90\x80\x80", "\xE3\x81", "\x80"})
+        require(!validUtf8(bad), "UTF-8 validator accepts invalid text");
     std::set<std::string_view> tags;
     for (auto language : l10n::languages()) {
         const auto table = l10n::translations(language);
@@ -72,9 +83,11 @@ static void localization(const fs::path& missing) {
             const auto count = std::count_if(table.begin(), table.end(),
                 [id](const auto& t) { return static_cast<int>(t.id) == id; });
             require(count == 1, "Catalog entry missing or duplicated");
-            const auto text = l10n::text(static_cast<TextId>(id), language);
-            require(!text.empty() && validUtf8(text), "Catalog text empty or invalid UTF-8");
-            require(placeholders(text) == placeholders(l10n::text(static_cast<TextId>(id), Language::English)),
+            // Check the table entry itself; text() would hide a gap behind English.
+            const auto entry = std::find_if(table.begin(), table.end(),
+                [id](const auto& t) { return static_cast<int>(t.id) == id; });
+            require(!entry->text.empty() && validUtf8(entry->text), "Catalog text empty or invalid UTF-8");
+            require(placeholders(entry->text) == placeholders(l10n::text(entry->id, Language::English)),
                 "Catalog placeholders differ from English");
         }
         require(table.size() == static_cast<std::size_t>(TextId::Count), "Catalog has out-of-range entries");
@@ -84,11 +97,19 @@ static void localization(const fs::path& missing) {
     require(matched({"es-MX"}) == Language::Spanish && matched({"it_IT"}) == Language::Italian
         && matched({"IT-ch"}) == Language::Italian && matched({"ja-JP", "it"}) == Language::Italian,
         "Supported language matching");
+    require(matched({"it", "es"}) == Language::Italian && matched({"es", "it"}) == Language::Spanish,
+        "Preference order");
     require(matched({"zh-Hans-CN"}) == Language::English && matched({"est"}) == Language::English
         && matched({}) == Language::English, "Unsupported language fallback");
+    // Script-qualified tags, as a later Chinese table would register them.
+    require(l10n::tagMatches("zh-Hans", "zh-Hans") && l10n::tagMatches("zh-Hans-CN", "zh-Hans")
+        && l10n::tagMatches("ZH_hans_cn", "zh-Hans") && !l10n::tagMatches("zh-Hant-TW", "zh-Hans")
+        && !l10n::tagMatches("zh", "zh-Hans") && !l10n::tagMatches("est", "es"), "Script tag matching");
     require(l10n::format(TextId::MenuQuitApp, {"楽譜"}, Language::Spanish) == "Salir de 楽譜"
         && l10n::format(TextId::MenuQuitApp, {"楽譜"}, Language::Italian) == "Esci da 楽譜"
-        && l10n::format(TextId::SummaryMeasures, {"7"}, Language::English) == "Measures: 7",
+        && l10n::format(TextId::SummaryMeasures, {"7"}, Language::English) == "Measures: 7"
+        && l10n::format(TextId::MenuQuitApp, {"{0} 中文 𝄞"}, Language::Spanish) == "Salir de {0} 中文 𝄞"
+        && l10n::format(TextId::MenuQuitApp, {}, Language::English) == "Quit {0}",
         "Placeholder formatting");
 
     l10n::setLanguage(Language::Italian);

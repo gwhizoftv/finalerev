@@ -62,8 +62,10 @@ That list honors the per-app language setting in System Settings and returns
 `it`, so AppKit also translates its own panels and menu items. The language
 is fixed for the session; changing it takes effect at the next launch.
 
-A supported tag matches itself or any longer tag it prefixes: `es` matches
-`es-MX`. A later Windows UI passes `GetUserPreferredUILanguages` to the same
+`tagMatches` compares tags ignoring ASCII case and treating `_` as `-`, on
+both sides. A supported tag matches itself or any longer tag it prefixes at a
+subtag boundary: `es` matches `es-MX` but not `est`, and a future `zh-Hans`
+matches `zh_hans_CN` but not `zh-Hant-TW`. A later Windows UI passes `GetUserPreferredUILanguages` to the same
 `matchLanguage`.
 
 ## Adding a language
@@ -78,8 +80,9 @@ A supported tag matches itself or any longer tag it prefixes: `es` matches
    `python3 scripts/source_tree.py --write`.
 
 The existing `document-core` test checks the new table on macOS and Windows
-CI. It requires every ID exactly once, valid UTF-8 and the English
-placeholders. Add Chinese as `zh-Hans` and/or `zh-Hant`; prefix matching
+CI. It requires every ID exactly once, with a non-empty table entry (the
+English fallback does not count), valid UTF-8, well-formed `{N}` braces and
+the English placeholders. Add Chinese as `zh-Hans` and/or `zh-Hant`; prefix matching
 handles region tags such as `zh-Hans-CN`.
 
 ## Checking a language and review
