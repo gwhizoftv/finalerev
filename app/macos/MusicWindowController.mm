@@ -1,10 +1,17 @@
 #import "MusicWindowController.h"
 #include "MusicDocument.h"
-#include <sstream>
+#include <string>
 #include <utility>
 
 NSString *FCStringWithUTF8(const std::string& value) {
-    return [[NSString alloc] initWithBytes:value.data() length:value.size() encoding:NSUTF8StringEncoding] ?: @"Invalid text encoding";
+    NSString *converted = [[NSString alloc] initWithBytes:value.data() length:value.size() encoding:NSUTF8StringEncoding];
+    if (converted) return converted;
+    const std::string_view fallback = finalerev::localization::text(finalerev::localization::TextId::InvalidTextEncoding);
+    return [[NSString alloc] initWithBytes:fallback.data() length:fallback.size() encoding:NSUTF8StringEncoding] ?: @"";
+}
+
+NSString *FCText(finalerev::localization::TextId id, std::initializer_list<std::string_view> args) {
+    return FCStringWithUTF8(finalerev::localization::format(id, args));
 }
 
 @implementation MusicWindowController {
@@ -20,18 +27,19 @@ NSString *FCStringWithUTF8(const std::string& value) {
         window.delegate = self;
         if (!_document->isNew()) window.representedURL = [NSURL fileURLWithPath:FCStringWithUTF8(_document->sourcePath().string())];
         const auto& summary = _document->summary();
-        std::ostringstream description;
-        description << _document->title() << "\n\n"
-            << "Score staves: " << summary.staffIds.size() << "\nMeasures: " << summary.measureIds.size()
-            << "\nEntries: " << summary.entryIds.size() << "\n\n";
+        using finalerev::localization::TextId;
+        std::string description = _document->title() + "\n\n"
+            + finalerev::localization::format(TextId::SummaryStaves, {std::to_string(summary.staffIds.size())}) + "\n"
+            + finalerev::localization::format(TextId::SummaryMeasures, {std::to_string(summary.measureIds.size())}) + "\n"
+            + finalerev::localization::format(TextId::SummaryEntries, {std::to_string(summary.entryIds.size())}) + "\n\n";
         if (_document->isNew()) {
-            description << "Untitled in-memory document\nOne staff · Treble clef · C major · 4/4\nOne empty measure\n\nSaving is not available in this version.\n";
+            description += std::string(finalerev::localization::text(TextId::SummaryNewDocument)) + "\n";
         } else {
-            description << "Loaded in memory\nOriginal source retained: " << _document->originalBytes().size() << " bytes\n";
+            description += finalerev::localization::format(TextId::SummaryLoaded, {std::to_string(_document->originalBytes().size())}) + "\n";
         }
         if (!_document->diagnostics().empty()) {
-            description << "\nImport notes\n";
-            for (const auto& diagnostic : _document->diagnostics()) description << diagnostic << "\n";
+            description += "\n" + std::string(finalerev::localization::text(TextId::SummaryImportNotes)) + "\n";
+            for (const auto& diagnostic : _document->diagnostics()) description += diagnostic + "\n";
         }
         NSScrollView *scroll = [[NSScrollView alloc] initWithFrame:window.contentView.bounds];
         scroll.autoresizingMask = NSViewWidthSizable | NSViewHeightSizable;
@@ -40,7 +48,7 @@ NSString *FCStringWithUTF8(const std::string& value) {
         body.editable = NO;
         body.font = [NSFont systemFontOfSize:16];
         body.textContainerInset = NSMakeSize(24, 24);
-        body.string = FCStringWithUTF8(description.str());
+        body.string = FCStringWithUTF8(description);
         body.autoresizingMask = NSViewWidthSizable;
         body.verticallyResizable = YES;
         body.textContainer.widthTracksTextView = YES;

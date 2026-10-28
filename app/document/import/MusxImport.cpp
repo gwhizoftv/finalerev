@@ -8,6 +8,7 @@
 #include <finale_mus_reader/reader.h>
 #include <denigma/formats/enigmaxml.h>
 #include "MusxImport.h"
+#include "Localization.h"
 #include <algorithm>
 #include <mutex>
 #include <sstream>
@@ -57,7 +58,7 @@ void finish(Loaded& loaded, DocumentPtr doc) {
     std::sort(summary.measureIds.begin(), summary.measureIds.end());
     std::sort(summary.entryIds.begin(), summary.entryIds.end());
     if (summary.staffIds.empty() || summary.measureIds.empty())
-        throw std::runtime_error("This file does not contain a score with staves and measures.");
+        throw std::runtime_error(std::string(localization::text(localization::TextId::ErrorNoStavesOrMeasures)));
     auto staff = doc->getOthers()->get<others::Staff>(SCORE_PARTID, summary.staffIds.front());
     auto measure = doc->getOthers()->get<others::Measure>(SCORE_PARTID, summary.measureIds.front());
     summary.firstClef = staff->defaultClef;
@@ -71,7 +72,7 @@ DocumentPtr parse(const std::string& xml) {
     pugi::xml_document check;
     if (!check.load_buffer(xml.data(), xml.size()) ||
         std::string_view(check.document_element().name()) != "finale")
-        throw std::runtime_error("The score does not contain valid Finale EnigmaXML.");
+        throw std::runtime_error(std::string(localization::text(localization::TextId::ErrorInvalidEnigmaXml)));
     return musx::factory::DocumentFactory::create<Parser>(xml);
 }
 }
@@ -88,13 +89,13 @@ Loaded import(std::span<const std::uint8_t> bytes, const std::filesystem::path& 
             options.common.logCallback = [&](auto, auto message) { loaded.diagnostics.emplace_back(message); };
             auto result = denigma::formats::enigmaxml::MusxToEnigmaXmlConverter().convert(input, xml, options);
             for (const auto& diagnostic : result.diagnostics()) loaded.diagnostics.push_back(diagnostic.message);
-            if (!result) throw std::runtime_error("MUSX/FTMX archive extraction failed.");
+            if (!result) throw std::runtime_error(std::string(localization::text(localization::TextId::ErrorArchiveExtraction)));
             loaded.xml = xml.str();
             finish(loaded, parse(loaded.xml));
         } else {
             auto recognition = finale_mus_reader::recognize(bytes);
             if (recognition.verdict != finale_mus_reader::MusRecognition::Candidate)
-                throw std::runtime_error("Not a supported Finale score, or the file is damaged. " + std::string(recognition.detail));
+                throw std::runtime_error(localization::format(localization::TextId::ErrorUnsupportedScore, {std::string_view(std::string(recognition.detail))}));
             finale_mus_reader::ImportOptions options;
             options.sourcePath = path;
             finish(loaded, finale_mus_reader::Reader::read<Parser>(bytes, {}, options));
@@ -105,7 +106,7 @@ Loaded import(std::span<const std::uint8_t> bytes, const std::filesystem::path& 
         throw std::runtime_error(message);
     }
     loaded.diagnostics.insert(loaded.diagnostics.begin(),
-        "Import is read-only and may not interpret every Finale feature. Original bytes are retained; saving is not available.");
+        std::string(localization::text(localization::TextId::ImportReadOnlyNotice)));
     return loaded;
 }
 

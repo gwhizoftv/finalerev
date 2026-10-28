@@ -1,5 +1,6 @@
 #import "FinaleLaunchDialog.h"
 #import "FCMacDocumentController.h"
+#import "MusicWindowController.h"
 
 @implementation FinaleLaunchDialog
 - (instancetype)initWithDocumentController:(FCMacDocumentController *)controller {
@@ -8,12 +9,12 @@
         backing:NSBackingStoreBuffered defer:NO];
     if ((self = [super initWithWindow:window])) {
         window.releasedWhenClosed = NO;
-        window.title = @"Welcome to Fluidic";
+        window.title = FCText(finalerev::localization::TextId::WelcomeWindowTitle, {"Fluidic"});
         NSTextField *heading = [NSTextField labelWithString:@"Fluidic"];
         heading.font = [NSFont boldSystemFontOfSize:28];
-        NSTextField *subtitle = [NSTextField labelWithString:@"Open a Finale score or start a new one."];
-        NSButton *open = [NSButton buttonWithTitle:@"Open Existing Score…" target:controller action:@selector(openDocument:)];
-        NSButton *create = [NSButton buttonWithTitle:@"New Score…" target:controller action:@selector(newDocument:)];
+        NSTextField *subtitle = [NSTextField labelWithString:FCText(finalerev::localization::TextId::WelcomePrompt)];
+        NSButton *open = [NSButton buttonWithTitle:FCText(finalerev::localization::TextId::WelcomeOpenButton) target:controller action:@selector(openDocument:)];
+        NSButton *create = [NSButton buttonWithTitle:FCText(finalerev::localization::TextId::WelcomeNewButton) target:controller action:@selector(newDocument:)];
         NSStackView *stack = [NSStackView stackViewWithViews:@[heading, subtitle, open, create]];
         stack.orientation = NSUserInterfaceLayoutOrientationVertical;
         stack.spacing = 16;

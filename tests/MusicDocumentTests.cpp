@@ -1,4 +1,5 @@
 #include "MusicDocument.h"
+#include "Localization.h"
 #include <score_encoder/score_encoder.h>
 #include <zip.h>
 #include <zlib.h>
@@ -51,6 +52,81 @@ static void container(const fs::path& path, const std::string& xml) {
     require(zipWriteInFileInZip(zip, encoded.data(), static_cast<unsigned>(encoded.size())) == ZIP_OK, "ZIP write");
     require(zipCloseFileInZip(zip) == ZIP_OK, "ZIP close member");
     require(zipClose(zip, nullptr) == ZIP_OK, "ZIP close");
+}
+
+static bool validUtf8(std::string_view value) {
+    std::size_t i = 0;
+    while (i < value.size()) {
+        const auto lead = static_cast<unsigned char>(value[i]);
+        if (lead < 0x80) { ++i; continue; }
+        std::uint32_t cp = 0; std::size_t extra = 0; std::uint32_t minimum = 0;
+        if ((lead & 0xE0) == 0xC0) { cp = lead & 0x1F; extra = 1; minimum = 0x80; }
+        else if ((lead & 0xF0) == 0xE0) { cp = lead & 0x0F; extra = 2; minimum = 0x800; }
+        else if ((lead & 0xF8) == 0xF0) { cp = lead & 0x07; extra = 3; minimum = 0x10000; }
+        else return false;
+        if (i + extra >= value.size()) return false;
+        for (std::size_t k = 1; k <= extra; ++k) {
+            const auto next = static_cast<unsigned char>(value[i + k]);
+            if ((next & 0xC0) != 0x80) return false;
+            cp = (cp << 6) | (next & 0x3F);
+        }
+        if (cp < minimum || cp > 0x10FFFF || (cp >= 0xD800 && cp <= 0xDFFF)) return false;
+        i += extra + 1;
+    }
+    return true;
+}
+
+static std::vector<int> placeholders(std::string_view value) {
+    std::vector<int> found;
+    for (std::size_t i = 0; i + 2 < value.size(); ++i) {
+        if (value[i] == '{' && value[i + 1] >= '0' && value[i + 1] <= '9' && value[i + 2] == '}')
+            found.push_back(value[i + 1] - '0');
+    }
+    std::sort(found.begin(), found.end());
+    found.erase(std::unique(found.begin(), found.end()), found.end());
+    return found;
+}
+
+static void localization(const fs::path& missing) {
+    using namespace finalerev::localization;
+    std::vector<std::string_view> tags;
+    for (Language language : languages()) {
+        const auto table = translations(language);
+        require(static_cast<int>(table.size()) == static_cast<int>(TextId::Count), "Catalog size");
+        std::vector<bool> seen(static_cast<std::size_t>(TextId::Count), false);
+        for (const auto& entry : table) {
+            const auto index = static_cast<std::size_t>(entry.id);
+            require(index < seen.size() && !seen[index], "Catalog duplicate or range");
+            seen[index] = true;
+            require(!entry.text.empty() && validUtf8(entry.text), "Catalog text empty or invalid UTF-8");
+            require(placeholders(entry.text) == placeholders(text(entry.id, Language::English)), "Placeholder parity");
+        }
+        for (bool present : seen) require(present, "Catalog missing entry");
+        const std::string tag(languageTag(language));
+        require(std::find(tags.begin(), tags.end(), std::string_view(tag)) == tags.end(), "Language tag duplicate");
+        tags.push_back(languageTag(language));
+        require(matchLanguage(std::vector<std::string>{tag}) == language, "Language self match");
+    }
+    require(matchLanguage(std::vector<std::string>{"es-MX"}) == Language::Spanish, "es-MX matching");
+    require(matchLanguage(std::vector<std::string>{"it_IT"}) == Language::Italian, "it_IT matching");
+    require(matchLanguage(std::vector<std::string>{"IT-ch"}) == Language::Italian, "IT-ch matching");
+    require(matchLanguage(std::vector<std::string>{"ja-JP", "it"}) == Language::Italian, "Preference order matching");
+    require(matchLanguage(std::vector<std::string>{"zh-Hans-CN"}) == Language::English, "zh-Hans fallback");
+    require(matchLanguage(std::vector<std::string>{"est"}) == Language::English, "Prefix boundary matching");
+    require(matchLanguage(std::vector<std::string>{}) == Language::English, "Empty preference matching");
+    require(format(TextId::MenuQuitApp, {"\xE6\xA5\xBD\xE8\xAD\x9C"}, Language::Spanish) == "Salir de \xE6\xA5\xBD\xE8\xAD\x9C", "Spanish CJK format");
+    require(format(TextId::MenuQuitApp, {"\xE6\xA5\xBD\xE8\xAD\x9C"}, Language::Italian) == "Esci da \xE6\xA5\xBD\xE8\xAD\x9C", "Italian CJK format");
+    require(format(TextId::SummaryMeasures, {"7"}, Language::English) == "Measures: 7", "English format");
+    setLanguage(Language::Italian);
+    require(MusicDocument::create()->title() == "Senza titolo", "Italian default title");
+    bool threw = false;
+    try { MusicDocument::open(missing); } catch (const std::exception& error) {
+        threw = true;
+        require(std::string(error.what()) == std::string(text(TextId::ErrorCannotRead, Language::Italian)), "Italian read error");
+    }
+    require(threw, "Missing path did not throw");
+    setLanguage(Language::English);
+    require(MusicDocument::create()->title() == "Untitled", "English default title restored");
 }
 
 int main(int argc, char** argv) {
@@ -116,7 +192,8 @@ int main(int argc, char** argv) {
         rejects(scratch.path / "missing.musx");
         rejects(scratch.path);
         require(first->summary().measureIds == std::vector<int>{1}, "Failed open changed existing session");
-        std::cout << "PASS: new defaults/identities, controlled MUSX/FTMX, retained source/diagnostics, legacy MUS, invalid input\n";
+        localization(scratch.path / "missing.musx");
+        std::cout << "PASS: new defaults/identities, controlled MUSX/FTMX, retained source/diagnostics, legacy MUS, invalid input, localization\n";
         return 0;
     } catch (const std::exception& error) {
         std::cerr << "FAIL: " << error.what() << '\n';

@@ -22,6 +22,10 @@ repository, `FINALEREV_*` configuration and bundle identifier
 `com.gwhizoftv.finalerev` keep their existing identities. The internal adapter
 namespace remains `finalerev::integration`; this is a settled Stage 1 choice.
 
+- `app/localization/{Localization,EnglishText,SpanishText,ItalianText}` owns the
+  portable user-visible text catalog (`finalerev-localization`): TextId inventory,
+  language matching and placeholder formatting, with one table per language.
+  Its requirements are in [LOCALIZATION.md](LOCALIZATION.md).
 - `app/document/MusicDocument.{h,cpp}` owns session identity, title, read-only input and
   the public portable boundary. No platform types or upstream headers are public.
 - `app/document/import/MusxImport.{h,cpp}` confines the pinned parser/reader APIs,
@@ -33,7 +37,9 @@ namespace remains `finalerev::integration`; this is a settled Stage 1 choice.
   displays the session summary; `FinaleLaunchDialog` builds the welcome
   window; and `ApplicationMenus` builds the menus. Cancel creates no session.
   The document controller is an NSObject over the existing portable session,
-  and `Info.plist.in` retains the bundle identity and document types.
+  and `Info.plist.in` retains the bundle identity and document types. It also
+  declares `CFBundleLocalizations` (`en`, `es`, `it`); the Finder document kind
+  is localized by `app/macos/{es,it}.lproj/InfoPlist.strings` in the bundle.
 - `app/CMakeLists.txt` adds the document and Apple-only macOS directories.
   `app/document/CMakeLists.txt` owns `finalerev-document` and
   `finalerev-document-tests`; `app/macos/CMakeLists.txt` owns the static
@@ -325,3 +331,21 @@ controller and removes the stale Stage 1 delegate sentence from SOURCE-TREE.
 The Debug preset build, all three configured CTests and the hermetic source-tree
 check passed again on 2026-10-27. No runtime logic changed, and the interactive
 checks above were not repeated for this revision.
+
+## Localization validation (issue 62)
+
+The portable catalog and its conversion of the existing files were checked
+headlessly on 2026-10-28. `cmake --preset debug` and
+`cmake --build --preset debug` passed, including the macOS UI library and the
+Fluidic bundle. `ctest --preset debug --no-tests=error` passed both
+`native-toolchain` and `document-core`; the latter now includes catalog
+completeness, placeholder parity, UTF-8 validity, language matching,
+multibyte formatting and localized core-string cases. The built bundle
+contains `Contents/Resources/es.lproj/InfoPlist.strings` and
+`Contents/Resources/it.lproj/InfoPlist.strings`, and `plutil -lint` accepts
+the built `Info.plist` and both `.strings` files. The `--inspect` smoke run
+on `F2000-empty.mus` still prints the English summary and the read-only
+import notice. The attended `-AppleLanguages '(es)'` / `'(it)'` UI check was
+not performed in this pass, so translated menus and dialogs are verified by
+the catalog tests and the build, not by visual inspection; no MSVC result is
+claimed locally (the same `document-core` test runs in Windows CI).
