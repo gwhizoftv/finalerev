@@ -427,3 +427,50 @@ windows were read through System Events:
 
 The Open panel's own buttons in Italian were not read, because AppKit draws
 them out of process.
+
+### ICU revision (owner request)
+
+At the owner's request, the custom catalog was replaced with ICU4C 79.1,
+building on codex's isolated prototype of the same change. The three C++
+tables became UTF-8 ICU resource bundles, compiled and embedded at build
+time. `LocaleMatcher` replaces `tagMatches`, and `MessageFormat` replaces
+`{N}` substitution, with typed numeric arguments. The review of the prototype
+added three changes:
+
+- **One ID list:** `FINALEREV_TEXT_IDS` generates both the `TextId` enum and
+  the resource keys, so a reordered key cannot attach a message to the wrong
+  ID.
+- **Invalid argument bytes:** argument values convert with U+FFFD
+  substitution. Before, one invalid byte in an upstream diagnostic replaced
+  the translated import error with "ICU localization: U_INVALID_CHAR_FOUND".
+  Catalog patterns still convert strictly.
+- **Catalog checks:** a stray top-level `}` is rejected (ICU parses it as
+  text), and a message without arguments must format to itself, because
+  `text()` returns it unparsed.
+
+On 2026-10-28, in a fresh `build/icu-debug` configured against an
+ICU-provisioned dependency area, these checks passed:
+
+- **Build and tests:** the Debug build, both CTests (2/2) and the six
+  `scripts/test_app_dependencies.py` tests.
+- **Mutation checks:** each change below to `resources/it.txt` made
+  `document-core` fail with the message shown, and restoring it restored the
+  pass.
+  - a stray `}` in `MenuQuitApp`: "Unmatched catalog brace";
+  - `L''importazione` in `ImportReadOnlyNotice`: "Plain catalog text changes
+    under ICU formatting";
+  - an empty `MenuNew`: "Catalog text empty or invalid UTF-8".
+- **Other checks:**
+  - `source_tree.py`, both full and `--structure-only`;
+  - `app-dependencies.py verify`;
+  - `--inspect` on `F2000-empty.mus`, byte-identical to the pre-ICU build;
+  - `otool -L`, which lists no ICU library (static linking), and
+    `ICU-LICENSE.txt` in Resources.
+
+The Debug executable is 112,084,376 bytes, about 32 MB of which is ICU
+data.
+
+Through System Events, the Spanish and Italian menus and welcome window are
+translated, and Japanese falls back to English. In Italian, a new score's
+New dialog and its "Senza titolo" summary window are also translated. The
+Windows MSBuild path is in CI but was not run on this Mac.

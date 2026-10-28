@@ -38,6 +38,26 @@ jobs:
         run: cmake --build build/debug --config Debug --parallel 2
       - name: Test core smoke cases
         run: ctest --test-dir build/debug -C Debug --output-on-failure --no-tests=error -R "^(document-core|native-toolchain)$"
+      - name: Run relocated core executable with packaged ICU runtime
+        shell: python
+        run: |
+          import os, pathlib, shutil, subprocess, tempfile
+          root = pathlib.Path.cwd()
+          windows = os.name == "nt"
+          folder = root / "build/debug/app/document"
+          if windows:
+              folder /= "Debug"
+          binary = folder / ("finalerev-document-tests.exe" if windows else "finalerev-document-tests")
+          fixture = pathlib.Path(os.environ["RUNNER_TEMP"]) / "app-dependencies/src/finale_mus_reader/tests/evidence/F2000/F2000-empty.mus"
+          with tempfile.TemporaryDirectory() as temporary:
+              destination = pathlib.Path(temporary)
+              shutil.copy2(binary, destination)
+              for dll in folder.glob("*.dll"):
+                  shutil.copy2(dll, destination)
+              environment = dict(os.environ)
+              environment.pop("ICU_DATA", None)
+              environment.pop("DYLD_LIBRARY_PATH", None)
+              subprocess.run([str(destination / binary.name), str(fixture)], cwd=destination, env=environment, check=True)
       - name: Verify sources after configure/build
         shell: bash
         run: python scripts/app-dependencies.py verify --tools "$RUNNER_TEMP/app-dependencies"

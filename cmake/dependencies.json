@@ -108,6 +108,14 @@
       "sha256": "32427e8c471ac095853212a37aef816c60b42052d4d9e48230bab3bdf2936ccc",
       "license": "FTL OR GPL-2.0-only; evaluation uses FTL",
       "patches": []
+    },
+    {
+      "id": "icu",
+      "kind": "archive",
+      "url": "https://github.com/unicode-org/icu/releases/download/release-79.1/icu4c-79.1-sources.tgz",
+      "sha256": "06fa63ecb521048f8082f12ad988f6b678d90cbd88aafce24cbc94902b191d99",
+      "license": "Unicode-3.0; bundled third-party notices in LICENSE",
+      "patches": []
     }
   ],
   "vendored": [

@@ -10,7 +10,8 @@ endif()
 
 if(BUILD_TESTING)
   add_executable(finalerev-document-tests "${PROJECT_SOURCE_DIR}/tests/MusicDocumentTests.cpp")
-  target_link_libraries(finalerev-document-tests PRIVATE finalerev-document finalerev-localization denigma_minizip)
+  target_link_libraries(finalerev-document-tests PRIVATE finalerev-document finalerev-localization ICU::i18n denigma_minizip)
+  finalerev_copy_icu_runtime(finalerev-document-tests)
   if(MSVC)
     # The tests compare UTF-8 literals, including non-Western text.
     target_compile_options(finalerev-document-tests PRIVATE /utf-8)

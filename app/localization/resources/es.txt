@@ -1,0 +1,42 @@
+// UTF-8 ICU resources. Keep every message key in every shipped language.
+es {
+    UntitledTitle { "Sin título" }
+    ErrorCannotRead { "No se puede leer esta partitura. Comprueba que existe y que tienes permiso de lectura." }
+    ErrorReadFailed { "No se ha podido leer la partitura. Prueba con una copia local legible." }
+    ErrorNoStavesOrMeasures { "Este archivo no contiene una partitura con pentagramas y compases." }
+    ErrorInvalidEnigmaXml { "La partitura no contiene EnigmaXML de Finale válido." }
+    ErrorArchiveExtraction { "No se ha podido extraer el archivo MUSX/FTMX." }
+    ErrorUnsupportedScore { "No es una partitura de Finale compatible o el archivo está dañado. {0}" }
+    ImportReadOnlyNotice { "La importación es de solo lectura y puede no interpretar todas las funciones de Finale. Se conservan los bytes originales; no se puede guardar." }
+    MenuQuitApp { "Salir de {0}" }
+    MenuFile { "Archivo" }
+    MenuNew { "Nuevo…" }
+    MenuOpen { "Abrir…" }
+    MenuClose { "Cerrar" }
+    MenuEdit { "Edición" }
+    MenuCut { "Cortar" }
+    MenuCopy { "Copiar" }
+    MenuPaste { "Pegar" }
+    MenuSelectAll { "Seleccionar todo" }
+    OpenErrorTitle { "No se ha podido abrir la partitura" }
+    ButtonOK { "Aceptar" }
+    OpenPanelTitle { "Abrir partitura existente" }
+    OpenPanelPrompt { "Abrir" }
+    NewScoreTitle { "Nueva partitura" }
+    NewScoreDetails { "Un pentagrama, clave de sol, do mayor, 4/4 y un compás vacío.\nSe crea en memoria; todavía no se puede guardar." }
+    ButtonCreate { "Crear" }
+    ButtonCancel { "Cancelar" }
+    NewScoreTitlePlaceholder { "Título (opcional)" }
+    NewScoreTitleAccessibility { "Título de la partitura" }
+    WelcomeWindowTitle { "Te damos la bienvenida a {0}" }
+    WelcomePrompt { "Abre una partitura de Finale o empieza una nueva." }
+    WelcomeOpenButton { "Abrir partitura existente…" }
+    WelcomeNewButton { "Nueva partitura…" }
+    SummaryStaves { "Pentagramas de la partitura: {0}" }
+    SummaryMeasures { "Compases: {0}" }
+    SummaryEntries { "Elementos: {0}" }
+    SummaryNewDocument { "Documento sin título en memoria\nUn pentagrama · Clave de sol · Do mayor · 4/4\nUn compás vacío\n\nEsta versión no permite guardar." }
+    SummaryLoaded { "Cargado en memoria\nFuente original conservada: {0} bytes" }
+    SummaryImportNotes { "Notas de importación" }
+    InvalidTextEncoding { "Codificación de texto no válida" }
+}

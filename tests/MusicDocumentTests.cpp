@@ -3,7 +3,11 @@
 #include <score_encoder/score_encoder.h>
 #include <zip.h>
 #include <zlib.h>
+#include <unicode/messagepattern.h>
+#include <unicode/unistr.h>
+#include <unicode/ustring.h>
 #include <algorithm>
+#include <array>
 #include <chrono>
 #include <fstream>
 #include <iostream>
@@ -34,34 +38,34 @@ struct Scratch {
 };
 
 static bool validUtf8(std::string_view text) {
-    for (std::size_t i = 0; i < text.size();) {
-        const auto lead = static_cast<unsigned char>(text[i]);
-        const std::size_t length = lead < 0x80 ? 1 : lead >= 0xC2 && lead < 0xE0 ? 2
-            : lead >= 0xE0 && lead < 0xF0 ? 3 : lead >= 0xF0 && lead < 0xF5 ? 4 : 0;
-        if (length == 0 || i + length > text.size()) return false;
-        std::uint32_t code = length == 1 ? lead : lead & (0x7F >> length);
-        for (std::size_t k = 1; k < length; ++k) {
-            const auto next = static_cast<unsigned char>(text[i + k]);
-            if ((next & 0xC0) != 0x80) return false;
-            code = (code << 6) | (next & 0x3F);
-        }
-        if ((length == 3 && code < 0x800) || (length == 4 && (code < 0x10000 || code > 0x10FFFF))
-            || (code >= 0xD800 && code <= 0xDFFF)) return false;
-        i += length;
-    }
-    return true;
+    UErrorCode status = U_ZERO_ERROR;
+    int32_t length = 0;
+    u_strFromUTF8(nullptr, 0, &length, text.data(), static_cast<int32_t>(text.size()), &status);
+    return U_SUCCESS(status) || status == U_BUFFER_OVERFLOW_ERROR;
 }
-// Braces may appear only as {0}..{9}; anything else is a malformed placeholder.
-static std::set<std::string> placeholders(std::string_view text) {
-    std::set<std::string> found;
-    for (std::size_t i = 0; i < text.size(); ++i) {
-        if (text[i] == '{') {
-            require(i + 2 < text.size() && text[i + 1] >= '0' && text[i + 1] <= '9' && text[i + 2] == '}',
-                "Malformed catalog placeholder");
-            found.emplace(text.substr(i, 3));
-            i += 2;
-        } else {
-            require(text[i] != '}', "Unmatched catalog brace");
+// Parses an ICU message and returns its argument numbers. Named arguments and
+// literal braces outside arguments are rejected; ICU itself treats a stray
+// top-level '}' as text, which would show in the UI.
+static std::set<int32_t> placeholders(std::string_view text) {
+    UErrorCode status = U_ZERO_ERROR;
+    const auto source = icu::UnicodeString::fromUTF8(icu::StringPiece(text.data(), static_cast<int32_t>(text.size())));
+    icu::MessagePattern pattern(source, nullptr, status);
+    require(U_SUCCESS(status), "Invalid ICU message pattern");
+    std::set<int32_t> found;
+    for (int32_t i = 0; i < pattern.countParts(); ++i) {
+        const auto& part = pattern.getPart(i);
+        require(part.getType() != UMSGPAT_PART_TYPE_ARG_NAME, "Catalog uses an unsupported named argument");
+        if (part.getType() == UMSGPAT_PART_TYPE_ARG_NUMBER) found.insert(part.getValue());
+    }
+    int32_t literal = 0;
+    for (int32_t i = 1; i < pattern.countParts(); ++i) {
+        const auto& part = pattern.getPart(i);
+        if (part.getType() != UMSGPAT_PART_TYPE_ARG_START && part.getType() != UMSGPAT_PART_TYPE_MSG_LIMIT) continue;
+        const auto between = source.tempSubStringBetween(literal, part.getIndex());
+        require(between.indexOf(u'{') < 0 && between.indexOf(u'}') < 0, "Unmatched catalog brace");
+        if (part.getType() == UMSGPAT_PART_TYPE_ARG_START) {
+            i = pattern.getLimitPartIndex(i);
+            literal = pattern.getPart(i).getLimit();
         }
     }
     return found;
@@ -87,8 +91,12 @@ static void localization(const fs::path& missing) {
             const auto entry = std::find_if(table.begin(), table.end(),
                 [id](const auto& t) { return static_cast<int>(t.id) == id; });
             require(!entry->text.empty() && validUtf8(entry->text), "Catalog text empty or invalid UTF-8");
-            require(placeholders(entry->text) == placeholders(l10n::text(entry->id, Language::English)),
+            const auto arguments = placeholders(entry->text);
+            require(arguments == placeholders(l10n::text(entry->id, Language::English)),
                 "Catalog placeholders differ from English");
+            // text() returns plain messages unparsed, so they must not need ICU quoting.
+            require(!arguments.empty() || l10n::formatMessage(entry->text, {}, language) == entry->text,
+                "Plain catalog text changes under ICU formatting");
         }
         require(table.size() == static_cast<std::size_t>(TextId::Count), "Catalog has out-of-range entries");
         require(tags.insert(l10n::languageTag(language)).second, "Duplicate language tag");
@@ -100,17 +108,37 @@ static void localization(const fs::path& missing) {
     require(matched({"it", "es"}) == Language::Italian && matched({"es", "it"}) == Language::Spanish,
         "Preference order");
     require(matched({"zh-Hans-CN"}) == Language::English && matched({"est"}) == Language::English
-        && matched({}) == Language::English, "Unsupported language fallback");
-    // Script-qualified tags, as a later Chinese table would register them.
-    require(l10n::tagMatches("zh-Hans", "zh-Hans") && l10n::tagMatches("zh-Hans-CN", "zh-Hans")
-        && l10n::tagMatches("ZH_hans_cn", "zh-Hans") && !l10n::tagMatches("zh-Hant-TW", "zh-Hans")
-        && !l10n::tagMatches("zh", "zh-Hans") && !l10n::tagMatches("est", "es"), "Script tag matching");
+        && matched({"pt", "it"}) == Language::Italian && matched({}) == Language::English,
+        "Unsupported language fallback");
+    // Script-qualified tags, as later Chinese resources would register them.
+    const std::array<std::string_view, 3> chinese{"en", "zh-Hans", "zh-Hant"};
+    for (const auto tag : {"zh-Hans", "zh-Hans-CN", "ZH_hans_cn"})
+        require(l10n::matchLanguageTag(std::vector<std::string>{tag}, chinese) == "zh-Hans", "Simplified Chinese matching");
+    for (const auto tag : {"zh-Hant", "zh-Hant-TW", "ZH_HANT_TW"})
+        require(l10n::matchLanguageTag(std::vector<std::string>{tag}, chinese) == "zh-Hant", "Traditional Chinese matching");
+    require(l10n::matchLanguageTag(std::vector<std::string>{"zh-Hant-TW"}, std::array<std::string_view, 2>{"en", "zh-Hans"}) == "en",
+        "Traditional Chinese must not select Simplified");
     require(l10n::format(TextId::MenuQuitApp, {"楽譜"}, Language::Spanish) == "Salir de 楽譜"
         && l10n::format(TextId::MenuQuitApp, {"楽譜"}, Language::Italian) == "Esci da 楽譜"
-        && l10n::format(TextId::SummaryMeasures, {"7"}, Language::English) == "Measures: 7"
+        && l10n::format(TextId::SummaryMeasures, {std::int64_t(7)}, Language::English) == "Measures: 7"
+        && l10n::format(TextId::SummaryLoaded, {std::int64_t(1234567)}, Language::Italian).ends_with("1.234.567 byte")
         && l10n::format(TextId::MenuQuitApp, {"{0} 中文 𝄞"}, Language::Spanish) == "Salir de {0} 中文 𝄞"
         && l10n::format(TextId::MenuQuitApp, {}, Language::English) == "Quit {0}",
         "Placeholder formatting");
+    require(l10n::formatMessage("{0, plural, one {# score} other {# scores}}", {std::int64_t(1)}, Language::English) == "1 score"
+        && l10n::formatMessage("{0, plural, one {# score} other {# scores}}", {std::int64_t(2)}, Language::English) == "2 scores",
+        "ICU typed plural formatting");
+    require(l10n::formatMessage("L'importazione {0}", {"楽譜 中文 𝄞"}, Language::Italian) == "L'importazione 楽譜 中文 𝄞"
+        && l10n::formatMessage("'{0}' {0}", {"{0}"}, Language::English) == "{0} {0}", "ICU apostrophe quoting");
+    require(l10n::format(TextId::ErrorUnsupportedScore, {"bad \xFF byte"}, Language::English).ends_with("bad \xEF\xBF\xBD byte"),
+        "Invalid UTF-8 argument is substituted, not fatal");
+    bool invalidPattern = false;
+    try { l10n::formatMessage("{0, plural,", {std::int64_t(1)}, Language::English); }
+    catch (const std::runtime_error&) { invalidPattern = true; }
+    require(invalidPattern, "Malformed ICU pattern accepted");
+    bool strayBrace = false;
+    try { placeholders("Esci da {0}}"); } catch (const std::runtime_error&) { strayBrace = true; }
+    require(strayBrace, "Stray catalog brace accepted");
 
     l10n::setLanguage(Language::Italian);
     require(MusicDocument::create()->title() == "Senza titolo", "Localized default title");

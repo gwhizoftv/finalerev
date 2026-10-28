@@ -24,3 +24,9 @@ set_target_properties(Fluidic PROPERTIES
   RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}")
 target_compile_options(Fluidic PRIVATE -fobjc-arc -Wall -Wextra)
 target_link_libraries(Fluidic PRIVATE finalerev-macos-ui)
+
+# ICU is statically linked on macOS; ship the pinned dependency notices.
+add_custom_command(TARGET Fluidic POST_BUILD
+  COMMAND "${CMAKE_COMMAND}" -E copy_if_different
+    "${FINALEREV_DEPENDENCIES}/src/icu/LICENSE"
+    "$<TARGET_BUNDLE_DIR:Fluidic>/Contents/Resources/ICU-LICENSE.txt" VERBATIM)

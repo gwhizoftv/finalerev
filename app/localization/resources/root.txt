@@ -1,0 +1,42 @@
+// UTF-8 ICU resources. Keep every message key in every shipped language.
+root {
+    UntitledTitle { "Untitled" }
+    ErrorCannotRead { "Cannot read this score. Check that it exists and you have read permission." }
+    ErrorReadFailed { "Reading the score failed. Try a local, readable copy." }
+    ErrorNoStavesOrMeasures { "This file does not contain a score with staves and measures." }
+    ErrorInvalidEnigmaXml { "The score does not contain valid Finale EnigmaXML." }
+    ErrorArchiveExtraction { "MUSX/FTMX archive extraction failed." }
+    ErrorUnsupportedScore { "Not a supported Finale score, or the file is damaged. {0}" }
+    ImportReadOnlyNotice { "Import is read-only and may not interpret every Finale feature. Original bytes are retained; saving is not available." }
+    MenuQuitApp { "Quit {0}" }
+    MenuFile { "File" }
+    MenuNew { "New…" }
+    MenuOpen { "Open…" }
+    MenuClose { "Close" }
+    MenuEdit { "Edit" }
+    MenuCut { "Cut" }
+    MenuCopy { "Copy" }
+    MenuPaste { "Paste" }
+    MenuSelectAll { "Select All" }
+    OpenErrorTitle { "Could not open the score" }
+    ButtonOK { "OK" }
+    OpenPanelTitle { "Open Existing Score" }
+    OpenPanelPrompt { "Open" }
+    NewScoreTitle { "New Score" }
+    NewScoreDetails { "One staff, treble clef, C major, 4/4, and one empty measure.\nCreated in memory; saving is not available yet." }
+    ButtonCreate { "Create" }
+    ButtonCancel { "Cancel" }
+    NewScoreTitlePlaceholder { "Title (optional)" }
+    NewScoreTitleAccessibility { "Score title" }
+    WelcomeWindowTitle { "Welcome to {0}" }
+    WelcomePrompt { "Open a Finale score or start a new one." }
+    WelcomeOpenButton { "Open Existing Score…" }
+    WelcomeNewButton { "New Score…" }
+    SummaryStaves { "Score staves: {0}" }
+    SummaryMeasures { "Measures: {0}" }
+    SummaryEntries { "Entries: {0}" }
+    SummaryNewDocument { "Untitled in-memory document\nOne staff · Treble clef · C major · 4/4\nOne empty measure\n\nSaving is not available in this version." }
+    SummaryLoaded { "Loaded in memory\nOriginal source retained: {0} bytes" }
+    SummaryImportNotes { "Import notes" }
+    InvalidTextEncoding { "Invalid text encoding" }
+}

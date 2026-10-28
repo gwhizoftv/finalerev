@@ -62,7 +62,8 @@ The document library, test sources and CTest names are unchanged.
 
 **Observed after issue 62.** User-visible text now comes from
 `finalerev-localization` in `app/localization/`. It is a portable library
-holding the text IDs and the English, Spanish and Italian tables. The document
+built on ICU4C, holding the text IDs and the English, Spanish and Italian ICU
+resource bundles. The document
 library and `finalerev-macos-ui` link it. `app/macos/es.lproj` and
 `app/macos/it.lproj` hold the bundle's `InfoPlist.strings`. The
 [localization requirements](LOCALIZATION.md) apply to all new strings.
@@ -90,7 +91,7 @@ its own entry-point executable:
 
 | Folder | Target | Responsibility |
 | --- | --- | --- |
-| `app/localization/` | `finalerev-localization` | Text IDs, per-language UTF-8 tables, language matching and placeholder formatting for the core and every UI. |
+| `app/localization/` | `finalerev-localization` | Text IDs, per-language ICU resource bundles, ICU language matching and message formatting for the core and every UI. |
 | `app/document/` | `finalerev-document` | Existing session and `import/` adapter; the registry and `export/` remain proposed. |
 | `app/editing/` | `finalerev-editing` | Edit commands, selection, undo/redo. |
 | `app/layout/` | `finalerev-layout` | Spacing, systems, pages, the positioned-glyph display list, hit regions, glyph mapping and the font-metrics interface. |
@@ -408,12 +409,13 @@ Generated from [design.json](source-tree/design.json) and the two crosswalk tabl
 │   │   ├── SystemLayout.cpp
 │   │   └── SystemLayout.h
 │   ├── localization/
+│   │   ├── resources/
+│   │   │   ├── es.txt
+│   │   │   ├── it.txt
+│   │   │   └── root.txt
 │   │   ├── CMakeLists.txt
-│   │   ├── EnglishText.cpp
-│   │   ├── ItalianText.cpp
 │   │   ├── Localization.cpp
-│   │   ├── Localization.h
-│   │   └── SpanishText.cpp
+│   │   └── Localization.h
 │   ├── macos/
 │   │   ├── es.lproj/
 │   │   │   └── InfoPlist.strings
@@ -478,7 +480,7 @@ Generated from [design.json](source-tree/design.json) and the two crosswalk tabl
 | Target | Folder | Kind | Platform | Status | Depends on | External | Responsibility |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `app-build` | `app` | cmake-directory | portable | existing |  |  | Top-level application build directory. Adds the subsystem folders and owns no sources. |
-| `finalerev-localization` | `app/localization` | static-library | portable | existing |  |  | User-visible text catalog (issue 62): text IDs, English, Spanish and Italian UTF-8 tables, BCP 47 language matching, the process language and positional placeholder formatting. Used by the document core and every platform UI. |
+| `finalerev-localization` | `app/localization` | static-library | portable | existing |  | icu | User-visible text catalog (issue 62): text IDs, English, Spanish and Italian ICU resources, ICU locale matching, the process language and typed ICU MessageFormat formatting. Used by the document core and every platform UI. |
 | `finalerev-document` | `app/document` | static-library | portable | existing | `finalerev-localization` | musx, finale_mus_reader, denigma, pugixml | Document session and import adapters, implemented in app/document since stage 1; the open-document registry and export adapters remain proposed. |
 | `finalerev-editing` | `app/editing` | static-library | portable | proposed | `finalerev-document` | musx | Edit commands, selection and undo/redo over the document's musx DOM. Gated by the SETUP.md section 2.2 mutation and writer proof. |
 | `finalerev-layout` | `app/layout` | static-library | portable | proposed | `finalerev-document` | musx, smufl_mapping | Engraving: spacing, systems, pages, positioned-glyph display list, hit regions, glyph mapping and the font-metrics interface that platforms implement. |
@@ -503,12 +505,12 @@ Every existing or proposed application file, by build target. *Implementation* i
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `app/localization/CMakeLists.txt` | existing | build | Declares the finalerev-localization static library with UTF-8 source handling under MSVC. |  |  |  | high |
-| `app/localization/Localization.h` | existing | app | Public catalog API: Language, TextId, translations, text lookup with English fallback, language matching, the process language and {N} formatting; C++ standard library only. |  |  | `finalerev::localization::text`, `finalerev::localization::format`, `finalerev::localization::matchLanguage` | high |
-| `app/localization/Localization.cpp` | existing | app | Language tags and prefix matching, atomic process language, table dispatch, lookup and byte-preserving placeholder substitution. |  |  | app/localization/Localization.h | high |
-| `app/localization/EnglishText.cpp` | existing | app | English source table; the development language and fallback. |  |  | `finalerev::localization::englishText`; app/localization/Localization.h | high |
-| `app/localization/SpanishText.cpp` | existing | app | Spanish table for every text ID. |  |  | `finalerev::localization::spanishText`; app/localization/Localization.h | medium; Initial translations need native-speaker review before a release. |
-| `app/localization/ItalianText.cpp` | existing | app | Italian table for every text ID. |  |  | `finalerev::localization::italianText`; app/localization/Localization.h | medium; Initial translations need native-speaker review before a release. |
+| `app/localization/CMakeLists.txt` | existing | build | Declares the ICU-backed localization library and compiles/embeds ICU resource data using pinned genrb, pkgdata and genccode tools. |  |  |  | high |
+| `app/localization/Localization.h` | existing | app | Public catalog API: Language, TextId, translations, text lookup with English fallback, language matching, the process language and {N} formatting; ICU types remain private to the implementation. |  |  | `finalerev::localization::text`, `finalerev::localization::format`, `finalerev::localization::matchLanguage` | high |
+| `app/localization/Localization.cpp` | existing | app | ICU locale matching, atomic process language, embedded ResourceBundle lookup with English fallback, strict Unicode conversion and typed MessageFormat formatting. |  |  | app/localization/Localization.h | high |
+| `app/localization/resources/root.txt` | existing | app | ICU root resource bundle: English development text and explicit fallback. |  |  | app/localization/Localization.h | high |
+| `app/localization/resources/es.txt` | existing | app | Spanish ICU resource bundle for every text ID. |  |  | app/localization/Localization.h | medium; Initial translations need native-speaker review before a release. |
+| `app/localization/resources/it.txt` | existing | app | Italian ICU resource bundle for every text ID. |  |  | app/localization/Localization.h | medium; Initial translations need native-speaker review before a release. |
 
 #### `finalerev-document`
 
@@ -662,9 +664,9 @@ Every existing or proposed application file, by build target. *Implementation* i
 | `app/localization/CMakeLists.txt` | `app/localization/CMakeLists.txt` | added for localization in issue 62 | 0 |
 | `app/localization/Localization.h` | `app/localization/Localization.h` | added for localization in issue 62 | 0 |
 | `app/localization/Localization.cpp` | `app/localization/Localization.cpp` | added for localization in issue 62 | 0 |
-| `app/localization/EnglishText.cpp` | `app/localization/EnglishText.cpp` | added for localization in issue 62 | 0 |
-| `app/localization/SpanishText.cpp` | `app/localization/SpanishText.cpp` | added for localization in issue 62 | 0 |
-| `app/localization/ItalianText.cpp` | `app/localization/ItalianText.cpp` | added for localization in issue 62 | 0 |
+| `app/localization/resources/root.txt` | `app/localization/resources/root.txt` | added for localization in issue 62 | 0 |
+| `app/localization/resources/es.txt` | `app/localization/resources/es.txt` | added for localization in issue 62 | 0 |
+| `app/localization/resources/it.txt` | `app/localization/resources/it.txt` | added for localization in issue 62 | 0 |
 | `app/macos/es.lproj/InfoPlist.strings` | `app/macos/es.lproj/InfoPlist.strings` | added for localization in issue 62 | 0 |
 | `app/macos/it.lproj/InfoPlist.strings` | `app/macos/it.lproj/InfoPlist.strings` | added for localization in issue 62 | 0 |
 

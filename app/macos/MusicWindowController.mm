@@ -13,7 +13,7 @@ NSString *FCStringWithUTF8(const std::string& value) {
     return FCStringWithBytes(value) ?: FCStringWithBytes(finalerev::localization::text(TextId::InvalidTextEncoding));
 }
 
-NSString *FCText(TextId id, std::initializer_list<std::string_view> args) {
+NSString *FCText(TextId id, std::initializer_list<finalerev::localization::Argument> args) {
     return FCStringWithUTF8(finalerev::localization::format(id, args));
 }
 
@@ -33,13 +33,13 @@ NSString *FCText(TextId id, std::initializer_list<std::string_view> args) {
         using finalerev::localization::format;
         std::ostringstream description;
         description << _document->title() << "\n\n"
-            << format(TextId::SummaryStaves, {std::to_string(summary.staffIds.size())}) << "\n"
-            << format(TextId::SummaryMeasures, {std::to_string(summary.measureIds.size())}) << "\n"
-            << format(TextId::SummaryEntries, {std::to_string(summary.entryIds.size())}) << "\n\n";
+            << format(TextId::SummaryStaves, {static_cast<std::int64_t>(summary.staffIds.size())}) << "\n"
+            << format(TextId::SummaryMeasures, {static_cast<std::int64_t>(summary.measureIds.size())}) << "\n"
+            << format(TextId::SummaryEntries, {static_cast<std::int64_t>(summary.entryIds.size())}) << "\n\n";
         if (_document->isNew()) {
             description << format(TextId::SummaryNewDocument) << "\n";
         } else {
-            description << format(TextId::SummaryLoaded, {std::to_string(_document->originalBytes().size())}) << "\n";
+            description << format(TextId::SummaryLoaded, {static_cast<std::int64_t>(_document->originalBytes().size())}) << "\n";
         }
         if (!_document->diagnostics().empty()) {
             description << "\n" << format(TextId::SummaryImportNotes) << "\n";

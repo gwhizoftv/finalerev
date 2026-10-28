@@ -714,3 +714,13 @@ installation and provider-level verification are now scripted, and
 [TOOLING.md](TOOLING.md) records their results. Live MCP tests in each client
 remain subsequent work. Finale execution and native score round trips are
 [PROCESS.md](PROCESS.md) steps 0 and 6.
+
+### ICU localization dependency (issue 62 revision)
+
+The application lock pins ICU4C 79.1 and its source archive SHA-256. Provision it
+with the existing application dependency command into a fresh area after the
+lock changes. The build uses verified sources without network access. macOS
+links ICU statically; Windows x64 builds the matching Debug/Release DLLs with
+MSBuild and copies them beside the executable. Application text is compiled
+from UTF-8 ICU resources and embedded, so it needs no runtime resource path.
+See [LOCALIZATION.md](LOCALIZATION.md) for message authoring and validation.
