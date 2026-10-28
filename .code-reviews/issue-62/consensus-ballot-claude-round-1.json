@@ -1,0 +1,14 @@
+{
+  "actionId": "8f053682-b1a8-41e9-86d4-ca604834e143",
+  "agent": "claude",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "26e8eb99d03fb2b47ecb26b254df86a1a76f83ef93d3360bce649c0fd9c9f8bc",
+  "issue": 62,
+  "issueSessionId": "issue-62:c2e67f9a2a79879239e1ab02e6bf99dd2f89f006",
+  "protocolVersion": 2,
+  "rationale": "Revision 98053c53 replaces the custom catalog with ICU4C as the owner directed, changes only paths in the approved map and amendment, and passed the checks recorded in docs/APP-STARTUP.md (Debug build, both CTests, three catalog mutation checks, source-tree and dependency verification, byte-identical --inspect output and attended Spanish/Italian UI); the Windows MSBuild path and ICU's roughly 32 MB data size are left to CI and later work.",
+  "responseSha256": "80040842f404ee1ddda67628e96b86f015403846ad41e673900dd1ed51d33af1",
+  "revisionCommitSha": "98053c53c1606bf58528c6e85f4dc9e9b757457f",
+  "round": 1
+}
