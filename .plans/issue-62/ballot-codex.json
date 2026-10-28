@@ -1,0 +1,46 @@
+{
+  "actionId": "4362722e-9d24-4992-a065-338262772910",
+  "agent": "codex",
+  "artifact": "plan-ballot",
+  "choice": "claude",
+  "inputSetHash": "2fa9072e18e18dbda1a41ba42d188c00d3b6be93d6067d0ccf3ff3f625ed49e6",
+  "issue": 62,
+  "issueSessionId": "issue-62:c2e67f9a2a79879239e1ab02e6bf99dd2f89f006",
+  "plans": [
+    {
+      "agent": "claude",
+      "commitSha": "3dc1f39891f3abd8f1fb0bbe39d02899104cd5d5",
+      "path": ".plans/issue-62/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "8937b26b27cb33bbc04ca9fbaed665c84d0af9ce",
+      "path": ".plans/issue-62/plan.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "2baef85eaa63323a1538674116ae0747dc897340",
+      "path": ".plans/issue-62/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "I choose claude for its complete source-tree scope, shared portable catalog, explicit MSVC UTF-8 configuration, and focused coverage in the existing cross-platform test harness.",
+  "responseSha256": "2ea11dc6a71b10c4e2162d69bcf84654405ac0c61392a644b9ee23e55b91e013",
+  "reviews": [
+    {
+      "agent": "claude",
+      "commitSha": "9fbe210c044f93e2fc6ccb0229b5f69d9bc04700",
+      "path": ".plans/issue-62/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "8cffe5297c0d85ee36390497e05a508e501f544b",
+      "path": ".plans/issue-62/review.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "652741c17f950496d96e1fdda9d8746e1cddc47f",
+      "path": ".plans/issue-62/review.md"
+    }
+  ]
+}
