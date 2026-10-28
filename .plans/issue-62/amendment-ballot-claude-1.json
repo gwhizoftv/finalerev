@@ -1,0 +1,26 @@
+{
+  "actionId": "283af690-06f4-4113-9e4d-979b59caca97",
+  "agent": "claude",
+  "artifact": "amendment-ballot",
+  "disposition": "approve",
+  "inputSetHash": "a8493f9ba2f07b56ba0e96e579042dcd267e5ad6cea5f650a61b6c2ae00ed70c",
+  "issue": 62,
+  "issueSessionId": "issue-62:c2e67f9a2a79879239e1ab02e6bf99dd2f89f006",
+  "plans": [
+    {
+      "agent": "claude",
+      "commitSha": "3dc1f39891f3abd8f1fb0bbe39d02899104cd5d5",
+      "path": ".plans/issue-62/plan.md"
+    }
+  ],
+  "priorApprovals": [],
+  "protocolVersion": 2,
+  "rationale": "The owner directed the revision to replace the custom catalog with ICU4C, which the selected plan already named as the later route behind the same TextId API; the four files are the minimum needed to build ICU from the verified pin and keep the existing dependency test passing after cmake/dependencies.json pins it, and the optional core.yml change is withdrawn.",
+  "request": {
+    "agent": "claude",
+    "commitSha": "eb275a6ca9098fb26b83e4577d176c2b6bd744f4",
+    "path": ".signals/issue-62/revision-ready-claude-round-1.json"
+  },
+  "responseSha256": "80ffc18da85201fba987759fcd1f18b0535021e869ebe502b530ea7c84d90353",
+  "sequence": 1
+}

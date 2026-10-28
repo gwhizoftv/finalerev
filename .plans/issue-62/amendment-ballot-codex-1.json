@@ -1,0 +1,26 @@
+{
+  "actionId": "512c50d8-9c1d-461c-979a-10760d34911a",
+  "agent": "codex",
+  "artifact": "amendment-ballot",
+  "disposition": "approve",
+  "inputSetHash": "a8493f9ba2f07b56ba0e96e579042dcd267e5ad6cea5f650a61b6c2ae00ed70c",
+  "issue": 62,
+  "issueSessionId": "issue-62:c2e67f9a2a79879239e1ab02e6bf99dd2f89f006",
+  "plans": [
+    {
+      "agent": "claude",
+      "commitSha": "3dc1f39891f3abd8f1fb0bbe39d02899104cd5d5",
+      "path": ".plans/issue-62/plan.md"
+    }
+  ],
+  "priorApprovals": [],
+  "protocolVersion": 2,
+  "rationale": "All four additions are necessary to integrate the owner-requested ICU implementation through verified source targets, an offline native build outside immutable sources, and the existing dependency tests while preserving the original localization behavior, and the unnecessary CI workflow change is withdrawn.",
+  "request": {
+    "agent": "claude",
+    "commitSha": "eb275a6ca9098fb26b83e4577d176c2b6bd744f4",
+    "path": ".signals/issue-62/revision-ready-claude-round-1.json"
+  },
+  "responseSha256": "b73237ab14667cd99433b514803c49d1314c3a50b70ea727675bce968c8b5298",
+  "sequence": 1
+}
