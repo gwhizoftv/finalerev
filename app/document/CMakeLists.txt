@@ -10,14 +10,18 @@ else()
 endif()
 
 if(BUILD_TESTING)
-  target_compile_definitions(finalerev-document PRIVATE FINALEREV_EXPORT_TESTING)
-  add_executable(finalerev-document-tests "${PROJECT_SOURCE_DIR}/tests/MusicDocumentTests.cpp")
+  # The test executable owns this exporter object; the library's exporter is
+  # built without fault injection and is used by Fluidic.
+  add_executable(finalerev-document-tests "${PROJECT_SOURCE_DIR}/tests/MusicDocumentTests.cpp" export/ScoreExport.cpp)
+  target_compile_definitions(finalerev-document-tests PRIVATE FINALEREV_EXPORT_TESTING)
   target_link_libraries(finalerev-document-tests PRIVATE finalerev-document finalerev-localization ICU::i18n denigma_minizip)
-  target_link_libraries(finalerev-document-tests PRIVATE pugixml nlohmann_json::nlohmann_json)
+  target_link_libraries(finalerev-document-tests PRIVATE pugixml nlohmann_json::nlohmann_json
+    denigma::musicxml denigma::mnx denigma::mss denigma::svg)
   finalerev_copy_icu_runtime(finalerev-document-tests)
   if(MSVC)
     # The tests compare UTF-8 literals, including non-Western text.
-    target_compile_options(finalerev-document-tests PRIVATE /utf-8)
+    target_compile_options(finalerev-document-tests PRIVATE /utf-8 /bigobj /Zc:__cplusplus /Zc:preprocessor)
+    target_compile_definitions(finalerev-document-tests PRIVATE NOMINMAX)
   endif()
   target_include_directories(finalerev-document-tests PRIVATE "${FINALEREV_DEPENDENCIES}/src/denigma/src")
   add_test(NAME document-core COMMAND finalerev-document-tests

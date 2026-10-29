@@ -146,7 +146,7 @@ Focused development checks:
 cmake --preset debug
 cmake --build --preset debug --target finalerev-document-tests Fluidic --parallel 4
 ctest --preset debug --no-tests=error -R '^document-(core|export)$'
-build/debug/app/document/finalerev-document-tests --export-corpus /Users/MGW/.local/share/finalerev/work/issue-10/corpus/owner
+build/debug/app/document/finalerev-document-tests --export-corpus "$FINALEREV_WORK/issue-10/corpus/owner"
 ```
 
 The corpus command accepts a directory of `.musx` files, converts every score to
@@ -163,13 +163,15 @@ structure check passed. The resolved target inventory records the four converter
 libraries and FreeType/CoreText linkage. Windows/DirectWrite and consumer-app
 acceptance are not claimed by these local checks.
 
-All seven existing owner-corpus copies produced outputs in all four formats
+In Codex's local run on 2026-10-29, all seven existing owner-corpus copies
+produced outputs in all four formats
 (28 conversions, zero conversion failures), with source bytes unchanged. Each
 produced two MusicXML documents, one MNX document and two MSS files. Shape counts
 were 123 (Hero), 121 (Cocooned Woman), 117 (Love Scene), and 119 for each remaining
-score. Three conversions carried warnings:
+score. Three conversions carried warnings in that run's environment:
 
-- Hero SVG: JazzPerc was unavailable, so Denigma used heuristic text metrics.
+- Hero SVG: JazzPerc was unavailable to that process, so Denigma used heuristic
+  text metrics; this warning depends on local font availability.
 - Cocooned Woman MusicXML: missing system/page references for measures 91, 92,
   94 and 97.
 - Love Scene MNX: semantic validation reported excess duration in
