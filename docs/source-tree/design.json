@@ -30,7 +30,7 @@
       "status": "existing",
       "dependsOn": ["finalerev-localization"],
       "external": ["musx", "finale_mus_reader", "denigma", "pugixml"],
-      "responsibility": "Document session and import adapters, implemented in app/document since stage 1; the open-document registry and export adapters remain proposed."
+      "responsibility": "Document session, import adapters (stage 1) and the export adapter (stage 3, issue 64); the open-document registry remains proposed."
     },
     {
       "name": "finalerev-editing",
@@ -110,7 +110,7 @@
       "status": "existing",
       "dependsOn": ["finalerev-document", "finalerev-localization"],
       "external": ["denigma"],
-      "responsibility": "Headless CTest coverage of the document layer, declared in app/document/CMakeLists.txt since stage 1."
+      "responsibility": "Headless CTest coverage of the document layer and export, declared in app/document/CMakeLists.txt since stage 1."
     }
   ],
   "files": [
@@ -134,7 +134,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "build",
-      "responsibility": "Declares finalerev-document and its BUILD_TESTING-gated tests; musx, finale_mus_reader, denigma and pugixml remain PRIVATE document dependencies.",
+      "responsibility": "Declares finalerev-document and its BUILD_TESTING-gated document and export tests; musx, finale_mus_reader, the Denigma EnigmaXML, MusicXML, MNX, MSS and SVG targets and pugixml remain PRIVATE document dependencies.",
       "finaleRefs": [],
       "dependencyRefs": [],
       "entryPoints": [],
@@ -204,10 +204,10 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "adapter",
-      "responsibility": "Internal adapter interface: Loaded result, import of MUSX/FTMX/legacy MUS bytes and starter-document creation. Stage 1 retains finalerev::integration to avoid an unnecessary API rename.",
+      "responsibility": "Internal adapter interface: Loaded result, import of MUSX/FTMX/legacy MUS bytes, starter-document creation and the mutex that import and export share for musxdom's global logger. Stage 1 retains finalerev::integration to avoid an unnecessary API rename.",
       "finaleRefs": ["finale:range:553:MarkupFileRead.cpp"],
       "dependencyRefs": [],
-      "entryPoints": ["finalerev::integration::import", "finalerev::integration::create"],
+      "entryPoints": ["finalerev::integration::import", "finalerev::integration::create", "finalerev::integration::musxLogMutex"],
       "dependsOn": ["app/document/MusicDocument.h"],
       "confidence": "high",
       "questions": []
@@ -236,13 +236,13 @@
     {
       "path": "app/document/export/ScoreExport.h",
       "target": "finalerev-document",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "adapter",
-      "responsibility": "Export of an open document to MusicXML, MNX, MuseScore or SVG with one portable options type; no MNX or MusicXML model is exposed to the UI.",
+      "responsibility": "Public portable export API: one options type for MusicXML, MNX, MuseScore style sheets (.mss) and Finale Shape Designer SVGs, named in-memory outputs, diagnostics, a four-state status and a never-overwriting directory writer; no Denigma, MNX or MusicXML type is exposed to the UI.",
       "finaleRefs": [],
       "dependencyRefs": ["denigma@d76250e70c67:include/denigma/conversion.h"],
-      "entryPoints": ["finalerev::exportDocument (proposed)"],
+      "entryPoints": ["finalerev::exportDocument", "finalerev::writeExport"],
       "dependsOn": ["app/document/MusicDocument.h"],
       "confidence": "medium",
       "questions": ["Finale's MusicXML export lives in the bundled MusicXML.bundle, which was not analyzed; no range informs this file."]
@@ -250,10 +250,10 @@
     {
       "path": "app/document/export/ScoreExport.cpp",
       "target": "finalerev-document",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "adapter",
-      "responsibility": "Calls Denigma's converters on the retained EnigmaXML; mx and mnxdom stay behind Denigma.",
+      "responsibility": "Validates options, routes new documents (retained EnigmaXML), MUSX/FTMX archives (original bytes, keeping NotationMetadata.xml and embedded graphics) and legacy MUS bytes to Denigma's converters under the shared logger mutex, then names, de-duplicates and writes outputs; mx and mnxdom stay behind Denigma.",
       "finaleRefs": [],
       "dependencyRefs": [
         "denigma@d76250e70c67:include/denigma/formats/musicxml.h",
@@ -262,7 +262,7 @@
         "denigma@d76250e70c67:include/denigma/formats/svg.h"
       ],
       "entryPoints": [],
-      "dependsOn": ["denigma formats targets"],
+      "dependsOn": ["app/document/import/MusxImport.h", "denigma::musicxml", "denigma::mnx", "denigma::mss", "denigma::svg"],
       "confidence": "medium",
       "questions": ["Whether SVG export belongs here or with layout output is decided when layout exists."]
     },
@@ -1354,7 +1354,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Headless document tests with synthetic MUSX/FTMX, the licensed legacy fixture and an optional controlled MUSX fixture.",
+      "responsibility": "Headless document tests with synthetic MUSX/FTMX, the licensed legacy fixture and an optional controlled MUSX fixture; --export checks every export format against Denigma's provisioned test scores, and the opt-in --export-corpus runs a private score folder.",
       "finaleRefs": [],
       "dependencyRefs": [],
       "entryPoints": ["main"],
@@ -1371,6 +1371,8 @@
     {"path": "app/document/MusicDocument.cpp", "proposed": ["app/document/MusicDocument.cpp"], "change": "retained after stage 1 move", "stage": 0},
     {"path": "app/document/import/MusxImport.h", "proposed": ["app/document/import/MusxImport.h"], "change": "retained after stage 1 move", "stage": 0},
     {"path": "app/document/import/MusxImport.cpp", "proposed": ["app/document/import/MusxImport.cpp"], "change": "retained after stage 1 move", "stage": 0},
+    {"path": "app/document/export/ScoreExport.h", "proposed": ["app/document/export/ScoreExport.h"], "change": "added in stage 3 (issue 64)", "stage": 0},
+    {"path": "app/document/export/ScoreExport.cpp", "proposed": ["app/document/export/ScoreExport.cpp"], "change": "added in stage 3 (issue 64)", "stage": 0},
     {"path": "app/macos/FinaleAppDelegate.mm", "proposed": ["app/macos/FinaleAppDelegate.mm"], "change": "retained after stage 2 extraction", "stage": 0},
     {"path": "app/macos/Info.plist.in", "proposed": ["app/macos/Info.plist.in"], "change": "retained", "stage": 0},
     {"path": "tests/MusicDocumentTests.cpp", "proposed": ["tests/MusicDocumentTests.cpp"], "change": "retained; stage 1 links finalerev-document", "stage": 0},
@@ -1396,7 +1398,7 @@
   "migration": [
     {"stage": 1, "kind": "simple move", "summary": "Completed in issue 58: moved app/core and app/integration into app/document and app/document/import; renamed finalerev-core to finalerev-document and finalerev-core-tests to finalerev-document-tests; split document and macOS CMake declarations. Behaviour and CI scope unchanged; finalerev::integration retained by decision."},
     {"stage": 2, "kind": "component extraction", "summary": "Completed in issue 60: extracted FinaleAppDelegate, FCMacDocumentController, MusicWindowController, FinaleLaunchDialog and ApplicationMenus into finalerev-macos-ui; Fluidic keeps main.mm and its unchanged --inspect path. Behaviour and CI scope unchanged."},
-    {"stage": 3, "kind": "dependency reuse", "summary": "Add document/export/ScoreExport over Denigma's MusicXML, MNX, MuseScore and SVG converters."},
+    {"stage": 3, "kind": "dependency reuse", "summary": "Completed in issue 64: added document/export/ScoreExport over Denigma's MusicXML, MNX, MuseScore style sheet (.mss) and Finale Shape Designer SVG converters, including input routing, multiple outputs, options and diagnostics. Portable only; the Export command UI is a follow-up."},
     {"stage": 4, "kind": "new implementation", "summary": "Editing: EditCommand, UndoHistory, Selection and NoteEntry, gated by the SETUP.md section 2.2 mutation and writer proof; save/writer files are designed there."},
     {"stage": 5, "kind": "new implementation", "summary": "Layout display list, page/system/notation layout, glyph mapping over smufl_mapping, FontMetrics, then MusView drawing and printing on macOS."},
     {"stage": 6, "kind": "new implementation", "summary": "Playback timeline, repeat traversal and settings, then the macOS Audio Unit backend."},

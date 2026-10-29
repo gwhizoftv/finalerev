@@ -665,7 +665,7 @@ Paths keep their upstream spelling and repository identity; no dependency source
 | agent-config | `.agents/`, `.claude/`, `AGENTS.md`, `CLAUDE.md` | 16 | agent-config | dependency-support | none |  | Upstream agent instructions; no build role. |
 | ci | `.github/` | 5 | ci | dependency-support | none |  | Upstream CI; disabled on our private copy. |
 | repository-config | `.clang-format`, `.clang-format-ignore`, `.git-blame-ignore-revs`, `.gitignore`, `.gitmodules`, `.vscode_template/` | 15 | editor-config | dependency-support | none |  | Formatting, ignore and editor templates. |
-| public-api | `include/denigma/**` | 28 | public-header | dependency-api | current, proposed, transitive | `finalerev-document` | Denigma's public headers: conversion, formats, classification and I/O. MusxImport and ScoreExport cite their entry points. |
+| public-api | `include/denigma/**` | 28 | public-header | dependency-api | current, transitive | `finalerev-document` | Denigma's public headers: conversion, formats, classification and I/O. MusxImport and ScoreExport cite their entry points. |
 | build | `CMakeLists.txt`, `**/CMakeLists.txt`, `build.cmake`, `cmake/` | 24 | build | dependency-support | none |  | Upstream CMake; added by cmake/AppDependencies.cmake with the CLI, tests, WASM and docs disabled. |
 | cli-wasm | `src/main.cpp`, `src/wasm/` | 2 | tool | dependency-support | none |  | Command-line and WebAssembly front ends; denigma_BUILD_CLI and denigma_BUILD_WASM are OFF. |
 | format-notes | `src/**/*.md` | 7 | documentation | dependency-support | none |  | Converter design notes beside the sources. |
@@ -677,7 +677,7 @@ Paths keep their upstream spelling and repository identity; no dependency source
 | distfile-signature | `third_party/distfiles/` | 1 | data | dependency-support | none |  | Signature for the FreeType source archive that Denigma fetches; provenance data. |
 | documentation | `docs/`, `README.md` | 3 | documentation | dependency-support | none |  | Upstream documentation. |
 
-Paths cited by app catalog files: `include/denigma/conversion.h` (proposed, finalerev-document), `include/denigma/formats/enigmaxml.h` (current, finalerev-document), `include/denigma/formats/mnx.h` (proposed, finalerev-document), `include/denigma/formats/mss.h` (proposed, finalerev-document), `include/denigma/formats/musicxml.h` (proposed, finalerev-document), `include/denigma/formats/svg.h` (proposed, finalerev-document).
+Paths cited by app catalog files: `include/denigma/conversion.h` (current, finalerev-document), `include/denigma/formats/enigmaxml.h` (current, finalerev-document), `include/denigma/formats/mnx.h` (current, finalerev-document), `include/denigma/formats/mss.h` (current, finalerev-document), `include/denigma/formats/musicxml.h` (current, finalerev-document), `include/denigma/formats/svg.h` (current, finalerev-document).
 
 ### musx
 

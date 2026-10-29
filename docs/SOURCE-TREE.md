@@ -8,7 +8,8 @@ and all six imported repositories at the exact commits in
 [cmake/dependencies.json](../cmake/dependencies.json). Issue 58 implements
 migration Stage 1: the document/import move, subsystem CMake split and Fluidic
 product name. Issue 60 implements Stage 2: the macOS UI component extraction.
-Later stages remain a design; paths marked proposed do not exist in the
+Issue 64 implements Stage 3: the portable `document/export/ScoreExport`
+adapter. Later stages remain a design; paths marked proposed do not exist in the
 working tree.
 
 The page has three parts. The decisions and their reasons come first. The
@@ -92,7 +93,7 @@ its own entry-point executable:
 | Folder | Target | Responsibility |
 | --- | --- | --- |
 | `app/localization/` | `finalerev-localization` | Text IDs, per-language ICU resource bundles, ICU language matching and message formatting for the core and every UI. |
-| `app/document/` | `finalerev-document` | Existing session and `import/` adapter; the registry and `export/` remain proposed. |
+| `app/document/` | `finalerev-document` | Existing session, `import/` and `export/` adapters; the registry remains proposed. |
 | `app/editing/` | `finalerev-editing` | Edit commands, selection, undo/redo. |
 | `app/layout/` | `finalerev-layout` | Spacing, systems, pages, the positioned-glyph display list, hit regions, glyph mapping and the font-metrics interface. |
 | `app/playback/` | `finalerev-playback` | Repeat traversal, the performance-event timeline, playback settings and the backend interface. |
@@ -264,8 +265,9 @@ audio API and plug-in format are also open
 **Observed (pins), proposed (use).** The use described here is detailed per
 path in the [crosswalk](source-tree/CROSSWALK.md#dependency-repositories).
 
-- **denigma:** consumed today through `include/denigma/formats/enigmaxml.h`.
-  `ScoreExport` would use its MusicXML, MNX, MuseScore and SVG converters.
+- **denigma:** consumed today through `include/denigma/formats/enigmaxml.h`
+  and, since issue 64, `ScoreExport`'s use of its MusicXML, MNX, MuseScore
+  style sheet and SVG converters.
 - **musx:** `musx::dom` and `musx::factory` are consumed by MusxImport today
   and, as proposed, directly by editing, layout and playback.
 - **finale_mus_reader:** consumed through `include/finale_mus_reader/reader.h`
@@ -481,7 +483,7 @@ Generated from [design.json](source-tree/design.json) and the two crosswalk tabl
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `app-build` | `app` | cmake-directory | portable | existing |  |  | Top-level application build directory. Adds the subsystem folders and owns no sources. |
 | `finalerev-localization` | `app/localization` | static-library | portable | existing |  | icu | User-visible text catalog (issue 62): text IDs, English, Spanish and Italian ICU resources, ICU locale matching, the process language and typed ICU MessageFormat formatting. Used by the document core and every platform UI. |
-| `finalerev-document` | `app/document` | static-library | portable | existing | `finalerev-localization` | musx, finale_mus_reader, denigma, pugixml | Document session and import adapters, implemented in app/document since stage 1; the open-document registry and export adapters remain proposed. |
+| `finalerev-document` | `app/document` | static-library | portable | existing | `finalerev-localization` | musx, finale_mus_reader, denigma, pugixml | Document session, import adapters (stage 1) and the export adapter (stage 3, issue 64); the open-document registry remains proposed. |
 | `finalerev-editing` | `app/editing` | static-library | portable | proposed | `finalerev-document` | musx | Edit commands, selection and undo/redo over the document's musx DOM. Gated by the SETUP.md section 2.2 mutation and writer proof. |
 | `finalerev-layout` | `app/layout` | static-library | portable | proposed | `finalerev-document` | musx, smufl_mapping | Engraving: spacing, systems, pages, positioned-glyph display list, hit regions, glyph mapping and the font-metrics interface that platforms implement. |
 | `finalerev-playback` | `app/playback` | static-library | portable | proposed | `finalerev-document` | musx | Repeat traversal, tempo and the performance-event timeline, document playback settings and the backend interface that platforms implement. |
@@ -489,7 +491,7 @@ Generated from [design.json](source-tree/design.json) and the two crosswalk tabl
 | `Fluidic` | `app/macos` | macos-bundle-executable | macos | existing | `finalerev-macos-ui` | AppKit | Bundle entry point: compiles main.mm and links finalerev-macos-ui (stage 2); --inspect uses MusicDocument through the UI library's public document dependency. |
 | `finalerev-windows-ui` | `app/windows` | static-library | windows | proposed | `finalerev-document`, `finalerev-localization`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | Windows SDK (UI framework is an open decision) | Separate Windows UI library with the same responsibilities as the macOS library. Framework (Win32 with Direct2D/DirectWrite or WinUI 3) is an open decision; no Windows file name is recovered evidence. |
 | `FluidicWin` | `app/windows` | windows-executable | windows | proposed | `finalerev-windows-ui` |  | Windows entry point only (output name Fluidic.exe). |
-| `finalerev-document-tests` | `tests` | test-executable | portable | existing | `finalerev-document`, `finalerev-localization` | denigma | Headless CTest coverage of the document layer, declared in app/document/CMakeLists.txt since stage 1. |
+| `finalerev-document-tests` | `tests` | test-executable | portable | existing | `finalerev-document`, `finalerev-localization` | denigma | Headless CTest coverage of the document layer and export, declared in app/document/CMakeLists.txt since stage 1. |
 
 ### File catalog
 
@@ -516,15 +518,15 @@ Every existing or proposed application file, by build target. *Implementation* i
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `app/document/CMakeLists.txt` | existing | build | Declares finalerev-document and its BUILD_TESTING-gated tests; musx, finale_mus_reader, denigma and pugixml remain PRIVATE document dependencies. |  |  |  | high |
+| `app/document/CMakeLists.txt` | existing | build | Declares finalerev-document and its BUILD_TESTING-gated document and export tests; musx, finale_mus_reader, the Denigma EnigmaXML, MusicXML, MNX, MSS and SVG targets and pugixml remain PRIVATE document dependencies. |  |  |  | high |
 | `app/document/MusicDocument.h` | existing | app | Public portable session type finalerev::MusicDocument: title, source path, retained original bytes and EnigmaXML, summary and diagnostics; holds the loaded musx DOM privately. | [063 MusicDocument.mm](source-files/063-MusicDocument.mm.md) |  | `finalerev::MusicDocument::open`, `finalerev::MusicDocument::create`; C++ standard library only | high; Whether editing receives the musx DOM by const accessor or through an edit session is decided with the SETUP.md section 2.2 proof. |
 | `app/document/MusicDocument.cpp` | existing | app | Session open/create, delegating container and model work to import/MusxImport. | [063 MusicDocument.mm](source-files/063-MusicDocument.mm.md) |  | app/document/import/MusxImport.h | high |
 | `app/document/MusicDocumentManager.h` | proposed | app | Registry of open sessions and the active-document notifications that platform document controllers observe. | [030 MusicDocumentManager.cpp](source-files/030-MusicDocumentManager.cpp.md) |  | `finalerev::MusicDocumentManager`; app/document/MusicDocument.h | medium; Finale's range 030 is dominated by boost::signals2 code; the notification mechanism is our choice, not recovered behaviour. |
 | `app/document/MusicDocumentManager.cpp` | proposed | app | Implementation of the open-document registry. | [030 MusicDocumentManager.cpp](source-files/030-MusicDocumentManager.cpp.md) |  | app/document/MusicDocumentManager.h | medium |
-| `app/document/import/MusxImport.h` | existing | adapter | Internal adapter interface: Loaded result, import of MUSX/FTMX/legacy MUS bytes and starter-document creation. Stage 1 retains finalerev::integration to avoid an unnecessary API rename. | [553 MarkupFileRead.cpp](source-files/553-MarkupFileRead.cpp.md) |  | `finalerev::integration::import`, `finalerev::integration::create`; app/document/MusicDocument.h | high |
+| `app/document/import/MusxImport.h` | existing | adapter | Internal adapter interface: Loaded result, import of MUSX/FTMX/legacy MUS bytes, starter-document creation and the mutex that import and export share for musxdom's global logger. Stage 1 retains finalerev::integration to avoid an unnecessary API rename. | [553 MarkupFileRead.cpp](source-files/553-MarkupFileRead.cpp.md) |  | `finalerev::integration::import`, `finalerev::integration::create`, `finalerev::integration::musxLogMutex`; app/document/MusicDocument.h | high |
 | `app/document/import/MusxImport.cpp` | existing | adapter | Confines Denigma container extraction, musx DocumentFactory parsing with the pugixml backend, finale_mus_reader legacy reading and serialized logger capture. | [553 MarkupFileRead.cpp](source-files/553-MarkupFileRead.cpp.md) | `denigma@d76250e70c67:include/denigma/formats/enigmaxml.h`, `musx@cfbc896e3375:src/musx/musx.h`, `musx@cfbc896e3375:src/musx/factory/DocumentFactory.h`, `musx@cfbc896e3375:src/musx/xml/PugiXmlImpl.h`, `musx@cfbc896e3375:src/musx/util/Logger.h`, `finale_mus_reader@f4b1a33c668c:include/finale_mus_reader/reader.h` | denigma::enigmaxml, musx, finale_mus_reader, pugixml | high |
-| `app/document/export/ScoreExport.h` | proposed | adapter | Export of an open document to MusicXML, MNX, MuseScore or SVG with one portable options type; no MNX or MusicXML model is exposed to the UI. |  | `denigma@d76250e70c67:include/denigma/conversion.h` | `finalerev::exportDocument (proposed)`; app/document/MusicDocument.h | medium; Finale's MusicXML export lives in the bundled MusicXML.bundle, which was not analyzed; no range informs this file. |
-| `app/document/export/ScoreExport.cpp` | proposed | adapter | Calls Denigma's converters on the retained EnigmaXML; mx and mnxdom stay behind Denigma. |  | `denigma@d76250e70c67:include/denigma/formats/musicxml.h`, `denigma@d76250e70c67:include/denigma/formats/mnx.h`, `denigma@d76250e70c67:include/denigma/formats/mss.h`, `denigma@d76250e70c67:include/denigma/formats/svg.h` | denigma formats targets | medium; Whether SVG export belongs here or with layout output is decided when layout exists. |
+| `app/document/export/ScoreExport.h` | existing | adapter | Public portable export API: one options type for MusicXML, MNX, MuseScore style sheets (.mss) and Finale Shape Designer SVGs, named in-memory outputs, diagnostics, a four-state status and a never-overwriting directory writer; no Denigma, MNX or MusicXML type is exposed to the UI. |  | `denigma@d76250e70c67:include/denigma/conversion.h` | `finalerev::exportDocument`, `finalerev::writeExport`; app/document/MusicDocument.h | medium; Finale's MusicXML export lives in the bundled MusicXML.bundle, which was not analyzed; no range informs this file. |
+| `app/document/export/ScoreExport.cpp` | existing | adapter | Validates options, routes new documents (retained EnigmaXML), MUSX/FTMX archives (original bytes, keeping NotationMetadata.xml and embedded graphics) and legacy MUS bytes to Denigma's converters under the shared logger mutex, then names, de-duplicates and writes outputs; mx and mnxdom stay behind Denigma. |  | `denigma@d76250e70c67:include/denigma/formats/musicxml.h`, `denigma@d76250e70c67:include/denigma/formats/mnx.h`, `denigma@d76250e70c67:include/denigma/formats/mss.h`, `denigma@d76250e70c67:include/denigma/formats/svg.h` | app/document/import/MusxImport.h, denigma::musicxml, denigma::mnx, denigma::mss, denigma::svg | medium; Whether SVG export belongs here or with layout output is decided when layout exists. |
 
 #### `finalerev-editing`
 
@@ -635,7 +637,7 @@ Every existing or proposed application file, by build target. *Implementation* i
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `tests/MusicDocumentTests.cpp` | existing | app | Headless document tests with synthetic MUSX/FTMX, the licensed legacy fixture and an optional controlled MUSX fixture. |  |  | `main`; app/document/MusicDocument.h | high |
+| `tests/MusicDocumentTests.cpp` | existing | app | Headless document tests with synthetic MUSX/FTMX, the licensed legacy fixture and an optional controlled MUSX fixture; --export checks every export format against Denigma's provisioned test scores, and the opt-in --export-corpus runs a private score folder. |  |  | `main`; app/document/MusicDocument.h | high |
 
 ### Current-to-proposed paths
 
@@ -648,6 +650,8 @@ Every existing or proposed application file, by build target. *Implementation* i
 | `app/document/MusicDocument.cpp` | `app/document/MusicDocument.cpp` | retained after stage 1 move | 0 |
 | `app/document/import/MusxImport.h` | `app/document/import/MusxImport.h` | retained after stage 1 move | 0 |
 | `app/document/import/MusxImport.cpp` | `app/document/import/MusxImport.cpp` | retained after stage 1 move | 0 |
+| `app/document/export/ScoreExport.h` | `app/document/export/ScoreExport.h` | added in stage 3 (issue 64) | 0 |
+| `app/document/export/ScoreExport.cpp` | `app/document/export/ScoreExport.cpp` | added in stage 3 (issue 64) | 0 |
 | `app/macos/FinaleAppDelegate.mm` | `app/macos/FinaleAppDelegate.mm` | retained after stage 2 extraction | 0 |
 | `app/macos/Info.plist.in` | `app/macos/Info.plist.in` | retained | 0 |
 | `tests/MusicDocumentTests.cpp` | `tests/MusicDocumentTests.cpp` | retained; stage 1 links finalerev-document | 0 |
@@ -676,7 +680,7 @@ Every existing or proposed application file, by build target. *Implementation* i
 | ---: | --- | --- |
 | 1 | simple move | Completed in issue 58: moved app/core and app/integration into app/document and app/document/import; renamed finalerev-core to finalerev-document and finalerev-core-tests to finalerev-document-tests; split document and macOS CMake declarations. Behaviour and CI scope unchanged; finalerev::integration retained by decision. |
 | 2 | component extraction | Completed in issue 60: extracted FinaleAppDelegate, FCMacDocumentController, MusicWindowController, FinaleLaunchDialog and ApplicationMenus into finalerev-macos-ui; Fluidic keeps main.mm and its unchanged --inspect path. Behaviour and CI scope unchanged. |
-| 3 | dependency reuse | Add document/export/ScoreExport over Denigma's MusicXML, MNX, MuseScore and SVG converters. |
+| 3 | dependency reuse | Completed in issue 64: added document/export/ScoreExport over Denigma's MusicXML, MNX, MuseScore style sheet (.mss) and Finale Shape Designer SVG converters, including input routing, multiple outputs, options and diagnostics. Portable only; the Export command UI is a follow-up. |
 | 4 | new implementation | Editing: EditCommand, UndoHistory, Selection and NoteEntry, gated by the SETUP.md section 2.2 mutation and writer proof; save/writer files are designed there. |
 | 5 | new implementation | Layout display list, page/system/notation layout, glyph mapping over smufl_mapping, FontMetrics, then MusView drawing and printing on macOS. |
 | 6 | new implementation | Playback timeline, repeat traversal and settings, then the macOS Audio Unit backend. |

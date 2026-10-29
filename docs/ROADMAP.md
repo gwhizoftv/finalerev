@@ -38,7 +38,8 @@ boundary and the denigma/musxdom model evaluation.
 The [native startup](APP-STARTUP.md) already provides the portable Open/New
 document layer and macOS/Windows smoke CI. Stage 1 reorganizes that existing
 layer, and Stage 2 extracts its macOS UI components. Neither adds editing,
-serialization, layout or performance capability.
+serialization, layout or performance capability. Stage 3 adds portable file
+export without a visible command yet.
 The broader fixture requirements and platform work above remain gates for
 those future features, not claims of executed tests. CI remains the small
 Debug build, document smoke tests and dependency verification described in
@@ -51,7 +52,7 @@ separate native UI libraries, each with its own executable:
 
 | Folder | Target | Responsibility and current status |
 | --- | --- | --- |
-| `app/document/` | `finalerev-document` | Existing immutable session and `import/MusxImport`; the document registry and export adapters are future work. |
+| `app/document/` | `finalerev-document` | Existing immutable session, `import/MusxImport` and `export/ScoreExport`; the document registry is future work. |
 | `app/editing/` | `finalerev-editing` | Planned commands, selection, undo/redo and note entry. |
 | `app/layout/` | `finalerev-layout` | Planned spacing, systems, pages, positioned-glyph display list, hit regions, glyph mapping and font-metrics interface. |
 | `app/playback/` | `finalerev-playback` | Planned repeat traversal, performance-event timeline, settings and backend interface. |
@@ -71,9 +72,11 @@ Reuse guides the subsystem boundaries:
 - musx already supplies score records, so there is no duplicate `score/` model.
   Editing remains gated by the
   [mutation and writer proof](SETUP.md#22-native-document-and-editable-model-ownership).
-- `document/export/ScoreExport` will adapt Denigma's MusicXML, MNX, MuseScore
-  and SVG converters; mx and mnxdom stay behind Denigma. A `save/` subsystem
-  waits for the writer contract and preservation proof.
+- `document/export/ScoreExport` adapts Denigma's MusicXML, MNX, MuseScore
+  style sheet and Shape Designer SVG converters; mx and mnxdom stay behind
+  Denigma. It exports the retained source, so Stage 4 must route export
+  through the edited model. A `save/` subsystem waits for the writer contract
+  and preservation proof.
 - Layout produces `DisplayList` geometry; native views draw and print it.
   There is no extra portable `render/` layer. Glyph mapping reuses
   smufl_mapping, with font metrics supplied by each platform.
@@ -94,7 +97,7 @@ not require an API rename.
 | ---: | --- | --- |
 | 1 | simple move | **Implemented in issue 58.** Move `app/core` and `app/integration` into `app/document` and `app/document/import`; rename the library/test targets to `finalerev-document` and `finalerev-document-tests`; split document and macOS CMake declarations. Import/New behavior and CI scope are unchanged. |
 | 2 | component extraction | **Implemented in issue 60.** Extract `FinaleAppDelegate`, `FCMacDocumentController`, `MusicWindowController`, `FinaleLaunchDialog` and `ApplicationMenus` into `finalerev-macos-ui`; the Fluidic bundle keeps `main.mm`, including the unchanged `--inspect` path. Behavior and CI scope are unchanged. |
-| 3 | dependency reuse | Pending: add `document/export/ScoreExport` over Denigma's MusicXML, MNX, MuseScore and SVG converters. |
+| 3 | dependency reuse | **Implemented in issue 64.** Portable `document/export/ScoreExport` adapters for MusicXML, MNX, MuseScore style sheets (`.mss`, formatting settings rather than a `.mscx`/`.mscz` score) and Finale Shape Designer SVGs (individual shapes, not pages), including input routing for MUSX/FTMX, legacy MUS and new documents, multiple outputs, options and diagnostics. New documents are not yet export-ready: Denigma requires option records the starter lacks, so those exports report a failure. The Export command UI is a follow-up; compressed `.mxl` is not offered. |
 | 4 | new implementation | Pending: `EditCommand`, `UndoHistory`, `Selection` and `NoteEntry`, gated by the SETUP section 2.2 mutation/writer proof; design save/writer files there. |
 | 5 | new implementation | Pending: display list, page/system/notation layout, smufl_mapping glyph mapping and `FontMetrics`, then macOS `MusView` drawing and printing. |
 | 6 | new implementation | Pending: playback timeline, repeat traversal and settings, then the macOS Audio Unit backend. |

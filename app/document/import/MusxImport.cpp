@@ -27,10 +27,14 @@ public:
     DocumentPtr document;
 };
 
+std::mutex& musxLogMutex() {
+    static std::mutex mutex;
+    return mutex;
+}
+
 namespace {
 // musxdom's logger is global; serialize this adapter's calls and restore the
 // callback on success and failure so no callback outlives its destination.
-std::mutex importerMutex;
 struct LogCapture {
     Logger::LogCallback previous = Logger::getCallback();
     explicit LogCapture(std::vector<std::string>& messages) {
@@ -80,7 +84,7 @@ DocumentPtr parse(const std::string& xml) {
 }
 
 Loaded import(std::span<const std::uint8_t> bytes, const std::filesystem::path& path) {
-    std::lock_guard lock(importerMutex);
+    std::lock_guard lock(musxLogMutex());
     Loaded loaded;
     LogCapture capture(loaded.diagnostics);
     try {
@@ -112,7 +116,7 @@ Loaded import(std::span<const std::uint8_t> bytes, const std::filesystem::path& 
 }
 
 Loaded create() {
-    std::lock_guard lock(importerMutex);
+    std::lock_guard lock(musxLogMutex());
     Loaded loaded;
     LogCapture capture(loaded.diagnostics);
     // Construct only the starter records; no stock score or general writer.

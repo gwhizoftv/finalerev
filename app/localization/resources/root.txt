@@ -39,4 +39,8 @@ root {
     SummaryLoaded { "Loaded in memory\nOriginal source retained: {0} bytes" }
     SummaryImportNotes { "Import notes" }
     InvalidTextEncoding { "Invalid text encoding" }
+    ExportOptionsInvalid { "The selected options are not valid for {0} export." }
+    ExportDestinationExists { "{0} already exists. Nothing was exported." }
+    ExportWriteFailed { "{0} could not be written. Nothing was exported." }
+    ExportCleanupFailed { "{0} could not be written, and these partial files could not be removed:\n{1}" }
 }

@@ -52,7 +52,11 @@ enum class Language { English, Spanish, Italian };
     X(SummaryNewDocument) \
     X(SummaryLoaded) \
     X(SummaryImportNotes) \
-    X(InvalidTextEncoding)
+    X(InvalidTextEncoding) \
+    X(ExportOptionsInvalid) \
+    X(ExportDestinationExists) \
+    X(ExportWriteFailed) \
+    X(ExportCleanupFailed)
 
 enum class TextId {
 #define FINALEREV_TEXT_ID(name) name,

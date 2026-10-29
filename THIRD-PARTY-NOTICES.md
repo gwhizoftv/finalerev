@@ -124,3 +124,16 @@ The controlled headless test constructs synthetic score bytes using Denigma's
 existing codec, zlib and minizip; it adds no application serializer. The legacy
 test reads the licensed upstream `F2000-empty.mus` fixture in the provisioned
 checkout. No score fixture or third-party source tree is committed here.
+
+## Issue 64 export
+
+The application now also links Denigma's MusicXML, MNX, MuseScore style and
+SVG converters at the same commit, with their transitive dependencies from the
+lock: mx, mnxdom (including its MNX schema snapshot), json-schema-validator,
+nlohmann/json, smufl-mapping and FreeType 2.14.1 under the FreeType License
+option. Their notices are listed above. Portions of this software are
+copyright © The FreeType Project (www.freetype.org). All rights reserved.
+
+The headless export test reads Denigma's licensed test scores in the
+provisioned checkout and writes only to a temporary folder. No score is
+committed here.
