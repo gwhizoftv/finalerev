@@ -1,0 +1,36 @@
+{
+  "actionId": "f575652a-5a05-4c71-a80d-2edef6e27df0",
+  "agent": "claude",
+  "artifact": "plan-ballot",
+  "choice": "claude",
+  "inputSetHash": "27c643fae2ee14379c866289c664b0c85d8c2963375e9fd749f6139067b67e0b",
+  "issue": 64,
+  "issueSessionId": "issue-64:77f6a2dc256b31d0227f9ba450b60a868228323f",
+  "plans": [
+    {
+      "agent": "claude",
+      "commitSha": "d83e6798574164bcf8dc4a9b0cd727c1c7307b8a",
+      "path": ".plans/issue-64/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "811fd82d764d91941efa54475b3495ce5e8a2000",
+      "path": ".plans/issue-64/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Codex's review findings against the claude plan (exclusive noreplace creation, checked flush/close, honest rollback residue, uint16 shape-ID bounds) are valid but local writer and validation fixes within its existing file map, whereas the codex plan's export-ready New document has no bounded record set (probed at the pin: even all 33 reference option blocks still fail on missing part globals) and adds untested macOS threading the issue does not require, so the claude plan amended with those fixes plus the owner-corpus mode and an MNX rejecting-schema test is the safer base.",
+  "responseSha256": "108191e81f271c538be375036be7146a5d1c6e635de1871ded59f75f14dfae41",
+  "reviews": [
+    {
+      "agent": "claude",
+      "commitSha": "46a0856f3bd34e99294f1e85ae537e11ba0c5d1e",
+      "path": ".plans/issue-64/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "f0333cd18339b2c789da8892ebb45b1648867f52",
+      "path": ".plans/issue-64/review.md"
+    }
+  ]
+}
