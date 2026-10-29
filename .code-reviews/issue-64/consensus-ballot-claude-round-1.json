@@ -1,0 +1,14 @@
+{
+  "actionId": "3e56ba1a-d9e6-4c98-95d9-7497bca12265",
+  "agent": "claude",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "5ce946dc4c37182fea419dafce5040d54a0e9319f0a910f79a40b3db8161b08c",
+  "issue": 64,
+  "issueSessionId": "issue-64:77f6a2dc256b31d0227f9ba450b60a868228323f",
+  "protocolVersion": 2,
+  "rationale": "Revision 7ad9e912 resolves the comparison findings against codex: the FINALEREV_EXPORT_TESTING fault hook is now compiled only into the test executable's own ScoreExport.cpp object so finalerev-document and Fluidic ship without it, ROADMAP.md uses \"$FINALEREV_WORK/issue-10/corpus/owner\" instead of a home path, and the Hero SVG font warning is now labelled as dependent on that run's font environment, while the safer writer, its race/close/rollback tests and the shared export design are unchanged.",
+  "responseSha256": "4ca7ff9f310e65199f46cc44f812839993e714cb7591d129e37d32b7ba54d75f",
+  "revisionCommitSha": "7ad9e91289094dff1d1f8ab8d616822857b23de3",
+  "round": 1
+}
