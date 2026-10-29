@@ -1,0 +1,30 @@
+## Comparison
+
+Prefer Codex implementation `716ca07ceb981a177e6dc7cba251bc14daee604c` over Claude implementation `b6ac5aec0ce96c8ef4cdb4e5b85cd34c6ed46052`. Both implement the selected portable-core scope. Codex has stronger publication failure handling and focused regression coverage. Claude has one reproduced rollback-reporting defect below. Final acceptance still requires the coordinator's checks at the selected pin.
+
+### Finding
+
+`app/document/export/ScoreExport.cpp:234` (Claude, P2): When rollback cannot remove a created output or establish that it is gone, the failure must identify that potentially remaining path. Here, a failed `remove` is reported only if a subsequent `symlink_status` positively reports existence. If directory search permission is lost during a multi-file write, both calls fail; `exists` returns false for the failed status, and the function reports only the later write failure. The first output remains on disk without being identified to the caller. This breaks the promised cleanup/error behavior and leaves the user unable to tell which partial exports require cleanup.
+
+A focused non-root reproduction passed two valid leaf outputs to the writer, revoked directory permissions after the first exclusive creation while its 64 MiB payload was writing, and restored permissions after the exception. Claude reported only `The export could not be written to second.musicxml.`; `first.musicxml` still existed. Codex also could not remove that file, but its exception identified the full residual path and `Permission denied`, preserving the primary failure. A regression should require that every unsuccessfully removed owned output is named even when the existence check also fails. Codex's implementation at `app/document/export/ScoreExport.cpp:173` records the removal error directly.
+
+### Scope, reuse, and coverage
+
+| Area | Comparison |
+| --- | --- |
+| Scope and files | Both change the same 18 product/build/documentation paths from the approved map. The only new production files are `export/ScoreExport.h` and `.cpp`, a justified portable adapter boundary. Neither adds UI, a registry, a new dependency package, printing/audio, or unrelated refactoring. |
+| Converter reuse | Both use the pinned Denigma MusicXML, MNX, MSS and SVG converters. Archive conversion uses retained bytes, preserving metadata and embedded graphics; legacy MUS uses retained bytes, and New uses its generated XML. Neither reopens the original score to export it. |
+| Diagnostics and concurrency | Both reuse the importer mutex through `musxLogMutex()`, serialize conversion with import/New, collect callback diagnostics once, preserve MNX validation warnings, and discard failed conversions' buffers. |
+| Build and documentation | Both privately link the existing format targets, record the additional resolved dependencies, extend the existing CTest/CI entry, localize adapter errors in all three catalogs, and update the existing source-tree inventory, roadmap and notices. MSS is correctly described as style settings and SVG as Shape Designer output. New remains explicitly unsupported for the three score/style formats because its starter records are incomplete. |
+| Content tests | Both extend `MusicDocumentTests.cpp`, reusing existing fixture, scratch, read and container helpers and provisioned Denigma scores. They check MusicXML pitches against the reference, MNX content/schema warnings, actual MSS settings, selected/all/no SVG content, linked-part counts and duplicate names, invalid options including 16-bit shape overflow, Unicode writes, source preservation, and concurrent import/export. |
+| Publication tests | Claude covers existing-output refusal and a missing directory, but has no focused mid-write/rollback test. Codex adds a small private test entry into the actual writer to exercise a competing creation after preflight, close failure, rollback and residual reporting. That extra machinery is justified by these otherwise difficult failure paths; it adds no public API or test file. Codex also checks leaf names, result status, empty buffers and duplicate outputs before publishing, and covers retained-source export after source removal. |
+
+The public `ExportResult` is mutable. A supplementary synthetic probe with `../escaped.musicxml` confirmed that Claude's writer accepts an out-of-directory path while Codex rejects it. Normal results from both converters sanitize names, so this is additional API-boundary protection in Codex, not a demonstrated traversal from an ordinary imported score.
+
+### Verification evidence and limits
+
+Read both exact bound worktrees and the existing Codex `build/debug/Testing/Temporary/LastTest.log`: `document-core` and `document-export` passed in the implementation phase (0.16 s and 2.65 s). The earlier Codex implementation work also built the document tests and Fluidic, validated the source-tree structure, and exercised all four formats on all seven owner corpus copies with no conversion failures or changed source bytes. These are local observations, not coordinator verification results.
+
+For this review, ran only the targeted writer investigation above. The probe compiled Claude's unmodified bound `ScoreExport.cpp` and linked it against the existing dependency/document/localization support libraries; the control linked Codex's existing document library. It establishes the writer control-flow defect, not full verification of Claude's candidate. Temporary probe files are under `/private/tmp/issue-64-review`; neither bound worktree nor any source score was changed.
+
+The action supplies no coordinator verification results for either pin and no recorded Claude test results. Missing results are not a pass. Neither Windows execution nor opening exports in consumer applications was performed in this review. Both use ASCII case folding for name deduplication; other filesystem-equivalent Unicode names can still cause a safe publication refusal. No additional must-fix defect was found in the Codex pin during this comparison.
