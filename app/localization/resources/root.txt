@@ -1,5 +1,10 @@
 // UTF-8 ICU resources. Keep every message key in every shipped language.
 root {
+    ExportOptionsInvalid { "The selected options are not valid for {0} export." }
+    ExportDestinationExists { "{0} already exists and was not replaced." }
+    ExportWriteFailed { "The export could not be written to {0}." }
+    ExportCleanupFailed { "Some export files could not be removed. Remaining files and errors:\n{0}" }
+    ExportEmptyOutput { "The converter produced an empty output file." }
     UntitledTitle { "Untitled" }
     ErrorCannotRead { "Cannot read this score. Check that it exists and you have read permission." }
     ErrorReadFailed { "Reading the score failed. Try a local, readable copy." }

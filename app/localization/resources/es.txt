@@ -1,5 +1,10 @@
 // UTF-8 ICU resources. Keep every message key in every shipped language.
 es {
+    ExportOptionsInvalid { "Las opciones seleccionadas no son válidas para exportar a {0}." }
+    ExportDestinationExists { "{0} ya existe y no se ha reemplazado." }
+    ExportWriteFailed { "No se ha podido escribir la exportación en {0}." }
+    ExportCleanupFailed { "No se han podido eliminar algunos archivos de la exportación. Archivos restantes y errores:\n{0}" }
+    ExportEmptyOutput { "El conversor ha generado un archivo de salida vacío." }
     UntitledTitle { "Sin título" }
     ErrorCannotRead { "No se puede leer esta partitura. Comprueba que existe y que tienes permiso de lectura." }
     ErrorReadFailed { "No se ha podido leer la partitura. Prueba con una copia local legible." }

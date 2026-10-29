@@ -22,6 +22,11 @@ enum class Language { English, Spanish, Italian };
     X(ErrorArchiveExtraction) \
     X(ErrorUnsupportedScore) \
     X(ImportReadOnlyNotice) \
+    X(ExportOptionsInvalid) \
+    X(ExportDestinationExists) \
+    X(ExportWriteFailed) \
+    X(ExportCleanupFailed) \
+    X(ExportEmptyOutput) \
     X(MenuQuitApp) \
     X(MenuFile) \
     X(MenuNew) \

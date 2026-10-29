@@ -1,5 +1,8 @@
 #include "MusicDocument.h"
 #include "Localization.h"
+#include "export/ScoreExport.h"
+#include <pugixml.hpp>
+#include <nlohmann/json.hpp>
 #include <score_encoder/score_encoder.h>
 #include <zip.h>
 #include <zlib.h>
@@ -10,9 +13,12 @@
 #include <array>
 #include <chrono>
 #include <fstream>
+#include <functional>
+#include <future>
 #include <iostream>
 #include <set>
 #include <stdexcept>
+#include <cstdlib>
 
 using finalerev::MusicDocument;
 namespace l10n = finalerev::localization;
@@ -172,8 +178,338 @@ static void container(const fs::path& path, const std::string& xml) {
     require(zipClose(zip, nullptr) == ZIP_OK, "ZIP close");
 }
 
+// Private publication fault seam, available only in BUILD_TESTING builds.
+namespace finalerev::integration {
+std::vector<fs::path> writeExportForTest(const ExportResult&, const fs::path&,
+    const std::function<void(std::string_view, const fs::path&, std::ofstream*)>&);
+}
+using finalerev::ExportFormat;
+using finalerev::ExportOptions;
+using finalerev::ExportParts;
+using finalerev::ExportResult;
+using finalerev::ExportStatus;
+using finalerev::ExportDiagnostic;
+
+static pugi::xml_document outputXml(const finalerev::ExportOutput& output) {
+    pugi::xml_document xml;
+    require(bool(xml.load_buffer(output.data.data(), output.data.size())), "Export XML not parseable");
+    return xml;
+}
+static bool produced(const ExportResult& result) {
+    return result.status == ExportStatus::Succeeded || result.status == ExportStatus::SucceededWithWarnings;
+}
+static void content(const ExportResult& result, ExportFormat format) {
+    require(produced(result) && !result.outputs.empty(), "Export failed to produce content");
+    for (const auto& output : result.outputs) {
+        require(!output.data.empty(), "Empty export output");
+        if (format == ExportFormat::Mnx) {
+            const auto json = nlohmann::json::parse(output.data);
+            require(json.contains("mnx") && json.contains("global") && json.contains("parts"), "MNX structure");
+        } else {
+            auto xml = outputXml(output);
+            const auto root = format == ExportFormat::MusicXml ? "score-partwise" :
+                format == ExportFormat::MuseScoreStyle ? "museScore" : "svg";
+            require(bool(xml.child(root)), "Export XML root");
+        }
+    }
+}
+static std::vector<std::string> pitches(const pugi::xml_document& xml) {
+    std::vector<std::string> result;
+    for (const auto& node : xml.select_nodes("//note/pitch/step")) result.emplace_back(node.node().child_value());
+    return result;
+}
+static ExportResult preservedExport(const MusicDocument& doc, const ExportOptions& options) {
+    const auto title = doc.title();
+    const auto path = doc.sourcePath();
+    const auto summary = doc.summary();
+    const auto bytes = doc.originalBytes();
+    const auto xml = doc.sourceXml();
+    const auto diagnostics = doc.diagnostics();
+    auto result = finalerev::exportDocument(doc, options);
+    require(doc.title() == title && doc.sourcePath() == path && doc.originalBytes() == bytes &&
+        doc.sourceXml() == xml && doc.diagnostics() == diagnostics &&
+        doc.summary().staffIds == summary.staffIds && doc.summary().measureIds == summary.measureIds &&
+        doc.summary().entryIds == summary.entryIds && doc.summary().firstClef == summary.firstClef &&
+        doc.summary().firstKey == summary.firstKey && doc.summary().firstBeats == summary.firstBeats &&
+        doc.summary().firstBeatDuration == summary.firstBeatDuration, "Export changed document");
+    return result;
+}
+static std::string failure(const std::function<void()>& operation) {
+    try { operation(); } catch (const std::exception& error) { return error.what(); }
+    throw std::runtime_error("Expected export failure was accepted");
+}
+
+static void writerFailures(const fs::path& root) {
+    using finalerev::writeExport;
+    using finalerev::integration::writeExportForTest;
+    ExportResult result{ExportStatus::Succeeded,
+        {{"one.musicxml", {'A', '\n', 'B'}}, {"two.musicxml", {'C'}}}, {}};
+    auto directory = root / "failures";
+    fs::create_directory(directory);
+    auto paths = writeExport(result, directory);
+    require(read(paths[0]) == result.outputs[0].data && read(paths[1]) == result.outputs[1].data,
+        "Writer changes output bytes");
+    failure([&] { writeExport(result, directory); });
+    require(read(paths[0]) == result.outputs[0].data, "Collision replaced existing output");
+    fs::remove_all(directory);
+    failure([&] { writeExport(result, directory); });
+    fs::create_directory(directory);
+
+    // Another writer wins after preflight. The losing writer must neither truncate
+    // the winning file nor remove it while rolling back its own first output.
+    failure([&] { writeExportForTest(result, directory, [](auto phase, const auto& path, auto*) {
+        if (phase == "before-create" && path.filename() == "two.musicxml") {
+            std::ofstream other(path, std::ios::binary); other << "keep";
+        }
+    }); });
+    require(!fs::exists(directory / "one.musicxml") && read(directory / "two.musicxml") ==
+        std::vector<std::uint8_t>({'k', 'e', 'e', 'p'}), "Exclusive creation or rollback ownership");
+    fs::remove(directory / "two.musicxml");
+
+    // Model a stream whose final close reports failure after buffered writes.
+    failure([&] { writeExportForTest(result, directory, [](auto phase, const auto& path, auto* stream) {
+        if (phase == "after-close" && path.filename() == "two.musicxml") stream->setstate(std::ios::badbit);
+    }); });
+    require(fs::is_empty(directory), "Close failure left outputs without reporting failure");
+    const auto residue = failure([&] { writeExportForTest(result, directory, [](auto phase, const auto& path, auto* stream) {
+        if (phase == "after-close" && path.filename() == "two.musicxml") stream->setstate(std::ios::badbit);
+        if (phase == "before-remove" && path.filename() == "one.musicxml") throw std::runtime_error("cleanup denied");
+    }); });
+    require(fs::exists(directory / "one.musicxml") && !fs::exists(directory / "two.musicxml") &&
+        residue.find("one.musicxml") != std::string::npos && residue.find("two.musicxml") != std::string::npos &&
+        residue.find("cleanup denied") != std::string::npos, "Residual output/primary error not reported");
+    fs::remove(directory / "one.musicxml");
+
+    auto unsafe = result;
+    for (const auto& name : {"../escape.musicxml", "CON.musicxml", "a\\b.musicxml", "one.musicxml."}) {
+        unsafe.outputs[1].fileName = name;
+        failure([&] { writeExport(unsafe, directory); });
+        require(fs::is_empty(directory), "Unsafe filename published output");
+    }
+    fs::create_directory(directory / "one.musicxml");
+    failure([&] { writeExport(result, directory); });
+    require(fs::is_directory(directory / "one.musicxml"), "Writer changed existing directory");
+    fs::remove(directory / "one.musicxml");
+    std::error_code linkError;
+    fs::create_symlink(root / "absent-target", directory / "one.musicxml", linkError);
+    if (!linkError) { // Windows accounts can lack permission to create symlinks.
+        failure([&] { writeExport(result, directory); });
+        require(fs::is_symlink(directory / "one.musicxml") && !fs::exists(root / "absent-target"), "Followed dangling symlink");
+        fs::remove(directory / "one.musicxml");
+    }
+    result.status = ExportStatus::Failed;
+    failure([&] { writeExport(result, directory); });
+    require(fs::is_empty(directory), "Writer published a failed conversion");
+}
+
+static void exports(const fs::path& inputs) {
+    Scratch scratch;
+    const auto source = inputs / fs::path(u8"notAscii-其れ.musx");
+    const auto legacyPath = inputs / "legacy-mus/F100-shapexp.mus";
+    const auto complexPath = inputs / "large_orchestra.musx";
+    const auto sourceBefore = read(source), legacyBefore = read(legacyPath), complexBefore = read(complexPath);
+    auto doc = MusicDocument::open(source);
+    ExportOptions options;
+    options.parts = ExportParts::ScoreAndLinkedParts;
+    auto score = preservedExport(*doc, options);
+    content(score, options.format);
+    require(score.status == ExportStatus::Succeeded && score.outputs.size() == 2 &&
+        score.outputs[0].fileName == "notAscii-其れ.musicxml" && score.outputs[1].fileName == "notAscii-其れ.オボえ.musicxml", "Score/part names");
+    auto xml = outputXml(score.outputs.front());
+    const auto referenceBytes = read(inputs / fs::path(u8"reference/notAscii-其れ.massaged.musicxml"));
+    pugi::xml_document reference;
+    require(bool(reference.load_buffer(referenceBytes.data(), referenceBytes.size())), "Pitch reference unreadable");
+    require(pitches(xml) == pitches(reference) && !pitches(xml).empty(), "MusicXML pitch content");
+    options.parts = ExportParts::LinkedPartsNamed;
+    options.partNamePrefix = "Nope";
+    const auto missing = preservedExport(*doc, options);
+    require(missing.status == ExportStatus::NoMatchingContent && missing.outputs.empty() && missing.diagnostics.size() == 1 &&
+        missing.diagnostics[0].severity == ExportDiagnostic::Severity::Warning, "No matching parts/duplicated warning");
+
+    options = {};
+    options.format = ExportFormat::Mnx;
+    auto mnx = preservedExport(*doc, options);
+    content(mnx, options.format);
+    auto json = nlohmann::json::parse(mnx.outputs[0].data);
+    require(mnx.status == ExportStatus::Succeeded && mnx.outputs.size() == 1 && json["global"]["measures"].size() == 2 &&
+        json["parts"].size() == 1, "MNX score content");
+    options.mnxSchema = R"({"not":{}})";
+    const auto rejectedSchema = preservedExport(*doc, options);
+    require(rejectedSchema.status == ExportStatus::SucceededWithWarnings && rejectedSchema.outputs.size() == 1 &&
+        std::count_if(rejectedSchema.diagnostics.begin(), rejectedSchema.diagnostics.end(), [](const auto& d) {
+            return d.severity == ExportDiagnostic::Severity::Warning && d.message.starts_with("Schema validation errors");
+        }) == 1, "MNX validation failure was hidden or duplicated");
+
+    options = {};
+    options.format = ExportFormat::MuseScoreStyle;
+    options.parts = ExportParts::ScoreAndLinkedParts;
+    auto mss = preservedExport(*doc, options);
+    content(mss, options.format);
+    require(mss.outputs.size() == 2, "MSS part count");
+    for (const auto& output : mss.outputs) {
+        auto style = outputXml(output);
+        require(std::string_view(style.child("museScore").attribute("version").value()) == "4.60" &&
+            style.child("museScore").child("Style").child("pageWidth").text().as_double() == 8.5 &&
+            style.child("museScore").child("Style").child("spatium").text().as_double() == 1.808, "MSS settings");
+    }
+    options = {};
+    options.format = ExportFormat::ShapeSvg;
+    options.shapeIds = {3};
+    auto svg = preservedExport(*doc, options);
+    content(svg, options.format);
+    require(svg.outputs.size() == 1 && svg.outputs[0].fileName == "notAscii-其れ.shape-3.svg", "SVG shape selection");
+    auto shape = outputXml(svg.outputs[0]);
+    require(bool(shape.select_node("//path|//line|//polygon|//polyline|//rect|//ellipse|//circle")), "SVG geometry absent");
+    options.shapeIds.clear();
+    require(preservedExport(*doc, options).outputs.size() == 5, "SVG shape count");
+    options.shapeIds = {9999};
+    require(preservedExport(*doc, options).status == ExportStatus::NoMatchingContent, "Missing SVG shape status");
+
+    auto legacy = MusicDocument::open(legacyPath);
+    for (auto format : {ExportFormat::MusicXml, ExportFormat::Mnx, ExportFormat::MuseScoreStyle, ExportFormat::ShapeSvg}) {
+        options = {}; options.format = format;
+        auto output = preservedExport(*legacy, options);
+        content(output, format);
+        if (format == ExportFormat::MusicXml) require(bool(outputXml(output.outputs[0]).select_node("//note")), "Legacy notes missing");
+        if (format == ExportFormat::ShapeSvg) require(output.outputs.size() == 3, "Legacy SVG count");
+        const auto starter = preservedExport(*MusicDocument::create(), options);
+        require(starter.outputs.empty() && starter.status == (format == ExportFormat::ShapeSvg ?
+            ExportStatus::NoMatchingContent : ExportStatus::Failed), "Starter export status");
+        if (format != ExportFormat::ShapeSvg) require(std::any_of(starter.diagnostics.begin(), starter.diagnostics.end(),
+            [](const auto& d) { return d.severity == ExportDiagnostic::Severity::Error; }), "Starter failure lacks error");
+    }
+
+    // Same linked-part name twice must produce two distinct filenames.
+    const auto referenceXml = read(inputs / fs::path(u8"reference/notAscii-其れ.enigmaxml"));
+    pugi::xml_document duplicate;
+    require(bool(duplicate.load_buffer(referenceXml.data(), referenceXml.size())), "Duplicate fixture unreadable");
+    auto part = duplicate.select_node("//partDef[@cmper='1']").node();
+    require(bool(part), "Duplicate fixture part missing");
+    part.parent().append_copy(part).attribute("cmper").set_value(2);
+    std::ostringstream duplicateText; duplicate.save(duplicateText);
+    const auto duplicatePath = scratch.path / "dup.musx";
+    container(duplicatePath, duplicateText.str());
+    auto duplicateDoc = MusicDocument::open(duplicatePath);
+    options = {}; options.parts = ExportParts::ScoreAndLinkedParts;
+    const auto duplicated = preservedExport(*duplicateDoc, options);
+    require(duplicated.outputs.size() == 3 && duplicated.outputs[2].fileName == "dup.オボえ-2.musicxml", "Duplicate part names collide");
+
+    std::vector<ExportOptions> invalid;
+    auto bad = ExportOptions{}; bad.format = ExportFormat::Mnx; bad.parts = ExportParts::ScoreAndLinkedParts; invalid.push_back(bad);
+    bad = {}; bad.partNamePrefix = "x"; invalid.push_back(bad);
+    bad = {}; bad.parts = ExportParts::LinkedPartsNamed; invalid.push_back(bad);
+    bad = {}; bad.format = ExportFormat::MuseScoreStyle; bad.includeTempoTool = true; invalid.push_back(bad);
+    bad = {}; bad.format = ExportFormat::ShapeSvg; bad.cueLayer = 1; invalid.push_back(bad);
+    for (int layer : {0, 5}) { bad = {}; bad.cueLayer = layer; invalid.push_back(bad); }
+    bad = {}; bad.splitInstruments = true; invalid.push_back(bad);
+    bad = {}; bad.mnxSchema = "{}"; invalid.push_back(bad);
+    bad = {}; bad.shapeIds = {3}; invalid.push_back(bad);
+    bad = {}; bad.usePageScale = true; invalid.push_back(bad);
+    for (int id : {-1, 0, 65536, 65539}) { bad = {}; bad.format = ExportFormat::ShapeSvg; bad.shapeIds = {id}; invalid.push_back(bad); }
+    for (const auto& request : invalid) {
+        const auto output = preservedExport(*doc, request);
+        require(output.status == ExportStatus::Failed && output.outputs.empty() && output.diagnostics.size() == 1 &&
+            output.diagnostics[0].severity == ExportDiagnostic::Severity::Error, "Invalid option accepted");
+    }
+
+    auto complex = MusicDocument::open(complexPath);
+    options = {}; options.parts = ExportParts::ScoreAndLinkedParts;
+    auto orchestra = preservedExport(*complex, options);
+    content(orchestra, options.format);
+    require(orchestra.outputs.size() == 35 && outputXml(orchestra.outputs.front()).select_nodes("//score-part").size() == 44,
+        "Orchestral parts missing");
+    auto directory = scratch.path / fs::path(u8"export-é 楽譜");
+    fs::create_directory(directory);
+    const char* keep = std::getenv("FINALEREV_EXPORT_KEEP");
+    if (keep && *keep) {
+        const std::string destination(keep);
+        directory = fs::path(std::u8string(destination.begin(), destination.end()));
+        require(fs::is_directory(directory), "FINALEREV_EXPORT_KEEP must name an existing directory");
+    }
+    const auto written = finalerev::writeExport(orchestra, directory);
+    require(written.size() == 35, "Orchestral file count");
+    for (std::size_t i = 0; i < written.size(); ++i) require(read(written[i]) == orchestra.outputs[i].data, "Written bytes differ");
+    options.format = ExportFormat::MuseScoreStyle;
+    const auto orchestraStyles = preservedExport(*complex, options);
+    require(orchestraStyles.outputs.size() == 35, "Orchestral MSS count");
+    content(orchestraStyles, options.format);
+    if (keep && *keep) finalerev::writeExport(orchestraStyles, directory);
+    options = {}; options.format = ExportFormat::ShapeSvg;
+    const auto orchestraShapes = preservedExport(*complex, options);
+    require(orchestraShapes.outputs.size() == 125, "Orchestral SVG count");
+    content(orchestraShapes, options.format);
+    if (keep && *keep) finalerev::writeExport(orchestraShapes, directory);
+    writerFailures(scratch.path);
+
+    // Extension does not identify input; a retained archive remains exportable
+    // after its disposable source path disappears.
+    const auto renamed = scratch.path / "archive.mus";
+    fs::copy_file(source, renamed);
+    const auto retained = MusicDocument::open(renamed);
+    fs::remove(renamed);
+    content(preservedExport(*retained, {}), ExportFormat::MusicXml);
+    const auto baseline = MusicDocument::open(duplicatePath)->diagnostics();
+    auto importer = std::async(std::launch::async, [&] {
+        for (int i = 0; i < 4; ++i) {
+            require(MusicDocument::open(duplicatePath)->diagnostics() == baseline, "Import/export logger crossed operations");
+            require(MusicDocument::create()->diagnostics().empty(), "Export logger contaminated New");
+        }
+    });
+    auto exporter = std::async(std::launch::async, [&] {
+        for (int i = 0; i < 4; ++i) require(preservedExport(*doc, {}).status == ExportStatus::Succeeded, "Concurrent export failed");
+    });
+    importer.get(); exporter.get();
+    require(read(source) == sourceBefore && read(legacyPath) == legacyBefore && read(complexPath) == complexBefore,
+        "Export changed fixture bytes");
+    std::cout << "PASS: portable export content, options, parts, shapes, legacy/New, diagnostics, Unicode writes, rollback, preservation, concurrency\n";
+}
+
+static void exportCorpus(const fs::path& directory) {
+    Scratch scratch;
+    std::vector<fs::path> inputs;
+    for (const auto& entry : fs::directory_iterator(directory)) {
+        if (entry.is_regular_file() && entry.path().extension() == ".musx") inputs.push_back(entry.path());
+    }
+    std::sort(inputs.begin(), inputs.end());
+    require(!inputs.empty(), "Corpus contains no MUSX inputs");
+    std::size_t failures = 0;
+    constexpr std::array formatNames{"MusicXML", "MNX", "MSS", "SVG"};
+    constexpr std::array statusNames{"succeeded", "warnings", "no-content", "failed"};
+    for (std::size_t i = 0; i < inputs.size(); ++i) {
+        const auto before = read(inputs[i]);
+        const auto doc = MusicDocument::open(inputs[i]);
+        for (auto format : {ExportFormat::MusicXml, ExportFormat::Mnx, ExportFormat::MuseScoreStyle, ExportFormat::ShapeSvg}) {
+            ExportOptions options; options.format = format;
+            if (format == ExportFormat::MusicXml || format == ExportFormat::MuseScoreStyle) options.parts = ExportParts::ScoreAndLinkedParts;
+            const auto output = preservedExport(*doc, options);
+            std::cout << inputs[i].filename() << " format=" << formatNames[static_cast<int>(format)]
+                << " status=" << statusNames[static_cast<int>(output.status)] << " outputs=" << output.outputs.size()
+                << " diagnostics=" << output.diagnostics.size() << '\n';
+            for (const auto& diagnostic : output.diagnostics) {
+                if (diagnostic.severity != ExportDiagnostic::Severity::Info) std::cout << "  " << diagnostic.message << '\n';
+            }
+            if (output.status == ExportStatus::Failed) {
+                ++failures;
+                require(output.outputs.empty(), "Failed corpus conversion retained outputs");
+            } else if (output.status == ExportStatus::NoMatchingContent) {
+                require(output.outputs.empty(), "No-content corpus result has outputs");
+            } else {
+                content(output, format);
+                auto destination = scratch.path / (std::to_string(i) + "-" + std::to_string(static_cast<int>(format)));
+                fs::create_directory(destination);
+                const auto paths = finalerev::writeExport(output, destination);
+                for (std::size_t n = 0; n < paths.size(); ++n) require(read(paths[n]) == output.outputs[n].data, "Corpus write differs");
+            }
+            require(read(inputs[i]) == before, "Corpus source changed");
+        }
+    }
+    std::cout << "Corpus: " << inputs.size() << " sources preserved; conversion failures=" << failures << '\n';
+}
+
 int main(int argc, char** argv) {
     try {
+        if (argc == 3 && std::string_view(argv[1]) == "--export") { exports(argv[2]); return 0; }
+        if (argc == 3 && std::string_view(argv[1]) == "--export-corpus") { exportCorpus(argv[2]); return 0; }
         if (argc == 3 && std::string_view(argv[1]) == "--existing") {
             auto before = read(argv[2]);
             auto doc = MusicDocument::open(argv[2]);
