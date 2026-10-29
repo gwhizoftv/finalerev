@@ -1,0 +1,24 @@
+{
+  "actionId": "af794eaf-85f1-427f-ac6e-f9d0e0a281d0",
+  "agent": "claude",
+  "artifact": "comparison-ballot",
+  "choice": "codex",
+  "implementations": [
+    {
+      "agent": "claude",
+      "commitSha": "b6ac5aec0ce96c8ef4cdb4e5b85cd34c6ed46052",
+      "path": ".signals/issue-64/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "716ca07ceb981a177e6dc7cba251bc14daee604c",
+      "path": ".signals/issue-64/implementation-ready-codex.json"
+    }
+  ],
+  "inputSetHash": "be0160d60624bd19457bc3c4586085c7dde3b5e501d719d98668b360f5f72486",
+  "issue": 64,
+  "issueSessionId": "issue-64:77f6a2dc256b31d0227f9ba450b60a868228323f",
+  "protocolVersion": 2,
+  "rationale": "Both pins implement the same API, routing, options, diagnostics and naming, but codex's writer also rejects unsafe or reserved names and non-completed results and its tests cover exclusive creation after preflight, checked close and rollback residue, whereas the claude pin lets caller-supplied names escape the destination folder and leaves those failure paths untested; codex's remaining issues (test hook compiled into the shipping library, a hardcoded home path and an environment-dependent font warning in ROADMAP.md) are small revisions.",
+  "responseSha256": "0763e77972baa5c15d4c5204de0a06fe91ad0a4a753fe24eba87564ddc6117ae"
+}
