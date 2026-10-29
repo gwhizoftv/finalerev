@@ -34,7 +34,13 @@ namespace remains `finalerev::integration`; this is a settled Stage 1 choice.
   window; and `ApplicationMenus` builds the menus. Cancel creates no session.
   The document controller is an NSObject over the existing portable session,
   and `Info.plist.in` retains the bundle identity and document types.
-- `app/CMakeLists.txt` adds the document and Apple-only macOS directories.
+- `app/localization/` (`finalerev-localization`, issue 62) holds every
+  user-visible string as a `TextId`, with English, Spanish and Italian UTF-8
+  tables. Both the document core and the macOS UI use it; the macOS UI goes
+  through `FCText`. `Info.plist.in` declares `en`, `es` and `it`, and
+  `es.lproj`/`it.lproj` translate the Finder document kind. See the
+  [localization requirements](LOCALIZATION.md).
+- `app/CMakeLists.txt` adds the localization, document and Apple-only macOS directories.
   `app/document/CMakeLists.txt` owns `finalerev-document` and
   `finalerev-document-tests`; `app/macos/CMakeLists.txt` owns the static
   `finalerev-macos-ui` library and the Fluidic bundle. The bundle directly
@@ -325,3 +331,146 @@ controller and removes the stale Stage 1 delegate sentence from SOURCE-TREE.
 The Debug preset build, all three configured CTests and the hermetic source-tree
 check passed again on 2026-10-27. No runtime logic changed, and the interactive
 checks above were not repeated for this revision.
+
+## Localization validation (issue 62)
+
+On 2026-10-28 these checks passed locally:
+
+- **Build and tests:** `cmake --preset debug`, `cmake --build --preset debug`
+  and `ctest --preset debug --no-tests=error` passed `native-toolchain` and
+  `document-core` (2/2). The optional existing-MUSX test is not configured in
+  this checkout.
+- **Catalog tests:** `document-core` now checks:
+  - every `TextId` appears exactly once per language, as valid UTF-8 with
+    the English placeholders;
+  - language matching, including `es-MX`, `it_IT`, `ja-JP`, `zh-Hans-CN` and
+    the `est` prefix boundary;
+  - `{0}` substitution of `楽譜`;
+  - the Italian default title and Italian core error, then restoring English.
+
+  Removing the `{0}` from the Italian `MenuQuitApp` entry made the test fail
+  with "Catalog placeholders differ from English". The restored file passed
+  again.
+- **`--inspect`:** running it on `F2000-empty.mus` exited 0 with empty
+  stderr. Its stdout was byte-identical to the output that the
+  pre-localization literals produce: one staff, one measure, zero entries,
+  8200 retained bytes and the English import notice.
+- **Bundle:** `plutil -lint` passed for the built `Info.plist` and both
+  `InfoPlist.strings`. The bundle contains `Resources/es.lproj` and
+  `Resources/it.lproj`, and declares `CFBundleDevelopmentRegion` `en` and
+  `CFBundleLocalizations` `en`, `es` and `it`.
+- **Source tree:** `python3 scripts/source_tree.py --write`,
+  `--structure-only` and the full check passed. `CROSSWALK.md` and both TSVs
+  kept their committed blob hashes. `python3 scripts/app-dependencies.py
+  verify` passed, and relative links in the edited guides resolve.
+
+The app was launched with process-only `-AppleLanguages` arguments, and the
+menu bar and welcome window were read through System Events:
+
+- **Spanish:** Archivo, Edición, Salir de Fluidic, and AppKit's own "Salir y
+  cerrar todas las ventanas". The window title is "Te damos la bienvenida a
+  Fluidic".
+- **Italian:** File, Modifica, Esci da Fluidic and "Esci e chiudi tutte le
+  finestre". The window title is "Ti diamo il benvenuto in Fluidic".
+- **Japanese** (unsupported): the English titles.
+- **Welcome window:** in Spanish and Italian the widest element was 305 pt in
+  the 460 pt window.
+
+The New dialog, Open panel, error alert and score window were not checked
+interactively in the translated languages in this first pass; revision round 1
+below covers them. No MSVC or coordinator acceptance result is claimed.
+
+Revision round 1 made three changes:
+
+- **Language matching:** `tagMatches` normalizes the supported tag as well as
+  the preferred one, so a future script-qualified tag such as `zh-Hans`
+  matches `zh-Hans`, `zh-Hans-CN` and `ZH_hans_cn`.
+- **Catalog checks:** the test reads each raw table entry, so the English
+  fallback can no longer hide an empty translation. It also rejects stray or
+  malformed braces and self-tests its UTF-8 validator against six invalid
+  sequences.
+- **More test cases:** preference order between two supported languages,
+  that substituted `{0}` text is not expanded again, and that a missing
+  argument leaves the template intact.
+
+On 2026-10-28 these checks passed:
+
+- **Build and tests:** the Debug build and both CTests (2/2).
+- **Mutation checks:** each change below made `document-core` fail with the
+  message shown; each file was restored and the tests passed again.
+  - an empty Italian `MenuNew` entry: "Catalog text empty or invalid UTF-8";
+  - a stray `}` in Italian `MenuQuitApp`: "Unmatched catalog brace";
+  - the old matcher that normalized only the preferred tag: "Script tag
+    matching".
+
+The app was again launched with process-only `-AppleLanguages`, and its
+windows were read through System Events:
+
+- **Spanish:**
+  - the New dialog ("Nueva partitura", its details, Cancelar/Crear,
+    placeholder "Título (opcional)", accessibility label "Título de la
+    partitura");
+  - the new score window ("Sin título" with the Spanish summary);
+  - the Open panel title "Abrir partitura existente";
+  - opening a malformed file gave the alert "No se ha podido abrir la
+    partitura" with Aceptar.
+
+  A one-time screen capture showed the Open panel's Cancelar/Abrir buttons
+  and Spanish sidebar. It was deleted right away, because it also captured
+  unrelated windows.
+- **Italian:**
+  - the New dialog (Annulla/Crea, "Titolo (facoltativo)", "Titolo della
+    partitura");
+  - the score window ("Senza titolo" with the Italian summary);
+  - the Open panel title "Apri partitura esistente";
+  - the error alert "Impossibile aprire la partitura" with OK.
+
+The Open panel's own buttons in Italian were not read, because AppKit draws
+them out of process.
+
+### ICU revision (owner request)
+
+At the owner's request, the custom catalog was replaced with ICU4C 79.1,
+building on codex's isolated prototype of the same change. The three C++
+tables became UTF-8 ICU resource bundles, compiled and embedded at build
+time. `LocaleMatcher` replaces `tagMatches`, and `MessageFormat` replaces
+`{N}` substitution, with typed numeric arguments. The review of the prototype
+added three changes:
+
+- **One ID list:** `FINALEREV_TEXT_IDS` generates both the `TextId` enum and
+  the resource keys, so a reordered key cannot attach a message to the wrong
+  ID.
+- **Invalid argument bytes:** argument values convert with U+FFFD
+  substitution. Before, one invalid byte in an upstream diagnostic replaced
+  the translated import error with "ICU localization: U_INVALID_CHAR_FOUND".
+  Catalog patterns still convert strictly.
+- **Catalog checks:** a stray top-level `}` is rejected (ICU parses it as
+  text), and a message without arguments must format to itself, because
+  `text()` returns it unparsed.
+
+On 2026-10-28, in a fresh `build/icu-debug` configured against an
+ICU-provisioned dependency area, these checks passed:
+
+- **Build and tests:** the Debug build, both CTests (2/2) and the six
+  `scripts/test_app_dependencies.py` tests.
+- **Mutation checks:** each change below to `resources/it.txt` made
+  `document-core` fail with the message shown, and restoring it restored the
+  pass.
+  - a stray `}` in `MenuQuitApp`: "Unmatched catalog brace";
+  - `L''importazione` in `ImportReadOnlyNotice`: "Plain catalog text changes
+    under ICU formatting";
+  - an empty `MenuNew`: "Catalog text empty or invalid UTF-8".
+- **Other checks:**
+  - `source_tree.py`, both full and `--structure-only`;
+  - `app-dependencies.py verify`;
+  - `--inspect` on `F2000-empty.mus`, byte-identical to the pre-ICU build;
+  - `otool -L`, which lists no ICU library (static linking), and
+    `ICU-LICENSE.txt` in Resources.
+
+The Debug executable is 112,084,376 bytes, about 32 MB of which is ICU
+data.
+
+Through System Events, the Spanish and Italian menus and welcome window are
+translated, and Japanese falls back to English. In Italian, a new score's
+New dialog and its "Senza titolo" summary window are also translated. The
+Windows MSBuild path is in CI but was not run on this Mac.

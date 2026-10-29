@@ -8,13 +8,25 @@ set_target_properties(finalerev-macos-ui PROPERTIES
 target_include_directories(finalerev-macos-ui PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
 target_compile_options(finalerev-macos-ui PRIVATE -fobjc-arc -Wall -Wextra)
 target_link_libraries(finalerev-macos-ui
-  PUBLIC finalerev-document "${APPKIT_FRAMEWORK}"
+  PUBLIC finalerev-document finalerev-localization "${APPKIT_FRAMEWORK}"
   PRIVATE "${UTI_FRAMEWORK}")
 
-add_executable(Fluidic MACOSX_BUNDLE main.mm)
+# Bundle localizations of Info.plist metadata; app text lives in finalerev-localization.
+set(localized_plist_strings es.lproj/InfoPlist.strings it.lproj/InfoPlist.strings)
+foreach(strings IN LISTS localized_plist_strings)
+  get_filename_component(locale_dir "${strings}" DIRECTORY)
+  set_source_files_properties("${strings}" PROPERTIES MACOSX_PACKAGE_LOCATION "Resources/${locale_dir}")
+endforeach()
+add_executable(Fluidic MACOSX_BUNDLE main.mm ${localized_plist_strings})
 set_target_properties(Fluidic PROPERTIES
   OBJCXX_STANDARD 23 OBJCXX_STANDARD_REQUIRED YES OBJCXX_EXTENSIONS NO
   MACOSX_BUNDLE_INFO_PLIST "${CMAKE_CURRENT_SOURCE_DIR}/Info.plist.in"
   RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}")
 target_compile_options(Fluidic PRIVATE -fobjc-arc -Wall -Wextra)
 target_link_libraries(Fluidic PRIVATE finalerev-macos-ui)
+
+# ICU is statically linked on macOS; ship the pinned dependency notices.
+add_custom_command(TARGET Fluidic POST_BUILD
+  COMMAND "${CMAKE_COMMAND}" -E copy_if_different
+    "${FINALEREV_DEPENDENCIES}/src/icu/LICENSE"
+    "$<TARGET_BUNDLE_DIR:Fluidic>/Contents/Resources/ICU-LICENSE.txt" VERBATIM)

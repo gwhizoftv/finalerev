@@ -3,8 +3,18 @@
 #include <sstream>
 #include <utility>
 
+using finalerev::localization::TextId;
+
+static NSString *FCStringWithBytes(std::string_view value) {
+    return [[NSString alloc] initWithBytes:value.data() length:value.size() encoding:NSUTF8StringEncoding];
+}
+
 NSString *FCStringWithUTF8(const std::string& value) {
-    return [[NSString alloc] initWithBytes:value.data() length:value.size() encoding:NSUTF8StringEncoding] ?: @"Invalid text encoding";
+    return FCStringWithBytes(value) ?: FCStringWithBytes(finalerev::localization::text(TextId::InvalidTextEncoding));
+}
+
+NSString *FCText(TextId id, std::initializer_list<finalerev::localization::Argument> args) {
+    return FCStringWithUTF8(finalerev::localization::format(id, args));
 }
 
 @implementation MusicWindowController {
@@ -20,17 +30,19 @@ NSString *FCStringWithUTF8(const std::string& value) {
         window.delegate = self;
         if (!_document->isNew()) window.representedURL = [NSURL fileURLWithPath:FCStringWithUTF8(_document->sourcePath().string())];
         const auto& summary = _document->summary();
+        using finalerev::localization::format;
         std::ostringstream description;
         description << _document->title() << "\n\n"
-            << "Score staves: " << summary.staffIds.size() << "\nMeasures: " << summary.measureIds.size()
-            << "\nEntries: " << summary.entryIds.size() << "\n\n";
+            << format(TextId::SummaryStaves, {static_cast<std::int64_t>(summary.staffIds.size())}) << "\n"
+            << format(TextId::SummaryMeasures, {static_cast<std::int64_t>(summary.measureIds.size())}) << "\n"
+            << format(TextId::SummaryEntries, {static_cast<std::int64_t>(summary.entryIds.size())}) << "\n\n";
         if (_document->isNew()) {
-            description << "Untitled in-memory document\nOne staff · Treble clef · C major · 4/4\nOne empty measure\n\nSaving is not available in this version.\n";
+            description << format(TextId::SummaryNewDocument) << "\n";
         } else {
-            description << "Loaded in memory\nOriginal source retained: " << _document->originalBytes().size() << " bytes\n";
+            description << format(TextId::SummaryLoaded, {static_cast<std::int64_t>(_document->originalBytes().size())}) << "\n";
         }
         if (!_document->diagnostics().empty()) {
-            description << "\nImport notes\n";
+            description << "\n" << format(TextId::SummaryImportNotes) << "\n";
             for (const auto& diagnostic : _document->diagnostics()) description << diagnostic << "\n";
         }
         NSScrollView *scroll = [[NSScrollView alloc] initWithFrame:window.contentView.bounds];

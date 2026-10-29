@@ -60,6 +60,14 @@ and links that library. There are eleven component/entry-point files, plus
 `CMakeLists.txt` and `Info.plist.in`, for thirteen files under `app/macos/`.
 The document library, test sources and CTest names are unchanged.
 
+**Observed after issue 62.** User-visible text now comes from
+`finalerev-localization` in `app/localization/`. It is a portable library
+built on ICU4C, holding the text IDs and the English, Spanish and Italian ICU
+resource bundles. The document
+library and `finalerev-macos-ui` link it. `app/macos/es.lproj` and
+`app/macos/it.lproj` hold the bundle's `InfoPlist.strings`. The
+[localization requirements](LOCALIZATION.md) apply to all new strings.
+
 **Observed.** The research names 634 source files through their static
 initializers, plus one unnamed range after the last initializer. It also names
 9 debug-map units. 8 of those units are not range names, and one,
@@ -78,11 +86,12 @@ sources are copied into `app/`.
 ## Architecture decisions
 
 **Proposed.** `app/` stays the application root. Responsibilities are split
-into four portable libraries and two platform UI libraries, each platform with
+into five portable libraries and two platform UI libraries, each platform with
 its own entry-point executable:
 
 | Folder | Target | Responsibility |
 | --- | --- | --- |
+| `app/localization/` | `finalerev-localization` | Text IDs, per-language ICU resource bundles, ICU language matching and message formatting for the core and every UI. |
 | `app/document/` | `finalerev-document` | Existing session and `import/` adapter; the registry and `export/` remain proposed. |
 | `app/editing/` | `finalerev-editing` | Edit commands, selection, undo/redo. |
 | `app/layout/` | `finalerev-layout` | Spacing, systems, pages, the positioned-glyph display list, hit regions, glyph mapping and the font-metrics interface. |
@@ -399,7 +408,19 @@ Generated from [design.json](source-tree/design.json) and the two crosswalk tabl
 │   │   ├── PageLayout.h
 │   │   ├── SystemLayout.cpp
 │   │   └── SystemLayout.h
+│   ├── localization/
+│   │   ├── resources/
+│   │   │   ├── es.txt
+│   │   │   ├── it.txt
+│   │   │   └── root.txt
+│   │   ├── CMakeLists.txt
+│   │   ├── Localization.cpp
+│   │   └── Localization.h
 │   ├── macos/
+│   │   ├── es.lproj/
+│   │   │   └── InfoPlist.strings
+│   │   ├── it.lproj/
+│   │   │   └── InfoPlist.strings
 │   │   ├── ApplicationMenus.h
 │   │   ├── ApplicationMenus.mm
 │   │   ├── AudioUnitPlaybackBackend.h
@@ -459,15 +480,16 @@ Generated from [design.json](source-tree/design.json) and the two crosswalk tabl
 | Target | Folder | Kind | Platform | Status | Depends on | External | Responsibility |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `app-build` | `app` | cmake-directory | portable | existing |  |  | Top-level application build directory. Adds the subsystem folders and owns no sources. |
-| `finalerev-document` | `app/document` | static-library | portable | existing |  | musx, finale_mus_reader, denigma, pugixml | Document session and import adapters, implemented in app/document since stage 1; the open-document registry and export adapters remain proposed. |
+| `finalerev-localization` | `app/localization` | static-library | portable | existing |  | icu | User-visible text catalog (issue 62): text IDs, English, Spanish and Italian ICU resources, ICU locale matching, the process language and typed ICU MessageFormat formatting. Used by the document core and every platform UI. |
+| `finalerev-document` | `app/document` | static-library | portable | existing | `finalerev-localization` | musx, finale_mus_reader, denigma, pugixml | Document session and import adapters, implemented in app/document since stage 1; the open-document registry and export adapters remain proposed. |
 | `finalerev-editing` | `app/editing` | static-library | portable | proposed | `finalerev-document` | musx | Edit commands, selection and undo/redo over the document's musx DOM. Gated by the SETUP.md section 2.2 mutation and writer proof. |
 | `finalerev-layout` | `app/layout` | static-library | portable | proposed | `finalerev-document` | musx, smufl_mapping | Engraving: spacing, systems, pages, positioned-glyph display list, hit regions, glyph mapping and the font-metrics interface that platforms implement. |
 | `finalerev-playback` | `app/playback` | static-library | portable | proposed | `finalerev-document` | musx | Repeat traversal, tempo and the performance-event timeline, document playback settings and the backend interface that platforms implement. |
-| `finalerev-macos-ui` | `app/macos` | static-library | macos | existing | `finalerev-document`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | AppKit, UniformTypeIdentifiers, CoreText, CoreGraphics, AVFAudio | Stage 2 Objective-C++ library: application lifecycle, document controller, summary windows, welcome window and menus. Currently links finalerev-document, AppKit and UniformTypeIdentifiers; score views, feature dialogs, drawing, fonts, printing and Audio Unit hosting remain proposed. |
+| `finalerev-macos-ui` | `app/macos` | static-library | macos | existing | `finalerev-document`, `finalerev-localization`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | AppKit, UniformTypeIdentifiers, CoreText, CoreGraphics, AVFAudio | Stage 2 Objective-C++ library: application lifecycle, document controller, summary windows, welcome window and menus. Currently links finalerev-document, finalerev-localization, AppKit and UniformTypeIdentifiers; score views, feature dialogs, drawing, fonts, printing and Audio Unit hosting remain proposed. |
 | `Fluidic` | `app/macos` | macos-bundle-executable | macos | existing | `finalerev-macos-ui` | AppKit | Bundle entry point: compiles main.mm and links finalerev-macos-ui (stage 2); --inspect uses MusicDocument through the UI library's public document dependency. |
-| `finalerev-windows-ui` | `app/windows` | static-library | windows | proposed | `finalerev-document`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | Windows SDK (UI framework is an open decision) | Separate Windows UI library with the same responsibilities as the macOS library. Framework (Win32 with Direct2D/DirectWrite or WinUI 3) is an open decision; no Windows file name is recovered evidence. |
+| `finalerev-windows-ui` | `app/windows` | static-library | windows | proposed | `finalerev-document`, `finalerev-localization`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | Windows SDK (UI framework is an open decision) | Separate Windows UI library with the same responsibilities as the macOS library. Framework (Win32 with Direct2D/DirectWrite or WinUI 3) is an open decision; no Windows file name is recovered evidence. |
 | `FluidicWin` | `app/windows` | windows-executable | windows | proposed | `finalerev-windows-ui` |  | Windows entry point only (output name Fluidic.exe). |
-| `finalerev-document-tests` | `tests` | test-executable | portable | existing | `finalerev-document` | denigma | Headless CTest coverage of the document layer, declared in app/document/CMakeLists.txt since stage 1. |
+| `finalerev-document-tests` | `tests` | test-executable | portable | existing | `finalerev-document`, `finalerev-localization` | denigma | Headless CTest coverage of the document layer, declared in app/document/CMakeLists.txt since stage 1. |
 
 ### File catalog
 
@@ -477,7 +499,18 @@ Every existing or proposed application file, by build target. *Implementation* i
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `app/CMakeLists.txt` | existing | build | Adds the document subdirectory and, on Apple platforms, the macos subdirectory; subsystem CMake files own their targets. |  |  | cmake/AppDependencies.cmake | high |
+| `app/CMakeLists.txt` | existing | build | Adds the localization and document subdirectories and, on Apple platforms, the macos subdirectory; subsystem CMake files own their targets. |  |  | cmake/AppDependencies.cmake | high |
+
+#### `finalerev-localization`
+
+| Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `app/localization/CMakeLists.txt` | existing | build | Declares the ICU-backed localization library and compiles/embeds ICU resource data using pinned genrb, pkgdata and genccode tools. |  |  |  | high |
+| `app/localization/Localization.h` | existing | app | Public catalog API: Language, TextId, translations, text lookup with English fallback, language matching, the process language and {N} formatting; ICU types remain private to the implementation. |  |  | `finalerev::localization::text`, `finalerev::localization::format`, `finalerev::localization::matchLanguage` | high |
+| `app/localization/Localization.cpp` | existing | app | ICU locale matching, atomic process language, embedded ResourceBundle lookup with English fallback, strict Unicode conversion and typed MessageFormat formatting. |  |  | app/localization/Localization.h | high |
+| `app/localization/resources/root.txt` | existing | app | ICU root resource bundle: English development text and explicit fallback. |  |  | app/localization/Localization.h | high |
+| `app/localization/resources/es.txt` | existing | app | Spanish ICU resource bundle for every text ID. |  |  | app/localization/Localization.h | medium; Initial translations need native-speaker review before a release. |
+| `app/localization/resources/it.txt` | existing | app | Italian ICU resource bundle for every text ID. |  |  | app/localization/Localization.h | medium; Initial translations need native-speaker review before a release. |
 
 #### `finalerev-document`
 
@@ -544,13 +577,13 @@ Every existing or proposed application file, by build target. *Implementation* i
 | `app/macos/FinaleAppDelegate.h` | existing | app | Application delegate interface. | [048 FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) |  | `FinaleAppDelegate`; AppKit | high |
 | `app/macos/FinaleAppDelegate.mm` | existing | app | Application launch, reopen and file-open callbacks; composes the document controller, welcome window and menus. | [048 FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) |  | `-[FinaleAppDelegate applicationDidFinishLaunching:]`; app/macos/FinaleAppDelegate.h, app/macos/FCMacDocumentController.h, app/macos/FinaleLaunchDialog.h, app/macos/ApplicationMenus.h | high |
 | `app/macos/FCMacDocumentController.h` | existing | app | NSObject document controller interface: Open/New actions and file opening; NSDocumentController adoption and recent documents remain future work. | [020 FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md) |  | `FCMacDocumentController`; AppKit | high |
-| `app/macos/FCMacDocumentController.mm` | existing | app | Open/New panels, error alerts and score-window ownership over MusicDocument; the MusicDocumentManager bridge waits for that registry. | [020 FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md) |  | app/macos/FCMacDocumentController.h, app/macos/MusicWindowController.h, app/document/MusicDocument.h, UniformTypeIdentifiers | high |
-| `app/macos/MusicWindowController.h` | existing | app | Score window controller interface and shared UTF-8 string conversion. | [013 MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) |  | `MusicWindowController`, `FCStringWithUTF8`; AppKit, app/document/MusicDocument.h | high |
-| `app/macos/MusicWindowController.mm` | existing | app | Score window lifetime, title and read-only session summary; holds a shared_ptr to MusicDocument until close. MusView remains proposed. | [013 MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) |  | app/macos/MusicWindowController.h, app/document/MusicDocument.h | high |
+| `app/macos/FCMacDocumentController.mm` | existing | app | Open/New panels, error alerts and score-window ownership over MusicDocument, with catalog text; the MusicDocumentManager bridge waits for that registry. | [020 FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md) |  | app/macos/FCMacDocumentController.h, app/macos/MusicWindowController.h, app/document/MusicDocument.h, UniformTypeIdentifiers | high |
+| `app/macos/MusicWindowController.h` | existing | app | Score window controller interface and the shared UTF-8 and catalog-text conversions to NSString. | [013 MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) |  | `MusicWindowController`, `FCStringWithUTF8`, `FCText`; AppKit, app/document/MusicDocument.h, app/localization/Localization.h | high |
+| `app/macos/MusicWindowController.mm` | existing | app | Score window lifetime, title and localized read-only session summary; holds a shared_ptr to MusicDocument until close. MusView remains proposed. | [013 MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) |  | app/macos/MusicWindowController.h, app/document/MusicDocument.h | high |
 | `app/macos/FinaleLaunchDialog.h` | existing | app | Welcome/startup window interface. | [471 FinaleLaunchDialog.cpp](source-files/471-FinaleLaunchDialog.cpp.md) |  | `FinaleLaunchDialog`; AppKit, app/macos/FCMacDocumentController.h | medium |
-| `app/macos/FinaleLaunchDialog.mm` | existing | app | Welcome window with Open/New; Objective-C++ adaptation of Finale's portable fcdlg::FinaleLaunchDialog. | [471 FinaleLaunchDialog.cpp](source-files/471-FinaleLaunchDialog.cpp.md) |  | app/macos/FinaleLaunchDialog.h, app/macos/FCMacDocumentController.h | medium; Finale's file is .cpp (fcdlg dialog framework); ours is AppKit .mm, and the Windows welcome window is separate. |
+| `app/macos/FinaleLaunchDialog.mm` | existing | app | Welcome window with Open/New and catalog text; Objective-C++ adaptation of Finale's portable fcdlg::FinaleLaunchDialog. | [471 FinaleLaunchDialog.cpp](source-files/471-FinaleLaunchDialog.cpp.md) |  | app/macos/FinaleLaunchDialog.h, app/macos/FCMacDocumentController.h, app/macos/MusicWindowController.h | medium; Finale's file is .cpp (fcdlg dialog framework); ours is AppKit .mm, and the Windows welcome window is separate. |
 | `app/macos/ApplicationMenus.h` | existing | app | Main menu construction and dispatch to the document controller and standard AppKit responders; editing commands remain future work. | [055 MenuUtilities.cpp](source-files/055-MenuUtilities.cpp.md), [019 DOMENUCOMMAND.CPP](source-files/019-DOMENUCOMMAND.CPP.md) |  | AppKit, app/macos/FCMacDocumentController.h | medium |
-| `app/macos/ApplicationMenus.mm` | existing | app | Menu implementation, extracted from FinaleAppDelegate.mm. | [055 MenuUtilities.cpp](source-files/055-MenuUtilities.cpp.md) |  | app/macos/ApplicationMenus.h, app/macos/FCMacDocumentController.h | medium |
+| `app/macos/ApplicationMenus.mm` | existing | app | Menu implementation with catalog titles, extracted from FinaleAppDelegate.mm. | [055 MenuUtilities.cpp](source-files/055-MenuUtilities.cpp.md) |  | app/macos/ApplicationMenus.h, app/macos/FCMacDocumentController.h, app/macos/MusicWindowController.h | medium |
 | `app/macos/MusView.h` | proposed | app | Score view interface: scrolling, zoom, input events. | [027 MusView.mm](source-files/027-MusView.mm.md) |  | `MusView`; AppKit | medium |
 | `app/macos/MusView.mm` | proposed | app | Draws the layout display list with Core Graphics/Core Text and turns pointer and key events into hit tests and edit commands. | [027 MusView.mm](source-files/027-MusView.mm.md), [066 HardwareRoutines.mm](source-files/066-HardwareRoutines.mm.md) |  | app/layout/DisplayList.h, app/layout/HitTesting.h, app/editing/Selection.h | medium |
 | `app/macos/CoreTextFontMetrics.h` | proposed | app | Core Text implementation of layout/FontMetrics. |  |  | app/layout/FontMetrics.h, CoreText | medium |
@@ -564,9 +597,11 @@ Every existing or proposed application file, by build target. *Implementation* i
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `app/macos/CMakeLists.txt` | existing | build | Declares the finalerev-macos-ui static library and main.mm-only Fluidic bundle. Root language setup and the Apple-only toolchain probe remain unchanged. |  |  |  | high |
+| `app/macos/CMakeLists.txt` | existing | build | Declares the finalerev-macos-ui static library and the Fluidic bundle (main.mm plus its .lproj InfoPlist.strings resources). Root language setup and the Apple-only toolchain probe remain unchanged. |  |  |  | high |
 | `app/macos/main.mm` | existing | app | NSApplication entry point and --inspect smoke path, extracted from FinaleAppDelegate.mm. |  |  | `main`; app/macos/FinaleAppDelegate.h, app/document/MusicDocument.h | high |
-| `app/macos/Info.plist.in` | existing | build | Bundle metadata and document types. |  |  |  | high |
+| `app/macos/Info.plist.in` | existing | build | Bundle metadata, document types, development region and the en/es/it localizations. |  |  |  | high |
+| `app/macos/es.lproj/InfoPlist.strings` | existing | build | Spanish Info.plist strings: the Finder document-type name; copied to Resources/es.lproj. |  |  | app/macos/Info.plist.in | high |
+| `app/macos/it.lproj/InfoPlist.strings` | existing | build | Italian Info.plist strings: the Finder document-type name; copied to Resources/it.lproj. |  |  | app/macos/Info.plist.in | high |
 
 #### `finalerev-windows-ui`
 
@@ -626,6 +661,14 @@ Every existing or proposed application file, by build target. *Implementation* i
 | `app/macos/FinaleLaunchDialog.mm` | `app/macos/FinaleLaunchDialog.mm` | extracted from FinaleAppDelegate.mm in stage 2 | 0 |
 | `app/macos/ApplicationMenus.h` | `app/macos/ApplicationMenus.h` | extracted from FinaleAppDelegate.mm in stage 2 | 0 |
 | `app/macos/ApplicationMenus.mm` | `app/macos/ApplicationMenus.mm` | extracted from FinaleAppDelegate.mm in stage 2 | 0 |
+| `app/localization/CMakeLists.txt` | `app/localization/CMakeLists.txt` | added for localization in issue 62 | 0 |
+| `app/localization/Localization.h` | `app/localization/Localization.h` | added for localization in issue 62 | 0 |
+| `app/localization/Localization.cpp` | `app/localization/Localization.cpp` | added for localization in issue 62 | 0 |
+| `app/localization/resources/root.txt` | `app/localization/resources/root.txt` | added for localization in issue 62 | 0 |
+| `app/localization/resources/es.txt` | `app/localization/resources/es.txt` | added for localization in issue 62 | 0 |
+| `app/localization/resources/it.txt` | `app/localization/resources/it.txt` | added for localization in issue 62 | 0 |
+| `app/macos/es.lproj/InfoPlist.strings` | `app/macos/es.lproj/InfoPlist.strings` | added for localization in issue 62 | 0 |
+| `app/macos/it.lproj/InfoPlist.strings` | `app/macos/it.lproj/InfoPlist.strings` | added for localization in issue 62 | 0 |
 
 ### Migration stages
 

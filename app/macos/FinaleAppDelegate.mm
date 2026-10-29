@@ -2,6 +2,9 @@
 #import "FCMacDocumentController.h"
 #import "FinaleLaunchDialog.h"
 #import "ApplicationMenus.h"
+#include "Localization.h"
+#include <string>
+#include <vector>
 
 @interface FinaleAppDelegate ()
 @property(strong) FCMacDocumentController *documentController;
@@ -11,6 +14,11 @@
 @implementation FinaleAppDelegate
 - (void)applicationWillFinishLaunching:(NSNotification *)notification {
     (void)notification;
+    // Choose the catalog language before any menu or window text is built.
+    // preferredLocalizations honours the per-app language and falls back to en.
+    std::vector<std::string> tags;
+    for (NSString *tag in NSBundle.mainBundle.preferredLocalizations) tags.emplace_back(tag.UTF8String);
+    finalerev::localization::setLanguage(finalerev::localization::matchLanguage(tags));
     self.documentController = [[FCMacDocumentController alloc] init];
     NSApp.mainMenu = [ApplicationMenus mainMenuWithDocumentController:self.documentController];
 }

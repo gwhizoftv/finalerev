@@ -57,3 +57,5 @@ foreach(name musx finale_mus_reader denigma_format_enigmaxml mx mx_core mnxdom s
     file(APPEND "${CMAKE_BINARY_DIR}/resolved-targets.txt" "${name}\t${prop}\t${value}\n")
   endforeach()
 endforeach()
+
+include("${CMAKE_CURRENT_LIST_DIR}/ICU.cmake")

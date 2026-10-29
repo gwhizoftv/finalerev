@@ -11,12 +11,20 @@ spec = importlib.util.spec_from_file_location('dependencies', Path(__file__).wit
 d = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(d)
 
+icu_spec = importlib.util.spec_from_file_location('build_icu', Path(__file__).with_name('build_icu.py'))
+icu_build = importlib.util.module_from_spec(icu_spec)
+icu_spec.loader.exec_module(icu_build)
+
 
 class DependencyTests(unittest.TestCase):
     def test_complete_evaluated_closure_and_only_six_private_copies(self):
         historical = d.e.lock_data(d.e.LOCK)
         app = d.e.lock_data(d.LOCK)
-        self.assertEqual(len(app['sources']), len(historical['sources']))
+        self.assertEqual(len(app['sources']), len(historical['sources']) + 1)
+        icu = app['sources'][-1]
+        self.assertEqual(icu['id'], 'icu')
+        self.assertEqual(icu['sha256'], '06fa63ecb521048f8082f12ad988f6b678d90cbd88aafce24cbc94902b191d99')
+        self.assertEqual(icu['kind'], 'archive')
         for before, after in zip(historical['sources'], app['sources']):
             self.assertEqual(before['id'], after['id'])
             self.assertEqual(before.get('commit'), after.get('commit'))
@@ -24,6 +32,17 @@ class DependencyTests(unittest.TestCase):
             self.assertEqual(before['patches'], after['patches'])
         self.assertEqual(sum('upstream' in s for s in app['sources']), 6)
         self.assertEqual(app['legacyFixture'], historical['legacyFixture'])
+
+    def test_icu_build_refuses_writing_into_verified_sources(self):
+        with tempfile.TemporaryDirectory() as temporary, patch.object(icu_build.subprocess, 'run') as run:
+            source = Path(temporary) / 'verified'
+            source.mkdir()
+            for build_dir, install in [(source / 'build', Path(temporary) / 'install'),
+                                       (Path(temporary) / 'build', source / 'install')]:
+                with self.assertRaisesRegex(ValueError, 'outside verified sources'):
+                    icu_build.build(source, build_dir, install, 'Debug')
+            run.assert_not_called()
+            self.assertEqual(list(source.iterdir()), [])
 
     def test_existing_public_destination_refused_before_mutation(self):
         result = subprocess.CompletedProcess([], 0, '{}', '')

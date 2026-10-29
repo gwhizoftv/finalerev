@@ -306,6 +306,9 @@ as file readers.
 | Engraving, spacing, pagination, geometry, hit testing and selection regions | Draw positioned glyphs, lines and curves; provide font services, printing and display surfaces |
 | Pitch/rhythm interpretation, tempo traversal, performance events and musical playback position | Audio-device access, timestamp conversion, event delivery and plug-in hosting |
 | Instrument assignments, routing and document playback settings | Plug-in discovery/editors, capture/restore of opaque plug-in state and machine-specific device preferences |
+| User-visible text catalog, language matching and placeholder formatting | Detect the user's preferred languages, convert UTF-8 text to platform strings and localize OS bundle metadata |
+
+All user-visible text follows the [localization requirements](LOCALIZATION.md).
 
 Core headers and interfaces must use C++ types without Foundation, AppKit,
 Core Graphics, Audio Unit or Windows SDK types. Keep platform implementations
@@ -711,3 +714,13 @@ installation and provider-level verification are now scripted, and
 [TOOLING.md](TOOLING.md) records their results. Live MCP tests in each client
 remain subsequent work. Finale execution and native score round trips are
 [PROCESS.md](PROCESS.md) steps 0 and 6.
+
+### ICU localization dependency (issue 62 revision)
+
+The application lock pins ICU4C 79.1 and its source archive SHA-256. Provision it
+with the existing application dependency command into a fresh area after the
+lock changes. The build uses verified sources without network access. macOS
+links ICU statically; Windows x64 builds the matching Debug/Release DLLs with
+MSBuild and copies them beside the executable. Application text is compiled
+from UTF-8 ICU resources and embedded, so it needs no runtime resource path.
+See [LOCALIZATION.md](LOCALIZATION.md) for message authoring and validation.
