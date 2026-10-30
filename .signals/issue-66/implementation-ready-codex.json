@@ -5,21 +5,13 @@
   "agent": "codex",
   "inputSetHash": "cdab561ae055506b5fde8d51c363154978834c16db882ed02a8c821878ccfe1a",
   "artifact": "plan-amendment-request",
-  "actionId": "8958d339-0111-438a-8663-1c3f9a1de3de",
-  "scopeHash": "00237a87dcb2f91c2d381d235faba4bf98f560eb9dd6e28791951fc107e2ef4b",
-  "explanation": "The selected plan at b1e24fe1a6db16aa28f2fc49d91eee96059e0ac8 changes production editing, persistence and export behavior but omitted three existing documentation files that describe those capabilities and dependency use; Claude's bound review identified this omission and my ballot acknowledged it. Leaving these files outside the implementation scope would retain false current-capability statements and omit the product writer's use of the already pinned codec and compression libraries. These additions only document the original issue's approved behavior and do not add features, dependencies or new formats beyond the selected plan.",
+  "actionId": "87f232ae-d207-44f5-a1d8-d534631c2be8",
+  "scopeHash": "f8b7f610d6bfa2571afab2c69b44b2eb4f3627d601218aed32cfccbb9cb817bc",
+  "explanation": "The selected plan includes per-window save and close handling but omits the application delegate that handles process termination. AppKit application termination does not invoke each custom NSWindowController windowShouldClose: callback. The existing FinaleAppDelegate has no applicationShouldTerminate: implementation, so Quit can bypass unsaved-document decisions and a failed or pending auto-save. The owner has additionally confirmed that auto-save is required; the same termination path must flush pending saves and allow cancellation on failure. This is necessary to complete the existing save/close lifecycle without data loss, not a new editing surface. Product edits remain uncommitted while this exact-file addition is reviewed.",
   "additionalPaths": [
     {
-      "path": "README.md",
-      "reason": "Its application overview currently says editing and saving are not implemented; update it to describe the implemented Stage 4 editing/native-save subset and the remaining Stage 5 visual score work required by the existing issue."
-    },
-    {
-      "path": "docs/ROADMAP.md",
-      "reason": "Its migration table marks Stage 4 pending and its export section says retained-input conversion still needs replacement; update those current-status statements to match the implemented command/history/persistence and current-state export contracts, retaining unimplemented work as pending."
-    },
-    {
-      "path": "THIRD-PARTY-NOTICES.md",
-      "reason": "Its application integration description documents only test construction of score bytes and no application serializer; add the planned production writer's use of the existing pinned Denigma score_encoder header and zlib/minizip with their retained notices, without changing dependency pins or introducing a dependency."
+      "path": "app/macos/FinaleAppDelegate.mm",
+      "reason": "Add the AppKit applicationShouldTerminate: entry point that asks document windows to complete their existing save/close decisions, flushes pending auto-save through the window controller, and cancels termination if any save or user decision is unresolved. This file already owns the application delegate, so placing termination behavior here reuses the existing lifecycle rather than adding a proxy or intercepting only the Quit menu."
     }
   ]
 }
