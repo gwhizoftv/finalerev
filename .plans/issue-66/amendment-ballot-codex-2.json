@@ -1,0 +1,37 @@
+{
+  "actionId": "b824ac1b-49d4-44d1-bb72-90e9d7796d0e",
+  "agent": "codex",
+  "artifact": "amendment-ballot",
+  "disposition": "approve",
+  "inputSetHash": "c0736a672a36fbdc573957d8992b55fafd99ee863e2457464ce89bc5c5df1cb3",
+  "issue": 66,
+  "issueSessionId": "issue-66:4ff247e2fc44832950929750435136324367a9c9",
+  "plans": [
+    {
+      "agent": "codex",
+      "commitSha": "b1e24fe1a6db16aa28f2fc49d91eee96059e0ac8",
+      "path": ".plans/issue-66/plan.md"
+    }
+  ],
+  "priorApprovals": [
+    {
+      "agent": "claude",
+      "commitSha": "64925712d77ae585d6231c261ec8d21300c1bc97",
+      "path": ".plans/issue-66/amendment-ballot-claude-1.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "64925712d77ae585d6231c261ec8d21300c1bc97",
+      "path": ".plans/issue-66/amendment-ballot-codex-1.json"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "The existing application delegate must route Quit through the selected plan’s per-window save and unsaved-close decisions because AppKit termination bypasses windowShouldClose:, so this single file addition completes the original persistence lifecycle without expanding the editing surface.",
+  "request": {
+    "agent": "codex",
+    "commitSha": "680dbc3699bd98e5e193b011aced55550d9e89f9",
+    "path": ".signals/issue-66/implementation-ready-codex.json"
+  },
+  "responseSha256": "1e927fe640b23c18bb0626b31ad30c676cd8486502a04a7af931a5a105c8041b",
+  "sequence": 2
+}

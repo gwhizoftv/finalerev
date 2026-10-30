@@ -1,0 +1,37 @@
+{
+  "actionId": "89f823a0-dfc0-4187-84bc-b9795c3b642e",
+  "agent": "claude",
+  "artifact": "amendment-ballot",
+  "disposition": "approve",
+  "inputSetHash": "c0736a672a36fbdc573957d8992b55fafd99ee863e2457464ce89bc5c5df1cb3",
+  "issue": 66,
+  "issueSessionId": "issue-66:4ff247e2fc44832950929750435136324367a9c9",
+  "plans": [
+    {
+      "agent": "codex",
+      "commitSha": "b1e24fe1a6db16aa28f2fc49d91eee96059e0ac8",
+      "path": ".plans/issue-66/plan.md"
+    }
+  ],
+  "priorApprovals": [
+    {
+      "agent": "claude",
+      "commitSha": "64925712d77ae585d6231c261ec8d21300c1bc97",
+      "path": ".plans/issue-66/amendment-ballot-claude-1.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "64925712d77ae585d6231c261ec8d21300c1bc97",
+      "path": ".plans/issue-66/amendment-ballot-codex-1.json"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "The selected plan requires safe close-with-unsaved-changes handling, but MusicWindowController is a plain NSWindowController and AppKit's terminate: path never calls windowShouldClose:, while FinaleAppDelegate.mm (which owns the NSApplicationDelegate) has no applicationShouldTerminate:, so Quit currently discards unsaved edits; adding termination handling to that file is necessary to complete the planned lifecycle, and this approval rests on that need alone, not on the auto-save behavior the request cites from an owner confirmation outside the plan.",
+  "request": {
+    "agent": "codex",
+    "commitSha": "680dbc3699bd98e5e193b011aced55550d9e89f9",
+    "path": ".signals/issue-66/implementation-ready-codex.json"
+  },
+  "responseSha256": "24f872c6f40200ea929e6508b02dd904f3c175dcf6a6b4cac6355c73126783e2",
+  "sequence": 2
+}
