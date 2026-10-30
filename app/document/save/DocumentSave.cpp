@@ -62,6 +62,9 @@ void publish(const Bytes& data, const fs::path& path, const SaveOptions& options
         std::ifstream in(temp,std::ios::binary);
         Bytes verify(std::istreambuf_iterator<char>(in), {});
         if (in.bad() || verify != data) throw std::runtime_error("Save read-back differs");
+        // A CRT read handle on Windows prevents renaming the temporary file.
+        in.close();
+        if (!in) throw std::runtime_error("Save read-back close failed");
         integration::MusxArchive check(verify);
         cancelled(options);
         probe("before-publish",path);
