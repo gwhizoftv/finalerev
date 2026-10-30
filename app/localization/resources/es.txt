@@ -1,5 +1,47 @@
 // UTF-8 ICU resources. Keep every message key in every shipped language.
 es {
+    SaveCleanupFailed { "El guardado falló y no se pudo eliminar un archivo temporal: {0}" }
+
+    EditInvalid { "La edición contiene un valor o una posición musical no válidos." }
+    EditUnsupported { "Esta edición no está disponible para la notación o el contexto seleccionados." }
+    EditStaleHandle { "La selección o el comando ya no pertenecen al estado actual del documento." }
+    EditBusy { "Termina la edición o el guardado actual antes de iniciar otra operación." }
+    EditExhausted { "No quedan identificadores de notas o entradas disponibles en este documento." }
+    EditDependency { "El modelo de la partitura no pudo validar esta edición. El estado anterior no ha cambiado." }
+    EditIo { "No se pudo guardar el documento o verificar el contenido guardado." }
+    EditCancelled { "Se canceló la operación." }
+    EditExists { "El destino ya existe. Elige otro nombre o confirma la sustitución." }
+    EditClosed { "Este documento está cerrado." }
+    NativeInvalid { "El documento nativo no es válido o usa una versión o representación de partitura no compatible." }
+    CounterRaised { "Se aumentó el contador de entradas guardado para conservar los identificadores existentes. Guarda para conservar la corrección." }
+    LegacyReadOnly { "La importación de MUS antiguo no tiene XML de conservación y sigue siendo de solo lectura." }
+    NewNativeOnly { "Las partituras nuevas se pueden guardar en formato nativo; una copia MUSX requiere una plantilla compatible de Finale." }
+    MusxCopyUnsupported { "Este archivo de origen o su estructura XML no se puede copiar de forma segura a MUSX. Se puede guardar en formato nativo." }
+
+    MenuSave { "Guardar" }
+    MenuSaveAs { "Guardar como…" }
+    MenuUndo { "Deshacer" }
+    MenuRedo { "Rehacer" }
+    MenuUndoAction { "Deshacer {0}" }
+    MenuRedoAction { "Rehacer {0}" }
+    RecoverySaved { "Copia de recuperación guardada. Elige Guardar para nombrar la partitura." }
+    AutoSaved { "Guardado" }
+    AutoSaveFailed { "No se pudo guardar automáticamente. Usa Guardar como para elegir otra ubicación antes de cerrar." }
+    SaveFailed { "No se pudo guardar la partitura." }
+    SaveFailedDetails { "Los cambios siguen abiertos. Comprueba que puedes escribir en el destino y que queda espacio libre, o elige otra ubicación con Guardar como." }
+    CloseSaveTitle { "¿Guardar “{0}” antes de cerrar?" }
+    CloseSaveDetails { "Guarda la partitura para conservarla. Descartar elimina la copia de recuperación de esta ventana." }
+    ButtonDiscard { "Descartar" }
+    RecoveryOpenTitle { "Partituras recuperadas" }
+    RecoveryOpenDetails { "Se abrirán las copias de recuperación de la sesión anterior. Usa Guardar para elegir dónde conservar cada partitura." }
+
+    EditFailure { "No se pudo completar el cambio en la partitura. {0}" }
+    EditNotes { "Editar notas" }
+    EditPitch { "Cambiar altura" }
+    EditDuration { "Cambiar duración" }
+    EditTuplet { "Cambiar grupo irregular" }
+    EditPartWidth { "Cambiar anchura de compás de la parte" }
+
     ExportOptionsInvalid { "Las opciones seleccionadas no son válidas para exportar a {0}." }
     ExportDestinationExists { "{0} ya existe y no se ha reemplazado." }
     ExportWriteFailed { "No se ha podido escribir la exportación en {0}." }
@@ -12,7 +54,7 @@ es {
     ErrorInvalidEnigmaXml { "La partitura no contiene EnigmaXML de Finale válido." }
     ErrorArchiveExtraction { "No se ha podido extraer el archivo MUSX/FTMX." }
     ErrorUnsupportedScore { "No es una partitura de Finale compatible o el archivo está dañado. {0}" }
-    ImportReadOnlyNotice { "La importación es de solo lectura y puede no interpretar todas las funciones de Finale. Se conservan los bytes originales; no se puede guardar." }
+    ImportReadOnlyNotice { "Puede que algunas funciones de Finale no se interpreten. Se conservan los bytes originales importados." }
     MenuQuitApp { "Salir de {0}" }
     MenuFile { "Archivo" }
     MenuNew { "Nuevo…" }
@@ -28,7 +70,7 @@ es {
     OpenPanelTitle { "Abrir partitura existente" }
     OpenPanelPrompt { "Abrir" }
     NewScoreTitle { "Nueva partitura" }
-    NewScoreDetails { "Un pentagrama, clave de sol, do mayor, 4/4 y un compás vacío.\nSe crea en memoria; todavía no se puede guardar." }
+    NewScoreDetails { "Un pentagrama, clave de sol, do mayor, 4/4 y un compás vacío. El guardado automático conserva una copia de recuperación hasta que elijas Guardar." }
     ButtonCreate { "Crear" }
     ButtonCancel { "Cancelar" }
     NewScoreTitlePlaceholder { "Título (opcional)" }
@@ -40,7 +82,7 @@ es {
     SummaryStaves { "Pentagramas de la partitura: {0}" }
     SummaryMeasures { "Compases: {0}" }
     SummaryEntries { "Elementos: {0}" }
-    SummaryNewDocument { "Documento sin título en memoria\nUn pentagrama · Clave de sol · Do mayor · 4/4\nUn compás vacío\n\nEsta versión no permite guardar." }
+    SummaryNewDocument { "Un pentagrama · Clave de sol · Do mayor · 4/4. Se puede guardar en formato nativo y recuperar el documento. La edición visual de partituras llegará en una etapa posterior." }
     SummaryLoaded { "Cargado en memoria\nFuente original conservada: {0} bytes" }
     SummaryImportNotes { "Notas de importación" }
     InvalidTextEncoding { "Codificación de texto no válida" }

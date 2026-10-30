@@ -2,6 +2,7 @@
 #import <AppKit/AppKit.h>
 #include "MusicDocument.h"
 #include "Localization.h"
+#include "UndoHistory.h"
 #include <initializer_list>
 #include <string_view>
 
@@ -9,6 +10,17 @@ NSString *FCStringWithUTF8(const std::string& value);
 // Catalog text in the current language, with {N} placeholders filled from args.
 NSString *FCText(finalerev::localization::TextId id, std::initializer_list<finalerev::localization::Argument> args = {});
 
-@interface MusicWindowController : NSWindowController <NSWindowDelegate>
-- (instancetype)initWithDocument:(std::shared_ptr<const finalerev::MusicDocument>)document;
+NSURL *FCRecoveryDirectory(void);
+
+@interface MusicWindowController : NSWindowController <NSWindowDelegate, NSMenuItemValidation>
+- (instancetype)initWithDocument:(std::shared_ptr<finalerev::MusicDocument>)document;
+- (instancetype)initWithDocument:(std::shared_ptr<finalerev::MusicDocument>)document recoveryDirectory:(NSURL *)directory;
+- (finalerev::Result<finalerev::ChangeOutcome>)executeCommand:(std::unique_ptr<finalerev::editing::EditCommand>)command;
+- (BOOL)saveToURL:(NSURL *)url overwrite:(BOOL)overwrite;
+- (BOOL)flushAutoSave;
+- (BOOL)canCloseDocument;
+- (void)undo:(id)sender;
+- (void)redo:(id)sender;
+- (void)saveDocument:(id)sender;
+- (void)saveDocumentAs:(id)sender;
 @end

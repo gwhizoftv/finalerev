@@ -31,8 +31,10 @@ struct ExportResult {
     std::vector<ExportDiagnostic> diagnostics;
 };
 
-// Converts retained input without changing the session or accessing its source
-// file. Success is not a guarantee of fidelity or validation: inspect diagnostics.
+// Converts one current published revision without changing the session or reading
+// its source file. Imported archive resources are preserved; unsupported current
+// representations fail instead of falling back to stale import bytes. Inspect
+// diagnostics: conversion success is not a general guarantee of fidelity.
 ExportResult exportDocument(const MusicDocument& document, const ExportOptions& options = {});
 // Publishes into an existing directory using exclusive creation; never replaces
 // existing entries. Checks flush/close before returning paths in output order.

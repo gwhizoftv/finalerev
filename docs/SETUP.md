@@ -283,7 +283,8 @@ the macOS UI and adapters; score behavior belongs in the portable core. Use
 CMake and Ninja, with Apple's Clang/macOS SDK and an optional generated Xcode
 project for the macOS application. The initial workspace checked the macOS
 toolchain. Issue 49 now adds the [native Open/New startup app](APP-STARTUP.md)
-and portable document core; rendering, editing and Windows UI remain deferred.
+and portable document core. Issue 66 adds [production editing and native save](EDITING.md);
+rendering and Windows UI remain deferred.
 
 The Swift package and investigation decoder are preserved in
 [archive/swift](../archive/swift/README.md). Swift is excluded from default
@@ -336,13 +337,15 @@ and extend musxdom's C++ record model, guided by the
 Audit transitive platform dependencies and keep extensions portable. Before
 adopting that model for editing, prove insertion/deletion, pitch edit/undo,
 tuplet recalculation and a part-only change through save/reopen fixtures.
-Mutation, derived-data invalidation and serialization still require design;
-these libraries are not a finished editor. If the proof requires a second
+Issue 66 settles mutation, derived-data invalidation and bounded serialization
+through immutable model reconstruction and lexical preservation (§2.2);
+the dependencies themselves are not a finished editor. If broader features require a second
 complete authoritative score model or pervasive incompatible changes, compare
 an owned Finale-shaped model before committing the application to the library.
 Issue 49 adopts the evaluated imports at exact private source pins and uses
 AppKit for the macOS startup UI. It does not select a new persistence encoding
-or establish a general editing/writer contract.
+or establish a general editing/writer contract; Stage 4's bounded contract is
+documented separately below.
 
 Build and validation requirements for the first functional core milestone:
 
@@ -521,36 +524,78 @@ checkout; do not substitute a moving `main` or install these into the app.
 
 ### 2.2 Native document and editable model ownership
 
-| Owner | Retained data and contract |
+Issue 66 implements the production contracts below. [EDITING.md](EDITING.md) and
+its [evidence index](editing/evidence.json) record the exact support boundary,
+application/Finale comparisons and checks actually run. The archived Swift
+implementation is historical, not a runtime path.
+
+| Owner | Contract |
 | --- | --- |
-| `MusxFile.archive: MusxArchive` | Owns the original container backing bytes and central-directory order. `data(for:)` reads opaque payloads, including presets, with size/CRC checks; the app does not interpret or rewrite them. |
-| `MusxFile.enigmaXMLData: Data` | Exact decoded source bytes, including record order, unknown elements/attributes, whitespace, comments and lexical forms. Kept separately from the parsed tree and score. |
-| `MusxFile.enigmaXML: XMLDocument` | Inspection tree used to build `SegmentInventory` and `Score`. Foundation nodes are mutable references; mutating this tree updates neither original bytes nor either projection. It is not the preservation authority. |
-| `Score` | Independent editable value projection for the displayed score, with native staff/measure/entry IDs. `PitchEdit` and its inverse change only this value. `NoteRef` is an in-memory index address, not a durable native note identity. |
-| `Score.tuplets` | Read-only score-record projection in XML order, keeping each `(entryNumber, incident)` and the four timing fields. Part overrides remain in the native source. An inactive/cached entry's definition may have no displayed context; this does not mean the record can be discarded. |
+| MusicDocument | Owns one published musxdom working state, immutable imported bytes/XML, document identity, entry high-water counter and saved state. Callers receive value queries and opaque snapshots, never mutable musx pools. |
+| DocumentEdit | Private transaction capability; resolves native identities, reserves new positive int32 entry IDs and restores recorded identities separately. Publishes a fully rebuilt/validated model and change set atomically. |
+| UndoHistory | Owns one document editing lease, Selection and reversible transactions; failed/no-op/cancelled actions preserve music/history/redo, while reserved IDs remain consumed. |
+| Selection | Entry/note handles and musical staff/measure ranges with part/layer/voice scope; no drawing coordinates. Note incarnations prevent native-ID reuse from retargeting stale handles. |
+| NoteEntry | Validated note/rest/chord insertion/deletion, pitch/duration, bounded tuplet timing and explicit part override commands. |
 
-`SegmentInventory` counts linked-part records too. Its `consumed` label means
-an element is read at least partially, **not that every field or record is
-implemented**. Tuplet appearance, spans, nested timing, voices and linked-part
-overrides are not consumed by the view. `Entry.duration` stays the written
-duration, and the existing canvas keeps its existing elapsed-EDU positions.
+The musxdom working model is the musical authority. Commands derive record changes
+from it, splice the preservation projection and reconstruct through the existing
+DocumentFactory path. The new model is validated before publication, so cached
+frames/timing never survive a mutation. No const_cast or installed dependency
+changes are permitted. Source XML is a lexical preservation baseline, not a second
+editable score model. Unknown relationships block structural edits when their
+scope cannot be proved safe.
 
-A future writer must map edits to stable native record/note identities and keep
-an explicit change set separate from the source. It must retain untouched XML
-bytes or prove an equally strict lexical-preservation strategy; preserve order,
-unknown records/attributes and whitespace; and preserve opaque archive payloads
-and relevant ZIP metadata. The retained `MusxArchive` is a reader, not a general
-ZIP writer: its public entry metadata alone is insufficient to reproduce local
-headers, extra fields, comments and compression bytes. The raw backing bytes
-remain available internally; an eventual writer needs an explicit copying API.
+The implementation files are MusicDocument, DocumentEdit, import/MusxImport,
+save/XmlPatch, save/MusxArchive and save/DocumentSave under app/document, plus the
+EditCommand, UndoHistory, Selection and NoteEntry components under app/editing.
+XmlPatch owns byte spans and full native keys; MusxArchive owns validated ZIP
+copying and encoded-score replacement; DocumentSave owns native packages and
+atomic filesystem publication. These responsibilities remain separate.
 
-No DOM or semantic model serialization is assumed lossless. Issue #10's compact
-XML caused silent notation loss. That negative result, the native-edit fixtures,
-unknown-record tests and Finale reopen/save comparisons remain gates for any
-writer. Resolving alternate container rootfile paths, ZIP64/encrypted entries,
-graphics, full note IDs and linked-part semantics also remains outside this
-slice. Keeping the source bytes increases memory use; no large-score memory or
-performance guarantee is made.
+The native working format is `.fluidic` version 1: a ZIP32 package containing
+`manifest.json` (`format: org.finalerev.document`, version, title, source kind,
+`highestAllocatedEntry`, `recovery`, and the protected original `sourcePath` for
+MUSX-backed documents), exact `source.xml`, exact `current.xml`, and `source.bin`
+when there was an imported Finale container. Reopening validates members, CRCs,
+limits, native identities and preservation before reconstructing the model.
+The baseline is retained once, never recursively nested on repeated saves.
+Malformed/missing native counters reject; valid stale-low counters rise to the
+retained maximum with a diagnostic. Raw Finale imports without a counter can
+reveal only retained IDs. The counter is outside musical undo and is persisted
+even when undo has restored saved musical cleanliness.
+
+MUSX preservation copies are an explicit interoperability operation for supported
+imported MUSX/FTMX containers; they do not mark the native document saved or carry
+its allocation history. Require single-disk ZIP32, stored/deflated members,
+conventional score.dat root, no encryption/descriptors/ZIP64/duplicates/gaps and
+consistent headers, sizes and CRCs. Copy unchanged raw members and metadata;
+replace only encoded score.dat and required size/CRC/offset fields. Preserve
+untouched XML lexical bytes, order and opaque contents. Reject unsafe compact
+XML and unknown layouts rather than normalize them. New documents persist
+natively; the minimal New XML is not a verified Finale template. Legacy MUS with
+no XML baseline remains read-only and keeps existing exports, never becomes an
+empty score. An exporter must consume the current snapshot or reject it.
+
+Save writes and validates an exclusively owned sibling temporary file before
+atomic publication, with explicit overwrite policy and cancellation. Failure
+preserves the existing destination and saved/history state and reports cleanup
+residuals. Original fixture scores are never overwritten. A saved receipt is
+bound to the actual document revision and allocator value. The AppKit controller
+debounces automatic saving for two seconds after changes. It updates the selected
+native path, or writes an unsaved recovery copy before the first Save. Recovery
+does not acknowledge a clean saved state; close and Quit retain Save/Cancel/Discard
+decisions for unsaved documents. Recovery files are offered on the next launch.
+
+The mutation/writer acceptance uses the same production APIs for
+entry/chord insertion/deletion, pitch undo/redo, duration redistribution inside a
+simple tuplet, a part-only override, and native allocator save/reopen sequences.
+Imported gate cases require production MUSX-copy reopen here and in Finale,
+compared with controlled Finale edit/save examples. Include no-edit, repeated
+save, save-after-undo, unknown data, opaque payloads, filesystem failure and the
+compact-XML notation-loss regression. If reconstruction/preservation fails
+without pervasive incompatible changes or a second authoritative model, report
+the concrete failure and compare the owned-model alternative before expansion.
+
 
 ## 3. Native development tools and workspace
 

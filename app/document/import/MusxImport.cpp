@@ -11,6 +11,7 @@
 #include "Localization.h"
 #include <algorithm>
 #include <mutex>
+#include <set>
 #include <sstream>
 #include <stdexcept>
 
@@ -26,11 +27,250 @@ std::mutex& musxLogMutex() {
     return mutex;
 }
 
-class Model {
-public:
-    explicit Model(DocumentPtr doc) : document(std::move(doc)) {}
-    DocumentPtr document;
-};
+bool knownOtherRecord(std::string_view name) {
+    // musxdom PoolFactory.cpp RegisteredOthers (the locked public baseline).
+    // The additional names are non-entry playback/metatool libraries described
+    // by docs/enigmaxml-fields/*CreateMarkupMap.md (BankInfo, HP_OPTIONS,
+    // MarkingsList, TupletDef, META*, PLAY*, VISETUP and the named value maps).
+    static const std::set<std::string_view> known{
+        others::AcciAmountFlats::XmlNodeName,
+        others::AcciAmountSharps::XmlNodeName,
+        others::AcciOrderFlats::XmlNodeName,
+        others::AcciOrderSharps::XmlNodeName,
+        others::OssiaBounds::XmlNodeName,
+        others::OssiaHeader::XmlNodeName,
+        others::OssiaMusic::XmlNodeName,
+        others::ArticulationDef::XmlNodeName,
+        others::BeatChartElement::XmlNodeName,
+        others::ChordSuffixElement::XmlNodeName,
+        others::ChordSuffixPlayback::XmlNodeName,
+        others::ClefList::XmlNodeName,
+        others::DrumStaff::XmlNodeName,
+        others::DrumStaffStyle::XmlNodeName,
+        others::FileAlias::XmlNodeName,
+        others::FileDescription::XmlNodeName,
+        others::FilePath::XmlNodeName,
+        others::FontDefinition::XmlNodeName,
+        others::Frame::XmlNodeName,
+        others::TonalCenterFlats::XmlNodeName,
+        others::TonalCenterSharps::XmlNodeName,
+        others::SystemLock::XmlNodeName,
+        others::FretboardGroup::XmlNodeName,
+        others::FretInstrument::XmlNodeName,
+        others::FretboardStyle::XmlNodeName,
+        others::StaffUsed::XmlNodeName,
+        others::KeyFormat::XmlNodeName,
+        others::KeyMapArray::XmlNodeName,
+        others::KeyAttributes::XmlNodeName,
+        others::LayerAttributes::XmlNodeName,
+        others::MeasureNumberRegion::XmlNodeName,
+        others::MultimeasureRest::XmlNodeName,
+        others::Measure::XmlNodeName,
+        others::MeasureExprAssign::XmlNodeName,
+        others::NamePositionAbbreviated::XmlNodeName,
+        others::NamePositionStyleAbbreviated::XmlNodeName,
+        others::NamePositionFull::XmlNodeName,
+        others::NamePositionStyleFull::XmlNodeName,
+        others::TextBlock::XmlNodeName,
+        others::PlaybackRoute::XmlNodeName,
+        others::PlaybackRouteName::XmlNodeName,
+        others::Page::XmlNodeName,
+        others::PageGraphicAssign::XmlNodeName,
+        others::PageOssiaAssign::XmlNodeName,
+        others::PageTextAssign::XmlNodeName,
+        others::RepeatBack::XmlNodeName,
+        others::RepeatEndingStart::XmlNodeName,
+        others::RepeatEndingText::XmlNodeName,
+        others::RepeatPassList::XmlNodeName,
+        others::RepeatBackIndividualPositioning::XmlNodeName,
+        others::RepeatEndingStartIndividualPositioning::XmlNodeName,
+        others::RepeatEndingTextIndividualPositioning::XmlNodeName,
+        others::TextRepeatIndividualPositioning::XmlNodeName,
+        others::ShapeData::XmlNodeName,
+        others::ShapeDef::XmlNodeName,
+        others::ShapeInstructionList::XmlNodeName,
+        others::ShapeGraphicAssign::XmlNodeName,
+        others::SplitMeasure::XmlNodeName,
+        others::SmartShape::XmlNodeName,
+        others::SmartShapeMeasureAssign::XmlNodeName,
+        others::SmartShapeCustomLine::XmlNodeName,
+        others::StaffSystem::XmlNodeName,
+        others::StaffListRepeatName::XmlNodeName,
+        others::StaffListRepeatParts::XmlNodeName,
+        others::StaffListRepeatPartsForced::XmlNodeName,
+        others::StaffListRepeatScore::XmlNodeName,
+        others::StaffListRepeatScoreForced::XmlNodeName,
+        others::Staff::XmlNodeName,
+        others::StaffPlayData::XmlNodeName,
+        others::StaffStyle::XmlNodeName,
+        others::StaffStyleAssign::XmlNodeName,
+        others::ShapeExpressionDef::XmlNodeName,
+        others::TimeCompositeLower::XmlNodeName,
+        others::TimeCompositeUpper::XmlNodeName,
+        others::TempoChange::XmlNodeName,
+        others::TextExpressionDef::XmlNodeName,
+        others::TextExpressionEnclosure::XmlNodeName,
+        others::TextRepeatAssign::XmlNodeName,
+        others::TextRepeatDef::XmlNodeName,
+        others::TextRepeatEnclosure::XmlNodeName,
+        others::TextRepeatText::XmlNodeName,
+        others::PartDefinition::XmlNodeName,
+        others::PartGlobals::XmlNodeName,
+        others::PartVoicing::XmlNodeName,
+        others::MarkingCategory::XmlNodeName,
+        others::MarkingCategoryName::XmlNodeName,
+        others::StaffListCategoryName::XmlNodeName,
+        others::StaffListCategoryParts::XmlNodeName,
+        others::StaffListCategoryScore::XmlNodeName,
+        others::PercussionNoteInfo::XmlNodeName,
+        others::MultiStaffInstrumentGroup::XmlNodeName,
+        others::MultiStaffGroupId::XmlNodeName,
+        others::FileUrlBookmark::XmlNodeName,
+        "audioUnitInfo",
+        "bypassFxValue",
+        "channelPlayData",
+        "drumLibName",
+        "durAllot",
+        "execShape",
+        "fretboardSymbol",
+        "hpOptions",
+        "markingsDialogList",
+        "metaArtic",
+        "metaClef",
+        "metaDynam",
+        "metaKeySig",
+        "metaRepeat",
+        "metaShape",
+        "metaStaffStyle",
+        "metaTimeSig",
+        "metaTuplet",
+        "moviePlayerState",
+        "playDefs",
+        "playDumpText",
+        "viSetup",
+        "volumeValue",
+    };
+    return known.contains(name);
+}
+Model::Model(DocumentPtr doc) : document_(std::move(doc)) {}
+bool knownMusicField(std::string_view name,bool note) {
+    auto contains=[&](const auto& fields) {
+        return std::any_of(fields.begin(),fields.end(),[&](const auto& item){return std::get<0>(item)==name;});
+    };
+    return note ? contains(Note::xmlMappingArray()) : contains(Entry::xmlMappingArray());
+}
+
+std::vector<std::pair<EntryId, NoteId>> Model::noteIdentities() const {
+    std::vector<std::pair<EntryId, NoteId>> result;
+    document_->getEntries()->iterateRawEntries([&](const auto& entry) {
+        for (const auto& note : entry->notes) result.emplace_back(entry->getEntryNumber(), note->getNoteId());
+        return true;
+    });
+    return result;
+}
+std::vector<EntryView> Model::entries(MusicalContext c) const {
+    std::lock_guard lock(musxLogMutex());
+    if (c.layer < 1 || c.layer > 4 || c.voice < 1 || c.voice > 2 || c.staff <= 0 || c.measure <= 0 ||
+        (c.part && !document_->getOthers()->get<others::PartDefinition>(SCORE_PARTID,c.part)) ||
+        !document_->getOthers()->get<others::Staff>(c.part, c.staff) ||
+        !document_->getOthers()->get<others::Measure>(c.part, c.measure))
+        throw std::invalid_argument("Absent musical context");
+    std::vector<EntryView> result;
+    details::GFrameHoldContext context(document_, c.part, c.staff, c.measure);
+    if (!context) return result;
+    auto frame = context.createEntryFrame(static_cast<LayerIndex>(c.layer - 1));
+    if (!frame) return result;
+    for (std::size_t i = 0; i < frame->getEntries().size(); ++i) {
+        EntryInfoPtr info(frame, i);
+        auto e = info->getEntry();
+        if (static_cast<unsigned>(info.getVoice()) != c.voice) continue;
+        auto duration = calcDurationInfoFromEdu(e->duration);
+        EntryView view;
+        view.handle.context = c; view.handle.entry = e->getEntryNumber();
+        view.previous = e->getPreviousEntryNumber(); view.next = e->getNextEntryNumber();
+        view.duration = {static_cast<std::uint32_t>(duration.first), duration.second};
+        view.onset = {info->elapsedDuration.numerator(), info->elapsedDuration.denominator()};
+        view.effectiveDuration = {info->actualDuration.numerator(), info->actualDuration.denominator()};
+        view.rest = !e->isNote;
+        if (e->isNote) for (const auto& n : e->notes) {
+            if (n->getNoteId()==31) throw std::invalid_argument("Rest identity cannot represent a pitched note");
+            const auto properties = info.findNoteId(n->getNoteId()).calcNoteProperties({PitchMode::Written});
+            NoteView note;
+            note.handle.note = n->getNoteId();
+            note.pitch = {(properties.octave - 4) * 7 + static_cast<int>(properties.noteName), properties.alteration};
+            if (auto a=document_->getDetails()->getForNote<details::NoteAlterations>(info.findNoteId(n->getNoteId()),c.part)) {
+                NoteAlteration value;
+                value.sourcePart=a->getSourcePartId();value.incident=a->getInci().value_or(0);
+                value.percent=a->percent;value.horizontalOffset=a->nxdisp;value.verticalOffset=a->nydisp;
+                value.notehead=a->altNhead;value.ownFont=a->useOwnFont;value.allowVertical=a->allowVertPos;value.enharmonic=a->enharmonic;
+                if (a->customFont) {
+                    value.fontId=a->customFont->fontId;value.fontSize=a->customFont->fontSize;
+                    value.fontEffects=a->customFont->getEnigmaStyles();
+                }
+                note.alteration=value;
+            }
+            view.notes.push_back(note);
+        }
+        result.push_back(std::move(view));
+    }
+    return result;
+}
+int Model::inheritedClef(MusicalContext c) const {
+    std::lock_guard lock(musxLogMutex());
+    auto staff=others::StaffComposite::createCurrent(document_,c.part,c.staff,c.measure,0);
+    if (!staff) throw std::invalid_argument("Missing staff");
+    return staff->calcClefIndex(false);
+}
+std::pair<int, int> Model::nativePitch(MusicalContext c, Rational onset, WrittenPitch pitch) const {
+    std::lock_guard lock(musxLogMutex());
+    if (pitch.diatonicFromMiddleC < -28 || pitch.diatonicFromMiddleC > 41 ||
+        pitch.alteration < -2 || pitch.alteration > 2 || onset.denominator <= 0 || onset.numerator < 0 ||
+        onset.numerator > 32767 || onset.denominator > 32767)
+        throw std::invalid_argument("Unsupported written pitch or position");
+    auto staff = others::StaffComposite::createCurrent(document_, c.part, c.staff, c.measure,
+        musx::util::Fraction(static_cast<int>(onset.numerator), static_cast<int>(onset.denominator)).calcEduDuration());
+    auto measure = document_->getOthers()->get<others::Measure>(c.part, c.measure);
+    if (!staff || !measure || staff->percussionMapId.has_value() || staff->notationStyle!=others::Staff::NotationStyle::Standard ||
+        (staff->transposition && bool(staff->transposition->keysig)==bool(staff->transposition->chromatic)))
+        throw std::invalid_argument("Unsupported percussion, tablature or ambiguous transposition context");
+    auto key = measure->createKeySignature(c.staff);
+    if (!key || key->key > 511) throw std::invalid_argument("Unsupported key signature");
+    // A temporary note converts through the same musxdom pitch calculation used
+    // for reads. It is never installed in a published model or retained as music.
+    Note probe(document_, 1);
+    for (int level = -42; level <= 55; ++level) {
+        probe.harmLev = level; probe.harmAlt = 0;
+        auto value = probe.calcNoteProperties(key, KeySignature::KeyContext::Written, staff->calcClefIndex(true), nullptr, staff);
+        if ((value.octave - 4) * 7 + static_cast<int>(value.noteName) != pitch.diatonicFromMiddleC) continue;
+        const int alter = pitch.alteration - value.alteration;
+        if (alter < -7 || alter > 7) break;
+        probe.harmAlt = alter;
+        value = probe.calcNoteProperties(key, KeySignature::KeyContext::Written, staff->calcClefIndex(true), nullptr, staff);
+        if (value.alteration == pitch.alteration) return {level, alter};
+    }
+    throw std::invalid_argument("Written pitch is not representable");
+}
+void Model::validateTiming(MusicalContext c) const {
+    std::lock_guard lock(musxLogMutex());
+    details::GFrameHoldContext context(document_, c.part, c.staff, c.measure);
+    if (!context) return;
+    auto frame = context.createEntryFrame(static_cast<LayerIndex>(c.layer - 1));
+    if (!frame) return;
+    for (const auto& e : frame->getEntries()) {
+        if (e->getEntry()->voice2 || e->getEntry()->v2Launch || e->getEntry()->graceNote ||
+            e->actualDuration <= 0 || e->actualDuration != e->untruncatedActualDuration ||
+            e->elapsedDuration + e->actualDuration > frame->measureStaffDuration)
+            throw std::invalid_argument("Unsupported voice, incomplete tuplet or overflowing measure");
+    }
+    for (std::size_t i = 0; i < frame->tupletInfo.size(); ++i) {
+        const auto& t = frame->tupletInfo[i];
+        if (t.endIndex >= frame->getEntries().size() || t.endDura - t.startDura != t.tuplet->calcReferenceDuration())
+            throw std::invalid_argument("Incomplete tuplet");
+        for (std::size_t j = 0; j < i; ++j)
+            if (t.startIndex <= frame->tupletInfo[j].endIndex && frame->tupletInfo[j].startIndex <= t.endIndex)
+                throw std::invalid_argument("Nested or overlapping tuplets are unsupported");
+    }
+}
 
 namespace {
 // musxdom's logger is global; serialize this adapter's calls and restore the
@@ -60,7 +300,13 @@ void finish(Loaded& loaded, DocumentPtr doc) {
         summary.entryIds.push_back(entry->getEntryNumber());
         return true;
     });
-    std::sort(summary.staffIds.begin(), summary.staffIds.end());
+    // Scroll-view order is musical order; IDs can be sparse or reordered.
+    std::vector<int> ordered;
+    for (const auto& used : doc->getScrollViewStaves(SCORE_PARTID))
+        if (std::find(summary.staffIds.begin(),summary.staffIds.end(),used->staffId)!=summary.staffIds.end() &&
+            std::find(ordered.begin(),ordered.end(),used->staffId)==ordered.end()) ordered.push_back(used->staffId);
+    for (int id:summary.staffIds) if (std::find(ordered.begin(),ordered.end(),id)==ordered.end()) ordered.push_back(id);
+    summary.staffIds=std::move(ordered);
     std::sort(summary.measureIds.begin(), summary.measureIds.end());
     std::sort(summary.entryIds.begin(), summary.entryIds.end());
     if (summary.staffIds.empty() || summary.measureIds.empty())
@@ -115,6 +361,15 @@ Loaded import(std::span<const std::uint8_t> bytes, const std::filesystem::path& 
     return loaded;
 }
 
+Loaded reconstruct(std::string xml) {
+    std::lock_guard lock(musxLogMutex());
+    Loaded loaded;
+    loaded.xml = std::move(xml);
+    LogCapture capture(loaded.diagnostics);
+    finish(loaded, parse(loaded.xml));
+    return loaded;
+}
+
 Loaded create() {
     std::lock_guard lock(musxLogMutex());
     Loaded loaded;
@@ -123,6 +378,7 @@ Loaded create() {
     loaded.xml = R"(<finale><options><clefOptions><clefDef index="0">
       <adjust>-10</adjust><clefChar>38</clefChar><clefYDisp>-6</clefYDisp>
       </clefDef></clefOptions></options><others>
+      <layerAtts cmper="0"/><layerAtts cmper="1"/><layerAtts cmper="2"/><layerAtts cmper="3"/>
       <staffSpec cmper="1"><staffLines>5</staffLines><lineSpace>24</lineSpace><defaultClef>0</defaultClef></staffSpec>
       <measSpec cmper="1"><keySig><key>0</key></keySig><beats>4</beats><divbeat>1024</divbeat>
       <dispBeats>4</dispBeats><dispDivbeat>1024</dispDivbeat></measSpec>

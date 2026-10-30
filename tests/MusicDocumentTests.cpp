@@ -1,4 +1,9 @@
 #include "MusicDocument.h"
+#include "UndoHistory.h"
+#include "NoteEntry.h"
+#include "save/DocumentSave.h"
+#include "save/MusxArchive.h"
+#include "save/XmlPatch.h"
 #include "Localization.h"
 #include "export/ScoreExport.h"
 #include <pugixml.hpp>
@@ -453,6 +458,12 @@ static void exports(const fs::path& inputs) {
         for (int i = 0; i < 4; ++i) {
             require(MusicDocument::open(duplicatePath)->diagnostics() == baseline, "Import/export logger crossed operations");
             require(MusicDocument::create()->diagnostics().empty(), "Export logger contaminated New");
+            auto rebuilt=MusicDocument::create();
+            auto history=finalerev::editing::UndoHistory::attach(rebuilt);
+            require(bool(history),"Concurrent rebuild history unavailable");
+            auto command=finalerev::editing::NoteEntry::insertRest(*rebuilt,{{0,1,1,1,1},{0,1},{}},{1024,0});
+            require(bool(command) && bool((*history)->execute(std::move(*command))),"Concurrent rebuild failed");
+            require(rebuilt->diagnostics().empty(),"Export logger contaminated reconstruction");
         }
     });
     auto exporter = std::async(std::launch::async, [&] {
@@ -506,9 +517,505 @@ static void exportCorpus(const fs::path& directory) {
     std::cout << "Corpus: " << inputs.size() << " sources preserved; conversion failures=" << failures << '\n';
 }
 
+
+namespace ed = finalerev::editing;
+namespace save = finalerev::saving;
+namespace finalerev::saving {
+Result<SaveReceipt> saveDocumentForTest(MusicDocument&,const fs::path&,const SaveOptions&,
+    const std::function<void(std::string_view,const fs::path&,std::ofstream*)>&);
+}
+template<class T> static T take(finalerev::Result<T> result) {
+    if (!result) throw std::runtime_error(result.error().message()+" ["+result.error().detail+"]");
+    return std::move(*result);
+}
+static void applied(finalerev::Result<finalerev::ChangeOutcome> result) {
+    require(take(std::move(result)) == finalerev::ChangeOutcome::Applied,"Expected a musical change");
+}
+static void editing() {
+    using namespace finalerev;
+    Scratch scratch;
+    const MusicalContext c{0,1,1,1,1};
+    auto doc=MusicDocument::create("Editing");
+    auto history=take(ed::UndoHistory::attach(doc));
+    require(!ed::UndoHistory::attach(doc),"Two histories acquired the same document");
+    require(doc->needsSave() && !doc->isDirty(),"New persistence state");
+    std::size_t notifications=0;
+    auto subscription=doc->subscribe([&](const auto&){++notifications;require(!history->undo(),"Observer reentrant edit accepted");});
+    applied(history->execute(take(ed::NoteEntry::insertNote(*doc,{c,{0,1},{}},{0,0},{1024,0}))));
+    auto entries=take(doc->entries(c));
+    require(entries.size()==1 && entries[0].handle.entry==1 && entries[0].notes[0].pitch==WrittenPitch{0,0},"Inserted C4 identity/pitch");
+    auto first=entries[0].handle; auto note=entries[0].notes[0].handle;
+    require(doc->highestAllocatedEntry()==1 && doc->isDirty(),"Insertion counter/dirty");
+    require(bool(history->selection().select(note)),"Selection failed");
+    applied(history->execute(take(ed::NoteEntry::changePitch(*doc,note,{2,0}))));
+    require(take(doc->entry(first)).notes[0].pitch==WrittenPitch{2,0},"Pitch command not reflected in model");
+    applied(history->undo()); require(take(doc->entry(first)).notes[0].pitch==WrittenPitch{0,0},"Pitch undo");
+    applied(history->redo()); require(take(doc->entry(first)).notes[0].pitch==WrittenPitch{2,0},"Pitch redo");
+    applied(history->execute(take(ed::NoteEntry::addChordNote(*doc,first,{4,0}))));
+    auto secondNote=take(doc->entry(first)).notes.back().handle;
+    applied(history->execute(take(ed::NoteEntry::deleteNote(*doc,secondNote))));
+    applied(history->execute(take(ed::NoteEntry::addChordNote(*doc,first,{5,0}))));
+    require(!doc->snapshot().note(secondNote),"Deleted note handle rebound to reused native slot");
+    applied(history->undo()); applied(history->undo());
+    require(bool(doc->snapshot().note(secondNote)),"Undo did not restore note incarnation");
+    applied(history->execute(take(ed::NoteEntry::deleteEntry(*doc,first))));
+    require(take(doc->entries(c)).empty() && !history->selection().contains(note),"Deleted entry/selection survived");
+    applied(history->undo()); require(history->selection().contains(note),"Undo did not restore selection");
+    auto receipt=take(save::saveDocument(*doc,scratch.path/"score.fluidic"));
+    require(!doc->needsSave() && !doc->isDirty(),"Native save did not mark clean");
+    auto reopened=MusicDocument::open(receipt.path());
+    require(reopened->highestAllocatedEntry()==1 && take(reopened->entries(c)).size()==1,"Native reopen lost music/counter");
+    require(!reopened->entry(first),"Foreign document handle accepted");
+    require(!save::saveDocument(*doc,receipt.path()),"Save replaced destination without permission");
+    require(!save::writeMusxCopy(*doc,scratch.path/"new.musx"),"New document incorrectly advertised Finale-compatible MUSX");
+    auto before=doc->snapshot().currentXml();
+    {
+        auto group=take(history->begin({localization::TextId::EditNotes,{}}));
+        applied(group.execute(take(ed::NoteEntry::insertRest(*doc,{c,{1,4},{}},{1024,0}))));
+        require(doc->snapshot().currentXml()==before,"Uncommitted group published music");
+    }
+    require(doc->snapshot().currentXml()==before && doc->highestAllocatedEntry()==2 && doc->needsSave() && !doc->isDirty(),"Cancellation rewound counter or changed music");
+    applied(history->execute(take(ed::NoteEntry::insertRest(*doc,{c,{1,4},{}},{1024,0}))));
+    require(take(doc->entries(c)).back().handle.entry==3,"Cancelled allocation reused");
+    applied(history->undo()); require(!doc->isDirty() && doc->needsSave(),"Undo to saved music conflated allocation state");
+    require(!doc->markSaved(receipt),"Stale receipt marked newer state saved");
+    require(notifications>0,"No change notifications");
+
+    const auto recoveryBefore=doc->snapshot().currentXml();
+    take(save::saveRecovery(*doc,scratch.path/"recovery.fluidic"));
+    require(doc->needsSave() && doc->nativePath()==receipt.path(),"Recovery replaced saved marker or chosen path");
+    auto recovery=MusicDocument::open(scratch.path/"recovery.fluidic");
+    require(recovery->isRecovery() && recovery->needsSave() && recovery->nativePath().empty() &&
+        recovery->snapshot().currentXml()==recoveryBefore,"Recovery reopen lost its unsaved state");
+    auto dependent=take(history->begin({localization::TextId::EditNotes,{}}));
+    applied(dependent.execute(take(ed::NoteEntry::insertRest(take(dependent.snapshot()),{c,{1,4},{}},{1024,0}))));
+    auto candidate=take(dependent.snapshot());
+    auto privateEntry=take(candidate.entries(c)).back().handle;
+    applied(dependent.execute(take(ed::NoteEntry::changeDuration(candidate,privateEntry,{512,0}))));
+    require(!save::saveDocument(*doc,scratch.path/"during-group.fluidic"),"Save published an unfinished transaction");
+    applied(dependent.commit());
+    require(take(doc->entry(privateEntry)).duration==WrittenDuration{512,0},"Dependent group command did not see candidate");
+    const auto previousDestination=read(receipt.path());
+    unsigned cancellationChecks=0;
+    auto cancelled=save::saveDocument(*doc,receipt.path(),{true,[&] {
+        ++cancellationChecks;
+        require(!history->undo(),"Save callback mutated the captured revision");
+        return cancellationChecks==3;
+    }});
+    require(!cancelled && cancelled.error().code==EditErrorCode::Cancelled && read(receipt.path())==previousDestination && doc->needsSave(),
+        "Cancelled save changed destination or clean state");
+    for (const char *phase : {"before-create","before-write","before-flush","before-close","after-close","before-validate","before-publish"}) {
+        auto result=save::saveDocumentForTest(*doc,receipt.path(),{true,{}},[&](auto current,const auto&,auto*) {
+            if (current==phase) throw std::runtime_error("injected save failure");
+        });
+        require(!result && read(receipt.path())==previousDestination && doc->needsSave(),"Save fault changed destination or clean marker");
+        for (const auto& file:fs::directory_iterator(scratch.path)) require(file.path().extension()!=".tmp","Save fault leaked owned temporary file");
+    }
+    for (const char *phase:{"before-write","before-close","before-validate"}) {
+        auto result=save::saveDocumentForTest(*doc,receipt.path(),{true,{}},[&](auto current,const auto& path,auto* stream) {
+            if (current!=phase) return;
+            if (current=="before-write") stream->setstate(std::ios::badbit);
+            else if (current=="before-close") stream->close(); // the required close must report failure
+            else {std::ofstream damaged(path,std::ios::binary|std::ios::trunc);damaged<<"corrupt";}
+        });
+        require(!result && read(receipt.path())==previousDestination && doc->needsSave(),"Stream/read-back failure published or marked clean");
+    }
+    auto competitor=scratch.path/"competing.fluidic";
+    require(!save::saveDocumentForTest(*doc,competitor,{},[](auto phase,const auto& path,auto*) {
+        if (phase=="before-publish") { std::ofstream out(path); out<<"competitor"; }
+    }),"No-replace publication overwrote a competitor");
+    require(read(competitor)==std::vector<std::uint8_t>({'c','o','m','p','e','t','i','t','o','r'}),"Competing destination changed");
+    auto cleanup=save::saveDocumentForTest(*doc,receipt.path(),{true,{}},[](auto phase,const auto&,auto*) {
+        if (phase=="before-write" || phase=="before-remove") throw std::runtime_error("injected cleanup failure");
+    });
+    require(!cleanup && cleanup.error().textId==localization::TextId::SaveCleanupFailed && fs::exists(cleanup.error().detail),"Cleanup failure did not identify residual");
+    fs::remove(cleanup.error().detail);
+    require(read(receipt.path())==previousDestination && doc->needsSave(),"Cleanup failure damaged previous save");
+
+    integration::MusxArchive nativePackage(previousDestination);
+    auto manifestBytes=nativePackage.data("manifest.json");
+    auto baselineManifest=nlohmann::json::parse(manifestBytes);
+    auto writePackage=[&](const std::string& name,const std::map<std::string,integration::Bytes>& replacements) {
+        auto path=scratch.path/(name+".fluidic");
+        auto data=nativePackage.replace(replacements);
+        std::ofstream out(path,std::ios::binary);out.write(reinterpret_cast<const char*>(data.data()),static_cast<std::streamsize>(data.size()));out.close();
+        require(bool(out),"Native fixture write failed");return path;
+    };
+    auto manifestFixture=[&](const std::string& name,nlohmann::json value) {
+        auto encoded=value.dump();return writePackage(name,{{"manifest.json",{encoded.begin(),encoded.end()}}});
+    };
+    auto stale=baselineManifest;stale["highestAllocatedEntry"]=0;
+    auto raised=MusicDocument::open(manifestFixture("stale-counter",stale));
+    require(raised->highestAllocatedEntry()==1 && raised->needsSave() && !raised->diagnostics().empty(),"Stale-low counter was not repaired and marked for saving");
+    for (auto invalid:nlohmann::json::array({nullptr,-1,1.5,"3",UINT64_MAX})) {
+        auto value=baselineManifest;value["highestAllocatedEntry"]=invalid;rejects(manifestFixture("invalid-counter",value));
+    }
+    auto absent=baselineManifest;absent.erase("highestAllocatedEntry");rejects(manifestFixture("absent-counter",absent));
+    auto maximum=baselineManifest;maximum["highestAllocatedEntry"]=INT32_MAX;
+    auto exhausted=MusicDocument::open(manifestFixture("exhausted-counter",maximum));
+    auto exhaustedHistory=take(ed::UndoHistory::attach(exhausted));
+    auto exhaustResult=exhaustedHistory->execute(take(ed::NoteEntry::insertRest(*exhausted,{c,{1,4},{}},{512,0})));
+    require(!exhaustResult && exhaustResult.error().code==EditErrorCode::Exhausted && exhausted->highestAllocatedEntry()==INT32_MAX,"Entry allocation wrapped or reused an exhausted identifier");
+    maximum["highestAllocatedEntry"]=INT32_MAX-1;
+    auto last=MusicDocument::open(manifestFixture("last-identifier",maximum));auto lastHistory=take(ed::UndoHistory::attach(last));
+    applied(lastHistory->execute(take(ed::NoteEntry::insertRest(*last,{c,{1,4},{}},{512,0}))));
+    require(take(last->entries(c)).back().handle.entry==INT32_MAX,"Last positive identifier was not allocated");
+    applied(lastHistory->undo());take(save::saveDocument(*last,scratch.path/"last-saved.fluidic"));
+    require(MusicDocument::open(scratch.path/"last-saved.fluidic")->highestAllocatedEntry()==INT32_MAX,"Save after undo rewound the exhausted allocator");
+    integration::XmlPatch unsupported(reopened->snapshot().currentXml());
+    unsupported.scalar(*unsupported.record("others","measSpec",{{"cmper",1}}),"beats",3);
+    rejects(writePackage("unsupported-projection",{{"current.xml",{unsupported.xml().begin(),unsupported.xml().end()}}}));
+    for (int invalidDuration : {0,17,32767}) {
+        integration::XmlPatch invalid(reopened->snapshot().currentXml());
+        invalid.scalar(*invalid.record("entries","entry",{{"entnum",1}}),"dura",invalidDuration);
+        rejects(writePackage("invalid-duration",{{"current.xml",{invalid.xml().begin(),invalid.xml().end()}}}));
+    }
+    integration::XmlPatch cyclic(reopened->snapshot().currentXml());
+    cyclic.attribute(*cyclic.record("entries","entry",{{"entnum",1}}),"next",1);
+    rejects(writePackage("cyclic-chain",{{"current.xml",{cyclic.xml().begin(),cyclic.xml().end()}}}));
+    auto corrupt=previousDestination;
+    auto little16=[&](std::size_t i){return unsigned(corrupt[i])|(unsigned(corrupt[i+1])<<8);};
+    corrupt[30+little16(26)+little16(28)]^=1;
+    auto corruptPath=scratch.path/"bad-crc.fluidic";
+    {std::ofstream out(corruptPath,std::ios::binary);out.write(reinterpret_cast<const char*>(corrupt.data()),static_cast<std::streamsize>(corrupt.size()));}
+    rejects(corruptPath);
+    auto smallArchive=integration::MusxArchive::package({{"a",{1,2}},{"b",{3,4}}});
+    auto archiveRejected=[](const auto& data) {
+        try {integration::MusxArchive parsed(data);}
+        catch (const std::exception&) {return;}
+        throw std::runtime_error("Unsupported archive was accepted");
+    };
+    auto truncated=smallArchive;truncated.pop_back();archiveRejected(truncated);
+    auto trailing=smallArchive;trailing.push_back(0);archiveRejected(trailing);
+    auto encrypted=smallArchive;encrypted[6]|=1;archiveRejected(encrypted);
+    auto descriptor=smallArchive;descriptor[6]|=8;archiveRejected(descriptor);
+    auto duplicateArchive=smallArchive;
+    duplicateArchive[63]='a'; // second local filename (two 33-byte local records)
+    duplicateArchive[66+47+46]='a'; // second central filename
+    archiveRejected(duplicateArchive);
+    auto bounded=MusicDocument::create();auto boundedHistory=take(ed::UndoHistory::attach(bounded));
+    applied(boundedHistory->execute(take(ed::NoteEntry::insertNote(*bounded,{c,{0,1},{}},{0,0},{1024,0}))));
+    auto boundedNote=take(bounded->entries(c)).front().notes.front().handle;
+    auto snapshotReader=std::async(std::launch::async,[&] {
+        for (int i=0;i<2000;++i) {
+            const auto snapshot=bounded->snapshot();const auto value=take(snapshot.note(boundedNote));
+            const int expected=snapshot.revision()==1 ? 0 : 1+static_cast<int>(snapshot.revision()%2);
+            require(value.pitch.diatonicFromMiddleC==expected,"Snapshot revision and music came from different publications");
+        }
+    });
+    for (int i=0;i<102;++i) applied(boundedHistory->execute(take(ed::NoteEntry::changePitch(*bounded,boundedNote,{1+i%2,0}))));
+    snapshotReader.get();
+    for (int i=0;i<100;++i) applied(boundedHistory->undo());
+    require(!boundedHistory->canUndo() && boundedHistory->canRedo(),"History limit is not 100 committed actions");
+    auto samePitch=take(bounded->snapshot().note(boundedNote)).pitch;
+    require(take(boundedHistory->execute(take(ed::NoteEntry::changePitch(*bounded,boundedNote,samePitch))))==ChangeOutcome::NoChange && boundedHistory->canRedo(),"No-op destroyed redo branch");
+    const auto beforeOverflow=bounded->snapshot().currentXml();const auto previousHigh=bounded->highestAllocatedEntry();
+    require(!boundedHistory->execute(take(ed::NoteEntry::insertRest(*bounded,{c,{1,4},{}},{8192,0}))),"Overflowing measure was published");
+    require(bounded->snapshot().currentXml()==beforeOverflow && bounded->highestAllocatedEntry()==previousHigh+1 && boundedHistory->canRedo(),"Failed final validation changed music, reused an ID or destroyed redo");
+
+    for (const auto& transposition : {std::string("<keysig><interval>1</interval><adjust>0</adjust></keysig>"),
+                                     std::string("<chromatic><diatonic>1</diatonic><alteration>0</alteration></chromatic>")}) {
+        integration::XmlPatch transposed(MusicDocument::create()->sourceXml());
+        transposed.erase(*transposed.record("details","gfhold",{{"cmper1",1},{"cmper2",1}}));
+        transposed.insert(*transposed.record("others","staffSpec",{{"cmper",1}}),"<transposition>"+transposition+"</transposition>");
+        container(scratch.path/"transposed.musx",transposed.xml());
+        auto pitched=MusicDocument::open(scratch.path/"transposed.musx");auto pitchedHistory=take(ed::UndoHistory::attach(pitched));
+        applied(pitchedHistory->execute(take(ed::NoteEntry::insertNote(*pitched,{c,{0,1},{}},{0,0},{1024,0}))));
+        auto target=take(pitched->entries(c)).front().notes.front();
+        require(target.pitch==WrittenPitch{0,0},"Transposed insertion did not preserve written C4");
+        applied(pitchedHistory->execute(take(ed::NoteEntry::changePitch(*pitched,target.handle,{2,-1}))));
+        require(take(pitched->snapshot().note(target.handle)).pitch==WrittenPitch{2,-1},"Transposed pitch round trip failed");
+        take(save::saveDocument(*pitched,scratch.path/"transposed.fluidic",{true,{}}));
+        require(take(MusicDocument::open(scratch.path/"transposed.fluidic")->entries(c)).front().notes.front().pitch==WrittenPitch{2,-1},"New frame owner or transposed pitch was lost on reopen");
+        auto zero=MusicDocument::open(scratch.path/"transposed.musx");auto zeroHistory=take(ed::UndoHistory::attach(zero));
+        auto zeroGroup=take(zeroHistory->begin({localization::TextId::EditNotes,{}}));
+        applied(zeroGroup.execute(take(ed::NoteEntry::insertRest(take(zeroGroup.snapshot()),{c,{0,1},{}},{512,0}))));
+        auto added=take(take(zeroGroup.snapshot()).entries(c)).front().handle;
+        applied(zeroGroup.execute(take(ed::NoteEntry::deleteEntry(take(zeroGroup.snapshot()),added))));
+        require(take(zeroGroup.commit())==ChangeOutcome::NoChange && !zero->isDirty() && zero->needsSave() && !zeroHistory->canUndo(),"Net-zero transaction retained frame records, music or history");
+    }
+
+    // A controlled native record fixture exercises the same production commands
+    // and reconstruction path, including incomplete intermediate tuplet spans.
+    auto seed=MusicDocument::create(); auto seedHistory=take(ed::UndoHistory::attach(seed));
+    for(unsigned i=0;i<4;++i) applied(seedHistory->execute(take(ed::NoteEntry::insertNote(*seed,{c,{i,8},{}},{static_cast<int>(i),0},{512,0}))));
+    integration::XmlPatch attached(seed->snapshot().currentXml());
+    attached.flag(*attached.record("entries","entry",{{"entnum",1}}),"noteDetail",true);
+    attached.insert(*attached.child(0,"details"),"<noteAlter entnum=\"1\" inci=\"0\"><noteID>1</noteID><percent>80</percent><nxdisp>-2</nxdisp></noteAlter>");
+    container(scratch.path/"attached.musx",attached.xml());
+    auto attachedDoc=MusicDocument::open(scratch.path/"attached.musx");auto attachedHistory=take(ed::UndoHistory::attach(attachedDoc));
+    auto attachedNote=take(attachedDoc->entries(c)).front().notes.front();
+    require(attachedNote.alteration && attachedNote.alteration->percent==80 && attachedNote.alteration->horizontalOffset==-2,"Copy-out note alteration missing");
+    require(bool(attachedHistory->selection().select(attachedNote.handle)),"Attached-note selection failed");
+    applied(attachedHistory->execute(take(ed::NoteEntry::deleteNote(*attachedDoc,attachedNote.handle))));
+    require(take(attachedDoc->entries(c)).front().rest && !attachedDoc->snapshot().note(attachedNote.handle),"Last note did not become a rest");
+    integration::XmlPatch removed(attachedDoc->snapshot().currentXml());
+    require(!removed.record("details","noteAlter",{{"entnum",1},{"inci",0}}),"Deleted note retained its attachment");
+    take(save::saveDocument(*attachedDoc,scratch.path/"attached.fluidic"));
+    require(take(MusicDocument::open(scratch.path/"attached.fluidic")->entries(c)).front().rest,"Deleted note attachment prevented native reopen");
+    applied(attachedHistory->undo());
+    require(take(attachedDoc->snapshot().note(attachedNote.handle))==attachedNote && attachedHistory->selection().contains(attachedNote.handle),"Undo lost complete attachment or selection");
+    const auto cleanXml=attachedDoc->snapshot().currentXml();
+    for (std::size_t position:{0u,1u,3u}) {
+        auto victim=take(attachedDoc->entries(c))[position].handle;
+        applied(attachedHistory->execute(take(ed::NoteEntry::deleteEntry(*attachedDoc,victim))));
+        require(take(attachedDoc->entries(c)).size()==3,"First/middle/last deletion broke the frame");
+        applied(attachedHistory->undo());require(attachedDoc->snapshot().currentXml()==cleanXml,"Entry deletion undo changed preserved bytes");
+    }
+    integration::XmlPatch unknown(seed->snapshot().currentXml());
+    const std::string future="<futureNotation payload=\"opaque\"><reference>9000</reference></futureNotation>";
+    unknown.insert(*unknown.record("entries","entry",{{"entnum",1}}),future);
+    container(scratch.path/"unknown.musx",unknown.xml());
+    auto unknownDoc=MusicDocument::open(scratch.path/"unknown.musx");auto unknownHistory=take(ed::UndoHistory::attach(unknownDoc));
+    auto unknownNote=take(unknownDoc->entries(c)).front().notes.front().handle;
+    applied(unknownHistory->execute(take(ed::NoteEntry::changePitch(*unknownDoc,unknownNote,{2,0}))));
+    require(unknownDoc->snapshot().currentXml().find(future)!=std::string::npos,"Scalar edit changed unknown adjacent bytes");
+    require(!ed::NoteEntry::deleteEntry(*unknownDoc,unknownNote.parent) &&
+        !ed::NoteEntry::insertRest(*unknownDoc,{{0,1,1,2,1},{0,1},{}},{512,0}),"Unbounded unknown references allowed structural editing");
+    take(save::saveDocument(*unknownDoc,scratch.path/"unknown.fluidic"));
+    require(MusicDocument::open(scratch.path/"unknown.fluidic")->snapshot().currentXml().find(future)!=std::string::npos,"Native reopen lost unknown bytes");
+    require(!save::writeMusxCopy(*unknownDoc,scratch.path/"unsafe-compact.musx"),"Compact Finale XML was claimed compatible");
+    integration::XmlPatch hidden(seed->snapshot().currentXml());
+    hidden.insert(*hidden.child(0,"entries"),"<entry entnum=\"1000\" prev=\"0\" next=\"0\"><dura>512</dura><numNotes>0</numNotes><isValid/><floatRest/></entry>");
+    container(scratch.path/"hidden.musx",hidden.xml());
+    auto hiddenDoc=MusicDocument::open(scratch.path/"hidden.musx");auto hiddenHistory=take(ed::UndoHistory::attach(hiddenDoc));
+    applied(hiddenHistory->execute(take(ed::NoteEntry::insertRest(*hiddenDoc,{c,{1,2},{}},{512,0}))));
+    require(take(hiddenDoc->entries(c)).back().handle.entry==1001,"Allocator ignored a hidden raw source entry");
+
+    integration::XmlPatch sparse(MusicDocument::create()->sourceXml());
+    for (int staff:{3,7}) sparse.insert(*sparse.child(0,"others"),"<staffSpec cmper=\""+std::to_string(staff)+"\"><staffLines>5</staffLines><lineSpace>24</lineSpace><defaultClef>0</defaultClef></staffSpec>");
+    int incident=0;for (int staff:{7,1,3}) sparse.insert(*sparse.child(0,"others"),"<instUsed cmper=\"0\" inci=\""+std::to_string(incident++)+"\"><inst>"+std::to_string(staff)+"</inst></instUsed>");
+    container(scratch.path/"sparse.musx",sparse.xml());
+    auto rangeDoc=MusicDocument::open(scratch.path/"sparse.musx");auto rangeHistory=take(ed::UndoHistory::attach(rangeDoc));
+    require(rangeDoc->summary().staffIds==std::vector<int>({7,1,3}),"Musical staff order was sorted by native ID");
+    std::map<int,EntryHandle> rangeEntries;
+    for (int staff:{7,1,3}) {
+        MusicalContext context{0,static_cast<std::int16_t>(staff),1,1,1};
+        applied(rangeHistory->execute(take(ed::NoteEntry::insertRest(*rangeDoc,{context,{0,1},{}},{512,0}))));
+        rangeEntries.emplace(staff,take(rangeDoc->entries(context)).front().handle);
+    }
+    auto musicBeforeSelection=rangeDoc->snapshot().currentXml();
+    require(bool(rangeHistory->selection().select(ed::MusicalRange{{rangeDoc->token(),0,3,1},{rangeDoc->token(),0,7,1},1,1})) &&
+        rangeHistory->selection().contains(rangeEntries.at(1)),"Backwards range ignored musical staff order");
+    require(bool(rangeHistory->selection().extend({rangeDoc->token(),0,1,1})) && !rangeHistory->selection().contains(rangeEntries.at(7)) &&
+        rangeHistory->selection().contains(rangeEntries.at(3)),"Range extension lost anchor or crossed scope");
+    require(!rangeHistory->selection().extend({doc->token(),0,1,1}) && !rangeDoc->entries({99,1,1,1,1}) &&
+        rangeDoc->snapshot().currentXml()==musicBeforeSelection,"Invalid selection changed music or accepted foreign scope");
+    integration::XmlPatch xml(seed->snapshot().currentXml());
+    xml.scalar(*xml.record("others","measSpec",{{"cmper",1}}),"width",136);
+    xml.flag(*xml.record("entries","entry",{{"entnum",1}}),"tupletStart",true);
+    xml.insert(*xml.child(0,"details"),"<tupletDef entnum=\"1\" inci=\"0\"><symbolicNum>3</symbolicNum><symbolicDur>512</symbolicDur><refNum>2</refNum><refDur>512</refDur></tupletDef>");
+    xml.insert(*xml.child(0,"others"),"<measSpec cmper=\"1\" part=\"1\" shared=\"true\"><width>116</width></measSpec>");
+    xml.insert(*xml.child(0,"others"),"<measSpec cmper=\"1\" part=\"2\" shared=\"true\"><width>168</width></measSpec>");
+    xml.insert(*xml.child(0,"others"),"<partDef cmper=\"1\"/><partDef cmper=\"2\"/>");
+    container(scratch.path/"tuplet.musx",xml.xml());
+    auto tupleDoc=MusicDocument::open(scratch.path/"tuplet.musx"); auto tupleHistory=take(ed::UndoHistory::attach(tupleDoc));
+    DocumentChange lastChange;auto changeSubscription=tupleDoc->subscribe([&](const auto& value){lastChange=value;});
+    auto notes=take(tupleDoc->entries(c));
+    require(notes[0].effectiveDuration==Rational{1,12} && notes[3].onset==Rational{1,4},"Initial tuplet timing");
+    auto group=take(tupleHistory->begin({localization::TextId::EditDuration,{}}));
+    applied(group.execute(take(ed::NoteEntry::changeDuration(*tupleDoc,notes[0].handle,{512,1}))));
+    applied(group.execute(take(ed::NoteEntry::changeDuration(*tupleDoc,notes[2].handle,{256,0}))));
+    applied(group.commit());
+    notes=take(tupleDoc->entries(c));
+    require(notes[0].effectiveDuration==Rational{1,8} && notes[1].onset==Rational{1,8} && notes[2].onset==Rational{5,24} && notes[3].onset==Rational{1,4},"Tuplet redistribution timing");
+    applied(tupleHistory->undo()); applied(tupleHistory->redo());
+    applied(tupleHistory->execute(take(ed::NoteEntry::changeTupletRatio(*tupleDoc,{tupleDoc->token(),0,1,0},{3,3,{512,0},{512,0}}))));
+    require(take(tupleDoc->entries(c))[3].onset==Rational{3,8},"Tuplet ratio subsequent onset");
+    for (unsigned part:{0,1,2}) require(std::any_of(lastChange.contexts.begin(),lastChange.contexts.end(),[&](const auto& context){return context.part==part;}),"Shared music did not invalidate every linked part");
+    applied(tupleHistory->execute(take(ed::NoteEntry::changePartMeasureWidth(*tupleDoc,{tupleDoc->token(),1,1},132))));
+    integration::XmlPatch changed(tupleDoc->snapshot().currentXml());
+    require(changed.integer(*changed.record("others","measSpec",{{"cmper",1},{"part",1}}),"width")==132 &&
+        changed.integer(*changed.record("others","measSpec",{{"cmper",1},{"part",2}}),"width")==168 &&
+        changed.integer(*changed.record("others","measSpec",{{"cmper",1},{"part",0}}),"width")==136,"Part width leaked to score or other part");
+    require(lastChange.layout && !lastChange.pitch && !lastChange.timing && !lastChange.playback && !lastChange.contexts.empty() &&
+        std::all_of(lastChange.contexts.begin(),lastChange.contexts.end(),[](const auto& context){return context.part==1;}),"Part-only notification invalidated unrelated music");
+    take(save::saveDocument(*tupleDoc,scratch.path/"tuplet.fluidic"));
+    require(take(MusicDocument::open(scratch.path/"tuplet.fluidic")->entries(c))[3].onset==Rational{3,8},"Saved tuplet timing lost");
+    history->close(); require(!doc->entry(first),"Closed history left live handles");
+    std::cout << "PASS: editing production commands, identities, history, private groups, tuplets, part width and native save/reopen\n";
+}
+
+static void currentExports(const fs::path& inputs) {
+    using namespace finalerev;
+    const auto source=inputs/fs::path(u8"notAscii-其れ.musx");
+    const auto original=read(source);
+    auto doc=MusicDocument::open(source);
+    auto history=take(ed::UndoHistory::attach(doc));
+    std::map<ExportFormat,ExportResult> baseline;
+    for (auto format:{ExportFormat::MusicXml,ExportFormat::Mnx,ExportFormat::MuseScoreStyle,ExportFormat::ShapeSvg}) {
+        ExportOptions options;options.format=format;baseline.emplace(format,preservedExport(*doc,options));
+        content(baseline.at(format),format);
+    }
+    bool edited=false;
+    for (int staff:doc->summary().staffIds) for (int measure:doc->summary().measureIds) {
+        if (edited) break;
+        auto entries=take(doc->entries({0,static_cast<std::int16_t>(staff),static_cast<std::int16_t>(measure),1,1}));
+        for (const auto& e:entries) if (!e.notes.empty()) {
+            auto pitch=e.notes.front().pitch;++pitch.diatonicFromMiddleC;
+            auto command=ed::NoteEntry::changePitch(*doc,e.notes.front().handle,pitch);
+            if (!command) continue;
+            auto result=history->execute(std::move(*command));
+            if (result && *result==ChangeOutcome::Applied) {edited=true;break;}
+        }
+    }
+    require(edited,"Current-export fixture has no supported pitch target");
+    // mnxdom records the conversion time to second precision. Compare every
+    // other field; music/history equality must not depend on wall-clock timing.
+    auto sameExport=[](const ExportOutput& a,const ExportOutput& b,ExportFormat format) {
+        if (format!=ExportFormat::Mnx) return a.data==b.data;
+        auto first=nlohmann::json::parse(a.data),second=nlohmann::json::parse(b.data);
+        for (auto* value:{&first,&second}) {
+            auto& metadata=value->at("mnx").at("_x").at("mnxdom");
+            require(metadata.at("createdAt").is_string() && metadata.at("createdAt").get<std::string>().size()==20,"MNX conversion timestamp missing");
+            metadata.erase("createdAt");
+        }
+        return first==second;
+    };
+    for (auto format:{ExportFormat::MusicXml,ExportFormat::Mnx,ExportFormat::MuseScoreStyle,ExportFormat::ShapeSvg}) {
+        ExportOptions options;options.format=format;
+        auto changed=preservedExport(*doc,options);content(changed,format);
+        const auto& old=baseline.at(format);
+        if (format==ExportFormat::MusicXml) require(pitches(outputXml(changed.outputs.front()))!=pitches(outputXml(old.outputs.front())),"MusicXML exported stale imported pitches");
+        else if (format==ExportFormat::Mnx) require(nlohmann::json::parse(changed.outputs.front().data)["parts"]!=nlohmann::json::parse(old.outputs.front().data)["parts"],"MNX exported stale imported music");
+        else {
+            require(changed.outputs.size()==old.outputs.size(),"Pitch edit lost style/shape resources");
+            for (std::size_t i=0;i<old.outputs.size();++i) require(changed.outputs[i].data==old.outputs[i].data,"Pitch edit changed unrelated style/shape resources");
+        }
+        applied(history->undo());
+        auto undone=preservedExport(*doc,options);content(undone,format);
+        require(sameExport(undone.outputs.front(),old.outputs.front(),format),"Export did not follow undo");
+        applied(history->redo());
+        auto redone=preservedExport(*doc,options);
+        require(sameExport(redone.outputs.front(),changed.outputs.front(),format),"Export did not follow redo");
+    }
+    Scratch scratch;take(save::saveDocument(*doc,scratch.path/"edited.fluidic"));
+    auto native=MusicDocument::open(scratch.path/"edited.fluidic");
+    require(!save::writeMusxCopy(*native,source,{true,{}}),"Native reopen forgot the protected imported source path");
+    require(pitches(outputXml(preservedExport(*native,{}).outputs.front()))==pitches(outputXml(preservedExport(*doc,{}).outputs.front())),"Native reopen routed export through stale source kind");
+    require(read(source)==original,"Current exports modified the original source");
+    std::cout<<"PASS: current MusicXML/MNX pitches, undo/redo, native reopen, protected source and retained MSS/SVG resources\n";
+}
+
+static void editingGate(const fs::path& input,const fs::path& output) {
+    using namespace finalerev;
+    require(fs::create_directory(output),"Gate output directory must be new");
+    const auto original=read(input);
+    nlohmann::json report{{"source",input.string()},{"cases",nlohmann::json::array()},{"finale","not-run"}};
+    auto saveCase=[&](const std::string& name,const std::shared_ptr<MusicDocument>& doc) {
+        const auto started=std::chrono::steady_clock::now();
+        auto native=take(save::saveDocument(*doc,output/(name+".fluidic")));
+        auto reopened=MusicDocument::open(native.path());
+        require(reopened->snapshot().currentXml()==doc->snapshot().currentXml(),"Gate native reopen differs");
+        take(save::writeMusxCopy(*doc,output/(name+".musx")));
+        auto roundtrip=MusicDocument::open(output/(name+".musx"));
+        auto normalized=[](const std::string& value) {
+            pugi::xml_document xml;require(bool(xml.load_buffer(value.data(),value.size())),"Gate XML parsing failed");
+            std::ostringstream text;xml.save(text,"",pugi::format_raw);return text.str();
+        };
+        require(normalized(roundtrip->snapshot().currentXml())==normalized(doc->snapshot().currentXml()),"Gate MUSX reopen differs");
+        std::ofstream xml(output/(name+".xml"),std::ios::binary|std::ios::noreplace);xml<<doc->snapshot().currentXml();xml.close();require(bool(xml),"Gate XML receipt failed");
+        auto exports=output/(name+"-exports");require(fs::create_directory(exports),"Gate export directory exists");
+        for (auto format:{ExportFormat::MusicXml,ExportFormat::Mnx}) {
+            ExportOptions options;options.format=format;auto result=preservedExport(*doc,options);content(result,format);
+            writeExport(result,exports);
+        }
+        const auto elapsed=std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now()-started).count();
+        report["cases"].push_back({{"name",name},{"nativeReopen","passed"},{"musxReopen","passed"},{"highestAllocatedEntry",doc->highestAllocatedEntry()},{"entries",doc->summary().entryIds},{"roundtripAndExportMilliseconds",elapsed}});
+        std::cout<<"PASS: "<<name<<" application roundtrips and exports ("<<elapsed<<" ms)"<<std::endl;
+    };
+    auto contexts=[](const MusicDocument& doc) {
+        std::vector<MusicalContext> result;const auto summary=doc.summary();
+        for(int staff:summary.staffIds) for(int measure:summary.measureIds) for(unsigned layer=1;layer<=4;++layer)
+            result.push_back({0,static_cast<std::int16_t>(staff),static_cast<std::int16_t>(measure),layer,1});
+        return result;
+    };
+    try {
+        auto doc=MusicDocument::open(input);saveCase("control",doc);
+        auto history=take(ed::UndoHistory::attach(doc));
+        bool found=false;
+        for(auto c:contexts(*doc)) {
+            auto entries=doc->entries(c);if(!entries)continue;
+            for(const auto& e:*entries) if(!e.notes.empty()) {
+                auto pitch=e.notes.front().pitch;++pitch.diatonicFromMiddleC;
+                auto command=ed::NoteEntry::changePitch(*doc,e.notes.front().handle,pitch);if(!command){if(report["pitchRejections"].size()<8)report["pitchRejections"].push_back(command.error().detail);continue;}
+                auto done=history->execute(std::move(*command));if(!done){if(report["pitchRejections"].size()<8)report["pitchRejections"].push_back(done.error().detail);continue;}
+                saveCase("pitch",doc);applied(history->undo());saveCase("pitch-undo",doc);applied(history->redo());saveCase("pitch-redo",doc);found=true;break;
+            }
+            if(found)break;
+        }
+        require(found,"Gate found no editable pitch");
+        doc=MusicDocument::open(input);history=take(ed::UndoHistory::attach(doc));found=false;
+        for(auto c:contexts(*doc)) {
+            auto entries=doc->entries(c);if(!entries || !entries->empty())continue;
+            auto command=ed::NoteEntry::insertNote(*doc,{c,{0,1},{}},{0,0},{512,0});if(!command)continue;
+            auto done=history->execute(std::move(*command));if(!done)continue;
+            saveCase("insert",doc);
+            auto inserted=take(doc->entries(c)).front().handle;
+            applied(history->execute(take(ed::NoteEntry::addChordNote(*doc,inserted,{2,0}))));
+            saveCase("chord-add",doc);
+            auto addedNote=take(doc->entry(inserted)).notes.back().handle;
+            applied(history->execute(take(ed::NoteEntry::deleteNote(*doc,addedNote))));
+            saveCase("chord-delete",doc);
+            applied(history->execute(take(ed::NoteEntry::deleteEntry(*doc,take(doc->entries(c)).front().handle))));
+            saveCase("delete-inserted",doc);found=true;break;
+        }
+        require(found,"Gate found no editable insertion frame");
+        doc=MusicDocument::open(input);history=take(ed::UndoHistory::attach(doc));found=false;
+        for(auto c:contexts(*doc)) {
+            auto entries=doc->entries(c);if(!entries)continue;
+            for(const auto& e:*entries) {
+                auto command=ed::NoteEntry::deleteEntry(*doc,e.handle);if(!command)continue;
+                auto done=history->execute(std::move(*command));if(!done)continue;
+                saveCase("delete-existing",doc);applied(history->undo());saveCase("delete-undo",doc);found=true;break;
+            }
+            if(found)break;
+        }
+        require(found,"Gate found no safe existing-entry deletion");
+        doc=MusicDocument::open(input);history=take(ed::UndoHistory::attach(doc));
+        integration::XmlPatch lexical(doc->snapshot().currentXml());found=false;
+        for(auto c:contexts(*doc)) {
+            auto entries=doc->entries(c);if(!entries)continue;
+            for(std::size_t i=0;i+2<entries->size();++i) {
+                const auto& e=(*entries)[i];
+                if(e.duration!=WrittenDuration{512,0} || (*entries)[i+1].duration!=WrittenDuration{512,0} || (*entries)[i+2].duration!=WrittenDuration{512,0})continue;
+                auto t=lexical.record("details","tupletDef",{{"entnum",e.handle.entry},{"inci",0},{"part",0}});
+                if(!t || lexical.integer(*t,"symbolicNum")!=3 || lexical.integer(*t,"symbolicDur")!=512 || lexical.integer(*t,"refNum")!=2 || lexical.integer(*t,"refDur")!=512)continue;
+                auto first=ed::NoteEntry::changeDuration(*doc,e.handle,{512,1});auto last=ed::NoteEntry::changeDuration(*doc,(*entries)[i+2].handle,{256,0});
+                if(!first || !last)continue;
+                auto group=take(history->begin({localization::TextId::EditDuration,{}}));
+                applied(group.execute(std::move(*first)));applied(group.execute(std::move(*last)));applied(group.commit());
+                saveCase("tuplet-duration",doc);
+                applied(history->execute(take(ed::NoteEntry::changeTupletRatio(*doc,{doc->token(),0,e.handle.entry,0},{3,3,{512,0},{512,0}}))));
+                saveCase("tuplet-ratio",doc);found=true;break;
+            }
+            if(found)break;
+        }
+        require(found,"Gate found no complete simple 3:2 eighth-note tuplet");
+        doc=MusicDocument::open(input);history=take(ed::UndoHistory::attach(doc));lexical=integration::XmlPatch(doc->snapshot().currentXml());found=false;
+        for(auto i:lexical.node(*lexical.child(0,"others")).children) {
+            if(lexical.node(i).name!="measSpec" || lexical.attribute(i,"part","0")=="0" || !lexical.child(i,"width"))continue;
+            const auto part=static_cast<std::uint16_t>(std::stoi(lexical.attribute(i,"part")));
+            const auto measure=static_cast<std::int16_t>(std::stoi(lexical.attribute(i,"cmper")));
+            const auto width=lexical.integer(i,"width");
+            applied(history->execute(take(ed::NoteEntry::changePartMeasureWidth(*doc,{doc->token(),part,measure},width+16))));
+            saveCase("part-width",doc);found=true;break;
+        }
+        require(found,"Gate found no explicit part measure width");
+        report["status"]="application-roundtrips-passed";
+    } catch(const std::exception& e) {
+        report["status"]="failed";report["error"]=e.what();
+        std::ofstream(output/"report.json")<<report.dump(2)<<'\n';throw;
+    }
+    require(read(input)==original,"Gate modified original input");
+    std::ofstream(output/"report.json")<<report.dump(2)<<'\n';
+    std::cout<<"PASS: application gate outputs; Finale acceptance remains not-run\n";
+}
 int main(int argc, char** argv) {
     try {
-        if (argc == 3 && std::string_view(argv[1]) == "--export") { exports(argv[2]); return 0; }
+        if (argc == 2 && std::string_view(argv[1]) == "--editing") { editing(); return 0; }
+        if (argc == 4 && std::string_view(argv[1]) == "--editing-gate") { editingGate(argv[2],argv[3]); return 0; }
+        if (argc == 3 && std::string_view(argv[1]) == "--export") { exports(argv[2]); currentExports(argv[2]); return 0; }
         if (argc == 3 && std::string_view(argv[1]) == "--export-corpus") { exportCorpus(argv[2]); return 0; }
         if (argc == 3 && std::string_view(argv[1]) == "--existing") {
             auto before = read(argv[2]);
@@ -561,6 +1068,9 @@ int main(int argc, char** argv) {
         auto legacy = MusicDocument::open(argv[1]);
         require(!legacy->summary().staffIds.empty() && !legacy->summary().measureIds.empty(), "Legacy import empty");
         require(legacy->originalBytes() == legacyBefore && read(argv[1]) == legacyBefore, "Legacy source retention");
+        auto legacyHistory=take(ed::UndoHistory::attach(legacy));
+        require(legacy->capabilities().legacyImport && !legacy->capabilities().nativeSave && !legacy->capabilities().editing,"Legacy capabilities misrepresent editable XML");
+        require(!save::saveDocument(*legacy,scratch.path/"legacy.fluidic") && !save::writeMusxCopy(*legacy,scratch.path/"legacy.musx"),"Legacy saving invented a preservation baseline");
         auto bad = scratch.path / "malformed.musx";
         for (const auto& value : {std::string(), std::string("not a score"), std::string("PK\003\004broken")}) {
             { std::ofstream file(bad, std::ios::binary); file << value; }

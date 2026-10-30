@@ -8,7 +8,7 @@ set_target_properties(finalerev-macos-ui PROPERTIES
 target_include_directories(finalerev-macos-ui PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
 target_compile_options(finalerev-macos-ui PRIVATE -fobjc-arc -Wall -Wextra)
 target_link_libraries(finalerev-macos-ui
-  PUBLIC finalerev-document finalerev-localization "${APPKIT_FRAMEWORK}"
+  PUBLIC finalerev-document finalerev-editing finalerev-localization "${APPKIT_FRAMEWORK}"
   PRIVATE "${UTI_FRAMEWORK}")
 
 # Bundle localizations of Info.plist metadata; app text lives in finalerev-localization.
@@ -30,3 +30,13 @@ add_custom_command(TARGET Fluidic POST_BUILD
   COMMAND "${CMAKE_COMMAND}" -E copy_if_different
     "${FINALEREV_DEPENDENCIES}/src/icu/LICENSE"
     "$<TARGET_BUNDLE_DIR:Fluidic>/Contents/Resources/ICU-LICENSE.txt" VERBATIM)
+
+option(FINALEREV_APPKIT_EDITING_TESTS "Enable local AppKit editing and save lifecycle acceptance" OFF)
+if(BUILD_TESTING AND FINALEREV_APPKIT_EDITING_TESTS)
+  add_executable(finalerev-mac-editing-tests "${PROJECT_SOURCE_DIR}/tests/MacEditingTests.mm")
+  set_target_properties(finalerev-mac-editing-tests PROPERTIES
+    OBJCXX_STANDARD 23 OBJCXX_STANDARD_REQUIRED YES OBJCXX_EXTENSIONS NO)
+  target_compile_options(finalerev-mac-editing-tests PRIVATE -fobjc-arc -Wall -Wextra)
+  target_link_libraries(finalerev-mac-editing-tests PRIVATE finalerev-macos-ui)
+  add_test(NAME mac-editing COMMAND finalerev-mac-editing-tests)
+endif()

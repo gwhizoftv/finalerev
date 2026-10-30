@@ -14,6 +14,44 @@ enum class Language { English, Spanish, Italian };
 
 // Each ID names the ICU resource key holding its message in every language.
 #define FINALEREV_TEXT_IDS(X) \
+    X(MenuSave) \
+    X(MenuSaveAs) \
+    X(MenuUndo) \
+    X(MenuRedo) \
+    X(MenuUndoAction) \
+    X(MenuRedoAction) \
+    X(RecoverySaved) \
+    X(AutoSaved) \
+    X(AutoSaveFailed) \
+    X(SaveFailed) \
+    X(SaveCleanupFailed) \
+    X(SaveFailedDetails) \
+    X(CloseSaveTitle) \
+    X(CloseSaveDetails) \
+    X(ButtonDiscard) \
+    X(RecoveryOpenTitle) \
+    X(RecoveryOpenDetails) \
+    X(EditInvalid) \
+    X(EditUnsupported) \
+    X(EditStaleHandle) \
+    X(EditBusy) \
+    X(EditExhausted) \
+    X(EditDependency) \
+    X(EditIo) \
+    X(EditCancelled) \
+    X(EditExists) \
+    X(EditClosed) \
+    X(NativeInvalid) \
+    X(CounterRaised) \
+    X(LegacyReadOnly) \
+    X(NewNativeOnly) \
+    X(MusxCopyUnsupported) \
+    X(EditFailure) \
+    X(EditNotes) \
+    X(EditPitch) \
+    X(EditDuration) \
+    X(EditTuplet) \
+    X(EditPartWidth) \
     X(UntitledTitle) \
     X(ErrorCannotRead) \
     X(ErrorReadFailed) \

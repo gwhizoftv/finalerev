@@ -1,7 +1,10 @@
-add_library(finalerev-document MusicDocument.cpp import/MusxImport.cpp export/ScoreExport.cpp)
+add_library(finalerev-document MusicDocument.cpp import/MusxImport.cpp export/ScoreExport.cpp
+  DocumentEdit.cpp save/XmlPatch.cpp save/MusxArchive.cpp save/DocumentSave.cpp)
 target_include_directories(finalerev-document PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
-target_link_libraries(finalerev-document PRIVATE finalerev-localization musx finale_mus_reader::finale_mus_reader denigma::enigmaxml pugixml)
+target_link_libraries(finalerev-document PUBLIC finalerev-localization PRIVATE musx finale_mus_reader::finale_mus_reader denigma::enigmaxml pugixml)
 target_link_libraries(finalerev-document PRIVATE denigma::musicxml denigma::mnx denigma::mss denigma::svg)
+target_link_libraries(finalerev-document PRIVATE zlibstatic nlohmann_json::nlohmann_json)
+target_include_directories(finalerev-document PRIVATE "${FINALEREV_DEPENDENCIES}/src/denigma/src")
 if(MSVC)
   target_compile_options(finalerev-document PRIVATE /W4 /utf-8 /bigobj /Zc:__cplusplus /Zc:preprocessor)
   target_compile_definitions(finalerev-document PRIVATE NOMINMAX)
@@ -12,8 +15,8 @@ endif()
 if(BUILD_TESTING)
   # The test executable owns this exporter object; the library's exporter is
   # built without fault injection and is used by Fluidic.
-  add_executable(finalerev-document-tests "${PROJECT_SOURCE_DIR}/tests/MusicDocumentTests.cpp" export/ScoreExport.cpp)
-  target_compile_definitions(finalerev-document-tests PRIVATE FINALEREV_EXPORT_TESTING)
+  add_executable(finalerev-document-tests "${PROJECT_SOURCE_DIR}/tests/MusicDocumentTests.cpp" export/ScoreExport.cpp save/DocumentSave.cpp)
+  target_compile_definitions(finalerev-document-tests PRIVATE FINALEREV_EXPORT_TESTING FINALEREV_SAVE_TESTING)
   target_link_libraries(finalerev-document-tests PRIVATE finalerev-document finalerev-localization ICU::i18n denigma_minizip)
   target_link_libraries(finalerev-document-tests PRIVATE pugixml nlohmann_json::nlohmann_json
     denigma::musicxml denigma::mnx denigma::mss denigma::svg)

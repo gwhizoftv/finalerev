@@ -20,11 +20,18 @@ using finalerev::localization::TextId;
     NSMenuItem *openItem = [file addItemWithTitle:FCText(TextId::MenuOpen) action:@selector(openDocument:) keyEquivalent:@"o"];
     openItem.target = controller;
     [file addItem:[NSMenuItem separatorItem]];
+    [file addItemWithTitle:FCText(TextId::MenuSave) action:@selector(saveDocument:) keyEquivalent:@"s"];
+    [file addItemWithTitle:FCText(TextId::MenuSaveAs) action:@selector(saveDocumentAs:) keyEquivalent:@"S"];
+    [file addItem:[NSMenuItem separatorItem]];
     [file addItemWithTitle:FCText(TextId::MenuClose) action:@selector(performClose:) keyEquivalent:@"w"];
     fileItem.submenu = file;
     NSMenuItem *editItem = [[NSMenuItem alloc] init];
     [menu addItem:editItem];
     NSMenu *edit = [[NSMenu alloc] initWithTitle:FCText(TextId::MenuEdit)];
+    [edit addItemWithTitle:FCText(TextId::MenuUndo) action:@selector(undo:) keyEquivalent:@"z"];
+    // AppKit encodes Shift in an uppercase letter key equivalent.
+    [edit addItemWithTitle:FCText(TextId::MenuRedo) action:@selector(redo:) keyEquivalent:@"Z"];
+    [edit addItem:[NSMenuItem separatorItem]];
     [edit addItemWithTitle:FCText(TextId::MenuCut) action:@selector(cut:) keyEquivalent:@"x"];
     [edit addItemWithTitle:FCText(TextId::MenuCopy) action:@selector(copy:) keyEquivalent:@"c"];
     [edit addItemWithTitle:FCText(TextId::MenuPaste) action:@selector(paste:) keyEquivalent:@"v"];

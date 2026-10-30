@@ -52,7 +52,7 @@ separate native UI libraries, each with its own executable:
 | Folder | Target | Responsibility and current status |
 | --- | --- | --- |
 | `app/document/` | `finalerev-document` | Existing immutable session, `import/MusxImport`, and portable `export/ScoreExport`; the document registry remains future work. |
-| `app/editing/` | `finalerev-editing` | Planned commands, selection, undo/redo and note entry. |
+| `app/editing/` | `finalerev-editing` | Production commands, musical selection, undo/redo and bounded note entry. |
 | `app/layout/` | `finalerev-layout` | Planned spacing, systems, pages, positioned-glyph display list, hit regions, glyph mapping and font-metrics interface. |
 | `app/playback/` | `finalerev-playback` | Planned repeat traversal, performance-event timeline, settings and backend interface. |
 | `app/macos/` | `Fluidic` + `finalerev-macos-ui` | Stage 2 implements the AppKit UI library and a bundle containing `main.mm`. Drawing, printing and Audio Unit hosting follow their features. |
@@ -95,7 +95,7 @@ not require an API rename.
 | 1 | simple move | **Implemented in issue 58.** Move `app/core` and `app/integration` into `app/document` and `app/document/import`; rename the library/test targets to `finalerev-document` and `finalerev-document-tests`; split document and macOS CMake declarations. Import/New behavior and CI scope are unchanged. |
 | 2 | component extraction | **Implemented in issue 60.** Extract `FinaleAppDelegate`, `FCMacDocumentController`, `MusicWindowController`, `FinaleLaunchDialog` and `ApplicationMenus` into `finalerev-macos-ui`; the Fluidic bundle keeps `main.mm`, including the unchanged `--inspect` path. Behavior and CI scope are unchanged. |
 | 3 | dependency reuse | **Implemented in issue 64.** Portable `document/export/ScoreExport` over Denigma's MusicXML, MNX, MuseScore style sheet (`.mss`) and Finale Shape Designer SVG converters, with input routing, multiple outputs, options, diagnostics and a protected directory writer. Native Export UI is a follow-up. |
-| 4 | new implementation | Pending: `EditCommand`, `UndoHistory`, `Selection` and `NoteEntry`, gated by the SETUP section 2.2 mutation/writer proof; design save/writer files there. |
+| 4 | new implementation | Implemented in issue 66: `EditCommand`, `UndoHistory`, `Selection`, `NoteEntry`, validated document reconstruction, native persistence, bounded MUSX copies and AppKit save/recovery. See [EDITING](EDITING.md) for the support boundary and recorded acceptance. |
 | 5 | new implementation | Pending: display list, page/system/notation layout, smufl_mapping glyph mapping and `FontMetrics`, then macOS `MusView` drawing and printing. |
 | 6 | new implementation | Pending: playback timeline, repeat traversal and settings, then the macOS Audio Unit backend. |
 | 7 | new implementation | Pending: Windows UI library and `FluidicWin` after the Windows framework decision. |
@@ -108,7 +108,7 @@ playback acceptance requirements below continue to apply.
 `app/document/export/ScoreExport.h` provides `exportDocument(document, options)`
 and `writeExport(result, directory)`. The service is headless; Fluidic's File menu
 does not yet expose an Export command. Print/PDF, AIFF, MIDI, Dorico, Sibelius,
-compressed MusicXML, native Finale saving and complete score-page SVG remain
+compressed MusicXML, unrestricted native Finale saving and complete score-page SVG remain
 separate work.
 
 | Format | Output and supported options |
@@ -118,12 +118,13 @@ separate work.
 | MuseScore style | `.mss` settings, not `.mscx`/`.mscz` scores; score/linked-part selection. |
 | Shape SVG | Individual `.svg` Shape Designer images; selected IDs (1–65535) or all eligible shapes, and Finale page scaling. |
 
-The adapter rejects meaningless option combinations. It reparses retained archive
-bytes for MUSX/FTMX, preserving notation metadata and embedded graphics, and
-retained original bytes for legacy MUS. New's minimal generated XML currently
+The adapter rejects meaningless option combinations. It captures the current
+MUSX/FTMX projection with retained notation metadata and graphics, and uses
+retained original bytes for read-only legacy MUS. Native `.fluidic` reopening
+retains this source-kind routing. New's minimal generated XML currently
 produces a conversion error for MusicXML, MNX and MSS and no matching shapes for
-SVG. Export does not change the document or reopen/overwrite its source. Once
-editing exists, retained-input export must be replaced with edited-state export.
+SVG. Export does not change the document or reopen/overwrite its source.
+Unsupported current-state conversions fail explicitly; no stale-input fallback is used.
 
 Results distinguish successful outputs, outputs with warnings, no matching
 content, and failure. Upstream diagnostics retain severity and text and are

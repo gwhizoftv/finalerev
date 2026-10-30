@@ -37,7 +37,7 @@ jobs:
       - name: Build
         run: cmake --build build/debug --config Debug --parallel 2
       - name: Test core smoke cases
-        run: ctest --test-dir build/debug -C Debug --output-on-failure --no-tests=error -R "^(document-core|document-export|native-toolchain)$"
+        run: ctest --test-dir build/debug -C Debug --output-on-failure --no-tests=error -R "^(document-core|document-export|editing-core|native-toolchain)$"
       - name: Verify sources after configure/build
         shell: bash
         run: python scripts/app-dependencies.py verify --tools "$RUNNER_TEMP/app-dependencies"

@@ -137,3 +137,17 @@ copyright © The FreeType Project (www.freetype.org). All rights reserved.
 Export tests read the licensed Denigma test inputs and references in the
 provisioned checkout. Owner-corpus tests read existing authorized score copies
 and write only temporary outputs. No score or font is committed or redistributed.
+
+## Issue 66 editing and native save
+
+The production editor reconstructs immutable musxdom models through the same
+pinned factory and pitch/timing APIs. The bounded preservation writer links
+Denigma's `ScoreFileEncoder::recodeBuffer`, zlib, pugixml and nlohmann/json at the
+existing application pins. The codec's separate MIT notice (Robert Patterson,
+2024, crediting Deguerre) and the notices above apply. No dependency source or
+pin is changed. The ZIP32 copy writer and `.fluidic` package are application
+code; the format does not claim to be a general Finale serializer.
+
+Controlled Finale comparisons retain only provenance, hashes and results in
+`docs/editing/evidence.json`. Private score copies and screenshots remain outside
+the repository. No new score, font or third-party source is redistributed.
