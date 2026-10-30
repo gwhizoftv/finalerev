@@ -1,0 +1,25 @@
+{
+  "protocolVersion": 1,
+  "issue": 66,
+  "issueSessionId": "issue-66:4ff247e2fc44832950929750435136324367a9c9",
+  "agent": "codex",
+  "inputSetHash": "cdab561ae055506b5fde8d51c363154978834c16db882ed02a8c821878ccfe1a",
+  "artifact": "plan-amendment-request",
+  "actionId": "8958d339-0111-438a-8663-1c3f9a1de3de",
+  "scopeHash": "00237a87dcb2f91c2d381d235faba4bf98f560eb9dd6e28791951fc107e2ef4b",
+  "explanation": "The selected plan at b1e24fe1a6db16aa28f2fc49d91eee96059e0ac8 changes production editing, persistence and export behavior but omitted three existing documentation files that describe those capabilities and dependency use; Claude's bound review identified this omission and my ballot acknowledged it. Leaving these files outside the implementation scope would retain false current-capability statements and omit the product writer's use of the already pinned codec and compression libraries. These additions only document the original issue's approved behavior and do not add features, dependencies or new formats beyond the selected plan.",
+  "additionalPaths": [
+    {
+      "path": "README.md",
+      "reason": "Its application overview currently says editing and saving are not implemented; update it to describe the implemented Stage 4 editing/native-save subset and the remaining Stage 5 visual score work required by the existing issue."
+    },
+    {
+      "path": "docs/ROADMAP.md",
+      "reason": "Its migration table marks Stage 4 pending and its export section says retained-input conversion still needs replacement; update those current-status statements to match the implemented command/history/persistence and current-state export contracts, retaining unimplemented work as pending."
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.md",
+      "reason": "Its application integration description documents only test construction of score bytes and no application serializer; add the planned production writer's use of the existing pinned Denigma score_encoder header and zlib/minizip with their retained notices, without changing dependency pins or introducing a dependency."
+    }
+  ]
+}
