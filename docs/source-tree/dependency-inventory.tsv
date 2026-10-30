@@ -86,12 +86,12 @@ denigma@d76250e70c67:include/denigma/classify/octaves.h	denigma	include/denigma/
 denigma@d76250e70c67:include/denigma/classify/smartshapes.h	denigma	include/denigma/classify/smartshapes.h	blob	public-header	dependency-api	transitive		public-api
 denigma@d76250e70c67:include/denigma/classify/staff_states.h	denigma	include/denigma/classify/staff_states.h	blob	public-header	dependency-api	transitive		public-api
 denigma@d76250e70c67:include/denigma/classify/tuplets.h	denigma	include/denigma/classify/tuplets.h	blob	public-header	dependency-api	transitive		public-api
-denigma@d76250e70c67:include/denigma/conversion.h	denigma	include/denigma/conversion.h	blob	public-header	dependency-api	proposed	finalerev-document	public-api
+denigma@d76250e70c67:include/denigma/conversion.h	denigma	include/denigma/conversion.h	blob	public-header	dependency-api	current	finalerev-document	public-api
 denigma@d76250e70c67:include/denigma/formats/enigmaxml.h	denigma	include/denigma/formats/enigmaxml.h	blob	public-header	dependency-api	current	finalerev-document	public-api
-denigma@d76250e70c67:include/denigma/formats/mnx.h	denigma	include/denigma/formats/mnx.h	blob	public-header	dependency-api	proposed	finalerev-document	public-api
-denigma@d76250e70c67:include/denigma/formats/mss.h	denigma	include/denigma/formats/mss.h	blob	public-header	dependency-api	proposed	finalerev-document	public-api
-denigma@d76250e70c67:include/denigma/formats/musicxml.h	denigma	include/denigma/formats/musicxml.h	blob	public-header	dependency-api	proposed	finalerev-document	public-api
-denigma@d76250e70c67:include/denigma/formats/svg.h	denigma	include/denigma/formats/svg.h	blob	public-header	dependency-api	proposed	finalerev-document	public-api
+denigma@d76250e70c67:include/denigma/formats/mnx.h	denigma	include/denigma/formats/mnx.h	blob	public-header	dependency-api	current	finalerev-document	public-api
+denigma@d76250e70c67:include/denigma/formats/mss.h	denigma	include/denigma/formats/mss.h	blob	public-header	dependency-api	current	finalerev-document	public-api
+denigma@d76250e70c67:include/denigma/formats/musicxml.h	denigma	include/denigma/formats/musicxml.h	blob	public-header	dependency-api	current	finalerev-document	public-api
+denigma@d76250e70c67:include/denigma/formats/svg.h	denigma	include/denigma/formats/svg.h	blob	public-header	dependency-api	current	finalerev-document	public-api
 denigma@d76250e70c67:include/denigma/gap_report.h	denigma	include/denigma/gap_report.h	blob	public-header	dependency-api	transitive		public-api
 denigma@d76250e70c67:include/denigma/io/random_access_reader.h	denigma	include/denigma/io/random_access_reader.h	blob	public-header	dependency-api	transitive		public-api
 denigma@d76250e70c67:include/denigma/mus_resources.h	denigma	include/denigma/mus_resources.h	blob	public-header	dependency-api	transitive		public-api

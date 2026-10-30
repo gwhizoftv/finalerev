@@ -1,8 +1,11 @@
 #pragma once
 #include "MusicDocument.h"
 #include <span>
+#include <mutex>
 
 namespace finalerev::integration {
+// Serialize all library operations that change musxdom's global logger.
+std::mutex& musxLogMutex();
 struct Loaded {
     std::shared_ptr<const Model> model;
     Summary summary;
