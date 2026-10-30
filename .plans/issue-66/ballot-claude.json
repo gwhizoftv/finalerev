@@ -1,0 +1,36 @@
+{
+  "actionId": "9ef24f49-9b3c-4e13-99e5-ed96f946cc95",
+  "agent": "claude",
+  "artifact": "plan-ballot",
+  "choice": "codex",
+  "inputSetHash": "49006ab5bc5611d0a07cc7b39827264f15aae0069995952b82cad4327d676fa4",
+  "issue": 66,
+  "issueSessionId": "issue-66:4ff247e2fc44832950929750435136324367a9c9",
+  "plans": [
+    {
+      "agent": "claude",
+      "commitSha": "6a60344cb3b86bad40211014282f2953ce84242f",
+      "path": ".plans/issue-66/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "b1e24fe1a6db16aa28f2fc49d91eee96059e0ac8",
+      "path": ".plans/issue-66/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "The codex plan keeps mutation behind an internal transaction capability, validates grouped commands against staged state, rejects unmodeled incoming references and carries voice-aware context, while the claude plan exposes a mutable musx model and history-bypassing transactions publicly; codex's remaining issues (part-only width case confounded by Finale respacing, omitted README/ROADMAP/notices, extra tuplet-ratio scope) are correctable in revision.",
+  "responseSha256": "593720f1c706912827b03ad7084de69ca2907e28051724b49657b747bac2eb79",
+  "reviews": [
+    {
+      "agent": "claude",
+      "commitSha": "0406a603fd76e841e6b51c8684591bee2e1b3404",
+      "path": ".plans/issue-66/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "a1741c6c6ff46a3c254f88d2dcc3a8adfc50545c",
+      "path": ".plans/issue-66/review.md"
+    }
+  ]
+}

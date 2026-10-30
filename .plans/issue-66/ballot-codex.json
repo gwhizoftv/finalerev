@@ -1,0 +1,36 @@
+{
+  "actionId": "8e81ce35-5ba2-41f2-b5b2-edbb5ed8d87b",
+  "agent": "codex",
+  "artifact": "plan-ballot",
+  "choice": "codex",
+  "inputSetHash": "49006ab5bc5611d0a07cc7b39827264f15aae0069995952b82cad4327d676fa4",
+  "issue": 66,
+  "issueSessionId": "issue-66:4ff247e2fc44832950929750435136324367a9c9",
+  "plans": [
+    {
+      "agent": "claude",
+      "commitSha": "6a60344cb3b86bad40211014282f2953ce84242f",
+      "path": ".plans/issue-66/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "b1e24fe1a6db16aa28f2fc49d91eee96059e0ac8",
+      "path": ".plans/issue-66/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "I choose codex for its controlled mutation boundary, staged validation, conservative reference checks and persistence for New documents, with Claude's valid README, ROADMAP and notices omission requiring an approved scope correction before implementation.",
+  "responseSha256": "e6e00fbae6bb01ed5ad8ab652743f368ce0d33e884ae1480679b01edd7fdc7f3",
+  "reviews": [
+    {
+      "agent": "claude",
+      "commitSha": "0406a603fd76e841e6b51c8684591bee2e1b3404",
+      "path": ".plans/issue-66/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "a1741c6c6ff46a3c254f88d2dcc3a8adfc50545c",
+      "path": ".plans/issue-66/review.md"
+    }
+  ]
+}
