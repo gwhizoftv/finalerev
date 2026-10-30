@@ -283,7 +283,8 @@ the macOS UI and adapters; score behavior belongs in the portable core. Use
 CMake and Ninja, with Apple's Clang/macOS SDK and an optional generated Xcode
 project for the macOS application. The initial workspace checked the macOS
 toolchain. Issue 49 now adds the [native Open/New startup app](APP-STARTUP.md)
-and portable document core; rendering, editing and Windows UI remain deferred.
+and portable document core; issue 66 adds the bounded Stage 4 editing and save
+core (section 2.2); rendering and Windows UI remain deferred.
 
 The Swift package and investigation decoder are preserved in
 [archive/swift](../archive/swift/README.md). Swift is excluded from default
@@ -342,7 +343,8 @@ complete authoritative score model or pervasive incompatible changes, compare
 an owned Finale-shaped model before committing the application to the library.
 Issue 49 adopts the evaluated imports at exact private source pins and uses
 AppKit for the macOS startup UI. It does not select a new persistence encoding
-or establish a general editing/writer contract.
+or establish a general editing/writer contract; issue 66 defines the bounded
+Stage 4 contract in section 2.2.
 
 Build and validation requirements for the first functional core milestone:
 
@@ -360,8 +362,9 @@ Build and validation requirements for the first functional core milestone:
 The [startup application](APP-STARTUP.md) implements the first bounded document
 core: creation, import, source retention and identities. Its CMake core tests
 configure without Objective-C on Windows; the AppKit adapter and native
-toolchain probe are conditional on Apple. Editing, undo, serialization and
-playback contracts remain future work. See that page for executed validation
+toolchain probe are conditional on Apple. Issue 66 adds the editing, undo and
+serialization contracts in section 2.2; playback contracts remain future work.
+See that page for executed validation
 and the exact private dependency provisioning/build commands.
 
 [Maestro](https://maestroscore.app/) is a useful product comparison: its
@@ -520,6 +523,72 @@ To reproduce source inspection, check out each full SHA above in an external
 checkout; do not substitute a moving `main` or install these into the app.
 
 ### 2.2 Native document and editable model ownership
+
+**Issue 66 (Stage 4) contract.** This replaces the archived Swift ownership table,
+which is kept below as history. [EDITING.md](EDITING.md) lists the supported
+operations, the `.fluidic` format and the acceptance evidence.
+
+| Owner (file) | Retained data and contract |
+| --- | --- |
+| `MusicDocument` (`app/document/MusicDocument.{h,cpp}`) | The session. Original input bytes and the decoded baseline EnigmaXML are immutable for its lifetime, including after saves. The current revision is a published, immutable `WorkingState`: parsed musx model, current XML, summary and the normalized effective change set. Callers get value views (`EntryView`, `NoteView`), handles and `DocumentSnapshot`s; no musxdom object, XML tree or mutation callback crosses the public API. |
+| `UndoHistory` (`app/editing/`) | Holds the document's exclusive editing lease and is the only code that can open a transaction. One user action or group becomes one item; failed, rejected and no-op actions leave history and redo unchanged. |
+| `EditTransaction` (`app/document/DocumentEdit.{h,cpp}`) | A private candidate. Typed record operations patch the candidate XML; the candidate is rebuilt with the same `DocumentFactory` path as import whenever a command needs it. Publication checks, in order: no musx diagnostic that the base lacked, measure capacity and complete tuplet spans for every timing context touched, symmetric `prev`/`next` links of changed entries. Only then is the new state swapped in and observers notified. **Derived data is never invalidated in place: every revision is a freshly parsed model.** |
+| Record splice (`app/document/save/XmlPatch.{h,cpp}`) | Records are the elements below the root sections, keyed by native identity (`part`, `cmper`, `cmper1`, `cmper2`, `entnum`, `inci`), never by position. Edits replace one record or one child value after verifying the old bytes; untouched bytes are never rewritten. New records follow the nearest same-node sibling in key order and copy its whitespace (issue 10 W6). A removed record remembers its whitespace and neighbours, so undo restores the exact original bytes. DTDs are rejected. |
+| Archive copier (`app/document/save/MusxArchive.{h,cpp}`) | Accepts single-disk ZIP32 MUSX/FTMX with stored or deflated members, unique safe names, consistent local and central records, no gaps, no encryption, data descriptors or ZIP64, a root `score.dat`, and (when present) a `container.xml` naming exactly that root. Copies every other member's local and central bytes exactly. Replaces only `score.dat`, reusing its gzip header and compression method and the pinned Denigma codec. Identical XML returns the original archive byte-for-byte. |
+| Saves (`app/document/save/DocumentSave.{h,cpp}`) | `saveDocument` writes the native `.fluidic` v1 working document (baseline XML, current XML, the original container for imports, and the entry high-water counter). `writeMusxCopy` writes a Finale copy of an imported score. Both write an exclusive temporary file, reopen and validate it, then publish atomically: a hard link for new destinations, rename for chosen replacements. Failure or cancellation leaves the destination intact and removes the temporary file, or reports the residual path. The imported original is never replaced. |
+
+**Entry identity.** `entnum` allocation is monotonic per document. The counter
+starts at the larger of the highest retained entry (including undisplayed
+entries) and a valid native counter. It never fills gaps and is never lowered by
+undo, deletion, failure, cancellation, trimming or abandoned redo. Exhaustion is
+detected before `INT32_MAX` would wrap. Redo restores recorded records and never
+allocates; restoration cannot request arbitrary IDs.
+
+Within an entry, a fresh chord note uses the lowest vacant native id 1–12 (31
+remains the rest id) and receives a session-unique incarnation. Handles carry
+`(document token, entry, note id, incarnation)`, so a later note reusing a slot
+never matches a stale handle. Frame `cmper` values use their own collision-checked
+domain.
+
+**Counter persistence.** `.fluidic` stores `highestAllocatedEntry`. On reopen, a
+missing, non-integer, negative or overflowing value rejects the document; a valid
+value below the retained maximum is raised with a diagnostic and marks the
+document as needing a save. A MUSX copy carries no counter. Reopening it (like
+any imported Finale score) seeds from retained entries only, so IDs deleted
+before that point cannot be known; continuing the same allocation lineage needs
+the `.fluidic` document. No Finale XML field is invented.
+
+**Capabilities.** Imported MUSX/FTMX documents can be edited, saved natively and
+copied to MUSX. A MUSX copy is blocked when the source uses the compact XML
+layout that issue 10 W3 showed loses notation. New documents can be edited and
+saved natively, but cannot be copied to MUSX: W7 shows the generated XML is not
+a Finale template. Legacy MUS has a real model and exports, but no lexical
+baseline: editing, native save and MUSX copies are rejected before any change,
+and an empty `sourceXml()` is never treated as an empty score.
+
+**Exports** convert one snapshot of the current music. Unedited MUSX/FTMX
+documents use the original archive. Edited ones use the archive the copier
+builds, keeping NotationMetadata and graphics. An edited state the copier cannot
+build fails with no outputs instead of falling back to the original bytes.
+
+**Gate status.** Every gate case in the issue passes in the headless production
+tests (`editing-core`), including save and reopen of each, with native and MUSX
+outputs reopened in Fluidic:
+
+- entry and chord-note insertion and deletion with native links;
+- pitch change, undo and redo;
+- a duration redistribution and ratio change inside a 3:2 tuplet;
+- a part-only measure-width override;
+- the allocation sequences.
+
+The Finale reopen and controlled Finale edit comparisons for these outputs have
+**not yet been run**. They are listed as pending in
+[editing/evidence.json](editing/evidence.json), so no Finale compatibility is
+claimed beyond the existing W1–W8 experiments. Issue 12 recorded that Finale's own
+save regenerates measure widths, so the part-only width case must be compared on
+the written override before Finale saves it again.
+
+#### Archived Swift ownership (history)
 
 | Owner | Retained data and contract |
 | --- | --- |

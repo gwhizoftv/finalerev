@@ -25,7 +25,14 @@ and the required early Windows core tests.
 **CMake + Ninja** build a native AppKit startup application and an independent
 C++ document core. Open loads `.musx`, `.ftmx`, and legacy `.mus` into memory;
 New creates a one-staff starter score. Document windows show actual imported
-counts and diagnostics. Engraving, editing, playback and saving are not implemented.
+counts and diagnostics. Stage 4 adds a portable editing core: note and rest entry,
+chord members, deletion, pitch, duration, simple tuplet ratio and a part-only
+measure width, with undo/redo, identity-based selection and monotonic entry
+numbers. Edited scores save as native `.fluidic` documents, and imported
+MUSX/FTMX scores can be written as verified Finale MUSX copies that change only
+`score.dat`. The macOS app wires Undo/Redo, Save and Save As; there is no score
+view or note-input UI yet (Stage 5). Engraving and playback are not implemented.
+Supported edits and limits are in [docs/EDITING.md](docs/EDITING.md).
 The same headless core tests run on macOS and Windows CI; Windows UI is deferred.
 The app is localized in English, Spanish and Italian. All user-visible strings go
 through the portable ICU-based catalog under the [localization requirements](docs/LOCALIZATION.md).

@@ -26,12 +26,6 @@ std::mutex& musxLogMutex() {
     return mutex;
 }
 
-class Model {
-public:
-    explicit Model(DocumentPtr doc) : document(std::move(doc)) {}
-    DocumentPtr document;
-};
-
 namespace {
 // musxdom's logger is global; serialize this adapter's calls and restore the
 // callback on success and failure so no callback outlives its destination.
@@ -46,6 +40,7 @@ struct LogCapture {
 };
 
 void finish(Loaded& loaded, DocumentPtr doc) {
+    loaded.summary = {};
     auto& summary = loaded.summary;
     for (const auto& staff : doc->getOthers()->getAllSources<others::Staff>()) {
         // 32767 is Finale's floating-staff definition, not a score staff.
@@ -81,6 +76,15 @@ DocumentPtr parse(const std::string& xml) {
         throw std::runtime_error(std::string(text(TextId::ErrorInvalidEnigmaXml)));
     return musx::factory::DocumentFactory::create<Parser>(xml);
 }
+
+// Builds the model and records the diagnostics logged by this parse alone,
+// which edits compare against to detect newly introduced integrity problems.
+void build(Loaded& loaded, const std::string& xml) {
+    const auto first = loaded.diagnostics.size();
+    auto doc = parse(xml);
+    loaded.parseDiagnostics.assign(loaded.diagnostics.begin() + static_cast<std::ptrdiff_t>(first), loaded.diagnostics.end());
+    finish(loaded, std::move(doc));
+}
 }
 
 Loaded import(std::span<const std::uint8_t> bytes, const std::filesystem::path& path) {
@@ -97,13 +101,15 @@ Loaded import(std::span<const std::uint8_t> bytes, const std::filesystem::path& 
             for (const auto& diagnostic : result.diagnostics()) loaded.diagnostics.push_back(diagnostic.message);
             if (!result) throw std::runtime_error(std::string(text(TextId::ErrorArchiveExtraction)));
             loaded.xml = xml.str();
-            finish(loaded, parse(loaded.xml));
+            loaded.kind = SourceKind::Musx;
+            build(loaded, loaded.xml);
         } else {
             auto recognition = finale_mus_reader::recognize(bytes);
             if (recognition.verdict != finale_mus_reader::MusRecognition::Candidate)
                 throw std::runtime_error(finalerev::localization::format(TextId::ErrorUnsupportedScore, {recognition.detail}));
             finale_mus_reader::ImportOptions options;
             options.sourcePath = path;
+            loaded.kind = SourceKind::LegacyMus;
             finish(loaded, finale_mus_reader::Reader::read<Parser>(bytes, {}, options));
         }
     } catch (const std::exception& error) {
@@ -111,7 +117,17 @@ Loaded import(std::span<const std::uint8_t> bytes, const std::filesystem::path& 
         for (const auto& diagnostic : loaded.diagnostics) message += "\n" + diagnostic;
         throw std::runtime_error(message);
     }
-    loaded.diagnostics.insert(loaded.diagnostics.begin(), std::string(text(TextId::ImportReadOnlyNotice)));
+    loaded.diagnostics.insert(loaded.diagnostics.begin(), std::string(text(
+        loaded.kind == SourceKind::LegacyMus ? TextId::ImportReadOnlyNotice : TextId::ImportEditableNotice)));
+    return loaded;
+}
+
+Loaded rebuild(const std::string& xml) {
+    std::lock_guard lock(musxLogMutex());
+    Loaded loaded;
+    LogCapture capture(loaded.diagnostics);
+    build(loaded, xml);
+    loaded.xml = xml;
     return loaded;
 }
 
@@ -120,15 +136,45 @@ Loaded create() {
     Loaded loaded;
     LogCapture capture(loaded.diagnostics);
     // Construct only the starter records; no stock score or general writer.
-    loaded.xml = R"(<finale><options><clefOptions><clefDef index="0">
-      <adjust>-10</adjust><clefChar>38</clefChar><clefYDisp>-6</clefYDisp>
-      </clefDef></clefOptions></options><others>
-      <staffSpec cmper="1"><staffLines>5</staffLines><lineSpace>24</lineSpace><defaultClef>0</defaultClef></staffSpec>
-      <measSpec cmper="1"><keySig><key>0</key></keySig><beats>4</beats><divbeat>1024</divbeat>
-      <dispBeats>4</dispBeats><dispDivbeat>1024</dispDivbeat></measSpec>
-      </others><details><gfhold cmper1="1" cmper2="1"><clefID>0</clefID><clefPercent>100</clefPercent></gfhold></details>
-      <entries/></finale>)";
-    finish(loaded, parse(loaded.xml));
+    // Records use Finale's indented layout so edits insert well-formed neighbours.
+    loaded.xml = R"(<?xml version="1.0" encoding="UTF-8"?>
+<finale>
+  <options>
+    <clefOptions>
+      <clefDef index="0">
+        <adjust>-10</adjust>
+        <clefChar>38</clefChar>
+        <clefYDisp>-6</clefYDisp>
+      </clefDef>
+    </clefOptions>
+  </options>
+  <others>
+    <staffSpec cmper="1">
+      <staffLines>5</staffLines>
+      <lineSpace>24</lineSpace>
+      <defaultClef>0</defaultClef>
+    </staffSpec>
+    <measSpec cmper="1">
+      <keySig>
+        <key>0</key>
+      </keySig>
+      <beats>4</beats>
+      <divbeat>1024</divbeat>
+      <dispBeats>4</dispBeats>
+      <dispDivbeat>1024</dispDivbeat>
+    </measSpec>
+  </others>
+  <details>
+    <gfhold cmper1="1" cmper2="1">
+      <clefID>0</clefID>
+      <clefPercent>100</clefPercent>
+    </gfhold>
+  </details>
+  <entries/>
+</finale>
+)";
+    loaded.kind = SourceKind::New;
+    build(loaded, loaded.xml);
     return loaded;
 }
 }

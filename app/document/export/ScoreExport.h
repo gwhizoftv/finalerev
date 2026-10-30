@@ -31,8 +31,12 @@ struct ExportResult {
     std::vector<ExportDiagnostic> diagnostics;
 };
 
-// Converts retained input without changing the session or accessing its source
-// file. Success is not a guarantee of fidelity or validation: inspect diagnostics.
+// Converts one consistent snapshot of the document's current music without
+// changing the session or accessing its source file: unedited MUSX/FTMX use the
+// original archive, edited ones the verified current archive, New its current
+// XML, legacy MUS its original bytes. An edited state that cannot be built fails
+// with no outputs; stale input is never exported. Success is not a guarantee of
+// fidelity or validation: inspect diagnostics.
 ExportResult exportDocument(const MusicDocument& document, const ExportOptions& options = {});
 // Publishes into an existing directory using exclusive creation; never replaces
 // existing entries. Checks flush/close before returning paths in output order.

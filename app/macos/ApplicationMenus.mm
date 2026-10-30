@@ -21,10 +21,20 @@ using finalerev::localization::TextId;
     openItem.target = controller;
     [file addItem:[NSMenuItem separatorItem]];
     [file addItemWithTitle:FCText(TextId::MenuClose) action:@selector(performClose:) keyEquivalent:@"w"];
+    // Untargeted: the key document window's controller saves its own document.
+    [file addItemWithTitle:FCText(TextId::MenuSave) action:@selector(saveDocument:) keyEquivalent:@"s"];
+    NSMenuItem *saveAs = [file addItemWithTitle:FCText(TextId::MenuSaveAs) action:@selector(saveDocumentAs:) keyEquivalent:@"s"];
+    saveAs.keyEquivalentModifierMask = NSEventModifierFlagCommand | NSEventModifierFlagShift;
     fileItem.submenu = file;
     NSMenuItem *editItem = [[NSMenuItem alloc] init];
     [menu addItem:editItem];
     NSMenu *edit = [[NSMenu alloc] initWithTitle:FCText(TextId::MenuEdit)];
+    // Untargeted undo:/redo: reach the key window's undo manager, which is the
+    // score history or, while a text control is editing, ordinary text undo.
+    [edit addItemWithTitle:FCText(TextId::MenuUndo) action:@selector(undo:) keyEquivalent:@"z"];
+    NSMenuItem *redo = [edit addItemWithTitle:FCText(TextId::MenuRedo) action:@selector(redo:) keyEquivalent:@"z"];
+    redo.keyEquivalentModifierMask = NSEventModifierFlagCommand | NSEventModifierFlagShift;
+    [edit addItem:[NSMenuItem separatorItem]];
     [edit addItemWithTitle:FCText(TextId::MenuCut) action:@selector(cut:) keyEquivalent:@"x"];
     [edit addItemWithTitle:FCText(TextId::MenuCopy) action:@selector(copy:) keyEquivalent:@"c"];
     [edit addItemWithTitle:FCText(TextId::MenuPaste) action:@selector(paste:) keyEquivalent:@"v"];

@@ -12,7 +12,7 @@ es {
     ErrorInvalidEnigmaXml { "La partitura no contiene EnigmaXML de Finale válido." }
     ErrorArchiveExtraction { "No se ha podido extraer el archivo MUSX/FTMX." }
     ErrorUnsupportedScore { "No es una partitura de Finale compatible o el archivo está dañado. {0}" }
-    ImportReadOnlyNotice { "La importación es de solo lectura y puede no interpretar todas las funciones de Finale. Se conservan los bytes originales; no se puede guardar." }
+    ImportReadOnlyNotice { "La importación de MUS antiguos es de solo lectura y puede no interpretar todas las funciones de Finale. Se conservan los bytes originales; no se puede guardar." }
     MenuQuitApp { "Salir de {0}" }
     MenuFile { "Archivo" }
     MenuNew { "Nuevo…" }
@@ -40,8 +40,59 @@ es {
     SummaryStaves { "Pentagramas de la partitura: {0}" }
     SummaryMeasures { "Compases: {0}" }
     SummaryEntries { "Elementos: {0}" }
-    SummaryNewDocument { "Documento sin título en memoria\nUn pentagrama · Clave de sol · Do mayor · 4/4\nUn compás vacío\n\nEsta versión no permite guardar." }
+    SummaryNewDocument { "Documento sin título en memoria\nUn pentagrama · Clave de sol · Do mayor · 4/4\nUn compás vacío\n\nGuardar la conserva como documento de Fluidic." }
     SummaryLoaded { "Cargado en memoria\nFuente original conservada: {0} bytes" }
     SummaryImportNotes { "Notas de importación" }
     InvalidTextEncoding { "Codificación de texto no válida" }
+    ImportEditableNotice { "La importación puede no interpretar todas las funciones de Finale. Las ediciones de notas admitidas se pueden guardar como documento de Fluidic; se conservan los bytes originales." }
+    MenuUndo { "Deshacer" }
+    MenuRedo { "Rehacer" }
+    MenuUndoAction { "Deshacer {0}" }
+    MenuRedoAction { "Rehacer {0}" }
+    MenuSave { "Guardar" }
+    MenuSaveAs { "Guardar como…" }
+    EditInsertNote { "Insertar nota" }
+    EditInsertRest { "Insertar silencio" }
+    EditAddChordNote { "Añadir nota al acorde" }
+    EditDeleteNote { "Eliminar nota" }
+    EditDeleteEntry { "Eliminar figura" }
+    EditChangePitch { "Cambiar altura" }
+    EditChangeDuration { "Cambiar duración" }
+    EditChangeTupletRatio { "Cambiar proporción del grupo irregular" }
+    EditChangePartMeasureWidth { "Cambiar ancho del compás en la parte" }
+    EditReadOnly { "Esta partitura no se puede editar. Los archivos MUS antiguos se importan como solo lectura." }
+    EditForeignDocument { "La música seleccionada pertenece a otra partitura." }
+    EditStaleTarget { "La música seleccionada ya no existe o ha cambiado." }
+    EditUnsupported { "Esta edición aún no se admite. {0}" }
+    EditInvalidPitch { "La altura está fuera del rango admitido o no se puede escribir en esta tonalidad." }
+    EditInvalidDuration { "La duración no es una figura admitida." }
+    EditInvalidPosition { "La posición no coincide con la música de este compás y capa." }
+    EditMeasureOverflow { "La música ya no cabría en el compás." }
+    EditTupletIncomplete { "La edición dejaría incompleto un grupo irregular." }
+    EditAttachedData { "La música tiene datos de {0} asociados que esta edición no puede actualizar." }
+    EditIdentityExhausted { "No quedan números de figura o nota disponibles en esta partitura." }
+    EditTransactionActive { "Termina o cancela primero la edición actual." }
+    EditHistoryAttached { "Esta partitura ya se está editando en otra ventana." }
+    EditNothingToUndo { "No hay nada que deshacer ni rehacer." }
+    EditVerificationFailed { "La edición no se aplicó porque no se pudo verificar el resultado. {0}" }
+    SaveWriteFailed { "No se pudo guardar la partitura en {0}." }
+    SaveDestinationExists { "{0} ya existe y no se ha reemplazado." }
+    SaveCancelled { "Se canceló el guardado. No se modificó ningún archivo." }
+    SaveVerificationFailed { "No se pudo verificar el archivo guardado, por lo que no se conservó. {0}" }
+    SaveCleanupFailed { "No se pudo eliminar un archivo temporal: {0}" }
+    SaveLegacy { "Las partituras MUS antiguas no se pueden guardar." }
+    SaveNewToMusx { "Una partitura nueva no se puede guardar como copia MUSX de Finale. Guárdala como documento de Fluidic." }
+    SaveUnsupportedContainer { "El contenedor de Finale de esta partitura no se puede copiar de forma segura. {0}" }
+    SaveUnsafeLayout { "Se sabe que el formato XML de esta partitura pierde notación en Finale, así que no se escribió ninguna copia MUSX." }
+    SaveOverwriteOriginal { "El original importado {0} nunca se reemplaza. Elige otro archivo." }
+    NativeDocumentMalformed { "Este documento de Fluidic está dañado o no es compatible. {0}" }
+    NativeDocumentVersion { "Este documento de Fluidic usa la versión de formato {0}, que esta versión no puede abrir." }
+    NativeCounterRaised { "El contador de figuras guardado {0} era menor que la figura conservada más alta; se usa {1}." }
+    ExportEditedUnsupported { "La partitura editada no se puede exportar en este formato. {0}" }
+    SaveChangesTitle { "¿Quieres guardar los cambios realizados en «{0}»?" }
+    SaveChangesDetails { "Los cambios se perderán si no los guardas." }
+    ButtonSave { "Guardar" }
+    ButtonDontSave { "No guardar" }
+    SaveErrorTitle { "No se pudo guardar la partitura" }
+    EditErrorTitle { "No se pudo editar la partitura" }
 }

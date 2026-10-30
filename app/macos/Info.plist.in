@@ -11,6 +11,11 @@
   <key>CFBundleShortVersionString</key><string>0.1.0</string>
   <key>NSHighResolutionCapable</key><true/>
   <key>CFBundleDocumentTypes</key><array><dict>
+    <key>CFBundleTypeName</key><string>Fluidic</string>
+    <key>CFBundleTypeRole</key><string>Editor</string>
+    <key>LSHandlerRank</key><string>Owner</string>
+    <key>CFBundleTypeExtensions</key><array><string>fluidic</string></array>
+  </dict><dict>
     <key>CFBundleTypeName</key><string>Finale Score</string>
     <key>CFBundleTypeRole</key><string>Viewer</string>
     <key>LSHandlerRank</key><string>Alternate</string>

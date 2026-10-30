@@ -38,7 +38,8 @@ boundary and the denigma/musxdom model evaluation.
 The [native startup](APP-STARTUP.md) already provides the portable Open/New
 document layer and macOS/Windows smoke CI. Stage 1 reorganizes that existing
 layer, and Stage 2 extracts its macOS UI components. Neither adds editing,
-serialization, layout or performance capability.
+serialization, layout or performance capability; Stage 4 adds the bounded editing
+and save capability described in [EDITING.md](EDITING.md).
 The broader fixture requirements and platform work above remain gates for
 those future features, not claims of executed tests. CI remains the small
 Debug build, document smoke tests and dependency verification described in
@@ -51,8 +52,8 @@ separate native UI libraries, each with its own executable:
 
 | Folder | Target | Responsibility and current status |
 | --- | --- | --- |
-| `app/document/` | `finalerev-document` | Existing immutable session, `import/MusxImport`, and portable `export/ScoreExport`; the document registry remains future work. |
-| `app/editing/` | `finalerev-editing` | Planned commands, selection, undo/redo and note entry. |
+| `app/document/` | `finalerev-document` | Existing session with immutable snapshots, `import/MusxImport`, the edit transaction (`DocumentEdit`), `save/` (native `.fluidic` saves and verified MUSX copies) and portable `export/ScoreExport` of the current music; the document registry remains future work. |
+| `app/editing/` | `finalerev-editing` | Stage 4 commands, selection, undo/redo and note entry ([EDITING.md](EDITING.md)). |
 | `app/layout/` | `finalerev-layout` | Planned spacing, systems, pages, positioned-glyph display list, hit regions, glyph mapping and font-metrics interface. |
 | `app/playback/` | `finalerev-playback` | Planned repeat traversal, performance-event timeline, settings and backend interface. |
 | `app/macos/` | `Fluidic` + `finalerev-macos-ui` | Stage 2 implements the AppKit UI library and a bundle containing `main.mm`. Drawing, printing and Audio Unit hosting follow their features. |
@@ -61,19 +62,21 @@ separate native UI libraries, each with its own executable:
 Portable libraries never depend on platform targets, neither UI library depends
 on the other, and the target graph stays acyclic. Platform-service interfaces
 live with their consumers: `layout/FontMetrics` and `playback/PlaybackBackend`.
-The session owns the musx DOM; future undo history and playback settings share
-its lifetime, while layout and performance events are derived data rebuilt
-after edits. Import dependencies remain private to the document target;
+The session owns the musx DOM and each edit publishes a freshly parsed snapshot;
+undo history (and future playback settings) share its lifetime, while layout and
+performance events are derived data rebuilt after edits. Import dependencies remain private to the document target;
 portable features that need `musx::dom` link musx directly.
 
 Reuse guides the subsystem boundaries:
 
 - musx already supplies score records, so there is no duplicate `score/` model.
-  Editing remains gated by the
-  [mutation and writer proof](SETUP.md#22-native-document-and-editable-model-ownership).
+  Editing follows the
+  [mutation and writer contract](SETUP.md#22-native-document-and-editable-model-ownership);
+  its Finale acceptance comparisons are still outstanding.
 - `document/export/ScoreExport` adapts Denigma's MusicXML, MNX, MuseScore style
-  sheet and Shape Designer SVG converters; mx and mnxdom stay behind Denigma. A `save/` subsystem
-  waits for the writer contract and preservation proof.
+  sheet and Shape Designer SVG converters; mx and mnxdom stay behind Denigma. The
+  `document/save/` subsystem implements the Stage 4 writer contract: lexical record
+  patches, verified MUSX copies and the native `.fluidic` document.
 - Layout produces `DisplayList` geometry; native views draw and print it.
   There is no extra portable `render/` layer. Glyph mapping reuses
   smufl_mapping, with font metrics supplied by each platform.
@@ -95,8 +98,8 @@ not require an API rename.
 | 1 | simple move | **Implemented in issue 58.** Move `app/core` and `app/integration` into `app/document` and `app/document/import`; rename the library/test targets to `finalerev-document` and `finalerev-document-tests`; split document and macOS CMake declarations. Import/New behavior and CI scope are unchanged. |
 | 2 | component extraction | **Implemented in issue 60.** Extract `FinaleAppDelegate`, `FCMacDocumentController`, `MusicWindowController`, `FinaleLaunchDialog` and `ApplicationMenus` into `finalerev-macos-ui`; the Fluidic bundle keeps `main.mm`, including the unchanged `--inspect` path. Behavior and CI scope are unchanged. |
 | 3 | dependency reuse | **Implemented in issue 64.** Portable `document/export/ScoreExport` over Denigma's MusicXML, MNX, MuseScore style sheet (`.mss`) and Finale Shape Designer SVG converters, with input routing, multiple outputs, options, diagnostics and a protected directory writer. Native Export UI is a follow-up. |
-| 4 | new implementation | Pending: `EditCommand`, `UndoHistory`, `Selection` and `NoteEntry`, gated by the SETUP section 2.2 mutation/writer proof; design save/writer files there. |
-| 5 | new implementation | Pending: display list, page/system/notation layout, smufl_mapping glyph mapping and `FontMetrics`, then macOS `MusView` drawing and printing. |
+| 4 | new implementation | **Implemented in issue 66** within the declared support boundary: `EditCommand`, `UndoHistory`, `Selection` and `NoteEntry` over controlled document transactions, native `.fluidic` saves, verified MUSX copies, current-state exports and AppKit Undo/Redo/Save. Finale reopen/comparison evidence for the gate cases is still pending ([EDITING.md](EDITING.md)); score view and input translation move to Stage 5. |
+| 5 | new implementation | Pending: display list, page/system/notation layout, smufl_mapping glyph mapping and `FontMetrics`, then macOS `MusView` drawing, hit testing, note-input translation into Stage 4 commands, and printing. |
 | 6 | new implementation | Pending: playback timeline, repeat traversal and settings, then the macOS Audio Unit backend. |
 | 7 | new implementation | Pending: Windows UI library and `FluidicWin` after the Windows framework decision. |
 
@@ -122,8 +125,11 @@ The adapter rejects meaningless option combinations. It reparses retained archiv
 bytes for MUSX/FTMX, preserving notation metadata and embedded graphics, and
 retained original bytes for legacy MUS. New's minimal generated XML currently
 produces a conversion error for MusicXML, MNX and MSS and no matching shapes for
-SVG. Export does not change the document or reopen/overwrite its source. Once
-editing exists, retained-input export must be replaced with edited-state export.
+SVG. Export does not change the document or reopen/overwrite its source. Since
+Stage 4 it converts one snapshot of the current music: unedited MUSX/FTMX use the
+original archive, edited ones the verified current archive with only `score.dat`
+replaced, and an edited state that cannot be built fails with no outputs instead
+of exporting stale music.
 
 Results distinguish successful outputs, outputs with warnings, no matching
 content, and failure. Upstream diagnostics retain severity and text and are

@@ -226,7 +226,7 @@ denigma@d76250e70c67:src/massage/massage.h	denigma	src/massage/massage.h	blob	li
 denigma@d76250e70c67:src/massage/musicxml.cpp	denigma	src/massage/musicxml.cpp	blob	library-source	dependency-implementation	transitive		implementation
 denigma@d76250e70c67:src/massage/musicxml.h	denigma	src/massage/musicxml.h	blob	library-source	dependency-implementation	transitive		implementation
 denigma@d76250e70c67:src/musx_pch.h	denigma	src/musx_pch.h	blob	library-source	dependency-implementation	transitive		implementation
-denigma@d76250e70c67:src/score_encoder/score_encoder.h	denigma	src/score_encoder/score_encoder.h	blob	library-source	dependency-implementation	transitive		implementation
+denigma@d76250e70c67:src/score_encoder/score_encoder.h	denigma	src/score_encoder/score_encoder.h	blob	library-source	dependency-implementation	current	finalerev-document	implementation
 denigma@d76250e70c67:src/utils/CMakeLists.txt	denigma	src/utils/CMakeLists.txt	blob	build	dependency-support	none		build
 denigma@d76250e70c67:src/utils/font_names.cpp	denigma	src/utils/font_names.cpp	blob	library-source	dependency-implementation	transitive		implementation
 denigma@d76250e70c67:src/utils/font_names.h	denigma	src/utils/font_names.h	blob	library-source	dependency-implementation	transitive		implementation
@@ -536,12 +536,12 @@ musx@cfbc896e3375:src/musx/dom/BaseClasses.h	musx	src/musx/dom/BaseClasses.h	blo
 musx@cfbc896e3375:src/musx/dom/CommonClasses.cpp	musx	src/musx/dom/CommonClasses.cpp	blob	library-source	dependency-implementation	transitive		implementation
 musx@cfbc896e3375:src/musx/dom/CommonClasses.h	musx	src/musx/dom/CommonClasses.h	blob	public-header	dependency-api	transitive		public-api
 musx@cfbc896e3375:src/musx/dom/Details.cpp	musx	src/musx/dom/Details.cpp	blob	library-source	dependency-implementation	transitive		implementation
-musx@cfbc896e3375:src/musx/dom/Details.h	musx	src/musx/dom/Details.h	blob	public-header	dependency-api	transitive		public-api
+musx@cfbc896e3375:src/musx/dom/Details.h	musx	src/musx/dom/Details.h	blob	public-header	dependency-api	current	finalerev-document;finalerev-editing	public-api
 musx@cfbc896e3375:src/musx/dom/Document.cpp	musx	src/musx/dom/Document.cpp	blob	library-source	dependency-implementation	transitive		implementation
-musx@cfbc896e3375:src/musx/dom/Document.h	musx	src/musx/dom/Document.h	blob	public-header	dependency-api	transitive		public-api
+musx@cfbc896e3375:src/musx/dom/Document.h	musx	src/musx/dom/Document.h	blob	public-header	dependency-api	current	finalerev-document;finalerev-editing	public-api
 musx@cfbc896e3375:src/musx/dom/DocumentElement.h	musx	src/musx/dom/DocumentElement.h	blob	public-header	dependency-api	transitive		public-api
 musx@cfbc896e3375:src/musx/dom/Entries.cpp	musx	src/musx/dom/Entries.cpp	blob	library-source	dependency-implementation	transitive		implementation
-musx@cfbc896e3375:src/musx/dom/Entries.h	musx	src/musx/dom/Entries.h	blob	public-header	dependency-api	proposed	finalerev-editing	public-api
+musx@cfbc896e3375:src/musx/dom/Entries.h	musx	src/musx/dom/Entries.h	blob	public-header	dependency-api	current	finalerev-document;finalerev-editing	public-api
 musx@cfbc896e3375:src/musx/dom/EnumClasses.h	musx	src/musx/dom/EnumClasses.h	blob	public-header	dependency-api	transitive		public-api
 musx@cfbc896e3375:src/musx/dom/Fundamentals.h	musx	src/musx/dom/Fundamentals.h	blob	public-header	dependency-api	transitive		public-api
 musx@cfbc896e3375:src/musx/dom/Graphics.cpp	musx	src/musx/dom/Graphics.cpp	blob	library-source	dependency-implementation	transitive		implementation

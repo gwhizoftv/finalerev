@@ -121,7 +121,8 @@ integration as well; private copying does not resolve the distinct provenance
 of MakeMusic mapping data or Bravura metadata.
 
 The controlled headless test constructs synthetic score bytes using Denigma's
-existing codec, zlib and minizip; it adds no application serializer. The legacy
+existing codec, zlib and minizip; at issue 49 it added no application serializer
+(issue 66 below adds the application writer). The legacy
 test reads the licensed upstream `F2000-empty.mus` fixture in the provisioned
 checkout. No score fixture or third-party source tree is committed here.
 
@@ -137,3 +138,14 @@ copyright © The FreeType Project (www.freetype.org). All rights reserved.
 Export tests read the licensed Denigma test inputs and references in the
 provisioned checkout. Owner-corpus tests read existing authorized score copies
 and write only temporary outputs. No score or font is committed or redistributed.
+
+## Issue 66 editing and saving
+
+The application library now contains a bounded writer. `app/document/save/MusxArchive.cpp`
+compiles Denigma's `src/score_encoder/score_encoder.h` at the existing pin, whose
+separate MIT header notice (2024 Robert Patterson, crediting Deguerre) is reproduced
+above, and links the pinned zlib 1.3.1 through Denigma's `denigma_minizip` target
+for deflate, inflate and CRC-32. `app/document/save/DocumentSave.cpp` uses the pinned
+nlohmann/json 3.12.0 (MIT) for the native document manifest. Their notices above
+apply to distributions containing this code. No dependency, pin or vendored source
+was added, and no score fixture is committed.

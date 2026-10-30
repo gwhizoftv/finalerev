@@ -167,7 +167,10 @@ keep broad suites, corpus runs, GUI automation, sanitizers, benchmarks and
 additional build matrices out of routine CI for now. Revisit that scope with
 the owner when the application has matured.
 
-CI explicitly selects `document-core` and the macOS `native-toolchain` test.
+CI explicitly selects `document-core`, `document-export`, the focused
+`editing-core` regression group (issue 66) and the macOS `native-toolchain` test.
+The AppKit `macos-editing-adapter` check and the `--editing-gate` acceptance mode
+stay out of routine CI.
 New CTest groups do not automatically expand CI. Pull requests, pushes to
 `main`, and manual dispatch run the workflow; feature-branch pushes do not
 duplicate PR runs. New runs cancel superseded runs for the same ref.
@@ -474,3 +477,38 @@ Through System Events, the Spanish and Italian menus and welcome window are
 translated, and Japanese falls back to English. In Italian, a new score's
 New dialog and its "Senza titolo" summary window are also translated. The
 Windows MSBuild path is in CI but was not run on this Mac.
+
+## Stage 4 validation (issue 66)
+
+Issue 66 changes the document session as follows:
+
+- `MusicDocument::open` and `create` return a session (`std::shared_ptr<MusicDocument>`)
+  whose current revision is an immutable snapshot.
+- Edits go through `UndoHistory` and `NoteEntry` only.
+- Imported MUSX/FTMX and New documents can be edited and saved as native
+  `.fluidic` documents, which Open now accepts.
+- Imported scores can also be written as verified MUSX copies.
+- Legacy MUS remains read-only.
+- Exports convert the current music.
+
+The capabilities, format and support boundary are in [EDITING.md](EDITING.md),
+and the contract is in [SETUP.md section 2.2](SETUP.md#22-native-document-and-editable-model-ownership).
+The Fluidic app adds Edit > Undo/Redo, File > Save/Save As and a
+save-changes prompt on close.
+
+Local results (macOS arm64, Apple clang 21.0.0, debug preset), run by the
+implementing agent:
+
+| Check | Result |
+| --- | --- |
+| `cmake --preset debug && cmake --build --preset debug` | Built without warnings from the new sources |
+| `ctest --preset debug --no-tests=error` | `native-toolchain`, `document-core`, `document-export`, `editing-core` passed |
+| `-DFINALEREV_APPKIT_EDITING_TESTS=ON`, `ctest -R macos-editing-adapter` | Passed |
+| `scripts/source_tree.py --write`, then the full check | Passed |
+| `--editing-gate` on four Denigma inputs, `Fluidic --inspect` on outputs | Native and MUSX outputs reopen; per-score results and commit latency in [editing/evidence.json](editing/evidence.json) |
+
+MSVC was not run on this Mac; CI covers it on pull requests. The controlled
+issue-12 fixture mode (`editing-existing-musx`) was not configured in this
+session. The Finale reopen and controlled Finale edit comparisons for the gate
+outputs are **pending** and recorded as `not-run`, so Stage 4 makes no new
+Finale compatibility claim.

@@ -57,7 +57,58 @@ enum class Language { English, Spanish, Italian };
     X(SummaryNewDocument) \
     X(SummaryLoaded) \
     X(SummaryImportNotes) \
-    X(InvalidTextEncoding)
+    X(InvalidTextEncoding) \
+    X(ImportEditableNotice) \
+    X(MenuUndo) \
+    X(MenuRedo) \
+    X(MenuUndoAction) \
+    X(MenuRedoAction) \
+    X(MenuSave) \
+    X(MenuSaveAs) \
+    X(EditInsertNote) \
+    X(EditInsertRest) \
+    X(EditAddChordNote) \
+    X(EditDeleteNote) \
+    X(EditDeleteEntry) \
+    X(EditChangePitch) \
+    X(EditChangeDuration) \
+    X(EditChangeTupletRatio) \
+    X(EditChangePartMeasureWidth) \
+    X(EditReadOnly) \
+    X(EditForeignDocument) \
+    X(EditStaleTarget) \
+    X(EditUnsupported) \
+    X(EditInvalidPitch) \
+    X(EditInvalidDuration) \
+    X(EditInvalidPosition) \
+    X(EditMeasureOverflow) \
+    X(EditTupletIncomplete) \
+    X(EditAttachedData) \
+    X(EditIdentityExhausted) \
+    X(EditTransactionActive) \
+    X(EditHistoryAttached) \
+    X(EditNothingToUndo) \
+    X(EditVerificationFailed) \
+    X(SaveWriteFailed) \
+    X(SaveDestinationExists) \
+    X(SaveCancelled) \
+    X(SaveVerificationFailed) \
+    X(SaveCleanupFailed) \
+    X(SaveLegacy) \
+    X(SaveNewToMusx) \
+    X(SaveUnsupportedContainer) \
+    X(SaveUnsafeLayout) \
+    X(SaveOverwriteOriginal) \
+    X(NativeDocumentMalformed) \
+    X(NativeDocumentVersion) \
+    X(NativeCounterRaised) \
+    X(ExportEditedUnsupported) \
+    X(SaveChangesTitle) \
+    X(SaveChangesDetails) \
+    X(ButtonSave) \
+    X(ButtonDontSave) \
+    X(SaveErrorTitle) \
+    X(EditErrorTitle)
 
 enum class TextId {
 #define FINALEREV_TEXT_ID(name) name,

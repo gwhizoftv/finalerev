@@ -1,5 +1,6 @@
 #include "ScoreExport.h"
 #include "import/MusxImport.h"
+#include "save/DocumentSave.h"
 #include "Localization.h"
 #include <denigma/formats/musicxml.h>
 #include <denigma/formats/mnx.h>
@@ -79,18 +80,27 @@ bool valid(const ExportOptions& o) {
         });
 }
 
+// Converts the snapshot's current music. MUSX/FTMX input goes through the
+// archive converters with the current archive (original bytes when unedited)
+// so NotationMetadata.xml and embedded graphics are kept; never stale input.
+struct Input {
+    const MusicDocument& document;
+    const DocumentSnapshot& snapshot;
+    std::span<const std::uint8_t> archive;
+};
 template<class Xml, class Archive, class Mus, class Options, class Output>
-denigma::ConversionResult convert(const MusicDocument& doc, const Options& options, Output& output) {
-    if (doc.isNew()) {
-        return Xml().convert(std::as_bytes(std::span(doc.sourceXml())), output, options);
-    }
-    const auto bytes = std::as_bytes(std::span(doc.originalBytes()));
-    if (!doc.sourceXml().empty()) {
-        // Preserve NotationMetadata.xml and embedded graphics, not only score.dat.
-        denigma::BufferRandomAccessReader reader(bytes);
+denigma::ConversionResult convert(const Input& in, const Options& options, Output& output) {
+    switch (in.document.sourceKind()) {
+    case SourceKind::New:
+        return Xml().convert(std::as_bytes(std::span(in.snapshot.currentXml())), output, options);
+    case SourceKind::Musx: {
+        denigma::BufferRandomAccessReader reader(std::as_bytes(in.archive));
         return Archive().convert(reader, output, options);
     }
-    return Mus().convert(bytes, output, options);
+    case SourceKind::LegacyMus:
+        break;
+    }
+    return Mus().convert(std::as_bytes(std::span(in.document.originalBytes())), output, options);
 }
 
 template<class Options>
@@ -193,6 +203,19 @@ ExportResult exportDocument(const MusicDocument& document, const ExportOptions& 
             format(TextId::ExportOptionsInvalid, {formatName(options.format)})});
         return result;
     }
+    // One consistent revision per call; edits published meanwhile are not mixed in.
+    const auto snapshot = document.snapshot();
+    std::vector<std::uint8_t> edited;
+    if (document.sourceKind() == SourceKind::Musx && snapshot.currentXml() != document.sourceXml()) {
+        try {
+            edited = integration::currentMusx(document, snapshot);
+        } catch (const std::exception& error) {
+            result.diagnostics.push_back({Severity::Error, format(TextId::ExportEditedUnsupported, {std::string_view(error.what())})});
+            return result;
+        }
+    }
+    const Input input{document, snapshot,
+        edited.empty() ? std::span<const std::uint8_t>(document.originalBytes()) : std::span<const std::uint8_t>(edited)};
     std::lock_guard lock(integration::musxLogMutex());
     try {
         denigma::CommonOptions common;
@@ -221,8 +244,7 @@ ExportResult exportDocument(const MusicDocument& document, const ExportOptions& 
             parts(mapped, options);
             mapped.includeTempoTool = options.includeTempoTool;
             mapped.cueLayer = options.cueLayer;
-            converted = convert<EnigmaXmlToMusicXmlMultiOutputConverter, MusxToMusicXmlMultiOutputConverter,
-                MusToMusicXmlMultiOutputConverter>(document, mapped, collect);
+            converted = convert<EnigmaXmlToMusicXmlMultiOutputConverter, MusxToMusicXmlMultiOutputConverter, MusToMusicXmlMultiOutputConverter>(input, mapped, collect);
             break;
         }
         case ExportFormat::Mnx: {
@@ -234,7 +256,7 @@ ExportResult exportDocument(const MusicDocument& document, const ExportOptions& 
             mapped.splitInstruments = options.splitInstruments;
             mapped.schema = options.mnxSchema;
             std::ostringstream output;
-            converted = convert<EnigmaXmlToMnxJsonConverter, MusxToMnxJsonConverter, MusToMnxJsonConverter>(document, mapped, output);
+            converted = convert<EnigmaXmlToMnxJsonConverter, MusxToMnxJsonConverter, MusToMnxJsonConverter>(input, mapped, output);
             const auto text = output.str();
             if (!converted.hasError()) collect({}, std::as_bytes(std::span(text)));
             break;
@@ -244,8 +266,7 @@ ExportResult exportDocument(const MusicDocument& document, const ExportOptions& 
             Options mapped;
             mapped.common = common;
             parts(mapped, options);
-            converted = convert<EnigmaXmlToMssXmlMultiOutputConverter, MusxToMssXmlMultiOutputConverter,
-                MusToMssXmlMultiOutputConverter>(document, mapped, collect);
+            converted = convert<EnigmaXmlToMssXmlMultiOutputConverter, MusxToMssXmlMultiOutputConverter, MusToMssXmlMultiOutputConverter>(input, mapped, collect);
             break;
         }
         case ExportFormat::ShapeSvg: {
@@ -254,7 +275,7 @@ ExportResult exportDocument(const MusicDocument& document, const ExportOptions& 
             mapped.common = common;
             mapped.shapeDefs = options.shapeIds;
             mapped.usePageScale = options.usePageScale;
-            converted = convert<EnigmaXmlToSvgConverter, MusxToSvgConverter, MusToSvgConverter>(document, mapped, collect);
+            converted = convert<EnigmaXmlToSvgConverter, MusxToSvgConverter, MusToSvgConverter>(input, mapped, collect);
             break;
         }
         }

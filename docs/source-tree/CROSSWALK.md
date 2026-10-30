@@ -669,7 +669,7 @@ Paths keep their upstream spelling and repository identity; no dependency source
 | build | `CMakeLists.txt`, `**/CMakeLists.txt`, `build.cmake`, `cmake/` | 24 | build | dependency-support | none |  | Upstream CMake; added by cmake/AppDependencies.cmake with the CLI, tests, WASM and docs disabled. |
 | cli-wasm | `src/main.cpp`, `src/wasm/` | 2 | tool | dependency-support | none |  | Command-line and WebAssembly front ends; denigma_BUILD_CLI and denigma_BUILD_WASM are OFF. |
 | format-notes | `src/**/*.md` | 7 | documentation | dependency-support | none |  | Converter design notes beside the sources. |
-| implementation | `src/` | 119 | library-source | dependency-implementation | transitive |  | Converter, classification, export and I/O implementation behind include/denigma; built by Denigma's targets, never copied. |
+| implementation | `src/` | 119 | library-source | dependency-implementation | current, transitive | `finalerev-document` | Converter, classification, export and I/O implementation behind include/denigma; built by Denigma's targets, never copied. |
 | test-data | `tests/data/`, `tests/*.enigmaxml` | 209 | test-data | dependency-support | none |  | Upstream test inputs. |
 | tests | `tests/` | 57 | test | dependency-support | none |  | Upstream tests; denigma_BUILD_TESTING is OFF. |
 | examples | `example_sources/` | 20 | example | dependency-support | none |  | Example source documents. |
@@ -677,7 +677,7 @@ Paths keep their upstream spelling and repository identity; no dependency source
 | distfile-signature | `third_party/distfiles/` | 1 | data | dependency-support | none |  | Signature for the FreeType source archive that Denigma fetches; provenance data. |
 | documentation | `docs/`, `README.md` | 3 | documentation | dependency-support | none |  | Upstream documentation. |
 
-Paths cited by app catalog files: `include/denigma/conversion.h` (current, finalerev-document), `include/denigma/formats/enigmaxml.h` (current, finalerev-document), `include/denigma/formats/mnx.h` (current, finalerev-document), `include/denigma/formats/mss.h` (current, finalerev-document), `include/denigma/formats/musicxml.h` (current, finalerev-document), `include/denigma/formats/svg.h` (current, finalerev-document).
+Paths cited by app catalog files: `include/denigma/conversion.h` (current, finalerev-document), `include/denigma/formats/enigmaxml.h` (current, finalerev-document), `include/denigma/formats/mnx.h` (current, finalerev-document), `include/denigma/formats/mss.h` (current, finalerev-document), `include/denigma/formats/musicxml.h` (current, finalerev-document), `include/denigma/formats/svg.h` (current, finalerev-document), `src/score_encoder/score_encoder.h` (current, finalerev-document).
 
 ### musx
 
@@ -698,7 +698,7 @@ Paths cited by app catalog files: `include/denigma/conversion.h` (current, final
 | tests | `tests/` | 95 | test | dependency-support | none |  | Upstream tests. |
 | documentation | `docs/`, `research/`, `README.md` | 5 | documentation | dependency-support | none |  | Upstream documentation and research notes. |
 
-Paths cited by app catalog files: `src/musx/dom/Entries.h` (proposed, finalerev-editing), `src/musx/dom/Others.h` (proposed, finalerev-layout), `src/musx/factory/DocumentFactory.h` (current, finalerev-document), `src/musx/musx.h` (current, finalerev-document), `src/musx/util/Logger.h` (current, finalerev-document), `src/musx/xml/PugiXmlImpl.h` (current, finalerev-document).
+Paths cited by app catalog files: `src/musx/dom/Details.h` (current, finalerev-document;finalerev-editing), `src/musx/dom/Document.h` (current, finalerev-document;finalerev-editing), `src/musx/dom/Entries.h` (current, finalerev-document;finalerev-editing), `src/musx/dom/Others.h` (proposed, finalerev-layout), `src/musx/factory/DocumentFactory.h` (current, finalerev-document), `src/musx/musx.h` (current, finalerev-document), `src/musx/util/Logger.h` (current, finalerev-document), `src/musx/xml/PugiXmlImpl.h` (current, finalerev-document).
 
 ### finale_mus_reader
 

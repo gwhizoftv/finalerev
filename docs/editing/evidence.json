@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "issue": 66,
+  "baseline": "4ff247e2fc44832950929750435136324367a9c9",
+  "dependencyPins": {
+    "musx": "cfbc896e3375dda487266a43001b9a0a2c370bde",
+    "denigma": "d76250e70c67a70a356182837f7e22b81b4f8deb",
+    "finale_mus_reader": "f4b1a33c668ca76cb9b3bd58cbbf9f5ff3eba167"
+  },
+  "environment": {
+    "host": "macOS arm64, Apple clang 21.0.0, CMake debug preset (Ninja)",
+    "note": "Results below are local runs by the implementing agent unless marked otherwise; CI and coordinator results are recorded by coordination."
+  },
+  "checks": [
+    {"name": "editing-core", "command": "ctest --preset debug -R '^editing-core$'", "scope": "local", "result": "passed",
+     "covers": "allocation and identity sequences (352/353, INT32_MAX, cancellation, reuse), history/labels/groups/saved state, selection, musical semantics and tuplet/part-only gate cases, native and MUSX persistence, archive member preservation, publication failures, current-state exports"},
+    {"name": "document-core", "command": "ctest --preset debug -R '^document-core$'", "scope": "local", "result": "passed"},
+    {"name": "document-export", "command": "ctest --preset debug -R '^document-export$'", "scope": "local", "result": "passed"},
+    {"name": "native-toolchain", "command": "ctest --preset debug -R '^native-toolchain$'", "scope": "local", "result": "passed"},
+    {"name": "macos-editing-adapter", "command": "cmake --preset debug -DFINALEREV_APPKIT_EDITING_TESTS=ON && ctest --preset debug -R '^macos-editing-adapter$'", "scope": "local", "result": "passed"},
+    {"name": "msvc-headless", "command": "cmake -S . -B build/windows -G \"Visual Studio 18 2026\" -A x64 -DBUILD_TESTING=ON; cmake --build build/windows --config Debug; ctest --test-dir build/windows -C Debug -R \"^editing-core$\"", "scope": "ci", "result": "not-run", "reason": "No Windows host in the implementing session; CI runs it on pull requests."},
+    {"name": "editing-existing-musx", "command": "-DFINALEREV_MUSX_FIXTURE=<issue-12 controlled copy>", "scope": "local", "result": "not-run", "reason": "The controlled issue-12 copy was not configured in this session."}
+  ],
+  "gate": [
+    {"source": "denigma tests/data/inputs/tuplet_dotted_reference.musx", "sha256": "eb13f91e1cb6353e376fb56fe2ac99fea02703a11ffb7c98e9b6e3eadf8bf62b",
+     "features": "single staff, dotted-reference tuplets, rest entry", "pitchUndoRedo": "passed", "commitMs": 25, "nativeSave": "passed", "musxCopy": "passed",
+     "appReopen": "passed (Fluidic --inspect: 1 staff, 1 measure, 6 entries)", "finaleReopen": "not-run", "finaleComparison": "not-run"},
+    {"source": "denigma tests/data/inputs/voiced_parts.musx", "sha256": "927e939ee963e2292801b71867b429c6e2151c91b381b60881d6f146d709712f",
+     "features": "linked parts with explicit part measure overrides, duplicate-key text blocks", "pitchUndoRedo": "passed", "commitMs": 35, "nativeSave": "passed", "musxCopy": "passed",
+     "appReopen": "passed (Fluidic --inspect: 1 staff, 5 measures, 45 entries)", "finaleReopen": "not-run", "finaleComparison": "not-run"},
+    {"source": "denigma tests/data/inputs/zwei_gesange.musx", "sha256": "52129e200181a29b64e39540a152c57e39d3db9cc51ec867ca9f560f2e19a419",
+     "features": "4 staves, 99 measures, 718 entries (representative complex score)", "pitchUndoRedo": "passed", "commitMs": 752, "nativeSave": "passed", "musxCopy": "passed",
+     "appReopen": "passed", "finaleReopen": "not-run", "finaleComparison": "not-run"},
+    {"source": "denigma tests/data/inputs/large_orchestra.musx", "sha256": "0227d38721840f33be74df3eb22620210b104662f8547bb8ec8c8d7c82ada971",
+     "features": "47 staves, 31 measures", "pitchUndoRedo": "passed", "commitMs": 783, "nativeSave": "passed", "musxCopy": "passed",
+     "appReopen": "passed", "finaleReopen": "not-run", "finaleComparison": "not-run"}
+  ],
+  "syntheticGateCases": {
+    "scope": "local (editing-core)",
+    "insertDeleteEntriesAndChordNotes": "passed",
+    "pitchUndoRedo": "passed",
+    "tupletDurationRedistribution": "passed: onsets 0, 1/8, 5/24; durations 1/8, 1/12, 1/24; following entry 1/4; undo restores 0, 1/12, 1/6",
+    "tupletRatio3to3": "passed: following onset 3/8",
+    "partOnlyWidth": "passed: part 1 116 -> 132; score 136 and part 2 168 unchanged through undo, redo and native reopen",
+    "allocationSaveReopen": "passed",
+    "compactXmlRegression": "passed: MUSX copy of compact input blocked (SaveUnsafeLayout); new records are line-separated"
+  },
+  "pending": [
+    "Finale reopen and Save As of every gate MUSX copy, with full raw XML/ZIP comparison",
+    "Controlled Finale edit/undo/redo/save examples for each gate case and comparison with the production outputs",
+    "MSVC headless build and editing-core run (CI)",
+    "Release-build commit latency on the representative complex score"
+  ]
+}

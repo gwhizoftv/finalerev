@@ -25,9 +25,18 @@ using finalerev::localization::TextId;
     [alert addButtonWithTitle:FCText(TextId::ButtonOK)];
     [alert runModal];
 }
-- (void)showDocument:(std::shared_ptr<const finalerev::MusicDocument>)document {
+- (void)showDocument:(std::shared_ptr<finalerev::MusicDocument>)document {
     MusicWindowController *controller = [[MusicWindowController alloc] initWithDocument:std::move(document)];
     [self.documents addObject:controller];
+    // A closed window's controller (and its history) is released, not retained for the session.
+    __weak FCMacDocumentController *weakSelf = self;
+    __weak MusicWindowController *weakController = controller;
+    __block id observer = [NSNotificationCenter.defaultCenter addObserverForName:NSWindowWillCloseNotification
+        object:controller.window queue:nil usingBlock:^(NSNotification *note) {
+            (void)note;
+            [NSNotificationCenter.defaultCenter removeObserver:observer];
+            if (MusicWindowController *closing = weakController) [weakSelf.documents removeObject:closing];
+        }];
     [controller showWindow:self];
     [controller.window makeKeyAndOrderFront:self];
 }
@@ -45,7 +54,7 @@ using finalerev::localization::TextId;
     panel.prompt = FCText(TextId::OpenPanelPrompt);
     panel.canChooseDirectories = NO;
     panel.allowsMultipleSelection = NO;
-    panel.allowedContentTypes = @[[UTType typeWithFilenameExtension:@"musx"],
+    panel.allowedContentTypes = @[[UTType typeWithFilenameExtension:@"fluidic"], [UTType typeWithFilenameExtension:@"musx"],
         [UTType typeWithFilenameExtension:@"ftmx"], [UTType typeWithFilenameExtension:@"mus"]];
     if ([panel runModal] == NSModalResponseOK) [self openPath:panel.URL.path];
 }

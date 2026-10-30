@@ -12,7 +12,7 @@ root {
     ErrorInvalidEnigmaXml { "The score does not contain valid Finale EnigmaXML." }
     ErrorArchiveExtraction { "MUSX/FTMX archive extraction failed." }
     ErrorUnsupportedScore { "Not a supported Finale score, or the file is damaged. {0}" }
-    ImportReadOnlyNotice { "Import is read-only and may not interpret every Finale feature. Original bytes are retained; saving is not available." }
+    ImportReadOnlyNotice { "Legacy MUS import is read-only and may not interpret every Finale feature. Original bytes are retained; saving is not available." }
     MenuQuitApp { "Quit {0}" }
     MenuFile { "File" }
     MenuNew { "New…" }
@@ -40,8 +40,59 @@ root {
     SummaryStaves { "Score staves: {0}" }
     SummaryMeasures { "Measures: {0}" }
     SummaryEntries { "Entries: {0}" }
-    SummaryNewDocument { "Untitled in-memory document\nOne staff · Treble clef · C major · 4/4\nOne empty measure\n\nSaving is not available in this version." }
+    SummaryNewDocument { "Untitled in-memory document\nOne staff · Treble clef · C major · 4/4\nOne empty measure\n\nSave keeps it as a Fluidic document." }
     SummaryLoaded { "Loaded in memory\nOriginal source retained: {0} bytes" }
     SummaryImportNotes { "Import notes" }
     InvalidTextEncoding { "Invalid text encoding" }
+    ImportEditableNotice { "Import may not interpret every Finale feature. Supported note edits can be saved as a Fluidic document; original bytes are retained." }
+    MenuUndo { "Undo" }
+    MenuRedo { "Redo" }
+    MenuUndoAction { "Undo {0}" }
+    MenuRedoAction { "Redo {0}" }
+    MenuSave { "Save" }
+    MenuSaveAs { "Save As…" }
+    EditInsertNote { "Insert Note" }
+    EditInsertRest { "Insert Rest" }
+    EditAddChordNote { "Add Chord Note" }
+    EditDeleteNote { "Delete Note" }
+    EditDeleteEntry { "Delete Entry" }
+    EditChangePitch { "Change Pitch" }
+    EditChangeDuration { "Change Duration" }
+    EditChangeTupletRatio { "Change Tuplet Ratio" }
+    EditChangePartMeasureWidth { "Change Measure Width in Part" }
+    EditReadOnly { "This score cannot be edited. Legacy MUS files are imported read-only." }
+    EditForeignDocument { "The selected music belongs to another score." }
+    EditStaleTarget { "The selected music no longer exists or has changed." }
+    EditUnsupported { "This edit is not supported yet. {0}" }
+    EditInvalidPitch { "The pitch is outside the supported range or cannot be spelled in this key." }
+    EditInvalidDuration { "The duration is not a supported note value." }
+    EditInvalidPosition { "The position does not match the music in this measure and layer." }
+    EditMeasureOverflow { "The music would no longer fit in the measure." }
+    EditTupletIncomplete { "The edit would leave a tuplet incomplete." }
+    EditAttachedData { "The music has attached {0} data that this edit cannot update." }
+    EditIdentityExhausted { "No more entry or note numbers are available in this score." }
+    EditTransactionActive { "Finish or cancel the current edit first." }
+    EditHistoryAttached { "This score is already being edited in another window." }
+    EditNothingToUndo { "There is nothing to undo or redo." }
+    EditVerificationFailed { "The edit was not applied because the result could not be verified. {0}" }
+    SaveWriteFailed { "The score could not be saved to {0}." }
+    SaveDestinationExists { "{0} already exists and was not replaced." }
+    SaveCancelled { "Saving was cancelled. No file was changed." }
+    SaveVerificationFailed { "The saved file could not be verified, so it was not kept. {0}" }
+    SaveCleanupFailed { "A temporary file could not be removed: {0}" }
+    SaveLegacy { "Legacy MUS scores cannot be saved." }
+    SaveNewToMusx { "A new score cannot be saved as a Finale MUSX copy. Save it as a Fluidic document." }
+    SaveUnsupportedContainer { "This score's Finale container cannot be copied safely. {0}" }
+    SaveUnsafeLayout { "This score's XML layout is known to lose notation in Finale, so no MUSX copy was written." }
+    SaveOverwriteOriginal { "The imported original {0} is never replaced. Choose another file." }
+    NativeDocumentMalformed { "This Fluidic document is damaged or unsupported. {0}" }
+    NativeDocumentVersion { "This Fluidic document uses format version {0}, which this version cannot open." }
+    NativeCounterRaised { "The saved entry counter {0} was below the highest retained entry; using {1}." }
+    ExportEditedUnsupported { "The edited score cannot be exported in this format. {0}" }
+    SaveChangesTitle { "Do you want to save the changes made to “{0}”?" }
+    SaveChangesDetails { "Your changes will be lost if you don’t save them." }
+    ButtonSave { "Save" }
+    ButtonDontSave { "Don’t Save" }
+    SaveErrorTitle { "Could not save the score" }
+    EditErrorTitle { "Could not edit the score" }
 }
