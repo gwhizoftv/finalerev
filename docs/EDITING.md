@@ -200,3 +200,7 @@ Ordinary CI remains Debug macOS/MSVC with the small document/export/editing/tool
 filter. The opt-in AppKit test and attended Finale comparisons are local acceptance,
 not CI coverage. Local Apple Clang results do not establish MSVC execution;
 coordinator-owned checks are reported only when their actual results exist.
+The [issue-66 CI run](https://github.com/gwhizoftv/finalerev/actions/runs/41113988009)
+passed at `ffda3bf68024de05752aeb909a61b68b98c780ac`: four macOS tests and three
+Windows/MSVC tests, plus clean builds and dependency verification on both hosts.
+The evidence index retains the run and job identifiers, with decoded log hashes.

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "issue": 66,
-  "generatedAt": "2026-10-30T19:14:04.973464+00:00",
+  "generatedAt": "2026-10-30T19:44:17.701594+00:00",
   "implementationPin": {
     "source": ".signals/issue-66/implementation-ready-codex.json",
     "field": "implementationCommitSha",
@@ -82,7 +82,7 @@
     "app/document/export/ScoreExport.h": "b113358c672a2b08b30ac85dada348731a913e711b64852eac90f6bb1882bb78",
     "app/document/import/MusxImport.cpp": "ad3bf8282ef9d003efdb1757fb3387b246d3a4ebf74fa988723cef30fb00c286",
     "app/document/import/MusxImport.h": "bf26025d7909a93375c1eac6944f539cde63b51618bbaa9bc33110d62b0a306c",
-    "app/document/save/DocumentSave.cpp": "9bb99de5f09debba406c730ef7ef1b9b8c8888e92717f49236ed3783b958cca2",
+    "app/document/save/DocumentSave.cpp": "6c7220794bad60228fa5ae69441263073cd72fa6e91e5ce8825f59021f11d71c",
     "app/document/save/DocumentSave.h": "a4717180d0087f9aa41e3e0cd423f41c97fc3d009bacece72ca92c09bfca1797",
     "app/document/save/MusxArchive.cpp": "e4a28fc2025f0208354b1285f68279d6aea60cc2a49c4a6258dbe28cbbc254f6",
     "app/document/save/MusxArchive.h": "f46519942d1e1595f35d4c28765bb58dff82a076ebac07b47067783628a39c16",
@@ -119,12 +119,12 @@
         "debug",
         "--target",
         "finalerev-document-tests",
-        "finalerev-mac-editing-tests",
         "Fluidic",
         "-j",
         "4"
       ],
-      "exitCode": 0
+      "exitCode": 0,
+      "testedCommit": "ffda3bf68024de05752aeb909a61b68b98c780ac"
     },
     {
       "argv": [
@@ -138,8 +138,9 @@
       "exitCode": 0,
       "log": {
         "path": "/private/tmp/issue66-final-portable.log",
-        "sha256": "b4840d8a649900b0ca0b41cbdd84a525e1584b684e3f181e86820857e07c6c35"
-      }
+        "sha256": "1052b0866c961721ca0ff196ec4f7a5e84ff56f52c70e32ac1628ab57b26427f"
+      },
+      "testedCommit": "ffda3bf68024de05752aeb909a61b68b98c780ac"
     },
     {
       "argv": [
@@ -152,6 +153,8 @@
       ],
       "exitCode": 0,
       "interactiveTerminal": true,
+      "testedCommit": "540ca0e6382bfe0d9ea4d4494633dd3b6fe36602",
+      "note": "AppKit behavior passed before the subsequent portable read-back handle close correction; the corrected save path is covered by the later portable tests and gate.",
       "log": {
         "path": "/private/tmp/issue66-final-appkit.log",
         "sha256": "68aa1aa8c8e3419d8b5e5330c5fac7ea22b62a590abb8efc237251483c50e951"
@@ -162,30 +165,31 @@
         "build/debug/app/document/finalerev-document-tests",
         "--editing-gate",
         "/Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx",
-        "/private/tmp/issue66-editing-gate09"
+        "/private/tmp/issue66-editing-gate10"
       ],
       "exitCode": 0,
       "log": {
-        "path": "/private/tmp/issue66-editing-gate09.log",
-        "sha256": "2853f77a89ff8b8bf10844b76c1b018525f387365122391251ec4fbabe2382da"
+        "path": "/private/tmp/issue66-editing-gate10.log",
+        "sha256": "09abf8358d7241d769e5e872ddf7023099546cefe80f91d92f948add2d01e673"
       },
       "report": {
-        "path": "/private/tmp/issue66-editing-gate09/report.json",
-        "sha256": "a58a1937587f79c83d3cc4257ff8e164255c8685ff8c5bfcd3a0c8a25c79676a"
-      }
+        "path": "/private/tmp/issue66-editing-gate10/report.json",
+        "sha256": "d67d345f816e649912dc20088d2171a9d2250612623222109205ef75892ef84b"
+      },
+      "testedCommit": "ffda3bf68024de05752aeb909a61b68b98c780ac"
     },
     {
       "argv": [
         "python3",
-        "/private/tmp/issue66-audit09.py"
+        "/private/tmp/issue66-audit10.py"
       ],
       "exitCode": 0,
       "script": {
-        "path": "/private/tmp/issue66-audit09.py",
-        "sha256": "4f23ae4dc9fbf19ddab02c3990ba735a65ef02339fefe30cdb121534aea7c9a3"
+        "path": "/private/tmp/issue66-audit10.py",
+        "sha256": "f0209bfad1fd78c076adb09755733edddf40ff34a759456805853c33a0c86771"
       },
       "result": {
-        "path": "/private/tmp/issue66-gate09-audit.json",
+        "path": "/private/tmp/issue66-gate10-audit.json",
         "sha256": "7f976406b57bd847885d0346156a6e5e2314984cfe95e01ced7c0a73bc4c8565"
       }
     },
@@ -214,7 +218,7 @@
       "musxReopen": "passed",
       "name": "control",
       "nativeReopen": "passed",
-      "roundtripAndExportMilliseconds": 5660,
+      "roundtripAndExportMilliseconds": 5656,
       "rawEntryCount": 341,
       "preservationAudit": {
         "name": "control",
@@ -258,7 +262,7 @@
       "musxReopen": "passed",
       "name": "pitch",
       "nativeReopen": "passed",
-      "roundtripAndExportMilliseconds": 5886,
+      "roundtripAndExportMilliseconds": 5907,
       "rawEntryCount": 341,
       "preservationAudit": {
         "name": "pitch",
@@ -304,7 +308,7 @@
       "musxReopen": "passed",
       "name": "pitch-undo",
       "nativeReopen": "passed",
-      "roundtripAndExportMilliseconds": 5562,
+      "roundtripAndExportMilliseconds": 5613,
       "rawEntryCount": 341,
       "preservationAudit": {
         "name": "pitch-undo",
@@ -348,7 +352,7 @@
       "musxReopen": "passed",
       "name": "pitch-redo",
       "nativeReopen": "passed",
-      "roundtripAndExportMilliseconds": 5832,
+      "roundtripAndExportMilliseconds": 5983,
       "rawEntryCount": 341,
       "preservationAudit": {
         "name": "pitch-redo",
@@ -394,7 +398,7 @@
       "musxReopen": "passed",
       "name": "insert",
       "nativeReopen": "passed",
-      "roundtripAndExportMilliseconds": 5887,
+      "roundtripAndExportMilliseconds": 5951,
       "rawEntryCount": 342,
       "preservationAudit": {
         "name": "insert",
@@ -442,7 +446,7 @@
       "musxReopen": "passed",
       "name": "chord-add",
       "nativeReopen": "passed",
-      "roundtripAndExportMilliseconds": 5883,
+      "roundtripAndExportMilliseconds": 5935,
       "rawEntryCount": 342,
       "preservationAudit": {
         "name": "chord-add",
@@ -490,7 +494,7 @@
       "musxReopen": "passed",
       "name": "chord-delete",
       "nativeReopen": "passed",
-      "roundtripAndExportMilliseconds": 5882,
+      "roundtripAndExportMilliseconds": 5957,
       "rawEntryCount": 342,
       "preservationAudit": {
         "name": "chord-delete",
@@ -538,7 +542,7 @@
       "musxReopen": "passed",
       "name": "delete-inserted",
       "nativeReopen": "passed",
-      "roundtripAndExportMilliseconds": 5636,
+      "roundtripAndExportMilliseconds": 5695,
       "rawEntryCount": 341,
       "preservationAudit": {
         "name": "delete-inserted",
@@ -567,7 +571,7 @@
       "musxReopen": "passed",
       "name": "delete-existing",
       "nativeReopen": "passed",
-      "roundtripAndExportMilliseconds": 5963,
+      "roundtripAndExportMilliseconds": 5921,
       "rawEntryCount": 340,
       "preservationAudit": {
         "name": "delete-existing",
@@ -618,7 +622,7 @@
       "musxReopen": "passed",
       "name": "delete-undo",
       "nativeReopen": "passed",
-      "roundtripAndExportMilliseconds": 5579,
+      "roundtripAndExportMilliseconds": 5605,
       "rawEntryCount": 341,
       "preservationAudit": {
         "name": "delete-undo",
@@ -645,7 +649,7 @@
       "musxReopen": "passed",
       "name": "tuplet-duration",
       "nativeReopen": "passed",
-      "roundtripAndExportMilliseconds": 5844,
+      "roundtripAndExportMilliseconds": 5919,
       "rawEntryCount": 341,
       "preservationAudit": {
         "name": "tuplet-duration",
@@ -692,7 +696,7 @@
       "musxReopen": "passed",
       "name": "tuplet-ratio",
       "nativeReopen": "passed",
-      "roundtripAndExportMilliseconds": 5830,
+      "roundtripAndExportMilliseconds": 5886,
       "rawEntryCount": 341,
       "preservationAudit": {
         "name": "tuplet-ratio",
@@ -740,7 +744,7 @@
       "musxReopen": "passed",
       "name": "part-width",
       "nativeReopen": "passed",
-      "roundtripAndExportMilliseconds": 5905,
+      "roundtripAndExportMilliseconds": 5867,
       "rawEntryCount": 341,
       "preservationAudit": {
         "name": "part-width",
@@ -898,9 +902,10 @@
   "exportComparison": "MNX mnx/_x/mnxdom/createdAt is generated per conversion and excluded from undo/redo equality. All other MNX fields and other export bytes are compared. MusicXML/MNX tuplet durations are checked independently against exact rational expectations with retained NotationMetadata.xml.",
   "platformStatus": {
     "localAppleClang": "passed build, focused document/export/editing tests, production compatibility gate and interactive AppKit lifecycle/keyboard acceptance",
-    "msvc": "pending remote CI",
+    "msvc": "passed build, three portable tests and dependency verification at ffda3bf68024de05752aeb909a61b68b98c780ac",
     "coordinator": "not run here; final pin-specific verification belongs to coordinator",
-    "hooks": "Commit/push hooks own their mandatory suites; this index lists explicit local commands only."
+    "hooks": "Commit/push hooks own their mandatory suites; this index lists explicit local commands only.",
+    "macosCI": "passed at ffda3bf68024de05752aeb909a61b68b98c780ac; four tests and dependency verification"
   },
   "limitations": [
     "Stage 5 score canvas, interactive note entry, engraving and playback are not implemented.",
@@ -915,5 +920,116 @@
       "sha256": "f5cc43f4138d99455bea784452d3598337f92bb44590bdfb9c392ce3616833f9"
     },
     "reason": "Mistargeted GUI attempt produced additional notes/entry 454; excluded from passing evidence."
+  },
+  "hookVerification": {
+    "productCommit": "ffda3bf68024de05752aeb909a61b68b98c780ac",
+    "precommit": "passed; no automated commands configured for this coordinator-bound action",
+    "prepush": "passed; no automated commands configured for this coordinator-bound action",
+    "logs": [
+      {
+        "path": "/private/tmp/issue66-product-commit.log",
+        "sha256": "c0a32d8937fd67abcdc96b46d6541e7eb78a6c3214c6ad6eb3bb3317c35d8eb9"
+      },
+      {
+        "path": "/private/tmp/issue66-product-push.log",
+        "sha256": "d36e327ee29fa1f41c2c51f2d01ddf1ab752c0ca0cf6865fbbc6a20b03fa299d"
+      },
+      {
+        "path": "/private/tmp/issue66-save-fix-commit.log",
+        "sha256": "8ed1f403ef8c979a3809eaba86d0f066d0c25fdb9873b457135f954d1463299c"
+      },
+      {
+        "path": "/private/tmp/issue66-save-fix-push.log",
+        "sha256": "c9c4dd9138ed1a7b082f09358c53cc60e5afb9e1651ee913cd441b514a65d2b9"
+      }
+    ]
+  },
+  "ci": {
+    "status": "passed",
+    "runId": 41113988009,
+    "url": "https://github.com/gwhizoftv/finalerev/actions/runs/41113988009",
+    "testedCommit": "ffda3bf68024de05752aeb909a61b68b98c780ac",
+    "supersededRun": {
+      "runId": 41113695225,
+      "testedCommit": "540ca0e6382bfe0d9ea4d4494633dd3b6fe36602",
+      "status": "cancelled after portable read-back handle correction"
+    },
+    "jobs": [
+      {
+        "platform": "macos-latest",
+        "jobId": 124263718849,
+        "status": "passed",
+        "url": "https://github.com/gwhizoftv/finalerev/actions/runs/41113988009/job/124263718849",
+        "buildExitCode": 0,
+        "testExitCode": 0,
+        "dependencyVerifyExitCode": 0,
+        "tests": [
+          "native-toolchain",
+          "document-core",
+          "document-export",
+          "editing-core"
+        ],
+        "testSeconds": 12.28,
+        "log": {
+          "path": "/private/tmp/issue66-ci-macos.log",
+          "sha256": "608466838fb9f31fadadffa21ebf1217c69306944712f2dc4c14e7ff379b3805"
+        }
+      },
+      {
+        "platform": "windows-2025-vs2026",
+        "jobId": 124263718464,
+        "status": "passed",
+        "url": "https://github.com/gwhizoftv/finalerev/actions/runs/41113988009/job/124263718464",
+        "buildExitCode": 0,
+        "testExitCode": 0,
+        "dependencyVerifyExitCode": 0,
+        "tests": [
+          "document-core",
+          "document-export",
+          "editing-core"
+        ],
+        "testSeconds": 50.93,
+        "log": {
+          "path": "/private/tmp/issue66-ci-windows.log",
+          "sha256": "50aa2274297aa63fc3c8040c7ee35ac118e76014cbd08f49f7d8c48cae79fa4d"
+        }
+      }
+    ],
+    "result": {
+      "path": "/private/tmp/issue66-ci-result.json",
+      "sha256": "fde1bb0afa731ca93674ba7e5c0a21f41c1f139242f83ef70fdd917980d07c56"
+    },
+    "completedAt": "2026-10-30T19:42:42Z",
+    "commands": {
+      "workflow": ".github/workflows/core.yml",
+      "build": [
+        "cmake",
+        "--build",
+        "build/debug",
+        "--config",
+        "Debug",
+        "--parallel",
+        "2"
+      ],
+      "test": [
+        "ctest",
+        "--test-dir",
+        "build/debug",
+        "-C",
+        "Debug",
+        "--output-on-failure",
+        "--no-tests=error",
+        "-R",
+        "^(document-core|document-export|editing-core|native-toolchain)$"
+      ],
+      "dependencyVerify": [
+        "python",
+        "scripts/app-dependencies.py",
+        "verify",
+        "--tools",
+        "<RUNNER_TEMP>/app-dependencies"
+      ]
+    },
+    "scopeNote": "This CI pin contains the final application/test/workflow bytes recorded in sourceFileHashes. The later product-evidence commit changes only documentation and evidence; coordinator final verification runs at that exact product pin."
   }
 }
