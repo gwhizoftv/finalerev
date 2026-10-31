@@ -7,6 +7,7 @@
 #include <set>
 #include <sstream>
 #include <stdexcept>
+#include <tuple>
 
 namespace finalerev::integration {
 namespace {
@@ -59,12 +60,19 @@ bool knownNonEntryDetail(const XmlPatch& xml,std::size_t i) {
         {"fretboard",{"numFrets","fretNum","lock","numFretCells","numFretBarres","cell","barre","showNum","showLastNum","horzOff","vertOff"}},
         {"crossChord",{"fretboardSymbolID","keyMatch"}},
         {"activeLyric",{"assignmentTag","lyricNumber","syll"}},
-        {"shapeNote",{"noteShapes","arrangedByPitch"}},{"shapeNoteStyle",{"noteShapes"}},
+        {"shapeNote",{"noteShapes","arrangedByPitch"}},{"shapeNoteStyle",{"noteShapes","arrangedByPitch"}},
+        {"staffSize",{"staffPercent"}},
+        {"centerShape",{"startBreakAdj","endBreakAdj","ctlPtAdj"}},
         {"baselinesChords",{"basedisp"}},{"baselinesExprAboveStaff",{"basedisp"}},
         {"baselinesExprBelowStaff",{"basedisp"}},{"baselinesFingerboards",{"basedisp"}},
         {"baselinesLyricsChorus",{"basedisp","lyricNumber"}},
         {"baselinesLyricsSection",{"basedisp","lyricNumber"}},
-        {"baselinesLyricsVerse",{"basedisp","lyricNumber"}}
+        {"baselinesLyricsVerse",{"basedisp","lyricNumber"}},
+        {"baselinesSysChords",{"basedisp"}},{"baselinesSysExprAboveStaff",{"basedisp"}},
+        {"baselinesSysExprBelowStaff",{"basedisp"}},{"baselinesSysFingerboards",{"basedisp"}},
+        {"baselinesSysLyricsChorus",{"basedisp","lyricNumber"}},
+        {"baselinesSysLyricsSection",{"basedisp","lyricNumber"}},
+        {"baselinesSysLyricsVerse",{"basedisp","lyricNumber"}}
     };
     auto schema=schemas.find(n.name);
     if(schema==schemas.end()) return false;
@@ -74,8 +82,16 @@ bool knownNonEntryDetail(const XmlPatch& xml,std::size_t i) {
     }
     for(auto child:n.children) {
         if(!schema->second.contains(xml.node(child).name)) return false;
-        const auto& tag=xml.node(child).name;
-        (void)tag;
+        if (n.name=="centerShape") {
+            // CenterShape stores system-break geometry, not entry endpoints;
+            // SSENDPTADJ/SSCTLPTADJ fields are documented in enigmaxml-fields.
+            if (!xml.node(child).attributes.empty()) return false;
+            static const std::set<std::string> endpoints{"x","y","on","contextDir","contextEntCnct"};
+            static const std::set<std::string> controls{"startCtlPtX","startCtlPtY","endCtlPtX","endCtlPtY","on","contextDir","contextEntCnct"};
+            const auto& geometry=xml.node(child).name=="ctlPtAdj" ? controls : endpoints;
+            for (auto field:xml.node(child).children)
+                if (!geometry.contains(xml.node(field).name) || !xml.node(field).children.empty() || !xml.node(field).attributes.empty()) return false;
+        }
     }
     return true;
 }
@@ -100,7 +116,20 @@ void validateStructuralClosure(const XmlPatch& xml) {
             }
         }
     if (auto parent=xml.child(0,"others")) for (auto i:xml.node(*parent).children) {
-        if (!integration::knownOtherRecord(xml.node(i).name)) throw std::invalid_argument("Unknown others record has unbounded entry ownership");
+        const auto& name=xml.node(i).name;
+        if (!integration::knownOtherRecord(name)) throw std::invalid_argument("Unknown others record has unbounded entry ownership: " + name);
+        // Documented percussion/MIDI library records do not own entries. Only
+        // their mapped scalar fields qualify; extensions retain the safety gate.
+        static const std::map<std::string,std::set<std::string>> libraryFields{
+            {"drumLayoutPmmRef",{"percMapRefID"}}, {"percMapRef",{"mapFileDescID","mapName"}},
+            {"finnamFileDesc",{"version","pathType","pathID","dirID","volRefNum"}}, {"finnamFilePath",{"path"}}
+        };
+        if (auto schema=libraryFields.find(name);schema!=libraryFields.end()) for (auto child:xml.node(i).children) {
+            const auto& field=xml.node(child);
+            if (!schema->second.contains(field.name) || !field.children.empty() || !field.attributes.empty() ||
+                ((field.name=="percMapRefID" || field.name=="mapFileDescID") && (xml.integer(i,field.name)<0 || xml.integer(i,field.name)>65535)))
+                throw std::invalid_argument("Unknown library field has unbounded entry ownership: " + name + "/" + field.name);
+        }
         for (const auto& [key,value]:xml.node(i).attributes) {
             (void)value;
             if (key!="cmper" && key!="inci" && key!="part" && key!="shared") throw std::invalid_argument("Unknown others ownership attribute");
@@ -110,7 +139,7 @@ void validateStructuralClosure(const XmlPatch& xml) {
         const auto& n=xml.node(i);
         if (knownNonEntryDetail(xml,i) || n.name=="staffGroup") continue;
         auto owner=n.attributes.find("entnum");
-        if (owner==n.attributes.end()) throw std::invalid_argument("Unknown detail has unbounded entry ownership");
+        if (owner==n.attributes.end()) throw std::invalid_argument("Unknown detail has unbounded entry ownership: " + n.name);
         const auto id=referenceNumber(owner->second.value);
         if (id>0 && !entries.contains(id)) throw std::invalid_argument("Dangling entry attachment could rebind a new identifier");
     }
@@ -180,49 +209,103 @@ std::shared_ptr<WorkingState> buildState(std::string xml) {
     state->xml = std::move(loaded.xml); state->comparison = comparison(state->xml);
     return state;
 }
-DocumentChange changesBetween(const WorkingState& before, const WorkingState& after) {
-    DocumentChange change;
-    change.history=change.saveState=true;
+namespace {
+struct AffectedRecords {
+    std::vector<std::string> keys;
+    std::set<MusicalContext> music, layout;
+};
+AffectedRecords affectedRecords(const WorkingState& before,const WorkingState& after) {
     XmlPatch a(before.xml), b(after.xml);
-    auto records=[](const XmlPatch& xml) {
-        std::map<std::string,std::string> result;
+    auto key=[](const XmlPatch& xml,std::size_t i,std::string_view section) {
+        std::string result=std::string(section)+"/"+xml.node(i).name;
+        for (const auto& [name,value]:xml.node(i).attributes) result+="/"+name+"="+value.value;
+        return result;
+    };
+    auto records=[&](const XmlPatch& xml) {
+        std::map<std::string,std::size_t> result;
         for (const char *section : {"entries","details","others"}) if (auto parent=xml.child(0,section))
-            for (auto i : xml.node(*parent).children) {
-                std::string key=std::string(section)+"/"+xml.node(i).name;
-                for (const auto& [name,value] : xml.node(i).attributes) key+="/"+name+"="+value.value;
-                result.emplace(std::move(key),comparison(xml.fragment(i)));
-            }
+            for (auto i:xml.node(*parent).children) result.emplace(key(xml,i,section),i);
         return result;
     };
     auto oldRecords=records(a), newRecords=records(b);
     std::set<std::string> keys;
-    for (const auto& [key,value] : oldRecords) if (!newRecords.contains(key) || newRecords.at(key)!=value) keys.insert(key);
-    for (const auto& [key,value] : newRecords) if (!oldRecords.contains(key) || oldRecords.at(key)!=value) keys.insert(key);
-    change.nativeRecords.assign(keys.begin(),keys.end());
-    std::set<std::uint16_t> parts{0};
-    std::set<MusicalContext> contexts;
-    if (auto others=b.child(0,"others")) for (auto i:b.node(*others).children) {
-        const auto& node=b.node(i);
-        if (node.name=="partDef") parts.insert(static_cast<std::uint16_t>(std::stoi(b.attribute(i,"cmper"))));
-        if (node.name=="measSpec" && b.attribute(i,"part","0")!="0") {
-            const auto part=static_cast<std::uint16_t>(std::stoi(b.attribute(i,"part")));
-            const auto measure=static_cast<std::int16_t>(std::stoi(b.attribute(i,"cmper")));
-            parts.insert(part);
-            auto old=a.record("others","measSpec",{{"cmper",measure},{"part",part}});
-            if (!old || comparison(a.fragment(*old))!=comparison(b.fragment(i))) {
-                change.layout=true;
-                for (int staff:after.summary.staffIds) contexts.insert({part,static_cast<std::int16_t>(staff),measure,1,1});
-            }
-        }
+    for (const auto& [key,i]:oldRecords) {
+        auto found=newRecords.find(key);
+        if (found==newRecords.end()) keys.insert(key);
+        else if (a.fragment(i)!=b.fragment(found->second) && comparison(a.fragment(i))!=comparison(b.fragment(found->second))) keys.insert(key);
     }
-    for (auto part:parts) for (int staff:after.summary.staffIds) for (int measure:after.summary.measureIds)
-        for (unsigned layer=1;layer<=4;++layer) for (unsigned voice=1;voice<=2;++voice) {
-            MusicalContext c{part,static_cast<std::int16_t>(staff),static_cast<std::int16_t>(measure),layer,voice};
-            if (before.model->entries(c)!=after.model->entries(c)) {
-                contexts.insert(c);
-                change.pitch=change.timing=change.layout=change.playback=true;
+    for (const auto& [key,i]:newRecords) { (void)i; if (!oldRecords.contains(key)) keys.insert(key); }
+    AffectedRecords result;
+    result.keys.assign(keys.begin(),keys.end());
+    std::set<int> changedEntries, changedFrames;
+    std::set<std::tuple<int,int,int>> changedHolds;
+    // Seed from changed native records, then follow entry -> frame -> gfhold
+    // ownership. Orphan part records are preserved without inventing a part.
+    auto collect=[&](const XmlPatch& xml,const auto& records,const WorkingState& state) {
+        for (const auto& k:keys) if (auto found=records.find(k);found!=records.end()) {
+            const auto i=found->second;const auto& node=xml.node(i);
+            if (node.name=="entry" || node.name=="tupletDef" || node.name=="noteAlter") changedEntries.insert(referenceNumber(xml.attribute(i,"entnum")));
+            if (node.name=="frameSpec") changedFrames.insert(referenceNumber(xml.attribute(i,"cmper")));
+            if (node.name=="gfhold") changedHolds.emplace(referenceNumber(xml.attribute(i,"part","0")),referenceNumber(xml.attribute(i,"cmper1")),referenceNumber(xml.attribute(i,"cmper2")));
+            if (node.name=="measSpec") {
+                const auto part=static_cast<std::uint16_t>(referenceNumber(xml.attribute(i,"part","0")));
+                const auto measure=static_cast<std::int16_t>(referenceNumber(xml.attribute(i,"cmper")));
+                for (int staff:state.model->staffIds(part)) result.layout.insert({part,static_cast<std::int16_t>(staff),measure,1,1});
             }
         }
+    };
+    collect(a,oldRecords,before);collect(b,newRecords,after);
+    if (changedEntries.empty() && changedFrames.empty() && changedHolds.empty()) return result;
+    auto owners=[&](const XmlPatch& xml,const WorkingState& state) {
+        std::map<int,int> next;
+        if (auto entries=xml.child(0,"entries")) for (auto i:xml.node(*entries).children)
+            if (xml.node(i).name=="entry") next.emplace(referenceNumber(xml.attribute(i,"entnum")),referenceNumber(xml.attribute(i,"next","0")));
+        auto frames=changedFrames;
+        std::set<std::uint16_t> parts{0};
+        if (auto others=xml.child(0,"others")) for (auto i:xml.node(*others).children) {
+            if (xml.node(i).name=="partDef") parts.insert(static_cast<std::uint16_t>(referenceNumber(xml.attribute(i,"cmper"))));
+            if (xml.node(i).name!="frameSpec") continue;
+            std::set<int> seen;
+            const auto last=xml.integer(i,"endEntry");
+            for (int entry=xml.integer(i,"startEntry");entry && seen.insert(entry).second;) {
+                if (changedEntries.contains(entry)) { frames.insert(referenceNumber(xml.attribute(i,"cmper")));break; }
+                if (entry==last || !next.contains(entry)) break;
+                entry=next.at(entry);
+            }
+        }
+        std::map<std::uint16_t,std::vector<int>> staves;
+        for (auto part:parts) staves.emplace(part,state.model->staffIds(part));
+        if (auto details=xml.child(0,"details")) for (auto i:xml.node(*details).children) {
+            if (xml.node(i).name!="gfhold") continue;
+            const auto sourcePart=referenceNumber(xml.attribute(i,"part","0"));
+            const auto staff=referenceNumber(xml.attribute(i,"cmper1")), measure=referenceNumber(xml.attribute(i,"cmper2"));
+            if (!std::binary_search(state.summary.measureIds.begin(),state.summary.measureIds.end(),measure)) continue;
+            const bool changed=changedHolds.contains({sourcePart,staff,measure});
+            for (unsigned layer=1;layer<=4;++layer) {
+                const int frame=xml.integer(i,"frame"+std::to_string(layer));
+                if (!frame || (!changed && !frames.contains(frame))) continue;
+                for (const auto& [part,members]:staves) {
+                    if ((sourcePart && sourcePart!=part) || std::find(members.begin(),members.end(),staff)==members.end()) continue;
+                    for (unsigned voice=1;voice<=2;++voice) result.music.insert({part,static_cast<std::int16_t>(staff),static_cast<std::int16_t>(measure),layer,voice});
+                }
+            }
+        }
+    };
+    owners(a,before);owners(b,after);
+    return result;
+}
+}
+DocumentChange changesBetween(const WorkingState& before, const WorkingState& after) {
+    auto affected=affectedRecords(before,after);
+    DocumentChange change;
+    change.history=change.saveState=true;
+    change.nativeRecords=std::move(affected.keys);
+    change.layout=!affected.layout.empty();
+    auto contexts=std::move(affected.layout);
+    for (const auto& c:affected.music) if (before.model->entries(c)!=after.model->entries(c)) {
+        contexts.insert(c);
+        change.pitch=change.timing=change.layout=change.playback=true;
+    }
     change.contexts.assign(contexts.begin(),contexts.end());
     for (int id:before.summary.entryIds) if (!std::binary_search(after.summary.entryIds.begin(),after.summary.entryIds.end(),id)) change.removedEntries.push_back(id);
     return change;
@@ -255,16 +338,10 @@ Result<void> EditTransaction::replace(std::string xml, std::map<std::pair<EntryI
 void validateChangedTiming(const WorkingState& original,const WorkingState& candidate) {
     // Validate only frames changed by the command batch. Untouched unusual
     // source notation remains preserved instead of being rewritten.
-    XmlPatch before(original.xml), after(candidate.xml);
-    for (int staff : candidate.summary.staffIds) for (int measure : candidate.summary.measureIds) {
-        bool changed = false;
-        auto a = before.record("details", "gfhold", {{"cmper1",staff},{"cmper2",measure},{"part",0}});
-        auto b = after.record("details", "gfhold", {{"cmper1",staff},{"cmper2",measure},{"part",0}});
-        if (bool(a) != bool(b) || (a && before.fragment(*a) != after.fragment(*b))) changed = true;
-        for (unsigned layer = 1; layer <= 4; ++layer) {
-            MusicalContext c{0,static_cast<std::int16_t>(staff),static_cast<std::int16_t>(measure),layer,1};
+    for (const auto& c:affectedRecords(original,candidate).music) {
+        if (!c.part && c.voice==1) {
             auto oldEntries = original.model->entries(c), newEntries = candidate.model->entries(c);
-            bool frameChanged = changed || oldEntries.size() != newEntries.size();
+            bool frameChanged = oldEntries.size() != newEntries.size();
             for (std::size_t i = 0; !frameChanged && i < newEntries.size(); ++i)
                 frameChanged = oldEntries[i].handle.entry != newEntries[i].handle.entry || oldEntries[i].duration != newEntries[i].duration ||
                     oldEntries[i].effectiveDuration != newEntries[i].effectiveDuration || oldEntries[i].onset != newEntries[i].onset;

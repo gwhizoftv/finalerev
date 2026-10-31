@@ -122,6 +122,7 @@ private:
     friend class MusicDocument;
     friend class integration::EditTransaction;
     friend class editing::UndoHistory;
+    friend class editing::Selection;
 };
 class MusicDocument : public std::enable_shared_from_this<MusicDocument> {
 public:

@@ -56,11 +56,15 @@ auto outcome = (*history)->execute(std::move(*command));
 ```
 
 `Selection` accepts entry/note handles or an anchored staff/measure rectangle
-with part, layer and voice masks. Extension uses musical staff order, including
-sparse/reordered IDs. Selection-only changes do not create musical history.
+with part, layer and voice masks. Extension uses that part's musical staff order,
+including sparse/reordered IDs, and rejects staves absent from the part.
+Selection-only changes do not create musical history.
 Deleting a selected note/entry clears it; undo restores the selection and identity.
 Changed-record keys and affected musical contexts reach observers. Shared music
-invalidates linked parts, while a part-width change reports only that part's layout.
+invalidates linked parts containing the staff, while a part-width change reports
+only that part's layout. Notification and timing checks follow changed native
+entry/frame/gfhold records to affected contexts. Retained measure overrides for
+absent parts do not create contexts or prevent an otherwise valid edit.
 
 ## Supported commands
 
@@ -75,6 +79,10 @@ invalidates linked parts, while a part-width change reports only that part's lay
 | Note alterations | Copy effective values; retain complete source records keyed by part/entry/incident/note. Delete supported attachments with their owner and restore them on undo. |
 
 Unknown entry/note fields with unbounded reference scope block structural edits.
+Documented percussion-map and MIDI-file library records, staff-size and
+shape-note settings, system baselines and smart-shape break geometry are retained
+without treating them as entry owners. Unknown extensions still reject, with the
+blocking record named in the diagnostic.
 Unknown detail ownership, unsupported incoming attachments, shared frames, voice-2
 launches and other unproved relationships reject. Scalar changes may preserve
 unrelated unknown bytes. This is a deliberately bounded editor, not a promise to

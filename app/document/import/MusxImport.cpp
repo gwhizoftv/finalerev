@@ -130,9 +130,12 @@ bool knownOtherRecord(std::string_view name) {
         "bypassFxValue",
         "channelPlayData",
         "drumLibName",
+        "drumLayoutPmmRef", // DrumLayoutPMMRef.CreateMarkupMap: percussion map, not entry ownership.
         "durAllot",
         "execShape",
         "fretboardSymbol",
+        "finnamFileDesc", // FILEDESC/FilePath.CreateMarkupMap: MIDI device library files.
+        "finnamFilePath",
         "hpOptions",
         "markingsDialogList",
         "metaArtic",
@@ -146,6 +149,7 @@ bool knownOtherRecord(std::string_view name) {
         "metaTuplet",
         "moviePlayerState",
         "playDefs",
+        "percMapRef", // PercMapRef.CreateMarkupMap: map file/name library reference.
         "playDumpText",
         "viSetup",
         "volumeValue",
@@ -153,6 +157,19 @@ bool knownOtherRecord(std::string_view name) {
     return known.contains(name);
 }
 Model::Model(DocumentPtr doc) : document_(std::move(doc)) {}
+std::vector<int> Model::staffIds(std::uint16_t part) const {
+    if (part && !document_->getOthers()->get<others::PartDefinition>(SCORE_PARTID,part)) return {};
+    std::vector<int> result;
+    for (const auto& used:document_->getScrollViewStaves(part))
+        if (document_->getOthers()->get<others::Staff>(part,used->staffId) && used->staffId!=32767 &&
+            std::find(result.begin(),result.end(),used->staffId)==result.end()) result.push_back(used->staffId);
+    // New and some imported scores have no explicit scroll-view list. Parts
+    // must retain their own membership; a score-only fallback cannot define it.
+    if (!part) for (const auto& staff:document_->getOthers()->getAllSources<others::Staff>())
+        if (staff->getSourcePartId()==SCORE_PARTID && staff->getCmper()!=32767 &&
+            std::find(result.begin(),result.end(),staff->getCmper())==result.end()) result.push_back(staff->getCmper());
+    return result;
+}
 bool knownMusicField(std::string_view name,bool note) {
     auto contains=[&](const auto& fields) {
         return std::any_of(fields.begin(),fields.end(),[&](const auto& item){return std::get<0>(item)==name;});
@@ -287,11 +304,8 @@ struct LogCapture {
 
 void finish(Loaded& loaded, DocumentPtr doc) {
     auto& summary = loaded.summary;
-    for (const auto& staff : doc->getOthers()->getAllSources<others::Staff>()) {
-        // 32767 is Finale's floating-staff definition, not a score staff.
-        if (staff->getSourcePartId() == SCORE_PARTID && staff->getCmper() != 32767)
-            summary.staffIds.push_back(staff->getCmper());
-    }
+    loaded.model = std::make_shared<Model>(doc);
+    summary.staffIds = loaded.model->staffIds(SCORE_PARTID);
     for (const auto& measure : doc->getOthers()->getAllSources<others::Measure>()) {
         if (measure->getSourcePartId() == SCORE_PARTID)
             summary.measureIds.push_back(measure->getCmper());
@@ -300,13 +314,6 @@ void finish(Loaded& loaded, DocumentPtr doc) {
         summary.entryIds.push_back(entry->getEntryNumber());
         return true;
     });
-    // Scroll-view order is musical order; IDs can be sparse or reordered.
-    std::vector<int> ordered;
-    for (const auto& used : doc->getScrollViewStaves(SCORE_PARTID))
-        if (std::find(summary.staffIds.begin(),summary.staffIds.end(),used->staffId)!=summary.staffIds.end() &&
-            std::find(ordered.begin(),ordered.end(),used->staffId)==ordered.end()) ordered.push_back(used->staffId);
-    for (int id:summary.staffIds) if (std::find(ordered.begin(),ordered.end(),id)==ordered.end()) ordered.push_back(id);
-    summary.staffIds=std::move(ordered);
     std::sort(summary.measureIds.begin(), summary.measureIds.end());
     std::sort(summary.entryIds.begin(), summary.entryIds.end());
     if (summary.staffIds.empty() || summary.measureIds.empty())
@@ -317,7 +324,6 @@ void finish(Loaded& loaded, DocumentPtr doc) {
     summary.firstKey = measure->globalKeySig->key;
     summary.firstBeats = measure->beats;
     summary.firstBeatDuration = measure->divBeat;
-    loaded.model = std::make_shared<Model>(std::move(doc));
 }
 
 DocumentPtr parse(const std::string& xml) {

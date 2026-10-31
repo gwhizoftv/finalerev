@@ -8,9 +8,10 @@ bool Selection::valid(const SelectionValue& value,const DocumentSnapshot& snapsh
     if (const auto* n = std::get_if<NoteHandle>(&value)) return bool(snapshot.note(*n));
     if (const auto* r = std::get_if<MusicalRange>(&value)) {
         auto summary = snapshot.summary();
+        const auto staves = snapshot.state_->model->staffIds(r->anchor.part);
         auto endpoint = [&](MusicalEndpoint e) {
             return e.document == snapshot.token() &&
-                std::find(summary.staffIds.begin(),summary.staffIds.end(),e.staff) != summary.staffIds.end() &&
+                std::find(staves.begin(),staves.end(),e.staff) != staves.end() &&
                 std::find(summary.measureIds.begin(),summary.measureIds.end(),e.measure) != summary.measureIds.end() &&
                 bool(snapshot.entries({e.part,e.staff,e.measure,1,1}));
         };
@@ -47,12 +48,14 @@ bool Selection::contains(EntryHandle h) const {
     if (auto r = std::get_if<MusicalRange>(&value_)) {
         if (!valid(*r,d->snapshot()) || h.document != r->anchor.document || h.context.part != r->anchor.part ||
             !(r->layerMask & (1u << (h.context.layer-1))) || !(r->voiceMask & (1u << (h.context.voice-1)))) return false;
-        const auto summary = d->summary();
+        const auto snapshot = d->snapshot();
+        const auto staves = snapshot.state_->model->staffIds(r->anchor.part);
+        const auto summary = snapshot.summary();
         auto within = [](const auto& order,int first,int last,int value) {
             auto a = std::find(order.begin(),order.end(),first), b = std::find(order.begin(),order.end(),last), c = std::find(order.begin(),order.end(),value);
             if (a > b) std::swap(a,b); return c >= a && c <= b && c != order.end();
         };
-        return within(summary.staffIds,r->anchor.staff,r->focus.staff,h.context.staff) &&
+        return within(staves,r->anchor.staff,r->focus.staff,h.context.staff) &&
             within(summary.measureIds,r->anchor.measure,r->focus.measure,h.context.measure);
     }
     return false;

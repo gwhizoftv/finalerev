@@ -12,6 +12,7 @@ bool knownMusicField(std::string_view,bool note);
 class Model {
 public:
     explicit Model(std::shared_ptr<musx::dom::Document>);
+    std::vector<int> staffIds(std::uint16_t part) const;
     std::vector<EntryView> entries(MusicalContext) const;
     void validateTiming(MusicalContext) const;
     std::vector<std::pair<EntryId, NoteId>> noteIdentities() const;

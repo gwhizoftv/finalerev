@@ -775,6 +775,50 @@ static void editing() {
     take(save::saveDocument(*unknownDoc,scratch.path/"unknown.fluidic"));
     require(MusicDocument::open(scratch.path/"unknown.fluidic")->snapshot().currentXml().find(future)!=std::string::npos,"Native reopen lost unknown bytes");
     require(!save::writeMusxCopy(*unknownDoc,scratch.path/"unsafe-compact.musx"),"Compact Finale XML was claimed compatible");
+
+    integration::XmlPatch drum(seed->snapshot().currentXml());
+    const std::string drumRecord="<drumLayoutPmmRef cmper=\"9\"><percMapRefID>1</percMapRefID></drumLayoutPmmRef>"
+        "<percMapRef cmper=\"1\"><mapFileDescID>1</mapFileDescID><mapName>Basic Orch Percussion</mapName></percMapRef>"
+        "<finnamFileDesc cmper=\"1\"><version>256</version><pathType>macPosixPath</pathType><pathID>1</pathID></finnamFileDesc>"
+        "<finnamFilePath cmper=\"1\"><path>Garritan Instruments for Finale.xml</path></finnamFilePath>";
+    drum.insert(*drum.child(0,"others"),drumRecord);
+    drum.insert(*drum.child(0,"others"),"<measSpec cmper=\"1\" part=\"9\" shared=\"true\"><width>120</width></measSpec>");
+    std::string style="<shapeNoteStyle cmper1=\"1\" cmper2=\"0\"><arrangedByPitch/>";
+    for (int index=0;index<7;++index) style+="<noteShapes index=\""+std::to_string(index)+"\"><d>57504</d><w>57506</w><h>57507</h><q>57508</q></noteShapes>";
+    style+="</shapeNoteStyle>";
+    const std::string layoutRecords=style+"<staffSize cmper1=\"0\" cmper2=\"1\"><staffPercent>75</staffPercent></staffSize>"
+        "<baselinesSysLyricsVerse cmper1=\"1\" cmper2=\"1\" inci=\"0\"><basedisp>-4</basedisp><lyricNumber>1</lyricNumber></baselinesSysLyricsVerse>"
+        "<centerShape cmper1=\"23\" cmper2=\"3\"><startBreakAdj><y>-169</y><on/></startBreakAdj></centerShape>";
+    drum.insert(*drum.child(0,"details"),layoutRecords);
+    container(scratch.path/"drum-orphan.musx",drum.xml());
+    auto drumDoc=MusicDocument::open(scratch.path/"drum-orphan.musx");auto drumHistory=take(ed::UndoHistory::attach(drumDoc));
+    DocumentChange drumChange;auto drumSubscription=drumDoc->subscribe([&](const auto& change){drumChange=change;});
+    auto drumNote=take(drumDoc->entries(c)).front().notes.front().handle;
+    applied(drumHistory->execute(take(ed::NoteEntry::changePitch(*drumDoc,drumNote,{2,0}))));
+    require(drumChange.contexts==std::vector<MusicalContext>{c},"Pitch notification enumerated unrelated or orphan contexts");
+    applied(drumHistory->undo());applied(drumHistory->redo());
+    const MusicalContext drumLayer{0,1,1,2,1};
+    applied(drumHistory->execute(take(ed::NoteEntry::insertRest(*drumDoc,{drumLayer,{0,1},{}},{512,0}))));
+    require(drumChange.contexts==std::vector<MusicalContext>{drumLayer},"Insertion notification escaped its layer");
+    applied(drumHistory->execute(take(ed::NoteEntry::deleteEntry(*drumDoc,take(drumDoc->entries(drumLayer)).front().handle))));
+    require(drumDoc->snapshot().currentXml().find(drumRecord)!=std::string::npos,"Structural edits changed percussion-map bytes");
+    require(drumDoc->snapshot().currentXml().find(layoutRecords)!=std::string::npos,"Structural edits changed unrelated layout bytes");
+    applied(drumHistory->undo());applied(drumHistory->redo());
+    take(save::saveDocument(*drumDoc,scratch.path/"drum-orphan.fluidic"));
+    auto drumReopened=MusicDocument::open(scratch.path/"drum-orphan.fluidic");
+    require(drumReopened->snapshot().currentXml()==drumDoc->snapshot().currentXml() &&
+        drumReopened->highestAllocatedEntry()==drumDoc->highestAllocatedEntry(),"Native reopen changed orphan/library records or the consumed ID");
+    integration::XmlPatch unknownOther(drumDoc->snapshot().currentXml());
+    unknownOther.insert(*unknownOther.child(0,"others"),"<futureRelation cmper=\"1\"><owner>1</owner></futureRelation>");
+    container(scratch.path/"unknown-other.musx",unknownOther.xml());
+    auto unknownOtherDoc=MusicDocument::open(scratch.path/"unknown-other.musx");
+    auto blockedOther=ed::NoteEntry::insertRest(*unknownOtherDoc,{drumLayer,{0,1},{}},{512,0});
+    require(!blockedOther && blockedOther.error().detail.find("futureRelation")!=std::string::npos,"Unclassified ownership was accepted or its diagnostic omitted the record");
+    integration::XmlPatch extendedDrum(drumDoc->snapshot().currentXml());
+    extendedDrum.insert(*extendedDrum.record("others","drumLayoutPmmRef",{{"cmper",9}}),"<owner>1</owner>");
+    container(scratch.path/"extended-drum.musx",extendedDrum.xml());
+    auto extendedDrumDoc=MusicDocument::open(scratch.path/"extended-drum.musx");
+    require(!ed::NoteEntry::insertRest(*extendedDrumDoc,{drumLayer,{0,1},{}},{512,0}),"Unknown percussion-map extension bypassed ownership validation");
     integration::XmlPatch hidden(seed->snapshot().currentXml());
     hidden.insert(*hidden.child(0,"entries"),"<entry entnum=\"1000\" prev=\"0\" next=\"0\"><dura>512</dura><numNotes>0</numNotes><isValid/><floatRest/></entry>");
     container(scratch.path/"hidden.musx",hidden.xml());
@@ -785,6 +829,9 @@ static void editing() {
     integration::XmlPatch sparse(MusicDocument::create()->sourceXml());
     for (int staff:{3,7}) sparse.insert(*sparse.child(0,"others"),"<staffSpec cmper=\""+std::to_string(staff)+"\"><staffLines>5</staffLines><lineSpace>24</lineSpace><defaultClef>0</defaultClef></staffSpec>");
     int incident=0;for (int staff:{7,1,3}) sparse.insert(*sparse.child(0,"others"),"<instUsed cmper=\"0\" inci=\""+std::to_string(incident++)+"\"><inst>"+std::to_string(staff)+"</inst></instUsed>");
+    sparse.insert(*sparse.child(0,"others"),"<partDef cmper=\"1\"/><partDef cmper=\"2\"/>");
+    incident=0;for (int staff:{3,7,1}) sparse.insert(*sparse.child(0,"others"),"<instUsed cmper=\"0\" inci=\""+std::to_string(incident++)+"\" part=\"1\" shared=\"false\"><inst>"+std::to_string(staff)+"</inst></instUsed>");
+    sparse.insert(*sparse.child(0,"others"),"<instUsed cmper=\"0\" inci=\"0\" part=\"2\" shared=\"false\"><inst>7</inst></instUsed>");
     container(scratch.path/"sparse.musx",sparse.xml());
     auto rangeDoc=MusicDocument::open(scratch.path/"sparse.musx");auto rangeHistory=take(ed::UndoHistory::attach(rangeDoc));
     require(rangeDoc->summary().staffIds==std::vector<int>({7,1,3}),"Musical staff order was sorted by native ID");
@@ -801,6 +848,19 @@ static void editing() {
         rangeHistory->selection().contains(rangeEntries.at(3)),"Range extension lost anchor or crossed scope");
     require(!rangeHistory->selection().extend({doc->token(),0,1,1}) && !rangeDoc->entries({99,1,1,1,1}) &&
         rangeDoc->snapshot().currentXml()==musicBeforeSelection,"Invalid selection changed music or accepted foreign scope");
+    auto partEntry=[&](int staff) { return take(rangeDoc->entries({1,static_cast<std::int16_t>(staff),1,1,1})).front().handle; };
+    require(bool(rangeHistory->selection().select(ed::MusicalRange{{rangeDoc->token(),1,3,1},{rangeDoc->token(),1,7,1},1,1})) &&
+        rangeHistory->selection().contains(partEntry(3)) && rangeHistory->selection().contains(partEntry(7)) &&
+        !rangeHistory->selection().contains(partEntry(1)),"Part range used score staff order");
+    require(bool(rangeHistory->selection().extend({rangeDoc->token(),1,1,1})) && rangeHistory->selection().contains(partEntry(1)),"Part range extension lost its anchor");
+    require(bool(rangeHistory->selection().select(ed::MusicalRange{{rangeDoc->token(),1,1,1},{rangeDoc->token(),1,7,1},1,1})) &&
+        !rangeHistory->selection().contains(partEntry(3)) && rangeHistory->selection().contains(partEntry(1)),"Backwards part range used score staff order");
+    require(!rangeHistory->selection().select(ed::MusicalRange{{rangeDoc->token(),2,1,1},{rangeDoc->token(),2,1,1},1,1}) &&
+        bool(rangeHistory->selection().select(ed::MusicalRange{{rangeDoc->token(),2,7,1},{rangeDoc->token(),2,7,1},1,1})),"Part range accepted a nonmember staff or rejected its member");
+    DocumentChange rangeChange;auto rangeSubscription=rangeDoc->subscribe([&](const auto& change){rangeChange=change;});
+    applied(rangeHistory->execute(take(ed::NoteEntry::changeDuration(*rangeDoc,rangeEntries.at(1),{1024,0}))));
+    require(rangeChange.contexts==std::vector<MusicalContext>({{0,1,1,1,1},{1,1,1,1,1}}),"Shared edit notified a part that excludes the staff");
+    applied(rangeHistory->undo());
     integration::XmlPatch xml(seed->snapshot().currentXml());
     xml.scalar(*xml.record("others","measSpec",{{"cmper",1}}),"width",136);
     xml.flag(*xml.record("entries","entry",{{"entnum",1}}),"tupletStart",true);
@@ -808,6 +868,8 @@ static void editing() {
     xml.insert(*xml.child(0,"others"),"<measSpec cmper=\"1\" part=\"1\" shared=\"true\"><width>116</width></measSpec>");
     xml.insert(*xml.child(0,"others"),"<measSpec cmper=\"1\" part=\"2\" shared=\"true\"><width>168</width></measSpec>");
     xml.insert(*xml.child(0,"others"),"<partDef cmper=\"1\"/><partDef cmper=\"2\"/>");
+    xml.insert(*xml.child(0,"others"),"<instUsed cmper=\"0\" inci=\"0\"><inst>1</inst></instUsed>");
+    for (int part:{1,2}) xml.insert(*xml.child(0,"others"),"<instUsed cmper=\"0\" inci=\"0\" part=\""+std::to_string(part)+"\" shared=\"false\"><inst>1</inst></instUsed>");
     container(scratch.path/"tuplet.musx",xml.xml());
     auto tupleDoc=MusicDocument::open(scratch.path/"tuplet.musx"); auto tupleHistory=take(ed::UndoHistory::attach(tupleDoc));
     DocumentChange lastChange;auto changeSubscription=tupleDoc->subscribe([&](const auto& value){lastChange=value;});
