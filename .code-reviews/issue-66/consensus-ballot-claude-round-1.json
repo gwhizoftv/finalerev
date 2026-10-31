@@ -1,0 +1,14 @@
+{
+  "actionId": "c5b0deac-d41c-4de0-99ea-c58dd24e678f",
+  "agent": "claude",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "e5e3eb70f682b23f15c40b1c3af73476d56b0c9869aabfdce0019f06cefb0cd5",
+  "issue": 66,
+  "issueSessionId": "issue-66:4ff247e2fc44832950929750435136324367a9c9",
+  "protocolVersion": 2,
+  "rationale": "Revision c3d4d66cad9ab2fc626e291005f0fabc9dcd8a4c resolves my comparison's C1-C3 findings: rerunning my probe against a scratch Debug build of the pin, pitch edit/undo, insertion and deletion now commit on all four Denigma scores (large_orchestra no longer fails on orphan part measSpec records, zwei_gesange no longer blocks structural edits on drumLayoutPmmRef and blocking records are now named, and change notification is scoped to changed records, with pitch commits at 1.8-1.9 s and undo at about 0.4 s on the large scores instead of failing or scanning every context), and the remaining C4 auto-save scope rests on the owner's confirmation rather than on a code defect.",
+  "responseSha256": "8467f7d4c23523f5d8e50648ebe2fbffefb6623b887fd9b511f6650504d4b725",
+  "revisionCommitSha": "c3d4d66cad9ab2fc626e291005f0fabc9dcd8a4c",
+  "round": 1
+}
