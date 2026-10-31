@@ -199,16 +199,23 @@ leading eighth: its corresponding following onsets are 1/4 and 3/8.
 Finale reopened and saved the production pitch, insertion/chord, deletion,
 tuplet and part-width copies. Native re-saves retain the edited musical records;
 observed differences are recorded per case, including modification date and
-record ordering/whitespace. Independently authored Finale deletion and tuplet
-controls also contain spacing, width, beam and system-layout changes; those are
-reported explicitly rather than erased by a generic normalization. One attempted
-insertion comparator was mistargeted and is excluded from passing evidence.
+record ordering/whitespace. Revision-round independent Finale comparisons cover
+pitch/undo/redo, C4 insertion, E4 chord addition/deletion, the 3:3 tuplet ratio and
+part width, alongside the earlier deletion and tuplet-duration controls. The
+insertion/chord comparator uses staff 1, full measure 2, layer 2 at onset zero:
+Finale's pickup insertion creates a legacy spacer and cannot establish the same
+onset as the original gate's pickup case. The full-measure cases match note IDs,
+pitches and duration; Finale chooses frame 90 where the writer chooses frame 50.
+Those additional production copies also opened and saved in Finale. All raw
+record differences, including spacing, widths, beam/sorted flags and system/part
+layout, remain inventoried. Mistargeted diagnostic attempts are excluded.
 
 Ordinary CI remains Debug macOS/MSVC with the small document/export/editing/toolchain
 filter. The opt-in AppKit test and attended Finale comparisons are local acceptance,
 not CI coverage. Local Apple Clang results do not establish MSVC execution;
 coordinator-owned checks are reported only when their actual results exist.
-The [issue-66 CI run](https://github.com/gwhizoftv/finalerev/actions/runs/41113988009)
-passed at `ffda3bf68024de05752aeb909a61b68b98c780ac`: four macOS tests and three
+The [revision CI run](https://github.com/gwhizoftv/finalerev/actions/runs/41164277055)
+passed at `4035244e944dba5b209df53a603154101b34f29f`: four macOS tests and three
 Windows/MSVC tests, plus clean builds and dependency verification on both hosts.
-The evidence index retains the run and job identifiers, with decoded log hashes.
+The evidence index retains historical base results separately from the revision,
+including run/job identifiers, decoded log hashes and the tested source hashes.
