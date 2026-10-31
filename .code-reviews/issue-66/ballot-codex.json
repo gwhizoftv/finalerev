@@ -1,0 +1,24 @@
+{
+  "actionId": "2f976d12-9469-457b-b489-92a59f269b6d",
+  "agent": "codex",
+  "artifact": "comparison-ballot",
+  "choice": "codex",
+  "implementations": [
+    {
+      "agent": "claude",
+      "commitSha": "4eed34ab0a1abaa290c8d14aa69cca4b6b34f543",
+      "path": ".signals/issue-66/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "e17238157a46fec2640561679b4cd66b107578ec",
+      "path": ".signals/issue-66/implementation-ready-codex.json"
+    }
+  ],
+  "inputSetHash": "b1e9e46a9df11b4e5a9a956fd8df871442f46b5a53b2b6767d25366070e9db95",
+  "issue": 66,
+  "issueSessionId": "issue-66:4ff247e2fc44832950929750435136324367a9c9",
+  "protocolVersion": 2,
+  "rationale": "Codex is the stronger revision base because of its transaction lifetime, source protection, persistence safeguards and recorded MSVC and Finale evidence, but its part-scoped selection defect and missing independent Finale comparisons must be resolved before acceptance.",
+  "responseSha256": "64a958a9db785332d060ccbb692d8b500077232676ca1ba9cc31cb5b0036279d"
+}

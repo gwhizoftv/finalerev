@@ -1,0 +1,24 @@
+{
+  "actionId": "fcb5e3c6-a911-4938-9ef9-49d1b728ace7",
+  "agent": "claude",
+  "artifact": "comparison-ballot",
+  "choice": "codex",
+  "implementations": [
+    {
+      "agent": "claude",
+      "commitSha": "4eed34ab0a1abaa290c8d14aa69cca4b6b34f543",
+      "path": ".signals/issue-66/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "e17238157a46fec2640561679b4cd66b107578ec",
+      "path": ".signals/issue-66/implementation-ready-codex.json"
+    }
+  ],
+  "inputSetHash": "b1e9e46a9df11b4e5a9a956fd8df871442f46b5a53b2b6767d25366070e9db95",
+  "issue": 66,
+  "issueSessionId": "issue-66:4ff247e2fc44832950929750435136324367a9c9",
+  "protocolVersion": 2,
+  "rationale": "Codex e17238157a46fec2640561679b4cd66b107578ec has hash-verified Finale reopen comparisons, the controlled issue-12 gate, a passing macOS/MSVC CI run and the Quit/auto-save lifecycle that Claude 4eed34ab0a1abaa290c8d14aa69cca4b6b34f543 lacks, while its measured defects (orphan measSpec parts failing every commit on large_orchestra, a whole-document unknown-record check blocking all structural edits on zwei_gesange, and an exhaustive notification scan) are local to changesBetween and validateStructuralClosure and should be fixed in revision before acceptance.",
+  "responseSha256": "fa3427d506bb756d58fab510b22734a95c9a8b5bee6beacd5fc671fd9d04db17"
+}
