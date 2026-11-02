@@ -47,8 +47,8 @@
     "tests/MusicDocumentTests.cpp": "abd71e7d59b7b6d5f396c1c15801feeed10ecd91fe78c556e4a6b24dad2403a3"
   },
   "testedSourceManifestSha256": "ef8004c363d9ad5aac496a02c53929ee9db90cddb92cf08589aa106b8e1a3feb",
-  "testedCodeCommitSha": null,
-  "testedCodeCommitNote": "Filled by a following evidence-only product commit after the code commit exists; all tested source hashes above are exact.",
+  "testedCodeCommitSha": "e0f3cf142d20d6e7c3043a1a263f894e326721c8",
+  "testedCodeCommitNote": "All code and tests used for the recorded runs are pinned here. The subsequent product commit changes only this evidence index to record this immutable SHA; the readiness signal pins that final product tree.",
   "environment": {
     "os": "macOS 26.4.1 (25E253)",
     "compiler": "Apple clang 21.0.0 (clang-2100.1.1.101)",
