@@ -20,9 +20,21 @@ void Build::checkpoint() {
 void Build::diagnostic(TextId code, std::string value, MusicalContext context) {
     out.outcome = Outcome::Partial;
     for (auto& d : out.diagnostics) if (d.code == code && d.value == value && d.context == context) { ++d.count; return; }
-    if (out.diagnostics.size() < 200) out.diagnostics.push_back({code,TextId::NotationOther,context,std::move(value)});
+    const bool fatal = code == TextId::LayoutLimit || code == TextId::LayoutInvalid;
+    if (fatal) {
+        // A failure must remain actionable even after projection fills the cap.
+        // Preserve the overflow summary and count each displaced diagnostic.
+        if (out.diagnostics.size() == 200) {
+            if (out.diagnostics.back().code != TextId::LayoutMoreDiagnostics)
+                out.diagnostics.back() = {TextId::LayoutMoreDiagnostics,TextId::NotationOther,{}, {},1};
+            out.diagnostics.erase(out.diagnostics.end()-2);
+            ++out.diagnostics.back().count;
+        }
+        out.diagnostics.insert(out.diagnostics.begin(),{code,TextId::NotationOther,context,std::move(value)});
+    }
+    else if (out.diagnostics.size() < 200) out.diagnostics.push_back({code,TextId::NotationOther,context,std::move(value)});
     else if (out.diagnostics.back().code == TextId::LayoutMoreDiagnostics) ++out.diagnostics.back().count;
-    else out.diagnostics.back() = {TextId::LayoutMoreDiagnostics,TextId::NotationOther,{}, {},1};
+    else out.diagnostics.back() = {TextId::LayoutMoreDiagnostics,TextId::NotationOther,{}, {},2};
 }
 GlyphMetric Build::measure(const std::string& name, double size) {
     if (!(size > 0 && size < 100000)) throw Stop{false,"glyph size"};

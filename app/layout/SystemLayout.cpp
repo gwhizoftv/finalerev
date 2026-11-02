@@ -148,7 +148,9 @@ std::vector<SystemLayout> arrangeSystems(Build& b, const ScoreView& view) {
         if(spec) {
             double staffBottom=0;
             for(const auto& staff:system.staves)staffBottom=std::max(staffBottom,staff.y+96*staff.scale);
-            cursors[page]=system.y+staffBottom*system.scale+spec->bottom*marginScale;
+            // Finale's bottom clearance follows the resized staff system even
+            // when Hold Margins preserves its top/left/right placement.
+            cursors[page]=system.y+(staffBottom+spec->bottom)*system.scale;
         } else cursors[page]=top+system.height+system.gap;
         result.push_back(std::move(system));
         if(spec && view.measures[next-1].id==spec->last) ++specIndex;

@@ -89,6 +89,7 @@ root {
     ViewScore { "Score" }
     ViewPart { "Displayed score or part" }
     ViewZoom { "Zoom" }
+    ViewZoomPercent { "{0, number, percent}" }
     ViewZoomIn { "Zoom in" }
     ViewZoomOut { "Zoom out" }
     ViewActualSize { "100%" }
@@ -103,7 +104,8 @@ root {
     LayoutInvalid { "The score could not be laid out." }
     LayoutOmitted { "{0, plural, one {# unsupported item} other {# unsupported items}}: {1}." }
     LayoutLocation { "Staff {0}, measure {1}." }
-    LayoutLimit { "The score view reached its resource or time limit." }
+    LayoutLimit { "The score could not be laid out: {0, select, deadline {the layout time limit was reached} pages {the page limit was reached} primitives {the drawing-command limit was reached} entries {the entry limit was reached} overwide_measure {a measure is wider than the available system} overheight_system {a system is taller than the available page} system_above_page {a system extends above the page} Bravura {the required Bravura font is unavailable} rational_timing {invalid rhythmic timing} measure_duration {invalid rhythmic timing} entry_timing {invalid rhythmic timing} system_duration {invalid rhythmic timing} page_settings {invalid page dimensions or margins} system_scale {invalid system geometry} system_staff {invalid system geometry} system_margins {invalid system geometry} system_width {invalid system geometry} system_top {invalid system geometry} glyph_size {invalid notation-font measurements} font_metrics {invalid notation-font measurements} text_size {invalid text measurements} text_metrics {invalid text measurements} text_glyph {invalid text measurements} chord_notes {invalid note or chord geometry} note_scale {invalid note or chord geometry} geometry {invalid drawing geometry} non_progress {pagination could not advance} input_limits {invalid or excessive score data} staff_measures {invalid or excessive score data} missing_staff_measure {invalid or excessive score data} other {a resource or geometry limit was reached}}." }
+    LayoutFailureDetails { "{0} Details: {1}" }
     LayoutMissingFont { "Required notation font is missing: {0}." }
     LayoutMissingGlyph { "Missing notation glyph: {0}." }
     LayoutFontSubstitution { "Notation font {0} is displayed using Bravura." }

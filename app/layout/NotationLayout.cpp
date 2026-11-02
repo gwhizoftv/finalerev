@@ -108,7 +108,7 @@ MeasureLayout measureNotation(Build& b,const ScoreView::Measure& measure,
         else l.prefix=48*l.scale;
         result.prefix=std::max(result.prefix,l.prefix);
         std::vector<const ScoreView::Entry*> entries;
-        for(const auto& entry:sm.entries) { if(entries.size()>=200000)throw Stop{false,"entries"};entries.push_back(&entry); }
+        if(sm.supported)for(const auto& entry:sm.entries) { if(entries.size()>=200000)throw Stop{false,"entries"};entries.push_back(&entry); }
         std::stable_sort(entries.begin(),entries.end(),[](auto a,auto c){
             TimeLess less;if(less(a->onset,c->onset))return true;if(less(c->onset,a->onset))return false;
             return a->handle.context.layer<c->handle.context.layer;
@@ -118,9 +118,13 @@ MeasureLayout measureNotation(Build& b,const ScoreView::Measure& measure,
         ScoreView::Clef lastClef=sm.clef;
         for(auto ep:entries) {
             const auto& e=*ep;Event event;event.entry=ep;event.valid=sm.supported&&e.supported;
-            auto onset=time(e.onset);
-            if(value(onset)>value(measure.duration) || value(e.duration)<=0)throw Stop{false,"entry timing"};
             if(e.hidden){l.events.push_back(std::move(event));continue;}
+            event.onset=time(e.onset);
+            if(!event.valid && value(event.onset)>value(measure.duration))event.onset=time(measure.duration);
+            auto onset=event.onset;
+            // Unsupported entries (notably zero-duration grace notes) contribute
+            // a diagnostic marker, not ordinary rhythmic notation.
+            if(event.valid && (value(onset)>value(measure.duration) || value(e.duration)<=0))throw Stop{false,"entry timing"};
             if(!event.valid){event.left=12;event.right=24;}
             else if(e.rest) {
                 auto m=b.measure(restGlyph(e.written.baseEdu));
@@ -194,8 +198,8 @@ MeasureLayout measureNotation(Build& b,const ScoreView::Measure& measure,
 void drawMeasure(Build& b,const MeasureLayout& m,Point origin,double overall,std::size_t system,Connections& connections) {
     const auto& measure=*m.measure;
     double extra=m.width-m.minimum;
-    auto column=[&](const ScoreView::Entry& e) {
-        return m.columns.at(time(e.onset))+extra*value(e.onset)/value(measure.duration);
+    auto column=[&](const Event& e) {
+        return m.columns.at(e.onset)+extra*value(e.onset)/value(measure.duration);
     };
     for(const auto& l:m.staves) {
         const auto& sm=*l.staff;double scale=l.scale*overall;double staffY=origin.y+l.y*overall;
@@ -230,7 +234,7 @@ void drawMeasure(Build& b,const MeasureLayout& m,Point origin,double overall,std
         ScoreView::Clef lastClef=sm.clef;
         for(const auto& event:l.events) {
             b.checkpoint();const auto& e=*event.entry;if(e.hidden)continue;
-            double x=origin.x+column(e)*overall;
+            double x=origin.x+column(event)*overall;
             centers[e.handle.entry]=x;
             if(!event.valid){b.marker({x,staffY+48*scale},e.handle.context);continue;}
             if(e.clef!=lastClef && !e.clef.glyph.empty()) {

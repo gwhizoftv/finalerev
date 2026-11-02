@@ -26,11 +26,11 @@ static void pumpEvents(NSTimeInterval seconds) {
     }
 }
 
-static void waitLayout(MusicWindowController* owner,const std::shared_ptr<MusicDocument>& document) {
+static void waitLayout(MusicWindowController* owner,const std::shared_ptr<MusicDocument>& document,std::uint16_t part=0) {
     NSDate* deadline=[NSDate dateWithTimeIntervalSinceNow:8];
     while(deadline.timeIntervalSinceNow>0) {
         auto list=[owner.scoreView displayList];
-        if(list && list->key.document==document->token() && list->key.revision==document->snapshot().revision())return;
+        if(list && list->key.document==document->token() && list->key.revision==document->snapshot().revision() && list->key.part==part)return;
         pumpEvents(0.01);
     }
     throw std::runtime_error("Native layout did not publish the current revision");
@@ -42,7 +42,7 @@ static int nativeLayoutEvidence(const fs::path& input,const fs::path& output,std
     NSScrollView* scroll=[[NSScrollView alloc] initWithFrame:window.contentView.bounds];scroll.hasVerticalScroller=YES;
     MusView* view=[[MusView alloc] initWithFrame:scroll.bounds];scroll.documentView=view;[window.contentView addSubview:scroll];
     [window makeKeyAndOrderFront:nil];pumpEvents(.05);
-    nlohmann::json report={{"input",input.string()},{"metrics","production CoreText"},{"runs",20},{"note","projection, geometry and native bitmap redraw; queue latency is covered separately by lifecycle tests"}};
+    nlohmann::json report={{"input",input.string()},{"metrics","production CoreText"},{"runs",20},{"note","projection, geometry and native bitmap redraw; separate production-window publication includes owner-thread extraction, serial queue and main-thread completion, excluding file decoding"}};
     std::vector<double> projections,layouts,redraws,totals;
     auto ms=[](auto start,auto end){return std::chrono::duration<double,std::milli>(end-start).count();};
     for(int i=0;i<21;++i) {
@@ -66,6 +66,23 @@ static int nativeLayoutEvidence(const fs::path& input,const fs::path& output,std
     }
     auto summary=[](std::vector<double> v){std::sort(v.begin(),v.end());return nlohmann::json{{"samples",v},{"p50",v[9]},{"p95",v[18]},{"max",v.back()}};};
     report["projectionMs"]=summary(projections);report["layoutMs"]=summary(layouts);report["redrawMs"]=summary(redraws);report["totalMs"]=summary(totals);
+    std::vector<double> publications;
+    for(int i=0;i<21;++i) {
+        @autoreleasepool {
+            auto current=MusicDocument::open(input);
+            auto start=std::chrono::steady_clock::now();
+            MusicWindowController* owner=[[MusicWindowController alloc] initWithDocument:current recoveryDirectory:url(output/"recovery")];
+            if(part)[owner selectPart:part];
+            [owner showWindow:nil];waitLayout(owner,current,part);
+            auto end=std::chrono::steady_clock::now();
+            auto published=[owner.scoreView displayList];
+            require(published->outcome!=layout::Outcome::Cancelled,"Evidence published a cancelled layout");
+            if(i==0){report["coldWindowPublicationMs"]=ms(start,end);report["windowOutcome"]=int(published->outcome);}
+            else publications.push_back(ms(start,end));
+            [owner.window close];
+        }
+    }
+    report["windowPublicationMs"]=summary(publications);
     rusage usage{};getrusage(RUSAGE_SELF,&usage);report["peakRssBytes"]=usage.ru_maxrss;
     std::ofstream(output/"native-layout.json")<<report.dump(2)<<'\n';[window close];return 0;
 }

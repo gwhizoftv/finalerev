@@ -211,7 +211,7 @@ NSURL *FCRecoveryDirectory(void) {
 - (void)selectPart:(std::uint16_t)part{if(_part!=part && _document){_part=part;[self requestLayout];}}
 - (void)partChanged:(id)sender{(void)sender;[self selectPart:std::uint16_t(_parts.selectedItem.tag)];}
 - (void)updateViewStatus {
-    _zoomLabel.stringValue=[NSString stringWithFormat:@"%.0f%%",_scoreView.zoom*100];
+    _zoomLabel.stringValue=FCText(TextId::ViewZoomPercent,{double(_scoreView.zoom)});
     auto list=[_scoreView displayList];
     _pageStatus.stringValue=list&&!list->pages.empty()?FCText(TextId::ViewPage,{std::int64_t([_scoreView visiblePage]+1),std::int64_t(list->pages.size())}):@"";
 }

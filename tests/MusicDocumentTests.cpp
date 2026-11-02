@@ -141,6 +141,13 @@ static void localization(const fs::path& missing) {
     require(l10n::formatMessage("{0, plural, one {# score} other {# scores}}", {std::int64_t(1)}, Language::English) == "1 score"
         && l10n::formatMessage("{0, plural, one {# score} other {# scores}}", {std::int64_t(2)}, Language::English) == "2 scores",
         "ICU typed plural formatting");
+    require(l10n::format(TextId::ViewZoomPercent, {1.5}, Language::English) == "150%"
+        && l10n::format(TextId::ViewZoomPercent, {1.5}, Language::Spanish) == "150\u00a0%"
+        && l10n::format(TextId::ViewZoomPercent, {1.5}, Language::Italian) == "150%",
+        "Zoom percentage must use the catalog's locale-aware numeric formatter");
+    require(l10n::format(TextId::LayoutLimit, {"pages"}, Language::Spanish).find("límite de páginas")!=std::string::npos
+        && l10n::format(TextId::LayoutLimit, {"pages"}, Language::Italian).find("limite di pagine")!=std::string::npos,
+        "Fatal layout reasons must remain specific in translated diagnostics");
     require(l10n::formatMessage("L'importazione {0}", {"楽譜 中文 𝄞"}, Language::Italian) == "L'importazione 楽譜 中文 𝄞"
         && l10n::formatMessage("'{0}' {0}", {"{0}"}, Language::English) == "{0} {0}", "ICU apostrophe quoting");
     require(l10n::format(TextId::ErrorUnsupportedScore, {"bad \xFF byte"}, Language::English).ends_with("bad \xEF\xBF\xBD byte"),
@@ -1172,6 +1179,19 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     // natural cancellation, measure reset, and imported source retention.
     auto seed=MusicDocument::create();auto seedHistory=take(ed::UndoHistory::attach(seed));
     for(unsigned i=0;i<4;++i)applied(seedHistory->execute(take(ed::NoteEntry::insertNote(*seed,{c,{i,8},{}},{int(i),i==0?1:0},{512,0}))));
+    integration::XmlPatch graceXml(seed->snapshot().currentXml());
+    graceXml.flag(*graceXml.record("entries","entry",{{"entnum",1}}),"graceNote",true);
+    container(scratch.path/"grace-layout.musx",graceXml.xml());auto graceDoc=MusicDocument::open(scratch.path/"grace-layout.musx");
+    auto graceList=PageLayout::build(*take(graceDoc->snapshot().scoreView()),metrics);goodLayout(*graceList);
+    require(graceList->outcome==ly::Outcome::Partial && glyphs(*graceList,"noteheadBlack").size()==3,
+        "Unsupported zero-duration grace note must preserve the ordinary notes");
+    integration::XmlPatch zeroTuplet(seed->snapshot().currentXml());
+    zeroTuplet.flag(*zeroTuplet.record("entries","entry",{{"entnum",1}}),"tupletStart",true);
+    zeroTuplet.insert(*zeroTuplet.child(0,"details"),"<tupletDef entnum=\"1\" inci=\"0\"><symbolicNum>1</symbolicNum><symbolicDur>512</symbolicDur><refNum>0</refNum><refDur>512</refDur></tupletDef>");
+    container(scratch.path/"zero-tuplet.musx",zeroTuplet.xml());auto zeroDoc=MusicDocument::open(scratch.path/"zero-tuplet.musx");
+    auto zeroList=PageLayout::build(*take(zeroDoc->snapshot().scoreView()),metrics);goodLayout(*zeroList);
+    require(zeroList->outcome==ly::Outcome::Partial && glyphs(*zeroList,"noteheadBlack").size()==3,
+        "Unsupported zero-length tuplet must preserve the ordinary notes");
     integration::XmlPatch xml(seed->snapshot().currentXml());
     xml.flag(*xml.record("entries","entry",{{"entnum",1}}),"tupletStart",true);
     xml.insert(*xml.child(0,"details"),"<tupletDef entnum=\"1\" inci=\"0\"><symbolicNum>3</symbolicNum><symbolicDur>512</symbolicDur><refNum>2</refNum><refDur>512</refDur><numStyle>number</numStyle><brackStyle>bracket</brackStyle><posStyle>beamSide</posStyle></tupletDef>");
@@ -1275,6 +1295,23 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     require(std::abs(std::get<ly::MusicGlyph>(glyphs(*atlasList,"gClef")[0]->drawing).size-57.6)<1e-6,"Page/system scale applied incorrectly");
     auto firstStaff=std::find_if(atlasList->regions.begin(),atlasList->regions.end(),[](const auto& r){return r.source.kind==ly::SourceKind::Staff;});
     require(firstStaff!=atlasList->regions.end() && std::abs(firstStaff->bounds.y-201.6)<1e-6,"Imported top margin/distance scaled or shifted incorrectly");
+    // Independent Finale 27.4.1 PDF reference: three systems, 82-EVPU staff
+    // height, Hold Margins, 104-EVPU bottom clearance. Its vector staff lines
+    // establish these physical anchors (one EVPU allows export rounding).
+    auto anchors=*atlasView;
+    anchors.pages.resize(1);anchors.pages[0].scale=1;anchors.pages[0].top=180;anchors.pages[0].left=288;
+    for(std::size_t i=0;i<anchors.systems.size();++i) {
+        auto& s=anchors.systems[i];s.page=1;s.scale=82.0/96;s.holdMargins=true;
+        s.top=i?68:352;s.gap=i?76:0;s.bottom=104;s.left=i?0:144;
+        s.staves={{7,0,1},{1,288,1},{3,576,1}};
+    }
+    auto anchorList=PageLayout::build(anchors,metrics);goodLayout(*anchorList);
+    const std::array<double,3> finaleStaffTops{532.0416,1339.2288,2146.41696};std::size_t anchor=0;
+    for(const auto& r:anchorList->regions)if(r.source.kind==ly::SourceKind::Staff && r.source.context.staff==7) {
+        require(anchor<finaleStaffTops.size() && r.page==0 && std::abs(r.bounds.y-finaleStaffTops[anchor++])<1,
+            "Imported system anchors drift from the independent Finale reference");
+    }
+    require(anchor==finaleStaffTops.size(),"Imported anchor comparison omitted a system");
     auto atlasHeads=glyphs(*atlasList,"noteheadWhole");double alignedX=atlasHeads[0]->ink.x;
     for(auto p:atlasHeads)if(p->source.context.measure==1)require(std::abs(p->ink.x-alignedX)<1e-6,"Simultaneous staves not aligned");
     auto partView=take(atlas->snapshot().scoreView(1));require(partView->staves[0].id==3 && partView->staves[1].id==7 && partView->staves[2].id==1,"Part staff order lost");
@@ -1287,15 +1324,26 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     integration::XmlPatch tied(atlas->snapshot().currentXml());
     auto from=take(atlas->entries({0,1,1,1,1}))[0],to=take(atlas->entries({0,1,2,1,1}))[0];
     tied.flag(*tied.child(*tied.record("entries","entry",{{"entnum",from.handle.entry}}),"note"),"tieStart",true);
-    tied.flag(*tied.child(*tied.record("entries","entry",{{"entnum",to.handle.entry}}),"note"),"tieEnd",true);
     container(scratch.path/"tied.musx",tied.xml());auto td=MusicDocument::open(scratch.path/"tied.musx");auto tv=take(td->snapshot().scoreView());auto tl=PageLayout::build(*tv,metrics);goodLayout(*tl);
-    require(std::count_if(tl->primitives.begin(),tl->primitives.end(),[](const auto& p){return p.source.kind==ly::SourceKind::Tie;})==2,"Cross-system tie not split into continuations");
+    require(std::count_if(tl->primitives.begin(),tl->primitives.end(),[](const auto& p){return p.source.kind==ly::SourceKind::Tie;})==2,"Resolved tie without target tieEnd must retain both system continuations");
+    require(std::none_of(tl->diagnostics.begin(),tl->diagnostics.end(),[](const auto& d){return d.category==localization::TextId::NotationTie;}),
+        "Resolved tie was reported unsupported solely because target tieEnd is absent");
+    tied.flag(*tied.child(*tied.record("entries","entry",{{"entnum",to.handle.entry}}),"note"),"tieEnd",true);
+    container(scratch.path/"tied-end.musx",tied.xml());
+    auto tiedEndList=PageLayout::build(*take(MusicDocument::open(scratch.path/"tied-end.musx")->snapshot().scoreView()),metrics);
+    require(std::count_if(tiedEndList->primitives.begin(),tiedEndList->primitives.end(),[](const auto& p){return p.source.kind==ly::SourceKind::Tie;})==2,
+        "Explicit tieEnd changed the resolved tie geometry");
     // Controlled invalid geometry and unknown retained data cannot claim a complete view.
     auto malformed=*atlasView;malformed.systems[1].first=1;require(PageLayout::build(malformed,metrics)->outcome==ly::Outcome::Partial,"Overlapping ranges not diagnosed");
     integration::XmlPatch unknownXml(seed->snapshot().currentXml());unknownXml.insert(*unknownXml.child(0,"others"),"<unknownVisibleRecord cmper=\"1\"/>");
     container(scratch.path/"unknown-layout.musx",unknownXml.xml());auto unknownDoc=MusicDocument::open(scratch.path/"unknown-layout.musx");
     require(PageLayout::build(*take(unknownDoc->snapshot().scoreView()),metrics)->outcome==ly::Outcome::Partial,"Unknown retained extension silently accepted");
     auto legacyPath=inputs/"legacy-mus/F100-note.mus";auto legacyBytes=read(legacyPath);auto legacy=MusicDocument::open(legacyPath);
+    for(const auto* name:{"beamovers.musx","multimeas_beam.musx"}) {
+        auto overbar=MusicDocument::open(inputs/name);auto overbarList=PageLayout::build(*take(overbar->snapshot().scoreView()),metrics);
+        goodLayout(*overbarList);require(overbarList->outcome==ly::Outcome::Partial && !glyphs(*overbarList,"noteheadBlack").empty(),
+            "Cross-barline construction must retain safe music and report omitted regions");
+    }
     auto legacyView=take(legacy->snapshot().scoreView());auto legacyList=PageLayout::build(*legacyView,metrics);goodLayout(*legacyList);
     require(legacyView->legacy && !glyphs(*legacyList,"noteheadBlack").empty(),"Legacy real note layout absent");
     const auto& legacyNote=legacyView->measures[0].staves[0].entries[0].notes[0];
@@ -1316,6 +1364,12 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     diagnosticLimit.diagnostics.resize(250);
     auto limited=PageLayout::build(diagnosticLimit,metrics);
     require(limited->diagnostics.size()==200 && limited->diagnostics.back().code==localization::TextId::LayoutMoreDiagnostics && limited->diagnostics.back().count==51,"Diagnostic overflow lost");
+    options={};options.maxPages=0;auto failedWithDiagnostics=PageLayout::build(diagnosticLimit,metrics,options);
+    require(failedWithDiagnostics->outcome==ly::Outcome::Failed && failedWithDiagnostics->diagnostics.size()<=200 &&
+        std::any_of(failedWithDiagnostics->diagnostics.begin(),failedWithDiagnostics->diagnostics.end(),[](const auto& d){
+            return d.code==localization::TextId::LayoutLimit && d.value=="pages" && d.message().find("page limit")!=std::string::npos;}),"Diagnostic cap concealed the fatal reason");
+    require(failedWithDiagnostics->diagnostics.back().code==localization::TextId::LayoutMoreDiagnostics &&
+        failedWithDiagnostics->diagnostics.back().count==52,"Fatal diagnostic displaced an omission without counting it");
     if(!evidence.empty()) {
         fs::create_directories(evidence);
         container(evidence/"atlas.musx",tied.xml());container(evidence/"transposed.musx",transposed.xml());
@@ -1345,7 +1399,10 @@ static void layoutEvidence(const fs::path& input,const fs::path& output,std::uin
             for(const auto& r:display->regions)report["regions"].push_back({{"kind",int(r.source.kind)},{"page",r.page},{"staff",r.source.context.staff},{"measure",r.source.context.measure},{"bounds",{r.bounds.x,r.bounds.y,r.bounds.width,r.bounds.height}}});
         }
         report["diagnostics"]=nlohmann::json::array();for(const auto& d:display->diagnostics)report["diagnostics"].push_back({{"id",int(d.code)},{"message",d.message()},{"value",d.value},{"count",d.count}});
-        if(i==0){report["notes"]=nlohmann::json::array();for(const auto& m:view->measures)for(const auto& s:m.staves)for(const auto& e:s.entries)for(const auto& n:e.notes)
+        if(i==0){report["entries"]=nlohmann::json::array();for(const auto& m:view->measures)for(const auto& s:m.staves)for(const auto& e:s.entries)
+            report["entries"].push_back({{"staff",s.staff},{"measure",m.id},{"entry",e.handle.entry},{"supported",s.supported&&e.supported},{"hidden",e.hidden},
+                {"onset",{e.onset.numerator,e.onset.denominator}},{"duration",{e.duration.numerator,e.duration.denominator}},{"measureDuration",{m.duration.numerator,m.duration.denominator}}});
+            report["notes"]=nlohmann::json::array();for(const auto& m:view->measures)for(const auto& s:m.staves)for(const auto& e:s.entries)for(const auto& n:e.notes)
             report["notes"].push_back({{"staff",s.staff},{"measure",m.id},{"entry",e.handle.entry},{"note",n.id},{"slot",n.slot},{"pitch",n.pitch.diatonicFromMiddleC},{"alteration",n.pitch.alteration},{"staffPosition",n.staffPosition},{"supported",s.supported&&e.supported}});}
     }
     auto summarize=[](std::vector<double> samples){std::sort(samples.begin(),samples.end());return nlohmann::json{{"samples",samples},{"p50",samples[9]},{"p95",samples[18]},{"max",samples.back()}};};

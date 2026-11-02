@@ -25,6 +25,7 @@ struct Build {
 struct TimeLess { bool operator()(Rational, Rational) const; };
 struct Event {
     const ScoreView::Entry* entry{};
+    Rational onset; // Bounded marker position; the source retains its actual onset.
     double left{}, right{}, x{};
     bool valid{true};
     std::vector<bool> accidental;

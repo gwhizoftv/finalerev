@@ -202,6 +202,13 @@ std::shared_ptr<ScoreView> Model::scoreView(std::uint16_t part, const std::strin
                         out.written = {std::uint32_t(duration.first), duration.second};
                         out.rest = info.calcDisplaysAsRest(); out.hidden = e->isHidden || (out.rest && staff->hideRests);
                         out.fullRest = out.rest && info.calcIsFullMeasureRest();
+                        // Cross-barline constructions can keep visible entries
+                        // beyond this measure's duration. Their placement is not
+                        // supported: withhold those entries, not the score.
+                        if(!out.hidden && out.duration.numerator>0 &&
+                            info.calcGlobalElapsedDuration()>=measure->calcDuration()) {
+                            out.supported=false;omitted(view,TextId::NotationDuration,context);
+                        }
                         // Cross-staff layout is outside this subset. The full
                         // helper assumes instUsed records, absent in New files.
                         auto forced = info.calcStemDirectionForced();
@@ -224,7 +231,10 @@ std::shared_ptr<ScoreView> Model::scoreView(std::uint16_t part, const std::strin
                         if (e->voice2 || e->v2Launch || e->graceNote) {
                             out.supported = false; omitted(view, TextId::NotationVoice, context);
                         }
-                        if (out.written.baseEdu < 64 || out.written.baseEdu > 8192 || out.written.dots > 3) {
+                        // Finale also permits zero-length tuplets (used in
+                        // cross-barline beam constructions), not just grace notes.
+                        if (out.written.baseEdu < 64 || out.written.baseEdu > 8192 || out.written.dots > 3 ||
+                            (!e->graceNote && out.duration.numerator==0)) {
                             out.supported = false; omitted(view, TextId::NotationDuration, context);
                         }
                         if (out.clef.glyph.empty()) { out.supported = false; omitted(view, TextId::NotationClef, context); }
@@ -249,7 +259,9 @@ std::shared_ptr<ScoreView> Model::scoreView(std::uint16_t part, const std::strin
                             }
                             if (ni && ni.calcHasTieStart()) {
                                 auto target = ni.calcTieTo();
-                                if (target && target.calcHasTieEnd()) {
+                                // Finale displays the resolved tie even when
+                                // the destination's optional tieEnd flag is absent.
+                                if (target) {
                                     note.tieEntry = target.getEntryInfo()->getEntry()->getEntryNumber();
                                     note.tieNote = target->getNoteId(); note.tieMeasure = target.getEntryInfo().getFrame()->getMeasure();
                                 } else omitted(view, TextId::NotationTie, context);

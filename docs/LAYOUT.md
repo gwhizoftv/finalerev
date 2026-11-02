@@ -40,7 +40,9 @@ staff positions increase upward, so a note at position `p` is placed at
 `staffTop - 12*p*effectiveScale`. The projection converts negative source
 margins/staff distances once. Page, system and staff scales compose once for
 glyphs, lines, offsets and ink bounds. Imported Hold Margins keeps the relevant
-margins outside that page/system resizing. Screen zoom is not a musical-layout input.
+top/left/right system margins outside system resizing; bottom clearance still
+follows the resized staff system, as measured against Finale PDF staff anchors.
+Screen zoom is not a musical-layout input.
 
 Drawing commands contain semantic music glyph names, Unicode codepoints,
 face-specific glyph IDs, retained font identities, size, origin and measured ink;
@@ -102,10 +104,11 @@ settings use Letter 2448×3168 EVPU, 144-EVPU margins, 100% scale, staff tops
 separated by at least 240 EVPU (expanded for notation), and 144-EVPU system gaps.
 Pagination never depends on the viewport.
 
-Voice 2, grace notes, percussion/tab, nonstandard clefs/keys/meters, cross-staff
+Voice 2, grace notes, zero-length tuplets, percussion/tab, nonstandard clefs/keys/meters, cross-staff
 music, voiced-part filtering, custom noteheads/beam/tie shapes, nested or incomplete
 tuplets and active unsupported annotations produce partial diagnostics.
-Unsafe pitch regions are withheld with a marker. Lyrics, dynamics, articulations,
+Unsafe pitch regions and entries beyond their measure's barline are withheld
+with a bounded marker; other supported regions continue. Lyrics, dynamics, articulations,
 slurs, hairpins, repeats/endings, chord symbols, graphics, brackets and rich text
 are outside this slice. Definitions in unused libraries do not imply active
 notation; raw unknown records receive conservative coverage warnings. Legacy
@@ -135,6 +138,8 @@ No font is redistributed; see [notices](../THIRD-PARTY-NOTICES.md).
 
 The request limits are 256 staves, 10,000 measures, 200,000 entries, 2,000,000
 commands, 1,000 pages and 200 displayed diagnostics with overflow aggregation.
+Fatal diagnostics take priority within that cap and retain their concrete reason
+in the diagnostics text; displaced omissions remain counted.
 Rational operands and geometry are bounded before arithmetic. Invalid dimensions,
 nonfinite metrics, nonprogress, cancellation and resource limits produce typed
 outcomes. The cooperative five-second layout deadline is checked between work
@@ -178,7 +183,9 @@ its native save/reopen copy and the transposing example to external storage.
 The first labels its metrics as controlled and is not native performance evidence.
 The second measures real-font projection, geometry and native bitmap redraw, with
 one cold and 20 warm samples, resolved font hashes, screenshot and process peak
-RSS. Queue/lifecycle publication is checked in the production-window test.
+RSS. A separate cold plus 20 warm production-window measurement includes
+owner-thread extraction, serial-queue work and main-thread publication, excluding
+file decoding. Queue/lifecycle behavior is also checked in the native test.
 Release targets are p95 ≤500 ms for the controlled 32-measure/three-staff score,
 ≤2 s for representative larger scores, ≤100 ms owner-thread projection and
 ≤33 ms redraw. A miss or unperformed check remains an acceptance gap. Exact runs,
@@ -186,8 +193,16 @@ pins, fixtures, Finale comparisons and remaining gaps are in the
 [evidence index](layout/evidence.json); local results do not claim Windows CI or
 coordinator-owned final verification.
 
-Local acceptance is incomplete: the matched-Bravura comparison still differs in
-system anchors and spacing, with an overfull system reflowing to a third page;
-the synthetic atlas was rejected by Finale's file opener. Those are recorded
-comparison failures, not parity passes. Windows execution, a second backing
-scale, and queued publication latency have not been measured locally.
+Revision 1 fixes grace-note, zero-length-tuplet and over-barline timing failures, preserves fatal
+diagnostic reasons, follows resolved ties without requiring a target tie-end
+flag, and formats zoom percentages through ICU. The first three matched-Bravura
+system anchors now agree with independent Finale PDF staff lines within one
+EVPU. Seven owner scores and the reported grace fixtures are included in the
+Release corpus run, with production-window publication timings.
+
+Local acceptance remains incomplete: horizontal minimum-spacing reflow still
+adds a third native page to the two-page Finale reference; it is explicitly
+diagnosed and has not been accepted as Finale engraving parity. The synthetic
+atlas was rejected by Finale's opener, so its independent notation comparison
+remains open. Windows execution, a second backing scale, and an attended
+missing-font UI check have not been performed locally.

@@ -89,6 +89,7 @@ it {
     ViewScore { "Partitura" }
     ViewPart { "Partitura o parte visualizzata" }
     ViewZoom { "Zoom" }
+    ViewZoomPercent { "{0, number, percent}" }
     ViewZoomIn { "Ingrandisci" }
     ViewZoomOut { "Riduci" }
     ViewActualSize { "100%" }
@@ -103,7 +104,8 @@ it {
     LayoutInvalid { "Impossibile preparare la partitura." }
     LayoutOmitted { "{0, plural, one {# elemento non supportato} other {# elementi non supportati}}: {1}." }
     LayoutLocation { "Rigo {0}, battuta {1}." }
-    LayoutLimit { "La vista ha raggiunto il limite di risorse o tempo." }
+    LayoutLimit { "Impossibile preparare la partitura: {0, select, deadline {è stato raggiunto il limite di tempo} pages {è stato raggiunto il limite di pagine} primitives {è stato raggiunto il limite di elementi grafici} entries {è stato raggiunto il limite di elementi} overwide_measure {una battuta supera la larghezza disponibile del sistema} overheight_system {un sistema supera l’altezza disponibile della pagina} system_above_page {un sistema si estende sopra la pagina} Bravura {il carattere Bravura richiesto non è disponibile} rational_timing {durata ritmica non valida} measure_duration {durata ritmica non valida} entry_timing {durata ritmica non valida} system_duration {durata ritmica non valida} page_settings {dimensioni o margini di pagina non validi} system_scale {geometria del sistema non valida} system_staff {geometria del sistema non valida} system_margins {geometria del sistema non valida} system_width {geometria del sistema non valida} system_top {geometria del sistema non valida} glyph_size {misure del carattere musicale non valide} font_metrics {misure del carattere musicale non valide} text_size {misure del testo non valide} text_metrics {misure del testo non valide} text_glyph {misure del testo non valide} chord_notes {geometria della nota o dell’accordo non valida} note_scale {geometria della nota o dell’accordo non valida} geometry {geometria grafica non valida} non_progress {la paginazione non può proseguire} input_limits {dati della partitura non validi o eccessivi} staff_measures {dati della partitura non validi o eccessivi} missing_staff_measure {dati della partitura non validi o eccessivi} other {è stato raggiunto un limite di risorse o geometria}}." }
+    LayoutFailureDetails { "{0} Dettagli: {1}" }
     LayoutMissingFont { "Manca il carattere di notazione richiesto: {0}." }
     LayoutMissingGlyph { "Simbolo di notazione mancante: {0}." }
     LayoutFontSubstitution { "Il carattere di notazione {0} viene visualizzato con Bravura." }

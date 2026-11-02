@@ -14,6 +14,15 @@ struct LayoutDiagnostic {
     bool error{};
     std::string message() const {
         using namespace localization;
+        if(code == TextId::LayoutLimit) {
+            // The stored value remains a stable diagnostic token. ICU selects
+            // the complete localized explanation without exposing English tokens.
+            auto reason=value.starts_with("overwide measure ")?std::string("overwide_measure"):value;
+            for(auto& c:reason)if(c==' ' || c=='-')c='_';
+            return format(code,{reason});
+        }
+        if(code == TextId::LayoutInvalid && !value.empty())
+            return format(TextId::LayoutFailureDetails,{text(code),value});
         auto result = code == TextId::LayoutOmitted
             ? format(code, {count, text(category)}) : code == TextId::LayoutMoreDiagnostics
             ? format(code, {count}) : format(code, {value});

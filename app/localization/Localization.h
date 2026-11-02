@@ -17,6 +17,7 @@ enum class Language { English, Spanish, Italian };
     X(ViewScore) \
     X(ViewPart) \
     X(ViewZoom) \
+    X(ViewZoomPercent) \
     X(ViewZoomIn) \
     X(ViewZoomOut) \
     X(ViewActualSize) \
@@ -32,6 +33,7 @@ enum class Language { English, Spanish, Italian };
     X(LayoutOmitted) \
     X(LayoutLocation) \
     X(LayoutLimit) \
+    X(LayoutFailureDetails) \
     X(LayoutMissingFont) \
     X(LayoutMissingGlyph) \
     X(LayoutFontSubstitution) \
