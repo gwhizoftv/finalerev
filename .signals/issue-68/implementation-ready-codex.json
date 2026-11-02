@@ -1,0 +1,17 @@
+{
+  "protocolVersion": 1,
+  "issue": 68,
+  "issueSessionId": "issue-68:904b16afccd77297ee8a897aa501f66a0128d2c5",
+  "agent": "codex",
+  "inputSetHash": "06e9b5a192810283d08c32825edde5ea82aff4176a25033a2f87244753452fdc",
+  "artifact": "plan-amendment-request",
+  "actionId": "779cb090-6f29-4e0d-bd43-e2ba797e13b5",
+  "scopeHash": "2e51b22367e7502b7704ceaac74e9fcd16d0fc285896341c097ebd610447f738",
+  "explanation": "The selected plan requires correct rest geometry from New documents and current-model layout, but its file map omitted the source of New's starter records. The focused production insertion/projection regression in tests/MusicDocumentTests.cpp fails with 'New score floating rest must use the middle staff line' (ctest --test-dir build/debug -R '^layout-core$' --output-on-failure --no-tests=error, exit 8). integration::create() currently omits dwRestOffset, wRestOffset, hRestOffset and otherRestOffset, so musx resolves those positions to zero instead of the ordinary middle-line position -4. Correcting the starter data preserves the current model as the authority and survives native save/reopen; special-casing zero positions in the renderer would incorrectly move legitimately positioned imported rests. Product work remains unfinished and unstaged; this request does not claim implementation readiness.",
+  "additionalPaths": [
+    {
+      "path": "app/document/import/MusxImport.cpp",
+      "reason": "Set the four ordinary rest-position defaults to -4 in integration::create()'s New-score staffSpec seed. This is the existing producer of the model/XML used by production rest insertion, native persistence and the layout query; the already-approved tests/MusicDocumentTests.cpp will verify the resulting rest positions and reopen behavior. No dependency changes or broader import redesign are requested."
+    }
+  ]
+}
