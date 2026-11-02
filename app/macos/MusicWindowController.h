@@ -3,6 +3,7 @@
 #include "MusicDocument.h"
 #include "Localization.h"
 #include "UndoHistory.h"
+#import "MusView.h"
 #include <initializer_list>
 #include <string_view>
 
@@ -23,4 +24,12 @@ NSURL *FCRecoveryDirectory(void);
 - (void)redo:(id)sender;
 - (void)saveDocument:(id)sender;
 - (void)saveDocumentAs:(id)sender;
+- (MusView*)scoreView;
+- (void)selectPart:(std::uint16_t)part;
+- (void)zoomIn:(id)sender;
+- (void)zoomOut:(id)sender;
+- (void)actualSize:(id)sender;
+- (void)fitPage:(id)sender;
+- (void)fitWidth:(id)sender;
+- (void)showDiagnostics:(id)sender;
 @end

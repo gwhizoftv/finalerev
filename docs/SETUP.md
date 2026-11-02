@@ -339,7 +339,10 @@ adopting that model for editing, prove insertion/deletion, pitch edit/undo,
 tuplet recalculation and a part-only change through save/reopen fixtures.
 Issue 66 settles mutation, derived-data invalidation and bounded serialization
 through immutable model reconstruction and lexical preservation (§2.2);
-the dependencies themselves are not a finished editor. If broader features require a second
+the dependencies themselves are not a finished editor. Stage 5A exposes a disposable,
+owned `ScoreView` query for one snapshot. It has no editing or persistence API;
+layout workers use those copied values while musx remains the musical authority.
+See [LAYOUT.md](LAYOUT.md) for physical units, font and publication contracts. If broader features require a second
 complete authoritative score model or pervasive incompatible changes, compare
 an owned Finale-shaped model before committing the application to the library.
 Issue 49 adopts the evaluated imports at exact private source pins and uses

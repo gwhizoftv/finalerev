@@ -1,4 +1,5 @@
 #include "MusicDocument.h"
+#include "ScoreView.h"
 #include "DocumentEdit.h"
 #include "save/MusxArchive.h"
 #include "save/XmlPatch.h"
@@ -133,7 +134,29 @@ DocumentSnapshot MusicDocument::snapshot() const {
         snapshot.state_=std::atomic_load(&state_);
         if (revision==revision_.load()) { snapshot.revision_=revision/2; break; }
     }
-    snapshot.control_ = control_; snapshot.token_ = token(); return snapshot;
+    snapshot.control_ = control_; snapshot.token_ = token(); snapshot.title_ = title_; return snapshot;
+}
+Result<std::shared_ptr<const ScoreView>> DocumentSnapshot::scoreView(std::uint16_t part) const {
+    auto control = control_.lock();
+    if (!state_ || !control || !control->alive || token_ != control->token)
+        return std::unexpected(editError(EditErrorCode::Closed));
+    try {
+        auto result = state_->model->scoreView(part, state_->xml);
+        result->token = token_; result->revision = revision_; result->title = title_;
+        result->legacy = state_->xml.empty();
+        for (auto& measure : result->measures) for (auto& staff : measure.staves)
+            for (auto& entry : staff.entries) {
+                entry.handle.document = token_;
+                for (auto& note : entry.notes) {
+                    auto found = state_->incarnations.find({entry.handle.entry, note.id});
+                    if (!result->legacy && found != state_->incarnations.end() && found->second)
+                        note.handle = NoteHandle{entry.handle, note.id, found->second};
+                }
+            }
+        return std::shared_ptr<const ScoreView>(std::move(result));
+    } catch (const std::exception& e) {
+        return std::unexpected(EditError{EditErrorCode::Invalid, localization::TextId::LayoutInvalid, e.what()});
+    }
 }
 Summary DocumentSnapshot::summary() const { return state_ ? state_->summary : Summary{}; }
 std::string DocumentSnapshot::currentXml() const { return state_ ? state_->xml : std::string{}; }

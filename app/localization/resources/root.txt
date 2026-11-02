@@ -86,4 +86,39 @@ root {
     SummaryLoaded { "Loaded in memory\nOriginal source retained: {0} bytes" }
     SummaryImportNotes { "Import notes" }
     InvalidTextEncoding { "Invalid text encoding" }
+    ViewScore { "Score" }
+    ViewPart { "Displayed score or part" }
+    ViewZoom { "Zoom" }
+    ViewZoomIn { "Zoom in" }
+    ViewZoomOut { "Zoom out" }
+    ViewActualSize { "100%" }
+    ViewFitPage { "Fit page" }
+    ViewFitWidth { "Fit width" }
+    ViewDiagnostics { "Diagnostics" }
+    ViewPage { "Page {0} of {1}" }
+    ViewAccessibility { "Score pages" }
+    LayoutBusy { "Laying out score…" }
+    LayoutPartial { "Partial notation view — see diagnostics." }
+    LayoutReady { "Score view" }
+    LayoutInvalid { "The score could not be laid out." }
+    LayoutOmitted { "{0, plural, one {# unsupported item} other {# unsupported items}}: {1}." }
+    LayoutLocation { "Staff {0}, measure {1}." }
+    LayoutLimit { "The score view reached its resource or time limit." }
+    LayoutMissingFont { "Required notation font is missing: {0}." }
+    LayoutMissingGlyph { "Missing notation glyph: {0}." }
+    LayoutFontSubstitution { "Notation font {0} is displayed using Bravura." }
+    LayoutTextFontSubstitution { "Text font {0} is displayed using a fallback font." }
+    LayoutReflow { "Some imported spacing or system settings were recomputed." }
+    LayoutLegacyCoverage { "Legacy import may not retain all original notation." }
+    LayoutMoreDiagnostics { "Additional diagnostics: {0}." }
+    NotationOther { "unrecognized notation" }
+    NotationStaff { "staff notation or part voicing" }
+    NotationClef { "clef" }
+    NotationKeyTime { "key or time signature" }
+    NotationDuration { "written duration" }
+    NotationVoice { "voice or grace note" }
+    NotationBeam { "beam" }
+    NotationTuplet { "tuplet" }
+    NotationTie { "tie" }
+    NotationAnnotations { "annotations or custom engraving" }
 }

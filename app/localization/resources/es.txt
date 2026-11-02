@@ -86,4 +86,39 @@ es {
     SummaryLoaded { "Cargado en memoria\nFuente original conservada: {0} bytes" }
     SummaryImportNotes { "Notas de importación" }
     InvalidTextEncoding { "Codificación de texto no válida" }
+    ViewScore { "Partitura" }
+    ViewPart { "Partitura o parte mostrada" }
+    ViewZoom { "Zoom" }
+    ViewZoomIn { "Acercar" }
+    ViewZoomOut { "Alejar" }
+    ViewActualSize { "100%" }
+    ViewFitPage { "Ajustar página" }
+    ViewFitWidth { "Ajustar ancho" }
+    ViewDiagnostics { "Diagnósticos" }
+    ViewPage { "Página {0} de {1}" }
+    ViewAccessibility { "Páginas de la partitura" }
+    LayoutBusy { "Preparando la partitura…" }
+    LayoutPartial { "Vista parcial de la notación: consulte los diagnósticos." }
+    LayoutReady { "Vista de la partitura" }
+    LayoutInvalid { "No se pudo preparar la partitura." }
+    LayoutOmitted { "{0, plural, one {# elemento no compatible} other {# elementos no compatibles}}: {1}." }
+    LayoutLocation { "Pentagrama {0}, compás {1}." }
+    LayoutLimit { "La vista alcanzó su límite de recursos o tiempo." }
+    LayoutMissingFont { "Falta la fuente de notación requerida: {0}." }
+    LayoutMissingGlyph { "Falta el símbolo de notación: {0}." }
+    LayoutFontSubstitution { "La fuente de notación {0} se muestra con Bravura." }
+    LayoutTextFontSubstitution { "La fuente de texto {0} se muestra con una fuente alternativa." }
+    LayoutReflow { "Se recalcularon algunos ajustes de espaciado o sistemas importados." }
+    LayoutLegacyCoverage { "La importación antigua puede no conservar toda la notación original." }
+    LayoutMoreDiagnostics { "Diagnósticos adicionales: {0}." }
+    NotationOther { "notación no reconocida" }
+    NotationStaff { "notación del pentagrama o voces de la parte" }
+    NotationClef { "clave" }
+    NotationKeyTime { "armadura o indicación de compás" }
+    NotationDuration { "duración escrita" }
+    NotationVoice { "voz o nota de adorno" }
+    NotationBeam { "barra de unión" }
+    NotationTuplet { "grupo irregular" }
+    NotationTie { "ligadura de prolongación" }
+    NotationAnnotations { "anotaciones o grabado personalizado" }
 }

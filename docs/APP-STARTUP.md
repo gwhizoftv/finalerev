@@ -2,7 +2,7 @@
 
 The macOS application, Fluidic, opens Finale MUSX, FTMX, native `.fluidic` and legacy
 MUS documents. Its published musical snapshots are immutable; Stage 4 commands
-replace them through validated transactions. Its summary comes from musxdom's loaded records: score
+replace them through validated transactions. Its inspection summary comes from musxdom's loaded records: score
 staff IDs (excluding the floating staff), score measure IDs and raw entry IDs.
 Linked-part measure overrides are not counted as extra score measures. A new
 document constructs one staff (ID 1), treble clef, C major, 4/4 and one empty
@@ -14,8 +14,11 @@ read. Legacy input keeps its original bytes and available reader diagnostics;
 the reader does not provide original EnigmaXML for a legacy binary. Successful
 import is not a claim that every feature is understood. The UI presents that
 limit and the diagnostics. [Stage 4](EDITING.md) supplies the editing API, per-window
-Undo/Redo, native Save/Save As, automatic saving and recovery. The window still
-shows a summary; score drawing, interactive note entry and playback are future work.
+Undo/Redo, native Save/Save As, automatic saving and recovery. [Stage 5A](LAYOUT.md)
+adds the current-model score/part view, scrolling, zoom, fit and persistent
+coverage diagnostics. Install Bravura in Font Book before viewing music; missing
+notation fonts produce a visible failed view. No fonts are bundled. Interactive
+note entry, printing/PDF and playback remain future work.
 
 ## Source boundaries
 
@@ -36,7 +39,7 @@ namespace remains `finalerev::integration`; this is a settled Stage 1 choice.
 - `app/macos/main.mm` owns the application entry point and `--inspect` path.
   `FinaleAppDelegate` handles lifecycle callbacks; `FCMacDocumentController`
   owns native panels and score-window controllers; `MusicWindowController`
-  displays the session summary and owns history/save/recovery state; `FinaleLaunchDialog` builds the welcome
+  publishes guarded asynchronous score layouts and owns history/save/recovery state; `FinaleLaunchDialog` builds the welcome
   window; and `ApplicationMenus` builds the menus. Cancel creates no session.
   The document controller is an NSObject over the existing portable session,
   and `Info.plist.in` retains the bundle identity and document types.
@@ -83,7 +86,7 @@ chosen libraries. Extend this mapping as functionality is implemented.
 | `app/document/MusicDocument.{h,cpp}` | [MusicDocument.mm](source-files/063-MusicDocument.mm.md) | Partial: owns the in-memory score session and Open/New operations. Our class is portable C++; Finale's Objective-C++ document also has window, save, undo and printing methods. |
 | `app/macos/FinaleAppDelegate.{h,mm}` | [FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) | Application launch, reopen and file-open callbacks. |
 | `app/macos/FCMacDocumentController.{h,mm}` | [FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md) | Open/New panels, error alerts and score-window ownership; NSObject over the portable session. |
-| `app/macos/MusicWindowController.{h,mm}` | [MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) | Read-only summary windows and their session lifetime. |
+| `app/macos/MusicWindowController.{h,mm}` | [MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) | Read-only score/part windows, guarded layout jobs and session lifetime. |
 | `app/macos/FinaleLaunchDialog.{h,mm}` | [FinaleLaunchDialog.cpp](source-files/471-FinaleLaunchDialog.cpp.md) | AppKit welcome window; our `.mm` replaces the corresponding role of Finale's portable dialog. |
 | `app/macos/ApplicationMenus.{h,mm}` | [MenuUtilities.cpp](source-files/055-MenuUtilities.cpp.md), [DOMENUCOMMAND.CPP](source-files/019-DOMENUCOMMAND.CPP.md) | App, File and Edit menus with native target/action dispatch. |
 | `app/macos/main.mm` | No direct counterpart | Bundle entry point and unchanged direct-binary inspection. |
@@ -487,3 +490,10 @@ Through System Events, the Spanish and Italian menus and welcome window are
 translated, and Japanese falls back to English. In Italian, a new score's
 New dialog and its "Senza titolo" summary window are also translated. The
 Windows MSBuild path is in CI but was not run on this Mac.
+
+## Stage 5A viewing validation
+
+The production layout contracts, font prerequisites, focused `layout-core` group,
+native test/evidence commands and measured acceptance gaps are recorded in
+[LAYOUT.md](LAYOUT.md) and [the evidence index](layout/evidence.json). Historical
+startup screenshots above describe their original revisions.

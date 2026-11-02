@@ -123,3 +123,11 @@ open -n build/debug/Fluidic.app --args -AppleLanguages '(es)'
 Standard menu and button terms follow Apple's macOS terms for each language.
 The other Spanish and Italian text is a first translation and needs
 native-speaker review before a release.
+
+## Score-view strings
+
+Stage 5A adds catalog IDs for part/zoom/fit controls, page status, accessibility,
+busy/partial/failed states and bounded notation/font diagnostics. `LayoutDiagnostic`
+keeps typed IDs, counts and musical context; technical source-record names may be
+shown in brackets. All three shipped catalogs cover these IDs. Portable catalog
+validation still checks UTF-8, ICU patterns and placeholder parity.

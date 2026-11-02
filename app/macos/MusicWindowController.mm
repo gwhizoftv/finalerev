@@ -4,6 +4,8 @@
 #import <UniformTypeIdentifiers/UniformTypeIdentifiers.h>
 #include <sstream>
 #include <utility>
+#include "PageLayout.h"
+#include <atomic>
 
 using finalerev::localization::TextId;
 
@@ -50,7 +52,17 @@ NSURL *FCRecoveryDirectory(void) {
     std::shared_ptr<finalerev::MusicDocument> _document;
     std::unique_ptr<finalerev::editing::UndoHistory> _history;
     finalerev::Subscription _subscription;
-    NSTextView *_body;
+    MusView *_scoreView;
+    NSScrollView *_scoreScroll;
+    NSPopUpButton *_parts;
+    NSTextField *_zoomLabel, *_layoutStatus, *_pageStatus;
+    NSString *_diagnosticText;
+    dispatch_queue_t _layoutQueue;
+    std::shared_ptr<std::atomic<std::uint64_t>> _generation;
+    finalerev::layout::LayoutKey _requested;
+    std::uint16_t _part;
+    id _scrollObserver;
+    NSWindowController *_diagnosticsController;
     NSTextField *_saveStatus;
     NSTimer *_autoSaveTimer;
     NSURL *_recoveryDirectory;
@@ -65,7 +77,7 @@ NSURL *FCRecoveryDirectory(void) {
     return [self initWithDocument:std::move(document) recoveryDirectory:FCRecoveryDirectory()];
 }
 - (instancetype)initWithDocument:(std::shared_ptr<finalerev::MusicDocument>)document recoveryDirectory:(NSURL *)directory {
-    NSWindow *window = [[NSWindow alloc] initWithContentRect:NSMakeRect(0, 0, 640, 440)
+    NSWindow *window = [[NSWindow alloc] initWithContentRect:NSMakeRect(0, 0, 960, 720)
         styleMask:NSWindowStyleMaskTitled | NSWindowStyleMaskClosable | NSWindowStyleMaskMiniaturizable | NSWindowStyleMaskResizable
         backing:NSBackingStoreBuffered defer:NO];
     if ((self = [super initWithWindow:window])) {
@@ -87,36 +99,53 @@ NSURL *FCRecoveryDirectory(void) {
         _textUndo = [[NSUndoManager alloc] init];
         window.delegate = self;
         window.releasedWhenClosed = NO;
-        NSScrollView *scroll = [[NSScrollView alloc] init];
-        scroll.hasVerticalScroller = YES;
-        scroll.translatesAutoresizingMaskIntoConstraints = NO;
-        _body = [[NSTextView alloc] initWithFrame:NSMakeRect(0, 0, 620, 380)];
-        _body.editable = NO;
-        _body.selectable = NO;
-        _body.font = [NSFont systemFontOfSize:16];
-        _body.textContainerInset = NSMakeSize(24, 24);
-        _body.autoresizingMask = NSViewWidthSizable;
-        _body.verticallyResizable = YES;
-        _body.textContainer.widthTracksTextView = YES;
-        scroll.documentView = _body;
-        _saveStatus = [NSTextField wrappingLabelWithString:@""];
-        _saveStatus.translatesAutoresizingMaskIntoConstraints = NO;
-        [window.contentView addSubview:scroll];
-        [window.contentView addSubview:_saveStatus];
+        _layoutQueue=dispatch_queue_create("org.finalerev.score-layout",DISPATCH_QUEUE_SERIAL);
+        _generation=std::make_shared<std::atomic<std::uint64_t>>(0);
+        _scoreScroll=[[NSScrollView alloc] init];
+        _scoreScroll.hasVerticalScroller=YES;_scoreScroll.hasHorizontalScroller=YES;
+        _scoreScroll.translatesAutoresizingMaskIntoConstraints=NO;
+        _scoreScroll.contentView.postsBoundsChangedNotifications=YES;
+        _scoreView=[[MusView alloc] initWithFrame:NSMakeRect(0,0,900,600)];
+        _scoreScroll.documentView=_scoreView;
+        _parts=[[NSPopUpButton alloc] initWithFrame:NSZeroRect pullsDown:NO];
+        _parts.target=self;_parts.action=@selector(partChanged:);_parts.accessibilityLabel=FCText(TextId::ViewPart);
+        [_parts.widthAnchor constraintLessThanOrEqualToConstant:260].active=YES;
+        [_parts setContentCompressionResistancePriority:NSLayoutPriorityDefaultLow forOrientation:NSLayoutConstraintOrientationHorizontal];
+        _zoomLabel=[NSTextField labelWithString:@"100%"];_zoomLabel.accessibilityLabel=FCText(TextId::ViewZoom);
+        auto button=[&](TextId title,SEL action){NSButton* b=[NSButton buttonWithTitle:FCText(title) target:self action:action];b.accessibilityLabel=FCText(title);return b;};
+        NSStackView* strip=[NSStackView stackViewWithViews:@[_parts,button(TextId::ViewZoomOut,@selector(zoomOut:)),_zoomLabel,
+            button(TextId::ViewZoomIn,@selector(zoomIn:)),button(TextId::ViewActualSize,@selector(actualSize:)),
+            button(TextId::ViewFitPage,@selector(fitPage:)),button(TextId::ViewFitWidth,@selector(fitWidth:)),
+            button(TextId::ViewDiagnostics,@selector(showDiagnostics:))]];
+        strip.spacing=8;strip.translatesAutoresizingMaskIntoConstraints=NO;
+        _layoutStatus=[NSTextField wrappingLabelWithString:@""];
+        _pageStatus=[NSTextField labelWithString:@""];
+        NSStackView* status=[NSStackView stackViewWithViews:@[_layoutStatus,_pageStatus]];
+        status.translatesAutoresizingMaskIntoConstraints=NO;status.spacing=16;
+        _saveStatus=[NSTextField wrappingLabelWithString:@""];_saveStatus.translatesAutoresizingMaskIntoConstraints=NO;
+        for(NSView* view in @[strip,_scoreScroll,status,_saveStatus])[window.contentView addSubview:view];
         [NSLayoutConstraint activateConstraints:@[
-            [scroll.topAnchor constraintEqualToAnchor:window.contentView.topAnchor],
-            [scroll.leadingAnchor constraintEqualToAnchor:window.contentView.leadingAnchor],
-            [scroll.trailingAnchor constraintEqualToAnchor:window.contentView.trailingAnchor],
-            [scroll.bottomAnchor constraintEqualToAnchor:_saveStatus.topAnchor constant:-12],
-            [_saveStatus.leadingAnchor constraintEqualToAnchor:window.contentView.leadingAnchor constant:24],
-            [_saveStatus.trailingAnchor constraintEqualToAnchor:window.contentView.trailingAnchor constant:-24],
-            [_saveStatus.bottomAnchor constraintEqualToAnchor:window.contentView.bottomAnchor constant:-16]]];
+            [strip.topAnchor constraintEqualToAnchor:window.contentView.topAnchor constant:8],
+            [strip.leadingAnchor constraintEqualToAnchor:window.contentView.leadingAnchor constant:12],
+            [strip.trailingAnchor constraintLessThanOrEqualToAnchor:window.contentView.trailingAnchor constant:-12],
+            [_scoreScroll.topAnchor constraintEqualToAnchor:strip.bottomAnchor constant:8],
+            [_scoreScroll.leadingAnchor constraintEqualToAnchor:window.contentView.leadingAnchor],
+            [_scoreScroll.trailingAnchor constraintEqualToAnchor:window.contentView.trailingAnchor],
+            [_scoreScroll.bottomAnchor constraintEqualToAnchor:status.topAnchor constant:-8],
+            [status.leadingAnchor constraintEqualToAnchor:window.contentView.leadingAnchor constant:16],
+            [status.trailingAnchor constraintLessThanOrEqualToAnchor:window.contentView.trailingAnchor constant:-16],
+            [status.bottomAnchor constraintEqualToAnchor:_saveStatus.topAnchor constant:-4],
+            [_saveStatus.leadingAnchor constraintEqualToAnchor:window.contentView.leadingAnchor constant:16],
+            [_saveStatus.trailingAnchor constraintEqualToAnchor:window.contentView.trailingAnchor constant:-16],
+            [_saveStatus.bottomAnchor constraintEqualToAnchor:window.contentView.bottomAnchor constant:-8]]];
+        window.contentMinSize=NSMakeSize(840,360);
         __weak MusicWindowController *weakSelf = self;
         _subscription = _document->subscribe([weakSelf](const finalerev::DocumentChange& change) {
             MusicWindowController *owner = weakSelf;
             [owner refreshDocument];
             if (change.saveState) [owner scheduleAutoSave];
         });
+        _scrollObserver=[NSNotificationCenter.defaultCenter addObserverForName:NSViewBoundsDidChangeNotification object:_scoreScroll.contentView queue:NSOperationQueue.mainQueue usingBlock:^(NSNotification*){[weakSelf updateViewStatus];}];
         [self refreshDocument];
         [self scheduleAutoSave];
         [window center];
@@ -125,21 +154,85 @@ NSURL *FCRecoveryDirectory(void) {
 }
 - (void)refreshDocument {
     if (!_document) return;
-    const auto summary = _document->summary();
-    using finalerev::localization::format;
-    std::ostringstream description;
-    description << _document->title() << "\n\n"
-        << format(TextId::SummaryStaves, {static_cast<std::int64_t>(summary.staffIds.size())}) << "\n"
-        << format(TextId::SummaryMeasures, {static_cast<std::int64_t>(summary.measureIds.size())}) << "\n"
-        << format(TextId::SummaryEntries, {static_cast<std::int64_t>(summary.entryIds.size())}) << "\n\n";
-    if (_document->isNew()) description << format(TextId::SummaryNewDocument) << "\n";
-    else description << format(TextId::SummaryLoaded, {static_cast<std::int64_t>(_document->originalBytes().size())}) << "\n";
-    for (const auto& diagnostic : _document->diagnostics()) description << diagnostic << "\n";
-    _body.string = FCStringWithUTF8(description.str());
+    auto snapshot=_document->snapshot();
+    if(_requested.document!=snapshot.token() || _requested.revision!=snapshot.revision() || _requested.part!=_part)
+        [self requestLayout];
     self.window.documentEdited = _document->needsSave();
     const auto& native = _document->nativePath();
     self.window.title = native.empty() ? FCStringWithUTF8(_document->title()) : FCStringWithUTF8(native.filename().string());
     self.window.representedURL = native.empty() ? nil : [NSURL fileURLWithPath:FCStringWithUTF8(native.string())];
+}
+- (MusView*)scoreView{return _scoreView;}
+- (void)requestLayout {
+    using namespace finalerev::layout;
+    if(!_document)return;
+    auto snapshot=_document->snapshot();auto generation=++*_generation;
+    LayoutOptions options;options.generation=generation;
+    auto cancel=_generation;options.cancelled=[cancel,generation]{return cancel->load()!=generation;};
+    _requested={snapshot.token(),snapshot.revision(),generation,_part,1,options.fingerprint(),{}};
+    [_scoreView showMessage:FCText(TextId::LayoutBusy)];_layoutStatus.stringValue=FCText(TextId::LayoutBusy);
+    _pageStatus.stringValue=@"";
+    auto projection=snapshot.scoreView(_part);
+    if(!projection) {
+        _diagnosticText=FCStringWithUTF8(projection.error().message()+"\n"+projection.error().detail);
+        [_scoreView showMessage:_diagnosticText];_layoutStatus.stringValue=FCText(TextId::LayoutInvalid);return;
+    }
+    [_parts removeAllItems];
+    for(const auto& part:(*projection)->parts){[_parts addItemWithTitle:part.id?(part.name.empty()?FCText(TextId::ViewPart):FCStringWithUTF8(part.name)):FCText(TextId::ViewScore)];_parts.lastItem.tag=part.id;}
+    [_parts selectItemWithTag:_part];
+    std::string importDiagnostics;
+    for(const auto& d:_document->diagnostics())importDiagnostics+=d+"\n";
+    auto view=*projection;auto expected=_requested;
+    __weak MusicWindowController* weakSelf=self;
+    dispatch_async(_layoutQueue,^{
+        if(options.cancelled())return;
+        auto fonts=std::make_shared<CoreTextFontMetrics>();
+        auto display=PageLayout::build(*view,*fonts,options);
+        if(options.cancelled())return;
+        auto requested=expected;requested.fonts=fonts->fingerprint();
+        dispatch_async(dispatch_get_main_queue(),^{
+            MusicWindowController* owner=weakSelf;
+            if(!owner || !owner->_document || owner->_generation->load()!=generation)return;
+            auto current=owner->_requested;current.fonts=fonts->fingerprint();
+            if(!canPublish(current,requested) || !canPublish(requested,display->key) ||
+                owner->_document->snapshot().revision()!=display->key.revision || owner->_document->token()!=display->key.document)return;
+            std::string diagnostics=importDiagnostics;
+            for(const auto& d:display->diagnostics)diagnostics+=d.message()+"\n";
+            owner->_diagnosticText=FCStringWithUTF8(diagnostics);
+            if(display->outcome==Outcome::Failed || display->outcome==Outcome::Cancelled)
+                [owner->_scoreView showMessage:FCText(TextId::LayoutInvalid)];
+            else [owner->_scoreView display:display fonts:fonts];
+            owner->_layoutStatus.stringValue=FCText(display->outcome==Outcome::CompleteForSubset?TextId::LayoutReady:
+                display->outcome==Outcome::Partial?TextId::LayoutPartial:TextId::LayoutInvalid);
+            [owner updateViewStatus];
+        });
+    });
+}
+- (void)selectPart:(std::uint16_t)part{if(_part!=part && _document){_part=part;[self requestLayout];}}
+- (void)partChanged:(id)sender{(void)sender;[self selectPart:std::uint16_t(_parts.selectedItem.tag)];}
+- (void)updateViewStatus {
+    _zoomLabel.stringValue=[NSString stringWithFormat:@"%.0f%%",_scoreView.zoom*100];
+    auto list=[_scoreView displayList];
+    _pageStatus.stringValue=list&&!list->pages.empty()?FCText(TextId::ViewPage,{std::int64_t([_scoreView visiblePage]+1),std::int64_t(list->pages.size())}):@"";
+}
+- (void)zoomIn:(id)sender{(void)sender;_scoreView.zoom*=1.25;[self updateViewStatus];}
+- (void)zoomOut:(id)sender{(void)sender;_scoreView.zoom/=1.25;[self updateViewStatus];}
+- (void)actualSize:(id)sender{(void)sender;_scoreView.zoom=1;[self updateViewStatus];}
+- (void)fitPage:(id)sender{(void)sender;[_scoreView fitPage];[self updateViewStatus];}
+- (void)fitWidth:(id)sender{(void)sender;[_scoreView fitWidth];[self updateViewStatus];}
+- (void)windowDidResize:(NSNotification*)notification{(void)notification;[_scoreView resizeViewport];[self updateViewStatus];}
+- (void)showDiagnostics:(id)sender {
+    (void)sender;
+    NSWindow* panel=[[NSWindow alloc] initWithContentRect:NSMakeRect(0,0,680,420) styleMask:NSWindowStyleMaskTitled|NSWindowStyleMaskClosable|NSWindowStyleMaskResizable backing:NSBackingStoreBuffered defer:NO];
+    [_diagnosticsController close];
+    panel.releasedWhenClosed=NO;
+    _diagnosticsController=[[NSWindowController alloc] initWithWindow:panel];
+    panel.title=FCText(TextId::ViewDiagnostics);
+    NSScrollView* scroll=[[NSScrollView alloc] initWithFrame:panel.contentView.bounds];scroll.autoresizingMask=NSViewWidthSizable|NSViewHeightSizable;scroll.hasVerticalScroller=YES;
+    NSTextView* body=[[NSTextView alloc] initWithFrame:scroll.bounds];body.editable=NO;body.font=[NSFont systemFontOfSize:14];body.textContainerInset=NSMakeSize(16,16);
+    body.autoresizingMask=NSViewWidthSizable;body.verticallyResizable=YES;body.textContainer.widthTracksTextView=YES;
+    body.string=_diagnosticText.length?_diagnosticText:FCText(TextId::LayoutReady);scroll.documentView=body;[panel.contentView addSubview:scroll];
+    [panel center];[panel makeKeyAndOrderFront:nil];
 }
 - (void)scheduleAutoSave {
     [_autoSaveTimer invalidate];
@@ -152,7 +245,7 @@ NSURL *FCRecoveryDirectory(void) {
     NSError *error = nil;
     if (![[NSFileManager defaultManager] createDirectoryAtURL:_recoveryDirectory withIntermediateDirectories:YES attributes:nil error:&error]) { _lastSaveError=error.localizedDescription; return NO; }
     auto result = finalerev::saving::saveRecovery(*_document,
-        std::filesystem::path(_recoveryURL.fileSystemRepresentation), {_recoveryOwned, {}});
+        std::filesystem::path(_recoveryURL.fileSystemRepresentation), {bool(_recoveryOwned), {}});
     if (!result) { _lastSaveError=FCStringWithUTF8(result.error().message()); return NO; }
     _recoveryOwned = YES;
     return YES;
@@ -277,8 +370,17 @@ NSURL *FCRecoveryDirectory(void) {
     (void)notification;
     [_autoSaveTimer invalidate]; _autoSaveTimer = nil;
     [self removeRecovery];
+    if(_generation)++*_generation;
+    if(_scrollObserver)[NSNotificationCenter.defaultCenter removeObserver:_scrollObserver];_scrollObserver=nil;
+    [_scoreView showMessage:@""];
+    [_diagnosticsController close];_diagnosticsController=nil;
     _subscription.reset();
     if (_history) _history->close();
     _history.reset(); _document.reset();
+}
+- (void)dealloc {
+    if(_generation)++*_generation;
+    if(_scrollObserver)[NSNotificationCenter.defaultCenter removeObserver:_scrollObserver];
+    [_autoSaveTimer invalidate];
 }
 @end

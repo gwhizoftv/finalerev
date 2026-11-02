@@ -14,6 +14,41 @@ enum class Language { English, Spanish, Italian };
 
 // Each ID names the ICU resource key holding its message in every language.
 #define FINALEREV_TEXT_IDS(X) \
+    X(ViewScore) \
+    X(ViewPart) \
+    X(ViewZoom) \
+    X(ViewZoomIn) \
+    X(ViewZoomOut) \
+    X(ViewActualSize) \
+    X(ViewFitPage) \
+    X(ViewFitWidth) \
+    X(ViewDiagnostics) \
+    X(ViewPage) \
+    X(ViewAccessibility) \
+    X(LayoutBusy) \
+    X(LayoutPartial) \
+    X(LayoutReady) \
+    X(LayoutInvalid) \
+    X(LayoutOmitted) \
+    X(LayoutLocation) \
+    X(LayoutLimit) \
+    X(LayoutMissingFont) \
+    X(LayoutMissingGlyph) \
+    X(LayoutFontSubstitution) \
+    X(LayoutTextFontSubstitution) \
+    X(LayoutReflow) \
+    X(LayoutLegacyCoverage) \
+    X(LayoutMoreDiagnostics) \
+    X(NotationOther) \
+    X(NotationStaff) \
+    X(NotationClef) \
+    X(NotationKeyTime) \
+    X(NotationDuration) \
+    X(NotationVoice) \
+    X(NotationBeam) \
+    X(NotationTuplet) \
+    X(NotationTie) \
+    X(NotationAnnotations) \
     X(MenuSave) \
     X(MenuSaveAs) \
     X(MenuUndo) \

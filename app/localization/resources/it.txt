@@ -86,4 +86,39 @@ it {
     SummaryLoaded { "Caricato in memoria\nSorgente originale conservata: {0} byte" }
     SummaryImportNotes { "Note di importazione" }
     InvalidTextEncoding { "Codifica del testo non valida" }
+    ViewScore { "Partitura" }
+    ViewPart { "Partitura o parte visualizzata" }
+    ViewZoom { "Zoom" }
+    ViewZoomIn { "Ingrandisci" }
+    ViewZoomOut { "Riduci" }
+    ViewActualSize { "100%" }
+    ViewFitPage { "Adatta pagina" }
+    ViewFitWidth { "Adatta larghezza" }
+    ViewDiagnostics { "Diagnostica" }
+    ViewPage { "Pagina {0} di {1}" }
+    ViewAccessibility { "Pagine della partitura" }
+    LayoutBusy { "Preparazione della partitura…" }
+    LayoutPartial { "Visualizzazione parziale della notazione: consulta la diagnostica." }
+    LayoutReady { "Vista della partitura" }
+    LayoutInvalid { "Impossibile preparare la partitura." }
+    LayoutOmitted { "{0, plural, one {# elemento non supportato} other {# elementi non supportati}}: {1}." }
+    LayoutLocation { "Rigo {0}, battuta {1}." }
+    LayoutLimit { "La vista ha raggiunto il limite di risorse o tempo." }
+    LayoutMissingFont { "Manca il carattere di notazione richiesto: {0}." }
+    LayoutMissingGlyph { "Simbolo di notazione mancante: {0}." }
+    LayoutFontSubstitution { "Il carattere di notazione {0} viene visualizzato con Bravura." }
+    LayoutTextFontSubstitution { "Il carattere di testo {0} viene visualizzato con un carattere alternativo." }
+    LayoutReflow { "Alcune impostazioni importate di spaziatura o sistemi sono state ricalcolate." }
+    LayoutLegacyCoverage { "L’importazione del formato precedente potrebbe non conservare tutta la notazione originale." }
+    LayoutMoreDiagnostics { "Diagnostica aggiuntiva: {0}." }
+    NotationOther { "notazione non riconosciuta" }
+    NotationStaff { "notazione del rigo o voci della parte" }
+    NotationClef { "chiave" }
+    NotationKeyTime { "armatura o indicazione di tempo" }
+    NotationDuration { "durata scritta" }
+    NotationVoice { "voce o abbellimento" }
+    NotationBeam { "raggruppamento" }
+    NotationTuplet { "gruppo irregolare" }
+    NotationTie { "legatura di valore" }
+    NotationAnnotations { "annotazioni o incisione personalizzata" }
 }
