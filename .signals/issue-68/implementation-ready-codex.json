@@ -4,14 +4,80 @@
   "issueSessionId": "issue-68:904b16afccd77297ee8a897aa501f66a0128d2c5",
   "agent": "codex",
   "inputSetHash": "06e9b5a192810283d08c32825edde5ea82aff4176a25033a2f87244753452fdc",
-  "artifact": "plan-amendment-request",
-  "actionId": "779cb090-6f29-4e0d-bd43-e2ba797e13b5",
-  "scopeHash": "2e51b22367e7502b7704ceaac74e9fcd16d0fc285896341c097ebd610447f738",
-  "explanation": "The selected plan requires correct rest geometry from New documents and current-model layout, but its file map omitted the source of New's starter records. The focused production insertion/projection regression in tests/MusicDocumentTests.cpp fails with 'New score floating rest must use the middle staff line' (ctest --test-dir build/debug -R '^layout-core$' --output-on-failure --no-tests=error, exit 8). integration::create() currently omits dwRestOffset, wRestOffset, hRestOffset and otherRestOffset, so musx resolves those positions to zero instead of the ordinary middle-line position -4. Correcting the starter data preserves the current model as the authority and survives native save/reopen; special-casing zero positions in the renderer would incorrectly move legitimately positioned imported rests. Product work remains unfinished and unstaged; this request does not claim implementation readiness.",
-  "additionalPaths": [
-    {
-      "path": "app/document/import/MusxImport.cpp",
-      "reason": "Set the four ordinary rest-position defaults to -4 in integration::create()'s New-score staffSpec seed. This is the existing producer of the model/XML used by production rest insertion, native persistence and the layout query; the already-approved tests/MusicDocumentTests.cpp will verify the resulting rest positions and reopen behavior. No dependency changes or broader import redesign are requested."
-    }
-  ]
+  "artifact": "implementation-ready",
+  "implementationCommitSha": "78df664f87e1fe19fb3792239178a42b6ab28c0e",
+  "scopeHash": "476f7ad02ea29468e31744cb00401dde136893a24fac1d8e651eff74fd27676d",
+  "approvedPaths": [
+    ".github/workflows/core.yml",
+    "MacEditingTests.mm",
+    "README.md",
+    "THIRD-PARTY-NOTICES.md",
+    "app/CMakeLists.txt",
+    "app/document/CMakeLists.txt",
+    "app/document/MusicDocument.cpp",
+    "app/document/MusicDocument.h",
+    "app/document/ScoreView.h",
+    "app/document/import/MusxImport.cpp",
+    "app/document/import/MusxImport.h",
+    "app/document/import/ScoreView.cpp",
+    "app/layout/CMakeLists.txt",
+    "app/layout/DisplayList.h",
+    "app/layout/FontMetrics.h",
+    "app/layout/GlyphMapping.cpp",
+    "app/layout/GlyphMapping.h",
+    "app/layout/NotationLayout.cpp",
+    "app/layout/NotationLayout.h",
+    "app/layout/PageLayout.cpp",
+    "app/layout/PageLayout.h",
+    "app/layout/SystemLayout.cpp",
+    "app/layout/SystemLayout.h",
+    "app/localization/Localization.h",
+    "app/localization/resources/es.txt",
+    "app/localization/resources/it.txt",
+    "app/localization/resources/root.txt",
+    "app/macos/CMakeLists.txt",
+    "app/macos/CoreTextFontMetrics.h",
+    "app/macos/CoreTextFontMetrics.mm",
+    "app/macos/MusView.h",
+    "app/macos/MusView.mm",
+    "app/macos/MusicWindowController.h",
+    "app/macos/MusicWindowController.mm",
+    "cross_staffs.musx",
+    "denigma/tests/data/inputs/legacy-mus/F100-note.mus",
+    "docs/APP-STARTUP.md",
+    "docs/EDITING.md",
+    "docs/LAYOUT.md",
+    "docs/LOCALIZATION.md",
+    "docs/ROADMAP.md",
+    "docs/SETUP.md",
+    "docs/SOURCE-TREE.md",
+    "docs/editing/evidence.json",
+    "docs/layout/evidence.json",
+    "docs/source-tree/CROSSWALK.md",
+    "docs/source-tree/dependency-inventory.tsv",
+    "docs/source-tree/design.json",
+    "docs/source-tree/finale-crosswalk.tsv",
+    "tests/MacEditingTests.mm",
+    "tests/MusicDocumentTests.cpp",
+    "tuplets_nested.musx",
+    "zwei_gesange.musx"
+  ],
+  "checkProposal": {
+    "implementationCommitSha": "78df664f87e1fe19fb3792239178a42b6ab28c0e",
+    "commands": [
+      {
+        "name": "project-check-including-layout-core",
+        "argv": [
+          "sh",
+          "scripts/check.sh"
+        ]
+      }
+    ],
+    "entryPointPaths": [
+      "app/layout/CMakeLists.txt",
+      "tests/MusicDocumentTests.cpp",
+      ".github/workflows/core.yml"
+    ],
+    "description": "Run the existing documented project check to configure, build and run the CTest suite, including the new portable layout-core test group. This adds verification; it removes no required checks. Native desktop acceptance remains separately recorded in docs/layout/evidence.json."
+  }
 }
