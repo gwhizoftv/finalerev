@@ -86,4 +86,59 @@ it {
     SummaryLoaded { "Caricato in memoria\nSorgente originale conservata: {0} byte" }
     SummaryImportNotes { "Note di importazione" }
     InvalidTextEncoding { "Codifica del testo non valida" }
+
+    ViewPartScore { "Partitura" }
+    ViewPartAccessibility { "Partitura o parte visualizzata" }
+    ViewZoomIn { "Ingrandisci" }
+    ViewZoomOut { "Riduci" }
+    ViewZoomAccessibility { "Zoom" }
+    ViewZoomPercent { "{0, number, percent}" }
+    ViewFitPage { "Adatta alla pagina" }
+    ViewFitWidth { "Adatta alla larghezza" }
+    ViewDiagnostics { "Diagnostica" }
+    ScoreViewAccessibility { "Vista partitura, {0, plural, one {# pagina} other {# pagine}}" }
+    ViewStatusBuilding { "Impaginazione della partitura in corso…" }
+    ViewStatusPartial { "Parte della notazione non è visualizzata. Apri Diagnostica per i dettagli." }
+    ViewStatusFailed { "Impossibile visualizzare la partitura. Apri Diagnostica per i dettagli." }
+    DiagnosticsTitle { "Diagnostica della partitura" }
+    DiagnosticsNone { "Nessuna diagnostica." }
+    DiagnosticsMore { "{0, plural, one {# altra voce di diagnostica non è elencata} other {Altre # voci di diagnostica non sono elencate}}." }
+    DiagnosticsLocation { "Rigo {0}, misura {1}: {2}" }
+    DiagnosticsMeasure { "Misura {0}: {1}" }
+    LayoutUnsupported { "{0, plural, one {# elemento non visualizzato} other {# elementi non visualizzati}}: {1}" }
+    LayoutMissingMusicFont { "Il font musicale {0} non è installato. Installalo per visualizzare la notazione." }
+    LayoutMissingGlyph { "Il font musicale {0} non può disegnare {1}; al suo posto è mostrato un indicatore." }
+    LayoutFontNormalized { "Questa partitura usa il font musicale {0}; la notazione è disegnata con {1}." }
+    LayoutTextStyleUnsupported { "{0, plural, one {# testo usa} other {# testi usano}} uno stile mostrato come testo semplice." }
+    LayoutMissingTextFont { "Il font di testo {0} non è installato; il testo della partitura non è visualizzato." }
+    LayoutLimitExceeded { "La partitura è troppo grande per essere visualizzata entro i limiti supportati." }
+    LayoutDeadline { "L’impaginazione della partitura ha richiesto troppo tempo ed è stata interrotta." }
+    LayoutRecomputed { "Non è stato possibile usare l’impaginazione importata; le pagine sono state ricalcolate." }
+    LayoutOverfull { "{0, plural, one {# sistema è più largo} other {# sistemi sono più larghi}} della pagina; le relative misure non possono essere ristrette ulteriormente." }
+    LayoutFailed { "Impossibile calcolare l’impaginazione della partitura." }
+    LayoutLegacyCoverage { "L’importazione MUS legacy potrebbe non includere tutte le funzioni di notazione del file originale." }
+    LayoutInvalidPart { "La parte selezionata non è più disponibile." }
+    NotationGraceNotes { "abbellimenti" }
+    NotationCrossStaff { "note tra righi" }
+    NotationVoice2 { "note della voce 2" }
+    NotationPercussionTab { "righi di percussione o intavolatura" }
+    NotationClefs { "chiavi non supportate" }
+    NotationKeys { "armature di chiave non supportate" }
+    NotationMeters { "indicazioni di tempo non supportate" }
+    NotationDurations { "valori di nota non supportati" }
+    NotationTuplets { "gruppi irregolari non supportati" }
+    NotationBeams { "travature non supportate" }
+    NotationTies { "legature di valore non supportate" }
+    NotationBarlines { "stanghette non supportate" }
+    NotationRepeats { "ritornelli e finali" }
+    NotationArticulations { "articolazioni" }
+    NotationLyrics { "testi cantati" }
+    NotationChords { "sigle degli accordi" }
+    NotationExpressions { "espressioni" }
+    NotationSmartShapes { "legature di portamento, forcelle e altre forme intelligenti" }
+    NotationMeasureText { "testo e grafica di misura" }
+    NotationMultimeasureRests { "pause di più misure" }
+    NotationStaffGroups { "gruppi di righi e graffe" }
+    NotationNoteheads { "teste di nota personalizzate" }
+    NotationOther { "altra notazione" }
 }

@@ -14,8 +14,9 @@ read. Legacy input keeps its original bytes and available reader diagnostics;
 the reader does not provide original EnigmaXML for a legacy binary. Successful
 import is not a claim that every feature is understood. The UI presents that
 limit and the diagnostics. [Stage 4](EDITING.md) supplies the editing API, per-window
-Undo/Redo, native Save/Save As, automatic saving and recovery. The window still
-shows a summary; score drawing, interactive note entry and playback are future work.
+Undo/Redo, native Save/Save As, automatic saving and recovery. [Stage 5A](LAYOUT.md)
+draws the current score or a linked part; the former summary moved to the window's
+Diagnostics sheet. Interactive note entry, printing and playback are future work.
 
 ## Source boundaries
 
@@ -36,7 +37,9 @@ namespace remains `finalerev::integration`; this is a settled Stage 1 choice.
 - `app/macos/main.mm` owns the application entry point and `--inspect` path.
   `FinaleAppDelegate` handles lifecycle callbacks; `FCMacDocumentController`
   owns native panels and score-window controllers; `MusicWindowController`
-  displays the session summary and owns history/save/recovery state; `FinaleLaunchDialog` builds the welcome
+  hosts the score view, its layout requests and Diagnostics sheet, and owns
+  history/save/recovery state; `MusView` and `CoreTextFontMetrics` draw and
+  measure the portable `finalerev-layout` display list; `FinaleLaunchDialog` builds the welcome
   window; and `ApplicationMenus` builds the menus. Cancel creates no session.
   The document controller is an NSObject over the existing portable session,
   and `Info.plist.in` retains the bundle identity and document types.
@@ -63,10 +66,11 @@ namespace remains `finalerev::integration`; this is a settled Stage 1 choice.
 - `.github/workflows/core.yml` builds and tests the same core on Apple Clang
   and MSVC. The historical issue-46 manifest, harness and evidence are unchanged.
 
-`editing-core` is part of the ordinary headless CTest/CI filter. The local
+`editing-core` and `layout-core` are part of the ordinary headless CTest/CI filter. The local
 `FINALEREV_APPKIT_EDITING_TESTS=ON` option adds `mac-editing`, which opens disposable
-windows and exercises the real responder/save lifecycle; run it only during an
-attended desktop session. Automatic saving uses the selected `.fluidic` path
+windows and exercises the real responder/save lifecycle and score view; run it only during an
+attended desktop session. Score drawing requires the installed Bravura and
+Helvetica fonts; portable tests use controlled metrics and need no fonts. Automatic saving uses the selected `.fluidic` path
 after Save, or `~/Library/Application Support/Fluidic/Recovery/` beforehand.
 Recovery copies preserve unsaved state and are offered on the next launch.
 
@@ -83,7 +87,8 @@ chosen libraries. Extend this mapping as functionality is implemented.
 | `app/document/MusicDocument.{h,cpp}` | [MusicDocument.mm](source-files/063-MusicDocument.mm.md) | Partial: owns the in-memory score session and Open/New operations. Our class is portable C++; Finale's Objective-C++ document also has window, save, undo and printing methods. |
 | `app/macos/FinaleAppDelegate.{h,mm}` | [FinaleAppDelegate.mm](source-files/048-FinaleAppDelegate.mm.md) | Application launch, reopen and file-open callbacks. |
 | `app/macos/FCMacDocumentController.{h,mm}` | [FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md) | Open/New panels, error alerts and score-window ownership; NSObject over the portable session. |
-| `app/macos/MusicWindowController.{h,mm}` | [MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) | Read-only summary windows and their session lifetime. |
+| `app/macos/MusicWindowController.{h,mm}` | [MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) | Score windows, their view strip, layout publication and session lifetime. |
+| `app/macos/MusView.{h,mm}` | [MusView.mm](source-files/027-MusView.mm.md) | Partial: draws laid-out pages with zoom and fitting; pointer and key editing are Stage 5B. |
 | `app/macos/FinaleLaunchDialog.{h,mm}` | [FinaleLaunchDialog.cpp](source-files/471-FinaleLaunchDialog.cpp.md) | AppKit welcome window; our `.mm` replaces the corresponding role of Finale's portable dialog. |
 | `app/macos/ApplicationMenus.{h,mm}` | [MenuUtilities.cpp](source-files/055-MenuUtilities.cpp.md), [DOMENUCOMMAND.CPP](source-files/019-DOMENUCOMMAND.CPP.md) | App, File and Edit menus with native target/action dispatch. |
 | `app/macos/main.mm` | No direct counterpart | Bundle entry point and unchanged direct-binary inspection. |
@@ -180,7 +185,8 @@ keep broad suites, corpus runs, GUI automation, sanitizers, benchmarks and
 additional build matrices out of routine CI for now. Revisit that scope with
 the owner when the application has matured.
 
-CI explicitly selects `document-core` and the macOS `native-toolchain` test.
+CI explicitly selects `document-core`, `document-export`, `editing-core`,
+`layout-core` and the macOS `native-toolchain` test.
 New CTest groups do not automatically expand CI. Pull requests, pushes to
 `main`, and manual dispatch run the workflow; feature-branch pushes do not
 duplicate PR runs. New runs cancel superseded runs for the same ref.

@@ -138,6 +138,15 @@ Export tests read the licensed Denigma test inputs and references in the
 provisioned checkout. Owner-corpus tests read existing authorized score copies
 and write only temporary outputs. No score or font is committed or redistributed.
 
+## Issue 68 score view fonts
+
+The score view draws notation with an installed Bravura font (SIL Open Font
+License 1.1, Steinberg Media Technologies GmbH) and text with the installed
+system Helvetica face. Fluidic uses these fonts in place through Core Text and
+does not bundle, copy or redistribute them; installing Bravura is a user
+prerequisite. Finale fonts are not used for drawing. smufl-mapping's notices
+above cover the glyph-name tables used to select notation glyphs.
+
 ## Issue 66 editing and native save
 
 The production editor reconstructs immutable musxdom models through the same

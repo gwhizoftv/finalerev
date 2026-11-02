@@ -1,0 +1,539 @@
+{
+  "issue": 68,
+  "stage": "5A score layout and macOS score view",
+  "status": {
+    "local": "recorded below from the implementation working tree on the owner's host; the product commit is the one pinned by .signals/issue-68/implementation-ready-claude.json (parent df91814b980faf6241d4ac9578f1bac297642c0d)",
+    "ci": "not yet run: the GitHub workflow runs on pull requests and main; MSVC execution of layout-core is unverified until it does",
+    "coordinator": "not claimed; coordinator-owned checks are recorded by coord at the approved pin"
+  },
+  "sources": {
+    "dependencyPins": {
+      "denigma": "d76250e70c67a70a356182837f7e22b81b4f8deb",
+      "musx": "cfbc896e3375dda487266a43001b9a0a2c370bde",
+      "finale_mus_reader": "f4b1a33c668ca76cb9b3bd58cbbf9f5ff3eba167",
+      "smufl_mapping": "0d40955ab3d7acf7b171026d7fc15befd6d5b830"
+    },
+    "pinnedFixtures": {
+      "root": "${FINALEREV_DEPENDENCIES}/src/denigma/tests/data/inputs (Denigma pin, MIT; read in place, never copied)",
+      "sha256": {
+        "large_orchestra.musx": "0227d38721840f33be74df3eb22620210b104662f8547bb8ec8c8d7c82ada971",
+        "page_text.musx": "77baa8eac49af9050dbf4ae53907d2b3704d07c66cab33812fbbfc59bea7d706",
+        "piano3staff.musx": "052c7aab99d7cc17f13837cf06f8d99e35dae7821a90084e09a10c5939fe5ce9",
+        "totpages.musx": "446d294ab8d580bc07919fdeb988301fc9cd9933088da84b88ea2f01e7833d7b",
+        "transposition.musx": "ec756f5aba66cbc306d0b1450f4ce6e2a1ed81bf6032e34fd5c80c5f9e3e221b",
+        "notAscii-其れ.musx": "8b3af773c05ddc0189b9f1cf950d408d48ba6c6de51ae2f34a7f9028cca87722",
+        "legacy-mus/F100-note.mus": "305ee46cb1dec03c268d61def0424aca7c59d1af9d761f087edfacb5fd55bb6f"
+      }
+    },
+    "controlledFixture": {
+      "path": "$FINALEREV_WORK/issue-12/run-thki2svz/I12-tutorial-baseline.musx",
+      "sha256": "6414cb4aaf02fcd76e690db4828f08f60990a7c3bb807f3778cdab5f5df48e3b",
+      "provenance": "authorized 32-measure, three-staff issue-12 fixture (see docs/editing/evidence.json); not committed"
+    },
+    "ownerCorpus": {
+      "path": "$FINALEREV_WORK/issue-10/corpus/owner/*.musx",
+      "count": 7,
+      "privacy": "existing authorized copies; contents, names and hashes are not committed; results are labelled owner-1..owner-7"
+    }
+  },
+  "host": {
+    "model": "Mac14,13 (Apple M2 Max)",
+    "os": "macOS 26.4.1",
+    "compiler": "Apple clang 21.0.0 (clang-2100.1.1.101)",
+    "cmake": "4.4.4",
+    "fonts": [
+      {
+        "family": "Bravura",
+        "postScriptName": "Bravura",
+        "version": "Version 1.450",
+        "file": "/Library/Fonts/Bravura.otf",
+        "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+        "license": "SIL Open Font License 1.1 (embedded); used in place, not redistributed"
+      },
+      {
+        "family": "Helvetica",
+        "postScriptName": "Helvetica",
+        "version": "17.0d1e1",
+        "file": "/System/Library/Fonts/Helvetica.ttc",
+        "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+        "license": "macOS system font; used in place, not redistributed"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "Debug build and CTest",
+      "commands": [
+        "cmake --preset debug",
+        "cmake --build --preset debug --parallel 8",
+        "ctest --test-dir build/debug --output-on-failure"
+      ],
+      "result": "passed locally: native-toolchain, document-core, document-export, editing-core, layout-core, mac-editing (FINALEREV_APPKIT_EDITING_TESTS=ON cached in that build directory)"
+    },
+    {
+      "name": "layout-core",
+      "command": "build/debug/app/document/finalerev-document-tests --layout \"$FINALEREV_DEPENDENCIES/src/denigma/tests/data/inputs\"",
+      "result": "passed locally (Apple Clang, Debug); MSVC pending CI",
+      "metrics": "controlled in-test TestMetrics, no OS fonts"
+    },
+    {
+      "name": "mac-editing score view",
+      "command": "build/debug/app/macos/finalerev-mac-editing-tests",
+      "result": "passed locally (attended desktop session); real Core Text fonts above"
+    },
+    {
+      "name": "source tree",
+      "command": "python3 scripts/source_tree.py --write && python3 scripts/source_tree.py",
+      "result": "passed locally"
+    },
+    {
+      "name": "owner-corpus robustness",
+      "command": "finalerev-document-tests --layout-evidence INPUT OUT (Debug, assertions enabled) for each owner score and the controlled fixture",
+      "result": "all 8 inputs projected and laid out without assertion or crash; all honored their calculated pages and reported Partial with counted categories (most often smart shapes, articulations, expressions, cross-staff and grace notes)"
+    }
+  ],
+  "performance": {
+    "build": "RelWithDebInfo (-O2 -g -DNDEBUG), arm64, separate build/relwithdebinfo directory",
+    "why not the release preset": "at baseline the release preset fails to link: Denigma forces arm64;x86_64 for Release while the pinned ICU build is single-architecture; not changed in this issue",
+    "portableCommand": "for 21 runs: build/relwithdebinfo/app/document/finalerev-document-tests --layout-evidence INPUT OUT (controlled metrics; score part; run 0 cold, runs 1-20 warm)",
+    "nativeCommand": "FINALEREV_LAYOUT_TIMING_INPUTS=... FINALEREV_LAYOUT_TIMING=OUT.json build/relwithdebinfo/app/macos/finalerev-mac-editing-tests (Core Text metrics, MusView cacheDisplayInRect of every page; run 0 cold, 1-20 warm; fonts warm after the first score)",
+    "budgets": {
+      "controlledEndToEndP95Ms": 500,
+      "ownerEndToEndP95Ms": 2000,
+      "projectionP95Ms": 100,
+      "visibleRedrawP95Ms": 33
+    },
+    "milliseconds": {
+      "portable": {
+        "controlled-32m-3staff": {
+          "staves": 3,
+          "measures": 32,
+          "pages": 2,
+          "primitives": 1270,
+          "status": 1,
+          "projection": {
+            "p50": 3.06,
+            "p95": 3.17,
+            "max": 3.27
+          },
+          "layout": {
+            "p50": 0.49,
+            "p95": 0.53,
+            "max": 0.53
+          },
+          "coldProjection": 3.05,
+          "coldLayout": 0.49,
+          "projectionPlusLayoutP95": 3.66
+        },
+        "owner-1": {
+          "staves": 2,
+          "measures": 130,
+          "pages": 6,
+          "primitives": 7205,
+          "status": 1,
+          "projection": {
+            "p50": 43.23,
+            "p95": 44.77,
+            "max": 44.77
+          },
+          "layout": {
+            "p50": 2.5,
+            "p95": 2.79,
+            "max": 2.96
+          },
+          "coldProjection": 44.64,
+          "coldLayout": 2.71,
+          "projectionPlusLayoutP95": 47.56
+        },
+        "owner-2": {
+          "staves": 2,
+          "measures": 97,
+          "pages": 9,
+          "primitives": 7955,
+          "status": 1,
+          "projection": {
+            "p50": 52.98,
+            "p95": 54.65,
+            "max": 58.5
+          },
+          "layout": {
+            "p50": 2.75,
+            "p95": 2.91,
+            "max": 2.99
+          },
+          "coldProjection": 53.93,
+          "coldLayout": 2.89,
+          "projectionPlusLayoutP95": 57.39
+        },
+        "owner-3": {
+          "staves": 2,
+          "measures": 38,
+          "pages": 2,
+          "primitives": 1323,
+          "status": 1,
+          "projection": {
+            "p50": 5.56,
+            "p95": 5.72,
+            "max": 6.09
+          },
+          "layout": {
+            "p50": 0.52,
+            "p95": 0.56,
+            "max": 0.56
+          },
+          "coldProjection": 5.64,
+          "coldLayout": 0.49,
+          "projectionPlusLayoutP95": 6.24
+        },
+        "owner-4": {
+          "staves": 2,
+          "measures": 50,
+          "pages": 4,
+          "primitives": 3465,
+          "status": 1,
+          "projection": {
+            "p50": 9.82,
+            "p95": 10.16,
+            "max": 11.39
+          },
+          "layout": {
+            "p50": 1.26,
+            "p95": 1.31,
+            "max": 1.37
+          },
+          "coldProjection": 10.16,
+          "coldLayout": 1.33,
+          "projectionPlusLayoutP95": 11.46
+        },
+        "owner-5": {
+          "staves": 2,
+          "measures": 97,
+          "pages": 6,
+          "primitives": 7325,
+          "status": 1,
+          "projection": {
+            "p50": 25.31,
+            "p95": 25.6,
+            "max": 25.74
+          },
+          "layout": {
+            "p50": 2.31,
+            "p95": 2.5,
+            "max": 2.77
+          },
+          "coldProjection": 25.54,
+          "coldLayout": 2.36,
+          "projectionPlusLayoutP95": 28.13
+        },
+        "owner-6": {
+          "staves": 2,
+          "measures": 60,
+          "pages": 6,
+          "primitives": 5523,
+          "status": 1,
+          "projection": {
+            "p50": 16.99,
+            "p95": 17.28,
+            "max": 17.75
+          },
+          "layout": {
+            "p50": 2.0,
+            "p95": 2.07,
+            "max": 2.09
+          },
+          "coldProjection": 17.17,
+          "coldLayout": 1.97,
+          "projectionPlusLayoutP95": 19.3
+        },
+        "owner-7": {
+          "staves": 2,
+          "measures": 83,
+          "pages": 7,
+          "primitives": 7456,
+          "status": 1,
+          "projection": {
+            "p50": 26.26,
+            "p95": 26.55,
+            "max": 26.57
+          },
+          "layout": {
+            "p50": 2.61,
+            "p95": 2.74,
+            "max": 2.74
+          },
+          "coldProjection": 25.61,
+          "coldLayout": 2.61,
+          "projectionPlusLayoutP95": 29.19
+        },
+        "large_orchestra (pinned Denigma)": {
+          "staves": 47,
+          "measures": 31,
+          "pages": 3,
+          "primitives": 10353,
+          "status": 1,
+          "projection": {
+            "p50": 14.48,
+            "p95": 14.97,
+            "max": 15.09
+          },
+          "layout": {
+            "p50": 1.43,
+            "p95": 1.76,
+            "max": 1.79
+          },
+          "coldProjection": 14.55,
+          "coldLayout": 1.76,
+          "projectionPlusLayoutP95": 16.58
+        }
+      },
+      "native": {
+        "large_orchestra (pinned Denigma)": {
+          "pages": 3,
+          "primitives": 10353,
+          "status": 1,
+          "projection": {
+            "p50": 13.54,
+            "p95": 14.05,
+            "max": 14.39
+          },
+          "layout": {
+            "p50": 1.39,
+            "p95": 1.51,
+            "max": 1.6
+          },
+          "redrawAllPages": {
+            "p50": 6.8,
+            "p95": 7.27,
+            "max": 7.29
+          },
+          "endToEndP95": 22.91,
+          "cold": {
+            "projection": 14.18,
+            "layout": 5.2,
+            "redraw": 9.4
+          }
+        },
+        "owner-1": {
+          "pages": 6,
+          "primitives": 7205,
+          "status": 1,
+          "projection": {
+            "p50": 44.45,
+            "p95": 45.2,
+            "max": 45.77
+          },
+          "layout": {
+            "p50": 2.39,
+            "p95": 2.61,
+            "max": 2.77
+          },
+          "redrawAllPages": {
+            "p50": 7.05,
+            "p95": 7.7,
+            "max": 7.82
+          },
+          "endToEndP95": 54.79,
+          "cold": {
+            "projection": 44.07,
+            "layout": 2.67,
+            "redraw": 8.09
+          }
+        },
+        "owner-2": {
+          "pages": 9,
+          "primitives": 7955,
+          "status": 1,
+          "projection": {
+            "p50": 54.12,
+            "p95": 55.59,
+            "max": 55.74
+          },
+          "layout": {
+            "p50": 2.84,
+            "p95": 3.01,
+            "max": 3.05
+          },
+          "redrawAllPages": {
+            "p50": 9.16,
+            "p95": 9.56,
+            "max": 9.77
+          },
+          "endToEndP95": 67.59,
+          "cold": {
+            "projection": 54.04,
+            "layout": 2.82,
+            "redraw": 9.14
+          }
+        },
+        "owner-3": {
+          "pages": 2,
+          "primitives": 1323,
+          "status": 1,
+          "projection": {
+            "p50": 5.67,
+            "p95": 5.76,
+            "max": 5.78
+          },
+          "layout": {
+            "p50": 0.43,
+            "p95": 0.45,
+            "max": 0.48
+          },
+          "redrawAllPages": {
+            "p50": 1.57,
+            "p95": 1.62,
+            "max": 1.62
+          },
+          "endToEndP95": 7.8,
+          "cold": {
+            "projection": 5.78,
+            "layout": 0.55,
+            "redraw": 1.92
+          }
+        },
+        "owner-4": {
+          "pages": 4,
+          "primitives": 3465,
+          "status": 1,
+          "projection": {
+            "p50": 9.82,
+            "p95": 9.98,
+            "max": 10.09
+          },
+          "layout": {
+            "p50": 1.35,
+            "p95": 1.37,
+            "max": 1.4
+          },
+          "redrawAllPages": {
+            "p50": 4.0,
+            "p95": 4.14,
+            "max": 4.15
+          },
+          "endToEndP95": 15.38,
+          "cold": {
+            "projection": 9.96,
+            "layout": 1.43,
+            "redraw": 4.33
+          }
+        },
+        "owner-5": {
+          "pages": 6,
+          "primitives": 7325,
+          "status": 1,
+          "projection": {
+            "p50": 24.28,
+            "p95": 24.98,
+            "max": 25.78
+          },
+          "layout": {
+            "p50": 2.26,
+            "p95": 2.41,
+            "max": 2.58
+          },
+          "redrawAllPages": {
+            "p50": 6.65,
+            "p95": 6.87,
+            "max": 7.16
+          },
+          "endToEndP95": 34.44,
+          "cold": {
+            "projection": 26.2,
+            "layout": 2.56,
+            "redraw": 7.31
+          }
+        },
+        "owner-6": {
+          "pages": 6,
+          "primitives": 5523,
+          "status": 1,
+          "projection": {
+            "p50": 16.09,
+            "p95": 16.22,
+            "max": 16.25
+          },
+          "layout": {
+            "p50": 1.92,
+            "p95": 1.96,
+            "max": 1.96
+          },
+          "redrawAllPages": {
+            "p50": 5.71,
+            "p95": 5.86,
+            "max": 5.9
+          },
+          "endToEndP95": 24.04,
+          "cold": {
+            "projection": 16.46,
+            "layout": 2.13,
+            "redraw": 6.2
+          }
+        },
+        "owner-7": {
+          "pages": 7,
+          "primitives": 7456,
+          "status": 1,
+          "projection": {
+            "p50": 25.07,
+            "p95": 25.87,
+            "max": 26.56
+          },
+          "layout": {
+            "p50": 2.37,
+            "p95": 2.62,
+            "max": 2.75
+          },
+          "redrawAllPages": {
+            "p50": 7.2,
+            "p95": 8.49,
+            "max": 9.26
+          },
+          "endToEndP95": 36.74,
+          "cold": {
+            "projection": 25.05,
+            "layout": 2.39,
+            "redraw": 7.01
+          }
+        },
+        "controlled-32m-3staff": {
+          "pages": 2,
+          "primitives": 1270,
+          "status": 1,
+          "projection": {
+            "p50": 2.9,
+            "p95": 2.96,
+            "max": 2.98
+          },
+          "layout": {
+            "p50": 0.4,
+            "p95": 0.42,
+            "max": 0.43
+          },
+          "redrawAllPages": {
+            "p50": 1.41,
+            "p95": 1.47,
+            "max": 1.49
+          },
+          "endToEndP95": 4.82,
+          "cold": {
+            "projection": 2.96,
+            "layout": 0.51,
+            "redraw": 1.72
+          }
+        }
+      }
+    },
+    "assessment": "every measured input met every proposed budget: worst owner end-to-end p95 67.59 ms (projection 55.59 + layout 3.01 + redraw of all 9 pages 9.56); controlled fixture 4.82 ms. Redraw was measured for all pages, an upper bound for the visible page. Main-thread projection dominates; geometry runs on the window's serial queue.",
+    "notMeasured": [
+      "peak RSS",
+      "cold font activation before the process first resolves Bravura",
+      "interactive frame pacing while scrolling"
+    ]
+  },
+  "acceptanceGaps": [
+    "Controlled visual comparison with Finale 27 (semantic versus glyph/spacing tolerances in docs/LAYOUT.md) was not performed in this implementation action.",
+    "MSVC headless build and layout-core execution are unverified until CI or a Windows run.",
+    "Attended checks not yet performed: a second backing scale (Retina/non-Retina), Spanish and Italian view-strip layouts, keyboard focus and VoiceOver reading of the strip.",
+    "Ties are tested across a forced system break; a tie split across a page break and computed multi-page pagination have no separate layout-core case."
+  ]
+}

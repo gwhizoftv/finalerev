@@ -86,4 +86,59 @@ root {
     SummaryLoaded { "Loaded in memory\nOriginal source retained: {0} bytes" }
     SummaryImportNotes { "Import notes" }
     InvalidTextEncoding { "Invalid text encoding" }
+
+    ViewPartScore { "Score" }
+    ViewPartAccessibility { "Displayed score or part" }
+    ViewZoomIn { "Zoom In" }
+    ViewZoomOut { "Zoom Out" }
+    ViewZoomAccessibility { "Zoom" }
+    ViewZoomPercent { "{0, number, percent}" }
+    ViewFitPage { "Fit Page" }
+    ViewFitWidth { "Fit Width" }
+    ViewDiagnostics { "Diagnostics" }
+    ScoreViewAccessibility { "Score view, {0, plural, one {# page} other {# pages}}" }
+    ViewStatusBuilding { "Laying out the score…" }
+    ViewStatusPartial { "Some notation is not shown. Open Diagnostics for details." }
+    ViewStatusFailed { "The score cannot be displayed. Open Diagnostics for details." }
+    DiagnosticsTitle { "Score Diagnostics" }
+    DiagnosticsNone { "No diagnostics." }
+    DiagnosticsMore { "{0, plural, one {# more diagnostic is} other {# more diagnostics are}} not listed." }
+    DiagnosticsLocation { "Staff {0}, measure {1}: {2}" }
+    DiagnosticsMeasure { "Measure {0}: {1}" }
+    LayoutUnsupported { "{0, plural, one {# item} other {# items}} not shown: {1}" }
+    LayoutMissingMusicFont { "The music font {0} is not installed. Install it to display notation." }
+    LayoutMissingGlyph { "The music font {0} cannot draw {1}; a marker is shown instead." }
+    LayoutFontNormalized { "This score uses the music font {0}; notation is drawn with {1}." }
+    LayoutTextStyleUnsupported { "{0, plural, one {# text item uses} other {# text items use}} styling that is shown as plain text." }
+    LayoutMissingTextFont { "The text font {0} is not installed; score text is not shown." }
+    LayoutLimitExceeded { "The score is too large to display within the supported limits." }
+    LayoutDeadline { "Laying out the score took too long and was stopped." }
+    LayoutRecomputed { "The imported page layout could not be used; pages were computed instead." }
+    LayoutOverfull { "{0, plural, one {# system is} other {# systems are}} wider than the page; their measures cannot be narrowed further." }
+    LayoutFailed { "The score layout could not be computed." }
+    LayoutLegacyCoverage { "Legacy MUS import may not include every notation feature of the original file." }
+    LayoutInvalidPart { "The selected part is no longer available." }
+    NotationGraceNotes { "grace notes" }
+    NotationCrossStaff { "cross-staff notes" }
+    NotationVoice2 { "voice 2 notes" }
+    NotationPercussionTab { "percussion or tablature staves" }
+    NotationClefs { "unsupported clefs" }
+    NotationKeys { "unsupported key signatures" }
+    NotationMeters { "unsupported time signatures" }
+    NotationDurations { "unsupported note values" }
+    NotationTuplets { "unsupported tuplets" }
+    NotationBeams { "unsupported beams" }
+    NotationTies { "unsupported ties" }
+    NotationBarlines { "unsupported barlines" }
+    NotationRepeats { "repeats and endings" }
+    NotationArticulations { "articulations" }
+    NotationLyrics { "lyrics" }
+    NotationChords { "chord symbols" }
+    NotationExpressions { "expressions" }
+    NotationSmartShapes { "slurs, hairpins and other smart shapes" }
+    NotationMeasureText { "measure text and graphics" }
+    NotationMultimeasureRests { "multimeasure rests" }
+    NotationStaffGroups { "staff groups and brackets" }
+    NotationNoteheads { "custom noteheads" }
+    NotationOther { "other notation" }
 }

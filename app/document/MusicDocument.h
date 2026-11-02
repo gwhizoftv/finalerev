@@ -15,6 +15,7 @@ namespace finalerev {
 namespace integration { class Model; class EditTransaction; struct WorkingState; struct Control; }
 namespace editing { class UndoHistory; class Selection; }
 namespace saving { class SaveReceipt; class SaveAccess; }
+struct ScoreView;
 using EntryId = std::int32_t;
 using NoteId = std::uint16_t;
 struct DocumentToken { std::uint64_t serial{}; auto operator<=>(const DocumentToken&) const = default; };
@@ -114,11 +115,19 @@ public:
     Summary summary() const;
     // The returned bytes are a copy of one immutable published revision.
     std::string currentXml() const;
+    // The document title when this snapshot was taken.
+    const std::string& title() const { return title_; }
+    // Owned notation input for the score (0) or one linked part, built from this
+    // snapshot's revision and identity table. Closed sessions return Closed; an
+    // absent part returns Invalid. Unsupported notation is reported in the view.
+    Result<std::shared_ptr<const ScoreView>> scoreView(std::uint16_t part = 0) const;
 private:
     std::shared_ptr<const integration::WorkingState> state_;
     std::weak_ptr<integration::Control> control_;
     DocumentToken token_;
     std::uint64_t revision_{};
+    std::string title_;
+    bool new_{};
     friend class MusicDocument;
     friend class integration::EditTransaction;
     friend class editing::UndoHistory;

@@ -95,6 +95,60 @@ enum class Language { English, Spanish, Italian };
     X(SummaryNewDocument) \
     X(SummaryLoaded) \
     X(SummaryImportNotes) \
+    X(ViewPartScore) \
+    X(ViewPartAccessibility) \
+    X(ViewZoomIn) \
+    X(ViewZoomOut) \
+    X(ViewZoomAccessibility) \
+    X(ViewZoomPercent) \
+    X(ViewFitPage) \
+    X(ViewFitWidth) \
+    X(ViewDiagnostics) \
+    X(ScoreViewAccessibility) \
+    X(ViewStatusBuilding) \
+    X(ViewStatusPartial) \
+    X(ViewStatusFailed) \
+    X(DiagnosticsTitle) \
+    X(DiagnosticsNone) \
+    X(DiagnosticsMore) \
+    X(DiagnosticsLocation) \
+    X(DiagnosticsMeasure) \
+    X(LayoutUnsupported) \
+    X(LayoutMissingMusicFont) \
+    X(LayoutMissingGlyph) \
+    X(LayoutFontNormalized) \
+    X(LayoutTextStyleUnsupported) \
+    X(LayoutMissingTextFont) \
+    X(LayoutLimitExceeded) \
+    X(LayoutDeadline) \
+    X(LayoutRecomputed) \
+    X(LayoutOverfull) \
+    X(LayoutFailed) \
+    X(LayoutLegacyCoverage) \
+    X(LayoutInvalidPart) \
+    X(NotationGraceNotes) \
+    X(NotationCrossStaff) \
+    X(NotationVoice2) \
+    X(NotationPercussionTab) \
+    X(NotationClefs) \
+    X(NotationKeys) \
+    X(NotationMeters) \
+    X(NotationDurations) \
+    X(NotationTuplets) \
+    X(NotationBeams) \
+    X(NotationTies) \
+    X(NotationBarlines) \
+    X(NotationRepeats) \
+    X(NotationArticulations) \
+    X(NotationLyrics) \
+    X(NotationChords) \
+    X(NotationExpressions) \
+    X(NotationSmartShapes) \
+    X(NotationMeasureText) \
+    X(NotationMultimeasureRests) \
+    X(NotationStaffGroups) \
+    X(NotationNoteheads) \
+    X(NotationOther) \
     X(InvalidTextEncoding)
 
 enum class TextId {

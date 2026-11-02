@@ -86,4 +86,59 @@ es {
     SummaryLoaded { "Cargado en memoria\nFuente original conservada: {0} bytes" }
     SummaryImportNotes { "Notas de importación" }
     InvalidTextEncoding { "Codificación de texto no válida" }
+
+    ViewPartScore { "Partitura" }
+    ViewPartAccessibility { "Partitura o parte mostrada" }
+    ViewZoomIn { "Ampliar" }
+    ViewZoomOut { "Reducir" }
+    ViewZoomAccessibility { "Zoom" }
+    ViewZoomPercent { "{0, number, percent}" }
+    ViewFitPage { "Ajustar a la página" }
+    ViewFitWidth { "Ajustar al ancho" }
+    ViewDiagnostics { "Diagnóstico" }
+    ScoreViewAccessibility { "Vista de partitura, {0, plural, one {# página} other {# páginas}}" }
+    ViewStatusBuilding { "Maquetando la partitura…" }
+    ViewStatusPartial { "Parte de la notación no se muestra. Abre Diagnóstico para ver los detalles." }
+    ViewStatusFailed { "No se puede mostrar la partitura. Abre Diagnóstico para ver los detalles." }
+    DiagnosticsTitle { "Diagnóstico de la partitura" }
+    DiagnosticsNone { "No hay diagnósticos." }
+    DiagnosticsMore { "{0, plural, one {# diagnóstico más no aparece} other {# diagnósticos más no aparecen}} en la lista." }
+    DiagnosticsLocation { "Pentagrama {0}, compás {1}: {2}" }
+    DiagnosticsMeasure { "Compás {0}: {1}" }
+    LayoutUnsupported { "{0, plural, one {# elemento no se muestra} other {# elementos no se muestran}}: {1}" }
+    LayoutMissingMusicFont { "La fuente musical {0} no está instalada. Instálala para mostrar la notación." }
+    LayoutMissingGlyph { "La fuente musical {0} no puede dibujar {1}; se muestra un marcador en su lugar." }
+    LayoutFontNormalized { "Esta partitura usa la fuente musical {0}; la notación se dibuja con {1}." }
+    LayoutTextStyleUnsupported { "{0, plural, one {# texto usa} other {# textos usan}} un estilo que se muestra como texto sin formato." }
+    LayoutMissingTextFont { "La fuente de texto {0} no está instalada; no se muestra el texto de la partitura." }
+    LayoutLimitExceeded { "La partitura es demasiado grande para mostrarla dentro de los límites admitidos." }
+    LayoutDeadline { "La maquetación de la partitura tardó demasiado y se detuvo." }
+    LayoutRecomputed { "No se pudo usar la maquetación de páginas importada; las páginas se calcularon de nuevo." }
+    LayoutOverfull { "{0, plural, one {# sistema es más ancho} other {# sistemas son más anchos}} que la página; sus compases no se pueden estrechar más." }
+    LayoutFailed { "No se pudo calcular la maquetación de la partitura." }
+    LayoutLegacyCoverage { "Es posible que la importación MUS heredada no incluya todas las funciones de notación del archivo original." }
+    LayoutInvalidPart { "La parte seleccionada ya no está disponible." }
+    NotationGraceNotes { "notas de adorno" }
+    NotationCrossStaff { "notas entre pentagramas" }
+    NotationVoice2 { "notas de la voz 2" }
+    NotationPercussionTab { "pentagramas de percusión o tablatura" }
+    NotationClefs { "claves no admitidas" }
+    NotationKeys { "armaduras no admitidas" }
+    NotationMeters { "indicaciones de compás no admitidas" }
+    NotationDurations { "valores de nota no admitidos" }
+    NotationTuplets { "grupos irregulares no admitidos" }
+    NotationBeams { "barras de agrupación no admitidas" }
+    NotationTies { "ligaduras de prolongación no admitidas" }
+    NotationBarlines { "barras de compás no admitidas" }
+    NotationRepeats { "repeticiones y finales" }
+    NotationArticulations { "articulaciones" }
+    NotationLyrics { "letras" }
+    NotationChords { "cifrados de acordes" }
+    NotationExpressions { "expresiones" }
+    NotationSmartShapes { "ligaduras de expresión, reguladores y otras formas inteligentes" }
+    NotationMeasureText { "texto y gráficos de compás" }
+    NotationMultimeasureRests { "silencios de varios compases" }
+    NotationStaffGroups { "grupos de pentagramas y corchetes" }
+    NotationNoteheads { "cabezas de nota personalizadas" }
+    NotationOther { "otra notación" }
 }

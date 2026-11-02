@@ -558,7 +558,7 @@ musx@cfbc896e3375:src/musx/dom/Options.h	musx	src/musx/dom/Options.h	blob	public
 musx@cfbc896e3375:src/musx/dom/Ossia.cpp	musx	src/musx/dom/Ossia.cpp	blob	library-source	dependency-implementation	transitive		implementation
 musx@cfbc896e3375:src/musx/dom/Ossia.h	musx	src/musx/dom/Ossia.h	blob	public-header	dependency-api	transitive		public-api
 musx@cfbc896e3375:src/musx/dom/Others.cpp	musx	src/musx/dom/Others.cpp	blob	library-source	dependency-implementation	transitive		implementation
-musx@cfbc896e3375:src/musx/dom/Others.h	musx	src/musx/dom/Others.h	blob	public-header	dependency-api	proposed	finalerev-layout	public-api
+musx@cfbc896e3375:src/musx/dom/Others.h	musx	src/musx/dom/Others.h	blob	public-header	dependency-api	current	finalerev-layout	public-api
 musx@cfbc896e3375:src/musx/dom/PercussionNoteType.cpp	musx	src/musx/dom/PercussionNoteType.cpp	blob	library-source	dependency-implementation	transitive		implementation
 musx@cfbc896e3375:src/musx/dom/PercussionNoteType.h	musx	src/musx/dom/PercussionNoteType.h	blob	public-header	dependency-api	transitive		public-api
 musx@cfbc896e3375:src/musx/dom/Playback.h	musx	src/musx/dom/Playback.h	blob	public-header	dependency-api	transitive		public-api
@@ -3460,7 +3460,7 @@ smufl_mapping@0d40955ab3d7:src/detail/legacy/sonata_legacy_map.h	smufl_mapping	s
 smufl_mapping@0d40955ab3d7:src/detail/legacy/tamburo_legacy_map.h	smufl_mapping	src/detail/legacy/tamburo_legacy_map.h	blob	generated	dependency-implementation	transitive		generated-maps
 smufl_mapping@0d40955ab3d7:src/detail/smufl_fonts.h	smufl_mapping	src/detail/smufl_fonts.h	blob	generated	dependency-implementation	transitive		generated-maps
 smufl_mapping@0d40955ab3d7:src/smufl_mapping.cpp	smufl_mapping	src/smufl_mapping.cpp	blob	library-source	dependency-implementation	transitive		implementation
-smufl_mapping@0d40955ab3d7:src/smufl_mapping.h	smufl_mapping	src/smufl_mapping.h	blob	public-header	dependency-api	proposed	finalerev-layout	public-api
+smufl_mapping@0d40955ab3d7:src/smufl_mapping.h	smufl_mapping	src/smufl_mapping.h	blob	public-header	dependency-api	current	finalerev-layout	public-api
 smufl_mapping@0d40955ab3d7:tests/CMakeLists.txt	smufl_mapping	tests/CMakeLists.txt	blob	build	dependency-support	none		build
 smufl_mapping@0d40955ab3d7:tests/data/font_key_vectors.json	smufl_mapping	tests/data/font_key_vectors.json	blob	test-data	dependency-support	none		test-data
 smufl_mapping@0d40955ab3d7:tests/data/legacy_duplicate_codepoints_array.json	smufl_mapping	tests/data/legacy_duplicate_codepoints_array.json	blob	test-data	dependency-support	none		test-data

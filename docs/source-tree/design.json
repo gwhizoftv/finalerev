@@ -41,7 +41,7 @@
         "zlib",
         "nlohmann_json"
       ],
-      "responsibility": "Immutable published musical states, import/reconstruction, bounded preservation/native save and current-state portable exports; open-document registry remains proposed."
+      "responsibility": "Immutable published musical states, import/reconstruction, bounded preservation/native save and current-state portable exports, owned score-view projections; open-document registry remains proposed."
     },
     {
       "name": "finalerev-editing",
@@ -60,15 +60,14 @@
       "folder": "app/layout",
       "kind": "static-library",
       "platform": "portable",
-      "status": "proposed",
+      "status": "existing",
       "dependsOn": [
         "finalerev-document"
       ],
       "external": [
-        "musx",
         "smufl_mapping"
       ],
-      "responsibility": "Engraving: spacing, systems, pages, positioned-glyph display list, hit regions, glyph mapping and the font-metrics interface that platforms implement."
+      "responsibility": "Engraving: exact onset columns, system fitting, honored or computed pages, positioned-glyph display list with identities and hit regions, glyph mapping over smufl_mapping and the font-metrics interface that platforms implement; whole-part layout from an owned ScoreView."
     },
     {
       "name": "finalerev-playback",
@@ -104,7 +103,7 @@
         "CoreGraphics",
         "AVFAudio"
       ],
-      "responsibility": "Native lifecycle, document/summary/welcome windows, menus, per-window editing history and native save/autosave/recovery; layout, feature dialogs and playback remain proposed."
+      "responsibility": "Native lifecycle, welcome windows, menus, per-window editing history, native save/autosave/recovery and the score view (MusView, Core Text metrics, serial layout publication); feature dialogs, printing and playback remain proposed."
     },
     {
       "name": "Fluidic",
@@ -337,6 +336,44 @@
         "musx",
         "finale_mus_reader",
         "pugixml"
+      ],
+      "confidence": "high",
+      "questions": []
+    },
+    {
+      "path": "app/document/ScoreView.h",
+      "target": "finalerev-document",
+      "status": "existing",
+      "platform": "portable",
+      "implementation": "app",
+      "responsibility": "Owned, immutable notation input copied from one snapshot for one score or linked part: staves, measures, cells, identities, imported page geometry, page text and coverage diagnostics.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "entryPoints": [
+        "finalerev::ScoreView"
+      ],
+      "dependsOn": [
+        "app/document/MusicDocument.h"
+      ],
+      "confidence": "high",
+      "questions": []
+    },
+    {
+      "path": "app/document/import/ScoreView.cpp",
+      "target": "finalerev-document",
+      "status": "existing",
+      "platform": "portable",
+      "implementation": "adapter",
+      "responsibility": "Model::scoreView projection over the immutable musxdom model under one musxdom lock; identities from the snapshot's incarnation table and an unsupported-notation inventory.",
+      "finaleRefs": [],
+      "dependencyRefs": [
+        "musx@cfbc896e3375:src/musx/musx.h"
+      ],
+      "entryPoints": [],
+      "dependsOn": [
+        "app/document/ScoreView.h",
+        "app/document/import/MusxImport.h",
+        "musx"
       ],
       "confidence": "high",
       "questions": []
@@ -645,10 +682,10 @@
     {
       "path": "app/layout/CMakeLists.txt",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "build",
-      "responsibility": "Declares finalerev-layout; links finalerev-document, musx and smufl_mapping.",
+      "responsibility": "Declares finalerev-layout; links finalerev-document and smufl_mapping and registers layout-core on the document test executable.",
       "finaleRefs": [],
       "dependencyRefs": [],
       "entryPoints": [],
@@ -659,10 +696,10 @@
     {
       "path": "app/layout/PageLayout.h",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Pages, margins and system placement for score and parts.",
+      "responsibility": "Public build/requestKey/matches/describe API, limits, deadline and cancellation; honored or computed pages for score and parts.",
       "finaleRefs": [
         "finale:range:482:EPageMgr.cpp",
         "finale:range:547:pagespec.cpp"
@@ -684,10 +721,10 @@
     {
       "path": "app/layout/PageLayout.cpp",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Page layout implementation.",
+      "responsibility": "Page and system placement, ties across systems, page text, fonts, diagnostics and the complete publication key.",
       "finaleRefs": [
         "finale:range:482:EPageMgr.cpp"
       ],
@@ -702,10 +739,10 @@
     {
       "path": "app/layout/SystemLayout.h",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Fitting measures into systems and music spacing within a system.",
+      "responsibility": "Rational onset columns shared by every staff, minimum and preferred measure widths, justification and computed system breaks.",
       "finaleRefs": [
         "finale:range:493:FitSystems.cpp",
         "finale:range:412:MusicSpacingOptions.cpp"
@@ -723,7 +760,7 @@
     {
       "path": "app/layout/SystemLayout.cpp",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "app",
       "responsibility": "System fitting and spacing implementation.",
@@ -741,10 +778,10 @@
     {
       "path": "app/layout/NotationLayout.h",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Placement of staves, entries, beams, ties, tuplets, expressions and shapes into the display list.",
+      "responsibility": "Placement of clefs, keys, times, notes, rests, accidentals, ledger lines, dots, stems, flags, beams, tuplets, ties and barlines into the display list.",
       "finaleRefs": [
         "finale:range:410:DRAWSTAV.CPP"
       ],
@@ -761,10 +798,10 @@
     {
       "path": "app/layout/NotationLayout.cpp",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Notation placement implementation.",
+      "responsibility": "Notation placement implementation, including computed accidental state.",
       "finaleRefs": [
         "finale:range:410:DRAWSTAV.CPP"
       ],
@@ -779,10 +816,10 @@
     {
       "path": "app/layout/DisplayList.h",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Portable positioned glyphs, lines, curves and text runs in page coordinates; the only thing platform drawing consumes.",
+      "responsibility": "Portable positioned glyphs, text, lines, beam polygons, tie curves and markers in page coordinates, with ink bounds, musical identities and hit regions; the only thing platform drawing consumes.",
       "finaleRefs": [
         "finale:range:460:PLROTS.CPP"
       ],
@@ -833,10 +870,10 @@
     {
       "path": "app/layout/FontMetrics.h",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Interface for glyph and text metrics; implemented by each platform library (or a portable FreeType provider) under controlled font inputs.",
+      "responsibility": "Interface for exact-face resolution, glyph ink metrics and shaped text; implemented by each platform library and by the controlled test provider.",
       "finaleRefs": [
         "finale:range:409:EFontManager.cpp",
         "finale:range:146:EFONT.CPP"
@@ -854,10 +891,10 @@
     {
       "path": "app/layout/GlyphMapping.h",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "adapter",
-      "responsibility": "Maps Finale legacy music-font characters and SMuFL names to glyphs for layout.",
+      "responsibility": "Semantic notation symbols mapped to SMuFL names and codepoints through smufl_mapping; imported music-font identification and legacy remapping.",
       "finaleRefs": [
         "finale:range:181:RealizedInstalledFontSMuFL.cpp"
       ],
@@ -874,10 +911,10 @@
     {
       "path": "app/layout/GlyphMapping.cpp",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "adapter",
-      "responsibility": "Glyph mapping adapter implementation.",
+      "responsibility": "Glyph mapping adapter implementation over smufl_mapping.",
       "finaleRefs": [],
       "dependencyRefs": [],
       "entryPoints": [],
@@ -1332,10 +1369,10 @@
     {
       "path": "app/macos/MusView.h",
       "target": "finalerev-macos-ui",
-      "status": "proposed",
+      "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Score view interface: scrolling, zoom, input events.",
+      "responsibility": "Score view interface: immutable pages, zoom, fitting and view/page coordinate conversion.",
       "finaleRefs": [
         "finale:range:027:MusView.mm"
       ],
@@ -1352,10 +1389,10 @@
     {
       "path": "app/macos/MusView.mm",
       "target": "finalerev-macos-ui",
-      "status": "proposed",
+      "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Draws the layout display list with Core Graphics/Core Text and turns pointer and key events into hit tests and edit commands.",
+      "responsibility": "Draws the layout display list with Core Graphics and Core Text; scrolling, zoom and fitting without musical state. Pointer and key input belong to Stage 5B.",
       "finaleRefs": [
         "finale:range:027:MusView.mm",
         "finale:range:066:HardwareRoutines.mm"
@@ -1364,8 +1401,7 @@
       "entryPoints": [],
       "dependsOn": [
         "app/layout/DisplayList.h",
-        "app/layout/HitTesting.h",
-        "app/editing/Selection.h"
+        "app/macos/CoreTextFontMetrics.h"
       ],
       "confidence": "medium",
       "questions": []
@@ -1373,10 +1409,10 @@
     {
       "path": "app/macos/CoreTextFontMetrics.h",
       "target": "finalerev-macos-ui",
-      "status": "proposed",
+      "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Core Text implementation of layout/FontMetrics.",
+      "responsibility": "Core Text implementation of layout/FontMetrics with exact-face checks and retained drawing fonts.",
       "finaleRefs": [],
       "dependencyRefs": [],
       "entryPoints": [],
@@ -1390,7 +1426,7 @@
     {
       "path": "app/macos/CoreTextFontMetrics.mm",
       "target": "finalerev-macos-ui",
-      "status": "proposed",
+      "status": "existing",
       "platform": "macos",
       "implementation": "app",
       "responsibility": "Font metrics implementation.",
@@ -2340,6 +2376,142 @@
       ],
       "change": "implemented for Stage 4 production editing/persistence in issue 66",
       "stage": 0
+    },
+    {
+      "path": "app/document/ScoreView.h",
+      "proposed": [
+        "app/document/ScoreView.h"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/document/import/ScoreView.cpp",
+      "proposed": [
+        "app/document/import/ScoreView.cpp"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/CMakeLists.txt",
+      "proposed": [
+        "app/layout/CMakeLists.txt"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/PageLayout.h",
+      "proposed": [
+        "app/layout/PageLayout.h"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/PageLayout.cpp",
+      "proposed": [
+        "app/layout/PageLayout.cpp"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/SystemLayout.h",
+      "proposed": [
+        "app/layout/SystemLayout.h"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/SystemLayout.cpp",
+      "proposed": [
+        "app/layout/SystemLayout.cpp"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/NotationLayout.h",
+      "proposed": [
+        "app/layout/NotationLayout.h"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/NotationLayout.cpp",
+      "proposed": [
+        "app/layout/NotationLayout.cpp"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/DisplayList.h",
+      "proposed": [
+        "app/layout/DisplayList.h"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/FontMetrics.h",
+      "proposed": [
+        "app/layout/FontMetrics.h"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/GlyphMapping.h",
+      "proposed": [
+        "app/layout/GlyphMapping.h"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/macos/MusView.h",
+      "proposed": [
+        "app/macos/MusView.h"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/macos/MusView.mm",
+      "proposed": [
+        "app/macos/MusView.mm"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/macos/CoreTextFontMetrics.h",
+      "proposed": [
+        "app/macos/CoreTextFontMetrics.h"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/macos/CoreTextFontMetrics.mm",
+      "proposed": [
+        "app/macos/CoreTextFontMetrics.mm"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/GlyphMapping.cpp",
+      "proposed": [
+        "app/layout/GlyphMapping.cpp"
+      ],
+      "change": "implemented for Stage 5A score layout and view in issue 68",
+      "stage": 0
     }
   ],
   "migration": [
@@ -2366,7 +2538,7 @@
     {
       "stage": 5,
       "kind": "new implementation",
-      "summary": "Layout display list, page/system/notation layout, glyph mapping over smufl_mapping, FontMetrics, then MusView drawing and printing on macOS."
+      "summary": "Stage 5A implemented in issue 68: owned ScoreView projection, display list, page/system/notation layout, smufl_mapping glyph mapping, FontMetrics, Core Text metrics and the macOS MusView with serial layout publication. Selection and editing interaction (5B, issue 69) and printing/PDF (5C, issue 70) remain."
     },
     {
       "stage": 6,

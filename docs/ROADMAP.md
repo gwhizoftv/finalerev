@@ -96,7 +96,7 @@ not require an API rename.
 | 2 | component extraction | **Implemented in issue 60.** Extract `FinaleAppDelegate`, `FCMacDocumentController`, `MusicWindowController`, `FinaleLaunchDialog` and `ApplicationMenus` into `finalerev-macos-ui`; the Fluidic bundle keeps `main.mm`, including the unchanged `--inspect` path. Behavior and CI scope are unchanged. |
 | 3 | dependency reuse | **Implemented in issue 64.** Portable `document/export/ScoreExport` over Denigma's MusicXML, MNX, MuseScore style sheet (`.mss`) and Finale Shape Designer SVG converters, with input routing, multiple outputs, options, diagnostics and a protected directory writer. Native Export UI is a follow-up. |
 | 4 | new implementation | Implemented in issue 66: `EditCommand`, `UndoHistory`, `Selection`, `NoteEntry`, validated document reconstruction, native persistence, bounded MUSX copies and AppKit save/recovery. See [EDITING](EDITING.md) for the support boundary and recorded acceptance. |
-| 5 | new implementation | Pending: display list, page/system/notation layout, smufl_mapping glyph mapping and `FontMetrics`, then macOS `MusView` drawing and printing. |
+| 5 | new implementation | 5A implemented in issue 68: owned `ScoreView` projection, display list, page/system/notation layout, smufl_mapping glyph mapping, `FontMetrics` and the macOS `MusView`; see [LAYOUT](LAYOUT.md). Pending: visual selection and note entry (5B, issue 69) and printing/PDF (5C, issue 70). |
 | 6 | new implementation | Pending: playback timeline, repeat traversal and settings, then the macOS Audio Unit backend. |
 | 7 | new implementation | Pending: Windows UI library and `FluidicWin` after the Windows framework decision. |
 

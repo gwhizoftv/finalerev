@@ -3,6 +3,7 @@
 #include "save/MusxArchive.h"
 #include "save/XmlPatch.h"
 #include "save/DocumentSave.h"
+#include "ScoreView.h"
 #include <nlohmann/json.hpp>
 #include <algorithm>
 #include <fstream>
@@ -133,10 +134,21 @@ DocumentSnapshot MusicDocument::snapshot() const {
         snapshot.state_=std::atomic_load(&state_);
         if (revision==revision_.load()) { snapshot.revision_=revision/2; break; }
     }
-    snapshot.control_ = control_; snapshot.token_ = token(); return snapshot;
+    snapshot.control_ = control_; snapshot.token_ = token(); snapshot.title_ = title_; snapshot.new_ = new_; return snapshot;
 }
 Summary DocumentSnapshot::summary() const { return state_ ? state_->summary : Summary{}; }
 std::string DocumentSnapshot::currentXml() const { return state_ ? state_->xml : std::string{}; }
+Result<std::shared_ptr<const ScoreView>> DocumentSnapshot::scoreView(std::uint16_t part) const {
+    auto control = control_.lock();
+    if (!state_ || !control || !control->alive || token_ != control->token)
+        return std::unexpected(editError(EditErrorCode::Closed));
+    ScoreView seed;
+    seed.token = token_; seed.revision = revision_; seed.title = title_;
+    seed.newDocument = new_; seed.legacy = state_->xml.empty();
+    try { return std::shared_ptr<const ScoreView>(state_->model->scoreView(part, state_->incarnations, std::move(seed))); }
+    catch (const std::out_of_range& e) { return std::unexpected(editError(EditErrorCode::Invalid, e.what())); }
+    catch (const std::exception& e) { return std::unexpected(editError(EditErrorCode::Dependency, e.what())); }
+}
 Result<std::vector<EntryView>> DocumentSnapshot::entries(MusicalContext c) const {
     auto control = control_.lock();
     if (!state_ || !control || !control->alive || token_ != control->token)

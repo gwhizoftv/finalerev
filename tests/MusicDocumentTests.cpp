@@ -6,6 +6,8 @@
 #include "save/XmlPatch.h"
 #include "Localization.h"
 #include "export/ScoreExport.h"
+#include "ScoreView.h"
+#include "PageLayout.h"
 #include <pugixml.hpp>
 #include <nlohmann/json.hpp>
 #include <score_encoder/score_encoder.h>
@@ -17,6 +19,7 @@
 #include <algorithm>
 #include <array>
 #include <chrono>
+#include <cmath>
 #include <fstream>
 #include <functional>
 #include <future>
@@ -1073,12 +1076,429 @@ static void editingGate(const fs::path& input,const fs::path& output) {
     std::ofstream(output/"report.json")<<report.dump(2)<<'\n';
     std::cout<<"PASS: application gate outputs; Finale acceptance remains not-run\n";
 }
+namespace lay = finalerev::layout;
+// Deterministic, platform-free font metrics for portable layout tests. Every
+// glyph has a fixed em box; text advances half an em per code point. Switches
+// simulate a missing face, missing glyphs and nonfinite metrics.
+class TestMetrics final : public lay::FontMetrics {
+public:
+    bool music = true, text = true, nonfinite = false;
+    std::string version = "test-1";
+    std::set<char32_t> missing;
+    std::optional<lay::ResolvedFont> resolve(const lay::FontRequest& request) const override {
+        if (request.role == lay::FontRole::Music ? !music : !text) return std::nullopt;
+        return lay::ResolvedFont{request.family, request.family + "-Test", version, request.role};
+    }
+    std::optional<lay::GlyphMetrics> glyph(const lay::ResolvedFont&, char32_t codepoint) const override {
+        if (missing.contains(codepoint)) return std::nullopt;
+        if (nonfinite && codepoint == 0xE262) return lay::GlyphMetrics{codepoint, std::nan(""), {0, -0.1, 0.25, 0.1}}; // accidentalSharp
+        const bool clef = codepoint >= 0xE050 && codepoint <= 0xE07F;
+        return lay::GlyphMetrics{codepoint, clef ? 0.65 : 0.3, clef ? lay::Rect{0, -0.6, 0.65, 0.4} : lay::Rect{0, -0.125, 0.3, 0.125}};
+    }
+    std::optional<lay::ShapedRun> shape(const lay::ResolvedFont&, std::string_view utf8) const override {
+        lay::ShapedRun run;
+        for (unsigned char c : utf8) if ((c & 0xC0) != 0x80) { run.glyphs.push_back({c, run.advance}); run.advance += 0.5; }
+        run.ascent = 0.75; run.descent = 0.25;
+        return run;
+    }
+};
+static std::shared_ptr<const lay::DisplayList> layoutOf(const finalerev::DocumentSnapshot& snapshot, const lay::FontMetrics& metrics,
+    std::uint16_t part = 0, const lay::LayoutOptions& options = {}) {
+    auto view = take(snapshot.scoreView(part));
+    return take(lay::build(*view, metrics, options));
+}
+template<class T> static std::vector<const T*> primitives(const lay::DisplayList& list) {
+    std::vector<const T*> result;
+    for (const auto& page : list.pages)
+        for (const auto& command : page.commands)
+            if (const auto* item = std::get_if<T>(&command.primitive)) result.push_back(item);
+    return result;
+}
+static std::size_t glyphCount(const lay::DisplayList& list, std::string_view name) {
+    auto glyphs = primitives<lay::Glyph>(list);
+    return static_cast<std::size_t>(std::count_if(glyphs.begin(), glyphs.end(), [&](const auto* g) { return g->name == name; }));
+}
+static std::size_t kindCount(const lay::DisplayList& list, lay::ElementKind kind) {
+    std::size_t count = 0;
+    for (const auto& page : list.pages)
+        for (const auto& command : page.commands)
+            if (command.region >= 0 && page.regions[command.region].source.kind == kind) ++count;
+    return count;
+}
+static bool hasDiagnostic(const lay::DisplayList& list, finalerev::localization::TextId text,
+    std::optional<finalerev::localization::TextId> category = std::nullopt) {
+    return std::any_of(list.diagnostics.begin(), list.diagnostics.end(), [&](const auto& d) {
+        return d.text == text && (!category || d.category == category);
+    });
+}
+// Every command's hit region shares its ink, every pick rectangle contains it,
+// and every command lies within its page.
+static void wellFormed(const lay::DisplayList& list) {
+    for (const auto& page : list.pages) {
+        for (const auto& command : page.commands) {
+            require(!command.ink.empty() || std::holds_alternative<lay::Text>(command.primitive), "Command without ink bounds");
+            if (command.region < 0) continue;
+            require(command.region < static_cast<std::int32_t>(page.regions.size()), "Dangling hit region");
+            const auto& region = page.regions[command.region];
+            require(region.ink == command.ink && region.pick.contains(region.ink), "Hit region ink/pick mismatch");
+            require(!region.source.editable || region.source.entryHandle || region.source.noteHandle, "Editable region without a handle");
+        }
+    }
+}
+// Opt-in evidence: semantic geometry, diagnostics, counts and timings from the
+// production projection and layout with controlled metrics (never native fonts).
+static void layoutEvidence(const fs::path& input, const fs::path& output) {
+    using clock = std::chrono::steady_clock;
+    require(fs::is_directory(output), "Evidence output directory must exist");
+    TestMetrics metrics;
+    const auto before = read(input);
+    auto started = clock::now();
+    auto doc = MusicDocument::open(input);
+    const double openMs = std::chrono::duration<double, std::milli>(clock::now() - started).count();
+    const auto inputName = input.filename().u8string();
+    nlohmann::json evidence{{"input", std::string(inputName.begin(), inputName.end())}, {"bytes", before.size()}, {"metrics", "controlled TestMetrics, not native fonts"},
+        {"openMilliseconds", openMs}, {"parts", nlohmann::json::array()}};
+    const auto snapshot = doc->snapshot();
+    auto score = take(snapshot.scoreView(0));
+    for (const auto& part : score->parts) {
+        started = clock::now();
+        auto view = take(snapshot.scoreView(part.id));
+        const double projectionMs = std::chrono::duration<double, std::milli>(clock::now() - started).count();
+        started = clock::now();
+        auto list = take(lay::build(*view, metrics));
+        const double layoutMs = std::chrono::duration<double, std::milli>(clock::now() - started).count();
+        nlohmann::json pages = nlohmann::json::array();
+        for (const auto& page : list->pages) {
+            nlohmann::json systems = nlohmann::json::array();
+            for (const auto& system : page.systems)
+                systems.push_back({{"firstMeasure", system.measures.front().measure}, {"lastMeasure", system.measures.back().measure},
+                    {"staves", system.staves.size()}, {"top", system.bounds.top}, {"bottom", system.bounds.bottom}});
+            pages.push_back({{"number", page.number}, {"width", page.width}, {"height", page.height}, {"systems", systems},
+                {"commands", page.commands.size()}, {"regions", page.regions.size()}});
+        }
+        std::map<std::string, int> kindCounts;
+        for (const auto& page : list->pages)
+            for (const auto& region : page.regions) ++kindCounts[std::to_string(static_cast<int>(region.source.kind))];
+        nlohmann::json kinds = kindCounts;
+        nlohmann::json diagnostics = nlohmann::json::array();
+        for (const auto& d : list->diagnostics) diagnostics.push_back(lay::describe(d));
+        evidence["parts"].push_back({{"part", part.id}, {"name", part.name}, {"status", static_cast<int>(list->status)},
+            {"honoredLayout", !view->systems.empty()}, {"staves", view->staves.size()}, {"measures", view->measures.size()},
+            {"projectionMilliseconds", projectionMs}, {"layoutMilliseconds", layoutMs}, {"primitives", list->primitives},
+            {"pages", pages}, {"regionKinds", kinds}, {"diagnostics", diagnostics}, {"omittedDiagnostics", list->omittedDiagnostics}});
+    }
+    require(read(input) == before, "Evidence run changed its input");
+    auto path = output / input.stem();
+    path += ".layout.json";
+    require(!fs::exists(path), "Evidence file already exists");
+    std::ofstream out(path, std::ios::binary);
+    out << evidence.dump(2) << '\n';
+    out.close();
+    require(bool(out), "Evidence write failed");
+    std::cout << "Layout evidence: " << path.string() << '\n';
+}
+
+static const lay::Glyph* findGlyph(const lay::DisplayList& list, std::string_view name, const std::function<bool(const lay::Source&)>& match = {}) {
+    for (const auto& page : list.pages)
+        for (const auto& command : page.commands)
+            if (const auto* g = std::get_if<lay::Glyph>(&command.primitive); g && g->name == name &&
+                (!match || (command.region >= 0 && match(page.regions[command.region].source)))) return g;
+    return nullptr;
+}
+static std::size_t sourceCount(const lay::DisplayList& list, std::string_view name, const std::function<bool(const lay::Source&)>& match) {
+    std::size_t count = 0;
+    for (const auto& page : list.pages)
+        for (const auto& command : page.commands)
+            if (const auto* g = std::get_if<lay::Glyph>(&command.primitive); g && g->name == name && command.region >= 0 &&
+                match(page.regions[command.region].source)) ++count;
+    return count;
+}
+static std::vector<lay::Primitive> drawing(const lay::DisplayList& list) {
+    std::vector<lay::Primitive> result;
+    for (const auto& page : list.pages) for (const auto& command : page.commands) result.push_back(command.primitive);
+    return result;
+}
+static const char* atlasXml = R"(<finale><options><clefOptions>
+  <clefDef index="0"><adjust>-10</adjust><clefChar>38</clefChar><clefYDisp>-6</clefYDisp></clefDef>
+  <clefDef index="1"><adjust>-4</adjust><clefChar>66</clefChar><clefYDisp>-4</clefYDisp></clefDef>
+  <clefDef index="2"><adjust>-2</adjust><clefChar>66</clefChar><clefYDisp>-2</clefYDisp></clefDef>
+  <clefDef index="3"><adjust>2</adjust><clefChar>63</clefChar><clefYDisp>-2</clefYDisp></clefDef>
+  </clefOptions></options><others>
+  <layerAtts cmper="0"/><layerAtts cmper="1"/><layerAtts cmper="2"/><layerAtts cmper="3"/>
+  <instUsed cmper="0" inci="0"><inst>1</inst></instUsed><instUsed cmper="0" inci="1"><inst>2</inst><distFromTop>-288</distFromTop></instUsed>
+  <staffSpec cmper="1"><staffLines>5</staffLines><lineSpace>24</lineSpace><defaultClef>0</defaultClef></staffSpec>
+  <staffSpec cmper="2"><staffLines>5</staffLines><lineSpace>24</lineSpace><defaultClef>2</defaultClef><transposition><keysig><interval>1</interval><adjust>2</adjust></keysig></transposition></staffSpec>
+  <measSpec cmper="1"><keySig><key>0</key></keySig><beats>4</beats><divbeat>1024</divbeat><dispBeats>4</dispBeats><dispDivbeat>1024</dispDivbeat></measSpec>
+  <measSpec cmper="2"><keySig><key>0</key></keySig><beats>4</beats><divbeat>1024</divbeat><dispBeats>4</dispBeats><dispDivbeat>1024</dispDivbeat></measSpec>
+  <measSpec cmper="3"><keySig><key>2</key></keySig><beats>3</beats><divbeat>1024</divbeat><dispBeats>3</dispBeats><dispDivbeat>1024</dispDivbeat><lineBreak/></measSpec>
+  <measSpec cmper="4"><keySig><key>2</key></keySig><beats>2</beats><divbeat>1536</divbeat><dispBeats>2</dispBeats><dispDivbeat>1536</dispDivbeat></measSpec>
+  <clefEnum cmper="1" inci="0"><clef>0</clef><xEduPos>0</xEduPos><percent>100</percent></clefEnum>
+  <clefEnum cmper="1" inci="1"><clef>1</clef><xEduPos>2048</xEduPos><percent>75</percent></clefEnum>
+  </others><details>
+  <gfhold cmper1="1" cmper2="1"><clefID>0</clefID><clefPercent>100</clefPercent></gfhold>
+  <gfhold cmper1="1" cmper2="2"><clefListID>1</clefListID><clefPercent>100</clefPercent></gfhold>
+  <gfhold cmper1="1" cmper2="3"><clefID>0</clefID><clefPercent>100</clefPercent></gfhold>
+  <gfhold cmper1="2" cmper2="1"><clefID>2</clefID><clefPercent>100</clefPercent></gfhold>
+  <gfhold cmper1="2" cmper2="3"><clefID>3</clefID><clefPercent>100</clefPercent></gfhold>
+  </details><entries/></finale>)";
+
+static void layout(const fs::path& inputs) {
+    using namespace finalerev;
+    using localization::TextId;
+    Scratch scratch;
+    TestMetrics metrics;
+    const MusicalContext c{0, 1, 1, 1, 1};
+
+    // 1. New: blank view, production edit/undo/redo refresh, accidentals and native reopen.
+    auto doc = MusicDocument::create("Layout");
+    auto history = take(ed::UndoHistory::attach(doc));
+    auto blank = layoutOf(doc->snapshot(), metrics);
+    wellFormed(*blank);
+    require(blank->status == lay::LayoutStatus::Complete && blank->pages.size() == 1 && blank->pages[0].width == 2448 &&
+        blank->pages[0].height == 3168 && blank->pages[0].systems.size() == 1, "New page geometry");
+    require(glyphCount(*blank, "gClef") == 1 && glyphCount(*blank, "timeSig4") == 2 && glyphCount(*blank, "restWhole") == 1,
+        "New clef, meter and empty-measure rest");
+    require(kindCount(*blank, lay::ElementKind::Staff) == 5 && kindCount(*blank, lay::ElementKind::Barline) == 2, "New staff lines and final barline");
+    auto texts = primitives<lay::Text>(*blank);
+    require(texts.size() == 1 && texts[0]->text == "Layout", "New title");
+    const double staffTop = blank->pages[0].systems[0].staves[0].lines.top;
+    applied(history->execute(take(ed::NoteEntry::insertNote(*doc, {c, {0, 1}, {}}, {0, 1}, {1024, 0}))));
+    auto inserted = take(doc->entries(c)).front();
+    auto sharp = layoutOf(doc->snapshot(), metrics);
+    wellFormed(*sharp);
+    const auto* head = findGlyph(*sharp, "noteheadBlack", [&](const auto& s) { return s.noteHandle == inserted.notes[0].handle && s.editable; });
+    require(head && std::abs(head->origin.y - (staffTop + 120)) < 1e-6, "C-sharp notehead identity and staff position");
+    require(findGlyph(*sharp, "accidentalSharp", [&](const auto& s) { return s.noteHandle == inserted.notes[0].handle; }),
+        "Inserted C-sharp lacks its computed accidental");
+    require(kindCount(*sharp, lay::ElementKind::LedgerLine) == 1 && kindCount(*sharp, lay::ElementKind::Stem) == 1, "Ledger line and stem");
+    applied(history->undo());
+    auto undone = layoutOf(doc->snapshot(), metrics);
+    require(undone->pages == blank->pages && undone->key != blank->key, "Undo did not restore the blank geometry under a new key");
+    applied(history->redo());
+    auto redone = layoutOf(doc->snapshot(), metrics);
+    require(redone->pages == sharp->pages, "Redo did not restore the note geometry and identity");
+    applied(history->execute(take(ed::NoteEntry::changePitch(*doc, inserted.notes[0].handle, {0, 0}))));
+    require(glyphCount(*layoutOf(doc->snapshot(), metrics), "accidentalSharp") == 0, "Natural pitch kept a stale accidental");
+    applied(history->undo());
+    auto receipt = take(save::saveDocument(*doc, scratch.path / "layout.fluidic"));
+    auto reopened = MusicDocument::open(receipt.path());
+    auto reopenedLayout = layoutOf(reopened->snapshot(), metrics);
+    require(drawing(*reopenedLayout) == drawing(*sharp) && glyphCount(*reopenedLayout, "accidentalSharp") == 1, "Native reopen changed the drawing");
+
+    // 2. Refresh keys: the full request key, not revision alone, decides publication.
+    std::vector<std::uint64_t> notified;
+    auto subscription = doc->subscribe([&](const DocumentChange& change) { notified.push_back(change.revision); });
+    const auto stale = sharp;
+    applied(history->execute(take(ed::NoteEntry::changeDuration(*doc, inserted.handle, {2048, 0}))));
+    require(notified.size() == 1 && notified[0] == doc->snapshot().revision(), "Change notification revision");
+    auto currentView = take(doc->snapshot().scoreView());
+    const auto requested = lay::requestKey(*currentView, metrics);
+    require(!lay::matches(requested, *stale), "A stale revision matched the current request");
+    auto current = take(lay::build(*currentView, metrics));
+    require(lay::matches(requested, *current) && glyphCount(*current, "noteheadHalf") == 1, "Current output did not answer its request");
+    TestMetrics otherFonts; otherFonts.version = "test-2";
+    lay::LayoutOptions otherOptions; otherOptions.deadline = std::chrono::milliseconds(1234);
+    require(!lay::matches(lay::requestKey(*currentView, otherFonts), *current) && !lay::matches(lay::requestKey(*currentView, metrics, otherOptions), *current),
+        "Changed fonts or options matched an old publication key");
+    require(!lay::matches(lay::requestKey(*take(reopened->snapshot().scoreView()), metrics), *current), "Another document's output matched");
+    require(!doc->snapshot().scoreView(99) && doc->snapshot().scoreView(99).error().code == EditErrorCode::Invalid, "Absent part was not a typed error");
+    const auto oldSnapshot = doc->snapshot();
+    auto oldView = take(oldSnapshot.scoreView());
+    applied(history->undo());
+    require(take(oldSnapshot.scoreView())->revision == oldView->revision && *take(oldSnapshot.scoreView()) == *oldView, "Old snapshot projection changed");
+    subscription.reset();
+
+    // 3. Read-only layout of an imported score never dirties it; FTMX equals MUSX.
+    const auto transposition = inputs / "transposition.musx";
+    const auto transpositionBytes = read(transposition);
+    auto imported = MusicDocument::open(transposition);
+    const auto importedRevision = imported->snapshot().revision();
+    auto importedView = take(imported->snapshot().scoreView());
+    auto importedLayout = take(lay::build(*importedView, metrics));
+    wellFormed(*importedLayout);
+    require(!imported->isDirty() && !imported->needsSave() && imported->snapshot().revision() == importedRevision &&
+        read(transposition) == transpositionBytes && imported->originalBytes() == transpositionBytes, "Layout changed imported state or bytes");
+    require(importedView->staves.size() == 2 && importedView->staves[0].transposing != importedView->staves[1].transposing, "Transposing staff missing");
+    const auto& concertCell = importedView->cell(0, importedView->staves[0].transposing ? 1 : 0);
+    const auto& writtenCell = importedView->cell(0, importedView->staves[0].transposing ? 0 : 1);
+    require(writtenCell.keyFifths != concertCell.keyFifths, "Transposing staff did not use its written key");
+    require(lay::build(*importedView, metrics).value()->pages == importedLayout->pages, "Layout is not deterministic");
+
+    // 4. Synthetic atlas from production edits on a generated MUSX, plus documented native flags.
+    container(scratch.path / "atlas-base.musx", atlasXml);
+    auto atlasBase = MusicDocument::open(scratch.path / "atlas-base.musx");
+    auto atlasHistory = take(ed::UndoHistory::attach(atlasBase));
+    auto put = [&](MusicalContext context, Rational onset, std::optional<WrittenPitch> pitch, WrittenDuration duration) {
+        if (pitch) applied(atlasHistory->execute(take(ed::NoteEntry::insertNote(*atlasBase, {context, onset, {}}, *pitch, duration))));
+        else applied(atlasHistory->execute(take(ed::NoteEntry::insertRest(*atlasBase, {context, onset, {}}, duration))));
+        auto all = take(atlasBase->entries(context));
+        auto found = std::find_if(all.begin(), all.end(), [&](const auto& e) {
+            return e.onset.numerator * onset.denominator == onset.numerator * e.onset.denominator; });
+        require(found != all.end(), "Atlas entry not found at its onset");
+        return found->handle;
+    };
+    const MusicalContext m1{0, 1, 1, 1, 1}, m2{0, 1, 2, 1, 1}, m3{0, 1, 3, 1, 1}, m4{0, 1, 4, 1, 1};
+    const auto chord = put(m1, {0, 1}, WrittenPitch{0, 1}, {1024, 0});           // C#4 + D4: a second.
+    applied(atlasHistory->execute(take(ed::NoteEntry::addChordNote(*atlasBase, chord, {1, 0}))));
+    const auto g4 = put(m1, {1, 4}, WrittenPitch{4, 0}, {512, 0});
+    const auto a4 = put(m1, {3, 8}, WrittenPitch{5, 0}, {512, 0});
+    put(m1, {1, 2}, std::nullopt, {1024, 0});
+    const auto b4 = put(m1, {3, 4}, WrittenPitch{6, 0}, {512, 0});                // Flagged, tied over the barline.
+    const auto b4next = put(m2, {0, 1}, WrittenPitch{6, 0}, {1024, 0});
+    std::vector<EntryHandle> sixteenths;
+    for (int i = 0; i < 4; ++i) sixteenths.push_back(put(m2, {4 + i, 16}, WrittenPitch{7 + i, 0}, {256, 0}));
+    const auto c4half = put(m2, {1, 2}, WrittenPitch{0, 0}, {2048, 0});           // In the alto clef, tied across the system break.
+    std::vector<EntryHandle> triplet;
+    for (int i = 0; i < 3; ++i) triplet.push_back(put(m3, {i, 8}, WrittenPitch{i, 0}, {512, 0}));
+    put(m3, {3, 8}, WrittenPitch{3, 1}, {1024, 0});                              // F#4 in D major: no accidental.
+    put(m4, {0, 1}, WrittenPitch{3, 0}, {1024, 1});                              // F natural, dotted.
+    put(m4, {3, 8}, WrittenPitch{5, 0}, {1024, 1});
+    put({0, 2, 1, 1, 1}, {0, 1}, WrittenPitch{0, 0}, {1024, 0});                  // Tenor clef, written key of the B-flat staff.
+    put({0, 2, 3, 1, 1}, {0, 1}, WrittenPitch{-3, 0}, {1024, 0});                 // Bass clef after a measure-boundary change.
+    integration::XmlPatch atlas(atlasBase->snapshot().currentXml());
+    auto entryNode = [&](EntryHandle h) { return *atlas.record("entries", "entry", {{"entnum", h.entry}}); };
+    auto note = [&](EntryHandle h) { return atlas.node(entryNode(h)).children; };
+    for (auto h : {a4, sixteenths[1], sixteenths[2], sixteenths[3], triplet[1], triplet[2]}) atlas.flag(entryNode(h), "beam", false);
+    atlas.flag(entryNode(sixteenths[2]), "secBeam", true);
+    auto tie = [&](EntryHandle from, EntryHandle to) {
+        for (auto child : note(from)) if (atlas.node(child).name == "note") { atlas.flag(child, "tieStart", true); break; }
+        for (auto child : note(to)) if (atlas.node(child).name == "note") { atlas.flag(child, "tieEnd", true); break; }
+    };
+    tie(b4, b4next);
+    tie(c4half, triplet[0]);
+    atlas.flag(entryNode(triplet[0]), "tupletStart", true);
+    atlas.insert(*atlas.child(0, "details"), "<tupletDef entnum=\"" + std::to_string(triplet[0].entry) +
+        "\" inci=\"0\"><symbolicNum>3</symbolicNum><symbolicDur>512</symbolicDur><refNum>2</refNum><refDur>512</refDur>"
+        "<autoBracketStyle>unbeamedOnly</autoBracketStyle><numStyle>number</numStyle><brackStyle>bracket</brackStyle></tupletDef>");
+    container(scratch.path / "atlas.musx", atlas.xml());
+    fs::copy_file(scratch.path / "atlas.musx", scratch.path / "atlas.ftmx");
+    auto atlasDoc = MusicDocument::open(scratch.path / "atlas.musx");
+    auto atlasLayout = layoutOf(atlasDoc->snapshot(), metrics);
+    wellFormed(*atlasLayout);
+    require(atlasLayout->status == lay::LayoutStatus::Complete, "Atlas reported unsupported notation");
+    require(drawing(*layoutOf(MusicDocument::open(scratch.path / "atlas.ftmx")->snapshot(), metrics)) == drawing(*atlasLayout), "FTMX and MUSX drawings differ");
+    require(atlasLayout->pages.size() == 1 && atlasLayout->pages[0].systems.size() == 2 &&
+        atlasLayout->pages[0].systems[1].measures.front().measure == 3, "Forced system break");
+    // Treble and tenor at the first system, the mid-measure alto change at reduced size, then treble and bass at the second system.
+    require(glyphCount(*atlasLayout, "gClef") == 2 && glyphCount(*atlasLayout, "cClef") == 2 && glyphCount(*atlasLayout, "fClef") == 1 &&
+        findGlyph(*atlasLayout, "cClef", [](const auto& s) { return s.staff == 1 && s.measure == 2; })->size == 0.75 * 96, "Clefs and changes");
+    auto keySharps = [&](std::int16_t staff, std::int16_t measure) {
+        return sourceCount(*atlasLayout, "accidentalSharp", [&](const auto& s) { return s.kind == lay::ElementKind::KeySignature && s.staff == staff && s.measure == measure; });
+    };
+    require(keySharps(1, 1) == 0 && keySharps(2, 1) == 2 && keySharps(1, 3) == 2 && keySharps(2, 3) == 4, "Concert and written key signatures");
+    for (auto name : {"timeSig3", "timeSig6", "timeSig8", "tuplet3", "flag8thUp", "augmentationDot", "noteheadHalf", "accidentalNatural"})
+        require(glyphCount(*atlasLayout, name) > 0, name);
+    require(sourceCount(*atlasLayout, "accidentalSharp", [](const auto& s) { return s.kind == lay::ElementKind::Accidental; }) == 1, "Only C-sharp needs a sharp");
+    const auto atlasNotes = take(atlasDoc->entries(m1)).front().notes;
+    const auto* cSharp = findGlyph(*atlasLayout, "noteheadBlack", [&](const auto& s) { return s.noteHandle == atlasNotes[0].handle; });
+    const auto* dSecond = findGlyph(*atlasLayout, "noteheadBlack", [&](const auto& s) { return s.noteHandle == atlasNotes[1].handle; });
+    const auto* tenor = findGlyph(*atlasLayout, "noteheadBlack", [&](const auto& s) { return s.staff == 2 && s.measure == 1; });
+    require(cSharp && dSecond && tenor && dSecond->origin.x > cSharp->origin.x && tenor->origin.x == cSharp->origin.x, "Second displacement or shared onset column");
+    require(kindCount(*atlasLayout, lay::ElementKind::Beam) >= 4 && kindCount(*atlasLayout, lay::ElementKind::Tie) == 3, "Beams, secondary beams and tie segments");
+
+    // 5. Linked part: membership, effective width override and part-only refresh.
+    integration::XmlPatch parted(MusicDocument::create()->sourceXml());
+    parted.insert(*parted.child(0, "others"), "<partDef cmper=\"1\"/><partDef cmper=\"2\"/>");
+    parted.insert(*parted.child(0, "others"), "<instUsed cmper=\"0\" inci=\"0\"><inst>1</inst></instUsed>");
+    for (int part : {1, 2}) parted.insert(*parted.child(0, "others"), "<instUsed cmper=\"0\" inci=\"0\" part=\"" + std::to_string(part) + "\" shared=\"false\"><inst>1</inst></instUsed>");
+    for (int part : {1, 2}) parted.insert(*parted.child(0, "others"), "<measSpec cmper=\"1\" part=\"" + std::to_string(part) + "\" shared=\"true\"><width>600</width></measSpec>");
+    container(scratch.path / "parts.musx", parted.xml());
+    auto partsDoc = MusicDocument::open(scratch.path / "parts.musx");
+    auto partsHistory = take(ed::UndoHistory::attach(partsDoc));
+    applied(partsHistory->execute(take(ed::NoteEntry::insertNote(*partsDoc, {c, {0, 1}, {}}, {2, 0}, {1024, 0}))));
+    const auto partView = take(partsDoc->snapshot().scoreView(1));
+    require(partView->parts.size() == 3 && partView->part == 1, "Linked parts listed");
+    auto before = std::array{layoutOf(partsDoc->snapshot(), metrics, 0), layoutOf(partsDoc->snapshot(), metrics, 1), layoutOf(partsDoc->snapshot(), metrics, 2)};
+    for (const auto& page : before[1]->pages) for (const auto& region : page.regions) require(region.source.part == 1, "Part output carried another scope");
+    applied(partsHistory->execute(take(ed::NoteEntry::changePartMeasureWidth(*partsDoc, {partsDoc->token(), 1, 1}, 1200))));
+    auto after = std::array{layoutOf(partsDoc->snapshot(), metrics, 0), layoutOf(partsDoc->snapshot(), metrics, 1), layoutOf(partsDoc->snapshot(), metrics, 2)};
+    require(after[0]->pages == before[0]->pages && after[2]->pages == before[2]->pages && after[1]->pages != before[1]->pages,
+        "Part width change affected the wrong derived layouts");
+
+    // 6. Pinned Finale-authored inputs: honored pages, systems and staff order.
+    auto pageText = MusicDocument::open(inputs / "page_text.musx");
+    auto pageView = take(pageText->snapshot().scoreView());
+    auto pageLayout = take(lay::build(*pageView, metrics));
+    require(!pageView->systems.empty() && pageLayout->pages.size() == pageView->pages.size(), "Imported pages were not honored");
+    std::size_t systemIndex = 0;
+    for (const auto& page : pageLayout->pages)
+        for (const auto& system : page.systems) {
+            const auto& expected = pageView->systems.at(systemIndex++);
+            require(system.measures.front().measure == pageView->measures[expected.firstMeasure].id &&
+                system.measures.back().measure == pageView->measures[expected.lastMeasure].id, "Honored system measure range");
+        }
+    require(systemIndex == pageView->systems.size(), "Every honored system drawn once");
+    auto piano = take(lay::build(*take(MusicDocument::open(inputs / "piano3staff.musx")->snapshot().scoreView()), metrics));
+    const auto& pianoStaves = piano->pages[0].systems[0].staves;
+    for (std::size_t i = 1; i < pianoStaves.size(); ++i) require(pianoStaves[i].lines.top > pianoStaves[i - 1].lines.top, "Staff order/vertical placement");
+    auto totPages = take(lay::build(*take(MusicDocument::open(inputs / "totpages.musx")->snapshot().scoreView()), metrics));
+    require(totPages->pages.size() == 3 && totPages->pages[1].systems.empty(), "Blank imported pages");
+
+    // 7. Legacy MUS: the actual imported model, visible but not editable where identities are ambiguous.
+    const auto legacyPath = inputs / "legacy-mus" / "F100-note.mus";
+    const auto legacyBytes = read(legacyPath);
+    auto legacy = MusicDocument::open(legacyPath);
+    auto legacyLayout = layoutOf(legacy->snapshot(), metrics);
+    wellFormed(*legacyLayout);
+    require(kindCount(*legacyLayout, lay::ElementKind::Note) > 0 && hasDiagnostic(*legacyLayout, TextId::LayoutLegacyCoverage) &&
+        legacy->capabilities().legacyImport && read(legacyPath) == legacyBytes && legacy->originalBytes() == legacyBytes, "Legacy layout");
+
+    // 8. Honest partial and failed output.
+    TestMetrics noMusic; noMusic.music = false;
+    auto failed = layoutOf(doc->snapshot(), noMusic);
+    require(failed->status == lay::LayoutStatus::Failed && failed->pages.empty() && hasDiagnostic(*failed, TextId::LayoutMissingMusicFont), "Missing music face");
+    TestMetrics noSharp; noSharp.missing.insert(0xE262);
+    applied(history->redo());
+    auto marked = layoutOf(doc->snapshot(), noSharp);
+    require(marked->status == lay::LayoutStatus::Partial && hasDiagnostic(*marked, TextId::LayoutMissingGlyph) &&
+        !primitives<lay::Marker>(*marked).empty() && glyphCount(*marked, "accidentalSharp") == 0, "Missing glyph marker");
+    TestMetrics nonfinite; nonfinite.nonfinite = true;
+    require(hasDiagnostic(*layoutOf(doc->snapshot(), nonfinite), TextId::LayoutMissingGlyph), "Nonfinite metrics accepted");
+    TestMetrics noText; noText.text = false;
+    auto textless = layoutOf(doc->snapshot(), noText);
+    require(textless->status == lay::LayoutStatus::Partial && primitives<lay::Text>(*textless).empty() && hasDiagnostic(*textless, TextId::LayoutMissingTextFont), "Missing text face");
+    lay::LayoutOptions tight; tight.limits.maxPrimitives = 5;
+    auto limited = layoutOf(doc->snapshot(), metrics, 0, tight);
+    require(limited->status == lay::LayoutStatus::Failed && limited->pages.empty() && hasDiagnostic(*limited, TextId::LayoutLimitExceeded), "Primitive limit");
+    lay::LayoutOptions late;
+    auto instant = std::chrono::steady_clock::time_point{};
+    late.clock = [&] { return instant += std::chrono::seconds(3); };
+    require(hasDiagnostic(*layoutOf(doc->snapshot(), metrics, 0, late), TextId::LayoutDeadline), "Injected deadline");
+    lay::LayoutOptions cancelled; cancelled.cancelled = [] { return true; };
+    auto cancelResult = lay::build(*take(doc->snapshot().scoreView()), metrics, cancelled);
+    require(!cancelResult && cancelResult.error().code == EditErrorCode::Cancelled, "Cancellation published output");
+    integration::XmlPatch grace(atlasDoc->snapshot().currentXml());
+    grace.flag(*grace.record("entries", "entry", {{"entnum", g4.entry}}), "graceNote", true);
+    container(scratch.path / "grace.musx", grace.xml());
+    auto graceLayout = layoutOf(MusicDocument::open(scratch.path / "grace.musx")->snapshot(), metrics);
+    require(graceLayout->status == lay::LayoutStatus::Partial && hasDiagnostic(*graceLayout, TextId::LayoutUnsupported, TextId::NotationGraceNotes) &&
+        !findGlyph(*graceLayout, "noteheadBlack", [&](const auto& s) { return s.entry == g4.entry; }), "Grace note silently drawn or omitted");
+    auto crowded = *take(doc->snapshot().scoreView());
+    for (int i = 0; i < 250; ++i) crowded.diagnostics.push_back({TextId::LayoutUnsupported, TextId::NotationOther, 1, 0, 1, static_cast<std::int16_t>(i + 1)});
+    crowded.status = ViewStatus::Partial;
+    auto capped = take(lay::build(crowded, metrics));
+    require(capped->diagnostics.size() == lay::kMaxDiagnostics && capped->omittedDiagnostics == 50 && capped->status == lay::LayoutStatus::Partial, "Diagnostic cap");
+    auto dangling = *take(atlasDoc->snapshot().scoreView());
+    for (auto& cell : dangling.cells) for (auto& entry : cell.entries) for (auto& n : entry.notes) if (n.tieTo) n.tieTo->first = 999999;
+    require(hasDiagnostic(*take(lay::build(dangling, metrics)), TextId::LayoutUnsupported, TextId::NotationTies), "Dangling tie reference accepted");
+    for (const auto& d : capped->diagnostics) require(!lay::describe(d).empty(), "Diagnostic text");
+
+    // 9. Lifetime: a closed session yields a typed error, never a dangling read.
+    auto closing = MusicDocument::create();
+    auto closingSnapshot = closing->snapshot();
+    closing.reset();
+    require(!closingSnapshot.scoreView() && closingSnapshot.scoreView().error().code == EditErrorCode::Closed, "Closed session projected");
+    std::cout << "PASS: layout projection, notation subset, pagination, parts, refresh keys, legacy and diagnostics\n";
+}
+
 int main(int argc, char** argv) {
     try {
         if (argc == 2 && std::string_view(argv[1]) == "--editing") { editing(); return 0; }
         if (argc == 4 && std::string_view(argv[1]) == "--editing-gate") { editingGate(argv[2],argv[3]); return 0; }
         if (argc == 3 && std::string_view(argv[1]) == "--export") { exports(argv[2]); currentExports(argv[2]); return 0; }
         if (argc == 3 && std::string_view(argv[1]) == "--export-corpus") { exportCorpus(argv[2]); return 0; }
+        if (argc == 3 && std::string_view(argv[1]) == "--layout") { layout(argv[2]); return 0; }
+        if (argc == 4 && std::string_view(argv[1]) == "--layout-evidence") { layoutEvidence(argv[2], argv[3]); return 0; }
         if (argc == 3 && std::string_view(argv[1]) == "--existing") {
             auto before = read(argv[2]);
             auto doc = MusicDocument::open(argv[2]);

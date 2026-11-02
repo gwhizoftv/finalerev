@@ -2,8 +2,10 @@
 
 Fluidic now has a production C++ editing API, musical selection, per-document
 undo/redo, native `.fluidic` persistence and bounded preservation copies for
-Finale. Its macOS windows still display a summary. A score canvas, pointer/keyboard
-note-entry UI, engraving and playback belong to later stages.
+Finale. Its macOS windows draw the current music through the Stage 5A score view
+([LAYOUT](LAYOUT.md)), which rebuilds after edits, undo and redo without extending
+the editing support below. Pointer/keyboard note entry (Stage 5B), printing
+(Stage 5C) and playback belong to later stages.
 
 The macOS adapter exposes Save, Save As, Undo and Redo. It automatically saves
 changed named native documents after a two-second debounce. Before the first

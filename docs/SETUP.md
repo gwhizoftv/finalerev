@@ -363,8 +363,9 @@ Build and validation requirements for the first functional core milestone:
 The [startup application](APP-STARTUP.md) implements the first bounded document
 core: creation, import, source retention and identities. Its CMake core tests
 configure without Objective-C on Windows; the AppKit adapter and native
-toolchain probe are conditional on Apple. Editing, undo, serialization and
-playback contracts remain future work. See that page for executed validation
+toolchain probe are conditional on Apple. The editing, undo and serialization
+contracts are in [EDITING](EDITING.md) and the layout contracts in
+[LAYOUT](LAYOUT.md); playback remains future work. See that page for executed validation
 and the exact private dependency provisioning/build commands.
 
 [Maestro](https://maestroscore.app/) is a useful product comparison: its
