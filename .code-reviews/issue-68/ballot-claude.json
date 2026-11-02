@@ -1,0 +1,24 @@
+{
+  "actionId": "806b3ea8-dc42-4e6a-84b8-b5fe37e23688",
+  "agent": "claude",
+  "artifact": "comparison-ballot",
+  "choice": "claude",
+  "implementations": [
+    {
+      "agent": "claude",
+      "commitSha": "469e3b9a931e2ddd9ea0af35d38bdcb3d139f904",
+      "path": ".signals/issue-68/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "78df664f87e1fe19fb3792239178a42b6ab28c0e",
+      "path": ".signals/issue-68/implementation-ready-codex.json"
+    }
+  ],
+  "inputSetHash": "fc9e2bf3601906dd66a446e0947eaa2e322670aad76ad4289825e719e086fdba",
+  "issue": 68,
+  "issueSessionId": "issue-68:904b16afccd77297ee8a897aa501f66a0128d2c5",
+  "protocolVersion": 2,
+  "rationale": "At the codex pin any score containing a grace note fails with no pages (NotationLayout.cpp:122 rejects zero-duration entries before the supported check), blanking 10 tested inputs including the issue's linked-part fixture notAscii-其れ.musx and 3 of 7 owner scores, whereas the claude pin draws them all with reported omissions and its remaining gaps (page-text parity, hidden rests/noteheads, staff scaling) degrade rendering without failing a view; codex's check proposal adding sh scripts/check.sh is sound and accepted.",
+  "responseSha256": "b32e5da4a86b9762c242f1cfd24f4c03625fa68c9e4c68517a475e96c39c3307"
+}
