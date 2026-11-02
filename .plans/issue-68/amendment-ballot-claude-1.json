@@ -1,0 +1,26 @@
+{
+  "actionId": "bdcefb8c-390d-4523-a6ec-7240ab4cd6b6",
+  "agent": "claude",
+  "artifact": "amendment-ballot",
+  "disposition": "approve",
+  "inputSetHash": "1be93414c14ff186e55734d7645eaf87eec93adf6028d43e323cec9ac29ee05c",
+  "issue": 68,
+  "issueSessionId": "issue-68:904b16afccd77297ee8a897aa501f66a0128d2c5",
+  "plans": [
+    {
+      "agent": "codex",
+      "commitSha": "a9e60c7ad749b8ed01a51e9934216b92102a93db",
+      "path": ".plans/issue-68/plan.md"
+    }
+  ],
+  "priorApprovals": [],
+  "protocolVersion": 2,
+  "rationale": "The selected plan requires New documents to render their real starter music, and the New staffSpec seed in integration::create() omits the rest-offset fields every Finale file stores, so correcting that producer in MusxImport.cpp is the minimal source-of-truth fix that keeps the model authoritative without expanding behavior or special-casing legitimately positioned imported rests.",
+  "request": {
+    "agent": "codex",
+    "commitSha": "72304fd48501a00ab093256f50fd46db60167467",
+    "path": ".signals/issue-68/implementation-ready-codex.json"
+  },
+  "responseSha256": "d328b44bb962155aee13ed2e1dbac08b35c1e888995d2ab19784e199765d4d5c",
+  "sequence": 1
+}

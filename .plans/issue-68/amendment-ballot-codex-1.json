@@ -1,0 +1,26 @@
+{
+  "actionId": "f4904851-06f5-418e-b657-132a69c99a30",
+  "agent": "codex",
+  "artifact": "amendment-ballot",
+  "disposition": "approve",
+  "inputSetHash": "1be93414c14ff186e55734d7645eaf87eec93adf6028d43e323cec9ac29ee05c",
+  "issue": 68,
+  "issueSessionId": "issue-68:904b16afccd77297ee8a897aa501f66a0128d2c5",
+  "plans": [
+    {
+      "agent": "codex",
+      "commitSha": "a9e60c7ad749b8ed01a51e9934216b92102a93db",
+      "path": ".plans/issue-68/plan.md"
+    }
+  ],
+  "priorApprovals": [],
+  "protocolVersion": 2,
+  "rationale": "The sole addition, app/document/import/MusxImport.cpp, is necessary to correct the existing New-score rest-position seed so the selected plan renders floating rests from the authoritative current model and preserves them through native reopen without changing legitimate imported rest offsets or expanding behavior.",
+  "request": {
+    "agent": "codex",
+    "commitSha": "72304fd48501a00ab093256f50fd46db60167467",
+    "path": ".signals/issue-68/implementation-ready-codex.json"
+  },
+  "responseSha256": "412214d8a6ea2145ce17eaa39d853f9b10894818a71d8b3f80e1291bcab17517",
+  "sequence": 1
+}
