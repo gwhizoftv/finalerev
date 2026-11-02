@@ -1,0 +1,36 @@
+{
+  "actionId": "2929e655-fefe-4b47-bf09-e34e4becddb0",
+  "agent": "claude",
+  "artifact": "plan-ballot",
+  "choice": "codex",
+  "inputSetHash": "7e85ee7c6cf092a40609b584ac4de4fa5ed2002c32b43a22472ce6b7d19cc0fc",
+  "issue": 68,
+  "issueSessionId": "issue-68:904b16afccd77297ee8a897aa501f66a0128d2c5",
+  "plans": [
+    {
+      "agent": "claude",
+      "commitSha": "44fe885610b6b7df6a9f9c3ffb3ee8bac47e0220",
+      "path": ".plans/issue-68/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "a9e60c7ad749b8ed01a51e9934216b92102a93db",
+      "path": ".plans/issue-68/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Both reviews independently confirm three blocking correctness defects in the claude plan (nested musxLogMutex deadlock, stale showAcci accidentals after Stage 4 edits, and a publicly mutable published model), whereas the codex plan's owned ScoreView projection avoids those defects and its remaining issues (SOURCE-TREE score-layer conflict, unmeasured async machinery, synthetic layout fixtures) are design/scope concerns correctable during implementation rather than wrong-music or hang failures.",
+  "responseSha256": "d7d185b70ad61f7bfac283c35815ba4f6009ecc372c24b3cd9d2095e09e4b1e2",
+  "reviews": [
+    {
+      "agent": "claude",
+      "commitSha": "df91814b980faf6241d4ac9578f1bac297642c0d",
+      "path": ".plans/issue-68/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "aae5d8723c454858faf8773bd942bea9d2b625d2",
+      "path": ".plans/issue-68/review.md"
+    }
+  ]
+}

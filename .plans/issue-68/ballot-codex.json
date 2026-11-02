@@ -1,0 +1,36 @@
+{
+  "actionId": "269b903d-fe88-44b4-b639-ffd65671cb5c",
+  "agent": "codex",
+  "artifact": "plan-ballot",
+  "choice": "codex",
+  "inputSetHash": "7e85ee7c6cf092a40609b584ac4de4fa5ed2002c32b43a22472ce6b7d19cc0fc",
+  "issue": 68,
+  "issueSessionId": "issue-68:904b16afccd77297ee8a897aa501f66a0128d2c5",
+  "plans": [
+    {
+      "agent": "claude",
+      "commitSha": "44fe885610b6b7df6a9f9c3ffb3ee8bac47e0220",
+      "path": ".plans/issue-68/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "a9e60c7ad749b8ed01a51e9934216b92102a93db",
+      "path": ".plans/issue-68/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Codex avoids the confirmed deadlock, mutable-state exposure and stale-accidental defects and specifies native responsiveness measurement, while its projection boundary and text-font substitution diagnostics should be clarified during plan reconciliation.",
+  "responseSha256": "87f9a68040ee365e9102be90f5a8b8a5f4d3d09d83810cc6e377ec8d00303f22",
+  "reviews": [
+    {
+      "agent": "claude",
+      "commitSha": "df91814b980faf6241d4ac9578f1bac297642c0d",
+      "path": ".plans/issue-68/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "aae5d8723c454858faf8773bd942bea9d2b625d2",
+      "path": ".plans/issue-68/review.md"
+    }
+  ]
+}
