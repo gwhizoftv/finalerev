@@ -691,14 +691,14 @@ Paths cited by app catalog files: `include/denigma/conversion.h` (current, final
 | ci | `.github/` | 2 | ci | dependency-support | none |  | Upstream CI; disabled on our private copy. |
 | repository-config | `.gitattributes`, `.gitignore`, `.gitmodules` | 3 | editor-config | dependency-support | none |  | Repository configuration. |
 | build | `CMakeLists.txt`, `tests/CMakeLists.txt` | 2 | build | dependency-support | none |  | Upstream CMake; musx_BUILD_TESTING is OFF. |
-| public-api | `src/musx/musx.h`, `src/musx/dom/*.h`, `src/musx/factory/*.h`, `src/musx/xml/*.h`, `src/musx/util/*.h` | 56 | public-header | dependency-api | current, proposed, transitive | `finalerev-document`, `finalerev-editing`, `finalerev-layout` | musx::dom, musx::factory, XML adapters and utilities; MusxImport, editing, layout and playback use these types directly instead of wrapping them. |
+| public-api | `src/musx/musx.h`, `src/musx/dom/*.h`, `src/musx/factory/*.h`, `src/musx/xml/*.h`, `src/musx/util/*.h` | 56 | public-header | dependency-api | current, proposed, transitive | `finalerev-document`, `finalerev-layout` | musx::dom, musx::factory, XML adapters and utilities; MusxImport, editing, layout and playback use these types directly instead of wrapping them. |
 | implementation | `src/` | 35 | library-source | dependency-implementation | transitive |  | DOM, factory and music-theory implementation behind the headers. |
 | vendored | `third_party/rapidxml/`, `third_party/text_encoding/` | 7 | vendored | dependency-implementation | transitive |  | Vendored rapidxml (alternate XML backend; the app selects pugixml) and text-encoding tables, with their own notices. |
 | test-data | `tests/data/` | 553 | test-data | dependency-support | none |  | Upstream test inputs. |
 | tests | `tests/` | 95 | test | dependency-support | none |  | Upstream tests. |
 | documentation | `docs/`, `research/`, `README.md` | 5 | documentation | dependency-support | none |  | Upstream documentation and research notes. |
 
-Paths cited by app catalog files: `src/musx/dom/Entries.h` (proposed, finalerev-editing), `src/musx/dom/Others.h` (proposed, finalerev-layout), `src/musx/factory/DocumentFactory.h` (current, finalerev-document), `src/musx/musx.h` (current, finalerev-document), `src/musx/util/Logger.h` (current, finalerev-document), `src/musx/xml/PugiXmlImpl.h` (current, finalerev-document).
+Paths cited by app catalog files: `src/musx/dom/Others.h` (proposed, finalerev-layout), `src/musx/factory/DocumentFactory.h` (current, finalerev-document), `src/musx/musx.h` (current, finalerev-document), `src/musx/util/Logger.h` (current, finalerev-document), `src/musx/xml/PugiXmlImpl.h` (current, finalerev-document).
 
 ### finale_mus_reader
 

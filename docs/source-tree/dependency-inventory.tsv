@@ -541,7 +541,7 @@ musx@cfbc896e3375:src/musx/dom/Document.cpp	musx	src/musx/dom/Document.cpp	blob	
 musx@cfbc896e3375:src/musx/dom/Document.h	musx	src/musx/dom/Document.h	blob	public-header	dependency-api	transitive		public-api
 musx@cfbc896e3375:src/musx/dom/DocumentElement.h	musx	src/musx/dom/DocumentElement.h	blob	public-header	dependency-api	transitive		public-api
 musx@cfbc896e3375:src/musx/dom/Entries.cpp	musx	src/musx/dom/Entries.cpp	blob	library-source	dependency-implementation	transitive		implementation
-musx@cfbc896e3375:src/musx/dom/Entries.h	musx	src/musx/dom/Entries.h	blob	public-header	dependency-api	proposed	finalerev-editing	public-api
+musx@cfbc896e3375:src/musx/dom/Entries.h	musx	src/musx/dom/Entries.h	blob	public-header	dependency-api	transitive		public-api
 musx@cfbc896e3375:src/musx/dom/EnumClasses.h	musx	src/musx/dom/EnumClasses.h	blob	public-header	dependency-api	transitive		public-api
 musx@cfbc896e3375:src/musx/dom/Fundamentals.h	musx	src/musx/dom/Fundamentals.h	blob	public-header	dependency-api	transitive		public-api
 musx@cfbc896e3375:src/musx/dom/Graphics.cpp	musx	src/musx/dom/Graphics.cpp	blob	library-source	dependency-implementation	transitive		implementation

@@ -2,6 +2,7 @@
 #import "FCMacDocumentController.h"
 #import "FinaleLaunchDialog.h"
 #import "ApplicationMenus.h"
+#import "MusicWindowController.h"
 #include "Localization.h"
 #include <string>
 #include <vector>
@@ -36,5 +37,18 @@
 - (void)application:(NSApplication *)sender openFiles:(NSArray<NSString *> *)files {
     for (NSString *path in files) [self.documentController openPath:path];
     [sender replyToOpenOrPrint:NSApplicationDelegateReplySuccess];
+}
+- (NSApplicationTerminateReply)applicationShouldTerminate:(NSApplication *)sender {
+    NSMutableArray<MusicWindowController *> *documents = [NSMutableArray array];
+    for (NSWindow *window in sender.windows.copy) {
+        if (![window.windowController isKindOfClass:MusicWindowController.class]) continue;
+        MusicWindowController *controller = (MusicWindowController *)window.windowController;
+        if (![controller canCloseDocument]) return NSTerminateCancel;
+        [documents addObject:controller];
+    }
+    // Obtain every decision before closing any window; cancellation keeps all
+    // remaining documents and their recovery copies available.
+    for (MusicWindowController *controller in documents) [controller.window close];
+    return NSTerminateNow;
 }
 @end

@@ -23,9 +23,12 @@ Objective-C++ implement the macOS UI and platform adapters. The
 and the required early Windows core tests.
 
 **CMake + Ninja** build a native AppKit startup application and an independent
-C++ document core. Open loads `.musx`, `.ftmx`, and legacy `.mus` into memory;
+C++ document core. Open loads `.musx`, `.ftmx`, `.fluidic`, and legacy `.mus` into memory;
 New creates a one-staff starter score. Document windows show actual imported
-counts and diagnostics. Engraving, editing, playback and saving are not implemented.
+counts and diagnostics. [Stage 4](docs/EDITING.md) adds production editing commands,
+selection, undo/redo, native Save/Save As and automatic saving/recovery. Music entry
+is currently a C++ API; the score canvas and keyboard note-entry interface await
+Stage 5. Engraving and playback remain unimplemented.
 The same headless core tests run on macOS and Windows CI; Windows UI is deferred.
 The app is localized in English, Spanish and Italian. All user-visible strings go
 through the portable ICU-based catalog under the [localization requirements](docs/LOCALIZATION.md).

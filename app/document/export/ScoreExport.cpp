@@ -82,12 +82,14 @@ bool valid(const ExportOptions& o) {
 template<class Xml, class Archive, class Mus, class Options, class Output>
 denigma::ConversionResult convert(const MusicDocument& doc, const Options& options, Output& output) {
     if (doc.isNew()) {
-        return Xml().convert(std::as_bytes(std::span(doc.sourceXml())), output, options);
+        const auto xml = doc.snapshot().currentXml();
+        return Xml().convert(std::as_bytes(std::span(xml)), output, options);
     }
     const auto bytes = std::as_bytes(std::span(doc.originalBytes()));
     if (!doc.sourceXml().empty()) {
         // Preserve NotationMetadata.xml and embedded graphics, not only score.dat.
-        denigma::BufferRandomAccessReader reader(bytes);
+        const auto current = doc.currentMusx();
+        denigma::BufferRandomAccessReader reader(std::as_bytes(std::span(current)));
         return Archive().convert(reader, output, options);
     }
     return Mus().convert(bytes, output, options);

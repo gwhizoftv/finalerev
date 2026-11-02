@@ -1,7 +1,8 @@
 # Native Open/New startup application (issue 49)
 
-The macOS application, Fluidic, opens Finale MUSX, FTMX and legacy MUS into an immutable
-in-memory document. Its summary comes from musxdom's loaded records: score
+The macOS application, Fluidic, opens Finale MUSX, FTMX, native `.fluidic` and legacy
+MUS documents. Its published musical snapshots are immutable; Stage 4 commands
+replace them through validated transactions. Its summary comes from musxdom's loaded records: score
 staff IDs (excluding the floating staff), score measure IDs and raw entry IDs.
 Linked-part measure overrides are not counted as extra score measures. A new
 document constructs one staff (ID 1), treble clef, C major, 4/4 and one empty
@@ -12,7 +13,9 @@ live with the session. Import uses retained memory, not a second filesystem
 read. Legacy input keeps its original bytes and available reader diagnostics;
 the reader does not provide original EnigmaXML for a legacy binary. Successful
 import is not a claim that every feature is understood. The UI presents that
-limit and the diagnostics. No save, editor, engraving or playback is provided.
+limit and the diagnostics. [Stage 4](EDITING.md) supplies the editing API, per-window
+Undo/Redo, native Save/Save As, automatic saving and recovery. The window still
+shows a summary; score drawing, interactive note entry and playback are future work.
 
 ## Source boundaries
 
@@ -27,10 +30,13 @@ namespace remains `finalerev::integration`; this is a settled Stage 1 choice.
 - `app/document/import/MusxImport.{h,cpp}` confines the pinned parser/reader APIs,
   starter construction and summary extraction. Global musxdom logger capture
   is serialized and restored after both success and failure.
+- `app/document/DocumentEdit` owns the private candidate transaction; `document/save/`
+  owns lexical preservation, bounded ZIP32 copying and atomic native publication.
+  `app/editing/` owns commands, history and musical selection.
 - `app/macos/main.mm` owns the application entry point and `--inspect` path.
   `FinaleAppDelegate` handles lifecycle callbacks; `FCMacDocumentController`
   owns native panels and score-window controllers; `MusicWindowController`
-  displays the session summary; `FinaleLaunchDialog` builds the welcome
+  displays the session summary and owns history/save/recovery state; `FinaleLaunchDialog` builds the welcome
   window; and `ApplicationMenus` builds the menus. Cancel creates no session.
   The document controller is an NSObject over the existing portable session,
   and `Info.plist.in` retains the bundle identity and document types.
@@ -40,7 +46,7 @@ namespace remains `finalerev::integration`; this is a settled Stage 1 choice.
   through `FCText`. `Info.plist.in` declares `en`, `es` and `it`, and
   `es.lproj`/`it.lproj` translate the Finder document kind. See the
   [localization requirements](LOCALIZATION.md).
-- `app/CMakeLists.txt` adds the localization, document and Apple-only macOS directories.
+- `app/CMakeLists.txt` adds localization, document, editing and Apple-only macOS directories.
   `app/document/CMakeLists.txt` owns `finalerev-document` and
   `finalerev-document-tests`; `app/macos/CMakeLists.txt` owns the static
   `finalerev-macos-ui` library and the Fluidic bundle. The bundle directly
@@ -56,6 +62,13 @@ namespace remains `finalerev::integration`; this is a settled Stage 1 choice.
   `scripts/test_app_dependencies.py` checks ownership/provisioning safeguards.
 - `.github/workflows/core.yml` builds and tests the same core on Apple Clang
   and MSVC. The historical issue-46 manifest, harness and evidence are unchanged.
+
+`editing-core` is part of the ordinary headless CTest/CI filter. The local
+`FINALEREV_APPKIT_EDITING_TESTS=ON` option adds `mac-editing`, which opens disposable
+windows and exercises the real responder/save lifecycle; run it only during an
+attended desktop session. Automatic saving uses the selected `.fluidic` path
+after Save, or `~/Library/Application Support/Fluidic/Recovery/` beforehand.
+Recovery copies preserve unsaved state and are offered on the next launch.
 
 ### Finale source naming
 

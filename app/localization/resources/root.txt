@@ -1,5 +1,47 @@
 // UTF-8 ICU resources. Keep every message key in every shipped language.
 root {
+    SaveCleanupFailed { "The save failed and a temporary file could not be removed: {0}" }
+
+    EditInvalid { "The edit has an invalid value or musical position." }
+    EditUnsupported { "This edit is not supported for the selected notation or context." }
+    EditStaleHandle { "The selection or command no longer belongs to the current document state." }
+    EditBusy { "Finish the current edit or save before starting another operation." }
+    EditExhausted { "No unused note or entry identifiers remain in this document." }
+    EditDependency { "The score model could not validate this edit. The previous state is unchanged." }
+    EditIo { "The document could not be saved or its saved contents could not be verified." }
+    EditCancelled { "The operation was cancelled." }
+    EditExists { "The destination already exists. Choose another name or confirm replacement." }
+    EditClosed { "This document is closed." }
+    NativeInvalid { "The native document is invalid or uses an unsupported version or score projection." }
+    CounterRaised { "The stored entry counter was raised to preserve existing identifiers. Save to retain the correction." }
+    LegacyReadOnly { "Legacy MUS import has no preservation XML and remains read-only." }
+    NewNativeOnly { "New scores can be saved natively; a compatible Finale template is required for a MUSX copy." }
+    MusxCopyUnsupported { "This source archive or XML layout cannot be copied safely to MUSX. Native saving is available." }
+
+    MenuSave { "Save" }
+    MenuSaveAs { "Save As…" }
+    MenuUndo { "Undo" }
+    MenuRedo { "Redo" }
+    MenuUndoAction { "Undo {0}" }
+    MenuRedoAction { "Redo {0}" }
+    RecoverySaved { "Recovery copy saved. Choose Save to name your score." }
+    AutoSaved { "Saved" }
+    AutoSaveFailed { "Auto-save failed. Use Save As to choose another location before closing." }
+    SaveFailed { "The score could not be saved." }
+    SaveFailedDetails { "Your edits remain open. Check that the destination is writable and has free space, or choose another location with Save As." }
+    CloseSaveTitle { "Save “{0}” before closing?" }
+    CloseSaveDetails { "Save your score to keep it. Discard removes this window’s recovery copy." }
+    ButtonDiscard { "Discard" }
+    RecoveryOpenTitle { "Recovered scores" }
+    RecoveryOpenDetails { "Recovery copies from the previous session will reopen. Use Save to choose where to keep each score." }
+
+    EditFailure { "The score change could not be completed. {0}" }
+    EditNotes { "Edit Notes" }
+    EditPitch { "Change Pitch" }
+    EditDuration { "Change Duration" }
+    EditTuplet { "Change Tuplet" }
+    EditPartWidth { "Change Part Measure Width" }
+
     ExportOptionsInvalid { "The selected options are not valid for {0} export." }
     ExportDestinationExists { "{0} already exists and was not replaced." }
     ExportWriteFailed { "The export could not be written to {0}." }
@@ -12,7 +54,7 @@ root {
     ErrorInvalidEnigmaXml { "The score does not contain valid Finale EnigmaXML." }
     ErrorArchiveExtraction { "MUSX/FTMX archive extraction failed." }
     ErrorUnsupportedScore { "Not a supported Finale score, or the file is damaged. {0}" }
-    ImportReadOnlyNotice { "Import is read-only and may not interpret every Finale feature. Original bytes are retained; saving is not available." }
+    ImportReadOnlyNotice { "Some Finale features may not be interpreted. Original imported bytes are retained." }
     MenuQuitApp { "Quit {0}" }
     MenuFile { "File" }
     MenuNew { "New…" }
@@ -28,7 +70,7 @@ root {
     OpenPanelTitle { "Open Existing Score" }
     OpenPanelPrompt { "Open" }
     NewScoreTitle { "New Score" }
-    NewScoreDetails { "One staff, treble clef, C major, 4/4, and one empty measure.\nCreated in memory; saving is not available yet." }
+    NewScoreDetails { "One staff, treble clef, C major, 4/4, and one empty measure. Auto-save keeps a recovery copy until you choose Save." }
     ButtonCreate { "Create" }
     ButtonCancel { "Cancel" }
     NewScoreTitlePlaceholder { "Title (optional)" }
@@ -40,7 +82,7 @@ root {
     SummaryStaves { "Score staves: {0}" }
     SummaryMeasures { "Measures: {0}" }
     SummaryEntries { "Entries: {0}" }
-    SummaryNewDocument { "Untitled in-memory document\nOne staff · Treble clef · C major · 4/4\nOne empty measure\n\nSaving is not available in this version." }
+    SummaryNewDocument { "One staff · Treble clef · C major · 4/4. Native saving and recovery are available. Visual score editing is coming in a later stage." }
     SummaryLoaded { "Loaded in memory\nOriginal source retained: {0} bytes" }
     SummaryImportNotes { "Import notes" }
     InvalidTextEncoding { "Invalid text encoding" }

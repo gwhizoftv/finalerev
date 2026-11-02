@@ -1,0 +1,1898 @@
+{
+  "schemaVersion": 1,
+  "issue": 66,
+  "generatedAt": "2026-10-30T19:44:17.701594+00:00",
+  "implementationPin": {
+    "source": ".signals/issue-66/implementation-ready-codex.json",
+    "field": "implementationCommitSha",
+    "reason": "The later readiness commit names the product pin; embedding this document's own commit hash would be circular."
+  },
+  "actionId": "4236c42c-a187-4973-9c2a-b6526965cf41",
+  "actionSha256": "983fa82614f9346d18b25371d767c93ccc618ac7f569e2ebbfe963acdd841575",
+  "scopeHash": "0dd8fc3fea27bcd021729ad96b4ba79c469faa45420e6722f67e0a75f0846847",
+  "source": {
+    "path": "/Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx",
+    "sha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+    "provenance": "Existing authorized issue-46 controlled copy of the Finale-authored issue-12 tuplet fixture; 32 measures, three staves, 341 retained raw entries, highest ID 452. No score contents are committed.",
+    "originalBaselineSha256": "6414cb4aaf02fcd76e690db4828f08f60990a7c3bb807f3778cdab5f5df48e3b"
+  },
+  "dependencyLock": {
+    "path": "/Volumes/4TB-SOURCE/REPOS/finale/finalerev-codex/cmake/dependencies.json",
+    "sha256": "994cea35162dc579054b849eea8c3dae766e33615384f27f499b3400019da28d"
+  },
+  "dependencyPins": [
+    {
+      "id": "denigma",
+      "commit": "d76250e70c67a70a356182837f7e22b81b4f8deb"
+    },
+    {
+      "id": "musx",
+      "commit": "cfbc896e3375dda487266a43001b9a0a2c370bde"
+    },
+    {
+      "id": "finale_mus_reader",
+      "commit": "f4b1a33c668ca76cb9b3bd58cbbf9f5ff3eba167"
+    },
+    {
+      "id": "mnxdom",
+      "commit": "e21521f6802d4f801bac75e5a7c2daef714bf846"
+    },
+    {
+      "id": "smufl_mapping",
+      "commit": "0d40955ab3d7acf7b171026d7fc15befd6d5b830"
+    },
+    {
+      "id": "mx",
+      "commit": "0d3dba28a188c3273c24d52f1b15f7b63bcca765"
+    },
+    {
+      "id": "json_schema_validator",
+      "commit": "c780404a84dd9ba978ba26bc58d17cb43fa7bc80"
+    },
+    {
+      "id": "pugixml",
+      "sha256": "655ade57fa703fb421c2eb9a0113b5064bddb145d415dd1f88c79353d90d511a"
+    },
+    {
+      "id": "nlohmann_json",
+      "sha256": "42f6e95cad6ec532fd372391373363b62a14af6d771056dbfc86160e6dfff7aa"
+    },
+    {
+      "id": "zlib",
+      "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23"
+    },
+    {
+      "id": "freetype",
+      "sha256": "32427e8c471ac095853212a37aef816c60b42052d4d9e48230bab3bdf2936ccc"
+    },
+    {
+      "id": "icu",
+      "sha256": "06fa63ecb521048f8082f12ad988f6b678d90cbd88aafce24cbc94902b191d99"
+    }
+  ],
+  "sourceFileHashes": {
+    ".github/workflows/core.yml": "9f59bce0cce3667dbdfc1fa2f0ec0987b1c1eeca46476d148028a84306955be2",
+    "app/CMakeLists.txt": "bbb87be9686ff69f2ca2aa25af899c96389dc7ab37e11fd4bdf6774edce18d71",
+    "app/document/CMakeLists.txt": "10c87a2221abe6c4b776613e72f97e09f37d162cd933a0da6b08f5a25f52de01",
+    "app/document/DocumentEdit.cpp": "438893aa8a93e6cdbedea2e6ea80f512e153e53748cfb87b9ea261ef8f5b9d2a",
+    "app/document/DocumentEdit.h": "84a6321711c94a27bce3e9bcfcb5bfea3967dbbc3a96d01a5137ef9d1a7b346b",
+    "app/document/MusicDocument.cpp": "740b8f2f65563392b07207e285760687da215e2ec73ae816257fdfb077675a7c",
+    "app/document/MusicDocument.h": "b9ad7d3d79931f074adff8924902c5404005b8b700475b2d93a57c04d27b3bcb",
+    "app/document/export/ScoreExport.cpp": "bae094dd5d260864b66a07f5f416fb12a177b351b47703f1e4f17625fbca68d6",
+    "app/document/export/ScoreExport.h": "b113358c672a2b08b30ac85dada348731a913e711b64852eac90f6bb1882bb78",
+    "app/document/import/MusxImport.cpp": "ad3bf8282ef9d003efdb1757fb3387b246d3a4ebf74fa988723cef30fb00c286",
+    "app/document/import/MusxImport.h": "bf26025d7909a93375c1eac6944f539cde63b51618bbaa9bc33110d62b0a306c",
+    "app/document/save/DocumentSave.cpp": "6c7220794bad60228fa5ae69441263073cd72fa6e91e5ce8825f59021f11d71c",
+    "app/document/save/DocumentSave.h": "a4717180d0087f9aa41e3e0cd423f41c97fc3d009bacece72ca92c09bfca1797",
+    "app/document/save/MusxArchive.cpp": "e4a28fc2025f0208354b1285f68279d6aea60cc2a49c4a6258dbe28cbbc254f6",
+    "app/document/save/MusxArchive.h": "f46519942d1e1595f35d4c28765bb58dff82a076ebac07b47067783628a39c16",
+    "app/document/save/XmlPatch.cpp": "743db6fb06ea7607a44daf2b75f449c40ab45cb454c20b3a19d7b76f3ac26df8",
+    "app/document/save/XmlPatch.h": "770383b543eb49ea06e09abc1cf9503a8ec4d437d94ee77e8577206f990fc76e",
+    "app/editing/CMakeLists.txt": "7398e458fe6801ae572fe1bf0eaaac5e2e8a18beb680eb2a200aecbfdbe5df30",
+    "app/editing/EditCommand.h": "b737d00c3100f07b0bf19e4592e4c4618076a2c8bac47975e90900f9090dbf71",
+    "app/editing/NoteEntry.cpp": "94ea94994c1baccea5977e719a92a27dd9d6e34be0d8a50b0b6d1a55be39b7b0",
+    "app/editing/NoteEntry.h": "7b1a2e4ff15bfd222f2ebda3722fcd6164967570fc693caae4830e54c3169143",
+    "app/editing/Selection.cpp": "b2c63de27eba1a08ff5430672c072e66413e0bdda7bd432caf29766889ab534d",
+    "app/editing/Selection.h": "b4b5e823ed21e0860d3ea7138ec394be5143f9988f320a49135165e692375e94",
+    "app/editing/UndoHistory.cpp": "79d5ed06275ace51c80b39491a0bca73d979b107e0337d0f061fc795f9c4fb64",
+    "app/editing/UndoHistory.h": "a1f8bb420b99e6f61d6731f8ef031bd41fc745c617b7cfc6fff98e362b32f8e9",
+    "app/localization/Localization.h": "fd1ad33004e769cb398ac53896ef4c704ae15f8a5a40fd047878373427e9e218",
+    "app/localization/resources/es.txt": "5eedaff6fe65d0c2f40183b63d139b4578010db8e368c9134c01533e99d048d3",
+    "app/localization/resources/it.txt": "88deef859a9554c5e7bfb118c3ad492d2594f03d6aec46b4989e1f05cee5a565",
+    "app/localization/resources/root.txt": "c3809a07e5a582ba0d52d087dd5e838aa6733f91756c66ddc7386f8a480a3361",
+    "app/macos/ApplicationMenus.mm": "19ac33142361e933f1fff1fe8ad81063c2d1cfd29a2f797021604e2b54fd74ef",
+    "app/macos/CMakeLists.txt": "b10049109afb1c8f40feaff1a9ac65b5f4bf0e4febeac7515b91b449071dbc81",
+    "app/macos/FCMacDocumentController.mm": "c47088e9bc9c0a3996bf356e1be0f459079724824b0bd33fc5c5abcc64a95860",
+    "app/macos/FinaleAppDelegate.mm": "cda0f62e1f269d4864fd0684f910e77ae139d2669224b30bddfdd258b8e0f926",
+    "app/macos/Info.plist.in": "736014965b2eff34569e23a743f4689c527e2e400033eb8ed23940941c85440e",
+    "app/macos/MusicWindowController.h": "53bacf724306155789d192bae3b391c8d10e37ddb6a9a7b4d0c57032c258c848",
+    "app/macos/MusicWindowController.mm": "bc7fe1437eaa4d56a4623b8579711c00a070f6dae71eddc42f4e57d391b73227",
+    "tests/MacEditingTests.mm": "273b0d92b391d4572e2b9202c8f2bdcda33af5d0762d08e749405eab230a00c2",
+    "tests/MusicDocumentTests.cpp": "2d10da2a034ba907bb485ce84d5141689e648e3ede084bbd3e37c9889470928a"
+  },
+  "localChecks": [
+    {
+      "argv": [
+        "cmake",
+        "--build",
+        "--preset",
+        "debug",
+        "--target",
+        "finalerev-document-tests",
+        "Fluidic",
+        "-j",
+        "4"
+      ],
+      "exitCode": 0,
+      "testedCommit": "ffda3bf68024de05752aeb909a61b68b98c780ac"
+    },
+    {
+      "argv": [
+        "ctest",
+        "--test-dir",
+        "build/debug",
+        "-R",
+        "^(document-core|document-export|editing-core)$",
+        "--output-on-failure"
+      ],
+      "exitCode": 0,
+      "log": {
+        "path": "/private/tmp/issue66-final-portable.log",
+        "sha256": "1052b0866c961721ca0ff196ec4f7a5e84ff56f52c70e32ac1628ab57b26427f"
+      },
+      "testedCommit": "ffda3bf68024de05752aeb909a61b68b98c780ac"
+    },
+    {
+      "argv": [
+        "ctest",
+        "--test-dir",
+        "build/debug",
+        "-R",
+        "^mac-editing$",
+        "--output-on-failure"
+      ],
+      "exitCode": 0,
+      "interactiveTerminal": true,
+      "testedCommit": "540ca0e6382bfe0d9ea4d4494633dd3b6fe36602",
+      "note": "AppKit behavior passed before the subsequent portable read-back handle close correction; the corrected save path is covered by the later portable tests and gate.",
+      "log": {
+        "path": "/private/tmp/issue66-final-appkit.log",
+        "sha256": "68aa1aa8c8e3419d8b5e5330c5fac7ea22b62a590abb8efc237251483c50e951"
+      }
+    },
+    {
+      "argv": [
+        "build/debug/app/document/finalerev-document-tests",
+        "--editing-gate",
+        "/Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx",
+        "/private/tmp/issue66-editing-gate10"
+      ],
+      "exitCode": 0,
+      "log": {
+        "path": "/private/tmp/issue66-editing-gate10.log",
+        "sha256": "09abf8358d7241d769e5e872ddf7023099546cefe80f91d92f948add2d01e673"
+      },
+      "report": {
+        "path": "/private/tmp/issue66-editing-gate10/report.json",
+        "sha256": "d67d345f816e649912dc20088d2171a9d2250612623222109205ef75892ef84b"
+      },
+      "testedCommit": "ffda3bf68024de05752aeb909a61b68b98c780ac"
+    },
+    {
+      "argv": [
+        "python3",
+        "/private/tmp/issue66-audit10.py"
+      ],
+      "exitCode": 0,
+      "script": {
+        "path": "/private/tmp/issue66-audit10.py",
+        "sha256": "f0209bfad1fd78c076adb09755733edddf40ff34a759456805853c33a0c86771"
+      },
+      "result": {
+        "path": "/private/tmp/issue66-gate10-audit.json",
+        "sha256": "7f976406b57bd847885d0346156a6e5e2314984cfe95e01ced7c0a73bc4c8565"
+      }
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/app-dependencies.py",
+        "verify"
+      ],
+      "exitCode": 0,
+      "output": "No output on successful verification."
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/source_tree.py",
+        "--structure-only"
+      ],
+      "exitCode": 0,
+      "output": "source tree: hermetic checks passed"
+    }
+  ],
+  "cases": [
+    {
+      "highestAllocatedEntry": 452,
+      "musxReopen": "passed",
+      "name": "control",
+      "nativeReopen": "passed",
+      "roundtripAndExportMilliseconds": 5656,
+      "rawEntryCount": 341,
+      "preservationAudit": {
+        "name": "control",
+        "musxSha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+        "nativeSha256": "faeeae9f94c84ea56701a10edd087480ad7765b50c72ead8f2cba9dddce7276d",
+        "xmlSha256": "f7700cbfbb78d81e4619bdf1ea6fb0327ceadcffe0fc4d860928361a11520090",
+        "changedRecords": [],
+        "unchangedRawMembers": [
+          "META-INF/container.xml",
+          "NotationMetadata.xml",
+          "mimetype"
+        ],
+        "unchangedRecords": 6065
+      },
+      "finale": {
+        "status": "opened-and-saved-in-Finale",
+        "productionInput": {
+          "path": "/private/tmp/issue66-codex-gate-01/control.musx",
+          "sha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7"
+        },
+        "nativeSave": {
+          "path": "/private/tmp/issue66-codex-gate-01/control-finale-native.musx",
+          "sha256": "174fd29fab28fbff647e5aa180af3a5ffb01ad7048c78f07a996834308fe6ebf"
+        },
+        "independentlyDecodedXml": {
+          "path": "/private/tmp/issue66-codex-gate-01/control-finale-native.xml",
+          "sha256": "7bf445f04a167a91d501d2baf3f4eb063a7ccf0b2503cec9f90b59ca5c585421"
+        },
+        "fullRawDiff": {
+          "path": "/private/tmp/issue66-codex-gate-01/control-finale-native.diff",
+          "sha256": "b43224e01f071be504ace89082d522c3e0d2f61c8d5b41a8d968c73dae05db2d"
+        },
+        "semanticRecordDifferences": [
+          "header/modified/date/day: 25 -> 30"
+        ],
+        "otherObservedChanges": "No other decoded XML differences."
+      }
+    },
+    {
+      "highestAllocatedEntry": 452,
+      "musxReopen": "passed",
+      "name": "pitch",
+      "nativeReopen": "passed",
+      "roundtripAndExportMilliseconds": 5907,
+      "rawEntryCount": 341,
+      "preservationAudit": {
+        "name": "pitch",
+        "musxSha256": "f4a1adf4eb885071f1d5dbce729c24a0c0cc1688b1375333fe15976036b1731b",
+        "nativeSha256": "eea16244d36a50784c601dec54be0986ae228b71b9dd2c15edd98df3161df804",
+        "xmlSha256": "536802804c7f326a25e456131ebc928b894fba6441dd0c47ccbe9691c6a2cf6a",
+        "changedRecords": [
+          "entries/entry/entnum=129,next=130,prev=0"
+        ],
+        "unchangedRawMembers": [
+          "META-INF/container.xml",
+          "NotationMetadata.xml",
+          "mimetype"
+        ],
+        "unchangedRecords": 6064
+      },
+      "finale": {
+        "status": "opened-and-saved-in-Finale",
+        "productionInput": {
+          "path": "/private/tmp/issue66-codex-gate-03/pitch.musx",
+          "sha256": "f4a1adf4eb885071f1d5dbce729c24a0c0cc1688b1375333fe15976036b1731b"
+        },
+        "nativeSave": {
+          "path": "/private/tmp/issue66-codex-gate-03/pitch-finale-native.musx",
+          "sha256": "30aebe1f7aa80826a7961bddeadf10ad49dc5a7d71a2feef063870bc0fd81ee7"
+        },
+        "independentlyDecodedXml": {
+          "path": "/private/tmp/issue66-codex-gate-03/pitch-finale-native.xml",
+          "sha256": "def9838eb09b397219d1ba3e60d425b7ed47662f4cee49f6ec77ffb86a939cce"
+        },
+        "fullRawDiff": {
+          "path": "/private/tmp/issue66-codex-gate-03/pitch-finale-native.diff",
+          "sha256": "b43224e01f071be504ace89082d522c3e0d2f61c8d5b41a8d968c73dae05db2d"
+        },
+        "semanticRecordDifferences": [
+          "header/modified/date/day: 25 -> 30"
+        ],
+        "otherObservedChanges": "No other decoded XML differences."
+      }
+    },
+    {
+      "highestAllocatedEntry": 452,
+      "musxReopen": "passed",
+      "name": "pitch-undo",
+      "nativeReopen": "passed",
+      "roundtripAndExportMilliseconds": 5613,
+      "rawEntryCount": 341,
+      "preservationAudit": {
+        "name": "pitch-undo",
+        "musxSha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+        "nativeSha256": "faeeae9f94c84ea56701a10edd087480ad7765b50c72ead8f2cba9dddce7276d",
+        "xmlSha256": "f7700cbfbb78d81e4619bdf1ea6fb0327ceadcffe0fc4d860928361a11520090",
+        "changedRecords": [],
+        "unchangedRawMembers": [
+          "META-INF/container.xml",
+          "NotationMetadata.xml",
+          "mimetype"
+        ],
+        "unchangedRecords": 6065
+      },
+      "finale": {
+        "status": "opened-and-saved-in-Finale",
+        "productionInput": {
+          "path": "/private/tmp/issue66-codex-gate-05/pitch-undo.musx",
+          "sha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7"
+        },
+        "nativeSave": {
+          "path": "/private/tmp/issue66-codex-gate-05/pitch-undo-finale-native.musx",
+          "sha256": "db9b0d2f57fc768a651233fe294f0e9fdd7a74fcd9debea4562cbc8968246b7e"
+        },
+        "independentlyDecodedXml": {
+          "path": "/private/tmp/issue66-codex-gate-05/pitch-undo-finale-native.xml",
+          "sha256": "7bf445f04a167a91d501d2baf3f4eb063a7ccf0b2503cec9f90b59ca5c585421"
+        },
+        "fullRawDiff": {
+          "path": "/private/tmp/issue66-codex-gate-05/pitch-undo-finale-native.diff",
+          "sha256": "c9d7f6bedee2c2066e34439df189043e8ea731ff83b67693299e73b0bb7c2c8a"
+        },
+        "semanticRecordDifferences": [
+          "header/modified/date/day: 25 -> 30"
+        ],
+        "otherObservedChanges": "No other decoded XML differences."
+      }
+    },
+    {
+      "highestAllocatedEntry": 452,
+      "musxReopen": "passed",
+      "name": "pitch-redo",
+      "nativeReopen": "passed",
+      "roundtripAndExportMilliseconds": 5983,
+      "rawEntryCount": 341,
+      "preservationAudit": {
+        "name": "pitch-redo",
+        "musxSha256": "f4a1adf4eb885071f1d5dbce729c24a0c0cc1688b1375333fe15976036b1731b",
+        "nativeSha256": "eea16244d36a50784c601dec54be0986ae228b71b9dd2c15edd98df3161df804",
+        "xmlSha256": "536802804c7f326a25e456131ebc928b894fba6441dd0c47ccbe9691c6a2cf6a",
+        "changedRecords": [
+          "entries/entry/entnum=129,next=130,prev=0"
+        ],
+        "unchangedRawMembers": [
+          "META-INF/container.xml",
+          "NotationMetadata.xml",
+          "mimetype"
+        ],
+        "unchangedRecords": 6064
+      },
+      "finale": {
+        "status": "opened-and-saved-in-Finale",
+        "productionInput": {
+          "path": "/private/tmp/issue66-codex-gate-05/pitch-redo.musx",
+          "sha256": "f4a1adf4eb885071f1d5dbce729c24a0c0cc1688b1375333fe15976036b1731b"
+        },
+        "nativeSave": {
+          "path": "/private/tmp/issue66-codex-gate-05/pitch-redo-finale-native.musx",
+          "sha256": "e6b54af891cc5609cd18af561de626bfe87928df169053b5878f353054e79f85"
+        },
+        "independentlyDecodedXml": {
+          "path": "/private/tmp/issue66-codex-gate-05/pitch-redo-finale-native.xml",
+          "sha256": "def9838eb09b397219d1ba3e60d425b7ed47662f4cee49f6ec77ffb86a939cce"
+        },
+        "fullRawDiff": {
+          "path": "/private/tmp/issue66-codex-gate-05/pitch-redo-finale-native.diff",
+          "sha256": "bcafea81fda363588c10f44d2fedbc1dda83aba92ccf5626c86c3abb3eaf2ac5"
+        },
+        "semanticRecordDifferences": [
+          "header/modified/date/day: 25 -> 30"
+        ],
+        "otherObservedChanges": "No other decoded XML differences."
+      }
+    },
+    {
+      "highestAllocatedEntry": 453,
+      "musxReopen": "passed",
+      "name": "insert",
+      "nativeReopen": "passed",
+      "roundtripAndExportMilliseconds": 5951,
+      "rawEntryCount": 342,
+      "preservationAudit": {
+        "name": "insert",
+        "musxSha256": "220247005012db9330721310ede31e0bc4b9387f96c4ae0bba2f0881cd698287",
+        "nativeSha256": "6910a852697ef540cc2ceda4098da755d761d65e5e871a2cb8240e7731f93bbb",
+        "xmlSha256": "3b373ea0a5b51ae74ddacb28cef5a90feceb8f124919db957697022399cb3e52",
+        "changedRecords": [
+          "details/gfhold/cmper1=1,cmper2=1",
+          "entries/entry/entnum=453,next=0,prev=0",
+          "others/frameSpec/cmper=50,inci=0"
+        ],
+        "unchangedRawMembers": [
+          "META-INF/container.xml",
+          "NotationMetadata.xml",
+          "mimetype"
+        ],
+        "unchangedRecords": 6064
+      },
+      "finale": {
+        "status": "opened-and-saved-in-Finale",
+        "productionInput": {
+          "path": "/private/tmp/issue66-codex-gate-03/insert.musx",
+          "sha256": "220247005012db9330721310ede31e0bc4b9387f96c4ae0bba2f0881cd698287"
+        },
+        "nativeSave": {
+          "path": "/private/tmp/issue66-codex-gate-03/insert-finale-native.musx",
+          "sha256": "f2abb3050dc3236df55339e7967b4f1cb02a37a8d91e5739faf54a210c3ad397"
+        },
+        "independentlyDecodedXml": {
+          "path": "/private/tmp/issue66-codex-gate-03/insert-finale-native.xml",
+          "sha256": "ef64f48aeb0e1771aebea35529e5a275581815fb164fffa53c8e3821f0469b9b"
+        },
+        "fullRawDiff": {
+          "path": "/private/tmp/issue66-codex-gate-03/insert-finale-native.diff",
+          "sha256": "31bd277a6bcfb25f0f3226762f5c4e8f0883c2da9b5ad2e91f94acf66448c371"
+        },
+        "semanticRecordDifferences": [
+          "header/modified/date/day: 25 -> 30"
+        ],
+        "otherObservedChanges": "Whitespace and native ordering of newly inserted frame/entry records; full raw diff retained."
+      }
+    },
+    {
+      "highestAllocatedEntry": 453,
+      "musxReopen": "passed",
+      "name": "chord-add",
+      "nativeReopen": "passed",
+      "roundtripAndExportMilliseconds": 5935,
+      "rawEntryCount": 342,
+      "preservationAudit": {
+        "name": "chord-add",
+        "musxSha256": "9e44f3d012986754b01ddfd4d04943eabf2280a147160320b3383eb77e931e2a",
+        "nativeSha256": "f36d02c881664be1d38e6c5d9d4a56c4dcf8c34e33dd727049965f67fbdaabc0",
+        "xmlSha256": "8f3064590302a7a5decfc6f6adeb8459315691c22b93784bc4a3f38c4347f8d6",
+        "changedRecords": [
+          "details/gfhold/cmper1=1,cmper2=1",
+          "entries/entry/entnum=453,next=0,prev=0",
+          "others/frameSpec/cmper=50,inci=0"
+        ],
+        "unchangedRawMembers": [
+          "META-INF/container.xml",
+          "NotationMetadata.xml",
+          "mimetype"
+        ],
+        "unchangedRecords": 6064
+      },
+      "finale": {
+        "status": "opened-and-saved-in-Finale",
+        "productionInput": {
+          "path": "/private/tmp/issue66-codex-gate-06/chord-add.musx",
+          "sha256": "9e44f3d012986754b01ddfd4d04943eabf2280a147160320b3383eb77e931e2a"
+        },
+        "nativeSave": {
+          "path": "/private/tmp/issue66-codex-gate-06/chord-add-finale-native.musx",
+          "sha256": "ddee9ee5c4f49c1ab2d5f025f19db206de61a9c21169bd4f43222062b21730e1"
+        },
+        "independentlyDecodedXml": {
+          "path": "/private/tmp/issue66-codex-gate-06/chord-add-finale-native.xml",
+          "sha256": "03926c4eb89b74e28d2fcaa2a9d5143beaa4f837e92e185555c576e39b8884b5"
+        },
+        "fullRawDiff": {
+          "path": "/private/tmp/issue66-codex-gate-06/chord-add-finale-native.diff",
+          "sha256": "1c953da0359612c52f76de569e91bb7d1b15b0957ba7cbdddeb7dea3d297360d"
+        },
+        "semanticRecordDifferences": [
+          "header/modified/date/day: 25 -> 30"
+        ],
+        "otherObservedChanges": "Whitespace and native ordering of newly inserted frame/entry records; full raw diff retained."
+      }
+    },
+    {
+      "highestAllocatedEntry": 453,
+      "musxReopen": "passed",
+      "name": "chord-delete",
+      "nativeReopen": "passed",
+      "roundtripAndExportMilliseconds": 5957,
+      "rawEntryCount": 342,
+      "preservationAudit": {
+        "name": "chord-delete",
+        "musxSha256": "7a788f7e78627d7523078705dc2f297489ceb0fa6870486f7a7052b92cd9eaad",
+        "nativeSha256": "24ea9ec365c9159d1c79560ef45e8b1d0e46eec3815934ab5fc268cfadce474d",
+        "xmlSha256": "b30be1273be396866eda55b1f0409b78f3aadb030121dd6741cd6b3faaa0e236",
+        "changedRecords": [
+          "details/gfhold/cmper1=1,cmper2=1",
+          "entries/entry/entnum=453,next=0,prev=0",
+          "others/frameSpec/cmper=50,inci=0"
+        ],
+        "unchangedRawMembers": [
+          "META-INF/container.xml",
+          "NotationMetadata.xml",
+          "mimetype"
+        ],
+        "unchangedRecords": 6064
+      },
+      "finale": {
+        "status": "opened-and-saved-in-Finale",
+        "productionInput": {
+          "path": "/private/tmp/issue66-codex-gate-06/chord-delete.musx",
+          "sha256": "7a788f7e78627d7523078705dc2f297489ceb0fa6870486f7a7052b92cd9eaad"
+        },
+        "nativeSave": {
+          "path": "/private/tmp/issue66-codex-gate-06/chord-delete-finale-native.musx",
+          "sha256": "a7e523f6a77f2a2ae832b34b058cb72f42e4d7c68c567f1a5baae4d12ab491d5"
+        },
+        "independentlyDecodedXml": {
+          "path": "/private/tmp/issue66-codex-gate-06/chord-delete-finale-native.xml",
+          "sha256": "ef64f48aeb0e1771aebea35529e5a275581815fb164fffa53c8e3821f0469b9b"
+        },
+        "fullRawDiff": {
+          "path": "/private/tmp/issue66-codex-gate-06/chord-delete-finale-native.diff",
+          "sha256": "c891c097b42a7fe241e95db1170baf86db8b336381a836d2d59937ee5fbec101"
+        },
+        "semanticRecordDifferences": [
+          "header/modified/date/day: 25 -> 30"
+        ],
+        "otherObservedChanges": "Whitespace and native ordering of newly inserted frame/entry records; full raw diff retained."
+      }
+    },
+    {
+      "highestAllocatedEntry": 453,
+      "musxReopen": "passed",
+      "name": "delete-inserted",
+      "nativeReopen": "passed",
+      "roundtripAndExportMilliseconds": 5695,
+      "rawEntryCount": 341,
+      "preservationAudit": {
+        "name": "delete-inserted",
+        "musxSha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+        "nativeSha256": "905a8dc2a26d3137ed37ef9c9f118e02c15a92ea946736a2e3d6e5f72110da4b",
+        "xmlSha256": "e3f1a3ccb8090f94b71d5adfd2f3d13d8ac7c93c4e605ffa8e2ed9954040515c",
+        "changedRecords": [
+          "details/gfhold/cmper1=1,cmper2=1"
+        ],
+        "unchangedRawMembers": [
+          "META-INF/container.xml",
+          "NotationMetadata.xml",
+          "mimetype"
+        ],
+        "unchangedRecords": 6064
+      },
+      "finale": {
+        "status": "byte-identical-to-reopened-control",
+        "equivalentCase": "control",
+        "inputSha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+        "note": "No separate GUI reopen claimed for this identical byte stream."
+      }
+    },
+    {
+      "highestAllocatedEntry": 452,
+      "musxReopen": "passed",
+      "name": "delete-existing",
+      "nativeReopen": "passed",
+      "roundtripAndExportMilliseconds": 5921,
+      "rawEntryCount": 340,
+      "preservationAudit": {
+        "name": "delete-existing",
+        "musxSha256": "ba20f88710aecf849e60fbff084af9a33d5f75bde1c20097f8cdbb6ffb1bc6f6",
+        "nativeSha256": "5039c2f2ab897ea2a5fe8fac3deda59422aaa60c85928c6fa392d9b9a9bcfce5",
+        "xmlSha256": "a95b631541f1a6b54a86114ccc3aa6bdb88393d1e13062e644eb3a19120696ec",
+        "changedRecords": [
+          "entries/entry/entnum=129,next=130,prev=0",
+          "entries/entry/entnum=129,next=131,prev=0",
+          "entries/entry/entnum=130,next=131,prev=129",
+          "entries/entry/entnum=131,next=132,prev=129",
+          "entries/entry/entnum=131,next=132,prev=130",
+          "others/frameSpec/cmper=34,inci=0"
+        ],
+        "unchangedRawMembers": [
+          "META-INF/container.xml",
+          "NotationMetadata.xml",
+          "mimetype"
+        ],
+        "unchangedRecords": 6061
+      },
+      "finale": {
+        "status": "opened-and-saved-in-Finale",
+        "productionInput": {
+          "path": "/private/tmp/issue66-codex-gate-05/delete-existing.musx",
+          "sha256": "ba20f88710aecf849e60fbff084af9a33d5f75bde1c20097f8cdbb6ffb1bc6f6"
+        },
+        "nativeSave": {
+          "path": "/private/tmp/issue66-codex-gate-05/delete-existing-finale-native.musx",
+          "sha256": "a9c953b0f66ad39b4c893c85b5ed2b38a66868e179ca95006d39dbe5a186eeb6"
+        },
+        "independentlyDecodedXml": {
+          "path": "/private/tmp/issue66-codex-gate-05/delete-existing-finale-native.xml",
+          "sha256": "3c10300cc68475515d72b6a28db7c361d1d864b9218e2050bc971cf0fa961de5"
+        },
+        "fullRawDiff": {
+          "path": "/private/tmp/issue66-codex-gate-05/delete-existing-finale-native.diff",
+          "sha256": "5b71d6298aa90c348f8a923dd9c1bbf95a026c990d689062a2a1690c1a57c1b1"
+        },
+        "semanticRecordDifferences": [
+          "header/modified/date/day: 25 -> 30"
+        ],
+        "otherObservedChanges": "Whitespace and native ordering of newly inserted frame/entry records; full raw diff retained."
+      }
+    },
+    {
+      "highestAllocatedEntry": 452,
+      "musxReopen": "passed",
+      "name": "delete-undo",
+      "nativeReopen": "passed",
+      "roundtripAndExportMilliseconds": 5605,
+      "rawEntryCount": 341,
+      "preservationAudit": {
+        "name": "delete-undo",
+        "musxSha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+        "nativeSha256": "faeeae9f94c84ea56701a10edd087480ad7765b50c72ead8f2cba9dddce7276d",
+        "xmlSha256": "f7700cbfbb78d81e4619bdf1ea6fb0327ceadcffe0fc4d860928361a11520090",
+        "changedRecords": [],
+        "unchangedRawMembers": [
+          "META-INF/container.xml",
+          "NotationMetadata.xml",
+          "mimetype"
+        ],
+        "unchangedRecords": 6065
+      },
+      "finale": {
+        "status": "byte-identical-to-reopened-control",
+        "equivalentCase": "control",
+        "inputSha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+        "note": "No separate GUI reopen claimed for this identical byte stream."
+      }
+    },
+    {
+      "highestAllocatedEntry": 452,
+      "musxReopen": "passed",
+      "name": "tuplet-duration",
+      "nativeReopen": "passed",
+      "roundtripAndExportMilliseconds": 5919,
+      "rawEntryCount": 341,
+      "preservationAudit": {
+        "name": "tuplet-duration",
+        "musxSha256": "b32e58573a1937698bdf0ecee7924f7fc5fb2da74478b804d1ee10793ffb3f9b",
+        "nativeSha256": "da0bbfd6c7030271f11f35976da0d2dfd130d804ada8734fc190e570360feb0a",
+        "xmlSha256": "15042ef19828b9b8e488f4a7e401341b2391cf511b378cd7325b057e97a6b4bf",
+        "changedRecords": [
+          "entries/entry/entnum=352,next=353,prev=351",
+          "entries/entry/entnum=354,next=355,prev=353"
+        ],
+        "unchangedRawMembers": [
+          "META-INF/container.xml",
+          "NotationMetadata.xml",
+          "mimetype"
+        ],
+        "unchangedRecords": 6063
+      },
+      "finale": {
+        "status": "opened-and-saved-in-Finale",
+        "productionInput": {
+          "path": "/private/tmp/issue66-codex-gate-05/tuplet-duration.musx",
+          "sha256": "b32e58573a1937698bdf0ecee7924f7fc5fb2da74478b804d1ee10793ffb3f9b"
+        },
+        "nativeSave": {
+          "path": "/private/tmp/issue66-codex-gate-05/tuplet-duration-finale-native.musx",
+          "sha256": "71cbc69b10d93c0963bcec37474c289817036662e6b0afdde8c3457664315134"
+        },
+        "independentlyDecodedXml": {
+          "path": "/private/tmp/issue66-codex-gate-05/tuplet-duration-finale-native.xml",
+          "sha256": "4154cc14adb62916920e3876bc3bb3207fca89a411e895bd53344165cbda8418"
+        },
+        "fullRawDiff": {
+          "path": "/private/tmp/issue66-codex-gate-05/tuplet-duration-finale-native.diff",
+          "sha256": "b43224e01f071be504ace89082d522c3e0d2f61c8d5b41a8d968c73dae05db2d"
+        },
+        "semanticRecordDifferences": [
+          "header/modified/date/day: 25 -> 30"
+        ],
+        "otherObservedChanges": "No other decoded XML differences."
+      }
+    },
+    {
+      "highestAllocatedEntry": 452,
+      "musxReopen": "passed",
+      "name": "tuplet-ratio",
+      "nativeReopen": "passed",
+      "roundtripAndExportMilliseconds": 5886,
+      "rawEntryCount": 341,
+      "preservationAudit": {
+        "name": "tuplet-ratio",
+        "musxSha256": "6b891980d1b7e057fb6889aee58ecbde547d67541c9675bd6ec475859fb37523",
+        "nativeSha256": "4abeb2ecbb4690991d6c053ef5f68ad83b9c4da3d66bf99d67fc681f8a61ed50",
+        "xmlSha256": "2c90d7f2134bf022afe1b4047b50a61db412568a20379756b0ef85f77be9bdc7",
+        "changedRecords": [
+          "details/tupletDef/entnum=352,inci=0",
+          "entries/entry/entnum=352,next=353,prev=351",
+          "entries/entry/entnum=354,next=355,prev=353"
+        ],
+        "unchangedRawMembers": [
+          "META-INF/container.xml",
+          "NotationMetadata.xml",
+          "mimetype"
+        ],
+        "unchangedRecords": 6062
+      },
+      "finale": {
+        "status": "opened-and-saved-in-Finale",
+        "productionInput": {
+          "path": "/private/tmp/issue66-codex-gate-05/tuplet-ratio.musx",
+          "sha256": "6b891980d1b7e057fb6889aee58ecbde547d67541c9675bd6ec475859fb37523"
+        },
+        "nativeSave": {
+          "path": "/private/tmp/issue66-codex-gate-05/tuplet-ratio-finale-native.musx",
+          "sha256": "875025f8a13341ed99ac70c40464a19c6432dcb1595470c01b87396fdbeea4a1"
+        },
+        "independentlyDecodedXml": {
+          "path": "/private/tmp/issue66-codex-gate-05/tuplet-ratio-finale-native.xml",
+          "sha256": "c202ee91d77d36f89e0eb7f51b810e9b11e96547eed990d09b8b80d98398a0d6"
+        },
+        "fullRawDiff": {
+          "path": "/private/tmp/issue66-codex-gate-05/tuplet-ratio-finale-native.diff",
+          "sha256": "b43224e01f071be504ace89082d522c3e0d2f61c8d5b41a8d968c73dae05db2d"
+        },
+        "semanticRecordDifferences": [
+          "header/modified/date/day: 25 -> 30"
+        ],
+        "otherObservedChanges": "No other decoded XML differences."
+      }
+    },
+    {
+      "highestAllocatedEntry": 452,
+      "musxReopen": "passed",
+      "name": "part-width",
+      "nativeReopen": "passed",
+      "roundtripAndExportMilliseconds": 5867,
+      "rawEntryCount": 341,
+      "preservationAudit": {
+        "name": "part-width",
+        "musxSha256": "f67dbfc93bc95c28a8374e9415ca1206e4443cdeb0654159bf74d10b1a15dbc4",
+        "nativeSha256": "76f166d97a37bbc04338890134a1b1ea7efefc0567afb12bf5b6da89bc87ad8f",
+        "xmlSha256": "e9de3f100ff5daa8268a5388e9b5b9c19392eb547c44deefe9ee97faa6bb8af0",
+        "changedRecords": [
+          "others/measSpec/cmper=1,part=1,shared=true"
+        ],
+        "unchangedRawMembers": [
+          "META-INF/container.xml",
+          "NotationMetadata.xml",
+          "mimetype"
+        ],
+        "unchangedRecords": 6064
+      },
+      "finale": {
+        "status": "opened-and-saved-in-Finale",
+        "productionInput": {
+          "path": "/private/tmp/issue66-codex-gate-05/part-width.musx",
+          "sha256": "f67dbfc93bc95c28a8374e9415ca1206e4443cdeb0654159bf74d10b1a15dbc4"
+        },
+        "nativeSave": {
+          "path": "/private/tmp/issue66-codex-gate-05/part-width-finale-native.musx",
+          "sha256": "a8feee455b1980d1dcdd36dff5c7cf4251165652043bc95f5c2d6903610340e3"
+        },
+        "independentlyDecodedXml": {
+          "path": "/private/tmp/issue66-codex-gate-05/part-width-finale-native.xml",
+          "sha256": "2cdc4f1fd3399dd44d63b554a8162fa60ff4211c435f1251775015bdb42b5ceb"
+        },
+        "fullRawDiff": {
+          "path": "/private/tmp/issue66-codex-gate-05/part-width-finale-native.diff",
+          "sha256": "b43224e01f071be504ace89082d522c3e0d2f61c8d5b41a8d968c73dae05db2d"
+        },
+        "semanticRecordDifferences": [
+          "header/modified/date/day: 25 -> 30"
+        ],
+        "otherObservedChanges": "No other decoded XML differences."
+      }
+    }
+  ],
+  "timing": {
+    "control": {
+      "musicxmlDurations": [
+        "1/8",
+        "1/12",
+        "1/12",
+        "1/12",
+        "1/2"
+      ],
+      "mnxDurations": {
+        "ev351": "1/8",
+        "ev352": "1/12",
+        "ev353": "1/12",
+        "ev354": "1/12",
+        "ev355": "1/2"
+      },
+      "mnxPadding": [
+        [
+          1,
+          8
+        ]
+      ],
+      "followingEntry355Onset": "3/8"
+    },
+    "tuplet-duration": {
+      "musicxmlDurations": [
+        "1/8",
+        "1/8",
+        "1/12",
+        "1/24",
+        "1/2"
+      ],
+      "mnxDurations": {
+        "ev351": "1/8",
+        "ev352": "1/8",
+        "ev353": "1/12",
+        "ev354": "1/24",
+        "ev355": "1/2"
+      },
+      "mnxPadding": [
+        [
+          1,
+          8
+        ]
+      ],
+      "followingEntry355Onset": "3/8"
+    },
+    "tuplet-ratio": {
+      "musicxmlDurations": [
+        "1/8",
+        "3/16",
+        "1/8",
+        "1/16",
+        "1/2"
+      ],
+      "mnxDurations": {
+        "ev351": "1/8",
+        "ev352": "3/16",
+        "ev353": "1/8",
+        "ev354": "1/16",
+        "ev355": "1/2"
+      },
+      "mnxPadding": [],
+      "followingEntry355Onset": "1/2"
+    }
+  },
+  "finaleEnvironment": {
+    "application": "/Applications/Finale.app",
+    "version": "27.4.1.146",
+    "observations": [
+      "/private/tmp/issue66-codex-gui",
+      "/private/tmp/issue66-codex-gui-recovery"
+    ],
+    "ownership": "User authorized visible interaction with disposable score copies. Only exact owned document paths were saved/closed; original input hashes remain unchanged."
+  },
+  "independentFinaleControls": [
+    {
+      "operation": "tuplet",
+      "nativeSave": {
+        "path": "/private/tmp/issue66-independent-tuplet-native.musx",
+        "sha256": "9a91a2aca4a5036b625cb687c8d4b42361f6ed74c13bb3948c7b7415f936192a"
+      },
+      "decodedXml": {
+        "path": "/private/tmp/issue66-independent-tuplet-native.xml",
+        "sha256": "24d82662db71ef115599d8ce65bbf05f2b1cbb66263f8832eae823c61766264d"
+      },
+      "comparison": "Matching 352/353/354 symbolic durations and following onset. Finale additionally changed beat charts, measure-2 widths, staff-system horizontal scale and the beam flag on entry 353."
+    },
+    {
+      "operation": "delete",
+      "nativeSave": {
+        "path": "/private/tmp/issue66-independent-delete-native.musx",
+        "sha256": "797c0d2c155d932536829f9919b2aa0bef6c3caf75f16a36f42c7f3781857fed"
+      },
+      "decodedXml": {
+        "path": "/private/tmp/issue66-independent-delete-native.xml",
+        "sha256": "765ed950d4de9e3a368865198cabe3d4ad5bf87af02ab5e46c8201b5d8ae28d8"
+      },
+      "comparison": "Matching deletion of 130 and repaired entry/frame links. Finale additionally changed beat charts, measure-2 widths, system scale and beam flags on 131/132/133."
+    },
+    {
+      "operation": "insert",
+      "nativeSave": {
+        "path": "/private/tmp/issue66-independent-insert-native.musx",
+        "sha256": "424067dea9926d9cfc6501f2cd84aaefc05c927c38a7b9746541e3ae713b58f3"
+      },
+      "decodedXml": {
+        "path": "/private/tmp/issue66-independent-insert-native.xml",
+        "sha256": "16d80f19f2db8bd1c81233f8bad195608b6c1e917a6723804c1f535d01f7aa0a"
+      },
+      "comparison": "Structural-only comparator: Finale allocated entry 453/note 1 but C5 rather than the production C4, frame 90 rather than 50, and native spacing/part-width changes. Not claimed as identical music."
+    }
+  ],
+  "exportComparison": "MNX mnx/_x/mnxdom/createdAt is generated per conversion and excluded from undo/redo equality. All other MNX fields and other export bytes are compared. MusicXML/MNX tuplet durations are checked independently against exact rational expectations with retained NotationMetadata.xml.",
+  "platformStatus": {
+    "localAppleClang": "passed build, focused document/export/editing tests, production compatibility gate and interactive AppKit lifecycle/keyboard acceptance",
+    "msvc": "passed build, three portable tests and dependency verification at ffda3bf68024de05752aeb909a61b68b98c780ac",
+    "coordinator": "not run here; final pin-specific verification belongs to coordinator",
+    "hooks": "Commit/push hooks own their mandatory suites; this index lists explicit local commands only.",
+    "macosCI": "passed at ffda3bf68024de05752aeb909a61b68b98c780ac; four tests and dependency verification"
+  },
+  "limitations": [
+    "Stage 5 score canvas, interactive note entry, engraving and playback are not implemented.",
+    "Legacy MUS has no lexical preservation baseline and remains read-only.",
+    "New persists as .fluidic; it has no verified MUSX template.",
+    "Native original source paths remain protected across reopen.",
+    "No claim of unrestricted Finale compatibility or power-loss durability."
+  ],
+  "excludedComparator": {
+    "file": {
+      "path": "/private/tmp/issue66-independent-insert-middle-c.musx",
+      "sha256": "f5cc43f4138d99455bea784452d3598337f92bb44590bdfb9c392ce3616833f9"
+    },
+    "reason": "Mistargeted GUI attempt produced additional notes/entry 454; excluded from passing evidence."
+  },
+  "hookVerification": {
+    "productCommit": "ffda3bf68024de05752aeb909a61b68b98c780ac",
+    "precommit": "passed; no automated commands configured for this coordinator-bound action",
+    "prepush": "passed; no automated commands configured for this coordinator-bound action",
+    "logs": [
+      {
+        "path": "/private/tmp/issue66-product-commit.log",
+        "sha256": "c0a32d8937fd67abcdc96b46d6541e7eb78a6c3214c6ad6eb3bb3317c35d8eb9"
+      },
+      {
+        "path": "/private/tmp/issue66-product-push.log",
+        "sha256": "d36e327ee29fa1f41c2c51f2d01ddf1ab752c0ca0cf6865fbbc6a20b03fa299d"
+      },
+      {
+        "path": "/private/tmp/issue66-save-fix-commit.log",
+        "sha256": "8ed1f403ef8c979a3809eaba86d0f066d0c25fdb9873b457135f954d1463299c"
+      },
+      {
+        "path": "/private/tmp/issue66-save-fix-push.log",
+        "sha256": "c9c4dd9138ed1a7b082f09358c53cc60e5afb9e1651ee913cd441b514a65d2b9"
+      }
+    ]
+  },
+  "ci": {
+    "status": "passed",
+    "runId": 41113988009,
+    "url": "https://github.com/gwhizoftv/finalerev/actions/runs/41113988009",
+    "testedCommit": "ffda3bf68024de05752aeb909a61b68b98c780ac",
+    "supersededRun": {
+      "runId": 41113695225,
+      "testedCommit": "540ca0e6382bfe0d9ea4d4494633dd3b6fe36602",
+      "status": "cancelled after portable read-back handle correction"
+    },
+    "jobs": [
+      {
+        "platform": "macos-latest",
+        "jobId": 124263718849,
+        "status": "passed",
+        "url": "https://github.com/gwhizoftv/finalerev/actions/runs/41113988009/job/124263718849",
+        "buildExitCode": 0,
+        "testExitCode": 0,
+        "dependencyVerifyExitCode": 0,
+        "tests": [
+          "native-toolchain",
+          "document-core",
+          "document-export",
+          "editing-core"
+        ],
+        "testSeconds": 12.28,
+        "log": {
+          "path": "/private/tmp/issue66-ci-macos.log",
+          "sha256": "608466838fb9f31fadadffa21ebf1217c69306944712f2dc4c14e7ff379b3805"
+        }
+      },
+      {
+        "platform": "windows-2025-vs2026",
+        "jobId": 124263718464,
+        "status": "passed",
+        "url": "https://github.com/gwhizoftv/finalerev/actions/runs/41113988009/job/124263718464",
+        "buildExitCode": 0,
+        "testExitCode": 0,
+        "dependencyVerifyExitCode": 0,
+        "tests": [
+          "document-core",
+          "document-export",
+          "editing-core"
+        ],
+        "testSeconds": 50.93,
+        "log": {
+          "path": "/private/tmp/issue66-ci-windows.log",
+          "sha256": "50aa2274297aa63fc3c8040c7ee35ac118e76014cbd08f49f7d8c48cae79fa4d"
+        }
+      }
+    ],
+    "result": {
+      "path": "/private/tmp/issue66-ci-result.json",
+      "sha256": "fde1bb0afa731ca93674ba7e5c0a21f41c1f139242f83ef70fdd917980d07c56"
+    },
+    "completedAt": "2026-10-30T19:42:42Z",
+    "commands": {
+      "workflow": ".github/workflows/core.yml",
+      "build": [
+        "cmake",
+        "--build",
+        "build/debug",
+        "--config",
+        "Debug",
+        "--parallel",
+        "2"
+      ],
+      "test": [
+        "ctest",
+        "--test-dir",
+        "build/debug",
+        "-C",
+        "Debug",
+        "--output-on-failure",
+        "--no-tests=error",
+        "-R",
+        "^(document-core|document-export|editing-core|native-toolchain)$"
+      ],
+      "dependencyVerify": [
+        "python",
+        "scripts/app-dependencies.py",
+        "verify",
+        "--tools",
+        "<RUNNER_TEMP>/app-dependencies"
+      ]
+    },
+    "scopeNote": "This CI pin contains the final application/test/workflow bytes recorded in sourceFileHashes. The later product-evidence commit changes only documentation and evidence; coordinator final verification runs at that exact product pin."
+  },
+  "evidenceScope": "Existing top-level checks and source hashes describe base implementation e17238157a46fec2640561679b4cd66b107578ec; revisionRound1 records subsequent changes and verification separately.",
+  "revisionRound1": {
+    "actionId": "e225f4ad-e9ca-454c-a843-4624145e39d5",
+    "actionSha256": "11f2410bc34516e87bf858110eff0b2ce7636b773fd85dd7c8599ec9315fb033",
+    "basedOn": "e17238157a46fec2640561679b4cd66b107578ec",
+    "codeCommit": "4035244e944dba5b209df53a603154101b34f29f",
+    "updatedAt": "2026-10-31T18:01:57.588458+00:00",
+    "status": "revision work complete; local and CI checks passed; coordinator final verification pending",
+    "sourceFileHashes": {
+      ".github/workflows/core.yml": "9f59bce0cce3667dbdfc1fa2f0ec0987b1c1eeca46476d148028a84306955be2",
+      "app/CMakeLists.txt": "bbb87be9686ff69f2ca2aa25af899c96389dc7ab37e11fd4bdf6774edce18d71",
+      "app/document/CMakeLists.txt": "10c87a2221abe6c4b776613e72f97e09f37d162cd933a0da6b08f5a25f52de01",
+      "app/document/DocumentEdit.cpp": "952e056dccdb6639af5b6a0871c1486bb2ed597479d4b88dbb3a0c294d069713",
+      "app/document/DocumentEdit.h": "84a6321711c94a27bce3e9bcfcb5bfea3967dbbc3a96d01a5137ef9d1a7b346b",
+      "app/document/MusicDocument.cpp": "740b8f2f65563392b07207e285760687da215e2ec73ae816257fdfb077675a7c",
+      "app/document/MusicDocument.h": "6a334e6f9ae3bc1842f5930f647e9e25339355180d212d4584155346339b9718",
+      "app/document/export/ScoreExport.cpp": "bae094dd5d260864b66a07f5f416fb12a177b351b47703f1e4f17625fbca68d6",
+      "app/document/export/ScoreExport.h": "b113358c672a2b08b30ac85dada348731a913e711b64852eac90f6bb1882bb78",
+      "app/document/import/MusxImport.cpp": "8dbdd65c8565039070df9b03adccd26f3bee40c35807782853f3ce63349d3ffe",
+      "app/document/import/MusxImport.h": "182d41aa3250df85044ff04c0f2767f9f8d3f969ad597a3f546b3b2001a57f6b",
+      "app/document/save/DocumentSave.cpp": "6c7220794bad60228fa5ae69441263073cd72fa6e91e5ce8825f59021f11d71c",
+      "app/document/save/DocumentSave.h": "a4717180d0087f9aa41e3e0cd423f41c97fc3d009bacece72ca92c09bfca1797",
+      "app/document/save/MusxArchive.cpp": "e4a28fc2025f0208354b1285f68279d6aea60cc2a49c4a6258dbe28cbbc254f6",
+      "app/document/save/MusxArchive.h": "f46519942d1e1595f35d4c28765bb58dff82a076ebac07b47067783628a39c16",
+      "app/document/save/XmlPatch.cpp": "743db6fb06ea7607a44daf2b75f449c40ab45cb454c20b3a19d7b76f3ac26df8",
+      "app/document/save/XmlPatch.h": "770383b543eb49ea06e09abc1cf9503a8ec4d437d94ee77e8577206f990fc76e",
+      "app/editing/CMakeLists.txt": "7398e458fe6801ae572fe1bf0eaaac5e2e8a18beb680eb2a200aecbfdbe5df30",
+      "app/editing/EditCommand.h": "b737d00c3100f07b0bf19e4592e4c4618076a2c8bac47975e90900f9090dbf71",
+      "app/editing/NoteEntry.cpp": "94ea94994c1baccea5977e719a92a27dd9d6e34be0d8a50b0b6d1a55be39b7b0",
+      "app/editing/NoteEntry.h": "7b1a2e4ff15bfd222f2ebda3722fcd6164967570fc693caae4830e54c3169143",
+      "app/editing/Selection.cpp": "6241c56822bbfdeda941bb21e8dcee6a9820b012d040c8fbafbe42c34b7ba425",
+      "app/editing/Selection.h": "b4b5e823ed21e0860d3ea7138ec394be5143f9988f320a49135165e692375e94",
+      "app/editing/UndoHistory.cpp": "79d5ed06275ace51c80b39491a0bca73d979b107e0337d0f061fc795f9c4fb64",
+      "app/editing/UndoHistory.h": "a1f8bb420b99e6f61d6731f8ef031bd41fc745c617b7cfc6fff98e362b32f8e9",
+      "app/localization/Localization.h": "fd1ad33004e769cb398ac53896ef4c704ae15f8a5a40fd047878373427e9e218",
+      "app/localization/resources/es.txt": "5eedaff6fe65d0c2f40183b63d139b4578010db8e368c9134c01533e99d048d3",
+      "app/localization/resources/it.txt": "88deef859a9554c5e7bfb118c3ad492d2594f03d6aec46b4989e1f05cee5a565",
+      "app/localization/resources/root.txt": "c3809a07e5a582ba0d52d087dd5e838aa6733f91756c66ddc7386f8a480a3361",
+      "app/macos/ApplicationMenus.mm": "19ac33142361e933f1fff1fe8ad81063c2d1cfd29a2f797021604e2b54fd74ef",
+      "app/macos/CMakeLists.txt": "b10049109afb1c8f40feaff1a9ac65b5f4bf0e4febeac7515b91b449071dbc81",
+      "app/macos/FCMacDocumentController.mm": "c47088e9bc9c0a3996bf356e1be0f459079724824b0bd33fc5c5abcc64a95860",
+      "app/macos/FinaleAppDelegate.mm": "cda0f62e1f269d4864fd0684f910e77ae139d2669224b30bddfdd258b8e0f926",
+      "app/macos/Info.plist.in": "736014965b2eff34569e23a743f4689c527e2e400033eb8ed23940941c85440e",
+      "app/macos/MusicWindowController.h": "53bacf724306155789d192bae3b391c8d10e37ddb6a9a7b4d0c57032c258c848",
+      "app/macos/MusicWindowController.mm": "bc7fe1437eaa4d56a4623b8579711c00a070f6dae71eddc42f4e57d391b73227",
+      "tests/MacEditingTests.mm": "273b0d92b391d4572e2b9202c8f2bdcda33af5d0762d08e749405eab230a00c2",
+      "tests/MusicDocumentTests.cpp": "cd2dd13517609c151844a735c65d41e936fa45b613f10cfb1b85f7a1abee8261"
+    },
+    "reviewResolutions": {
+      "codex-selection": "Part membership/order comes from the private model scroll-view list; reordered, reversed, extended and nonmember ranges have focused regressions.",
+      "claude-C1": "Orphan measure overrides are retained without inventing part contexts; pitch, undo/redo and native reopen regression included.",
+      "claude-C2": "Classifies documented percussion/MIDI libraries, system baselines, staff-size, shape-note style and center-shape geometry; unknown record/field ownership remains rejected and named.",
+      "claude-C3": "Native record indexing remains linear in source size; musical comparisons follow changed entry/frame/gfhold ownership instead of scanning the Cartesian product of all parts/staves/measures/layers/voices.",
+      "claude-C4": {
+        "status": "resolved by existing owner instruction",
+        "ownerInstruction": "Yes there should be auto-save",
+        "authority": "User message in this active session; no additional permission requested."
+      },
+      "codex-independent-oracle": {
+        "status": "resolved for the tested editing families",
+        "evidence": "revisionRound1.independentFinale",
+        "limits": "Full raw records are not equal: all differences remain inventoried. Pickup-layer insertion is excluded from matched onset evidence; full-measure insertion/chord cases match onset and identities."
+      }
+    },
+    "checks": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "--preset",
+          "debug",
+          "--target",
+          "finalerev-document-tests",
+          "--parallel",
+          "2"
+        ],
+        "exitCode": 0,
+        "log": {
+          "path": "/private/tmp/issue66-revision-build.log",
+          "sha256": "173ce6c1e298425d3d8979b4189799a540f767099af29a00f2ef227e3045e52b"
+        }
+      },
+      {
+        "argv": [
+          "ctest",
+          "--preset",
+          "debug",
+          "-R",
+          "^(editing-core|document-export)$",
+          "--output-on-failure",
+          "--no-tests=error"
+        ],
+        "exitCode": 0,
+        "log": {
+          "path": "/private/tmp/issue66-revision-focused.log",
+          "sha256": "ddf94643543275c146e5db9927d61d0730f337cad812a80ff220a78fd9e5da75"
+        },
+        "note": "Before the final additional native-reopen assertion; that assertion passed in the subsequent editing-core run."
+      },
+      {
+        "argv": [
+          "ctest",
+          "--preset",
+          "debug",
+          "-R",
+          "^editing-core$",
+          "--output-on-failure",
+          "--no-tests=error"
+        ],
+        "exitCode": 0,
+        "log": {
+          "path": "/private/tmp/issue66-revision-editing-final.log",
+          "sha256": "49a2de98bb7f41943e02d83e5420d707e6bf341d7ac46c0f21c466b71011e04f"
+        }
+      },
+      {
+        "argv": [
+          "python3",
+          "scripts/source_tree.py",
+          "--structure-only"
+        ],
+        "exitCode": 0,
+        "log": {
+          "path": "/private/tmp/issue66-revision-structure.log",
+          "sha256": "c66bbecc4a2c5525fe1f1b0d3116c7aafeaa7b7fec24dc033092bfbfd7c3d21c"
+        }
+      },
+      {
+        "argv": [
+          "build/debug/app/document/finalerev-document-tests",
+          "--editing-gate",
+          "/Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx",
+          "/private/tmp/issue66-editing-gate11"
+        ],
+        "exitCode": 0,
+        "log": {
+          "path": "/private/tmp/issue66-editing-gate11.log",
+          "sha256": "05fa185d89077aa5d366b08be41688980fdadb2d999eb3afb7551f80e4da522d"
+        },
+        "audit": {
+          "path": "/private/tmp/issue66-gate11-audit.json",
+          "sha256": "7f976406b57bd847885d0346156a6e5e2314984cfe95e01ced7c0a73bc4c8565"
+        },
+        "note": "13-case artifacts match the prior gate audit hash exactly; later changes only classified additional corpus records, reused the same score-order helper and added tests."
+      }
+    ],
+    "corpusProbe": {
+      "source": {
+        "path": "/private/tmp/issue66-revision-probe.cpp",
+        "sha256": "3c19040bbeb7c9b84a3135582008f6be71cd2e501fbb9534ead040b0a8084a28"
+      },
+      "buildScript": {
+        "path": "/private/tmp/issue66-build-revision-probe.py",
+        "sha256": "2f3e08322382063c0ea621a2c8a25e7999a5c7a49d164668425af1952ea4e2ed"
+      },
+      "buildLog": {
+        "path": "/private/tmp/issue66-revision-probe-build.log",
+        "sha256": "7a663532f677079fc5a22d3eb305815790a7ee525fdb4a72fb639b6fb78fd7b9"
+      },
+      "configuration": "Apple clang Debug; existing test helpers and current revision libraries; scratch executable, no additional product entry point.",
+      "runs": [
+        {
+          "source": "large_orchestra.musx",
+          "outputDirectory": "/private/tmp/issue66-revision-corpus-large",
+          "exitCode": 0,
+          "log": {
+            "path": "/private/tmp/issue66-revision-corpus-large.log",
+            "sha256": "29c5c4af8d8c9945ac8de0bfd988b1fe7130754c888131232a07817d5b4185d8"
+          }
+        },
+        {
+          "source": "zwei_gesange.musx",
+          "outputDirectory": "/private/tmp/issue66-revision-corpus-zwei",
+          "exitCode": 0,
+          "log": {
+            "path": "/private/tmp/issue66-revision-corpus-zwei.log",
+            "sha256": "5e43d91e1e83337082e569b7a5b0daf3e72979a46e07e204daf64f8d03fd6020"
+          }
+        }
+      ],
+      "covers": "Pitch, insertion, deletion, each native/MUSX save and reopen, undo/redo and original source byte protection; does not claim Finale acceptance.",
+      "auditScript": {
+        "path": "/private/tmp/issue66-revision-corpus-audit.py",
+        "sha256": "52a5741ce0a77cd6341f59b2636429e298e3e23c31c997ce8f8f778f44f730ff"
+      },
+      "audit": {
+        "path": "/private/tmp/issue66-revision-corpus-audit.json",
+        "sha256": "fda4f4a64a77e7d4c6845f6d5c1a8876114ec9cce02cb87af37a6edd56e3cecc"
+      },
+      "auditLog": {
+        "path": "/private/tmp/issue66-revision-corpus-audit.log",
+        "sha256": "545a75b3302ed238e31e111e1ac8e1e50b05fa3a4bab3d60f26d7264dbd6ba9f"
+      },
+      "limits": "Debug timings include commit work only, excluding factories and save/reopen; one initial zwei_gesange pitch attempt rejected a contextual roundtrip before a supported note was found; no Release latency claim."
+    },
+    "ci": {
+      "status": "success",
+      "testedCommit": "4035244e944dba5b209df53a603154101b34f29f",
+      "runId": 41164277055,
+      "url": "https://github.com/gwhizoftv/finalerev/actions/runs/41164277055",
+      "jobs": [
+        {
+          "platform": "Windows/MSVC",
+          "jobId": 124428340610,
+          "conclusion": "success",
+          "tests": {
+            "document-core": 0.39,
+            "document-export": 31.99,
+            "editing-core": 2.38
+          },
+          "totalTestSeconds": 34.91,
+          "log": {
+            "path": "/private/tmp/issue66-revision-ci-124428340610.log",
+            "sha256": "848f952b676e092caecc1b8d24333962bfd7e5cbfe5bf94678df7d5895c0afbe"
+          }
+        },
+        {
+          "platform": "macOS/Apple Clang",
+          "jobId": 124428340817,
+          "conclusion": "success",
+          "tests": {
+            "native-toolchain": 0.02,
+            "document-core": 0.48,
+            "document-export": 7.76,
+            "editing-core": 0.67
+          },
+          "totalTestSeconds": 8.96,
+          "log": {
+            "path": "/private/tmp/issue66-revision-ci-124428340817.log",
+            "sha256": "533e2ff86cb12536b1a714839e2cf53b3286e670e0aaa1e8fe977684cb263f4a"
+          }
+        }
+      ],
+      "logEncoding": "Decoded job logs saved as UTF-8 with LF line endings.",
+      "scope": "Clean builds, selected tests and post-build dependency verification on both hosts. Product source bytes match codeCommit; subsequent revision commits add documentation/evidence and the readiness signal only."
+    },
+    "remaining": [
+      "Coordinator-owned final verification at the submitted product pin"
+    ],
+    "hookChecks": "Commit/push hooks reported no configured commands; hooks are not product acceptance evidence.",
+    "preparedFinaleInputs": "/private/tmp/issue66-revision-finale-01/inputs.json",
+    "independentFinale": {
+      "application": {
+        "path": "/Applications/Finalecopy.app",
+        "bundleId": "com.makemusic.Finale27",
+        "version": "27.4.1.146"
+      },
+      "status": "eight matched independent comparisons passed; three additional writer copies opened and saved by Finale",
+      "sourceSha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+      "unchangedControl": {
+        "path": "/private/tmp/issue66-revision-finale-01/unchanged-control.musx",
+        "sha256": "ff565eb872673f4144dbc359e307cb1224ba020aa4bc0b238aeb37c8acfcde1b"
+      },
+      "method": "Each oracle was edited in Finale through Computer Use on a disposable source copy. Independent BSD-rand XOR/gzip decoding compared raw native record multimaps, followed by explicit field comparisons. No generic layout/whitespace normalization removes evidence. All target assertions and all raw deltas are retained privately.",
+      "comparisonScript": {
+        "path": "/private/tmp/issue66-revision-finale-01/compare.py",
+        "sha256": "0e06d9a8c183ed8309d3e088cf5b5edca54ed9cd8effd64d89a1afc6fbca7554"
+      },
+      "decoderHelpers": {
+        "path": "/private/tmp/issue66-revision-finale-01/audit_helpers.py",
+        "sha256": "67b4c20528da049c2a209f860e9ca9d24d9e6ff4b959339398d466f937c5f18d"
+      },
+      "comparison": {
+        "path": "/private/tmp/issue66-revision-finale-01/comparison.json",
+        "sha256": "6c1c07f8af4cec773ac9dbb4dbd0691e13522e556b16b7b1963bac07ab10d076"
+      },
+      "completeRawComparison": {
+        "path": "/private/tmp/issue66-revision-finale-01/comparison-full.json",
+        "sha256": "101564ea8e911de05d434c8f07a81b3cb36e50d71aad0eff7f9fdd21b2943cc1"
+      },
+      "log": {
+        "path": "/private/tmp/issue66-revision-finale-01/comparison.log",
+        "sha256": "d4d7c56f96109ab11df7d5ec8f42ee2e9e22912ff75f84097197e5a9f68660d4"
+      },
+      "cases": [
+        {
+          "case": "pitch",
+          "finaleFile": "/private/tmp/issue66-revision-finale-01/pitch-authored.musx",
+          "finaleSha256": "cb2cb47ee8664ef03312ffe58a8fb1e6fd8e508d72c951436c4527706007b1f4",
+          "finaleXmlSha256": "a64c358933070a9c6d45026069aaa3b5f54846e6eecc9b25d8d6b72989aa66ca",
+          "writerFile": "/private/tmp/issue66-editing-gate11/pitch.musx",
+          "writerSha256": "f4a1adf4eb885071f1d5dbce729c24a0c0cc1688b1375333fe15976036b1731b",
+          "writerXmlSha256": "536802804c7f326a25e456131ebc928b894fba6441dd0c47ccbe9691c6a2cf6a",
+          "matchedTargetRecords": [
+            "entries/entry/entnum=129,next=130,prev=0"
+          ],
+          "assertions": [
+            "All entry records match byte-for-byte, including pitch/undo/redo target 129."
+          ],
+          "rawDifferingRecordKeys": [
+            "header",
+            "others/beatChart/cmper=1,inci=0",
+            "others/beatChart/cmper=1,inci=0,part=1,shared=false",
+            "others/measSpec/cmper=1",
+            "others/measSpec/cmper=1,part=1,shared=true",
+            "others/staffSystemSpec/cmper=1"
+          ],
+          "rawDifferenceCount": 6,
+          "semanticDifferenceCount": 6,
+          "unchangedRecordKeys": 6059,
+          "status": "matched target; additional Finale deltas inventoried"
+        },
+        {
+          "case": "pitch-undo",
+          "finaleFile": "/private/tmp/issue66-revision-finale-01/pitch-undo.musx",
+          "finaleSha256": "b9d0b2e2b924ff83bbe81ac78af2a950ec56debf1f8e7d040346b2f51cee3a87",
+          "finaleXmlSha256": "7a73144c5f782c683ee02a277ace3c5bdaeaa53f4bce6bda0e4bab216130ddb9",
+          "writerFile": "/private/tmp/issue66-editing-gate11/pitch-undo.musx",
+          "writerSha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+          "writerXmlSha256": "f7700cbfbb78d81e4619bdf1ea6fb0327ceadcffe0fc4d860928361a11520090",
+          "matchedTargetRecords": [
+            "entries/entry/entnum=129,next=130,prev=0"
+          ],
+          "assertions": [
+            "All entry records match byte-for-byte, including pitch/undo/redo target 129."
+          ],
+          "rawDifferingRecordKeys": [
+            "header"
+          ],
+          "rawDifferenceCount": 1,
+          "semanticDifferenceCount": 1,
+          "unchangedRecordKeys": 6064,
+          "status": "matched target; additional Finale deltas inventoried"
+        },
+        {
+          "case": "pitch-redo",
+          "finaleFile": "/private/tmp/issue66-revision-finale-01/pitch-redo.musx",
+          "finaleSha256": "397ba089b9b16a853a17159214e4529ddc3d7a46eb4009e128335531b73e01ef",
+          "finaleXmlSha256": "a64c358933070a9c6d45026069aaa3b5f54846e6eecc9b25d8d6b72989aa66ca",
+          "writerFile": "/private/tmp/issue66-editing-gate11/pitch-redo.musx",
+          "writerSha256": "f4a1adf4eb885071f1d5dbce729c24a0c0cc1688b1375333fe15976036b1731b",
+          "writerXmlSha256": "536802804c7f326a25e456131ebc928b894fba6441dd0c47ccbe9691c6a2cf6a",
+          "matchedTargetRecords": [
+            "entries/entry/entnum=129,next=130,prev=0"
+          ],
+          "assertions": [
+            "All entry records match byte-for-byte, including pitch/undo/redo target 129."
+          ],
+          "rawDifferingRecordKeys": [
+            "header",
+            "others/beatChart/cmper=1,inci=0",
+            "others/beatChart/cmper=1,inci=0,part=1,shared=false",
+            "others/measSpec/cmper=1",
+            "others/measSpec/cmper=1,part=1,shared=true",
+            "others/staffSystemSpec/cmper=1"
+          ],
+          "rawDifferenceCount": 6,
+          "semanticDifferenceCount": 6,
+          "unchangedRecordKeys": 6059,
+          "status": "matched target; additional Finale deltas inventoried"
+        },
+        {
+          "case": "insert",
+          "finaleFile": "/private/tmp/issue66-revision-finale-01/full-insert.musx",
+          "finaleSha256": "8f5a7a9067e6f908aefddb6413e6ca9e7b5fb231144b6ee892e9f5943dfac369",
+          "finaleXmlSha256": "1cb8cba88cae8653af49188c701b5ddd603fb826f5681a875fd4935a2d100b2d",
+          "writerFile": "/private/tmp/issue66-matched-insertion-output/insert.musx",
+          "writerSha256": "3c71ce470ce03c7da410fa6d8ede92fc2250abe394db749b4c7a52df67a152aa",
+          "writerXmlSha256": "6b22ea5f8301661daa7c4e04d8bea85048098d4d0fc02e62dcb6f706a31e1038",
+          "matchedTargetRecords": [
+            "entries/entry/entnum=453,next=0,prev=0"
+          ],
+          "assertions": [
+            "Full measure 2, staff 1, layer 2, onset 0; 512 EDU; note IDs and C4/E4 pitches match.",
+            "Finale adds sorted to entry 453. New frame identity is 90 in Finale and 50 in the writer; both have one incident, no spacer, and start/end entry 453.",
+            "All pre-existing entry bytes are unchanged. All other native deltas are retained in the complete audit."
+          ],
+          "rawDifferingRecordKeys": [
+            "details/gfhold/cmper1=1,cmper2=2",
+            "entries/entry/entnum=453,next=0,prev=0",
+            "header",
+            "others/beatChart/cmper=2,inci=0",
+            "others/beatChart/cmper=2,inci=0,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=1",
+            "others/beatChart/cmper=2,inci=1,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=2",
+            "others/beatChart/cmper=2,inci=2,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=3",
+            "others/beatChart/cmper=2,inci=3,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=4",
+            "others/beatChart/cmper=2,inci=4,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=5",
+            "others/beatChart/cmper=2,inci=5,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=6",
+            "others/beatChart/cmper=2,inci=7",
+            "others/beatChart/cmper=2,inci=8",
+            "others/frameSpec/cmper=50,inci=0",
+            "others/frameSpec/cmper=90,inci=0",
+            "others/measSpec/cmper=2",
+            "others/measSpec/cmper=2,part=1,shared=true",
+            "others/measSpec/cmper=2,part=2,shared=true",
+            "others/staffSystemSpec/cmper=1"
+          ],
+          "rawDifferenceCount": 24,
+          "semanticDifferenceCount": 24,
+          "unchangedRecordKeys": 6045,
+          "status": "matched target; additional Finale deltas inventoried"
+        },
+        {
+          "case": "chord-add",
+          "finaleFile": "/private/tmp/issue66-revision-finale-01/full-chord-add.musx",
+          "finaleSha256": "87b610afddb2d54cd625263903a97c2c04b1436ef805af79a9380950c7c99a7a",
+          "finaleXmlSha256": "2707e1313400ad4851729ef773c6f3595dd983200b269c94a973f443cfbbcc84",
+          "writerFile": "/private/tmp/issue66-matched-insertion-output/chord-add.musx",
+          "writerSha256": "bfd13b87d400c246355ec7dd2de0887d26997e1634ff4d52e1038be4e747a5cc",
+          "writerXmlSha256": "0a7747f31183bc2c7d1e757dee74c768d8bffe4c5599b33c61734d1836bc15e2",
+          "matchedTargetRecords": [
+            "entries/entry/entnum=453,next=0,prev=0"
+          ],
+          "assertions": [
+            "Full measure 2, staff 1, layer 2, onset 0; 512 EDU; note IDs and C4/E4 pitches match.",
+            "Finale adds sorted to entry 453. New frame identity is 90 in Finale and 50 in the writer; both have one incident, no spacer, and start/end entry 453.",
+            "All pre-existing entry bytes are unchanged. All other native deltas are retained in the complete audit."
+          ],
+          "rawDifferingRecordKeys": [
+            "details/gfhold/cmper1=1,cmper2=2",
+            "entries/entry/entnum=453,next=0,prev=0",
+            "header",
+            "others/beatChart/cmper=2,inci=0",
+            "others/beatChart/cmper=2,inci=0,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=1",
+            "others/beatChart/cmper=2,inci=1,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=2",
+            "others/beatChart/cmper=2,inci=2,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=3",
+            "others/beatChart/cmper=2,inci=3,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=4",
+            "others/beatChart/cmper=2,inci=4,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=5",
+            "others/beatChart/cmper=2,inci=5,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=6",
+            "others/beatChart/cmper=2,inci=7",
+            "others/beatChart/cmper=2,inci=8",
+            "others/frameSpec/cmper=50,inci=0",
+            "others/frameSpec/cmper=90,inci=0",
+            "others/measSpec/cmper=2",
+            "others/measSpec/cmper=2,part=1,shared=true",
+            "others/measSpec/cmper=2,part=2,shared=true",
+            "others/staffSystemSpec/cmper=1"
+          ],
+          "rawDifferenceCount": 24,
+          "semanticDifferenceCount": 24,
+          "unchangedRecordKeys": 6045,
+          "status": "matched target; additional Finale deltas inventoried"
+        },
+        {
+          "case": "chord-delete",
+          "finaleFile": "/private/tmp/issue66-revision-finale-01/full-chord-delete.musx",
+          "finaleSha256": "979d856c085ef2fe71ae69f8456714bbcaf0cdc286e859ab62ddfe2e8464db9e",
+          "finaleXmlSha256": "1cb8cba88cae8653af49188c701b5ddd603fb826f5681a875fd4935a2d100b2d",
+          "writerFile": "/private/tmp/issue66-matched-insertion-output/chord-delete.musx",
+          "writerSha256": "35d2090948a879f86957c2242bfe5c8c8f967ed64445b66a55f954e16c3a71da",
+          "writerXmlSha256": "701f3b5814a53d7904b63f4ee9a2a10c736733e226992921a783cce2798dde64",
+          "matchedTargetRecords": [
+            "entries/entry/entnum=453,next=0,prev=0"
+          ],
+          "assertions": [
+            "Full measure 2, staff 1, layer 2, onset 0; 512 EDU; note IDs and C4/E4 pitches match.",
+            "Finale adds sorted to entry 453. New frame identity is 90 in Finale and 50 in the writer; both have one incident, no spacer, and start/end entry 453.",
+            "All pre-existing entry bytes are unchanged. All other native deltas are retained in the complete audit."
+          ],
+          "rawDifferingRecordKeys": [
+            "details/gfhold/cmper1=1,cmper2=2",
+            "entries/entry/entnum=453,next=0,prev=0",
+            "header",
+            "others/beatChart/cmper=2,inci=0",
+            "others/beatChart/cmper=2,inci=0,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=1",
+            "others/beatChart/cmper=2,inci=1,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=2",
+            "others/beatChart/cmper=2,inci=2,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=3",
+            "others/beatChart/cmper=2,inci=3,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=4",
+            "others/beatChart/cmper=2,inci=4,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=5",
+            "others/beatChart/cmper=2,inci=5,part=1,shared=false",
+            "others/beatChart/cmper=2,inci=6",
+            "others/beatChart/cmper=2,inci=7",
+            "others/beatChart/cmper=2,inci=8",
+            "others/frameSpec/cmper=50,inci=0",
+            "others/frameSpec/cmper=90,inci=0",
+            "others/measSpec/cmper=2",
+            "others/measSpec/cmper=2,part=1,shared=true",
+            "others/measSpec/cmper=2,part=2,shared=true",
+            "others/staffSystemSpec/cmper=1"
+          ],
+          "rawDifferenceCount": 24,
+          "semanticDifferenceCount": 24,
+          "unchangedRecordKeys": 6045,
+          "status": "matched target; additional Finale deltas inventoried"
+        },
+        {
+          "case": "tuplet-ratio",
+          "finaleFile": "/private/tmp/issue66-revision-finale-01/tuplet-ratio-authored.musx",
+          "finaleSha256": "e7d9362f0bdcaea53ce53b2829e353134f0769811a14a6be66be8ddb4badbd5a",
+          "finaleXmlSha256": "c5ca7df24a95f890bc2378b539244ae6bfe82b9e4fdc22930596b50427d93c89",
+          "writerFile": "/private/tmp/issue66-editing-gate11/tuplet-ratio.musx",
+          "writerSha256": "6b891980d1b7e057fb6889aee58ecbde547d67541c9675bd6ec475859fb37523",
+          "writerXmlSha256": "2c90d7f2134bf022afe1b4047b50a61db412568a20379756b0ef85f77be9bdc7",
+          "matchedTargetRecords": [
+            "details/tupletDef/entnum=352,inci=0",
+            "entries/entry/entnum=352,next=353,prev=351",
+            "entries/entry/entnum=354,next=355,prev=353"
+          ],
+          "assertions": [
+            "Tuplet definition and duration entries 352/354 match byte-for-byte; 3:3 follows 512 EDU leading eighth and 1536 EDU tuplet, so following entry 355 starts at 2048 EDU (1/2).",
+            "Finale adds beam to entry 355; all other entry records match."
+          ],
+          "rawDifferingRecordKeys": [
+            "entries/entry/entnum=355,next=356,prev=354",
+            "header",
+            "others/beatChart/cmper=2,inci=0",
+            "others/beatChart/cmper=2,inci=0,part=2,shared=false",
+            "others/beatChart/cmper=2,inci=2",
+            "others/beatChart/cmper=2,inci=2,part=2,shared=false",
+            "others/beatChart/cmper=2,inci=3",
+            "others/beatChart/cmper=2,inci=3,part=2,shared=false",
+            "others/beatChart/cmper=2,inci=4",
+            "others/beatChart/cmper=2,inci=4,part=2,shared=false",
+            "others/beatChart/cmper=2,inci=5",
+            "others/beatChart/cmper=2,inci=5,part=2,shared=false",
+            "others/beatChart/cmper=2,inci=6",
+            "others/beatChart/cmper=2,inci=6,part=2,shared=false",
+            "others/beatChart/cmper=2,inci=7",
+            "others/beatChart/cmper=2,inci=7,part=2,shared=false",
+            "others/beatChart/cmper=2,inci=8",
+            "others/beatChart/cmper=2,inci=8,part=2,shared=false",
+            "others/measSpec/cmper=2",
+            "others/staffSystemSpec/cmper=1"
+          ],
+          "rawDifferenceCount": 20,
+          "semanticDifferenceCount": 20,
+          "unchangedRecordKeys": 6045,
+          "status": "matched target; additional Finale deltas inventoried"
+        },
+        {
+          "case": "part-width",
+          "finaleFile": "/private/tmp/issue66-revision-finale-01/part-width-authored.musx",
+          "finaleSha256": "7dfd97bbd200fae5549a9bd69fa3a6004a51062f84716dca82407a08dac6dc46",
+          "finaleXmlSha256": "edcd995bac5307df05093a13309165ca7c84c57fd1de31b3d83205d81a7397e4",
+          "writerFile": "/private/tmp/issue66-editing-gate11/part-width.musx",
+          "writerSha256": "f67dbfc93bc95c28a8374e9415ca1206e4443cdeb0654159bf74d10b1a15dbc4",
+          "writerXmlSha256": "e9de3f100ff5daa8268a5388e9b5b9c19392eb547c44deefe9ee97faa6bb8af0",
+          "matchedTargetRecords": [
+            "others/measSpec/cmper=1,part=1,shared=true"
+          ],
+          "assertions": [
+            "Part 1 measure 1 width 116 to 132 EVPUs exactly matches; every other measure definition and every entry record matches. Finale also updates part/page/system layout and viewing state."
+          ],
+          "rawDifferingRecordKeys": [
+            "header",
+            "others/instUsed/cmper=10,inci=0,part=1,shared=false",
+            "others/instUsed/cmper=11,inci=0,part=1,shared=false",
+            "others/instUsed/cmper=6,inci=0,part=1,shared=false",
+            "others/instUsed/cmper=7,inci=0,part=1,shared=false",
+            "others/instUsed/cmper=8,inci=0,part=1,shared=false",
+            "others/instUsed/cmper=9,inci=0,part=1,shared=false",
+            "others/pageSpec/cmper=2,part=1,shared=false",
+            "others/partDef/cmper=0",
+            "others/partDef/cmper=1",
+            "others/staffSystemSpec/cmper=1,part=1,shared=false",
+            "others/staffSystemSpec/cmper=10,part=1,shared=false",
+            "others/staffSystemSpec/cmper=11,part=1,shared=false",
+            "others/staffSystemSpec/cmper=2,part=1,shared=false",
+            "others/staffSystemSpec/cmper=3,part=1,shared=false",
+            "others/staffSystemSpec/cmper=4",
+            "others/staffSystemSpec/cmper=4,part=1,shared=false",
+            "others/staffSystemSpec/cmper=5",
+            "others/staffSystemSpec/cmper=5,part=1,shared=false",
+            "others/staffSystemSpec/cmper=6",
+            "others/staffSystemSpec/cmper=6,part=1,shared=false",
+            "others/staffSystemSpec/cmper=7,part=1,shared=false",
+            "others/staffSystemSpec/cmper=8,part=1,shared=false",
+            "others/staffSystemSpec/cmper=9,part=1,shared=false"
+          ],
+          "rawDifferenceCount": 24,
+          "semanticDifferenceCount": 24,
+          "unchangedRecordKeys": 6041,
+          "status": "matched target; additional Finale deltas inventoried"
+        }
+      ],
+      "productionResaves": {
+        "audit": {
+          "path": "/private/tmp/issue66-revision-finale-01/production-resaves.json",
+          "sha256": "bd23f3ddf7a22b32b45619d7fa13854ebff1e7d115c963d7c843308be62f762d"
+        },
+        "cases": [
+          {
+            "case": "insert",
+            "path": "/private/tmp/issue66-revision-finale-01/writer-full-insert.musx",
+            "sha256": "ecbc1a2029731e48bc8bde5e4ab3e68706850a0c3d4fd0c59d9cd52e7faa3bc7",
+            "entryAndFramePreserved": true
+          },
+          {
+            "case": "chord-add",
+            "path": "/private/tmp/issue66-revision-finale-01/writer-full-chord-add.musx",
+            "sha256": "095f3ded2783512607ce0a7d7f69141ae5532aaf069534a9749740c51fbc3d6a",
+            "entryAndFramePreserved": true
+          },
+          {
+            "case": "chord-delete",
+            "path": "/private/tmp/issue66-revision-finale-01/writer-full-chord-delete.musx",
+            "sha256": "6b64cdc427f920ad87d83cd9198c396395ccc38cf45a99d6e376993aa87e6cab",
+            "entryAndFramePreserved": true
+          }
+        ]
+      },
+      "matchedInsertionProduction": {
+        "source": {
+          "path": "/private/tmp/issue66-matched-insertion.cpp",
+          "sha256": "7ef8aae8822d487af75d3c85054e77a3b9a61ad02775572fd56b3f38f65a92de"
+        },
+        "buildScript": {
+          "path": "/private/tmp/issue66-build-matched-insertion.py",
+          "sha256": "73b854c3426d94a572b1292065e2103af49acb6af2fbbb1f306a670cafd055ac"
+        },
+        "buildLog": {
+          "path": "/private/tmp/issue66-build-matched-insertion.log",
+          "sha256": "7a663532f677079fc5a22d3eb305815790a7ee525fdb4a72fb639b6fb78fd7b9"
+        },
+        "runLog": {
+          "path": "/private/tmp/issue66-matched-insertion.log",
+          "sha256": "42998c2ae83d00f4635dbc6eb5dce94a96c349c52c8736d155879a6da5e7ea98"
+        },
+        "outputDirectory": "/private/tmp/issue66-matched-insertion-output",
+        "context": {
+          "part": 0,
+          "staff": 1,
+          "measure": 2,
+          "layer": 2,
+          "voice": 1,
+          "onset": "0/1"
+        },
+        "verification": "Current production APIs; native/MUSX save/reopen and MusicXML/MNX export for insert, chord-add and chord-delete. Independent audit also checks unchanged raw archive members and native source/current bytes. Scratch probe only; no new tracked test entry point."
+      },
+      "additionalDeltaSummary": {
+        "pitchAndRedo": "Finale changes modification day 25 to 31, pickup beat-chart allot/min widths, score measure-1 width 136 to 116, removes the redundant part-1 width override, and changes system-1 horizontal scale 10269 to 10378. Every entry matches exactly.",
+        "pitchUndo": "Matches unchanged Finale control record-for-record; only modification day differs from writer control.",
+        "fullMeasureInsertionAndChord": "Entry 453 differs only by Finale sorted flag. Frame allocation is 90 versus 50; both single incidents cover 453 with no startTime. Finale adds/updates measure-2 beat-chart slots, changes score width 457 to 463 and part-1 width 377 to 383, records part-2 width 457, and changes system-1 scale 10269 to 10237. C4 note 1 and E4 note 2 agree, including removal of note 2.",
+        "tupletRatio": "Ratio and changed duration records match exactly. Finale adds beam to entry 355, adjusts measure-2 beat charts/width 457 to 416 and system-1 scale 10269 to 10496. No other entry differs.",
+        "partWidth": "Part-1 measure-1 width 132 and all other measure definitions/entries match. Finale recalculates the Voice part into five systems, removes superseded part staff-use/system/page records, changes needsRecalc flags for score/Voice and slightly adjusts score systems 4-6 scaling. Full per-record fields remain in the private audit."
+      },
+      "excludedAttempts": [
+        {
+          "artifact": {
+            "path": "/private/tmp/issue66-revision-finale-01/insert-authored.musx",
+            "sha256": "a3aa023a75d6eada669013640cf06c0212620a615121b54b900f88efbf83b90f"
+          },
+          "reason": "Pickup insertion has C4 but Finale creates frame 90 with legacy startTime 3072 and content incident 1; writer gate insertion requests onset 0. It is not a matched onset comparator. The final comparator uses full measure 2."
+        },
+        {
+          "artifact": {
+            "path": "/private/tmp/issue66-revision-finale-01/chord-add-snapshot.musx",
+            "sha256": "f45e81dd938ebafa9ad2d83ecce3f1e6eab53d9e9cddc28ac93754270cc88257"
+          },
+          "reason": "Earlier pickup chord used Transpose/Preserve Original Notes, which exchanged note IDs as well as retaining the pickup spacer. Final full-measure chord uses Simple Entry and matches note IDs."
+        },
+        {
+          "files": [
+            "insertion-chord.musx",
+            "insert-clean.musx",
+            "chord-delete-authored.musx",
+            "tuplet-ratio.musx"
+          ],
+          "reason": "Navigation/eraser attempts changed unintended notes, removed a whole chord, or filled rests. These are diagnostic copies only and are excluded from passing comparisons. Final snapshots have explicit native assertions."
+        }
+      ],
+      "guiLog": {
+        "path": "/private/tmp/issue66-revision-finale-01/gui-01/session.jsonl",
+        "sha256": "32e1565dcc033f4af57ef5feeece429ea8b23771999caa4a6c2638b2f476519a"
+      },
+      "screenshots": [
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/chord-add-authored.jpg",
+          "sha256": "aeae6340b10be647d7bebb1408f75942acc2c678cc4d2f5336e2f71702bcebf7"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/chord-delete-authored.jpg",
+          "sha256": "450b78d242db4498cd11bcf431f21b3d1bd8aba24a03265ca44dd288ca962fc3"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/chord-erase-corrected-result.jpg",
+          "sha256": "430bb80784bf822e7ed5de7cc7f32787d8908154608da591b8bc1e88278e4a3c"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/chord-erase-recovery-target.jpg",
+          "sha256": "b59c0807026267c364826bd819ef176c2eaa1436fb6d4c78bc0fe4ce3a7f96cf"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/chord-eraser-ready.jpg",
+          "sha256": "2f90a614a71366ed67ddb597f6c537c0d55083c56862c2d20f1b4dfb83aabe08"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/chord-keyboard-selection.jpg",
+          "sha256": "50c388dfd4e07e9fcbe94a9e0ee71b2e3c6d5c045f3a51104e4628cc0b0d6bd0"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/chord-remove-selected-result.jpg",
+          "sha256": "460cc7df23f346c8cf03a474d0c3e388638001f5e98b0e020a8dc06ecbc4dd2a"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/chord-zoomed.jpg",
+          "sha256": "7c5027f21536cd8db091488c70d6ed5ca00e2b15dc0423cf68a34e36e5df7ecf"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/clean-tuplet-handles.jpg",
+          "sha256": "8013660dc48fa4dccd12ce1a2f8405827c3a7486de50f6b01d0911a76960965e"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/full-chord-add.jpg",
+          "sha256": "bc9dd3d727ab57417640b02761d70eb9beb36ec3f3ac062852a4d88b28130fde"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/full-chord-delete.jpg",
+          "sha256": "ca308cc120a403eddc004e1b9f5669e30bc401f4953b89fe79f3b7d79c15fd3d"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/full-measure-c4-click.jpg",
+          "sha256": "6106fbf8cf7a49dc4d278975eda8d4d0c8ebf9e528439d9e93fbabdc98f71cfc"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/full-measure-c4-verified.jpg",
+          "sha256": "9010c68ad30a1279760db609a841af0b3876cbd1de12ab17d26356392d30103e"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/full-measure-empty-target.jpg",
+          "sha256": "b2b90120ca03f7bce0dcd11e28b814376b6aaa5d3cf99bfa0add3b826ca415c4"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/full-measure-insert-initial.jpg",
+          "sha256": "b22d669fe436dc1ffe56aafa196cf65fd8c783b50c5a7464efb96fc4cf9920f9"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/insert-clean-c4.jpg",
+          "sha256": "d926d60d83568cfeb2acd0eb998b38689ae6074c506b2a9d0c953254dda1bf51"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/insertion-c4.jpg",
+          "sha256": "9da12b9dcc306d0045a6b3d8bc50f2c5c2513961fec699d88afcb8e4d174783b"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/insertion-layer-only-selection.jpg",
+          "sha256": "6afa68b68ac7246738086b9e24acf372edda2647b4c9e56cc1336e6db2e4c5c7"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/insertion-layer2.jpg",
+          "sha256": "96d02a1257e03b911f84ffaa9a0126c644d6bd6443b3d5f579dca4fcc596106e"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/insertion-option-selected.jpg",
+          "sha256": "29f57468144652606d772072beaa0b7e1478f7216d22f4a5217637a76035a6a0"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/insertion-selected-left.jpg",
+          "sha256": "d569f51d4c1e302008d8fddcfeddf382b0400ac6c026d676d7cc6587cf98023d"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/insertion-selected.jpg",
+          "sha256": "607546ff7a0ce313b4e67a293ba98a6e3b5190486f90222da0d812632c92be7f"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/insertion-transposed-c4.jpg",
+          "sha256": "f5fd4a1cbcbd651614823aafa976e3d7d835910e7df7e57bb2f8b6ef746777de"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/part-width-authored.jpg",
+          "sha256": "0c198c554f9225a7a405ca79621f177838412d1d9504394a11c997bc45a13401"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/pitch-authored.jpg",
+          "sha256": "1b118633db6ca04f7e83992f08184e1277003270a6664b142f5e3db312579f51"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/pitch-baseline.jpg",
+          "sha256": "dad45ebd8dee8a579ad8e411743af931f6350975b1f5e781d2fbcaeb943235da"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/pitch-redo.jpg",
+          "sha256": "1b118633db6ca04f7e83992f08184e1277003270a6664b142f5e3db312579f51"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/pitch-selection.jpg",
+          "sha256": "28cd96b3b7bfbac58374708e255f254390159818d6275f9478522f74a2d08f61"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/pitch-undo.jpg",
+          "sha256": "2209e94b51c3e0d256adabba2a019bbae72ed97fb9f02b514684eb592593a9be"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/preflight-open.jpg",
+          "sha256": "4b831bbaa64c9aba0097ef3df9c3c8ccdf3892e123db6783aae177b510c84252"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/tuplet-after-double-note.jpg",
+          "sha256": "12fafbe48be06ef8309836c83b4bd97fb613d3417dab91d6ca92141f057c6671"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/tuplet-clean-baseline.jpg",
+          "sha256": "4366ee6f2eb213bd18c9084e64bde2e97b42df4f7acec47a0022d244ee506d9e"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/tuplet-handles.jpg",
+          "sha256": "96f734acbcb59d91d2caf05ca372ff3c2ee3d6f50b28118717b262e18c969db3"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/tuplet-keyboard-selected.jpg",
+          "sha256": "0d0fb7af53d92b8f4fee17ffa557dadf1f11ba98f174436791c0ca5bc5d8f6bc"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/tuplet-note-handles.jpg",
+          "sha256": "9c83535b631b3bc8ac6f204db9d784fa9a5532c244d79ba9ee72fefc0bf130c7"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/tuplet-offset-handles.jpg",
+          "sha256": "3ded2596480e63f8af3d720f3ab0917a639f737815f3baf0c57279e2ea0ba244"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/tuplet-ratio-authored.jpg",
+          "sha256": "76bc788e62a3fc18837842153fef3ddcbb48736a5e6d167865683c18a717cabc"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/tuplet-ratio-baseline.jpg",
+          "sha256": "3f64583f9b5040d08edc3fe9b05201bb487a818b83d60cac095d52732d8cb57e"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/tuplet-selection-tool-result.jpg",
+          "sha256": "1ca5b7101b10ce9409c7b26368e0b6174c9b0b8cdbab80bdda0b1d894ca8cfd4"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/tuplet-simple-current.jpg",
+          "sha256": "aacc13e8ec1770439f099d26970c93fed22be365d52cde31ddd87bb5e0d64b47"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/unchanged-saved.jpg",
+          "sha256": "739d61913e85d645ec0e1f9fc197a594076e4db94dae29a3013ef8d0cab79523"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/upper-chord-selected.jpg",
+          "sha256": "4665df510aa3f726deb22e51b888c129297b23e8ac839299a427255a147eaccd"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/writer-full-chord-add-open-save.jpg",
+          "sha256": "3dba6fef7d15c15f206d88ec288437d048fcd332de56d09b66f0f8ed28ecdedd"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/writer-full-chord-delete-open-save.jpg",
+          "sha256": "0cf200c0bc46abc1a4e376c56958a83bdcf94e355d9efe4938b9749ba7094aeb"
+        },
+        {
+          "path": "/private/tmp/issue66-revision-finale-01/gui-01/writer-full-insert-open-save.jpg",
+          "sha256": "c74f20d1f698016900a2ca34e181720d17a18f0d57add02d7d6c51d4aaea97bb"
+        }
+      ],
+      "cleanup": {
+        "preexistingDocuments": [],
+        "remainingDocuments": [],
+        "temporarySimpleEntryOptionsRestored": true,
+        "applicationLeftRunning": true
+      },
+      "limits": "Controlled fixture and supported editing families only. Automatic Finale spacing/layout changes are observed differences, not writer equivalence claims. No broad unsupported-score compatibility claim."
+    }
+  }
+}

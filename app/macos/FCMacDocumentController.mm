@@ -15,6 +15,8 @@ using finalerev::localization::TextId;
 - (instancetype)init {
     if ((self = [super init])) {
         self.documents = [NSMutableArray array];
+        [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(recoverDocuments:) name:NSApplicationDidFinishLaunchingNotification object:nil];
+        [[NSNotificationCenter defaultCenter] addObserver:self selector:@selector(documentClosed:) name:NSWindowWillCloseNotification object:nil];
     }
     return self;
 }
@@ -25,7 +27,7 @@ using finalerev::localization::TextId;
     [alert addButtonWithTitle:FCText(TextId::ButtonOK)];
     [alert runModal];
 }
-- (void)showDocument:(std::shared_ptr<const finalerev::MusicDocument>)document {
+- (void)showDocument:(std::shared_ptr<finalerev::MusicDocument>)document {
     MusicWindowController *controller = [[MusicWindowController alloc] initWithDocument:std::move(document)];
     [self.documents addObject:controller];
     [controller showWindow:self];
@@ -46,7 +48,7 @@ using finalerev::localization::TextId;
     panel.canChooseDirectories = NO;
     panel.allowsMultipleSelection = NO;
     panel.allowedContentTypes = @[[UTType typeWithFilenameExtension:@"musx"],
-        [UTType typeWithFilenameExtension:@"ftmx"], [UTType typeWithFilenameExtension:@"mus"]];
+        [UTType typeWithFilenameExtension:@"ftmx"], [UTType typeWithFilenameExtension:@"mus"], [UTType typeWithFilenameExtension:@"fluidic"]];
     if ([panel runModal] == NSModalResponseOK) [self openPath:panel.URL.path];
 }
 - (void)newDocument:(id)sender {
@@ -68,4 +70,27 @@ using finalerev::localization::TextId;
         [self showError:error];
     }
 }
+- (void)documentClosed:(NSNotification *)notification {
+    for (MusicWindowController *controller in self.documents.copy)
+        if (controller.window == notification.object) [self.documents removeObject:controller];
+}
+- (void)recoverDocuments:(NSNotification *)notification {
+    (void)notification;
+    // Run after the launch dialog has been installed, so recovered windows stay
+    // visible and do not disappear behind a later startup window.
+    dispatch_async(dispatch_get_main_queue(), ^{
+        NSArray<NSURL *> *files = [[NSFileManager defaultManager] contentsOfDirectoryAtURL:FCRecoveryDirectory()
+            includingPropertiesForKeys:nil options:NSDirectoryEnumerationSkipsHiddenFiles error:nil];
+        NSMutableArray<NSURL *> *scores = [NSMutableArray array];
+        for (NSURL *url in files) if ([url.pathExtension isEqualToString:@"fluidic"]) [scores addObject:url];
+        if (!scores.count) return;
+        NSAlert *alert = [[NSAlert alloc] init];
+        alert.messageText = FCText(TextId::RecoveryOpenTitle);
+        alert.informativeText = FCText(TextId::RecoveryOpenDetails);
+        [alert addButtonWithTitle:FCText(TextId::ButtonOK)];
+        [alert runModal];
+        for (NSURL *url in scores) [self openPath:url.path];
+    });
+}
+- (void)dealloc { [[NSNotificationCenter defaultCenter] removeObserver:self]; }
 @end

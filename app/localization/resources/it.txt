@@ -1,5 +1,47 @@
 // UTF-8 ICU resources. Keep every message key in every shipped language.
 it {
+    SaveCleanupFailed { "Il salvataggio non è riuscito e non è stato possibile rimuovere un file temporaneo: {0}" }
+
+    EditInvalid { "La modifica contiene un valore o una posizione musicale non validi." }
+    EditUnsupported { "Questa modifica non è supportata per la notazione o il contesto selezionati." }
+    EditStaleHandle { "La selezione o il comando non appartengono più allo stato attuale del documento." }
+    EditBusy { "Completa la modifica o il salvataggio in corso prima di avviare un’altra operazione." }
+    EditExhausted { "Non restano identificatori di note o elementi disponibili in questo documento." }
+    EditDependency { "Il modello della partitura non ha potuto convalidare questa modifica. Lo stato precedente è invariato." }
+    EditIo { "Impossibile salvare il documento o verificare il contenuto salvato." }
+    EditCancelled { "L’operazione è stata annullata." }
+    EditExists { "La destinazione esiste già. Scegli un altro nome o conferma la sostituzione." }
+    EditClosed { "Questo documento è chiuso." }
+    NativeInvalid { "Il documento nativo non è valido o usa una versione o una rappresentazione della partitura non supportata." }
+    CounterRaised { "Il contatore degli elementi salvato è stato aumentato per conservare gli identificatori esistenti. Salva per conservare la correzione." }
+    LegacyReadOnly { "L’importazione MUS precedente non dispone di XML di conservazione e resta di sola lettura." }
+    NewNativeOnly { "Le nuove partiture possono essere salvate in formato nativo; una copia MUSX richiede un modello Finale compatibile." }
+    MusxCopyUnsupported { "L’archivio di origine o la struttura XML non possono essere copiati in sicurezza in MUSX. È disponibile il salvataggio nativo." }
+
+    MenuSave { "Salva" }
+    MenuSaveAs { "Salva con nome…" }
+    MenuUndo { "Annulla" }
+    MenuRedo { "Ripristina" }
+    MenuUndoAction { "Annulla {0}" }
+    MenuRedoAction { "Ripristina {0}" }
+    RecoverySaved { "Copia di recupero salvata. Scegli Salva per assegnare un nome alla partitura." }
+    AutoSaved { "Salvato" }
+    AutoSaveFailed { "Salvataggio automatico non riuscito. Usa Salva con nome per scegliere un’altra posizione prima di chiudere." }
+    SaveFailed { "Impossibile salvare la partitura." }
+    SaveFailedDetails { "Le modifiche restano aperte. Verifica che la destinazione sia scrivibile e abbia spazio libero, oppure scegli un’altra posizione con Salva con nome." }
+    CloseSaveTitle { "Salvare “{0}” prima di chiudere?" }
+    CloseSaveDetails { "Salva la partitura per conservarla. Scarta elimina la copia di recupero di questa finestra." }
+    ButtonDiscard { "Scarta" }
+    RecoveryOpenTitle { "Partiture recuperate" }
+    RecoveryOpenDetails { "Le copie di recupero della sessione precedente verranno riaperte. Usa Salva per scegliere dove conservare ogni partitura." }
+
+    EditFailure { "Impossibile completare la modifica della partitura. {0}" }
+    EditNotes { "Modifica note" }
+    EditPitch { "Modifica altezza" }
+    EditDuration { "Modifica durata" }
+    EditTuplet { "Modifica gruppo irregolare" }
+    EditPartWidth { "Modifica larghezza della battuta nella parte" }
+
     ExportOptionsInvalid { "Le opzioni selezionate non sono valide per l'esportazione in {0}." }
     ExportDestinationExists { "{0} esiste già e non è stato sostituito." }
     ExportWriteFailed { "Impossibile scrivere l'esportazione in {0}." }
@@ -12,7 +54,7 @@ it {
     ErrorInvalidEnigmaXml { "La partitura non contiene EnigmaXML di Finale valido." }
     ErrorArchiveExtraction { "Estrazione dell'archivio MUSX/FTMX non riuscita." }
     ErrorUnsupportedScore { "Non è una partitura di Finale supportata oppure il file è danneggiato. {0}" }
-    ImportReadOnlyNotice { "L'importazione è di sola lettura e potrebbe non interpretare tutte le funzioni di Finale. I byte originali vengono conservati; il salvataggio non è disponibile." }
+    ImportReadOnlyNotice { "Alcune funzioni di Finale potrebbero non essere interpretate. I byte originali importati vengono conservati." }
     MenuQuitApp { "Esci da {0}" }
     MenuFile { "File" }
     MenuNew { "Nuovo…" }
@@ -28,7 +70,7 @@ it {
     OpenPanelTitle { "Apri partitura esistente" }
     OpenPanelPrompt { "Apri" }
     NewScoreTitle { "Nuova partitura" }
-    NewScoreDetails { "Un pentagramma, chiave di violino, do maggiore, 4/4 e una battuta vuota.\nCreata in memoria; il salvataggio non è ancora disponibile." }
+    NewScoreDetails { "Un pentagramma, chiave di violino, do maggiore, 4/4 e una battuta vuota. Il salvataggio automatico conserva una copia di recupero finché non scegli Salva." }
     ButtonCreate { "Crea" }
     ButtonCancel { "Annulla" }
     NewScoreTitlePlaceholder { "Titolo (facoltativo)" }
@@ -40,7 +82,7 @@ it {
     SummaryStaves { "Pentagrammi della partitura: {0}" }
     SummaryMeasures { "Battute: {0}" }
     SummaryEntries { "Elementi: {0}" }
-    SummaryNewDocument { "Documento senza titolo in memoria\nUn pentagramma · Chiave di violino · Do maggiore · 4/4\nUna battuta vuota\n\nIl salvataggio non è disponibile in questa versione." }
+    SummaryNewDocument { "Un pentagramma · Chiave di violino · Do maggiore · 4/4. Sono disponibili il salvataggio nativo e il recupero. La modifica visiva delle partiture arriverà in una fase successiva." }
     SummaryLoaded { "Caricato in memoria\nSorgente originale conservata: {0} byte" }
     SummaryImportNotes { "Note di importazione" }
     InvalidTextEncoding { "Codifica del testo non valida" }
