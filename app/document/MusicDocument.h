@@ -12,6 +12,7 @@
 #include <vector>
 
 namespace finalerev {
+struct ScoreView;
 namespace integration { class Model; class EditTransaction; struct WorkingState; struct Control; }
 namespace editing { class UndoHistory; class Selection; }
 namespace saving { class SaveReceipt; class SaveAccess; }
@@ -112,6 +113,7 @@ public:
     Result<std::vector<EntryView>> entries(MusicalContext) const;
     Result<NoteView> note(NoteHandle) const;
     Summary summary() const;
+    Result<std::shared_ptr<const ScoreView>> scoreView(std::uint16_t part = 0) const;
     // The returned bytes are a copy of one immutable published revision.
     std::string currentXml() const;
 private:
@@ -119,6 +121,7 @@ private:
     std::weak_ptr<integration::Control> control_;
     DocumentToken token_;
     std::uint64_t revision_{};
+    std::string title_;
     friend class MusicDocument;
     friend class integration::EditTransaction;
     friend class editing::UndoHistory;

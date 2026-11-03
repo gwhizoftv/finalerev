@@ -385,7 +385,8 @@ Loaded create() {
       <adjust>-10</adjust><clefChar>38</clefChar><clefYDisp>-6</clefYDisp>
       </clefDef></clefOptions></options><others>
       <layerAtts cmper="0"/><layerAtts cmper="1"/><layerAtts cmper="2"/><layerAtts cmper="3"/>
-      <staffSpec cmper="1"><staffLines>5</staffLines><lineSpace>24</lineSpace><defaultClef>0</defaultClef></staffSpec>
+      <staffSpec cmper="1"><staffLines>5</staffLines><lineSpace>24</lineSpace><defaultClef>0</defaultClef>
+      <dwRestOffset>-4</dwRestOffset><wRestOffset>-4</wRestOffset><hRestOffset>-4</hRestOffset><otherRestOffset>-4</otherRestOffset></staffSpec>
       <measSpec cmper="1"><keySig><key>0</key></keySig><beats>4</beats><divbeat>1024</divbeat>
       <dispBeats>4</dispBeats><dispDivbeat>1024</dispDivbeat></measSpec>
       </others><details><gfhold cmper1="1" cmper2="1"><clefID>0</clefID><clefPercent>100</clefPercent></gfhold></details>

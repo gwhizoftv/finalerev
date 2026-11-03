@@ -1,5 +1,5 @@
 add_library(finalerev-document MusicDocument.cpp import/MusxImport.cpp export/ScoreExport.cpp
-  DocumentEdit.cpp save/XmlPatch.cpp save/MusxArchive.cpp save/DocumentSave.cpp)
+  DocumentEdit.cpp import/ScoreView.cpp save/XmlPatch.cpp save/MusxArchive.cpp save/DocumentSave.cpp)
 target_include_directories(finalerev-document PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
 target_link_libraries(finalerev-document PUBLIC finalerev-localization PRIVATE musx finale_mus_reader::finale_mus_reader denigma::enigmaxml pugixml)
 target_link_libraries(finalerev-document PRIVATE denigma::musicxml denigma::mnx denigma::mss denigma::svg)

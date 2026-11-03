@@ -86,4 +86,41 @@ es {
     SummaryLoaded { "Cargado en memoria\nFuente original conservada: {0} bytes" }
     SummaryImportNotes { "Notas de importación" }
     InvalidTextEncoding { "Codificación de texto no válida" }
+    ViewScore { "Partitura" }
+    ViewPart { "Partitura o parte mostrada" }
+    ViewZoom { "Zoom" }
+    ViewZoomPercent { "{0, number, percent}" }
+    ViewZoomIn { "Acercar" }
+    ViewZoomOut { "Alejar" }
+    ViewActualSize { "100%" }
+    ViewFitPage { "Ajustar página" }
+    ViewFitWidth { "Ajustar ancho" }
+    ViewDiagnostics { "Diagnósticos" }
+    ViewPage { "Página {0} de {1}" }
+    ViewAccessibility { "Páginas de la partitura" }
+    LayoutBusy { "Preparando la partitura…" }
+    LayoutPartial { "Vista parcial de la notación: consulte los diagnósticos." }
+    LayoutReady { "Vista de la partitura" }
+    LayoutInvalid { "No se pudo preparar la partitura." }
+    LayoutOmitted { "{0, plural, one {# elemento no compatible} other {# elementos no compatibles}}: {1}." }
+    LayoutLocation { "Pentagrama {0}, compás {1}." }
+    LayoutLimit { "No se pudo preparar la partitura: {0, select, deadline {se alcanzó el límite de tiempo} pages {se alcanzó el límite de páginas} primitives {se alcanzó el límite de elementos gráficos} entries {se alcanzó el límite de entradas} overwide_measure {un compás supera el ancho disponible del sistema} overheight_system {un sistema supera la altura disponible de la página} system_above_page {un sistema sobresale por encima de la página} Bravura {la fuente Bravura requerida no está disponible} rational_timing {duración rítmica no válida} measure_duration {duración rítmica no válida} entry_timing {duración rítmica no válida} system_duration {duración rítmica no válida} page_settings {dimensiones o márgenes de página no válidos} system_scale {geometría del sistema no válida} system_staff {geometría del sistema no válida} system_margins {geometría del sistema no válida} system_width {geometría del sistema no válida} system_top {geometría del sistema no válida} glyph_size {medidas de la fuente musical no válidas} font_metrics {medidas de la fuente musical no válidas} text_size {medidas del texto no válidas} text_metrics {medidas del texto no válidas} text_glyph {medidas del texto no válidas} chord_notes {geometría de nota o acorde no válida} note_scale {geometría de nota o acorde no válida} geometry {geometría gráfica no válida} non_progress {la paginación no pudo avanzar} input_limits {datos de partitura no válidos o excesivos} staff_measures {datos de partitura no válidos o excesivos} missing_staff_measure {datos de partitura no válidos o excesivos} other {se alcanzó un límite de recursos o geometría}}." }
+    LayoutFailureDetails { "{0} Detalles: {1}" }
+    LayoutMissingFont { "Falta la fuente de notación requerida: {0}." }
+    LayoutMissingGlyph { "Falta el símbolo de notación: {0}." }
+    LayoutFontSubstitution { "La fuente de notación {0} se muestra con Bravura." }
+    LayoutTextFontSubstitution { "La fuente de texto {0} se muestra con una fuente alternativa." }
+    LayoutReflow { "Se recalcularon algunos ajustes de espaciado o sistemas importados." }
+    LayoutLegacyCoverage { "La importación antigua puede no conservar toda la notación original." }
+    LayoutMoreDiagnostics { "Diagnósticos adicionales: {0}." }
+    NotationOther { "notación no reconocida" }
+    NotationStaff { "notación del pentagrama o voces de la parte" }
+    NotationClef { "clave" }
+    NotationKeyTime { "armadura o indicación de compás" }
+    NotationDuration { "duración escrita" }
+    NotationVoice { "voz o nota de adorno" }
+    NotationBeam { "barra de unión" }
+    NotationTuplet { "grupo irregular" }
+    NotationTie { "ligadura de prolongación" }
+    NotationAnnotations { "anotaciones o grabado personalizado" }
 }

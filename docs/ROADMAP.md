@@ -53,7 +53,7 @@ separate native UI libraries, each with its own executable:
 | --- | --- | --- |
 | `app/document/` | `finalerev-document` | Existing immutable session, `import/MusxImport`, and portable `export/ScoreExport`; the document registry remains future work. |
 | `app/editing/` | `finalerev-editing` | Production commands, musical selection, undo/redo and bounded note entry. |
-| `app/layout/` | `finalerev-layout` | Planned spacing, systems, pages, positioned-glyph display list, hit regions, glyph mapping and font-metrics interface. |
+| `app/layout/` | `finalerev-layout` | Stage 5A measured notation, systems, pages, display list, hit regions, glyph mapping and font-metrics interface; see LAYOUT.md for coverage. |
 | `app/playback/` | `finalerev-playback` | Planned repeat traversal, performance-event timeline, settings and backend interface. |
 | `app/macos/` | `Fluidic` + `finalerev-macos-ui` | Stage 2 implements the AppKit UI library and a bundle containing `main.mm`. Drawing, printing and Audio Unit hosting follow their features. |
 | `app/windows/` | `finalerev-windows-ui` + `FluidicWin` | Planned native Windows application; UI framework, rendering and audio APIs remain open. |
@@ -96,7 +96,9 @@ not require an API rename.
 | 2 | component extraction | **Implemented in issue 60.** Extract `FinaleAppDelegate`, `FCMacDocumentController`, `MusicWindowController`, `FinaleLaunchDialog` and `ApplicationMenus` into `finalerev-macos-ui`; the Fluidic bundle keeps `main.mm`, including the unchanged `--inspect` path. Behavior and CI scope are unchanged. |
 | 3 | dependency reuse | **Implemented in issue 64.** Portable `document/export/ScoreExport` over Denigma's MusicXML, MNX, MuseScore style sheet (`.mss`) and Finale Shape Designer SVG converters, with input routing, multiple outputs, options, diagnostics and a protected directory writer. Native Export UI is a follow-up. |
 | 4 | new implementation | Implemented in issue 66: `EditCommand`, `UndoHistory`, `Selection`, `NoteEntry`, validated document reconstruction, native persistence, bounded MUSX copies and AppKit save/recovery. See [EDITING](EDITING.md) for the support boundary and recorded acceptance. |
-| 5 | new implementation | Pending: display list, page/system/notation layout, smufl_mapping glyph mapping and `FontMetrics`, then macOS `MusView` drawing and printing. |
+| 5A | new implementation | Current-model portable layout and macOS score/part viewing in issue 68. [LAYOUT](LAYOUT.md) records the declared subset and acceptance evidence. |
+| 5B | new implementation | Pending: interactive selection/note entry and editing UI. |
+| 5C | new implementation | Pending: print/PDF consumers of physical page geometry. |
 | 6 | new implementation | Pending: playback timeline, repeat traversal and settings, then the macOS Audio Unit backend. |
 | 7 | new implementation | Pending: Windows UI library and `FluidicWin` after the Windows framework decision. |
 

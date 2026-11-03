@@ -151,3 +151,17 @@ code; the format does not claim to be a general Finale serializer.
 Controlled Finale comparisons retain only provenance, hashes and results in
 `docs/editing/evidence.json`. Private score copies and screenshots remain outside
 the repository. No new score, font or third-party source is redistributed.
+
+## Runtime score-view fonts (Stage 5A)
+
+The score view uses the user-installed Bravura face for standard semantic notation
+and installed Helvetica for plain score text. Core Text may resolve additional
+faces for Unicode scripts; the display list records every actual face. No Bravura,
+Helvetica, Maestro or Finale Maestro font bytes are copied into the repository
+or application bundle. Bravura identifies its licence as SIL Open Font License
+1.1; users install it separately and retain its accompanying licence. System
+fonts remain supplied by the operating system. Finale fonts used for local
+comparison remain subject to their supplying product licence and are not
+redistributed. Versions and file hashes actually used are in
+[the layout evidence](docs/layout/evidence.json). Existing smufl_mapping notices
+and its pinned dependency licence continue to apply.

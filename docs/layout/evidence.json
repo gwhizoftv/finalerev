@@ -1,0 +1,2103 @@
+{
+  "schemaVersion": 1,
+  "issue": 68,
+  "generatedAt": "2026-11-02T21:07:56.225095+00:00",
+  "status": "Revision 1 submitted for review: reported failures corrected and local corpus/timing evidence extended; remaining acceptance gaps are explicit. No final Stage 5A acceptance claim.",
+  "scopeHash": "476f7ad02ea29468e31744cb00401dde136893a24fac1d8e651eff74fd27676d",
+  "revision1": {
+    "actionId": "8e8ec352-1304-4040-95e9-0d1623da7f0e",
+    "actionSha256": "c98469f0b88d99f83360ea772fffd753995b797a2c305c268997540ad51ceaa1",
+    "inputSetHash": "a1bff44ba4252257e7ae4da80e59e6409e99ed5e2281ccfaa054a4bcf52e71ee",
+    "basedOn": [
+      "78df664f87e1fe19fb3792239178a42b6ab28c0e"
+    ],
+    "reviewPins": {
+      "claude": "9ad520800a66fa136c5905e07b653ed8a5dfdd96",
+      "codex": "ce7675667086cc40fe38edc8b0ea81819215eeb7"
+    },
+    "productPin": {
+      "source": ".signals/issue-68/revision-ready-codex-round-1.json",
+      "field": "revisedBranchHead"
+    },
+    "testedCodeCommitSha": "76ce65e1792079fb08a8b69b9c7e6958e4044422",
+    "testedSourceFileHashes": {
+      ".github/workflows/core.yml": "ea153b33132ef3c878bf7d296482b06c3c6a762ca5894945b5649eaf7bca09ad",
+      "app/CMakeLists.txt": "abcfee26027dab64b4719ca93461ec7551b2b0df3a6e91bdd1e8a929314425d9",
+      "app/document/CMakeLists.txt": "28f1e6fd42c05d9481369a0f9eb9613ba38bf2612dbd1d9ab731cd000867de7e",
+      "app/document/MusicDocument.cpp": "6cf2d4d1f0692ff2087eebf09535fcb911cc381440a4c3a22509aa5235947862",
+      "app/document/MusicDocument.h": "97db760178f6b3a0625f0397f7080c5e5968126c6950e676589d36e925159632",
+      "app/document/ScoreView.h": "ff8f0f889c6314a59630f3cb04fdf2be02aa94af4a0718605c83436b11170e80",
+      "app/document/import/MusxImport.cpp": "b5a30e1f7d94be8f2e2a1ef013daf4860e24adeebbb26921e361834399d119ab",
+      "app/document/import/MusxImport.h": "b10085d11330420ae02dc2db7d1f5136c6af0ed5ff57127924927b5835571660",
+      "app/document/import/ScoreView.cpp": "3506e08c35c66e6fc1842ea8f59c1498727afe431f6b923a993f6a548f311bdb",
+      "app/layout/CMakeLists.txt": "6b47e4f1874fc1808070d32dd7f432954bb0aee2d0a591b269101a5e119c8828",
+      "app/layout/DisplayList.h": "cabe16913a3923bbeb5a5059425a87733dd6ba57d80b21053cf95c7fd755fc58",
+      "app/layout/FontMetrics.h": "cf1efcd47f0c0db42bb99f5e6dd0ab8d261fae49437e957d9c3094816e8ab46f",
+      "app/layout/GlyphMapping.cpp": "bf8a2a3620ddf3a128999179bbdf20c6c0ab2db62a6b716f472fb8fa7eb5698c",
+      "app/layout/GlyphMapping.h": "8f76cb4de234775100495d785077efea4541058425e336eb3bd682985e6974c7",
+      "app/layout/NotationLayout.cpp": "db60cddfa4652658866b5f8880edbee8f31d5d02957b5cbefc20a5e1161b21b5",
+      "app/layout/NotationLayout.h": "7f3d2f182429178b8fde3c67502b9203735fb717f4afe7b972628dbd9269f74f",
+      "app/layout/PageLayout.cpp": "2273253023fc4bb353636ad5a21f8dec8a713eeceb91a402aba26920680f1ffb",
+      "app/layout/PageLayout.h": "5dad95b15d1c6c50e702e92880d16bd077f262c836d8462683de5d0ba2cf7b75",
+      "app/layout/SystemLayout.cpp": "4c0c3e0acc6b36fe3a439a937414b6a4f100d3df09828df43d593ce13e231b2c",
+      "app/layout/SystemLayout.h": "826f0b172b1f5030486f8ce9d19f21be10802a9e6ea9c374c1ce64967f00f089",
+      "app/localization/Localization.h": "9effef72dc7e5d36ec1d339dced278a837656c92225f36693fc7fbb188d0df57",
+      "app/localization/resources/es.txt": "3403a18c717b0c959b59094e05a103bba4f27078a332b756f7c3c290a357dbc4",
+      "app/localization/resources/it.txt": "a122b7229ca37df14c77579c8b46d9805f31d896ebf84e80efbda93203fe6e2c",
+      "app/localization/resources/root.txt": "1c13a60168901a01d50af31f7f00ec2ab20dc7a5197c05b6c4293332f91e3d98",
+      "app/macos/CMakeLists.txt": "fae7b544dc994f831711723101e47bf73232bb55c6827b43e15d60b57f43d2f6",
+      "app/macos/CoreTextFontMetrics.h": "13f7be9284392d3425aff2792f2cf5e99c44fa7cdb9dc4976a43ca41483b7e80",
+      "app/macos/CoreTextFontMetrics.mm": "bde895a82a13ff96664d0073864ebc8b34d43730d04dc67003d1f9293030171b",
+      "app/macos/MusView.h": "ff3a8221966ca27f0ffe49b8d3ec102d7aacf023454dade232f18a365925d2aa",
+      "app/macos/MusView.mm": "ff2515fecf99d84024cb1519c86ca1cf92dd85a66e1e4eff5e7faf80647c953d",
+      "app/macos/MusicWindowController.h": "01e10d80b601eaf988717e7edd9e60e1200142182252bc2982c6caa7bb661b4b",
+      "app/macos/MusicWindowController.mm": "d4c7dbf6cb9fbea7b25a81d1aee35e3bc4197e3b885c7e78326cc15c70ac3b3f",
+      "tests/MacEditingTests.mm": "744198a99a0bd8dde02dc5b3dcff41beeed82ebb4035f1ff2282060de0d9e214",
+      "tests/MusicDocumentTests.cpp": "76dd74f35af7fde0ecd45174466b872c5ea01c8a308e50b9e1d0080e21e8ddd8"
+    },
+    "testedSourceManifestSha256": "3a1afaee9976385b3928b4b84d266638df6abfc02067fa568e5ffabc3b3ae1a9",
+    "codePinNote": "The subsequent evidence-only commit records these measured source bytes; the readiness signal pins that product successor.",
+    "fixes": [
+      {
+        "finding": "Claude F1",
+        "result": "Grace notes and zero-length tuplets are explicitly unsupported rather than fatal. Visible entries beyond a measure are omitted with markers clamped to its end, preserving ordinary notes and immutable source onsets. All seven named fixtures and all seven owner scores render Partial in both metric providers."
+      },
+      {
+        "finding": "Claude F2",
+        "result": "Fatal diagnostics survive the 200-item cap. Displaced rows are counted, internal failure reasons are rendered through localized ICU selectors, and upstream exception details remain available. Regression covers a full cap followed by the page limit."
+      },
+      {
+        "finding": "Claude F3",
+        "result": "Resolved ordinary ties no longer require the target tieEnd flag. Regression verifies continuations with and without that flag."
+      },
+      {
+        "finding": "Claude F4",
+        "result": "Zoom passes a numeric ratio to a catalog percent pattern; tests verify English, Spanish nonbreaking-space, and Italian output."
+      },
+      {
+        "finding": "Codex 7",
+        "result": "Bottom clearance scales with the staff system even under Hold Margins. The independent first-page PDF anchors now agree within one EVPU; horizontal reflow remains a documented limitation."
+      }
+    ],
+    "environment": {
+      "os": "macOS 26.4.1 (25E253)",
+      "compiler": "Apple clang 21.0.0 (clang-2100.1.1.101)",
+      "nativeArchitecture": "arm64",
+      "releaseBinaryArchitectures": [
+        "arm64",
+        "x86_64"
+      ],
+      "buildMode": "Release",
+      "backingScale": 1,
+      "finale": "27.4.1.146",
+      "fonts": [
+        {
+          "postScript": "Bravura",
+          "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+          "version": "Version 1.450"
+        },
+        {
+          "postScript": "Helvetica",
+          "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+          "version": "17.0d1e1"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "--preset",
+          "debug"
+        ],
+        "exitCode": 0
+      },
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "--preset",
+          "release"
+        ],
+        "exitCode": 0
+      },
+      {
+        "argv": [
+          "ctest",
+          "--test-dir",
+          "build/debug",
+          "--output-on-failure",
+          "-R",
+          "^(layout-core|document-core|mac-editing)$"
+        ],
+        "exitCode": 0,
+        "log": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/focused-debug.log",
+          "sha256": "a9265a77dd34458787aac8ed9408b332f823d09112f06402250b20335a83b66e"
+        }
+      },
+      {
+        "argv": [
+          "ctest",
+          "--test-dir",
+          "build/release",
+          "--output-on-failure",
+          "-R",
+          "^(layout-core|document-core)$"
+        ],
+        "exitCode": 0,
+        "log": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/focused-release.log",
+          "sha256": "24f971a93a619ef4760a2014371ef4b76b0b15d59bb62d2955eb2e2e744787ad"
+        }
+      }
+    ],
+    "verificationOwnership": "Focused local checks only for this revision. Commit/push hooks own mandatory checks; coordinator owns final sh scripts/check.sh at the approved pin. Historical initial full-suite results below do not imply that final verification has run for this revision.",
+    "corpusRun": {
+      "driver": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/collect-layout.py",
+        "sha256": "58a70b3bbf01414f2711d24651f80a9427cfedb96dae32dbbb968596782597e4"
+      },
+      "runs": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/runs.json",
+        "sha256": "243324972d2dad396170fdb6bc298e839c3119b8efa56a89c86abb10194451cd"
+      },
+      "cases": [
+        {
+          "case": "controlled",
+          "inputSha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 3,
+          "portableOutcome": 1,
+          "portablePages": 2,
+          "windowPublicationP95Ms": 72.683958,
+          "projectionP95Ms": 15.35675,
+          "redrawP95Ms": 2.208542,
+          "peakRssBytes": 239058944,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/controlled/native/native-layout.json",
+            "sha256": "5bf0b027f4bd57256afb00801392ba86ffc860e3cf8c4357282702da2e2fd37d"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/controlled/portable/layout.json",
+            "sha256": "c675c76b02ea719fe18987e03c2be4eda9be4b05a3d6d7f09d98c21cbfab757c"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/controlled/native/view.png",
+            "sha256": "a77104450d24c19d5b0fa608571f187e5f141a67410ce329f487bcee92dc290a"
+          }
+        },
+        {
+          "case": "controlled-voice",
+          "inputSha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 2,
+          "portableOutcome": 1,
+          "portablePages": 2,
+          "windowPublicationP95Ms": 86.776209,
+          "projectionP95Ms": 13.860667,
+          "redrawP95Ms": 1.5215,
+          "peakRssBytes": 235012096,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/controlled-voice/native/native-layout.json",
+            "sha256": "15d12801eb61e6db016b07356d39a0a2b09e5e2c59b88dfadf79d139c969e477"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/controlled-voice/portable/layout.json",
+            "sha256": "015b35e834d7830d5aeff1bdaf82236d800020c13fa0b79336e8bc885e1a0b92"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/controlled-voice/native/view.png",
+            "sha256": "23817f7e5f016d9dee8a27e2ac1ff4db0b40dc487726a0d1c77d13792d686b24"
+          }
+        },
+        {
+          "case": "atlas",
+          "inputSha256": "6ffc040a39f4fdb853c269576d934739489aa7ef6e0be95b597094ef40bb0232",
+          "inputUnchanged": true,
+          "nativeOutcome": 0,
+          "nativePages": 2,
+          "portableOutcome": 0,
+          "portablePages": 2,
+          "windowPublicationP95Ms": 43.295833,
+          "projectionP95Ms": 0.1705,
+          "redrawP95Ms": 0.752041,
+          "peakRssBytes": 145620992,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/atlas/native/native-layout.json",
+            "sha256": "daf0154c72fe5b0e89b1aa74ca9790d20851a4d2134cd4fd716936181a1c432c"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/atlas/portable/layout.json",
+            "sha256": "5eb4e26e15a3ff6fd26ed8f9e914896073825aacceffc554b89d30a4c7218d43"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/atlas/native/view.png",
+            "sha256": "a2830c1ebdc51e519203480f36903ca58b6e29bf4d912a18b0cb842b4a3d7457"
+          }
+        },
+        {
+          "case": "atlas-native",
+          "inputSha256": "7c1b9ae0a4a92505eaca08eb867ae4a3f991c9c8b9d1b6e11d95505bd60e4713",
+          "inputUnchanged": true,
+          "nativeOutcome": 0,
+          "nativePages": 2,
+          "portableOutcome": 0,
+          "portablePages": 2,
+          "windowPublicationP95Ms": 43.795417,
+          "projectionP95Ms": 0.1535,
+          "redrawP95Ms": 0.730916,
+          "peakRssBytes": 147636224,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/atlas-native/native/native-layout.json",
+            "sha256": "acd5006e1a14a5ef6cea2b82a2afd455a6d80274f8531634c667da889e1ba930"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/atlas-native/portable/layout.json",
+            "sha256": "2185d2b33ce614d73c9690281af5f499bc7479d6bd97b213b124d737d94fac6c"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/atlas-native/native/view.png",
+            "sha256": "9ca0be119c841c0d30886af7c03a3a00a496e4fbe8cff187e2eaed8ab022cfed"
+          }
+        },
+        {
+          "case": "transposed",
+          "inputSha256": "a36972d1fb17e135cc49485ceaa4c6d654cc4ce30b2579360dce0f3657aeea5a",
+          "inputUnchanged": true,
+          "nativeOutcome": 0,
+          "nativePages": 1,
+          "portableOutcome": 0,
+          "portablePages": 1,
+          "windowPublicationP95Ms": 43.217,
+          "projectionP95Ms": 0.088167,
+          "redrawP95Ms": 0.665041,
+          "peakRssBytes": 131956736,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/transposed/native/native-layout.json",
+            "sha256": "fe3c36852296033b3818589eba4b62f503a582324e9f2d7c0fcfd48858144e6d"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/transposed/portable/layout.json",
+            "sha256": "db07f28bf8a3a3a196eacf8b9472652b932d0a45d34a206d4782b310cd3f44e7"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/transposed/native/view.png",
+            "sha256": "58c82ff71308f20dd847e3a4ce92c8c7a96085ea0ceee909bf5bfd3e4083092e"
+          }
+        },
+        {
+          "case": "legacy",
+          "inputSha256": "305ee46cb1dec03c268d61def0424aca7c59d1af9d761f087edfacb5fd55bb6f",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 1,
+          "portableOutcome": 1,
+          "portablePages": 1,
+          "windowPublicationP95Ms": 42.237334,
+          "projectionP95Ms": 0.038125,
+          "redrawP95Ms": 0.649167,
+          "peakRssBytes": 135086080,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/legacy/native/native-layout.json",
+            "sha256": "3c586b8a16e9edc0e5487fbb6725c97711ded650713ce20c2df57d90a0d8bfcf"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/legacy/portable/layout.json",
+            "sha256": "0ee1df010fe95440276ce896aeae1f8d977bb06f1556737b6ac8066ebb6f1ce5"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/legacy/native/view.png",
+            "sha256": "0d2d193deecdcac22c81fc9160dacbf88d597ce66a38cbdacc7623495c7d52ac"
+          }
+        },
+        {
+          "case": "controlled-bravura",
+          "inputSha256": "5884fb9fd74c44a5beaa0eeafe8027ec2025f94fd48528b98813a572818f33b4",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 3,
+          "portableOutcome": 1,
+          "portablePages": 2,
+          "windowPublicationP95Ms": 72.05875,
+          "projectionP95Ms": 15.705375,
+          "redrawP95Ms": 2.320584,
+          "peakRssBytes": 237043712,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/controlled-bravura/native/native-layout.json",
+            "sha256": "4e58b5e18ac61bfda9a39f9ed15b3163da6a3af3c5dc9eabd5cc63f8e16368c5"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/controlled-bravura/portable/layout.json",
+            "sha256": "f7be17fe9e096ade33a3bb1d4324a2a539e75d71afb143f86e7b814a1ad4a8e9"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/controlled-bravura/native/view.png",
+            "sha256": "a77104450d24c19d5b0fa608571f187e5f141a67410ce329f487bcee92dc290a"
+          }
+        },
+        {
+          "case": "cross_staffs",
+          "inputSha256": "edd78f2fa6bba8ee84e3274a80f32d7d82f4c8628183cd9ca76576d68602d595",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 1,
+          "portableOutcome": 1,
+          "portablePages": 1,
+          "windowPublicationP95Ms": 44.964458,
+          "projectionP95Ms": 1.019458,
+          "redrawP95Ms": 1.016,
+          "peakRssBytes": 139460608,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/cross_staffs/native/native-layout.json",
+            "sha256": "a6395dcece045603d88e84aa22528437c7ce4dcf48a38cdc123d57890fb19b62"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/cross_staffs/portable/layout.json",
+            "sha256": "26fa2f85cf4dc8113bc9ca19fbea2ecf9f1f3affe101612949e0fcbe8de466f0"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/cross_staffs/native/view.png",
+            "sha256": "4bc63eedf94d70b115b6c9cc01586b5df99e6c55a652201e51399574cdefd994"
+          }
+        },
+        {
+          "case": "tuplets_nested",
+          "inputSha256": "cc030be65ed331ce7f6b585cec27cf2d411ba1d4e318c1895f4f2ea7b0536465",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 1,
+          "portableOutcome": 1,
+          "portablePages": 1,
+          "windowPublicationP95Ms": 44.7535,
+          "projectionP95Ms": 0.746542,
+          "redrawP95Ms": 0.755833,
+          "peakRssBytes": 138117120,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/tuplets_nested/native/native-layout.json",
+            "sha256": "b678d9ce666739030f96f1aaa2384334cc6b76b17aafe2075f537ae4bdea54d5"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/tuplets_nested/portable/layout.json",
+            "sha256": "fecafc8be1c7e0878a61f43c0be60c163293398b4791c0ca02a68800c3123d2d"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/tuplets_nested/native/view.png",
+            "sha256": "1121bb875f9e368ec61e6077fdc8f18ecb233a8a313a6264c442af7893cf205f"
+          }
+        },
+        {
+          "case": "zwei_gesange",
+          "inputSha256": "52129e200181a29b64e39540a152c57e39d3db9cc51ec867ca9f560f2e19a419",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 6,
+          "portableOutcome": 1,
+          "portablePages": 6,
+          "windowPublicationP95Ms": 95.328541,
+          "projectionP95Ms": 33.551791,
+          "redrawP95Ms": 2.266333,
+          "peakRssBytes": 300367872,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/zwei_gesange/native/native-layout.json",
+            "sha256": "db7d362f8d633bd7b4c17d2b3e5e2dbde41c4af3f8425d078c49e091eed25b78"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/zwei_gesange/portable/layout.json",
+            "sha256": "9ac9ec2f6c5765e028d42fac23118c3208297d43f329891a39e49c933985af5b"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/zwei_gesange/native/view.png",
+            "sha256": "9c53c67e20c658b731913bdf99ba8af107a9c09b4cebd84abdb258aa76115f08"
+          }
+        },
+        {
+          "case": "large_orchestra",
+          "inputSha256": "0227d38721840f33be74df3eb22620210b104662f8547bb8ec8c8d7c82ada971",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 3,
+          "portableOutcome": 1,
+          "portablePages": 3,
+          "windowPublicationP95Ms": 118.912458,
+          "projectionP95Ms": 36.009334,
+          "redrawP95Ms": 7.7755,
+          "peakRssBytes": 345718784,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/large_orchestra/native/native-layout.json",
+            "sha256": "9fb6e4e54b6d961ac28dc7518a80712c361e4cbe7dfc7043bc30b0ccd78b339f"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/large_orchestra/portable/layout.json",
+            "sha256": "550d4e195503d965c67b79501be63b025624760d8cdef947f0ee6b5a5bb6a985"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/large_orchestra/native/view.png",
+            "sha256": "752664bed224beab183447ecd24e51ddeef670bc4d6643c71990dfb2cff921c5"
+          }
+        },
+        {
+          "case": "grace_beamed",
+          "inputSha256": "a01d9a2a5b653d06c13bdc278236768557a4458f37737945dfc62db85e010c5e",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 1,
+          "portableOutcome": 1,
+          "portablePages": 1,
+          "windowPublicationP95Ms": 45.905,
+          "projectionP95Ms": 0.595042,
+          "redrawP95Ms": 0.70325,
+          "peakRssBytes": 137117696,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/grace_beamed/native/native-layout.json",
+            "sha256": "1d33c130138060b594bfb1ca8c2d323745833ca0659a34b1e06eaa4729c400c1"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/grace_beamed/portable/layout.json",
+            "sha256": "dd6ed809e76be34b4c5c9371da4e4c04f69f5b9686d37361d856ddeb86dff621"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/grace_beamed/native/view.png",
+            "sha256": "fb93d8d4739d781d48aa49ea44efad979e1ce2695340ad458d699d3725553b31"
+          }
+        },
+        {
+          "case": "grace_indices",
+          "inputSha256": "eb2e6893ce0ae5c62bada3ba280fea37a8831a6adddd7727b05f32fbea2ed752",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 1,
+          "portableOutcome": 1,
+          "portablePages": 1,
+          "windowPublicationP95Ms": 76.998875,
+          "projectionP95Ms": 17.337208,
+          "redrawP95Ms": 1.392667,
+          "peakRssBytes": 259637248,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/grace_indices/native/native-layout.json",
+            "sha256": "6bda16b797bcf2272cf3c385afb1f5875a26df5042ad69f80cdf8d09e649d7b9"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/grace_indices/portable/layout.json",
+            "sha256": "c3dcd849fe5c3492476bf834501c6dcb339d80c5956233774d07972e158ec963"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/grace_indices/native/view.png",
+            "sha256": "8301c88bb1a00b9a8ea4f2923a1929ce64ebbb3edb9502dec8eb016b0b6a63f2"
+          }
+        },
+        {
+          "case": "glissando",
+          "inputSha256": "e40d5ef666ac1986223340d58b193520b9df642cf5355de8854e84dd4fdc6814",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 1,
+          "portableOutcome": 1,
+          "portablePages": 1,
+          "windowPublicationP95Ms": 43.636833,
+          "projectionP95Ms": 1.175042,
+          "redrawP95Ms": 1.112625,
+          "peakRssBytes": 142589952,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/glissando/native/native-layout.json",
+            "sha256": "3a3d010db9f82e64906e78bf23770032d485cf1d099a02499029a8d9639aab6f"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/glissando/portable/layout.json",
+            "sha256": "8f6b1c438da445373db829c6056e590b0c9d281c441b5c08d1f93d7eae8f03e7"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/glissando/native/view.png",
+            "sha256": "8389202da5c4124b9bf1703c29a27704f99b547370c3ae0ef475f2d10050d4c9"
+          }
+        },
+        {
+          "case": "beamovers",
+          "inputSha256": "1e82163259ec27b11922df670e3ee650181be595ad56240013284fa39080beaa",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 1,
+          "portableOutcome": 1,
+          "portablePages": 1,
+          "windowPublicationP95Ms": 78.080916,
+          "projectionP95Ms": 20.472791,
+          "redrawP95Ms": 1.866958,
+          "peakRssBytes": 261701632,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/beamovers/native/native-layout.json",
+            "sha256": "5b7a480aa9aab4356dc5797eb9344356928b695a5a4950b847a4339fb039bd56"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/beamovers/portable/layout.json",
+            "sha256": "90d2107d30ae2d51e828b4ca998b1e59873b760eb45ae160130967ff89761620"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/beamovers/native/view.png",
+            "sha256": "4b8cb8a3dbface7a5a641378711536e347b4132a4795a75f401dc0b7bdbcb8d8"
+          }
+        },
+        {
+          "case": "multimeas_beam",
+          "inputSha256": "642de4f2d906c0e1d70e689fa8499d0d4a5f5db1360e01d954e76dbce59d4129",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 1,
+          "portableOutcome": 1,
+          "portablePages": 1,
+          "windowPublicationP95Ms": 52.651625,
+          "projectionP95Ms": 7.74525,
+          "redrawP95Ms": 1.06725,
+          "peakRssBytes": 155074560,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/multimeas_beam/native/native-layout.json",
+            "sha256": "fff40a375a1de80964e533b8256856b276a26ead0228b0df262c4ec5f6dace6d"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/multimeas_beam/portable/layout.json",
+            "sha256": "6ccebb36772b7542216bf337f8681534205541aeb845624c43edb0e9f7061a58"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/multimeas_beam/native/view.png",
+            "sha256": "5f4ac1312da61e6a2cce9860b5ddaddbc44df0d66277125181602c10ab3c8ad1"
+          }
+        },
+        {
+          "case": "ottavas_edge",
+          "inputSha256": "6893764bad78f40c1b612e66c47ad02ec64241315e5513dc44154e5b817c01c3",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 1,
+          "portableOutcome": 1,
+          "portablePages": 1,
+          "windowPublicationP95Ms": 44.917583,
+          "projectionP95Ms": 0.809709,
+          "redrawP95Ms": 0.806292,
+          "peakRssBytes": 138526720,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/ottavas_edge/native/native-layout.json",
+            "sha256": "fb83200d0cf31e9b5f02d5e527c9af14f75e03c6e6db73d165553dcfa4c5e99b"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/ottavas_edge/portable/layout.json",
+            "sha256": "8df7bbd394fac350771b30f34e6d0fd2b0d4c907eedcc1fea9b5758694268be6"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/ottavas_edge/native/view.png",
+            "sha256": "b52758b20d47e2eeebd2064fb884c2ab13e5763143a3725530540289a34734d3"
+          }
+        },
+        {
+          "case": "notAscii-其れ",
+          "inputSha256": "8b3af773c05ddc0189b9f1cf950d408d48ba6c6de51ae2f34a7f9028cca87722",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 1,
+          "portableOutcome": 1,
+          "portablePages": 1,
+          "windowPublicationP95Ms": 70.759083,
+          "projectionP95Ms": 0.697291,
+          "redrawP95Ms": 0.951625,
+          "peakRssBytes": 138903552,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/notAscii-其れ/native/native-layout.json",
+            "sha256": "2241b595315bf3d3cb6e48fd458af4d03e340115ed42c73249e36568d0a28f1c"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/notAscii-其れ/portable/layout.json",
+            "sha256": "7253510386d0ef21934431524992685e01a8955f28d932b92d15c393331a0977"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/notAscii-其れ/native/view.png",
+            "sha256": "a3b4144dd7181ba9f3788b75bbeae9f99c3452602065bff6efb1dee4208d42ee"
+          }
+        },
+        {
+          "case": "owner-1",
+          "inputSha256": "3b3addd6c767178d777d4bffdf5ff67b5e31df8d90b94287edfc72cbd95514b4",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 11,
+          "portableOutcome": 1,
+          "portablePages": 9,
+          "windowPublicationP95Ms": 136.733083,
+          "projectionP95Ms": 65.107709,
+          "redrawP95Ms": 2.657959,
+          "peakRssBytes": 310116352,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-1/native/native-layout.json",
+            "sha256": "b18a13e41c67b067cc554cc09c7ea15788eacb566def0d45c246af458173a990"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-1/portable/layout.json",
+            "sha256": "f39e37c55dd8ca267406a005cc7d81671f3cabb272183b802b51376508000d68"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-1/native/view.png",
+            "sha256": "db8c03251632a851353d3a35d3ac198c51202863dd081dad57153f1903dd97c5"
+          }
+        },
+        {
+          "case": "owner-2",
+          "inputSha256": "86985597b7524d8a77242e3ce9a38413610d1c111b9271d854c4b92516807039",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 15,
+          "portableOutcome": 1,
+          "portablePages": 12,
+          "windowPublicationP95Ms": 151.490542,
+          "projectionP95Ms": 84.04875,
+          "redrawP95Ms": 2.651792,
+          "peakRssBytes": 334675968,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-2/native/native-layout.json",
+            "sha256": "d8ce33067333780ef6cc3baaacc2ffb8815323a32b5ce87cbf66ef445fe310be"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-2/portable/layout.json",
+            "sha256": "ec897bd25cd1fca7f34a5fd72006ac6e13e3987d6aceab98e40166402cb18d1a"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-2/native/view.png",
+            "sha256": "adee2b1b3f47f83814cbe12488680f2b122d017e17609a686c83bae2f1aeaa76"
+          }
+        },
+        {
+          "case": "owner-3",
+          "inputSha256": "1c6fd17a53451eaa1997acde85234679c6a9119b4a0dee9068b1b814df68f7fe",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 3,
+          "portableOutcome": 1,
+          "portablePages": 2,
+          "windowPublicationP95Ms": 85.402958,
+          "projectionP95Ms": 23.109333,
+          "redrawP95Ms": 1.923458,
+          "peakRssBytes": 266338304,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-3/native/native-layout.json",
+            "sha256": "bd4007c9132498a20b80f0354b30f262da1ee0236b39edd24ac272e793513150"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-3/portable/layout.json",
+            "sha256": "c78891730856c2f6929fad294fc8fdf6a732029c548bb83102dc0190142e2628"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-3/native/view.png",
+            "sha256": "261b279e3a084b840344717858a243d7894f2335d28ef976d5a18cabe82cbff6"
+          }
+        },
+        {
+          "case": "owner-4",
+          "inputSha256": "5f9ee77ec926b3607651da60f06faab4206fcb7b8467b856424e02aa55bbf25e",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 5,
+          "portableOutcome": 1,
+          "portablePages": 5,
+          "windowPublicationP95Ms": 92.536042,
+          "projectionP95Ms": 31.05575,
+          "redrawP95Ms": 3.052667,
+          "peakRssBytes": 269615104,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-4/native/native-layout.json",
+            "sha256": "e385bf24f4e2711b41f253cd46b41e48cef2e068b3f24e4e59120ddbaa698485"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-4/portable/layout.json",
+            "sha256": "1d29cd0b91592ea45882997783250c35c5f56386d9aeff3a77414871cc3c4c47"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-4/native/view.png",
+            "sha256": "d5bcdf406eed99560178cdcf00963d09423239a38f18e6fa8d7a23f4bd4bf475"
+          }
+        },
+        {
+          "case": "owner-5",
+          "inputSha256": "5ac61edd28c4014a38d10f19afcb0965f52329ced8692b030211dff568655e67",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 9,
+          "portableOutcome": 1,
+          "portablePages": 8,
+          "windowPublicationP95Ms": 109.546083,
+          "projectionP95Ms": 43.5995,
+          "redrawP95Ms": 3.252125,
+          "peakRssBytes": 302055424,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-5/native/native-layout.json",
+            "sha256": "28f6831877bda07fcd344ff52f431b550c2f10ec013e31dee2d7b37016a58cab"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-5/portable/layout.json",
+            "sha256": "d8327d913f131d23ae6a277476237494d4f5b60ac0466ec99f6e72d56ba1decb"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-5/native/view.png",
+            "sha256": "e1fef2f6334c4c484e10e7540c684ad6e8cb65715cee3cf152b0877c5712d7a3"
+          }
+        },
+        {
+          "case": "owner-6",
+          "inputSha256": "50c07a24497c95df723c001fef2eef90b0f8519d3806ab8a7d2f24b3226a0885",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 9,
+          "portableOutcome": 1,
+          "portablePages": 8,
+          "windowPublicationP95Ms": 101.919417,
+          "projectionP95Ms": 38.959583,
+          "redrawP95Ms": 2.825459,
+          "peakRssBytes": 290603008,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-6/native/native-layout.json",
+            "sha256": "55efa72cb9ca9461297e7bf04e6e3bd31d99e342fe8d27892204c85a7193ee66"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-6/portable/layout.json",
+            "sha256": "c89eda794a779b6e54b842cc270ed108a8f500d225fe17d45aa8aaf719f71be6"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-6/native/view.png",
+            "sha256": "f9ce33bcfc9d5561594ff121051588eb658f39b7d4ce8695be970fc104be0640"
+          }
+        },
+        {
+          "case": "owner-7",
+          "inputSha256": "c39a8b8c3604242ccc7cc98fe3948e8e58ad23f85ef10184cc9c6dddf30c3509",
+          "inputUnchanged": true,
+          "nativeOutcome": 1,
+          "nativePages": 11,
+          "portableOutcome": 1,
+          "portablePages": 9,
+          "windowPublicationP95Ms": 111.402,
+          "projectionP95Ms": 46.288,
+          "redrawP95Ms": 3.347458,
+          "peakRssBytes": 307249152,
+          "nativeReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-7/native/native-layout.json",
+            "sha256": "015ef580295f134925c1cea0c73a1c69cc956bbad9824c7f1548fffd32bbbb0b"
+          },
+          "portableReport": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-7/portable/layout.json",
+            "sha256": "1d04d12277a5fc14d8dc1fdf07ea0e306de8a4a4c28e2c8cb07beb26e3d3950f"
+          },
+          "nativeScreenshot": {
+            "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/owner-7/native/view.png",
+            "sha256": "9489f77ea86a474074138b8ff4cee3dde68ac12900e78ed2e292a90d16520e15"
+          }
+        }
+      ],
+      "method": "Universal Release binaries executing arm64. One first plus 20 warm direct projection/layout/bitmap-redraw samples, then one first plus 20 warm fresh production controllers including extraction, serial queue and main-thread publication, excluding source decoding. The first controller sample follows the direct loop and is not a cold-process font measurement. Source SHA-256 checked before/after each mode. Private owner filenames and contents remain in external local evidence only.",
+      "allRendered": true,
+      "p95BudgetsPassed": true,
+      "windowPublicationBudgetMs": {
+        "controlled": 500,
+        "otherCases": 2000
+      },
+      "projectionBudgetMs": 100,
+      "redrawBudgetMs": 33
+    },
+    "independentAnchorComparison": {
+      "analysis": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/anchor-comparison.json",
+        "sha256": "622eaa87538d80ccba00342ee9dd135765c3ddc7acd3f6a553c9efc93eeaf0dc"
+      },
+      "extractor": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/compare-finale-anchors.py",
+        "sha256": "8ff5f63366018b7b40bd23faf2302ae2195a2c76f9bff681c1301cc3e4c78741"
+      },
+      "pdf": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/finale-controlled-bravura - Score.pdf",
+        "sha256": "7ccccf8638987774540e152a5d1e4a10e72e50335bd83868fd0d93796da0b880"
+      },
+      "staffLines": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/finale-staff-anchors.json",
+        "sha256": "2d236efba70d26061cb79970c25deafcfeb078ab615a54dd1d1629ad2cd09899"
+      },
+      "fixture": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/fixtures/controlled-bravura.musx",
+        "sha256": "5884fb9fd74c44a5beaa0eeafe8027ec2025f94fd48528b98813a572818f33b4"
+      },
+      "maxErrorEVPU": 0.7502933333335022,
+      "toleranceEVPU": 1,
+      "passed": true
+    },
+    "remainingAcceptanceGaps": [
+      "Matched-font native horizontal minimum-spacing reflow still adds a third page to the two-page Finale PDF reference; output is Partial, and engraving parity is not claimed.",
+      "Synthetic atlas was rejected by Finale. Independent Finale pitch/duration/voice comparison for all atlas/transposition/layer/signature cases remains open; internal source/output accounting is not that oracle.",
+      "Windows execution and second backing-scale acceptance have not run on this host.",
+      "Missing-font failure is covered by the portable provider test, not an attended native missing-font UI run.",
+      "Coordinator final verification is pending."
+    ],
+    "intermediateEvidence": {
+      "initialGraceFailure": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/grace-regression-before-fix.log",
+        "sha256": "b68cb051c6f2accba130c091e5f37941bdcbea3f98c9072f29078589be7d10c1"
+      },
+      "beforeZeroTuplet": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/before-zero-tuplet-correction",
+      "beforeOverbarline": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-revision-1-evidence-20261102/before-overbarline-correction"
+    },
+    "hookObservations": {
+      "precommit": "Coordinator-bound issue 68; no precommit commands configured. Focused local tests passed; final suite remains coordinator-owned."
+    }
+  },
+  "initialImplementation": {
+    "schemaVersion": 1,
+    "issue": 68,
+    "generatedAt": "2026-11-02T20:24:36.973014+00:00",
+    "status": "Implementation submitted for review; local acceptance has explicit gaps. No final Stage 5A acceptance claim.",
+    "actionId": "1e266ced-7a94-4a46-b1f3-f14c68ccae2a",
+    "actionSha256": "6f6588faf5c04484a11167ea495b01cff5468384b35f2fa4fa612e69afa85c0d",
+    "scopeHash": "476f7ad02ea29468e31744cb00401dde136893a24fac1d8e651eff74fd27676d",
+    "implementationPin": {
+      "source": ".signals/issue-68/implementation-ready-codex.json",
+      "field": "implementationCommitSha",
+      "reason": "The subsequent signal pins the product tree; embedding this file own commit is circular."
+    },
+    "testedSourceFileHashes": {
+      ".github/workflows/core.yml": "ea153b33132ef3c878bf7d296482b06c3c6a762ca5894945b5649eaf7bca09ad",
+      "app/CMakeLists.txt": "abcfee26027dab64b4719ca93461ec7551b2b0df3a6e91bdd1e8a929314425d9",
+      "app/document/CMakeLists.txt": "28f1e6fd42c05d9481369a0f9eb9613ba38bf2612dbd1d9ab731cd000867de7e",
+      "app/document/MusicDocument.cpp": "6cf2d4d1f0692ff2087eebf09535fcb911cc381440a4c3a22509aa5235947862",
+      "app/document/MusicDocument.h": "97db760178f6b3a0625f0397f7080c5e5968126c6950e676589d36e925159632",
+      "app/document/ScoreView.h": "93ff1b96fc54869bfe0bfa6896f986a985a5eb395d0e25f38d598d0fd6fcf8f7",
+      "app/document/import/MusxImport.cpp": "b5a30e1f7d94be8f2e2a1ef013daf4860e24adeebbb26921e361834399d119ab",
+      "app/document/import/MusxImport.h": "b10085d11330420ae02dc2db7d1f5136c6af0ed5ff57127924927b5835571660",
+      "app/document/import/ScoreView.cpp": "5951ffa054e6f2fe618e5a7efd8846c4b65b4cd59e8213a669c70eb7958f8a1e",
+      "app/layout/CMakeLists.txt": "6b47e4f1874fc1808070d32dd7f432954bb0aee2d0a591b269101a5e119c8828",
+      "app/layout/DisplayList.h": "cabe16913a3923bbeb5a5059425a87733dd6ba57d80b21053cf95c7fd755fc58",
+      "app/layout/FontMetrics.h": "cf1efcd47f0c0db42bb99f5e6dd0ab8d261fae49437e957d9c3094816e8ab46f",
+      "app/layout/GlyphMapping.cpp": "bf8a2a3620ddf3a128999179bbdf20c6c0ab2db62a6b716f472fb8fa7eb5698c",
+      "app/layout/GlyphMapping.h": "8f76cb4de234775100495d785077efea4541058425e336eb3bd682985e6974c7",
+      "app/layout/NotationLayout.cpp": "5cff651480a6cf875197674742c7709fedba374ba3a8a65b606145a4aaf121cd",
+      "app/layout/NotationLayout.h": "d1122d08b60c3c28acd8b22424d274c3d6cab089c5c63facd615f33fddb66ee7",
+      "app/layout/PageLayout.cpp": "a50af5d527f804d563c547e1c2a4f5bf9b5c3588147898edceacf74c3e3cc60a",
+      "app/layout/PageLayout.h": "5dad95b15d1c6c50e702e92880d16bd077f262c836d8462683de5d0ba2cf7b75",
+      "app/layout/SystemLayout.cpp": "29a0abf331ff160c8feb7af82a6ea2153eb9838b9161f8e827920b5a405e5626",
+      "app/layout/SystemLayout.h": "826f0b172b1f5030486f8ce9d19f21be10802a9e6ea9c374c1ce64967f00f089",
+      "app/localization/Localization.h": "a14c8856aec09b9bf0155db297ea238cac6e3d65eb54196a64fcb3ef1d7aafcb",
+      "app/localization/resources/es.txt": "db1a7f8d1d57fab9826bccb77155d231be062c87ac9f99a69dac078027ae69c9",
+      "app/localization/resources/it.txt": "35215a393b843c88e4284d62d6d57e1c9124fb91bfce0306164894ecbffd2df4",
+      "app/localization/resources/root.txt": "3777d0c29afe45dae6e8fb6a59b245b474ab21a4a1cd5b7bd384ee70871f0b26",
+      "app/macos/CMakeLists.txt": "fae7b544dc994f831711723101e47bf73232bb55c6827b43e15d60b57f43d2f6",
+      "app/macos/CoreTextFontMetrics.h": "13f7be9284392d3425aff2792f2cf5e99c44fa7cdb9dc4976a43ca41483b7e80",
+      "app/macos/CoreTextFontMetrics.mm": "bde895a82a13ff96664d0073864ebc8b34d43730d04dc67003d1f9293030171b",
+      "app/macos/MusView.h": "ff3a8221966ca27f0ffe49b8d3ec102d7aacf023454dade232f18a365925d2aa",
+      "app/macos/MusView.mm": "ff2515fecf99d84024cb1519c86ca1cf92dd85a66e1e4eff5e7faf80647c953d",
+      "app/macos/MusicWindowController.h": "01e10d80b601eaf988717e7edd9e60e1200142182252bc2982c6caa7bb661b4b",
+      "app/macos/MusicWindowController.mm": "75ca3e6e013a1a9ce1628e0e837239b726d181acff6a5eb07b62ab8880152e84",
+      "tests/MacEditingTests.mm": "5d420864c7511835a8dbb15f659acad87c754f215de577a9880af37ac6675b7e",
+      "tests/MusicDocumentTests.cpp": "abd71e7d59b7b6d5f396c1c15801feeed10ecd91fe78c556e4a6b24dad2403a3"
+    },
+    "testedSourceManifestSha256": "ef8004c363d9ad5aac496a02c53929ee9db90cddb92cf08589aa106b8e1a3feb",
+    "testedCodeCommitSha": "e0f3cf142d20d6e7c3043a1a263f894e326721c8",
+    "testedCodeCommitNote": "All code and tests used for the recorded runs are pinned here. The subsequent product commit changes only this evidence index to record this immutable SHA; the readiness signal pins that final product tree.",
+    "environment": {
+      "os": "macOS 26.4.1 (25E253)",
+      "compiler": "Apple clang 21.0.0 (clang-2100.1.1.101)",
+      "nativeArchitecture": "arm64",
+      "releaseBinaryArchitectures": [
+        "arm64",
+        "x86_64"
+      ],
+      "buildMode": "Release",
+      "backingScale": 1,
+      "finale": "27.4.1.146",
+      "fonts": [
+        {
+          "postScript": "Bravura",
+          "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+          "version": "Version 1.450"
+        },
+        {
+          "postScript": "Helvetica",
+          "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+          "version": "17.0d1e1"
+        }
+      ]
+    },
+    "dependencyLock": {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/finalerev-codex/cmake/dependencies.json",
+      "sha256": "994cea35162dc579054b849eea8c3dae766e33615384f27f499b3400019da28d"
+    },
+    "dependencyPins": [
+      {
+        "id": "denigma",
+        "commit": "d76250e70c67a70a356182837f7e22b81b4f8deb"
+      },
+      {
+        "id": "musx",
+        "commit": "cfbc896e3375dda487266a43001b9a0a2c370bde"
+      },
+      {
+        "id": "finale_mus_reader",
+        "commit": "f4b1a33c668ca76cb9b3bd58cbbf9f5ff3eba167"
+      },
+      {
+        "id": "mnxdom",
+        "commit": "e21521f6802d4f801bac75e5a7c2daef714bf846"
+      },
+      {
+        "id": "smufl_mapping",
+        "commit": "0d40955ab3d7acf7b171026d7fc15befd6d5b830"
+      },
+      {
+        "id": "mx",
+        "commit": "0d3dba28a188c3273c24d52f1b15f7b63bcca765"
+      },
+      {
+        "id": "json_schema_validator",
+        "commit": "c780404a84dd9ba978ba26bc58d17cb43fa7bc80"
+      },
+      {
+        "id": "pugixml",
+        "sha256": "655ade57fa703fb421c2eb9a0113b5064bddb145d415dd1f88c79353d90d511a"
+      },
+      {
+        "id": "nlohmann_json",
+        "sha256": "42f6e95cad6ec532fd372391373363b62a14af6d771056dbfc86160e6dfff7aa"
+      },
+      {
+        "id": "zlib",
+        "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23"
+      },
+      {
+        "id": "freetype",
+        "sha256": "32427e8c471ac095853212a37aef816c60b42052d4d9e48230bab3bdf2936ccc"
+      },
+      {
+        "id": "icu",
+        "sha256": "06fa63ecb521048f8082f12ad988f6b678d90cbd88aafce24cbc94902b191d99"
+      }
+    ],
+    "buildEnvironmentPreparation": {
+      "note": "Existing universal Release configuration initially linked arm64-only cached ICU. Built the same pinned ICU source with arm64+x86_64 flags through the existing script and a fresh external build directory, then Release linked. No dependency source/pin/build-policy changes. A clean standard Release bootstrap was not independently established.",
+      "command": "env CFLAGS='-O3 -arch arm64 -arch x86_64' CXXFLAGS='-O3 -arch arm64 -arch x86_64' LDFLAGS='-arch arm64 -arch x86_64' python3 scripts/build_icu.py --source /Users/MGW/.local/share/finalerev/tools/app-dependencies/src/icu --build /tmp/issue68-icu-universal --prefix build/release/dependencies/icu-install/Release --configuration Release",
+      "exitCode": 0,
+      "log": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/icu-universal-build.log",
+        "sha256": "d2453dfae1de37d19e9100b5d68dca55e69fea72634cd654b6a7a3d26c652452"
+      }
+    },
+    "localChecks": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "--preset",
+          "debug"
+        ],
+        "exitCode": 0
+      },
+      {
+        "argv": [
+          "ctest",
+          "--test-dir",
+          "build/debug",
+          "-R",
+          "^(layout-core|mac-editing)$",
+          "--output-on-failure",
+          "--no-tests=error"
+        ],
+        "exitCode": 0,
+        "log": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/final-debug-focused.log",
+          "sha256": "f596495ce4492e2a01050670200fadd0c7bd5a6343ac12518e325a4792144ccf"
+        },
+        "desktopAccess": true
+      },
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "--preset",
+          "release"
+        ],
+        "exitCode": 0
+      },
+      {
+        "argv": [
+          "ctest",
+          "--test-dir",
+          "build/release",
+          "-R",
+          "^layout-core$",
+          "--output-on-failure",
+          "--no-tests=error"
+        ],
+        "exitCode": 0,
+        "log": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/final-release-layout.log",
+          "sha256": "82f6c3ebdf7c60f0f3693c19e3f2addf5b540df601bbd3e1cb407860b9bbb9c4"
+        }
+      },
+      {
+        "argv": [
+          "sh",
+          "scripts/check.sh"
+        ],
+        "exitCode": 0,
+        "reason": "Coordinator hooks reported no configured checks. This explicit run supplies the selected plan mandatory checks.",
+        "log": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/required-check.log",
+          "sha256": "eebb2ec8fb68f6640961e38b80d8fe4429c7a5af5bce3901ebbec8e514fbf5d6"
+        },
+        "ctest": "7/7 passed, including mac-editing; total CTest 10.63 seconds."
+      },
+      {
+        "argv": [
+          "python3",
+          "scripts/app-dependencies.py",
+          "verify"
+        ],
+        "exitCode": 0
+      }
+    ],
+    "benchmarkRuns": {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/runs.json",
+      "sha256": "d3d917914277dd7d8b996c98fa27a0f7a21fc142106d1b9a74f3b533cb37a412"
+    },
+    "benchmarkDriver": {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/collect-layout.py",
+      "sha256": "f80ce9caf594e19c42467a6f028f88440f580f12ea790199803897861ae1f0dc"
+    },
+    "measurementContract": {
+      "samples": "One cold and twenty warm runs per fixture/provider. All raw samples remain in reports.",
+      "total": "Projection + font resolution/geometry + native bitmap redraw. Queue/publication latency excluded; functional lifecycle tested separately.",
+      "budgetsMs": {
+        "controlledTotalP95": 500,
+        "largerTotalP95": 2000,
+        "projectionP95": 100,
+        "redrawP95": 33
+      },
+      "result": "Measured components meet budgets for all eleven cases; full queued end-to-end latency remains unmeasured. Portable deterministic metrics are never native-performance evidence."
+    },
+    "fixturesAndMeasurements": [
+      {
+        "case": "controlled",
+        "input": {
+          "path": "/Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx",
+          "sha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+          "unchanged": true
+        },
+        "part": 0,
+        "outcome": "partial",
+        "pages": 3,
+        "primitives": 1290,
+        "coldMs": {
+          "drawMs": 4.053667,
+          "layoutMs": 10.241708,
+          "projectionMs": 20.27325,
+          "totalMs": 34.568625
+        },
+        "warm20Ms": {
+          "projectionMs": {
+            "p50": 16.054542,
+            "p95": 16.801917,
+            "max": 17.549916
+          },
+          "layoutMs": {
+            "p50": 4.762917,
+            "p95": 6.466958,
+            "max": 7.033417
+          },
+          "redrawMs": {
+            "p50": 2.332125,
+            "p95": 3.518958,
+            "max": 4.169791
+          },
+          "totalMs": {
+            "p50": 23.4345,
+            "p95": 25.30375,
+            "max": 26.303792
+          }
+        },
+        "peakRssBytes": 182321152,
+        "diagnostics": [
+          "1 unsupported item: tuplet. Staff 3, measure 2.",
+          "1 unsupported item: annotations or custom engraving.",
+          "1 unsupported item: unrecognized notation. [staffGroup]",
+          "Notation font Maestro is displayed using Bravura.",
+          "Some imported spacing or system settings were recomputed.",
+          "Some imported spacing or system settings were recomputed.",
+          "Some imported spacing or system settings were recomputed.",
+          "Text font Times New Roman is displayed using a fallback font."
+        ],
+        "nativeReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/controlled/native/native-layout.json",
+          "sha256": "7e6c45ad52540efacb21800f20c24dc3aa8220a576259b6038ca5e9a01316485"
+        },
+        "portableReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/controlled/portable/layout.json",
+          "sha256": "c890bc51362143e1b8a1fcaa6ab734afaae601056bbde0d50182479829aa07ff"
+        },
+        "nativeScreenshot": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/controlled/native/view.png",
+          "sha256": "8766ad825b799b9b3f8dfdc6d210dc27f5ce053f4cc68960bc6c30fe9959c386"
+        }
+      },
+      {
+        "case": "controlled-voice",
+        "input": {
+          "path": "/Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx",
+          "sha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+          "unchanged": true
+        },
+        "part": 1,
+        "outcome": "partial",
+        "pages": 2,
+        "primitives": 392,
+        "coldMs": {
+          "drawMs": 3.24075,
+          "layoutMs": 4.995541,
+          "projectionMs": 15.945584,
+          "totalMs": 24.181875
+        },
+        "warm20Ms": {
+          "projectionMs": {
+            "p50": 13.507083,
+            "p95": 13.969458,
+            "max": 14.015333
+          },
+          "layoutMs": {
+            "p50": 2.895625,
+            "p95": 3.07525,
+            "max": 5.453333
+          },
+          "redrawMs": {
+            "p50": 1.474459,
+            "p95": 1.752416,
+            "max": 1.81225
+          },
+          "totalMs": {
+            "p50": 17.955333,
+            "p95": 18.627208,
+            "max": 20.789625
+          }
+        },
+        "peakRssBytes": 179388416,
+        "diagnostics": [
+          "1 unsupported item: annotations or custom engraving.",
+          "1 unsupported item: unrecognized notation. [staffGroup]",
+          "Notation font Maestro is displayed using Bravura.",
+          "Some imported spacing or system settings were recomputed.",
+          "Text font Times New Roman is displayed using a fallback font."
+        ],
+        "nativeReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/controlled-voice/native/native-layout.json",
+          "sha256": "610f1061a6bea6acc97995377e03b8273d874653447252bc154d1a95f8550aa3"
+        },
+        "portableReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/controlled-voice/portable/layout.json",
+          "sha256": "9610f671c566254052615376d563b960eb2163bba5a7cb23b45f4e6653797070"
+        },
+        "nativeScreenshot": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/controlled-voice/native/view.png",
+          "sha256": "370431fb7b9eef8e0322662d11231c6d5757aca9f1b5491e1b721a9d4813925a"
+        }
+      },
+      {
+        "case": "atlas",
+        "input": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/fixtures/atlas.musx",
+          "sha256": "6ffc040a39f4fdb853c269576d934739489aa7ef6e0be95b597094ef40bb0232",
+          "unchanged": true
+        },
+        "part": 0,
+        "outcome": "complete",
+        "pages": 2,
+        "primitives": 96,
+        "coldMs": {
+          "drawMs": 1.954958,
+          "layoutMs": 3.555209,
+          "projectionMs": 0.223041,
+          "totalMs": 5.733208
+        },
+        "warm20Ms": {
+          "projectionMs": {
+            "p50": 0.116541,
+            "p95": 0.156209,
+            "max": 0.165375
+          },
+          "layoutMs": {
+            "p50": 1.856041,
+            "p95": 2.183958,
+            "max": 2.197167
+          },
+          "redrawMs": {
+            "p50": 0.586334,
+            "p95": 0.87775,
+            "max": 0.903
+          },
+          "totalMs": {
+            "p50": 2.542542,
+            "p95": 3.070667,
+            "max": 3.203041
+          }
+        },
+        "peakRssBytes": 93405184,
+        "diagnostics": [],
+        "nativeReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/atlas/native/native-layout.json",
+          "sha256": "3a22fb878b686b4101e023d53e5af4e2d9fd0a8f4d84a838e407a854342dbfc9"
+        },
+        "portableReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/atlas/portable/layout.json",
+          "sha256": "f3f8826a4253fc23074c3bd2605721850c20c10ce84a52738d851e1d67cc5efc"
+        },
+        "nativeScreenshot": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/atlas/native/view.png",
+          "sha256": "a2830c1ebdc51e519203480f36903ca58b6e29bf4d912a18b0cb842b4a3d7457"
+        }
+      },
+      {
+        "case": "atlas-native",
+        "input": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/fixtures/atlas.fluidic",
+          "sha256": "7c1b9ae0a4a92505eaca08eb867ae4a3f991c9c8b9d1b6e11d95505bd60e4713",
+          "unchanged": true
+        },
+        "part": 0,
+        "outcome": "complete",
+        "pages": 2,
+        "primitives": 96,
+        "coldMs": {
+          "drawMs": 2.194958,
+          "layoutMs": 3.793083,
+          "projectionMs": 0.221792,
+          "totalMs": 6.209833
+        },
+        "warm20Ms": {
+          "projectionMs": {
+            "p50": 0.137416,
+            "p95": 0.177417,
+            "max": 0.199083
+          },
+          "layoutMs": {
+            "p50": 2.052625,
+            "p95": 2.280042,
+            "max": 2.411292
+          },
+          "redrawMs": {
+            "p50": 0.703875,
+            "p95": 0.895667,
+            "max": 1.050625
+          },
+          "totalMs": {
+            "p50": 2.901833,
+            "p95": 3.298292,
+            "max": 3.506042
+          }
+        },
+        "peakRssBytes": 93601792,
+        "diagnostics": [],
+        "nativeReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/atlas-native/native/native-layout.json",
+          "sha256": "c9fa1181bcd1d9a084c8a3535e6eb840a816efb8be6e03865e42a3bbffb5aeac"
+        },
+        "portableReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/atlas-native/portable/layout.json",
+          "sha256": "b1dc41fbbb8e1b302a1a7209c08880fec3df57ae2078c2ae5d812d2dff23ea06"
+        },
+        "nativeScreenshot": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/atlas-native/native/view.png",
+          "sha256": "9ca0be119c841c0d30886af7c03a3a00a496e4fbe8cff187e2eaed8ab022cfed"
+        }
+      },
+      {
+        "case": "transposed",
+        "input": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/fixtures/transposed.musx",
+          "sha256": "a36972d1fb17e135cc49485ceaa4c6d654cc4ce30b2579360dce0f3657aeea5a",
+          "unchanged": true
+        },
+        "part": 0,
+        "outcome": "complete",
+        "pages": 1,
+        "primitives": 24,
+        "coldMs": {
+          "drawMs": 2.198334,
+          "layoutMs": 3.985708,
+          "projectionMs": 0.148167,
+          "totalMs": 6.332209
+        },
+        "warm20Ms": {
+          "projectionMs": {
+            "p50": 0.05875,
+            "p95": 0.088208,
+            "max": 0.095042
+          },
+          "layoutMs": {
+            "p50": 1.858959,
+            "p95": 2.086583,
+            "max": 2.094625
+          },
+          "redrawMs": {
+            "p50": 0.550666,
+            "p95": 0.722583,
+            "max": 0.770167
+          },
+          "totalMs": {
+            "p50": 2.464542,
+            "p95": 2.85975,
+            "max": 2.883417
+          }
+        },
+        "peakRssBytes": 92880896,
+        "diagnostics": [],
+        "nativeReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/transposed/native/native-layout.json",
+          "sha256": "3aca826f3aa8e659f7dd1d7a4665419446fcd7dd71a0f4e80a760a7fc7925269"
+        },
+        "portableReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/transposed/portable/layout.json",
+          "sha256": "ff2631548fc67cfba2333b7f624a516b5ca747c50af6a555420d6841dafb72fd"
+        },
+        "nativeScreenshot": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/transposed/native/view.png",
+          "sha256": "58c82ff71308f20dd847e3a4ce92c8c7a96085ea0ceee909bf5bfd3e4083092e"
+        }
+      },
+      {
+        "case": "legacy",
+        "input": {
+          "path": "/Users/MGW/.local/share/finalerev/tools/app-dependencies/src/denigma/tests/data/inputs/legacy-mus/F100-note.mus",
+          "sha256": "305ee46cb1dec03c268d61def0424aca7c59d1af9d761f087edfacb5fd55bb6f",
+          "unchanged": true
+        },
+        "part": 0,
+        "outcome": "partial",
+        "pages": 1,
+        "primitives": 14,
+        "coldMs": {
+          "drawMs": 1.98,
+          "layoutMs": 3.7645,
+          "projectionMs": 0.108834,
+          "totalMs": 5.853334
+        },
+        "warm20Ms": {
+          "projectionMs": {
+            "p50": 0.027875,
+            "p95": 0.053083,
+            "max": 0.054958
+          },
+          "layoutMs": {
+            "p50": 1.794792,
+            "p95": 1.975625,
+            "max": 2.028417
+          },
+          "redrawMs": {
+            "p50": 0.473417,
+            "p95": 0.689375,
+            "max": 0.909458
+          },
+          "totalMs": {
+            "p50": 2.306708,
+            "p95": 2.675125,
+            "max": 2.794583
+          }
+        },
+        "peakRssBytes": 95567872,
+        "diagnostics": [
+          "Notation font Petrucci is displayed using Bravura.",
+          "Legacy import may not retain all original notation."
+        ],
+        "nativeReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/legacy/native/native-layout.json",
+          "sha256": "f6165cfb2a353364c187dc4ce4d5222c3037910283f2a48c9905189ebeb7f00b"
+        },
+        "portableReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/legacy/portable/layout.json",
+          "sha256": "06c2bf9cacf9c1a79d401415aefa2f5616d8e8c8c39d9c691f0ac1f5b78a142f"
+        },
+        "nativeScreenshot": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/legacy/native/view.png",
+          "sha256": "0d2d193deecdcac22c81fc9160dacbf88d597ce66a38cbdacc7623495c7d52ac"
+        }
+      },
+      {
+        "case": "controlled-bravura",
+        "input": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/fixtures/controlled-bravura.musx",
+          "sha256": "5884fb9fd74c44a5beaa0eeafe8027ec2025f94fd48528b98813a572818f33b4",
+          "unchanged": true
+        },
+        "part": 0,
+        "outcome": "partial",
+        "pages": 3,
+        "primitives": 1290,
+        "coldMs": {
+          "drawMs": 4.161833,
+          "layoutMs": 6.61875,
+          "projectionMs": 16.867834,
+          "totalMs": 27.648417
+        },
+        "warm20Ms": {
+          "projectionMs": {
+            "p50": 15.397917,
+            "p95": 15.944583,
+            "max": 17.206416
+          },
+          "layoutMs": {
+            "p50": 4.344625,
+            "p95": 4.595292,
+            "max": 4.608
+          },
+          "redrawMs": {
+            "p50": 2.166125,
+            "p95": 2.317583,
+            "max": 2.39725
+          },
+          "totalMs": {
+            "p50": 21.914208,
+            "p95": 22.534666,
+            "max": 24.119291
+          }
+        },
+        "peakRssBytes": 179175424,
+        "diagnostics": [
+          "1 unsupported item: tuplet. Staff 3, measure 2.",
+          "1 unsupported item: annotations or custom engraving.",
+          "1 unsupported item: unrecognized notation. [staffGroup]",
+          "Some imported spacing or system settings were recomputed.",
+          "Some imported spacing or system settings were recomputed.",
+          "Some imported spacing or system settings were recomputed.",
+          "Text font Times New Roman is displayed using a fallback font."
+        ],
+        "nativeReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/controlled-bravura/native/native-layout.json",
+          "sha256": "fcdba72076c48577e79c1f579aaa904a6912138e093c15a507d38be7b290f1f4"
+        },
+        "portableReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/controlled-bravura/portable/layout.json",
+          "sha256": "5d803ea4019dc6b28b6e474fdf62f6b1b9c5655da3c92350ee172d715a54a1a5"
+        },
+        "nativeScreenshot": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/controlled-bravura/native/view.png",
+          "sha256": "8766ad825b799b9b3f8dfdc6d210dc27f5ce053f4cc68960bc6c30fe9959c386"
+        }
+      },
+      {
+        "case": "cross_staffs",
+        "input": {
+          "path": "/Users/MGW/.local/share/finalerev/tools/app-dependencies/src/denigma/tests/data/inputs/cross_staffs.musx",
+          "sha256": "edd78f2fa6bba8ee84e3274a80f32d7d82f4c8628183cd9ca76576d68602d595",
+          "unchanged": true
+        },
+        "part": 0,
+        "outcome": "partial",
+        "pages": 1,
+        "primitives": 136,
+        "coldMs": {
+          "drawMs": 2.414459,
+          "layoutMs": 4.090833,
+          "projectionMs": 1.031458,
+          "totalMs": 7.53675
+        },
+        "warm20Ms": {
+          "projectionMs": {
+            "p50": 0.925,
+            "p95": 0.99925,
+            "max": 1.036125
+          },
+          "layoutMs": {
+            "p50": 2.059875,
+            "p95": 2.323125,
+            "max": 2.413916
+          },
+          "redrawMs": {
+            "p50": 0.933542,
+            "p95": 1.068125,
+            "max": 1.079666
+          },
+          "totalMs": {
+            "p50": 3.9145,
+            "p95": 4.326791,
+            "max": 4.403458
+          }
+        },
+        "peakRssBytes": 99893248,
+        "diagnostics": [
+          "1 unsupported item: annotations or custom engraving.",
+          "3 unsupported items: annotations or custom engraving. Staff 3, measure 2.",
+          "10 unsupported items: staff notation or part voicing. Staff 3, measure 2.",
+          "2 unsupported items: staff notation or part voicing. Staff 1, measure 3.",
+          "4 unsupported items: staff notation or part voicing. Staff 1, measure 4.",
+          "1 unsupported item: annotations or custom engraving.",
+          "2 unsupported items: staff notation or part voicing. Staff 1, measure 5.",
+          "1 unsupported item: annotations or custom engraving. Staff 3, measure 5.",
+          "1 unsupported item: annotations or custom engraving.",
+          "2 unsupported items: annotations or custom engraving. Staff 1, measure 6.",
+          "1 unsupported item: annotations or custom engraving. Staff 3, measure 6.",
+          "1 unsupported item: unrecognized notation. [beamAltPrimDownStem]",
+          "9 unsupported items: unrecognized notation. [crossStaff]",
+          "1 unsupported item: unrecognized notation. [staffGroup]",
+          "6 unsupported items: unrecognized notation. [smartShapeEntryMark]",
+          "Notation font Maestro is displayed using Bravura."
+        ],
+        "nativeReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/cross_staffs/native/native-layout.json",
+          "sha256": "6448c20f7c2125c4e8aaf3e2b189fca5438728f61423aab48f31168bc822ddad"
+        },
+        "portableReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/cross_staffs/portable/layout.json",
+          "sha256": "ffb36d4804f9d24207e98aac256c2b49bc2c27e0f659df4977e0021819c0d7fb"
+        },
+        "nativeScreenshot": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/cross_staffs/native/view.png",
+          "sha256": "d02ff52635819bfb15e684aea3191803a9c3060d95ecacbcb234ecc49693f54f"
+        }
+      },
+      {
+        "case": "tuplets_nested",
+        "input": {
+          "path": "/Users/MGW/.local/share/finalerev/tools/app-dependencies/src/denigma/tests/data/inputs/tuplets_nested.musx",
+          "sha256": "cc030be65ed331ce7f6b585cec27cf2d411ba1d4e318c1895f4f2ea7b0536465",
+          "unchanged": true
+        },
+        "part": 0,
+        "outcome": "partial",
+        "pages": 1,
+        "primitives": 43,
+        "coldMs": {
+          "drawMs": 2.420292,
+          "layoutMs": 3.874291,
+          "projectionMs": 0.895709,
+          "totalMs": 7.190292
+        },
+        "warm20Ms": {
+          "projectionMs": {
+            "p50": 0.718834,
+            "p95": 0.78775,
+            "max": 0.807875
+          },
+          "layoutMs": {
+            "p50": 1.958,
+            "p95": 2.116791,
+            "max": 2.157
+          },
+          "redrawMs": {
+            "p50": 0.698833,
+            "p95": 0.838125,
+            "max": 0.851334
+          },
+          "totalMs": {
+            "p50": 3.420083,
+            "p95": 3.683875,
+            "max": 3.782875
+          }
+        },
+        "peakRssBytes": 98615296,
+        "diagnostics": [
+          "4 unsupported items: tuplet. Staff 1, measure 1.",
+          "1 unsupported item: unrecognized notation. [staffGroup]",
+          "Notation font Maestro is displayed using Bravura."
+        ],
+        "nativeReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/tuplets_nested/native/native-layout.json",
+          "sha256": "910c9d012a99ee823d64f091d2849ea2939756704a6cc02897f576aeeb13cbce"
+        },
+        "portableReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/tuplets_nested/portable/layout.json",
+          "sha256": "820190e7020bfa85f0451564784eab26c5b3b87401debe311967e8cc20744dfb"
+        },
+        "nativeScreenshot": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/tuplets_nested/native/view.png",
+          "sha256": "1121bb875f9e368ec61e6077fdc8f18ecb233a8a313a6264c442af7893cf205f"
+        }
+      },
+      {
+        "case": "zwei_gesange",
+        "input": {
+          "path": "/Users/MGW/.local/share/finalerev/tools/app-dependencies/src/denigma/tests/data/inputs/zwei_gesange.musx",
+          "sha256": "52129e200181a29b64e39540a152c57e39d3db9cc51ec867ca9f560f2e19a419",
+          "unchanged": true
+        },
+        "part": 0,
+        "outcome": "partial",
+        "pages": 7,
+        "primitives": 4492,
+        "coldMs": {
+          "drawMs": 3.951084,
+          "layoutMs": 13.96275,
+          "projectionMs": 36.563666,
+          "totalMs": 54.4775
+        },
+        "warm20Ms": {
+          "projectionMs": {
+            "p50": 33.062667,
+            "p95": 33.789708,
+            "max": 34.211333
+          },
+          "layoutMs": {
+            "p50": 8.647167,
+            "p95": 9.012458,
+            "max": 9.397542
+          },
+          "redrawMs": {
+            "p50": 2.026833,
+            "p95": 2.176875,
+            "max": 2.283583
+          },
+          "totalMs": {
+            "p50": 43.685417,
+            "p95": 44.901291,
+            "max": 45.678292
+          }
+        },
+        "peakRssBytes": 237092864,
+        "diagnostics": [
+          "1 unsupported item: annotations or custom engraving.",
+          "2 unsupported items: annotations or custom engraving. Staff 2, measure 1.",
+          "2 unsupported items: annotations or custom engraving. Staff 3, measure 1.",
+          "1 unsupported item: tuplet. Staff 3, measure 1.",
+          "5 unsupported items: staff notation or part voicing. Staff 3, measure 1.",
+          "1 unsupported item: annotations or custom engraving. Staff 3, measure 1.",
+          "1 unsupported item: tuplet. Staff 3, measure 1.",
+          "1 unsupported item: annotations or custom engraving.",
+          "2 unsupported items: annotations or custom engraving. Staff 2, measure 2.",
+          "4 unsupported items: annotations or custom engraving. Staff 3, measure 2.",
+          "2 unsupported items: tuplet. Staff 3, measure 2.",
+          "10 unsupported items: staff notation or part voicing. Staff 3, measure 2.",
+          "2 unsupported items: annotations or custom engraving. Staff 3, measure 2.",
+          "2 unsupported items: tuplet. Staff 3, measure 2.",
+          "1 unsupported item: annotations or custom engraving.",
+          "4 unsupported items: annotations or custom engraving. Staff 2, measure 3.",
+          "4 unsupported items: annotations or custom engraving. Staff 3, measure 3.",
+          "2 unsupported items: tuplet. Staff 3, measure 3.",
+          "10 unsupported items: staff notation or part voicing. Staff 3, measure 3.",
+          "2 unsupported items: annotations or custom engraving. Staff 3, measure 3.",
+          "2 unsupported items: tuplet. Staff 3, measure 3.",
+          "1 unsupported item: annotations or custom engraving.",
+          "2 unsupported items: annotations or custom engraving. Staff 2, measure 4.",
+          "4 unsupported items: annotations or custom engraving. Staff 3, measure 4.",
+          "2 unsupported items: tuplet. Staff 3, measure 4.",
+          "10 unsupported items: staff notation or part voicing. Staff 3, measure 4.",
+          "2 unsupported items: annotations or custom engraving. Staff 3, measure 4.",
+          "2 unsupported items: tuplet. Staff 3, measure 4.",
+          "1 unsupported item: annotations or custom engraving.",
+          "2 unsupported items: annotations or custom engraving. Staff 2, measure 5.",
+          "4 unsupported items: annotations or custom engraving. Staff 3, measure 5.",
+          "2 unsupported items: tuplet. Staff 3, measure 5.",
+          "10 unsupported items: staff notation or part voicing. Staff 3, measure 5.",
+          "2 unsupported items: annotations or custom engraving. Staff 3, measure 5.",
+          "2 unsupported items: tuplet. Staff 3, measure 5.",
+          "1 unsupported item: annotations or custom engraving.",
+          "2 unsupported items: annotations or custom engraving. Staff 2, measure 6.",
+          "2 unsupported items: annotations or custom engraving. Staff 3, measure 6.",
+          "12 unsupported items: staff notation or part voicing. Staff 4, measure 6.",
+          "2 unsupported items: tuplet. Staff 4, measure 6.",
+          "1 unsupported item: annotations or custom engraving.",
+          "2 unsupported items: annotations or custom engraving. Staff 2, measure 7.",
+          "2 unsupported items: annotations or custom engraving. Staff 3, measure 7.",
+          "12 unsupported items: staff notation or part voicing. Staff 4, measure 7.",
+          "2 unsupported items: tuplet. Staff 4, measure 7.",
+          "1 unsupported item: annotations or custom engraving.",
+          "4 unsupported items: annotations or custom engraving. Staff 2, measure 8.",
+          "6 unsupported items: annotations or custom engraving. Staff 4, measure 8.",
+          "12 unsupported items: staff notation or part voicing. Staff 4, measure 8.",
+          "2 unsupported items: tuplet. Staff 4, measure 8.",
+          "1 unsupported item: annotations or custom engraving.",
+          "4 unsupported items: annotations or custom engraving. Staff 2, measure 9.",
+          "6 unsupported items: annotations or custom engraving. Staff 4, measure 9.",
+          "12 unsupported items: staff notation or part voicing. Staff 4, measure 9.",
+          "2 unsupported items: tuplet. Staff 4, measure 9.",
+          "1 unsupported item: annotations or custom engraving.",
+          "5 unsupported items: annotations or custom engraving. Staff 2, measure 10.",
+          "6 unsupported items: staff notation or part voicing. Staff 3, measure 10.",
+          "2 unsupported items: annotations or custom engraving. Staff 3, measure 10.",
+          "1 unsupported item: tuplet. Staff 3, measure 10.",
+          "2 unsupported items: annotations or custom engraving. Staff 4, measure 10.",
+          "1 unsupported item: tuplet. Staff 4, measure 10.",
+          "1 unsupported item: annotations or custom engraving.",
+          "6 unsupported items: annotations or custom engraving. Staff 2, measure 11.",
+          "3 unsupported items: annotations or custom engraving. Staff 4, measure 11.",
+          "6 unsupported items: staff notation or part voicing. Staff 4, measure 11.",
+          "1 unsupported item: tuplet. Staff 4, measure 11.",
+          "1 unsupported item: annotations or custom engraving.",
+          "3 unsupported items: annotations or custom engraving. Staff 2, measure 12.",
+          "2 unsupported items: annotations or custom engraving. Staff 4, measure 12.",
+          "1 unsupported item: tuplet. Staff 4, measure 12.",
+          "1 unsupported item: annotations or custom engraving.",
+          "4 unsupported items: annotations or custom engraving. Staff 2, measure 13.",
+          "1 unsupported item: annotations or custom engraving.",
+          "1 unsupported item: annotations or custom engraving. Staff 1, measure 14.",
+          "2 unsupported items: annotations or custom engraving. Staff 2, measure 14.",
+          "1 unsupported item: annotations or custom engraving. Staff 4, measure 14.",
+          "1 unsupported item: annotations or custom engraving.",
+          "4 unsupported items: annotations or custom engraving. Staff 1, measure 15.",
+          "2 unsupported items: annotations or custom engraving. Staff 2, measure 15.",
+          "4 unsupported items: annotations or custom engraving. Staff 3, measure 15.",
+          "1 unsupported item: tuplet. Staff 3, measure 15.",
+          "1 unsupported item: annotations or custom engraving. Staff 4, measure 15.",
+          "1 unsupported item: annotations or custom engraving.",
+          "2 unsupported items: annotations or custom engraving. Staff 1, measure 16.",
+          "2 unsupported items: annotations or custom engraving. Staff 2, measure 16.",
+          "6 unsupported items: annotations or custom engraving. Staff 3, measure 16.",
+          "8 unsupported items: staff notation or part voicing. Staff 3, measure 16.",
+          "2 unsupported items: tuplet. Staff 3, measure 16.",
+          "1 unsupported item: annotations or custom engraving.",
+          "3 unsupported items: annotations or custom engraving. Staff 1, measure 17.",
+          "2 unsupported items: annotations or custom engraving. Staff 2, measure 17.",
+          "3 unsupported items: annotations or custom engraving. Staff 3, measure 17.",
+          "4 unsupported items: staff notation or part voicing. Staff 3, measure 17.",
+          "1 unsupported item: tuplet. Staff 3, measure 17.",
+          "1 unsupported item: annotations or custom engraving. Staff 4, measure 17.",
+          "1 unsupported item: annotations or custom engraving.",
+          "4 unsupported items: annotations or custom engraving. Staff 1, measure 18.",
+          "2 unsupported items: annotations or custom engraving. Staff 2, measure 18.",
+          "4 unsupported items: annotations or custom engraving. Staff 3, measure 18.",
+          "1 unsupported item: tuplet. Staff 3, measure 18.",
+          "1 unsupported item: annotations or custom engraving. Staff 4, measure 18.",
+          "1 unsupported item: annotations or custom engraving.",
+          "3 unsupported items: annotations or custom engraving. Staff 1, measure 19.",
+          "2 unsupported items: annotations or custom engraving. Staff 2, measure 19.",
+          "6 unsupported items: annotations or custom engraving. Staff 3, measure 19.",
+          "8 unsupported items: staff notation or part voicing. Staff 3, measure 19.",
+          "2 unsupported items: tuplet. Staff 3, measure 19.",
+          "1 unsupported item: annotations or custom engraving.",
+          "2 unsupported items: annotations or custom engraving. Staff 1, measure 20.",
+          "2 unsupported items: annotations or custom engraving. Staff 2, measure 20.",
+          "3 unsupported items: annotations or custom engraving. Staff 3, measure 20.",
+          "4 unsupported items: staff notation or part voicing. Staff 3, measure 20.",
+          "1 unsupported item: tuplet. Staff 3, measure 20.",
+          "1 unsupported item: annotations or custom engraving.",
+          "4 unsupported items: annotations or custom engraving. Staff 1, measure 21.",
+          "4 unsupported items: annotations or custom engraving. Staff 2, measure 21.",
+          "1 unsupported item: annotations or custom engraving.",
+          "4 unsupported items: annotations or custom engraving. Staff 1, measure 22.",
+          "4 unsupported items: annotations or custom engraving. Staff 2, measure 22.",
+          "4 unsupported items: staff notation or part voicing. Staff 3, measure 22.",
+          "4 unsupported items: annotations or custom engraving. Staff 3, measure 22.",
+          "3 unsupported items: tuplet. Staff 3, measure 22.",
+          "2 unsupported items: annotations or custom engraving. Staff 4, measure 22.",
+          "1 unsupported item: tuplet. Staff 4, measure 22.",
+          "1 unsupported item: annotations or custom engraving.",
+          "4 unsupported items: annotations or custom engraving. Staff 1, measure 23.",
+          "4 unsupported items: annotations or custom engraving. Staff 2, measure 23.",
+          "4 unsupported items: staff notation or part voicing. Staff 3, measure 23.",
+          "4 unsupported items: annotations or custom engraving. Staff 3, measure 23.",
+          "3 unsupported items: tuplet. Staff 3, measure 23.",
+          "2 unsupported items: annotations or custom engraving. Staff 4, measure 23.",
+          "1 unsupported item: tuplet. Staff 4, measure 23.",
+          "1 unsupported item: annotations or custom engraving.",
+          "4 unsupported items: annotations or custom engraving. Staff 1, measure 24.",
+          "3 unsupported items: annotations or custom engraving. Staff 2, measure 24.",
+          "8 unsupported items: staff notation or part voicing. Staff 3, measure 24.",
+          "4 unsupported items: annotations or custom engraving. Staff 3, measure 24.",
+          "2 unsupported items: tuplet. Staff 3, measure 24.",
+          "1 unsupported item: annotations or custom engraving.",
+          "4 unsupported items: annotations or custom engraving. Staff 1, measure 25.",
+          "1 unsupported item: annotations or custom engraving. Staff 2, measure 25.",
+          "2 unsupported items: annotations or custom engraving. Staff 3, measure 25.",
+          "2 unsupported items: tuplet. Staff 3, measure 25.",
+          "1 unsupported item: annotations or custom engraving.",
+          "3 unsupported items: annotations or custom engraving. Staff 1, measure 26.",
+          "4 unsupported items: annotations or custom engraving. Staff 3, measure 26.",
+          "2 unsupported items: tuplet. Staff 3, measure 26.",
+          "1 unsupported item: annotations or custom engraving.",
+          "1 unsupported item: annotations or custom engraving. Staff 1, measure 27.",
+          "3 unsupported items: tie. Staff 3, measure 27.",
+          "4 unsupported items: annotations or custom engraving. Staff 4, measure 27.",
+          "2 unsupported items: tuplet. Staff 4, measure 27.",
+          "2 unsupported items: annotations or custom engraving.",
+          "17 unsupported items: unrecognized notation. [beamAltPrimDownStem]",
+          "12 unsupported items: unrecognized notation. [beamAltPrimUpStem]",
+          "3 unsupported items: unrecognized notation. [centerShape]",
+          "66 unsupported items: unrecognized notation. [crossStaff]",
+          "1 unsupported item: unrecognized notation. [staffGroup]",
+          "252 unsupported items: unrecognized notation. [smartShapeEntryMark]",
+          "35 unsupported items: unrecognized notation. [lyrDataVerse]",
+          "Notation font Finale Maestro is displayed using Bravura.",
+          "Some imported spacing or system settings were recomputed.",
+          "Some imported spacing or system settings were recomputed.",
+          "Some imported spacing or system settings were recomputed.",
+          "Some imported spacing or system settings were recomputed.",
+          "Some imported spacing or system settings were recomputed.",
+          "Some imported spacing or system settings were recomputed.",
+          "Some imported spacing or system settings were recomputed.",
+          "Some imported spacing or system settings were recomputed.",
+          "Some imported spacing or system settings were recomputed.",
+          "Text font Times New Roman is displayed using a fallback font."
+        ],
+        "nativeReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/zwei_gesange/native/native-layout.json",
+          "sha256": "4598fc5489ab18589f3d0bf460601495489910da3d4090240d671c00306558fb"
+        },
+        "portableReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/zwei_gesange/portable/layout.json",
+          "sha256": "7f2117ad6ae1466b0a50f83c39f6ec2ec4193217062518cfda10a76aeeff5644"
+        },
+        "nativeScreenshot": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/zwei_gesange/native/view.png",
+          "sha256": "5d388d73799fc62f5864a4e784b339a26ac2cdcb3e7e8bebe0640a1bd462e83b"
+        }
+      },
+      {
+        "case": "large_orchestra",
+        "input": {
+          "path": "/Users/MGW/.local/share/finalerev/tools/app-dependencies/src/denigma/tests/data/inputs/large_orchestra.musx",
+          "sha256": "0227d38721840f33be74df3eb22620210b104662f8547bb8ec8c8d7c82ada971",
+          "unchanged": true
+        },
+        "part": 0,
+        "outcome": "partial",
+        "pages": 3,
+        "primitives": 10622,
+        "coldMs": {
+          "drawMs": 9.244791,
+          "layoutMs": 16.601625,
+          "projectionMs": 36.98375,
+          "totalMs": 62.830166
+        },
+        "warm20Ms": {
+          "projectionMs": {
+            "p50": 34.687,
+            "p95": 36.146541,
+            "max": 36.724667
+          },
+          "layoutMs": {
+            "p50": 13.687208,
+            "p95": 14.117084,
+            "max": 14.684542
+          },
+          "redrawMs": {
+            "p50": 7.59375,
+            "p95": 8.0385,
+            "max": 8.218625
+          },
+          "totalMs": {
+            "p50": 56.031375,
+            "p95": 58.099875,
+            "max": 59.331084
+          }
+        },
+        "peakRssBytes": 263995392,
+        "diagnostics": [
+          "1 unsupported item: annotations or custom engraving.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 1.",
+          "1 unsupported item: clef. Staff 26, measure 1.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 1.",
+          "5 unsupported items: clef. Staff 33, measure 1.",
+          "4 unsupported items: annotations or custom engraving. Staff 44, measure 1.",
+          "1 unsupported item: annotations or custom engraving.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 2.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 2.",
+          "1 unsupported item: tie. Staff 32, measure 2.",
+          "5 unsupported items: clef. Staff 33, measure 2.",
+          "4 unsupported items: annotations or custom engraving. Staff 44, measure 2.",
+          "1 unsupported item: tie. Staff 44, measure 2.",
+          "1 unsupported item: annotations or custom engraving.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 3.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 3.",
+          "1 unsupported item: clef. Staff 33, measure 3.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 4.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 4.",
+          "1 unsupported item: clef. Staff 33, measure 4.",
+          "1 unsupported item: annotations or custom engraving.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 5.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 5.",
+          "1 unsupported item: clef. Staff 33, measure 5.",
+          "1 unsupported item: annotations or custom engraving.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 6.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 6.",
+          "1 unsupported item: clef. Staff 33, measure 6.",
+          "1 unsupported item: annotations or custom engraving.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 7.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 7.",
+          "1 unsupported item: clef. Staff 33, measure 7.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 8.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 8.",
+          "1 unsupported item: clef. Staff 33, measure 8.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 9.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 9.",
+          "1 unsupported item: clef. Staff 33, measure 9.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 10.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 10.",
+          "1 unsupported item: clef. Staff 33, measure 10.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 11.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 11.",
+          "1 unsupported item: clef. Staff 33, measure 11.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 12.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 12.",
+          "1 unsupported item: clef. Staff 33, measure 12.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 13.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 13.",
+          "1 unsupported item: clef. Staff 33, measure 13.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 14.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 14.",
+          "1 unsupported item: clef. Staff 33, measure 14.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 15.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 15.",
+          "1 unsupported item: clef. Staff 33, measure 15.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 16.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 16.",
+          "1 unsupported item: clef. Staff 33, measure 16.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 17.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 17.",
+          "1 unsupported item: clef. Staff 33, measure 17.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 18.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 18.",
+          "1 unsupported item: clef. Staff 33, measure 18.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 19.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 19.",
+          "1 unsupported item: clef. Staff 33, measure 19.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 20.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 20.",
+          "1 unsupported item: clef. Staff 33, measure 20.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 21.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 21.",
+          "1 unsupported item: clef. Staff 33, measure 21.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 22.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 22.",
+          "1 unsupported item: clef. Staff 33, measure 22.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 23.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 23.",
+          "1 unsupported item: clef. Staff 33, measure 23.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 24.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 24.",
+          "1 unsupported item: clef. Staff 33, measure 24.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 25.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 25.",
+          "1 unsupported item: clef. Staff 33, measure 25.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 26.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 26.",
+          "1 unsupported item: clef. Staff 33, measure 26.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 27.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 27.",
+          "1 unsupported item: clef. Staff 33, measure 27.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 28.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 28.",
+          "1 unsupported item: clef. Staff 33, measure 28.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 29.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 29.",
+          "1 unsupported item: clef. Staff 33, measure 29.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 30.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 30.",
+          "1 unsupported item: clef. Staff 33, measure 30.",
+          "1 unsupported item: staff notation or part voicing. Staff 26, measure 31.",
+          "1 unsupported item: staff notation or part voicing. Staff 31, measure 31.",
+          "1 unsupported item: clef. Staff 33, measure 31.",
+          "9 unsupported items: annotations or custom engraving.",
+          "8 unsupported items: unrecognized notation. [articAssign]",
+          "23 unsupported items: unrecognized notation. [staffGroup]",
+          "1 unsupported item: unrecognized notation. [percussionNoteCode]",
+          "Notation font Finale Maestro is displayed using Bravura.",
+          "Text font Times is displayed using a fallback font.",
+          "Text font Palatino is displayed using a fallback font.",
+          "Text font Times New Roman is displayed using a fallback font."
+        ],
+        "nativeReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/large_orchestra/native/native-layout.json",
+          "sha256": "cbc6d94b652eb1fbec1ae335bc7f453a3f9f16a762929b7e5405f2d7ac147de3"
+        },
+        "portableReport": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/large_orchestra/portable/layout.json",
+          "sha256": "6dc39e6c3b4fad8ec503103c2bdd1f8e8d9ed2a1fc040024e7a62fe7e32db9d5"
+        },
+        "nativeScreenshot": {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/large_orchestra/native/view.png",
+          "sha256": "b1b6e391b56e96ca36c1240b11d467aada659ae3c559b55a2eea851c0ec6e291"
+        }
+      }
+    ],
+    "geometryAudit": {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/geometry-audit.json",
+      "sha256": "4636b74d284c8593643d5346398cc6c569f0853ede03de0a3a2a096767ab232b"
+    },
+    "fixtureProvenance": {
+      "controlled": "Existing authorized issue-46 controlled copy of Finale-authored issue-12 fixture; see docs/editing/evidence.json. 32 measures and three staves. Original unchanged.",
+      "controlled-bravura": "Disposable external copy of controlled; opened in Finale 27.4, music font set to installed Bravura with Import Engraving Settings unchecked, saved by Finale to freeze auto-respaced layout.",
+      "atlas": "Generated from existing test fixture helpers by --layout-atlas; includes sparse ordered staves, layers, ties, forced pages and native save/reopen. Full clef/key/duration matrix is exercised by layout-core, not all contained in this exported atlas.",
+      "transposed": "Generated B-flat instrument example from the same test; current written-pitch semantics asserted in layout-core.",
+      "legacy/cross_staffs/tuplets_nested/zwei_gesange/large_orchestra": "Pinned Denigma test inputs; pins and hashes above. These are coverage/performance corpus samples, not complete engraving fixtures."
+    },
+    "comparisons": {
+      "screenshots": [
+        {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/comparisons/finale-reference.jpg",
+          "sha256": "73a0983e087eccf15064432799a31c3d50125dff5f6be918cde408525e115c4d",
+          "note": "Original controlled score; Maestro, two pages; font differs from Fluidic.",
+          "format": "JPEG (CUA screenshot bytes)"
+        },
+        {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/comparisons/finale-voice.jpg",
+          "sha256": "39d031bd8777b9c39fbf22b0d401451976621a1c768c011560cfbf6d440a9964",
+          "note": "Original controlled linked Voice part; Finale auto-respaced to one page while stored input has two.",
+          "format": "JPEG (CUA screenshot bytes)"
+        },
+        {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/comparisons/finale-bravura.jpg",
+          "sha256": "fd3b4251cafa8c94ad641cd3e0d6175e8c712cd7bf7731032aea7aa4cb9928c0",
+          "note": "Disposable controlled copy saved in Finale with Bravura, without importing engraving settings; two score pages.",
+          "format": "JPEG (CUA screenshot bytes)"
+        },
+        {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/comparisons/finale-atlas-rejected.jpg",
+          "sha256": "1c075ff279420cbd448ac34c5f2e4f0dfc5be789a2b48cdaca2361ed47327b56",
+          "note": "Finale rejected the synthetic MUSX atlas: cannot open the selected filetype.",
+          "format": "JPEG (CUA screenshot bytes)"
+        },
+        {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/comparisons/fluidic-voice-ui.jpg",
+          "sha256": "f1c5c72241263323725b45d06aa4298bf853ef6f13889651420e3574f24de3f7",
+          "note": "Production score/part and fit controls with linked Voice, persistent partial status.",
+          "format": "JPEG (CUA screenshot bytes)"
+        },
+        {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/comparisons/fluidic-es.jpg",
+          "sha256": "ad6a11565c8d1b5f2ec97f8429f54a210dfd183f96c14b4ae68ea976c6f8eb1b",
+          "note": "Spanish controls at 960x720; localization evidence captured before the final whole-rest correction.",
+          "format": "JPEG (CUA screenshot bytes)"
+        },
+        {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/comparisons/fluidic-it.jpg",
+          "sha256": "7acee1eb6c76bc2f6fe1b78c542037269926d1448d0dadc08d2232e6eee3e817",
+          "note": "Italian controls at 960x720; localization evidence captured before the final whole-rest correction.",
+          "format": "JPEG (CUA screenshot bytes)"
+        }
+      ],
+      "matchedFonts": "Bravura 1.450 notation in both applications; Finale Times New Roman text versus normalized Helvetica in Fluidic is diagnosed.",
+      "settings": "Letter 2448x3168 EVPU, page 100%, imported system scale 82/96. Finale screenshot at 100%; native screenshot fit-width 139.0523%, normalized using recorded region coordinates.",
+      "findings": [
+        "Pickup default quarter rests and whole-rest SMuFL origin mismatch found during comparison and corrected before final tests and measurement runs.",
+        "Matched-font Finale has two pages/six systems; native layout has three pages/seven systems because measured minimum widths force an additional system and subsequent page. Partial reflow diagnostics are present.",
+        "Finale raster first staff tops approximately 530, 1338, 2144 EVPU (page top at screenshot y=49, four EVPU/pixel); Fluidic corresponding imported origins 532, 1354, 2176. Approximate offsets +2,+16,+32 EVPU; raster uncertainty about +/-2 EVPU. Later origins miss the 1-EVPU target.",
+        "Horizontal spacing is application-defined. Visual note/measure positions differ beyond the 12-EVPU comparison flag; a complete per-note independent horizontal/duration/voice oracle was not established.",
+        "Original Voice part auto-respaces to one page on opening in Finale whereas stored source has two pages; this comparison does not establish imported-break equivalence.",
+        "Finale rejected the generated atlas file type. Internal native reopen geometry matches exactly, but Finale atlas/transposing/layer/signature comparison remains unperformed."
+      ],
+      "tolerances": {
+        "semantic": "Internal supported-note ID accounting zero missing/extra; independent Finale semantic audit incomplete.",
+        "computedGeometryEvpu": 1e-06,
+        "targetFinaleStaffAnchorsEvpu": 1,
+        "targetFinaleNoteVerticalEvpu": 0.5,
+        "horizontalFlagEvpu": 12,
+        "finaleTargetStatus": "Not established/passed; measured system-anchor discrepancy remains."
+      }
+    },
+    "acceptanceGaps": [
+      "Windows/MSVC CI execution unavailable locally; workflow includes layout-core.",
+      "Only backing scale 1 observed; Retina/backing transition unperformed.",
+      "Synthetic atlas rejected by Finale; independent transposing/layers/signature-change comparison absent.",
+      "Matched-font system anchor target fails and overfull spacing reflows from two pages to three.",
+      "No exhaustive independent Finale note pitch/duration/voice/association audit or per-note horizontal offset report.",
+      "Native benchmark excludes owner-queue/publication latency; performance budget is established only for measured components.",
+      "Larger samples are pinned public test corpus; separate representative private owner work not measured.",
+      "Actual installed-font removal/missing-face UI run not performed; deterministic provider covers missing-font/glyph failure."
+    ],
+    "verificationOwnership": {
+      "focusedLocal": "Recorded here; actual exit codes only.",
+      "commitPushHooks": "Commit hook invoked; coordinator-bound issue has no saved check commands, so none ran. Mandatory project suite run explicitly, recorded above. Push pending.",
+      "windowsCI": "Not run by this agent.",
+      "coordinatorFinal": "Not run or claimed by this agent."
+    },
+    "preservedDevelopmentEvidence": {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-68/inputs/codex-layout-evidence-20261102/development-before-pickup-rest-correction",
+      "note": "Prior captures retained separately; not final-source evidence."
+    }
+  }
+}

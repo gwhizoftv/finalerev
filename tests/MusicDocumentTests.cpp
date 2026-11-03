@@ -6,6 +6,8 @@
 #include "save/XmlPatch.h"
 #include "Localization.h"
 #include "export/ScoreExport.h"
+#include "PageLayout.h"
+#include "GlyphMapping.h"
 #include <pugixml.hpp>
 #include <nlohmann/json.hpp>
 #include <score_encoder/score_encoder.h>
@@ -139,6 +141,13 @@ static void localization(const fs::path& missing) {
     require(l10n::formatMessage("{0, plural, one {# score} other {# scores}}", {std::int64_t(1)}, Language::English) == "1 score"
         && l10n::formatMessage("{0, plural, one {# score} other {# scores}}", {std::int64_t(2)}, Language::English) == "2 scores",
         "ICU typed plural formatting");
+    require(l10n::format(TextId::ViewZoomPercent, {1.5}, Language::English) == "150%"
+        && l10n::format(TextId::ViewZoomPercent, {1.5}, Language::Spanish) == "150\u00a0%"
+        && l10n::format(TextId::ViewZoomPercent, {1.5}, Language::Italian) == "150%",
+        "Zoom percentage must use the catalog's locale-aware numeric formatter");
+    require(l10n::format(TextId::LayoutLimit, {"pages"}, Language::Spanish).find("límite de páginas")!=std::string::npos
+        && l10n::format(TextId::LayoutLimit, {"pages"}, Language::Italian).find("limite di pagine")!=std::string::npos,
+        "Fatal layout reasons must remain specific in translated diagnostics");
     require(l10n::formatMessage("L'importazione {0}", {"楽譜 中文 𝄞"}, Language::Italian) == "L'importazione 楽譜 中文 𝄞"
         && l10n::formatMessage("'{0}' {0}", {"{0}"}, Language::English) == "{0} {0}", "ICU apostrophe quoting");
     require(l10n::format(TextId::ErrorUnsupportedScore, {"bad \xFF byte"}, Language::English).ends_with("bad \xEF\xBF\xBD byte"),
@@ -1073,8 +1082,338 @@ static void editingGate(const fs::path& input,const fs::path& output) {
     std::ofstream(output/"report.json")<<report.dump(2)<<'\n';
     std::cout<<"PASS: application gate outputs; Finale acceptance remains not-run\n";
 }
+namespace ly = finalerev::layout;
+struct TestMetrics final : ly::FontMetrics {
+    bool missingFont{}, missingGlyph{}, invalid{};
+    std::optional<ly::FontId> resolve(const std::string& name) override {
+        if(missingFont)return {};return ly::FontId{name,"controlled-1","test-only"};
+    }
+    std::optional<ly::GlyphMetric> glyph(const ly::FontId&,char32_t cp,double size) override {
+        if(missingGlyph)return {};
+        double scale=size/96,width=24,height=24,y=-12;
+        if(cp==ly::glyphCodepoint("gClef")){width=48;height=168;y=-108;}
+        else if(cp==ly::glyphCodepoint("fClef")||cp==ly::glyphCodepoint("cClef")){width=48;height=96;y=-48;}
+        else if(cp==ly::glyphCodepoint("accidentalSharp")||cp==ly::glyphCodepoint("accidentalFlat")||cp==ly::glyphCodepoint("accidentalNatural")){width=18;height=60;y=-30;}
+        else if(cp==ly::glyphCodepoint("augmentationDot")){width=8;height=8;y=-4;}
+        return ly::GlyphMetric{std::uint32_t(cp),width*scale,{0,y*scale,width*scale,invalid?std::numeric_limits<double>::quiet_NaN():height*scale}};
+    }
+    std::optional<ly::ShapedText> shape(const std::string& text,double size) override {
+        ly::ShapedText result;result.advance=text.size()*size/2;result.ink={0,-size*.8,result.advance,size};
+        ly::TextRun run{{"Helvetica","controlled-1","test-only"},{}};
+        for(std::size_t i=0;i<text.size();++i)run.glyphs.push_back({std::uint32_t(static_cast<unsigned char>(text[i])),{i*size/2,0},{i*size/2,-size*.8,size/2,size}});
+        result.runs.push_back(std::move(run));return result;
+    }
+    std::string fingerprint() const override{return "controlled-metrics-1";}
+};
+static std::vector<const ly::Primitive*> glyphs(const ly::DisplayList& list,const std::string& semantic) {
+    std::vector<const ly::Primitive*> result;
+    for(const auto& p:list.primitives)if(const auto* g=std::get_if<ly::MusicGlyph>(&p.drawing);g&&g->semantic==semantic)result.push_back(&p);
+    return result;
+}
+static void goodLayout(const ly::DisplayList& list) {
+    if(list.outcome==ly::Outcome::Failed){for(auto& d:list.diagnostics)std::cerr<<d.message()<<" "<<d.value<<'\n';}
+    require(list.outcome!=ly::Outcome::Failed && list.outcome!=ly::Outcome::Cancelled,"Layout failed");
+    require(!list.pages.empty(),"Missing page geometry");
+    require(list.primitives.size()==list.hits.size(),"Primitive/hit count");
+    for(const auto& hit:list.hits)require(hit.ink.valid()&&hit.pick.valid()&&hit.pick.contains({hit.ink.x,hit.ink.y})&&hit.pick.contains({hit.ink.right(),hit.ink.bottom()}),"Pick bounds exclude ink");
+    for(const auto& p:list.pages)require(p.first+p.count<=list.primitives.size(),"Page slice outside display list");
+}
+static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
+    using namespace finalerev;using ly::PageLayout;
+    Scratch scratch;TestMetrics metrics;const MusicalContext c{0,1,1,1,1};
+    auto doc=MusicDocument::create("Layout 楽譜");auto history=take(ed::UndoHistory::attach(doc));
+    auto initial=take(doc->snapshot().scoreView());auto blank=PageLayout::build(*initial,metrics);goodLayout(*blank);
+    require(blank->outcome==ly::Outcome::CompleteForSubset && glyphs(*blank,"gClef").size()==1,"New clef coverage");
+    require(glyphs(*blank,"timeSig4").size()==2 && initial->measures.size()==1,"New meter not drawn");
+    require(glyphs(*blank,"restWhole").size()==1 && glyphs(*blank,"restWhole")[0]->source.entry==0,
+        "Default measure rest must not fabricate an entry identity");
+    for(const auto& r:blank->regions)if(r.source.kind==ly::SourceKind::Staff)
+        require(std::abs(std::get<ly::MusicGlyph>(glyphs(*blank,"restWhole")[0]->drawing).origin.y-r.bounds.y-24)<1e-6,
+            "Whole rest must hang from the fourth staff line");
+    require(!doc->isDirty() && doc->needsSave(),"Viewing changes save state");
+    std::vector<std::shared_ptr<const ly::DisplayList>> notifications;
+    auto subscription=doc->subscribe([&](const DocumentChange& change){if(change.pitch||change.timing||change.layout)notifications.push_back(PageLayout::build(*take(doc->snapshot().scoreView()),metrics));});
+    applied(history->execute(take(ed::NoteEntry::insertNote(*doc,{c,{0,1},{}},{0,1},{1024,0}))));
+    auto view=take(doc->snapshot().scoreView());auto first=PageLayout::build(*view,metrics);goodLayout(*first);
+    require(view->measures[0].staves[0].entries[0].notes[0].staffPosition==-10,"C4 staff coordinate convention");
+    auto note=take(doc->entries(c))[0].notes[0].handle;
+    require(glyphs(*first,"noteheadBlack").size()==1 && glyphs(*first,"accidentalSharp").size()==1,"Current edited note/accidental absent");
+    require(glyphs(*first,"noteheadBlack")[0]->source.editableNote==note,"Hit note identity lost");
+    auto oldY=glyphs(*first,"noteheadBlack")[0]->ink.y;
+    applied(history->execute(take(ed::NoteEntry::changePitch(*doc,note,{2,0}))));
+    auto changed=notifications.back();require(glyphs(*changed,"noteheadBlack")[0]->ink.y==oldY-24,"Pitch refresh moves wrong direction/distance");
+    require(glyphs(*changed,"accidentalSharp").empty(),"Stale showAcci rendered after pitch edit");
+    require(view->measures[0].staves[0].entries[0].notes[0].pitch==WrittenPitch{0,1},"Old immutable view changed");
+    applied(history->undo());require(glyphs(*notifications.back(),"noteheadBlack")[0]->ink.y==oldY,"Undo geometry");
+    applied(history->redo());require(glyphs(*notifications.back(),"accidentalSharp").empty(),"Redo geometry");
+    applied(history->execute(take(ed::NoteEntry::addChordNote(*doc,note.parent,{3,0}))));
+    auto chord=PageLayout::build(*take(doc->snapshot().scoreView()),metrics);auto heads=glyphs(*chord,"noteheadBlack");
+    require(heads.size()==2 && std::abs(heads[0]->ink.x-heads[1]->ink.x)>=24,"Chord seconds not displaced");
+    applied(history->execute(take(ed::NoteEntry::insertRest(*doc,{c,{1,4},{}},{512,1}))));
+    auto rests=PageLayout::build(*take(doc->snapshot().scoreView()),metrics);goodLayout(*rests);
+    require(glyphs(*rests,"rest8th").size()==1 && !glyphs(*rests,"augmentationDot").empty(),"Dotted rest absent");
+    require(take(doc->snapshot().scoreView())->measures[0].staves[0].entries.back().restPosition==-4,
+        "New score floating rest must use the middle staff line");
+    auto pickup=MusicDocument::create();auto pickupHistory=take(ed::UndoHistory::attach(pickup));
+    applied(pickupHistory->execute(take(ed::NoteEntry::insertRest(*pickup,{c,{0,1},{}},{1024,0}))));
+    integration::XmlPatch shortMeasure(pickup->snapshot().currentXml());
+    shortMeasure.scalar(*shortMeasure.record("others","measSpec",{{"cmper",1}}),"beats",1);
+    container(scratch.path/"short-rest.musx",shortMeasure.xml());auto shortDoc=MusicDocument::open(scratch.path/"short-rest.musx");
+    auto shortView=take(shortDoc->snapshot().scoreView());auto shortList=PageLayout::build(*shortView,metrics);goodLayout(*shortList);
+    require(glyphs(*shortList,"restQuarter").size()==1 && glyphs(*shortList,"restWhole").empty(),"Quarter rest changed written duration");
+    integration::XmlPatch emptyPickup(MusicDocument::create()->sourceXml());
+    emptyPickup.insert(*emptyPickup.child(0,"options"),"<miscOptions><pickupValue>1024</pickupValue></miscOptions>");
+    container(scratch.path/"pickup-rest.musx",emptyPickup.xml());auto pickupDoc=MusicDocument::open(scratch.path/"pickup-rest.musx");
+    auto pickupList=PageLayout::build(*take(pickupDoc->snapshot().scoreView()),metrics);goodLayout(*pickupList);
+    require(glyphs(*pickupList,"restQuarter").size()==1 && glyphs(*pickupList,"restWhole").empty(),"Default pickup rest lost its actual value");
+    take(save::saveDocument(*doc,scratch.path/"current.fluidic"));
+    auto reopened=MusicDocument::open(scratch.path/"current.fluidic");auto native=PageLayout::build(*take(reopened->snapshot().scoreView()),metrics);goodLayout(*native);
+    require(glyphs(*native,"noteheadBlack").size()==2 && glyphs(*native,"rest8th").size()==1,"Native reopen layout used stale original");
+    require(take(reopened->snapshot().scoreView())->measures[0].staves[0].entries.back().restPosition==-4,
+        "Native reopen lost New rest defaults");
+    container(scratch.path/"current.ftmx",doc->snapshot().currentXml());
+    auto ftmx=MusicDocument::open(scratch.path/"current.ftmx");auto bytes=ftmx->originalBytes();
+    goodLayout(*PageLayout::build(*take(ftmx->snapshot().scoreView()),metrics));require(bytes==read(scratch.path/"current.ftmx"),"FTMX source changed");
+    require(!doc->snapshot().scoreView(99),"Unknown layout part accepted");
+    // Same-rational-time alignment across layers, actual accidental state, forced
+    // natural cancellation, measure reset, and imported source retention.
+    auto seed=MusicDocument::create();auto seedHistory=take(ed::UndoHistory::attach(seed));
+    for(unsigned i=0;i<4;++i)applied(seedHistory->execute(take(ed::NoteEntry::insertNote(*seed,{c,{i,8},{}},{int(i),i==0?1:0},{512,0}))));
+    integration::XmlPatch graceXml(seed->snapshot().currentXml());
+    graceXml.flag(*graceXml.record("entries","entry",{{"entnum",1}}),"graceNote",true);
+    container(scratch.path/"grace-layout.musx",graceXml.xml());auto graceDoc=MusicDocument::open(scratch.path/"grace-layout.musx");
+    auto graceList=PageLayout::build(*take(graceDoc->snapshot().scoreView()),metrics);goodLayout(*graceList);
+    require(graceList->outcome==ly::Outcome::Partial && glyphs(*graceList,"noteheadBlack").size()==3,
+        "Unsupported zero-duration grace note must preserve the ordinary notes");
+    integration::XmlPatch zeroTuplet(seed->snapshot().currentXml());
+    zeroTuplet.flag(*zeroTuplet.record("entries","entry",{{"entnum",1}}),"tupletStart",true);
+    zeroTuplet.insert(*zeroTuplet.child(0,"details"),"<tupletDef entnum=\"1\" inci=\"0\"><symbolicNum>1</symbolicNum><symbolicDur>512</symbolicDur><refNum>0</refNum><refDur>512</refDur></tupletDef>");
+    container(scratch.path/"zero-tuplet.musx",zeroTuplet.xml());auto zeroDoc=MusicDocument::open(scratch.path/"zero-tuplet.musx");
+    auto zeroList=PageLayout::build(*take(zeroDoc->snapshot().scoreView()),metrics);goodLayout(*zeroList);
+    require(zeroList->outcome==ly::Outcome::Partial && glyphs(*zeroList,"noteheadBlack").size()==3,
+        "Unsupported zero-length tuplet must preserve the ordinary notes");
+    integration::XmlPatch xml(seed->snapshot().currentXml());
+    xml.flag(*xml.record("entries","entry",{{"entnum",1}}),"tupletStart",true);
+    xml.insert(*xml.child(0,"details"),"<tupletDef entnum=\"1\" inci=\"0\"><symbolicNum>3</symbolicNum><symbolicDur>512</symbolicDur><refNum>2</refNum><refDur>512</refDur><numStyle>number</numStyle><brackStyle>bracket</brackStyle><posStyle>beamSide</posStyle></tupletDef>");
+    container(scratch.path/"tuplet.musx",xml.xml());auto tuples=MusicDocument::open(scratch.path/"tuplet.musx");
+    auto tupleView=take(tuples->snapshot().scoreView());auto tupleList=PageLayout::build(*tupleView,metrics);goodLayout(*tupleList);
+    require(tupleView->measures[0].staves[0].tuplets.size()==1 && tupleView->measures[0].staves[0].entries[1].onset==Rational{1,12},"Tuplet projection timing/span");
+    require(std::any_of(tupleList->primitives.begin(),tupleList->primitives.end(),[](const auto& p){return p.source.kind==ly::SourceKind::Tuplet;}),"Tuplet label absent");
+    auto down=*tupleView;
+    for(auto& e:down.measures[0].staves[0].entries)e.up=false;
+    auto downList=PageLayout::build(down,metrics);goodLayout(*downList);
+    double staffBottom=0;for(const auto& r:downList->regions)if(r.source.kind==ly::SourceKind::Staff)staffBottom=r.bounds.bottom();
+    for(const auto& p:downList->primitives)if(p.source.kind==ly::SourceKind::Tuplet)require(p.ink.y>staffBottom,"Downstem tuplet placed above staff");
+    // Ordinary key and numeric-meter boundaries through actual imports.
+    for(int fifths=-7;fifths<=7;++fifths) {
+        integration::XmlPatch k(MusicDocument::create()->sourceXml());
+        k.scalar(*k.child(*k.record("others","measSpec",{{"cmper",1}}),"keySig"),"key",fifths<0?256+fifths:fifths);
+        container(scratch.path/"key.musx",k.xml());auto kd=MusicDocument::open(scratch.path/"key.musx");
+        auto kv=take(kd->snapshot().scoreView());auto kl=PageLayout::build(*kv,metrics);goodLayout(*kl);
+        require(kv->measures[0].staves[0].fifths==fifths,"Key fifths changed");
+        require(glyphs(*kl,fifths<0?"accidentalFlat":"accidentalSharp").size()==std::size_t(std::abs(fifths)),"Key glyph count");
+    }
+    for(int denominator:{1,2,4,8,16,32,64})for(int numerator:{1,32}) {
+        integration::XmlPatch meter(MusicDocument::create()->sourceXml());
+        meter.scalar(*meter.record("others","measSpec",{{"cmper",1}}),"beats",numerator);
+        meter.scalar(*meter.record("others","measSpec",{{"cmper",1}}),"divbeat",4096/denominator);
+        container(scratch.path/"meter.musx",meter.xml());auto md=MusicDocument::open(scratch.path/"meter.musx");
+        auto mv=take(md->snapshot().scoreView());goodLayout(*PageLayout::build(*mv,metrics));
+        require(mv->measures[0].staves[0].numerator==numerator && mv->measures[0].staves[0].denominator==denominator,"Numeric meter changed");
+    }
+    for(bool cut:{false,true}) {
+        integration::XmlPatch meter(MusicDocument::create()->sourceXml());
+        meter.insert(*meter.child(0,"options"),"<timeSignatureOptions><timeSigDoAbrvCommon/><timeSigDoAbrvCut/></timeSignatureOptions>");
+        meter.scalar(*meter.record("others","measSpec",{{"cmper",1}}),"beats",cut?2:4);
+        meter.scalar(*meter.record("others","measSpec",{{"cmper",1}}),"divbeat",cut?2048:1024);
+        container(scratch.path/"abbreviated.musx",meter.xml());auto md=MusicDocument::open(scratch.path/"abbreviated.musx");
+        auto ml=PageLayout::build(*take(md->snapshot().scoreView()),metrics);goodLayout(*ml);
+        require(glyphs(*ml,cut?"timeSigCutCommon":"timeSigCommon").size()==1,"Abbreviated meter lost");
+    }
+    integration::XmlPatch transposed(seed->snapshot().currentXml());
+    transposed.insert(*transposed.record("others","staffSpec",{{"cmper",1}}),"<transposition><keysig><interval>1</interval><adjust>2</adjust></keysig></transposition>");
+    container(scratch.path/"transposed.musx",transposed.xml());auto transDoc=MusicDocument::open(scratch.path/"transposed.musx");
+    auto transView=take(transDoc->snapshot().scoreView());goodLayout(*PageLayout::build(*transView,metrics));
+    require(transView->measures[0].staves[0].fifths==2 && transView->measures[0].staves[0].entries[0].notes[0].pitch==WrittenPitch{1,1},"B-flat written transposition lost");
+    auto layered=MusicDocument::create();auto layers=take(ed::UndoHistory::attach(layered));
+    auto c2=c;c2.layer=2;
+    applied(layers->execute(take(ed::NoteEntry::insertNote(*layered,{c,{0,1},{}},{0,1},{1024,0}))));
+    applied(layers->execute(take(ed::NoteEntry::insertNote(*layered,{c,{1,4},{}},{0,0},{1024,0}))));
+    applied(layers->execute(take(ed::NoteEntry::insertRest(*layered,{c2,{0,1},{}},{512,0}))));
+    applied(layers->execute(take(ed::NoteEntry::insertNote(*layered,{c2,{1,8},{}},{0,1},{512,0}))));
+    auto layerList=PageLayout::build(*take(layered->snapshot().scoreView()),metrics);goodLayout(*layerList);
+    require(glyphs(*layerList,"accidentalSharp").size()==1 && glyphs(*layerList,"accidentalNatural").size()==1,"Cross-layer accidental state or natural cancellation lost");
+    integration::XmlPatch beams(seed->snapshot().currentXml());
+    for(int id=1;id<=4;++id) {
+        beams.scalar(*beams.record("entries","entry",{{"entnum",id}}),"dura",256);
+        if(id>1)beams.flag(*beams.record("entries","entry",{{"entnum",id}}),"beam",false);
+    }
+    beams.flag(*beams.record("entries","entry",{{"entnum",3}}),"secBeam",true);
+    container(scratch.path/"beams.musx",beams.xml());auto bd=MusicDocument::open(scratch.path/"beams.musx");
+    auto bv=take(bd->snapshot().scoreView());auto bl=PageLayout::build(*bv,metrics);goodLayout(*bl);
+    require(bv->measures[0].staves[0].entries[2].secondaryBreak==2 &&
+        std::any_of(bl->primitives.begin(),bl->primitives.end(),[](const auto& p){return std::holds_alternative<ly::Polygon>(p.drawing);}),"Ordinary beams/secondary break absent");
+    auto unsupported=*bv;unsupported.measures[0].staves[0].entries.front().supported=false;unsupported.partial=true;
+    auto withheld=PageLayout::build(unsupported,metrics);goodLayout(*withheld);
+    require(withheld->outcome==ly::Outcome::Partial && glyphs(*withheld,"noteheadBlack").size()==3,"Unsupported entry fabricated music");
+    // Exercise every declared duration and clef through the real imported model.
+    for(auto [middle,anchor,name]:{std::tuple{-10,-6,"gClef"},std::tuple{2,-2,"fClef"},std::tuple{-4,-4,"cClef"},std::tuple{-2,-2,"cClef"}}) {
+        auto source=MusicDocument::create();integration::XmlPatch clefXml(source->sourceXml());
+        auto options=*clefXml.child(0,"options"),clefs=*clefXml.child(options,"clefOptions");
+        auto def=*clefXml.child(clefs,"clefDef");clefXml.scalar(def,"adjust",middle);
+        clefXml.scalar(*clefXml.child(*clefXml.child(*clefXml.child(0,"options"),"clefOptions"),"clefDef"),"clefYDisp",anchor);
+        container(scratch.path/"clef.musx",clefXml.xml());auto cd=MusicDocument::open(scratch.path/"clef.musx");
+        auto output=PageLayout::build(*take(cd->snapshot().scoreView()),metrics);goodLayout(*output);require(glyphs(*output,name).size()==1,"Standard clef projection");
+    }
+    for(std::uint32_t duration:{8192,4096,2048,1024,512,256,128,64})for(unsigned dots:{0,1,2,3}) {
+        integration::XmlPatch durationXml(seed->snapshot().currentXml());
+        auto m=*durationXml.record("others","measSpec",{{"cmper",1}});durationXml.scalar(m,"beats",32);
+        auto entry=*durationXml.record("entries","entry",{{"entnum",1}});
+        durationXml.scalar(entry,"dura",int(duration*2-(duration>>dots)));
+        // Only the first entry changes; dependencies calculate subsequent onsets.
+        container(scratch.path/"duration.musx",durationXml.xml());auto d=MusicDocument::open(scratch.path/"duration.musx");
+        auto dv=take(d->snapshot().scoreView());auto output=PageLayout::build(*dv,metrics);goodLayout(*output);
+        require(dv->measures[0].staves[0].entries[0].written==WrittenDuration{duration,dots},"Duration projection");
+        require(!glyphs(*output,ly::headGlyph(duration)).empty(),"Duration glyph absent");
+    }
+    integration::XmlPatch atlasXml(MusicDocument::create()->sourceXml());
+    for(int staff:{3,7})atlasXml.insert(*atlasXml.child(0,"others"),"<staffSpec cmper=\""+std::to_string(staff)+"\"><staffLines>5</staffLines><lineSpace>24</lineSpace><defaultClef>0</defaultClef><wRestOffset>-4</wRestOffset><otherRestOffset>-4</otherRestOffset></staffSpec>");
+    for(int m:{2,3,4})atlasXml.insert(*atlasXml.child(0,"others"),"<measSpec cmper=\""+std::to_string(m)+"\"><keySig><key>0</key></keySig><beats>4</beats><divbeat>1024</divbeat><width>500</width></measSpec>");
+    atlasXml.insert(*atlasXml.child(0,"others"),"<partDef cmper=\"1\"/><partDef cmper=\"2\"/><measSpec cmper=\"1\" part=\"1\" shared=\"true\"><width>500</width></measSpec><measSpec cmper=\"1\" part=\"2\" shared=\"true\"><width>600</width></measSpec>");
+    for(int system:{0,1,2,3}){int i=0;for(int staff:{7,1,3}){atlasXml.insert(*atlasXml.child(0,"others"),"<instUsed cmper=\""+std::to_string(system)+"\" inci=\""+std::to_string(i)+"\"><inst>"+std::to_string(staff)+"</inst><distFromTop>"+std::to_string(-i*240)+"</distFromTop></instUsed>");++i;}}
+    int incident=0;for(int staff:{3,7,1})atlasXml.insert(*atlasXml.child(0,"others"),"<instUsed cmper=\"0\" inci=\""+std::to_string(incident++)+"\" part=\"1\" shared=\"false\"><inst>"+std::to_string(staff)+"</inst></instUsed>");
+    atlasXml.insert(*atlasXml.child(0,"others"),"<instUsed cmper=\"0\" inci=\"0\" part=\"2\" shared=\"false\"><inst>7</inst></instUsed>");
+    for(int system:{1,2,3})atlasXml.insert(*atlasXml.child(0,"others"),"<staffSystemSpec cmper=\""+std::to_string(system)+"\"><startMeas>"+std::to_string(system)+"</startMeas><endMeas>"+std::to_string(system==3?5:system+1)+"</endMeas><ssysPercent>75</ssysPercent><staffHeight>6144</staffHeight><distanceToPrev>-144</distanceToPrev></staffSystemSpec>");
+    for(int page:{1,2})atlasXml.insert(*atlasXml.child(0,"others"),"<pageSpec cmper=\""+std::to_string(page)+"\"><height>3168</height><width>2448</width><percent>80</percent><firstSystem>"+std::to_string(page==1?1:3)+"</firstSystem><margTop>-144</margTop><margLeft>144</margLeft><margBottom>144</margBottom><margRight>-144</margRight></pageSpec>");
+    container(scratch.path/"atlas.musx",atlasXml.xml());auto atlas=MusicDocument::open(scratch.path/"atlas.musx");auto atlasHistory=take(ed::UndoHistory::attach(atlas));
+    for(int staff:{7,1,3})for(int measure:{1,2}) {
+        MusicalContext context{0,std::int16_t(staff),std::int16_t(measure),1,1};
+        applied(atlasHistory->execute(take(ed::NoteEntry::insertNote(*atlas,{context,{0,1},{}},{0,0},{4096,0}))));
+    }
+    auto atlasView=take(atlas->snapshot().scoreView());auto atlasList=PageLayout::build(*atlasView,metrics);goodLayout(*atlasList);
+    require(atlasList->pages.size()==2 && glyphs(*atlasList,"noteheadWhole").size()==6,"Imported pagination omitted entries");
+    require(std::abs(std::get<ly::MusicGlyph>(glyphs(*atlasList,"gClef")[0]->drawing).size-57.6)<1e-6,"Page/system scale applied incorrectly");
+    auto firstStaff=std::find_if(atlasList->regions.begin(),atlasList->regions.end(),[](const auto& r){return r.source.kind==ly::SourceKind::Staff;});
+    require(firstStaff!=atlasList->regions.end() && std::abs(firstStaff->bounds.y-201.6)<1e-6,"Imported top margin/distance scaled or shifted incorrectly");
+    // Independent Finale 27.4.1 PDF reference: three systems, 82-EVPU staff
+    // height, Hold Margins, 104-EVPU bottom clearance. Its vector staff lines
+    // establish these physical anchors (one EVPU allows export rounding).
+    auto anchors=*atlasView;
+    anchors.pages.resize(1);anchors.pages[0].scale=1;anchors.pages[0].top=180;anchors.pages[0].left=288;
+    for(std::size_t i=0;i<anchors.systems.size();++i) {
+        auto& s=anchors.systems[i];s.page=1;s.scale=82.0/96;s.holdMargins=true;
+        s.top=i?68:352;s.gap=i?76:0;s.bottom=104;s.left=i?0:144;
+        s.staves={{7,0,1},{1,288,1},{3,576,1}};
+    }
+    auto anchorList=PageLayout::build(anchors,metrics);goodLayout(*anchorList);
+    const std::array<double,3> finaleStaffTops{532.0416,1339.2288,2146.41696};std::size_t anchor=0;
+    for(const auto& r:anchorList->regions)if(r.source.kind==ly::SourceKind::Staff && r.source.context.staff==7) {
+        require(anchor<finaleStaffTops.size() && r.page==0 && std::abs(r.bounds.y-finaleStaffTops[anchor++])<1,
+            "Imported system anchors drift from the independent Finale reference");
+    }
+    require(anchor==finaleStaffTops.size(),"Imported anchor comparison omitted a system");
+    auto atlasHeads=glyphs(*atlasList,"noteheadWhole");double alignedX=atlasHeads[0]->ink.x;
+    for(auto p:atlasHeads)if(p->source.context.measure==1)require(std::abs(p->ink.x-alignedX)<1e-6,"Simultaneous staves not aligned");
+    auto partView=take(atlas->snapshot().scoreView(1));require(partView->staves[0].id==3 && partView->staves[1].id==7 && partView->staves[2].id==1,"Part staff order lost");
+    auto narrow=take(atlas->snapshot().scoreView(2));require(narrow->staves.size()==1 && narrow->staves[0].id==7,"Part membership lost");
+    auto partList=PageLayout::build(*narrow,metrics);goodLayout(*partList);
+    for(auto p:glyphs(*partList,"noteheadWhole"))require(p->source.context.staff==7 && p->source.context.part==2,"Excluded staff rendered in part");
+    applied(atlasHistory->execute(take(ed::NoteEntry::changePartMeasureWidth(*atlas,{atlas->token(),1,1},700))));
+    require(take(atlas->snapshot().scoreView(1))->measures[0].width==700 && take(atlas->snapshot().scoreView(2))->measures[0].width==600,"Part width projection leaked");
+    applied(atlasHistory->undo());require(take(atlas->snapshot().scoreView(1))->measures[0].width==500,"Part width undo projection");
+    integration::XmlPatch tied(atlas->snapshot().currentXml());
+    auto from=take(atlas->entries({0,1,1,1,1}))[0],to=take(atlas->entries({0,1,2,1,1}))[0];
+    tied.flag(*tied.child(*tied.record("entries","entry",{{"entnum",from.handle.entry}}),"note"),"tieStart",true);
+    container(scratch.path/"tied.musx",tied.xml());auto td=MusicDocument::open(scratch.path/"tied.musx");auto tv=take(td->snapshot().scoreView());auto tl=PageLayout::build(*tv,metrics);goodLayout(*tl);
+    require(std::count_if(tl->primitives.begin(),tl->primitives.end(),[](const auto& p){return p.source.kind==ly::SourceKind::Tie;})==2,"Resolved tie without target tieEnd must retain both system continuations");
+    require(std::none_of(tl->diagnostics.begin(),tl->diagnostics.end(),[](const auto& d){return d.category==localization::TextId::NotationTie;}),
+        "Resolved tie was reported unsupported solely because target tieEnd is absent");
+    tied.flag(*tied.child(*tied.record("entries","entry",{{"entnum",to.handle.entry}}),"note"),"tieEnd",true);
+    container(scratch.path/"tied-end.musx",tied.xml());
+    auto tiedEndList=PageLayout::build(*take(MusicDocument::open(scratch.path/"tied-end.musx")->snapshot().scoreView()),metrics);
+    require(std::count_if(tiedEndList->primitives.begin(),tiedEndList->primitives.end(),[](const auto& p){return p.source.kind==ly::SourceKind::Tie;})==2,
+        "Explicit tieEnd changed the resolved tie geometry");
+    // Controlled invalid geometry and unknown retained data cannot claim a complete view.
+    auto malformed=*atlasView;malformed.systems[1].first=1;require(PageLayout::build(malformed,metrics)->outcome==ly::Outcome::Partial,"Overlapping ranges not diagnosed");
+    integration::XmlPatch unknownXml(seed->snapshot().currentXml());unknownXml.insert(*unknownXml.child(0,"others"),"<unknownVisibleRecord cmper=\"1\"/>");
+    container(scratch.path/"unknown-layout.musx",unknownXml.xml());auto unknownDoc=MusicDocument::open(scratch.path/"unknown-layout.musx");
+    require(PageLayout::build(*take(unknownDoc->snapshot().scoreView()),metrics)->outcome==ly::Outcome::Partial,"Unknown retained extension silently accepted");
+    auto legacyPath=inputs/"legacy-mus/F100-note.mus";auto legacyBytes=read(legacyPath);auto legacy=MusicDocument::open(legacyPath);
+    for(const auto* name:{"beamovers.musx","multimeas_beam.musx"}) {
+        auto overbar=MusicDocument::open(inputs/name);auto overbarList=PageLayout::build(*take(overbar->snapshot().scoreView()),metrics);
+        goodLayout(*overbarList);require(overbarList->outcome==ly::Outcome::Partial && !glyphs(*overbarList,"noteheadBlack").empty(),
+            "Cross-barline construction must retain safe music and report omitted regions");
+    }
+    auto legacyView=take(legacy->snapshot().scoreView());auto legacyList=PageLayout::build(*legacyView,metrics);goodLayout(*legacyList);
+    require(legacyView->legacy && !glyphs(*legacyList,"noteheadBlack").empty(),"Legacy real note layout absent");
+    const auto& legacyNote=legacyView->measures[0].staves[0].entries[0].notes[0];
+    require(glyphs(*legacyList,"noteheadBlack").size()==1 && legacyNote.pitch==WrittenPitch{3,1} && legacyNote.staffPosition==-7,"Pinned legacy F-sharp4 semantic geometry changed");
+    require(read(legacyPath)==legacyBytes && legacy->sourceXml().empty(),"Legacy projection depends on fabricated XML");
+    for(const auto& p:legacyList->primitives)if(p.source.kind==ly::SourceKind::Note)require(!p.source.editableNote,"Ambiguous legacy note advertised editable");
+    auto key=first->key;require(ly::canPublish(key,key),"Current output rejected");
+    for(int mutation=0;mutation<7;++mutation){auto other=key;switch(mutation){case 0:++other.revision;break;case 1:++other.document.serial;break;case 2:++other.part;break;case 3:++other.generation;break;case 4:other.fonts+="changed";break;case 5:other.options+="changed";break;case 6:++other.coverageVersion;}require(!ly::canPublish(key,other),"Stale full key accepted");}
+    TestMetrics missing;missing.missingFont=true;require(PageLayout::build(*initial,missing)->outcome==ly::Outcome::Failed,"Missing face silently substituted");
+    missing.missingFont=false;missing.missingGlyph=true;auto missingSymbols=PageLayout::build(*initial,missing);require(missingSymbols->outcome==ly::Outcome::Partial && glyphs(*missingSymbols,"gClef").empty(),"Missing glyph fabricated music");
+    missing.missingGlyph=false;missing.invalid=true;require(PageLayout::build(*initial,missing)->outcome==ly::Outcome::Failed,"Nonfinite metrics accepted");
+    ly::LayoutOptions options;options.maxPrimitives=1;require(PageLayout::build(*initial,metrics,options)->outcome==ly::Outcome::Failed,"Primitive cap ignored");
+    options={};options.cancelled=[] {return true;};require(PageLayout::build(*initial,metrics,options)->outcome==ly::Outcome::Cancelled,"Cancellation ignored");
+    options={};int ticks=0;options.clock=[&]{return std::chrono::steady_clock::time_point{}+std::chrono::seconds(ticks++*6);};
+    require(PageLayout::build(*initial,metrics,options)->outcome==ly::Outcome::Failed,"Deadline ignored");
+    auto invalid=*initial;invalid.defaults.width=std::numeric_limits<double>::infinity();require(PageLayout::build(invalid,metrics)->outcome==ly::Outcome::Failed,"Invalid geometry accepted");
+    auto diagnosticLimit=*initial;diagnosticLimit.partial=true;
+    diagnosticLimit.diagnostics.resize(250);
+    auto limited=PageLayout::build(diagnosticLimit,metrics);
+    require(limited->diagnostics.size()==200 && limited->diagnostics.back().code==localization::TextId::LayoutMoreDiagnostics && limited->diagnostics.back().count==51,"Diagnostic overflow lost");
+    options={};options.maxPages=0;auto failedWithDiagnostics=PageLayout::build(diagnosticLimit,metrics,options);
+    require(failedWithDiagnostics->outcome==ly::Outcome::Failed && failedWithDiagnostics->diagnostics.size()<=200 &&
+        std::any_of(failedWithDiagnostics->diagnostics.begin(),failedWithDiagnostics->diagnostics.end(),[](const auto& d){
+            return d.code==localization::TextId::LayoutLimit && d.value=="pages" && d.message().find("page limit")!=std::string::npos;}),"Diagnostic cap concealed the fatal reason");
+    require(failedWithDiagnostics->diagnostics.back().code==localization::TextId::LayoutMoreDiagnostics &&
+        failedWithDiagnostics->diagnostics.back().count==52,"Fatal diagnostic displaced an omission without counting it");
+    if(!evidence.empty()) {
+        fs::create_directories(evidence);
+        container(evidence/"atlas.musx",tied.xml());container(evidence/"transposed.musx",transposed.xml());
+        take(save::saveDocument(*td,evidence/"atlas.fluidic",{true,{}}));
+    }
+    auto oldSnapshot=doc->snapshot();history->close();require(!oldSnapshot.scoreView(),"Closed projection accepted");
+    std::cout<<"PASS: current-model layout, sources, notation, fonts, lifetime and bounded failure\n";
+}
+static void layoutEvidence(const fs::path& input,const fs::path& output,std::uint16_t part=0) {
+    using namespace finalerev;
+    auto original=read(input);auto doc=MusicDocument::open(input);fs::create_directories(output);
+    TestMetrics metrics;nlohmann::json report={{"metrics","controlled-test-only"},{"input",input.string()},{"nativeFontOrRedrawEvidence",false}};
+    std::vector<double> projections,layouts;
+    for(int i=0;i<21;++i) {
+        auto begin=std::chrono::steady_clock::now();auto view=take(doc->snapshot().scoreView(part));auto projected=std::chrono::steady_clock::now();
+        auto display=ly::PageLayout::build(*view,metrics);auto end=std::chrono::steady_clock::now();
+        double projection=std::chrono::duration<double,std::milli>(projected-begin).count(),layout=std::chrono::duration<double,std::milli>(end-projected).count();
+        if(i==0){report["coldProjectionMs"]=projection;report["coldLayoutMs"]=layout;}
+        else{projections.push_back(projection);layouts.push_back(layout);}
+        report["outcome"]=int(display->outcome);report["pages"]=display->pages.size();report["primitives"]=display->primitives.size();
+        if(i==0) {
+            report["part"]=part;report["inputPages"]=nlohmann::json::array();
+            for(const auto& p:view->pages)report["inputPages"].push_back({{"id",p.id},{"width",p.width},{"height",p.height},{"left",p.left},{"top",p.top},{"scale",p.scale},{"firstSystem",p.firstSystem}});
+            report["inputSystems"]=nlohmann::json::array();
+            for(const auto& s:view->systems)report["inputSystems"].push_back({{"id",s.id},{"first",s.first},{"last",s.last},{"page",s.page},{"left",s.left},{"top",s.top},{"bottom",s.bottom},{"gap",s.gap},{"scale",s.scale},{"holdMargins",s.holdMargins}});
+            report["regions"]=nlohmann::json::array();
+            for(const auto& r:display->regions)report["regions"].push_back({{"kind",int(r.source.kind)},{"page",r.page},{"staff",r.source.context.staff},{"measure",r.source.context.measure},{"bounds",{r.bounds.x,r.bounds.y,r.bounds.width,r.bounds.height}}});
+        }
+        report["diagnostics"]=nlohmann::json::array();for(const auto& d:display->diagnostics)report["diagnostics"].push_back({{"id",int(d.code)},{"message",d.message()},{"value",d.value},{"count",d.count}});
+        if(i==0){report["entries"]=nlohmann::json::array();for(const auto& m:view->measures)for(const auto& s:m.staves)for(const auto& e:s.entries)
+            report["entries"].push_back({{"staff",s.staff},{"measure",m.id},{"entry",e.handle.entry},{"supported",s.supported&&e.supported},{"hidden",e.hidden},
+                {"onset",{e.onset.numerator,e.onset.denominator}},{"duration",{e.duration.numerator,e.duration.denominator}},{"measureDuration",{m.duration.numerator,m.duration.denominator}}});
+            report["notes"]=nlohmann::json::array();for(const auto& m:view->measures)for(const auto& s:m.staves)for(const auto& e:s.entries)for(const auto& n:e.notes)
+            report["notes"].push_back({{"staff",s.staff},{"measure",m.id},{"entry",e.handle.entry},{"note",n.id},{"slot",n.slot},{"pitch",n.pitch.diatonicFromMiddleC},{"alteration",n.pitch.alteration},{"staffPosition",n.staffPosition},{"supported",s.supported&&e.supported}});}
+    }
+    auto summarize=[](std::vector<double> samples){std::sort(samples.begin(),samples.end());return nlohmann::json{{"samples",samples},{"p50",samples[9]},{"p95",samples[18]},{"max",samples.back()}};};
+    report["projectionMs"]=summarize(projections);report["layoutMs"]=summarize(layouts);require(original==read(input),"Evidence source changed");
+    std::ofstream(output/"layout.json")<<report.dump(2)<<'\n';std::cout<<"Wrote controlled-metrics layout evidence\n";
+}
 int main(int argc, char** argv) {
     try {
+        if(argc==3 && std::string_view(argv[1])=="--layout"){layoutTests(argv[2]);return 0;}
+        if(argc==4 && std::string_view(argv[1])=="--layout-atlas"){layoutTests(argv[2],argv[3]);return 0;}
+        if((argc==4||argc==5) && std::string_view(argv[1])=="--layout-evidence"){layoutEvidence(argv[2],argv[3],argc==5?std::stoi(argv[4]):0);return 0;}
         if (argc == 2 && std::string_view(argv[1]) == "--editing") { editing(); return 0; }
         if (argc == 4 && std::string_view(argv[1]) == "--editing-gate") { editingGate(argv[2],argv[3]); return 0; }
         if (argc == 3 && std::string_view(argv[1]) == "--export") { exports(argv[2]); currentExports(argv[2]); return 0; }

@@ -18,6 +18,7 @@ public:
     std::vector<std::pair<EntryId, NoteId>> noteIdentities() const;
     std::pair<int, int> nativePitch(MusicalContext, Rational, WrittenPitch) const;
     int inheritedClef(MusicalContext) const;
+    std::shared_ptr<ScoreView> scoreView(std::uint16_t part, const std::string& retainedXml) const;
 private:
     std::shared_ptr<musx::dom::Document> document_;
     friend class EditTransaction;

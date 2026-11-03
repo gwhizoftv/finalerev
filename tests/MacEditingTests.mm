@@ -3,6 +3,11 @@
 #import "ApplicationMenus.h"
 #import "FinaleAppDelegate.h"
 #include "NoteEntry.h"
+#include "PageLayout.h"
+#include <nlohmann/json.hpp>
+#include <chrono>
+#include <fstream>
+#include <sys/resource.h>
 #include <filesystem>
 #include <iostream>
 #include <stdexcept>
@@ -21,11 +26,75 @@ static void pumpEvents(NSTimeInterval seconds) {
     }
 }
 
-int main() {
+static void waitLayout(MusicWindowController* owner,const std::shared_ptr<MusicDocument>& document,std::uint16_t part=0) {
+    NSDate* deadline=[NSDate dateWithTimeIntervalSinceNow:8];
+    while(deadline.timeIntervalSinceNow>0) {
+        auto list=[owner.scoreView displayList];
+        if(list && list->key.document==document->token() && list->key.revision==document->snapshot().revision() && list->key.part==part)return;
+        pumpEvents(0.01);
+    }
+    throw std::runtime_error("Native layout did not publish the current revision");
+}
+static int nativeLayoutEvidence(const fs::path& input,const fs::path& output,std::uint16_t part=0) {
+    auto doc=MusicDocument::open(input);fs::create_directories(output);
+    NSWindow* window=[[NSWindow alloc] initWithContentRect:NSMakeRect(0,0,900,760) styleMask:NSWindowStyleMaskTitled|NSWindowStyleMaskResizable backing:NSBackingStoreBuffered defer:NO];
+    window.releasedWhenClosed=NO;
+    NSScrollView* scroll=[[NSScrollView alloc] initWithFrame:window.contentView.bounds];scroll.hasVerticalScroller=YES;
+    MusView* view=[[MusView alloc] initWithFrame:scroll.bounds];scroll.documentView=view;[window.contentView addSubview:scroll];
+    [window makeKeyAndOrderFront:nil];pumpEvents(.05);
+    nlohmann::json report={{"input",input.string()},{"metrics","production CoreText"},{"runs",20},{"note","projection, geometry and native bitmap redraw; separate production-window publication includes owner-thread extraction, serial queue and main-thread completion, excluding file decoding"}};
+    std::vector<double> projections,layouts,redraws,totals;
+    auto ms=[](auto start,auto end){return std::chrono::duration<double,std::milli>(end-start).count();};
+    for(int i=0;i<21;++i) {
+        auto start=std::chrono::steady_clock::now();auto score=take(doc->snapshot().scoreView(part));auto projected=std::chrono::steady_clock::now();
+        auto fonts=std::make_shared<layout::CoreTextFontMetrics>();auto list=layout::PageLayout::build(*score,*fonts);auto built=std::chrono::steady_clock::now();
+        [view display:list fonts:fonts];[view fitWidth];
+        NSRect visible=view.visibleRect;NSBitmapImageRep* bitmap=[view bitmapImageRepForCachingDisplayInRect:visible];
+        [view cacheDisplayInRect:visible toBitmapImageRep:bitmap];auto drawn=std::chrono::steady_clock::now();
+        if(i==0) {
+            report["cold"]={{"projectionMs",ms(start,projected)},{"layoutMs",ms(projected,built)},{"drawMs",ms(built,drawn)},{"totalMs",ms(start,drawn)}};
+            NSData* png=[bitmap representationUsingType:NSBitmapImageFileTypePNG properties:@{}];require([png writeToURL:url(output/"view.png") atomically:YES],"Cannot save native evidence screenshot");
+            report["fonts"]=nlohmann::json::array();for(const auto& f:list->fonts)report["fonts"].push_back({{"postScript",f.postScript},{"version",f.version},{"sha256",f.fingerprint}});
+            report["pages"]=list->pages.size();report["primitives"]=list->primitives.size();report["outcome"]=int(list->outcome);
+            report["diagnostics"]=nlohmann::json::array();for(const auto& d:list->diagnostics)report["diagnostics"].push_back(d.message());
+            report["backingScale"]=window.backingScaleFactor;report["zoom"]=view.zoom;
+            report["part"]=part;report["glyphs"]=nlohmann::json::array();report["regions"]=nlohmann::json::array();
+            for(const auto& p:list->primitives)if(auto g=std::get_if<layout::MusicGlyph>(&p.drawing))
+                report["glyphs"].push_back({{"name",g->semantic},{"page",p.page},{"staff",p.source.context.staff},{"measure",p.source.context.measure},{"entry",p.source.entry},{"note",p.source.note},{"origin",{g->origin.x,g->origin.y}},{"ink",{p.ink.x,p.ink.y,p.ink.width,p.ink.height}},{"size",g->size}});
+            for(const auto& r:list->regions)report["regions"].push_back({{"kind",int(r.source.kind)},{"page",r.page},{"staff",r.source.context.staff},{"measure",r.source.context.measure},{"bounds",{r.bounds.x,r.bounds.y,r.bounds.width,r.bounds.height}}});
+        } else {projections.push_back(ms(start,projected));layouts.push_back(ms(projected,built));redraws.push_back(ms(built,drawn));totals.push_back(ms(start,drawn));}
+    }
+    auto summary=[](std::vector<double> v){std::sort(v.begin(),v.end());return nlohmann::json{{"samples",v},{"p50",v[9]},{"p95",v[18]},{"max",v.back()}};};
+    report["projectionMs"]=summary(projections);report["layoutMs"]=summary(layouts);report["redrawMs"]=summary(redraws);report["totalMs"]=summary(totals);
+    std::vector<double> publications;
+    for(int i=0;i<21;++i) {
+        @autoreleasepool {
+            auto current=MusicDocument::open(input);
+            auto start=std::chrono::steady_clock::now();
+            MusicWindowController* owner=[[MusicWindowController alloc] initWithDocument:current recoveryDirectory:url(output/"recovery")];
+            if(part)[owner selectPart:part];
+            [owner showWindow:nil];waitLayout(owner,current,part);
+            auto end=std::chrono::steady_clock::now();
+            auto published=[owner.scoreView displayList];
+            require(published->outcome!=layout::Outcome::Cancelled,"Evidence published a cancelled layout");
+            if(i==0){report["coldWindowPublicationMs"]=ms(start,end);report["windowOutcome"]=int(published->outcome);}
+            else publications.push_back(ms(start,end));
+            [owner.window close];
+        }
+    }
+    report["windowPublicationMs"]=summary(publications);
+    rusage usage{};getrusage(RUSAGE_SELF,&usage);report["peakRssBytes"]=usage.ru_maxrss;
+    std::ofstream(output/"native-layout.json")<<report.dump(2)<<'\n';[window close];return 0;
+}
+int main(int argc,char** argv) {
     @autoreleasepool {
         [NSApplication sharedApplication];
         [NSApp setActivationPolicy:NSApplicationActivationPolicyRegular];
         [NSApp finishLaunching];
+        if((argc==4||argc==5) && std::string_view(argv[1])=="--layout-evidence") {
+            try{return nativeLayoutEvidence(argv[2],argv[3],argc==5?std::stoi(argv[4]):0);}
+            catch(const std::exception& error){std::cerr<<"FAIL: "<<error.what()<<'\n';return 1;}
+        }
         const fs::path root = fs::temp_directory_path() / ("fluidic-appkit-" + std::string(NSUUID.UUID.UUIDString.UTF8String));
         fs::create_directory(root);
         MusicWindowController *a = nil, *b = nil;
@@ -54,10 +123,23 @@ int main() {
                 << " policy=" << NSApp.activationPolicy << " visible=" << b.window.visible
                 << " canBecomeKey=" << b.window.canBecomeKeyWindow << " keyWindow=" << NSApp.keyWindow << '\n';
             require(NSApp.keyWindow == b.window,"Second document did not become key");
+            waitLayout(a,first);waitLayout(b,second);
+            auto displayed=[b.scoreView displayList];
+            require(!displayed->primitives.empty() && displayed->fonts.front().postScript=="Bravura","Native measured face missing");
+            auto originalXml=second->snapshot().currentXml();bool dirty=second->isDirty(),needsSave=second->needsSave();
+            for(double zoom:{.25,1.0,4.0}) {
+                b.scoreView.zoom=zoom;
+                layout::Point point{301,427};NSPoint screen=[b.scoreView viewPoint:point page:0];auto back=[b.scoreView pagePoint:screen page:0];
+                require(std::abs(back.x-point.x)<1e-8 && std::abs(back.y-point.y)<1e-8,"View transform inversion");
+            }
+            [b fitPage:nil];require(b.scoreView.zoom>=.25 && b.scoreView.zoom<=4,"Fit page zoom range");
+            [b fitWidth:nil];[b.window setContentSize:NSMakeSize(880,640)];[b.scoreView resizeViewport];
+            require([b.scoreView displayList].get()==displayed.get() && originalXml==second->snapshot().currentXml() && second->isDirty()==dirty && second->needsSave()==needsSave,"Navigation changed music or rebuilt geometry");
             auto undoKey=[NSEvent keyEventWithType:NSEventTypeKeyDown location:NSZeroPoint modifierFlags:NSEventModifierFlagCommand
                 timestamp:0 windowNumber:b.window.windowNumber context:nil characters:@"z" charactersIgnoringModifiers:@"z" isARepeat:NO keyCode:6];
             require([NSApp.mainMenu performKeyEquivalent:undoKey],"Command-Z did not route through the menu/responder chain");
             require(take(second->entries(context)).empty() && take(first->entries(context)).size()==1,"Undo affected the wrong window");
+            waitLayout(b,second);require([b.scoreView displayList]->key.revision!=displayed->key.revision,"Undo left stale score");
             pumpEvents(0.05);
             for (NSMenuItem *item in NSApp.mainMenu.itemArray) [item.submenu update];
             auto redoKey=[NSEvent keyEventWithType:NSEventTypeKeyDown location:NSZeroPoint modifierFlags:(NSEventModifierFlagCommand|NSEventModifierFlagShift)
@@ -67,6 +149,9 @@ int main() {
                 if (item.action==@selector(redo:)) std::cerr<<"Redo shortcut="<<item.keyEquivalent.UTF8String<<" user="<<item.userKeyEquivalent.UTF8String<<" modifiers="<<item.keyEquivalentModifierMask<<" enabled="<<item.enabled<<" manager="<<b.window.undoManager.canRedo<<'\n';
             require(routed,"Shift-Command-Z did not route through the menu/responder chain");
             require(take(second->entries(context)).size()==1,"Keyboard Redo did not restore the entry");
+            waitLayout(b,second);
+            [b selectPart:99];[b selectPart:0];
+            waitLayout(b,second);require([b.scoreView displayList]->key.part==0,"Obsolete part request replaced current score");
             auto note = take(second->entries(context)).front().notes.front().handle;
             NSMenuItem *undo = [[NSMenuItem alloc] initWithTitle:@"" action:@selector(undo:) keyEquivalent:@"z"];
             for (auto language : localization::languages()) {
@@ -122,6 +207,8 @@ int main() {
             require([b saveToURL:url(root / "b.fluidic") overwrite:NO],"Second Save failed");
             require(fs::is_empty(root / "recovery"),"Save retained stale recovery copies");
             take([b executeCommand:take(editing::NoteEntry::changePitch(*second,note,{2,0}))]);
+            require(![b.scoreView displayList],"Stale music remains visible while rebuilding");
+            waitLayout(b,second);
             require(b.window.documentEdited,"Window did not observe musical dirty state");
             require(![b saveToURL:url(root / "missing" / "b.fluidic") overwrite:NO],"Save to absent directory succeeded");
             require(second->needsSave(),"Save failure marked document clean");
@@ -133,6 +220,7 @@ int main() {
             require([delegate applicationShouldTerminate:NSApp]==NSTerminateNow,"Clean application termination was rejected");
             require(!second->entry(note.parent),"Termination left document handles live");
             require(![a validateMenuItem:undo],"Closed controller retained history actions");
+            pumpEvents(.1);require(![a.scoreView displayList] && ![b.scoreView displayList],"Closed window republished layout");
             fs::remove_all(root);
             std::cout << "PASS: AppKit per-window history, localized responder actions, text/field-editor undo, close/Save Cancel, recovery timer, named auto-save, failure state and termination\n";
             return 0;
