@@ -256,7 +256,7 @@
     },
     {
       "check": "browser PDF viewing",
-      "reason": "Computer-use browser policy rejected local file URLs; no workaround attempted; independent Poppler rendering/inspection used."
+      "reason": "Browser local-file URL policy rejected that surface; no browser workaround attempted; final PDF instead opened successfully in the local Preview app, with independent Poppler checks as well."
     },
     {
       "check": "current print versus Finale PDF",
@@ -275,6 +275,41 @@
       "reason": "No attended dirty named-document timer or disk-full scenario performed; code defers this window timer, tests verify output preserves current music/revision/saved state and failure paths cover absent parents and existing/protected destinations."
     }
   ],
-  "verificationOwnership": "Only the focused checks and evidence above are local claims; installed hooks and coordinator own required full checks at the product pin.",
-  "limitations": "Strict print subset rejects legacy and omitted notation even when the view shows safe partial music; one logical page per sheet, contiguous ranges and unencrypted PDF publication only."
+  "verificationOwnership": "Focused and full repository checks above were run locally because the installed commit hook reported no configured commands; coordinator/CI results remain separate and are not claimed.",
+  "limitations": "Strict print subset rejects legacy and omitted notation even when the view shows safe partial music; one logical page per sheet, contiguous ranges and unencrypted PDF publication only.",
+  "repositoryChecks": {
+    "productCommitSha": "48af97425f555a61550ef69fbd1aa62ed675aca4",
+    "receipt": {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/repository-check.json",
+      "sha256": "6369139b41f6e12a168b901d58d00e54b6cea2fbae428295179ac277a7b092d6"
+    },
+    "log": {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/repository-check.log",
+      "sha256": "962e035c1905ff989207b61af2e1d560824ee60edf55221d3f60c93d0b4f95de"
+    },
+    "result": "pass: sh scripts/check.sh, including configure/build and all seven CTests; hooks had no configured commands"
+  },
+  "dependencyVerification": {
+    "argv": [
+      "python3",
+      "scripts/app-dependencies.py",
+      "verify"
+    ],
+    "exitCode": 0,
+    "log": {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/dependencies-verify.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "independentViewer": {
+    "application": "Apple Preview",
+    "version": "11.0",
+    "build": "1113.5.3",
+    "artifact": {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/final/atlas/score.pdf",
+      "sha256": "e0e3199a7f2194174110fa217d5161b4dfe8ad157aacf4530bd17129f207dd4f"
+    },
+    "result": "pass: opened final score.pdf, showed Page 1 of 2 and both complete pages with readable title, staves, notes, rests and ties; closed the test PDF without editing it",
+    "date": "2026-11-04"
+  }
 }
