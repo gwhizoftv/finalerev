@@ -1,0 +1,34 @@
+{
+  "actionId": "105e98c2-eb0e-43c7-84f7-955d54d5f635",
+  "agent": "muse",
+  "artifact": "comparison-ballot",
+  "choice": "codex",
+  "implementations": [
+    {
+      "agent": "antigravity",
+      "commitSha": "05f9f08e0bc47614b294bf66040fab59bea3bcd0",
+      "path": ".signals/issue-70/implementation-ready-antigravity.json"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "48f846efca69175c32aca758083b7005f58583d1",
+      "path": ".signals/issue-70/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "9b6e27416b6c568d8e9b312ed6c2d7a72dc00ec6",
+      "path": ".signals/issue-70/implementation-ready-codex.json"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "64055a4b0318368ffe9941fb98675ba9bbc8422f",
+      "path": ".signals/issue-70/implementation-ready-muse.json"
+    }
+  ],
+  "inputSetHash": "e2bfe1db549ccc93f2713c36aa3b6210625d5eaa2d2d20b389444cdab4fb7d17",
+  "issue": 70,
+  "issueSessionId": "issue-70:0d60c9136cfe3c29e9e636a345be65e5b06cbf66",
+  "protocolVersion": 2,
+  "rationale": "Codex's implementation has the strictest portable planner (meaningful-music, slice contiguity, clip and drawing checks), replans from the current print info with a warning gate and create-only publication, while muse's interactive plan is frozen and its warnings are dropped.",
+  "responseSha256": "54ac760b110202dd8b0358647454b7d380dddc56f75a15f3a36b96dd9285ad8d"
+}
