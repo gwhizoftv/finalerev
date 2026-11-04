@@ -483,6 +483,29 @@
       "result": "A4 landscape first-use Page Setup, invalid-to-valid preview recovery, valid PDF save, invalid acceptance rejection, and protected hard-link Replace rejection passed."
     },
     "notRun": "Top-level notRun limitations continue to apply. No physical printer, Windows, direct Finale-print comparison or alternate delayed PDF panel flow was exercised.",
-    "verificationOwnership": "Local focused checks and evidence only at this point. Mandatory checks belong to hooks and final acceptance belongs to the coordinator."
+    "verificationOwnership": "Local focused and full repository checks were run because the installed commit hook reported no configured commands. Coordinator final acceptance and CI are separate and are not claimed.",
+    "repositoryChecks": {
+      "productCommitSha": "bbafbe249d3443bf867ee6aaa177c27430aa960c",
+      "receipt": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-revision-1/repository-check.json",
+        "sha256": "cc885da0269a01b18a9252168374f7aa038a130a08af29649c6dc2642b888074"
+      },
+      "log": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-revision-1/repository-check.log",
+        "sha256": "3a1d6d5b014fe3c40597ca8989ca2f6c500e8741ffa56477ae016da082525373"
+      },
+      "result": "pass: sh scripts/check.sh, source-tree map validation, configure/build, and all seven CTests including mac-editing; installed commit hook had no configured commands."
+    },
+    "dependencyVerification": {
+      "receipt": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-revision-1/dependencies-verify.json",
+        "sha256": "f21be32ecc8d10059c84d558bf2320cad47f131053c35ea891c26c6dbd22bfc1"
+      },
+      "log": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-revision-1/dependencies-verify.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "result": "pass: python3 scripts/app-dependencies.py verify"
+    }
   }
 }
