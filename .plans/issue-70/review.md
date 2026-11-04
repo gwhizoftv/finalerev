@@ -1,0 +1,98 @@
+# Issue 70 Plan Review — Stage 5C: Native Score Printing and PDF Output
+
+Reviewed bound plans:
+- plan from muse: `56be42ca43f09cfedc102e000be8d6684dccd399` at `.plans/issue-70/plan.md`
+- plan from claude: `4d0ad9f00637b33c4d57a4f75406cb9a45cf0ff6` at `.plans/issue-70/plan.md`
+- plan from codex: `ea7a703bd1a9572c4b2d3af0f0d28404b54f8f3e` at `.plans/issue-70/plan.md`
+- plan from antigravity: `0117861d9c8f7f5ed0ed9a0f60a6c7389af25f60` at `.plans/issue-70/plan.md`
+
+## Findings
+
+### Plan from muse (`56be42ca43f09cfedc102e000be8d6684dccd399` at `.plans/issue-70/plan.md`)
+
+1. **Unfiltered `Outcome::Partial` and `SourceKind::Diagnostic` (`"!"` markers) in `DisplayList::primitives` leak into printed/PDF pages**
+   - **Plan claim / section**: In `## Reuse and Scope` (`Outcome gating (support policy)`, lines 116–124, and `Shared drawing: app/macos/ScoreDrawing.{h,mm}`, lines 168–177), the plan claims that "`Outcome::Partial` is printable only when it still has primitives" and that "`Selection highlights, carets and debug overlays cannot leak into output because none exist in DisplayList::primitives — the print view draws primitives only`" by moving `MusView::drawRect:`'s drawing loop verbatim into `drawScorePage`.
+   - **Rule that must hold**: Printed and exported PDF scores must not silently render screen diagnostic markers (`SourceKind::Diagnostic`) or claim valid musical output when required SMuFL glyphs are missing (`TextId::LayoutMissingGlyph`) or notation is omitted (`TextId::LayoutOmitted`). In `app/layout/PageLayout.cpp` (lines 43–45, 73–74, 103) and `app/layout/NotationLayout.cpp` (lines 215, 239), missing glyphs and unsupported entries/staves do not set `Outcome::Failed`; they set `Outcome::Partial` and push `Text{"!", p, 36, {SourceKind::Diagnostic, c}}` directly into `DisplayList::primitives`.
+   - **Concrete failure if followed as written**: Any score with a missing SMuFL glyph, unsupported staff, or omitted entry produces `Outcome::Partial` with non-empty `DisplayList::primitives` containing 36-EVPU `"!"` `SourceKind::Diagnostic` text primitives. Moving `MusView::drawRect:`'s primitive visitor verbatim into `drawScorePage` and allowing `Outcome::Partial` to print will draw literal `"!"` diagnostic markers onto printed pages and PDFs.
+   - **Smallest correction**: Reject `LayoutMissingGlyph`, `LayoutOmitted`, and `SourceKind::Diagnostic` primitives during print preflight, and allow `Outcome::Partial` only for documented non-fatal notices (`LayoutFontSubstitution`, `LayoutTextFontSubstitution`, `LayoutReflow`) after explicit user confirmation.
+
+2. **Direct `NSPrintJobDispositionSave` to the destination URL without staged temporary verification or protected-path checks**
+   - **Plan claim / section**: In `## Reuse and Scope` (`New native adapter: app/macos/ScorePrinting.{h,mm}`, lines 152–159) and `## Alternatives Rejected` (lines 312–317), the plan rejects temporary-file publication ("Custom PDF writer with manual temp-file publication. Rejected for this slice") and writes directly to `jobSavingURL` via `NSPrintJobDispositionSave`.
+   - **Rule that must hold**: Cancelled or failed PDF output must leave any pre-existing destination file byte-identical and must never overwrite the open score's `sourcePath()`, `importedPath()`, or `nativePath()`.
+   - **Concrete failure if followed as written**: When `NSPrintOperation` runs with `NSPrintJobDispositionSave` targeting the final destination URL directly, AppKit opens and truncates `jobSavingURL` as soon as the job begins. If rendering fails or is cancelled mid-operation, or if the destination resolves (directly or via symlink/hardlink) to an existing file or the open score's path, the target file is destroyed before completion or verification.
+   - **Smallest correction**: Check canonical/equivalent paths against `sourcePath()`, `importedPath()`, and `nativePath()`, stage PDF generation into a sibling temporary file, validate the staged file with `CGPDFDocumentCreateWithURL` (page count and `MediaBox`), and atomically publish only after verification passes.
+
+3. **Missing generated crosswalk files in `## Exact File List to be changed or deleted` and unnecessary new files / CI workflow changes**
+   - **Plan claim / section**: In `## Exact File List to be changed or deleted` (lines 15–16, 25, 27–28) and `## Exact file list to be created` (lines 32–35), the plan creates four new files (`app/layout/PrintLayout.{h,cpp}`, `app/macos/ScoreDrawing.{h,mm}`), edits `.github/workflows/core.yml` to add a new `print-core` CTest target, and lists only `docs/SOURCE-TREE.md` for `python3 scripts/source_tree.py --write`.
+   - **Rule that must hold**: Every file modified by the implementation or its required generator scripts must appear in the file map, and the plan should reuse existing targets (`layout-core` is already in `.github/workflows/core.yml`) and catalogued files (`app/layout/PageLayout.{h,cpp}`, `app/macos/MusView.{h,mm}`). In `scripts/source_tree.py` (lines 683–688), `--write` writes `docs/source-tree/finale-crosswalk.tsv`, `docs/source-tree/dependency-inventory.tsv`, `docs/source-tree/CROSSWALK.md`, and `docs/SOURCE-TREE.md`.
+   - **Concrete failure if followed as written**: If any `finaleRefs` or `dependencyRefs` change in `docs/source-tree/design.json` when cataloguing the four new files and updating `ScorePrinting.{h,mm}`, `python3 scripts/source_tree.py --write` will modify `docs/source-tree/CROSSWALK.md` or `docs/source-tree/finale-crosswalk.tsv`, which are missing from the plan's file map.
+   - **Smallest correction**: Keep portable print planning in `app/layout/PageLayout.{h,cpp}` (under the existing `layout-core` CTest, leaving `.github/workflows/core.yml` untouched) and list all `source_tree.py --write` outputs if `design.json` crosswalk mappings change.
+
+---
+
+### Plan from claude (`4d0ad9f00637b33c4d57a4f75406cb9a45cf0ff6` at `.plans/issue-70/plan.md`)
+
+1. **`Outcome::Partial` policy intentionally prints `"!"` missing-glyph diagnostic markers and bypasses the gate in `FCPublishPDF`**
+   - **Plan claim / section**: In `## Reuse and Scope` (`Portable API`, lines 146–149; `macOS adapter`, lines 178–190; `Controller behavior`, lines 204–209) and `## Alternatives Rejected` (lines 362–364), the plan states: "`Partial` -> an alert (`PrintPartialTitle`/`PrintPartialDetails` with the diagnostic count) offering Continue or Cancel... Partial output keeps 5A's visible missing-glyph markers, because they are part of the declared honest output and not window debugging", while `planPrint` and `FCPublishPDF` reject only `Outcome::Failed` or `Cancelled`.
+   - **Rule that must hold**: Issue #70 requires that missing fonts/glyphs (`LayoutMissingGlyph`), omitted notation (`LayoutOmitted`), and screen diagnostic markers (`SourceKind::Diagnostic` `"!"`) not be emitted as valid printed or PDF music.
+   - **Concrete failure if followed as written**: Because `PageLayout::build` sets `Outcome::Partial` (not `Outcome::Failed`) when SMuFL glyphs are missing (`LayoutMissingGlyph`) or notation is omitted (`LayoutOmitted`) and inserts `"!"` (`SourceKind::Diagnostic`) primitives into `DisplayList::primitives`, `FCPublishPDF` / `writePDFToURL:` silently succeeds on scores with missing glyphs or omitted notation and writes `"!"` diagnostic markers into the PDF, and interactive Print/Save as PDF outputs corrupted scores with `"!"` markers if the user clicks Continue.
+   - **Smallest correction**: Reject `LayoutMissingGlyph`, `LayoutOmitted`, and `SourceKind::Diagnostic` primitives during print planning/preflight so missing glyphs or omitted notation cannot be printed or exported as PDF.
+
+2. **Missing protected-path validation in `FCPublishPDF` / `writePDFToURL:`**
+   - **Plan claim / section**: In `## Reuse and Scope` (`macOS adapter`, lines 178–190), `FCPublishPDF` stages output to `NSItemReplacementDirectory` and then calls `-[NSFileManager replaceItemAtURL:withItemAtURL:…]` or `moveItemAtURL:` on `destination` without checking whether `destination` resolves to the document's `sourcePath()`, `importedPath()`, or `nativePath()`.
+   - **Rule that must hold**: PDF output must never overwrite the open document's source, imported, or native `.fluidic` file (including via symlinks or hard links), and non-interactive `writePDFToURL:` must not unconditionally overwrite existing files without explicit overwrite authorization.
+   - **Concrete failure if followed as written*: Passing a `destination` URL that points or links to `document.sourcePath()`, `document.importedPath()`, or `document.nativePath()` (or an existing file in `writePDFToURL:`) causes `replaceItemAtURL:withItemAtURL:` to overwrite the score file with a PDF.
+   - **Smallest correction*: Check `destination` (using canonical path and `std::filesystem::equivalent` against `sourcePath()`, `importedPath()`, and `nativePath()`) before publishing, and make programmatic/non-panel PDF publication create-only unless panel replacement confirmation was obtained.
+
+3. **Synchronous fallback `PageLayout::build` on the main thread in `MusicWindowController.mm`**
+   - **Plan claim / section**: In `## Reuse and Scope` (`Controller behavior`, lines 198–201) and `## Risks and Mitigations` (lines 377–380), the plan states: "Otherwise it builds on the main thread with `snapshot.scoreView(_part)`, a fresh `CoreTextFontMetrics` and default `LayoutOptions`, bounded by the existing 5 s budget".
+   - **Rule that must hold**: `MusicWindowController` runs `PageLayout::build` asynchronously on its serial `_layoutQueue` so the main AppKit thread remains responsive and never blocks for up to 5 seconds.
+   - **Concrete failure if followed as written*: Invoking Print, Page Setup, or Save as PDF immediately after switching parts or editing (before the async view layout completes) runs `PageLayout::build` synchronously on the main thread, freezing the UI for up to 5 seconds.
+   - **Smallest correction*: Prepare fallback print layouts on `_layoutQueue` with per-job cancellation on window close, and present the panel on the main thread when layout finishes.
+
+---
+
+### Plan from codex (`ea7a703bd1a9572c4b2d3af0f0d28404b54f8f3e` at `.plans/issue-70/plan.md`)
+
+1. **Intercepting AppKit's internal `NSPDFPanel` destination inside `NSPrintOperation` without subclassing or a dedicated `Save as PDF…` command**
+   - **Plan claim / section**: In `## Exact File List to be changed or deleted` (line 26) and `## Reuse and Scope` (`PDF destinations, cancellation and errors`, lines 241–259), the plan adds only `File > Page Setup` and `File > Print (Cmd-P)` to `ApplicationMenus.mm` and claims that "private panel adapters in `ScorePrinting.mm` ... validate the final native destination before forwarding panel acceptance to the operation: cover both a save URL returned by the print panel and the subsequent `NSPDFPanel` completion used when the save URL was initially absent. Do not subclass NSPrintOperation or depend on private panel controls. ... After that confirmation, redirect AppKit's PDF destination to an exclusively created sibling temporary file".
+   - **Rule that must hold**: Public AppKit `NSPrintOperation` and `NSPrintPanel` APIs do not provide a public delegate callback between the user's acceptance of the print panel's internal "Save as PDF…" sheet (`NSPDFPanel`) and `NSPrintOperation` opening `NSPrintJobSavingURL` to stream the PDF.
+   - **Concrete failure if followed as written**: Without subclassing `NSPrintOperation` or hooking private AppKit panel selectors (both of which the plan explicitly forbids on line 247), `ScorePrinting.mm` cannot intercept the destination chosen inside the print panel's internal PDF menu and redirect `NSPrintJobSavingURL` to a sibling temporary file before AppKit opens and writes directly to the user-selected URL.
+   - **Smallest correction**: Provide an explicit `File > Save as PDF…` menu item that presents an `NSSavePanel` (giving deterministic destination validation, protected-path checking, and native overwrite confirmation) and then runs a non-interactive `NSPrintOperation` (`NSPrintSaveJob`) into the guarded sibling temporary file before `CGPDFDocument` verification and atomic promotion.
+
+2. **Four additional source files (`app/layout/PrintLayout.{h,cpp}`, `app/macos/ScoreDrawing.{h,mm}`) beyond the catalogued `ScorePrinting.{h,mm}`**
+   - **Plan claim / section**: In `## Exact file list to be created` (lines 53–56), the plan creates `app/layout/PrintLayout.h`, `app/layout/PrintLayout.cpp`, `app/macos/ScoreDrawing.h`, and `app/macos/ScoreDrawing.mm` in addition to `app/macos/ScorePrinting.{h,mm}`.
+   - **Rule that must hold**: `docs/source-tree/design.json` (lines 1411–1447) already defines the Stage 5C file boundary as `app/macos/ScorePrinting.{h,mm}` depending on `app/layout/PageLayout.h`, and existing files should be extended before creating new source files.
+   - **Concrete failure if followed as written**: Creating four uncatalogued source files expands `design.json` and `currentFiles` when `app/layout/PageLayout.{h,cpp}` and `app/macos/MusView.{h,mm}` already own portable page layout and `MusView` primitive drawing.
+   - **Smallest correction**: Keep portable print placement/preflight in `app/layout/PageLayout.{h,cpp}` and shared page drawing in `app/macos/MusView.{h,mm}`, creating only the already-catalogued `app/macos/ScorePrinting.{h,mm}` (plus documentation/evidence files).
+
+---
+
+### Plan from antigravity (`0117861d9c8f7f5ed0ed9a0f60a6c7389af25f60` at `.plans/issue-70/plan.md`)
+
+1. **Mismatched `Localization.h` API names (`StringId` / `localization::string`) and inaccurate bundled-font wording**
+   - **Plan claim / section**: In `## Exact File List to be changed or deleted` (lines 8–11) and `## Reuse and Scope` (lines 44, 50), the plan refers to `StringId` and `localization::string(StringId)`, and describes `CoreTextFontMetrics` as loading "the bundled `Bravura.otf` SMuFL font".
+   - **Rule that must hold**: `app/localization/Localization.h` defines `finalerev::localization::TextId` and `finalerev::localization::text(TextId)` (with `FCText(TextId)` in `MusicWindowController.h`), and the repository does not bundle font files (`CoreTextFontMetrics` resolves system-installed `Bravura` and `Helvetica`).
+   - **Concrete failure if followed as written**: Referencing `localization::StringId` or `localization::string` fails compilation, and documenting `Bravura.otf` as bundled in the repo contradicts `THIRD-PARTY-NOTICES.md`.
+   - **Smallest correction**: Use `finalerev::localization::TextId`, `finalerev::localization::text`, and `FCText`, and state accurately in `THIRD-PARTY-NOTICES.md` and `docs/LAYOUT.md` that installed `Bravura` and `Helvetica` fonts are subset-embedded by Core Graphics without bundling font files.
+
+2. **Editing `docs/layout/evidence.json` instead of a dedicated Stage 5C print evidence file, and omitting `THIRD-PARTY-NOTICES.md` and `source_tree.py --write` outputs**
+   - **Plan claim / section**: In `## Exact File List to be changed or deleted` (lines 20–23), the plan modifies `docs/layout/evidence.json` and lists only `docs/SOURCE-TREE.md` for `python3 scripts/source_tree.py --write`, while omitting `THIRD-PARTY-NOTICES.md`.
+   - **Rule that must hold**: `docs/layout/evidence.json` records pinned Stage 5A layout evidence for issue #68 and should not be overwritten by Stage 5C print evidence; `THIRD-PARTY-NOTICES.md` should record output font subset/embedding provenance; and `scripts/source_tree.py --write` writes `docs/source-tree/CROSSWALK.md`, `docs/source-tree/finale-crosswalk.tsv`, and `docs/source-tree/dependency-inventory.tsv` in addition to `docs/SOURCE-TREE.md`.
+   - **Concrete failure if followed as written**: Modifying `docs/layout/evidence.json` mutates Stage 5A's frozen evidence artifact, and any `design.json` change that affects crosswalk tables causes `scripts/source_tree.py --write` to dirty unlisted files under `docs/source-tree/`.
+   - **Smallest correction*: Leave `docs/layout/evidence.json` unchanged, record Stage 5C evidence in a dedicated print evidence file and `THIRD-PARTY-NOTICES.md`, and keep `finaleRefs`/`dependencyRefs` unchanged in `design.json` (or include the generated `docs/source-tree/*` files in the file map).
+
+3. **Adding `PrintLayoutMode::RelayoutToPaper` and modifying `app/layout/SystemLayout.cpp` in the initial file map**
+   - **Plan claim / section**: In `## Exact File List to be changed or deleted` (lines 5–7) and `## Reuse and Scope` (lines 67–69, 77–78), the plan adds a `RelayoutToPaper` mode that re-runs `PageLayout::build` with overridden paper dimensions and modifies `app/layout/SystemLayout.cpp`.
+   - **Rule that must hold**: Stage 5C printing should preserve the score's logical pagination (`PageLayout::build` over the document's `PageSettings`) and map those pages onto physical sheets via scaling/placement without introducing a second print-time reflow mode or modifying Stage 5A engraving/pagination unless a concrete fixture defect requires a plan amendment.
+   - **Concrete failure if followed as written**: Reflowing systems to printer paper changes system and page breaks between the on-screen score and printed/PDF output, violating the requirement that screen and print/PDF share identical layout pagination.
+   - **Smallest correction*: Keep `PageLayout::build` pagination unchanged (scaling/centering logical pages onto target paper sheets) and omit `app/layout/SystemLayout.cpp` unless a shared Stage 5A bug is demonstrated.
+
+## Conclusion
+
+Each plan stays within the macOS Stage 5C scope, reuses `DocumentSnapshot::scoreView`, `PageLayout::build`, `DisplayList`, `CoreTextFontMetrics`, and the existing `layout-core` and `mac-editing` test targets, and avoids persisting print state in `.fluidic` version-1 files.
+
+Comparing the four plans:
+- **codex (`ea7a703bd1a9572c4b2d3af0f0d28404b54f8f3e`)** has the strongest preflight and lifecycle specification (strict diagnostic whitelist that rejects `LayoutMissingGlyph`, `LayoutOmitted`, `LayoutLegacyCoverage`, and `SourceKind::Diagnostic` markers; asynchronous job preparation on `_layoutQueue` with independent job cancellation; deferred autosave while a print sheet is active; canonical/equivalent path protection against overwriting `sourcePath`/`importedPath`/`nativePath`; and complete listing of all four `scripts/source_tree.py --write` output files), needing only a direct deterministic PDF save entry point rather than relying on intercepting AppKit's internal `NSPDFPanel` inside `NSPrintOperation`.
+- **claude (`4d0ad9f00637b33c4d57a4f75406cb9a45cf0ff6`)** keeps the file map minimal by extending `app/layout/PageLayout.{h,cpp}` and `app/macos/MusView.{h,mm}` and creating only `app/macos/ScorePrinting.{h,mm}` and `docs/layout/print-evidence.json`, and provides a clean `File > Save as PDF…` + `NSItemReplacementDirectory` + `CGPDFDocument` verification flow, but must reject `LayoutMissingGlyph` / `"!"` diagnostic markers instead of printing them under `Outcome::Partial`, add protected-path checks (`sourcePath`/`importedPath`/`nativePath`), and avoid blocking the main thread on fallback `PageLayout::build`.
+- **muse (`56be42ca43f09cfedc102e000be8d6684dccd399`)** and **antigravity (`0117861d9c8f7f5ed0ed9a0f60a6c7389af25f60`)** both introduce print-time relayout (`RelayoutToPaper` / `scoreViewForPrintPaper`) that alters pagination relative to the screen view; `muse` also omits staged temporary PDF verification and generated crosswalk files while modifying `.github/workflows/core.yml`, and `antigravity` references `StringId` instead of `TextId` and modifies Stage 5A's `docs/layout/evidence.json`.
