@@ -1,0 +1,14 @@
+{
+  "actionId": "c5f38d4f-8692-40fa-9c33-562a5ed4025e",
+  "agent": "codex",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "231e7cfc611a848371cb49aa486b34d063833e4628fd78d3c426740a30c02e70",
+  "issue": 70,
+  "issueSessionId": "issue-70:0d60c9136cfe3c29e9e636a345be65e5b06cbf66",
+  "protocolVersion": 2,
+  "rationale": "Revision f127319e285301e25d98a6810151326657cd1591 fixes first-use paper initialization, selected-range native drawing and invalid-output cancellation within the approved scope, with verified source hashes, seven passing local CTests, dependency/source-tree checks and fresh native PDF/protected-destination evidence, while physical printing, Windows, Finale PDF parity and the alternate delayed PDF-panel flow remain explicitly unverified.",
+  "responseSha256": "1967b5f30293e5efd49a71a2be221ff3b335ae319ca722d3d559892eaf9f75bc",
+  "revisionCommitSha": "f127319e285301e25d98a6810151326657cd1591",
+  "round": 1
+}

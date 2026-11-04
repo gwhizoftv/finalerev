@@ -1,0 +1,14 @@
+{
+  "actionId": "7e98ae60-c7dc-4371-8c87-5f2da1146dad",
+  "agent": "muse",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "231e7cfc611a848371cb49aa486b34d063833e4628fd78d3c426740a30c02e70",
+  "issue": 70,
+  "issueSessionId": "issue-70:0d60c9136cfe3c29e9e636a345be65e5b06cbf66",
+  "protocolVersion": 2,
+  "rationale": "The codex revision retains the strict planner, warning acknowledgement, current-print-info replanning and staged verified publication that the comparison recommended, with no scope expansion.",
+  "responseSha256": "25e04a45d201a7f696ef46c1aca4c3679f8f436be1164849e2abc4a8a0a6fdeb",
+  "revisionCommitSha": "f127319e285301e25d98a6810151326657cd1591",
+  "round": 1
+}
