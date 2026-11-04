@@ -7,6 +7,7 @@
 #include "Localization.h"
 #include "export/ScoreExport.h"
 #include "PageLayout.h"
+#include "PrintLayout.h"
 #include "GlyphMapping.h"
 #include <pugixml.hpp>
 #include <nlohmann/json.hpp>
@@ -1118,6 +1119,93 @@ static void goodLayout(const ly::DisplayList& list) {
     for(const auto& hit:list.hits)require(hit.ink.valid()&&hit.pick.valid()&&hit.pick.contains({hit.ink.x,hit.ink.y})&&hit.pick.contains({hit.ink.right(),hit.ink.bottom()}),"Pick bounds exclude ink");
     for(const auto& p:list.pages)require(p.first+p.count<=list.primitives.size(),"Page slice outside display list");
 }
+// Stage 5C physical output: units, placement, ranges, pagination and eligibility.
+static bool closeTo(double a,double b){return std::abs(a-b)<1e-9;}
+static ly::PrintError printError(const auto& result){require(!result,"Invalid output accepted");return result.error();}
+static void printTests(const finalerev::ScoreView& initial,const ly::DisplayList& blank,const ly::DisplayList& atlas,
+    const ly::DisplayList& part,const ly::DisplayList& legacy,const finalerev::MusicDocument& doc,TestMetrics& metrics) {
+    using finalerev::localization::TextId;using ly::PageLayout;
+    auto xml=doc.snapshot().currentXml();bool dirty=doc.isDirty(),needsSave=doc.needsSave();auto revision=doc.snapshot().revision();
+    require(ly::printableNotices(blank) && ly::printableNotices(blank)->empty(),"New score is not printable without notices");
+    auto inside=[](const ly::DisplayList& list,const ly::PrintPlan& plan) {
+        for(const auto& placement:plan.pages) {
+            const auto& page=list.pages[placement.page];
+            for(std::size_t i=page.first;i<page.first+page.count;++i) {
+                auto ink=list.primitives[i].ink.scaled(placement.pointsPerEvpu).moved(placement.origin);
+                require(ink.x>=plan.usable.x-1e-6 && ink.y>=plan.usable.y-1e-6 && ink.right()<=plan.usable.right()+1e-6 &&
+                    ink.bottom()<=plan.usable.bottom()+1e-6,"Placed ink outside the usable sheet area");
+            }
+        }
+    };
+    // 288 EVPU = 72 points: Letter pages are exactly Letter sheets at actual size.
+    ly::PrintSheet letter;letter.scaling=ly::PrintScaling::ActualSize;
+    auto actual=ly::planPrint(blank,letter);
+    require(actual && actual->pages.size()==1 && actual->pages[0].pointsPerEvpu==0.25 && actual->pages[0].origin==ly::Point{0,0},"Actual-size units");
+    // Blank page margins may lie outside a printer border; ink may not. New's
+    // title ink starts 14.2 points below the top edge.
+    auto printer=letter;printer.imageable={18,18,576,734};
+    require(printError(ly::planPrint(blank,printer)).code==TextId::PrintClipped,"Ink outside the printer border accepted");
+    printer.imageable={12,12,588,768};
+    require(bool(ly::planPrint(blank,printer)),"Actual size rejected blank margins outside the printable area");
+    printer.left=144;printer.top=36;
+    auto clipped=printError(ly::planPrint(blank,printer));
+    require(clipped.code==TextId::PrintClipped && clipped.values[0]==1,"Actual-size clipping not rejected");
+    printer.scaling=ly::PrintScaling::Fit;
+    auto fit=ly::planPrint(blank,printer);
+    require(fit && fit->usable==ly::Rect{144,36,456,744},"Usable area must intersect sheet, printer bounds and asymmetric margins");
+    double k=456.0/2448;
+    require(closeTo(fit->pages[0].pointsPerEvpu,k) && closeTo(fit->pages[0].origin.x,144) && closeTo(fit->pages[0].origin.y,36+(744-3168*k)/2) &&
+        closeTo(fit->minimumScale,4*k),"Fit must shrink the whole page into the centred usable area");
+    inside(blank,*fit);
+    // Small pages are never enlarged; mixed page sizes are fitted independently.
+    ly::PrintSheet tabloid;tabloid.width=792;tabloid.height=1224;tabloid.imageable={0,0,792,1224};
+    require(ly::planPrint(blank,tabloid)->pages[0].pointsPerEvpu==0.25,"Fit enlarged a smaller page");
+    auto mixed=atlas;mixed.pages[1].bounds.width=4224;
+    auto mixedPlan=ly::planPrint(mixed,ly::PrintSheet{});
+    require(mixedPlan && mixedPlan->pages.size()==2 && closeTo(mixedPlan->pages[0].pointsPerEvpu,0.25) &&
+        closeTo(mixedPlan->pages[1].pointsPerEvpu,612.0/4224),"Mixed page sizes");
+    inside(mixed,*mixedPlan);
+    ly::PrintSheet landscape;landscape.width=842;landscape.height=595;landscape.imageable={0,0,842,595};
+    auto wide=ly::planPrint(atlas,landscape);require(wide && closeTo(wide->pages[0].pointsPerEvpu,595.0/3168),"Landscape sheet placement");inside(atlas,*wide);
+    // Ranges are one-based and inclusive; invalid ranges reject rather than clamp.
+    require(*ly::printPages(3,{})==std::vector<std::size_t>{0,1,2} && *ly::printPages(3,{2,2})==std::vector<std::size_t>{1},"Page range selection");
+    for(auto range:{ly::PrintRange{0,1},ly::PrintRange{2,1},ly::PrintRange{1,4},ly::PrintRange{4,4}}) {
+        auto error=printError(ly::printPages(3,range));
+        require(error.code==TextId::PrintRangeInvalid && error.values[2]==3,"Invalid page range accepted");
+    }
+    auto second=ly::planPrint(atlas,ly::PrintSheet{},{2,2});require(second && second->pages.size()==1 && second->pages[0].page==1,"Range plan");
+    auto partPlan=ly::planPrint(part,ly::PrintSheet{});require(partPlan && partPlan->pages.size()==part.pages.size(),"Linked part plan");
+    // Unused ordinary page records never become trailing pages; explicit blank pages remain.
+    auto trailing=initial;trailing.pages={trailing.defaults,trailing.defaults,trailing.defaults};
+    require(PageLayout::build(trailing,metrics)->pages.size()==1,"Unused page records created blank trailing pages");
+    trailing.pages[1].blank=true;auto kept=PageLayout::build(trailing,metrics);
+    require(kept->pages.size()==2 && kept->pages[1].count==0 && ly::planPrint(*kept,ly::PrintSheet{})->pages.size()==2,"Intentional blank page lost");
+    auto three=initial;
+    for(int id:{2,3}){auto m=three.measures[0];m.id=id;m.pageBreak=true;three.measures.push_back(m);}
+    auto threeList=PageLayout::build(three,metrics);goodLayout(*threeList);
+    require(threeList->pages.size()==3 && ly::printableNotices(*threeList),"Multi-page score");
+    for(const auto& p:threeList->pages)require(p.count>0,"Multi-page score has an empty page");
+    // Eligibility: failed layout, missing glyphs, markers, unsupported coverage and stray ink.
+    TestMetrics missing;missing.missingFont=true;auto failed=PageLayout::build(initial,missing);
+    require(printError(ly::printableNotices(*failed)).code==TextId::PrintLayoutFailed && !ly::planPrint(*failed,ly::PrintSheet{}),"Failed layout printable");
+    missing.missingFont=false;missing.missingGlyph=true;
+    require(printError(ly::printableNotices(*PageLayout::build(initial,missing))).code==TextId::PrintMissingGlyph,"Missing glyph output accepted");
+    require(printError(ly::printableNotices(legacy)).code==TextId::PrintUnsupported,"Uncertain legacy coverage accepted");
+    auto notice=blank;notice.outcome=ly::Outcome::Partial;notice.diagnostics={{TextId::LayoutReflow}};
+    require(ly::printableNotices(notice)->size()==1,"Documented reflow notice must be returned for acknowledgement");
+    notice.diagnostics.push_back({TextId::LayoutOmitted});
+    require(printError(ly::printableNotices(notice)).code==TextId::PrintUnsupported,"Omitted notation accepted");
+    notice.diagnostics.clear();require(!ly::printableNotices(notice),"Unexplained partial output accepted");
+    auto marker=blank;marker.primitives[0].source.kind=ly::SourceKind::Diagnostic;
+    require(printError(ly::printableNotices(marker)).code==TextId::PrintUnsupported,"Diagnostic marker printable");
+    auto stray=blank;stray.primitives[0].ink.x=-10;
+    require(printError(ly::printableNotices(stray)).code==TextId::PrintPageInvalid,"Ink outside its page accepted");
+    auto tofu=blank;bool text=false;
+    for(auto& p:tofu.primitives)if(auto* t=std::get_if<ly::Text>(&p.drawing);t&&!t->shaped.runs.empty()&&!t->shaped.runs[0].glyphs.empty()){t->shaped.runs[0].glyphs[0].glyph=0;text=true;break;}
+    require(text && printError(ly::printableNotices(tofu)).code==TextId::PrintMissingGlyph,"Text glyph zero printable");
+    require(xml==doc.snapshot().currentXml() && dirty==doc.isDirty() && needsSave==doc.needsSave() && revision==doc.snapshot().revision(),
+        "Output planning changed the document");
+}
 static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     using namespace finalerev;using ly::PageLayout;
     Scratch scratch;TestMetrics metrics;const MusicalContext c{0,1,1,1,1};
@@ -1350,6 +1438,7 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     require(glyphs(*legacyList,"noteheadBlack").size()==1 && legacyNote.pitch==WrittenPitch{3,1} && legacyNote.staffPosition==-7,"Pinned legacy F-sharp4 semantic geometry changed");
     require(read(legacyPath)==legacyBytes && legacy->sourceXml().empty(),"Legacy projection depends on fabricated XML");
     for(const auto& p:legacyList->primitives)if(p.source.kind==ly::SourceKind::Note)require(!p.source.editableNote,"Ambiguous legacy note advertised editable");
+    printTests(*initial,*blank,*atlasList,*partList,*legacyList,*doc,metrics);
     auto key=first->key;require(ly::canPublish(key,key),"Current output rejected");
     for(int mutation=0;mutation<7;++mutation){auto other=key;switch(mutation){case 0:++other.revision;break;case 1:++other.document.serial;break;case 2:++other.part;break;case 3:++other.generation;break;case 4:other.fonts+="changed";break;case 5:other.options+="changed";break;case 6:++other.coverageVersion;}require(!ly::canPublish(key,other),"Stale full key accepted");}
     TestMetrics missing;missing.missingFont=true;require(PageLayout::build(*initial,missing)->outcome==ly::Outcome::Failed,"Missing face silently substituted");

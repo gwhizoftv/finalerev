@@ -165,3 +165,16 @@ comparison remain subject to their supplying product licence and are not
 redistributed. Versions and file hashes actually used are in
 [the layout evidence](docs/layout/evidence.json). Existing smufl_mapping notices
 and its pinned dependency licence continue to apply.
+
+## Printed and PDF output fonts (Stage 5C)
+
+Printing and PDF output draw the same retained faces through Core Text. Quartz
+embeds subsets of the faces actually drawn; the recorded PDFs list subset
+`Bravura` (Type 1C) and `Helvetica` (TrueType) as embedded. Embedding a subset of
+the user-installed Bravura in a document is permitted by the SIL Open Font License
+1.1 (see the [OFL FAQ](https://openfontlicense.org/ofl-faq/)); it is not
+redistribution of font software with the application and grants no rights to other
+fonts. Helvetica and script-fallback faces are macOS system fonts embedded by the
+operating system's PDF path under Apple's terms for documents. No font is bundled
+or added to the repository. Observed embedding is recorded in
+[the printing evidence](docs/printing/evidence.json).

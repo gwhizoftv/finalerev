@@ -98,7 +98,7 @@ not require an API rename.
 | 4 | new implementation | Implemented in issue 66: `EditCommand`, `UndoHistory`, `Selection`, `NoteEntry`, validated document reconstruction, native persistence, bounded MUSX copies and AppKit save/recovery. See [EDITING](EDITING.md) for the support boundary and recorded acceptance. |
 | 5A | new implementation | Current-model portable layout and macOS score/part viewing in issue 68. [LAYOUT](LAYOUT.md) records the declared subset and acceptance evidence. |
 | 5B | new implementation | Pending: interactive selection/note entry and editing UI. |
-| 5C | new implementation | Pending: print/PDF consumers of physical page geometry. |
+| 5C | new implementation | Native Print/preview and score-page PDF output in issue 70 over the shared layout and painter. [PRINTING](PRINTING.md) records the eligibility policy, settings and evidence; attended GUI and physical-printer acceptance remain explicit gaps. |
 | 6 | new implementation | Pending: playback timeline, repeat traversal and settings, then the macOS Audio Unit backend. |
 | 7 | new implementation | Pending: Windows UI library and `FluidicWin` after the Windows framework decision. |
 
@@ -109,7 +109,8 @@ playback acceptance requirements below continue to apply.
 
 `app/document/export/ScoreExport.h` provides `exportDocument(document, options)`
 and `writeExport(result, directory)`. The service is headless; Fluidic's File menu
-does not yet expose an Export command. Print/PDF, AIFF, MIDI, Dorico, Sibelius,
+does not yet expose an Export command. Score-page PDF is Stage 5C printing output,
+not one of these format exports. AIFF, MIDI, Dorico, Sibelius,
 compressed MusicXML, unrestricted native Finale saving and complete score-page SVG remain
 separate work.
 

@@ -123,4 +123,41 @@ es {
     NotationTuplet { "grupo irregular" }
     NotationTie { "ligadura de prolongación" }
     NotationAnnotations { "anotaciones o grabado personalizado" }
+
+    MenuPageSetup { "Ajustar página…" }
+    MenuPrint { "Imprimir…" }
+    PrintTarget { "{0} — {1}" }
+    PrintPartNumber { "Parte {0}" }
+    PrintRevisionNote { "La salida usa la partitura tal como estaba al elegir Imprimir. No incluye cambios posteriores." }
+    PrintPdfHint { "Para guardar un PDF, elija PDF > Guardar como PDF." }
+    PrintScaling { "Escala" }
+    PrintFit { "Ajustar la página al área imprimible" }
+    PrintActualSize { "Tamaño real" }
+    PrintMargins { "Márgenes de salida ({0})" }
+    PrintMarginTop { "Superior" }
+    PrintMarginLeft { "Izquierdo" }
+    PrintMarginRight { "Derecho" }
+    PrintMarginBottom { "Inferior" }
+    PrintUnitMillimeters { "mm" }
+    PrintUnitInches { "pulg." }
+    PrintPreparing { "Preparando la salida…" }
+    PrintFailedTitle { "No se pudo imprimir la partitura." }
+    PrintNoticeTitle { "¿Continuar con estos ajustes documentados?" }
+    ButtonContinue { "Continuar" }
+    PrintLayoutFailed { "No se pudo preparar la partitura para la salida. {3}" }
+    PrintNoPages { "La partitura no tiene páginas para la salida." }
+    PrintPageInvalid { "La página {0} tiene una geometría no válida o elementos fuera de la página." }
+    PrintUnsupported { "Esta partitura contiene notación o una cobertura de importación que la salida aún no admite, por lo que no se produjo nada.{3}" }
+    PrintMissingGlyph { "No está disponible un glifo musical o de texto necesario, por lo que no se produjo nada. {3}" }
+    PrintSettingsInvalid { "El tamaño del papel y los márgenes no dejan área imprimible." }
+    PrintRangeInvalid { "Las páginas {0}–{1} no están dentro de las páginas 1–{2}." }
+    PrintClipped { "A tamaño real, la página {0} no cabe en el área imprimible. Elija Ajustar la página al área imprimible, un papel mayor o márgenes menores." }
+    PrintBusy { "Ya hay una salida en curso para esta ventana." }
+    PdfFailedTitle { "No se pudo guardar el PDF." }
+    PdfProtectedDestination { "Un PDF no puede reemplazar el propio archivo de la partitura." }
+    PdfDestinationInvalid { "El destino del PDF no es una ubicación de archivo en la que se pueda escribir." }
+    PdfDestinationExists { "Ya existe un archivo en el destino del PDF y no se reemplazó." }
+    PdfWriteFailed { "No se pudo escribir el PDF: {0}" }
+    PdfInvalidOutput { "El PDF generado no superó la verificación, por lo que no se guardó ningún archivo." }
+    PdfCleanupFailed { "No se pudo eliminar un archivo PDF temporal: {0}" }
 }

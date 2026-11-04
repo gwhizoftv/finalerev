@@ -1,0 +1,665 @@
+{
+  "schemaVersion": 1,
+  "issue": 70,
+  "generatedAt": "2026-11-04T04:06:56+00:00",
+  "status": "Implementation submitted for review. Local Apple Clang results only; no CI, coordinator, MSVC, attended-GUI or physical-printer acceptance is claimed.",
+  "baseline": "0d60c9136cfe3c29e9e636a345be65e5b06cbf66",
+  "scopeHash": "a402bf4cb0a531881ab98e02c3f3a7f414fb77cc1b62c01f7816e94f6f80bb28",
+  "selectedPlan": {
+    "agent": "codex",
+    "sha": "ea7a703bd1a9572c4b2d3af0f0d28404b54f8f3e"
+  },
+  "approvedAmendment": {
+    "request": "f34c8583035c1fe66748b9c84beec9e4cba91fcd",
+    "path": "app/layout/SystemLayout.cpp"
+  },
+  "testedSourceFileHashes": {
+    "app/layout/CMakeLists.txt": "c82df3b3b33705cd44b3365c8fff368a1de4ba7f38ef5813622818824cb179f1",
+    "app/layout/PrintLayout.h": "b15d2d6bc9f5934c852af2d26187bcbdbf72e2e111303d1ba7df0153d8fc91fa",
+    "app/layout/PrintLayout.cpp": "eb61671cc4ec55c595506450ad2120268544346af56dd894396c8dfe94f5a46a",
+    "app/layout/SystemLayout.cpp": "126144d039cb6d631bad0ca71f0e53b5ea19118cfd610532fd16a2c4697d9eeb",
+    "app/localization/Localization.h": "adc4c3cd87a365381eedbd0cc21d544ee8db83e33bb1f8143d9ad91e52441ab2",
+    "app/localization/resources/root.txt": "d8c38121e0818a51865fbf92dab154c11b22d2348fa1d70f6fb2df35974fe9d0",
+    "app/localization/resources/es.txt": "1147f2be52d7cdf9c85a52d6c90277f5d0dcab8cc85ed2dbd0dc053d47c89d5b",
+    "app/localization/resources/it.txt": "0b0e73ee215ec732362c7255c752f6424031a0f32f143747c21c3e4f65152bd9",
+    "app/macos/ApplicationMenus.mm": "bb1bde85bf91620e2e08af7f59b7ebd4414165a248eae237e30aa75504912240",
+    "app/macos/CMakeLists.txt": "25a77d5408dfc3c8be2d9d0d03b21bb149d6616997a74b9fc6e70343bde6239c",
+    "app/macos/MusView.mm": "9bf71ff2ffd1c26813988e276cb77f545b4ee3bea298b1f6983bd8ebc05b3a18",
+    "app/macos/MusicWindowController.h": "aaab4935e4fdc482a317fd67d4782c5f9c95b06119ae0a57d4214bc155c4f511",
+    "app/macos/MusicWindowController.mm": "32b11645fc5c91adb72378cc768c992f125d0f4e5c833fdba6ad3d0cfef3d14d",
+    "app/macos/ScoreDrawing.h": "b211aa06179e86261c6fcd1a6348172b1cf1feadcf5e3ce2ba2d907fdfc0b0ab",
+    "app/macos/ScoreDrawing.mm": "d788060bd6ad386fce263f5cf04060be5c7ba94cf1c4113c0ff26791248fff6b",
+    "app/macos/ScorePrinting.h": "4a839921c77ab94bb97e879d22145bb0d5784c7c054435707e151d9be471777f",
+    "app/macos/ScorePrinting.mm": "3f684b11bfad971007cda551aa6094f6d19a1a7de8f5f1bfed2b35a5e679c0cb",
+    "tests/MusicDocumentTests.cpp": "24b95cbf1210ea2e83d189927781fae52e8f18dce4ef90ddf4f0c5ead34d6547",
+    "tests/MacEditingTests.mm": "8cc780e02077ba05abff635272b44c895f4365d346a58054138d7f713c102b59"
+  },
+  "environment": {
+    "macOS": "26.4.1 (25E253)",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "sdk": "MacOSX 26.5",
+    "defaultPrinter": "HP DeskJet 3630 series 2 (its imageable bounds feed the default Fit placement; nothing was printed)",
+    "independentTools": {
+      "poppler": "26.04.0 (pdfinfo, pdffonts, pdftoppm)",
+      "qpdf": "12.2.0"
+    },
+    "fixtureSource": "denigma d76250e70c67a70a356182837f7e22b81b4f8deb tests/data/inputs (public, pinned in cmake/dependencies.json)"
+  },
+  "localCommands": [
+    {
+      "command": "cmake --preset debug",
+      "result": "passed"
+    },
+    {
+      "command": "cmake --build --preset debug --parallel 2",
+      "result": "passed, no compiler warnings in changed sources"
+    },
+    {
+      "command": "ctest --preset debug --no-tests=error",
+      "result": "passed 6/6: native-toolchain, document-core, document-export, editing-core, layout-core, mac-editing (FINALEREV_APPKIT_EDITING_TESTS=ON in this build tree)"
+    },
+    {
+      "command": "python3 scripts/app-dependencies.py verify",
+      "result": "passed"
+    },
+    {
+      "command": "python3 scripts/source_tree.py --write && python3 scripts/source_tree.py",
+      "result": "passed: hermetic checks and pinned-tree tables match"
+    },
+    {
+      "command": "build/debug/app/document/finalerev-document-tests --layout-atlas INPUTS OUT/atlas-src",
+      "result": "generated the controlled atlas outside Git"
+    },
+    {
+      "command": "build/debug/app/macos/finalerev-mac-editing-tests --print-evidence INPUT OUT [PART]",
+      "result": "cases below"
+    },
+    {
+      "command": "pdfinfo -box; pdffonts; pdftoppm -r 72 -gray; qpdf --check",
+      "result": "cases below"
+    }
+  ],
+  "nativeRegressionCoverage": [
+    "edit, undo and redo PDFs: one Letter page each; rasters at 2x equal the shared painter at the planned transform (0 of 1,938,816 pixels differ by more than 96 levels); edit vs undo differs (0.0147% of pixels), edit vs redo identical",
+    "three-page projection: range 2-3 yields a two-page PDF; range 4-4 fails with no file",
+    "landscape with asymmetric output margins succeeds; clipped actual size fails with no file",
+    "native .fluidic score, a symbolic link and a hard link to it are refused as PDF destinations; score bytes unchanged",
+    "create-only collision preserves existing bytes; absent directory fails; no staged temporary files remain",
+    "music bytes, dirty and needs-save flags, native destination, undo title and documentEdited unchanged by output",
+    "Cmd-P and Page Setup actions resolve to the key document while an editing field is first responder; localized Print menu item"
+  ],
+  "cases": [
+    {
+      "name": "atlas score",
+      "source": "controlled synthetic atlas from finalerev-document-tests --layout-atlas (not Finale-readable; not committed)",
+      "sourceSha256": "dc601b770eb7b198c8c354a14b7969584bc2eb5f3c44a2099d080c0af886dd9b",
+      "part": 0,
+      "result": "pdf",
+      "title": "atlas.fluidic — Score",
+      "layoutPages": 2,
+      "pdfPages": 2,
+      "mediaBox": [
+        612.0,
+        792.0
+      ],
+      "sheet": [
+        611.9999752044678,
+        792.0
+      ],
+      "imageable": [
+        8.390600204467773,
+        8.390625,
+        595.21875,
+        775.21875
+      ],
+      "placements": [
+        {
+          "origin": [
+            8.390600204467786,
+            10.858455882352958
+          ],
+          "page": 1,
+          "pdfVsPainterPixelDifference": 0.0,
+          "pointsPerEvpu": 0.24314491421568626
+        },
+        {
+          "origin": [
+            8.390600204467786,
+            10.858455882352958
+          ],
+          "page": 2,
+          "pdfVsPainterPixelDifference": 0.0,
+          "pointsPerEvpu": 0.24314491421568626
+        }
+      ],
+      "notices": [],
+      "layoutFonts": [
+        {
+          "postScript": "Bravura",
+          "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+          "version": "Version 1.450"
+        },
+        {
+          "postScript": "Helvetica",
+          "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+          "version": "17.0d1e1"
+        }
+      ],
+      "pdffonts": [
+        [
+          "AAAAAC+Bravura",
+          "Type",
+          "yes",
+          "yes"
+        ],
+        [
+          "AAAAAD+Helvetica",
+          "TrueType",
+          "yes",
+          "yes"
+        ]
+      ],
+      "pdfinfoPages": 2,
+      "pdfinfoMediaBox": [
+        "0.00",
+        "0.00",
+        "612.00",
+        "792.00"
+      ],
+      "qpdfExit": 3,
+      "qpdfWarnings": [
+        "WARNING: (object 6 0): object has offset 0"
+      ],
+      "popplerRender": [
+        {
+          "page": 1,
+          "pixels": [
+            612,
+            792
+          ],
+          "darkInkBox": [
+            36,
+            26,
+            575,
+            239
+          ]
+        },
+        {
+          "page": 2,
+          "pixels": [
+            612,
+            792
+          ],
+          "darkInkBox": [
+            36,
+            55,
+            575,
+            148
+          ]
+        }
+      ],
+      "pdf": "external evidence file, not committed"
+    },
+    {
+      "name": "atlas part 1",
+      "source": "controlled synthetic atlas from finalerev-document-tests --layout-atlas (not Finale-readable; not committed)",
+      "sourceSha256": "dc601b770eb7b198c8c354a14b7969584bc2eb5f3c44a2099d080c0af886dd9b",
+      "part": 1,
+      "result": "pdf",
+      "title": "atlas.fluidic — Part 1",
+      "layoutPages": 1,
+      "pdfPages": 1,
+      "mediaBox": [
+        612.0,
+        792.0
+      ],
+      "sheet": [
+        611.9999752044678,
+        792.0
+      ],
+      "imageable": [
+        8.390600204467773,
+        8.390625,
+        595.21875,
+        775.21875
+      ],
+      "placements": [
+        {
+          "origin": [
+            8.390600204467786,
+            10.858455882352958
+          ],
+          "page": 1,
+          "pdfVsPainterPixelDifference": 0.0,
+          "pointsPerEvpu": 0.24314491421568626
+        }
+      ],
+      "notices": [],
+      "layoutFonts": [
+        {
+          "postScript": "Bravura",
+          "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+          "version": "Version 1.450"
+        },
+        {
+          "postScript": "Helvetica",
+          "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+          "version": "17.0d1e1"
+        }
+      ],
+      "pdffonts": [
+        [
+          "AAAAAC+Bravura",
+          "Type",
+          "yes",
+          "yes"
+        ],
+        [
+          "AAAAAD+Helvetica",
+          "TrueType",
+          "yes",
+          "yes"
+        ]
+      ],
+      "pdfinfoPages": 1,
+      "pdfinfoMediaBox": [
+        "0.00",
+        "0.00",
+        "612.00",
+        "792.00"
+      ],
+      "qpdfExit": 3,
+      "qpdfWarnings": [
+        "WARNING: (object 6 0): object has offset 0"
+      ],
+      "popplerRender": [
+        {
+          "page": 1,
+          "pixels": [
+            612,
+            792
+          ],
+          "darkInkBox": [
+            43,
+            26,
+            568,
+            261
+          ]
+        }
+      ],
+      "pdf": "external evidence file, not committed"
+    },
+    {
+      "name": "atlas part 2",
+      "source": "controlled synthetic atlas from finalerev-document-tests --layout-atlas (not Finale-readable; not committed)",
+      "sourceSha256": "dc601b770eb7b198c8c354a14b7969584bc2eb5f3c44a2099d080c0af886dd9b",
+      "part": 2,
+      "result": "pdf",
+      "title": "atlas.fluidic — Part 2",
+      "layoutPages": 1,
+      "pdfPages": 1,
+      "mediaBox": [
+        612.0,
+        792.0
+      ],
+      "sheet": [
+        611.9999752044678,
+        792.0
+      ],
+      "imageable": [
+        8.390600204467773,
+        8.390625,
+        595.21875,
+        775.21875
+      ],
+      "placements": [
+        {
+          "origin": [
+            8.390600204467786,
+            10.858455882352958
+          ],
+          "page": 1,
+          "pdfVsPainterPixelDifference": 0.0,
+          "pointsPerEvpu": 0.24314491421568626
+        }
+      ],
+      "notices": [],
+      "layoutFonts": [
+        {
+          "postScript": "Bravura",
+          "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+          "version": "Version 1.450"
+        },
+        {
+          "postScript": "Helvetica",
+          "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+          "version": "17.0d1e1"
+        }
+      ],
+      "pdffonts": [
+        [
+          "AAAAAC+Bravura",
+          "Type",
+          "yes",
+          "yes"
+        ],
+        [
+          "AAAAAD+Helvetica",
+          "TrueType",
+          "yes",
+          "yes"
+        ]
+      ],
+      "pdfinfoPages": 1,
+      "pdfinfoMediaBox": [
+        "0.00",
+        "0.00",
+        "612.00",
+        "792.00"
+      ],
+      "qpdfExit": 3,
+      "qpdfWarnings": [
+        "WARNING: (object 6 0): object has offset 0"
+      ],
+      "popplerRender": [
+        {
+          "page": 1,
+          "pixels": [
+            612,
+            792
+          ],
+          "darkInkBox": [
+            43,
+            26,
+            568,
+            91
+          ]
+        }
+      ],
+      "pdf": "external evidence file, not committed"
+    },
+    {
+      "name": "secbeams",
+      "source": "denigma@d76250e70c67 tests/data/inputs/secbeams.musx",
+      "sourceSha256": "ad549a5595e7ecbf4f723aa7ee6d8893d1926b1988d551156135535921084d32",
+      "part": 0,
+      "result": "pdf",
+      "title": "secbeams.musx — Score",
+      "layoutPages": 1,
+      "pdfPages": 1,
+      "mediaBox": [
+        612.0,
+        792.0
+      ],
+      "sheet": [
+        611.9999752044678,
+        792.0
+      ],
+      "imageable": [
+        8.390600204467773,
+        8.390625,
+        595.21875,
+        775.21875
+      ],
+      "placements": [
+        {
+          "origin": [
+            8.390600204467786,
+            10.858455882352958
+          ],
+          "page": 1,
+          "pdfVsPainterPixelDifference": 0.0,
+          "pointsPerEvpu": 0.24314491421568626
+        }
+      ],
+      "notices": [
+        "Notation font Maestro is displayed using Bravura."
+      ],
+      "layoutFonts": [
+        {
+          "postScript": "Bravura",
+          "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+          "version": "Version 1.450"
+        },
+        {
+          "postScript": "Helvetica",
+          "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+          "version": "17.0d1e1"
+        }
+      ],
+      "pdffonts": [
+        [
+          "AAAAAC+Bravura",
+          "Type",
+          "yes",
+          "yes"
+        ],
+        [
+          "AAAAAD+Helvetica",
+          "TrueType",
+          "yes",
+          "yes"
+        ]
+      ],
+      "pdfinfoPages": 1,
+      "pdfinfoMediaBox": [
+        "0.00",
+        "0.00",
+        "612.00",
+        "792.00"
+      ],
+      "qpdfExit": 3,
+      "qpdfWarnings": [
+        "WARNING: (object 6 0): object has offset 0"
+      ],
+      "popplerRender": [
+        {
+          "page": 1,
+          "pixels": [
+            612,
+            792
+          ],
+          "darkInkBox": [
+            78,
+            26,
+            568,
+            186
+          ]
+        }
+      ],
+      "pdf": "external evidence file, not committed"
+    },
+    {
+      "name": "clef_changes",
+      "source": "denigma@d76250e70c67 tests/data/inputs/clef_changes.musx",
+      "sourceSha256": "f7d6218f7909f573128c42a78e2343ae4efdc000863bf60c0940c12428ce7bcb",
+      "part": 0,
+      "result": "pdf",
+      "title": "clef_changes.musx — Score",
+      "layoutPages": 1,
+      "pdfPages": 1,
+      "mediaBox": [
+        612.0,
+        792.0
+      ],
+      "sheet": [
+        611.9999752044678,
+        792.0
+      ],
+      "imageable": [
+        8.390600204467773,
+        8.390625,
+        595.21875,
+        775.21875
+      ],
+      "placements": [
+        {
+          "origin": [
+            8.390600204467786,
+            10.858455882352958
+          ],
+          "page": 1,
+          "pdfVsPainterPixelDifference": 0.0,
+          "pointsPerEvpu": 0.24314491421568626
+        }
+      ],
+      "notices": [
+        "Notation font Maestro is displayed using Bravura."
+      ],
+      "layoutFonts": [
+        {
+          "postScript": "Bravura",
+          "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+          "version": "Version 1.450"
+        },
+        {
+          "postScript": "Helvetica",
+          "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+          "version": "17.0d1e1"
+        }
+      ],
+      "pdffonts": [
+        [
+          "AAAAAC+Bravura",
+          "Type",
+          "yes",
+          "yes"
+        ],
+        [
+          "AAAAAD+Helvetica",
+          "TrueType",
+          "yes",
+          "yes"
+        ]
+      ],
+      "pdfinfoPages": 1,
+      "pdfinfoMediaBox": [
+        "0.00",
+        "0.00",
+        "612.00",
+        "792.00"
+      ],
+      "qpdfExit": 3,
+      "qpdfWarnings": [
+        "WARNING: (object 6 0): object has offset 0"
+      ],
+      "popplerRender": [
+        {
+          "page": 1,
+          "pixels": [
+            612,
+            792
+          ],
+          "darkInkBox": [
+            43,
+            26,
+            568,
+            333
+          ]
+        }
+      ],
+      "pdf": "external evidence file, not committed"
+    },
+    {
+      "name": "chords",
+      "source": "denigma@d76250e70c67 tests/data/inputs/chords.musx",
+      "sourceSha256": "5f860647ff90ea97fc94c5bc35bc5bac3c4d95674251388cb158add1378bf92e",
+      "part": 0,
+      "result": "rejected",
+      "reason": "This score contains notation or import coverage that output does not support yet, so nothing was produced.",
+      "diagnosticLines": 31
+    },
+    {
+      "name": "piano3staff",
+      "source": "denigma@d76250e70c67 tests/data/inputs/piano3staff.musx",
+      "sourceSha256": "052c7aab99d7cc17f13837cf06f8d99e35dae7821a90084e09a10c5939fe5ce9",
+      "part": 0,
+      "result": "rejected",
+      "reason": "This score contains notation or import coverage that output does not support yet, so nothing was produced.",
+      "diagnosticLines": 5
+    },
+    {
+      "name": "multistaff_inst",
+      "source": "denigma@d76250e70c67 tests/data/inputs/multistaff_inst.musx",
+      "sourceSha256": "f4034958ec1e01c9084325a6aac37c4003fa25d826a3f4e19fbc7246efc47849",
+      "part": 0,
+      "result": "rejected",
+      "reason": "This score contains notation or import coverage that output does not support yet, so nothing was produced.",
+      "diagnosticLines": 1
+    },
+    {
+      "name": "page_text",
+      "source": "denigma@d76250e70c67 tests/data/inputs/page_text.musx",
+      "sourceSha256": "77baa8eac49af9050dbf4ae53907d2b3704d07c66cab33812fbbfc59bea7d706",
+      "part": 0,
+      "result": "rejected",
+      "reason": "This score contains notation or import coverage that output does not support yet, so nothing was produced.",
+      "diagnosticLines": 7
+    },
+    {
+      "name": "pageDiffThanOpts",
+      "source": "denigma@d76250e70c67 tests/data/inputs/pageDiffThanOpts.musx",
+      "sourceSha256": "a771497ce7eb0a68995e00fda49e195946a823a0c866f334e4cec684239ee236",
+      "part": 0,
+      "result": "rejected",
+      "reason": "This score contains notation or import coverage that output does not support yet, so nothing was produced.",
+      "diagnosticLines": 7
+    },
+    {
+      "name": "large_orchestra",
+      "source": "denigma@d76250e70c67 tests/data/inputs/large_orchestra.musx",
+      "sourceSha256": "0227d38721840f33be74df3eb22620210b104662f8547bb8ec8c8d7c82ada971",
+      "part": 0,
+      "result": "rejected",
+      "reason": "This score contains notation or import coverage that output does not support yet, so nothing was produced.",
+      "diagnosticLines": 108
+    },
+    {
+      "name": "barline_types",
+      "source": "denigma@d76250e70c67 tests/data/inputs/barline_types.musx",
+      "sourceSha256": "8faf574b1d1e5870ae21f7a3d31a37e3ebdd5bfbd502d066aca3f0e9f521dfb0",
+      "part": 0,
+      "result": "rejected",
+      "reason": "This score contains notation or import coverage that output does not support yet, so nothing was produced.",
+      "diagnosticLines": 4
+    },
+    {
+      "name": "keysigs_independent",
+      "source": "denigma@d76250e70c67 tests/data/inputs/keysigs_independent.musx",
+      "sourceSha256": "3844e7f574536bf979af161e433b3df91d37dce2864d78ee011d86dd3ad5a06f",
+      "part": 0,
+      "result": "rejected",
+      "reason": "This score contains notation or import coverage that output does not support yet, so nothing was produced.",
+      "diagnosticLines": 1
+    },
+    {
+      "name": "for_health_and_strength",
+      "source": "denigma@d76250e70c67 tests/data/inputs/for_health_and_strength.musx",
+      "sourceSha256": "07455089d5df36e9b47960a38cedd0d7e98efca0be111ec768833a2212205ff0",
+      "part": 0,
+      "result": "rejected",
+      "reason": "This score contains notation or import coverage that output does not support yet, so nothing was produced.",
+      "diagnosticLines": 14
+    },
+    {
+      "name": "legacy F100-note",
+      "source": "denigma@d76250e70c67 tests/data/inputs/legacy-mus/F100-note.mus",
+      "sourceSha256": "305ee46cb1dec03c268d61def0424aca7c59d1af9d761f087edfacb5fd55bb6f",
+      "part": 0,
+      "result": "rejected",
+      "reason": "This score contains notation or import coverage that output does not support yet, so nothing was produced.",
+      "diagnosticLines": 1
+    }
+  ],
+  "eligibilityImpact": "Under the selected plan's whitelist, 9 of 11 public denigma fixtures run and the legacy MUS fixture were refused with localized reasons (active unsupported annotations or unrecognized records; legacy import coverage). Only secbeams and clef_changes printed, after their font-normalization notice.",
+  "quartzQpdfControl": "A standalone AppKit program drawing one Bravura glyph (no Fluidic code) produced the same qpdf warning 'object has offset 0'; a Helvetica-only control did not. The warning is Quartz CFF embedding behaviour; poppler renders all pages.",
+  "notRun": [
+    "attended Print sheet, live preview, Page Setup, accessory controls and summary, panel cancellation and Spanish/Italian UI: an automated attempt was stopped when macOS raised its local-network permission prompt for Fluidic, which was not granted on the owner's behalf",
+    "print-panel PDF > Save as PDF redirection and native overwrite confirmation under real user interaction (the redirection mechanism was probed with a standalone non-panel NSPrintOperation)",
+    "physical paper output (a printer is configured but nothing was printed)",
+    "matched comparison against Finale-produced PDFs",
+    "MSVC headless build and run of the portable additions",
+    "CI and coordinator verification",
+    "UI-edit to PDF with Stage 5B (not available)"
+  ]
+}

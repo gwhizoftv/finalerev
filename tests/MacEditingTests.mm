@@ -4,6 +4,7 @@
 #import "FinaleAppDelegate.h"
 #include "NoteEntry.h"
 #include "PageLayout.h"
+#include "ScoreDrawing.h"
 #include <nlohmann/json.hpp>
 #include <chrono>
 #include <fstream>
@@ -86,6 +87,85 @@ static int nativeLayoutEvidence(const fs::path& input,const fs::path& output,std
     rusage usage{};getrusage(RUSAGE_SELF,&usage);report["peakRssBytes"]=usage.ru_maxrss;
     std::ofstream(output/"native-layout.json")<<report.dump(2)<<'\n';[window close];return 0;
 }
+@interface MusicWindowController (Testing)
+- (NSString *)musicUndoTitle;
+@end
+static std::string read(const fs::path& path){std::ifstream f(path,std::ios::binary);return std::string(std::istreambuf_iterator<char>(f),{});}
+// Stage 5C: prepare a job through the production controller path.
+static std::shared_ptr<const FCPrintJob> preparePrint(MusicWindowController* owner) {
+    __block std::shared_ptr<const FCPrintJob> result;__block NSString* failure=nil;__block bool done=false;
+    [owner preparePrintJob:^(std::shared_ptr<const FCPrintJob> job,NSString* error){result=job;failure=error;done=true;}];
+    NSDate* deadline=[NSDate dateWithTimeIntervalSinceNow:8];
+    while(!done && deadline.timeIntervalSinceNow>0)pumpEvents(.01);
+    if(!result)throw std::runtime_error(failure?failure.UTF8String:"Print job preparation timed out");
+    return result;
+}
+static std::size_t pdfPages(const fs::path& path,NSSize* media=nullptr) {
+    CGPDFDocumentRef document=CGPDFDocumentCreateWithURL((__bridge CFURLRef)url(path));
+    if(!document)return 0;
+    std::size_t pages=CGPDFDocumentGetNumberOfPages(document);
+    if(media&&pages){auto box=CGPDFPageGetBoxRect(CGPDFDocumentGetPage(document,1),kCGPDFMediaBox);*media=box.size;}
+    CGPDFDocumentRelease(document);return pages;
+}
+// Gray raster of one sheet at twice point resolution, either from a PDF page or
+// from the shared painter under the planned placement.
+static std::vector<std::uint8_t> raster(NSSize sheet,const std::function<void(CGContextRef)>& draw) {
+    std::size_t w=std::size_t(sheet.width*2),h=std::size_t(sheet.height*2);std::vector<std::uint8_t> pixels(w*h,255);
+    CGColorSpaceRef gray=CGColorSpaceCreateDeviceGray();
+    CGContextRef context=CGBitmapContextCreate(pixels.data(),w,h,8,w,gray,kCGImageAlphaNone);CGColorSpaceRelease(gray);
+    CGContextScaleCTM(context,2,2);draw(context);CGContextRelease(context);return pixels;
+}
+static std::vector<std::uint8_t> rasterPdf(const fs::path& path,std::size_t page,NSSize sheet) {
+    CGPDFDocumentRef document=CGPDFDocumentCreateWithURL((__bridge CFURLRef)url(path));
+    require(document,"PDF cannot be reopened");
+    auto pixels=raster(sheet,[&](CGContextRef context){CGContextDrawPDFPage(context,CGPDFDocumentGetPage(document,page));});
+    CGPDFDocumentRelease(document);return pixels;
+}
+static std::vector<std::uint8_t> rasterJob(const FCPrintJob& job,const layout::PrintPlacement& placement,NSSize sheet) {
+    return raster(sheet,[&](CGContextRef context){
+        CGContextTranslateCTM(context,0,sheet.height);CGContextScaleCTM(context,1,-1);
+        CGContextTranslateCTM(context,placement.origin.x,placement.origin.y);CGContextScaleCTM(context,placement.pointsPerEvpu,placement.pointsPerEvpu);
+        FCDrawScorePage(context,*job.list,placement.page,*job.fonts);});
+}
+static double difference(const std::vector<std::uint8_t>& a,const std::vector<std::uint8_t>& b) {
+    std::size_t differ=0;for(std::size_t i=0;i<a.size();++i)if(std::abs(int(a[i])-int(b[i]))>96)++differ;
+    return double(differ)/double(a.size());
+}
+static bool stagedFiles(const fs::path& directory) {
+    for(const auto& item:fs::directory_iterator(directory))if(item.path().filename().string().find(".fluidic-pdf-")!=std::string::npos)return true;
+    return false;
+}
+static int printEvidence(const fs::path& input,const fs::path& output,std::uint16_t part) {
+    auto original=read(input);auto doc=MusicDocument::open(input);fs::create_directories(output);
+    MusicWindowController* owner=[[MusicWindowController alloc] initWithDocument:doc recoveryDirectory:url(output/"recovery")];
+    if(part)[owner selectPart:part];
+    nlohmann::json report={{"input",input.string()},{"part",part},{"metrics","production CoreText"},{"route","FCWritePDF create-only; same job/view/staging as the print panel"}};
+    try {
+        auto job=preparePrint(owner);
+        NSPrintInfo* settings=FCNewPrintInfo(*job->list);auto sheet=FCPrintSheet(settings);
+        auto plan=layout::planPrint(*job->list,sheet);require(bool(plan),"Evidence plan rejected");
+        auto pdf=output/(part?"part-"+std::to_string(part)+".pdf":std::string("score.pdf"));fs::remove(pdf);
+        auto result=FCWritePDF(job,settings,{},url(pdf));
+        require(result.status==FCOutputStatus::Succeeded,result.message?result.message.UTF8String:"PDF output failed");
+        NSSize media{};report["title"]=job->title;report["pdf"]=pdf.string();report["pdfPages"]=pdfPages(pdf,&media);
+        report["mediaBox"]={media.width,media.height};report["sheet"]={sheet.width,sheet.height};
+        report["imageable"]={sheet.imageable.x,sheet.imageable.y,sheet.imageable.width,sheet.imageable.height};
+        report["layoutPages"]=job->list->pages.size();report["outcome"]=int(job->list->outcome);
+        report["placements"]=nlohmann::json::array();
+        for(std::size_t i=0;i<plan->pages.size();++i) {
+            const auto& p=plan->pages[i];
+            double diff=difference(rasterPdf(pdf,i+1,media),rasterJob(*job,p,media));
+            report["placements"].push_back({{"page",p.page+1},{"pointsPerEvpu",p.pointsPerEvpu},{"origin",{p.origin.x,p.origin.y}},{"pdfVsPainterPixelDifference",diff}});
+        }
+        report["fonts"]=nlohmann::json::array();
+        for(const auto& f:job->list->fonts)report["fonts"].push_back({{"postScript",f.postScript},{"version",f.version},{"sha256",f.fingerprint}});
+        report["notices"]=nlohmann::json::array();for(const auto& n:job->notices)report["notices"].push_back(n.message());
+    } catch(const std::exception& error) {report["rejected"]=error.what();}
+    require(read(input)==original,"Evidence source changed");
+    [owner.window close];
+    std::ofstream(output/(part?"print-part-"+std::to_string(part)+".json":std::string("print.json")))<<report.dump(2)<<'\n';
+    std::cout<<"Wrote native print evidence\n";return 0;
+}
 int main(int argc,char** argv) {
     @autoreleasepool {
         [NSApplication sharedApplication];
@@ -93,6 +173,10 @@ int main(int argc,char** argv) {
         [NSApp finishLaunching];
         if((argc==4||argc==5) && std::string_view(argv[1])=="--layout-evidence") {
             try{return nativeLayoutEvidence(argv[2],argv[3],argc==5?std::stoi(argv[4]):0);}
+            catch(const std::exception& error){std::cerr<<"FAIL: "<<error.what()<<'\n';return 1;}
+        }
+        if((argc==4||argc==5) && std::string_view(argv[1])=="--print-evidence") {
+            try{return printEvidence(argv[2],argv[3],argc==5?std::uint16_t(std::stoi(argv[4])):0);}
             catch(const std::exception& error){std::cerr<<"FAIL: "<<error.what()<<'\n';return 1;}
         }
         const fs::path root = fs::temp_directory_path() / ("fluidic-appkit-" + std::string(NSUUID.UUID.UUIDString.UTF8String));
@@ -216,13 +300,69 @@ int main(int argc,char** argv) {
             auto saved=MusicDocument::open(root / "b.fluidic");
             require(take(saved->entries(context)).front().notes.front().pitch==WrittenPitch{2,0},"Named auto-save wrote stale music");
             require(!b.window.documentEdited,"Auto-save did not refresh edited indicator");
+            // Stage 5C: current-revision PDF output through the production job, view and staging.
+            {
+                fs::create_directory(root / "print");
+                auto xml=second->snapshot().currentXml();bool dirty=second->isDirty(),needs=second->needsSave();auto native=second->nativePath();
+                NSString* undoTitle=[b musicUndoTitle];BOOL edited=b.window.documentEdited;
+                auto edit=preparePrint(b);
+                [b undo:nil];waitLayout(b,second);auto undone=preparePrint(b);
+                [b redo:nil];waitLayout(b,second);auto redone=preparePrint(b);
+                require(edit->list->key.revision!=undone->list->key.revision && redone->list->key.revision==second->snapshot().revision(),"Print jobs did not capture their revisions");
+                NSPrintInfo* settings=FCNewPrintInfo(*edit->list);auto sheet=FCPrintSheet(settings);NSSize paper=NSMakeSize(sheet.width,sheet.height);
+                std::vector<std::vector<std::uint8_t>> pages;
+                for(auto [job,name]:{std::pair{edit,"edit.pdf"},std::pair{undone,"undo.pdf"},std::pair{redone,"redo.pdf"}}) {
+                    auto result=FCWritePDF(job,settings,{},url(root/"print"/name));
+                    require(result.status==FCOutputStatus::Succeeded,result.message?result.message.UTF8String:"PDF output failed");
+                    NSSize media{};require(pdfPages(root/"print"/name,&media)==1 && std::abs(media.width-paper.width)<1 && std::abs(media.height-paper.height)<1,"PDF page count or media box");
+                    auto plan=layout::planPrint(*job->list,sheet);
+                    pages.push_back(rasterPdf(root/"print"/name,1,paper));
+                    require(difference(pages.back(),rasterJob(*job,plan->pages[0],paper))<0.002,"PDF differs from the shared painter");
+                }
+                require(difference(pages[0],pages[1])>0 && difference(pages[0],pages[2])==0,"Edit/undo/redo output does not follow the current music");
+                // A multi-page projection: page ranges select exact pages.
+                auto three=*take(second->snapshot().scoreView());
+                for(int id:{2,3}){auto m=three.measures[0];m.id=id;m.pageBreak=true;three.measures.push_back(m);}
+                auto multi=FCPreparePrintJob(std::make_shared<const ScoreView>(three),"multi",{});require(bool(multi) && (*multi)->list->pages.size()==3,"Multi-page job");
+                require(FCWritePDF(*multi,settings,{2,3},url(root/"print"/"range.pdf")).status==FCOutputStatus::Succeeded && pdfPages(root/"print"/"range.pdf")==2,"Page range output");
+                auto badRange=FCWritePDF(*multi,settings,{4,4},url(root/"print"/"bad.pdf"));
+                require(badRange.status==FCOutputStatus::Failed && !fs::exists(root/"print"/"bad.pdf"),"Out-of-range output produced a file");
+                // Landscape, margins and actual size through the same native path.
+                NSPrintInfo* custom=[settings copy];custom.orientation=NSPaperOrientationLandscape;
+                custom.dictionary[@"FCPrintMarginLeft"]=@72;custom.dictionary[@"FCPrintMarginTop"]=@36;
+                require(FCWritePDF(edit,custom,{},url(root/"print"/"landscape.pdf")).status==FCOutputStatus::Succeeded,"Landscape output");
+                NSSize wide{};pdfPages(root/"print"/"landscape.pdf",&wide);require(std::max(wide.width,wide.height)>=sheet.height-1 && std::abs(std::min(wide.width,wide.height)-sheet.width)<1,"Landscape media box");
+                custom.dictionary[@"FCPrintScaling"]=@1;
+                require(FCWritePDF(edit,custom,{},url(root/"print"/"actual.pdf")).status==FCOutputStatus::Failed && !fs::exists(root/"print"/"actual.pdf"),"Clipped actual-size output produced a file");
+                // Destinations: protected native score (also via aliases), create-only collisions, absent parents.
+                auto scoreBytes=read(root/"b.fluidic");
+                fs::create_symlink(root/"b.fluidic",root/"print"/"symlink.pdf");fs::create_hard_link(root/"b.fluidic",root/"print"/"hardlink.pdf");
+                for(auto target:{root/"b.fluidic",root/"print"/"symlink.pdf",root/"print"/"hardlink.pdf"}) {
+                    auto result=FCWritePDF(edit,settings,{},url(target));
+                    require(result.status==FCOutputStatus::Failed && [result.message isEqualToString:FCText(localization::TextId::PdfProtectedDestination)],"PDF may replace the score file");
+                }
+                std::ofstream(root/"print"/"exists.pdf")<<"sentinel";
+                auto collision=FCWritePDF(edit,settings,{},url(root/"print"/"exists.pdf"));
+                require(collision.status==FCOutputStatus::Failed && read(root/"print"/"exists.pdf")=="sentinel","Create-only output replaced an existing file");
+                require(FCWritePDF(edit,settings,{},url(root/"print"/"missing"/"x.pdf")).status==FCOutputStatus::Failed,"Output to an absent directory succeeded");
+                require(read(root/"b.fluidic")==scoreBytes && !stagedFiles(root) && !stagedFiles(root/"print"),"Output left staged files or changed the score");
+                require(xml==second->snapshot().currentXml() && dirty==second->isDirty() && needs==second->needsSave() && native==second->nativePath() &&
+                    [undoTitle isEqualToString:[b musicUndoTitle]] && edited==b.window.documentEdited,"Output changed music, history or save state");
+                // Cmd-P and Page Setup resolve to the key document, even from an editing field.
+                [b.window makeKeyAndOrderFront:nil];pumpEvents(.05);
+                NSTextField* field=[NSTextField textFieldWithString:@""];[b.window.contentView addSubview:field];[b.window makeFirstResponder:field];
+                require([NSApp targetForAction:@selector(printDocument:) to:nil from:nil]==b && [NSApp targetForAction:@selector(runPageLayout:) to:nil from:nil]==b,"Print actions do not reach the key document");
+                [b.window makeFirstResponder:b.window];[field removeFromSuperview];
+                NSMenuItem* print=nil;for(NSMenuItem* item in NSApp.mainMenu.itemArray)for(NSMenuItem* sub in item.submenu.itemArray)if(sub.action==@selector(printDocument:))print=sub;
+                require(print && [print.keyEquivalent isEqualToString:@"p"] && [print.title isEqualToString:FCText(localization::TextId::MenuPrint)] && [b validateMenuItem:print],"Print menu item");
+            }
             FinaleAppDelegate *delegate = [[FinaleAppDelegate alloc] init];
             require([delegate applicationShouldTerminate:NSApp]==NSTerminateNow,"Clean application termination was rejected");
             require(!second->entry(note.parent),"Termination left document handles live");
             require(![a validateMenuItem:undo],"Closed controller retained history actions");
             pumpEvents(.1);require(![a.scoreView displayList] && ![b.scoreView displayList],"Closed window republished layout");
             fs::remove_all(root);
-            std::cout << "PASS: AppKit per-window history, localized responder actions, text/field-editor undo, close/Save Cancel, recovery timer, named auto-save, failure state and termination\n";
+            std::cout << "PASS: AppKit per-window history, localized responder actions, text/field-editor undo, close/Save Cancel, recovery timer, named auto-save, failure state, current-revision PDF output and termination\n";
             return 0;
         } catch (const std::exception& error) {
             [a.window close]; [b.window close];

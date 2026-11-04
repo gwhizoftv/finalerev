@@ -123,4 +123,41 @@ root {
     NotationTuplet { "tuplet" }
     NotationTie { "tie" }
     NotationAnnotations { "annotations or custom engraving" }
+
+    MenuPageSetup { "Page Setup…" }
+    MenuPrint { "Print…" }
+    PrintTarget { "{0} — {1}" }
+    PrintPartNumber { "Part {0}" }
+    PrintRevisionNote { "Output uses the score as it was when you chose Print. Later changes are not included." }
+    PrintPdfHint { "To save a PDF, choose PDF > Save as PDF." }
+    PrintScaling { "Scaling" }
+    PrintFit { "Fit page to printable area" }
+    PrintActualSize { "Actual size" }
+    PrintMargins { "Output margins ({0})" }
+    PrintMarginTop { "Top" }
+    PrintMarginLeft { "Left" }
+    PrintMarginRight { "Right" }
+    PrintMarginBottom { "Bottom" }
+    PrintUnitMillimeters { "mm" }
+    PrintUnitInches { "in" }
+    PrintPreparing { "Preparing output…" }
+    PrintFailedTitle { "The score could not be printed." }
+    PrintNoticeTitle { "Continue with these documented adjustments?" }
+    ButtonContinue { "Continue" }
+    PrintLayoutFailed { "The score could not be laid out for output. {3}" }
+    PrintNoPages { "The score has no pages to output." }
+    PrintPageInvalid { "Page {0} has invalid geometry or drawing outside the page." }
+    PrintUnsupported { "This score contains notation or import coverage that output does not support yet, so nothing was produced.{3}" }
+    PrintMissingGlyph { "A required music or text glyph is unavailable, so nothing was produced. {3}" }
+    PrintSettingsInvalid { "The paper size and margins leave no printable area." }
+    PrintRangeInvalid { "Pages {0}–{1} are not within pages 1–{2}." }
+    PrintClipped { "At actual size, page {0} does not fit the printable area. Choose Fit page to printable area, larger paper or smaller margins." }
+    PrintBusy { "Output for this window is already in progress." }
+    PdfFailedTitle { "The PDF could not be saved." }
+    PdfProtectedDestination { "A PDF cannot replace the score’s own file." }
+    PdfDestinationInvalid { "The PDF destination is not a file location that can be written." }
+    PdfDestinationExists { "A file already exists at the PDF destination and was not replaced." }
+    PdfWriteFailed { "The PDF could not be written: {0}" }
+    PdfInvalidOutput { "The generated PDF did not pass verification, so no file was saved." }
+    PdfCleanupFailed { "A temporary PDF file could not be removed: {0}" }
 }

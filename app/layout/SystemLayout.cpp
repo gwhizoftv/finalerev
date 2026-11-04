@@ -155,7 +155,9 @@ std::vector<SystemLayout> arrangeSystems(Build& b, const ScoreView& view) {
         result.push_back(std::move(system));
         if(spec && view.measures[next-1].id==spec->last) ++specIndex;
     }
-    if(!view.pages.empty()) ensurePage(view.pages.size()-1);
+    // Retain trailing page records only when explicitly blank. Ordinary records
+    // that no system reaches are unused, not pages to display or print.
+    while(b.out.pages.size()<view.pages.size() && view.pages[b.out.pages.size()].blank) ensurePage(b.out.pages.size());
     return result;
 }
 void drawSystem(Build& b,const ScoreView& view,const SystemLayout& s,std::size_t index,Connections& connections) {

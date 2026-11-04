@@ -17,8 +17,9 @@ limit and the diagnostics. [Stage 4](EDITING.md) supplies the editing API, per-w
 Undo/Redo, native Save/Save As, automatic saving and recovery. [Stage 5A](LAYOUT.md)
 adds the current-model score/part view, scrolling, zoom, fit and persistent
 coverage diagnostics. Install Bravura in Font Book before viewing music; missing
-notation fonts produce a visible failed view. No fonts are bundled. Interactive
-note entry, printing/PDF and playback remain future work.
+notation fonts produce a visible failed view. No fonts are bundled.
+[Stage 5C](PRINTING.md) adds document-specific Page Setup and Print (Cmd-P) with
+native preview and PDF output. Interactive note entry and playback remain future work.
 
 ## Source boundaries
 
@@ -183,7 +184,8 @@ keep broad suites, corpus runs, GUI automation, sanitizers, benchmarks and
 additional build matrices out of routine CI for now. Revisit that scope with
 the owner when the application has matured.
 
-CI explicitly selects `document-core` and the macOS `native-toolchain` test.
+CI explicitly selects `document-core`, `document-export`, `editing-core`,
+`layout-core` and the macOS `native-toolchain` test.
 New CTest groups do not automatically expand CI. Pull requests, pushes to
 `main`, and manual dispatch run the workflow; feature-branch pushes do not
 duplicate PR runs. New runs cancel superseded runs for the same ref.
@@ -497,3 +499,12 @@ The production layout contracts, font prerequisites, focused `layout-core` group
 native test/evidence commands and measured acceptance gaps are recorded in
 [LAYOUT.md](LAYOUT.md) and [the evidence index](layout/evidence.json). Historical
 startup screenshots above describe their original revisions.
+
+## Stage 5C output validation
+
+File > Page Setup (Shift-Cmd-P) and File > Print (Cmd-P) are `MusicWindowController`
+actions routed through the responder chain to the key document, so an editing field
+cannot intercept score output. Portable placement cases join `layout-core`; native PDF
+cases run in the opt-in `mac-editing` executable, which also provides
+`--print-evidence INPUT OUTPUT [PART]`. Commands, results and unperformed attended
+checks are in [PRINTING.md](PRINTING.md) and [its evidence index](printing/evidence.json).

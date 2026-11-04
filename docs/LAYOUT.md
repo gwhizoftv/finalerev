@@ -4,7 +4,8 @@ The production macOS score view consumes portable C++ layout of the current
 document snapshot. New, MUSX/FTMX, native reopen and legacy MUS use the same
 pipeline. Save/recovery/history remain document operations. Viewing a part,
 scrolling, zooming or fitting a page never edits music or acknowledges a save.
-Interactive note entry and selection gestures are Stage 5B; printing/PDF is 5C.
+Interactive note entry and selection gestures are Stage 5B. Stage 5C printing and
+PDF consume the same display list and painter; see [PRINTING](PRINTING.md).
 
 ## Data and publication
 
@@ -57,12 +58,16 @@ not a claim to reproduce Finale or all Bravura engraving defaults.
 page, full ink and a separate pick rectangle padded by 6 EVPU by default.
 Editable note targets use existing `NoteHandle`s. Legacy notes are explicitly
 non-editable and retain entry/note/slot locators scoped by the output revision.
-Primitive indices are never musical identity. A future printing consumer can
-draw the page slices at `1/4` point per EVPU without repagination. A future
+Primitive indices are never musical identity. Printing draws the page slices
+at `1/4` point per EVPU (or a uniform fit scale) without repagination. A future
 editing consumer can test the pick rectangle and validate its source handle
 against the current snapshot before issuing an existing command.
 
-MusView stacks pages with a view-only gutter, uses `zoom/4` points per EVPU,
+`FCDrawScorePage` (`app/macos/ScoreDrawing`) is the one Core Graphics painter for
+a page: it draws only display-list primitives in top-left EVPU under each
+primitive's clip, with optional source-space culling. MusView and the print view
+supply their own transforms; paper fill, gutters and any selection or caret stay
+outside it. MusView stacks pages with a view-only gutter, uses `zoom/4` points per EVPU,
 and exposes inverse page/view transforms. Zoom ranges from 25% to 400%. Fit
 page/width uses the visible page and recomputes its view transform on resize.
 Backing scale affects rasterization only. Culling uses complete command ink,
@@ -95,7 +100,9 @@ Minimum widths include signatures, heads, accidental columns, dots and flags;
 additional width is distributed by elapsed rhythmic time. Preferred imported
 measure widths cannot shrink symbols below those minima.
 
-Valid page dimensions/margins/scale and blank pages are retained. Imported
+Valid page dimensions/margins/scale and blank pages are retained. Trailing page
+records that no system reaches become pages only when explicitly blank, so unused
+ordinary records never produce empty trailing pages (issue 70). Imported
 system ranges must form an ordered contiguous partition; invalid ranges are
 recomputed with a diagnostic. Staff order/positions, scale, indentation and
 distance are used from valid systems. Overfull systems reflow with diagnostics;

@@ -23,6 +23,10 @@ using finalerev::localization::TextId;
     [file addItemWithTitle:FCText(TextId::MenuSave) action:@selector(saveDocument:) keyEquivalent:@"s"];
     [file addItemWithTitle:FCText(TextId::MenuSaveAs) action:@selector(saveDocumentAs:) keyEquivalent:@"S"];
     [file addItem:[NSMenuItem separatorItem]];
+    // Document actions, not NSView print:, so an editing field cannot take score output.
+    [file addItemWithTitle:FCText(TextId::MenuPageSetup) action:@selector(runPageLayout:) keyEquivalent:@"P"];
+    [file addItemWithTitle:FCText(TextId::MenuPrint) action:@selector(printDocument:) keyEquivalent:@"p"];
+    [file addItem:[NSMenuItem separatorItem]];
     [file addItemWithTitle:FCText(TextId::MenuClose) action:@selector(performClose:) keyEquivalent:@"w"];
     fileItem.submenu = file;
     NSMenuItem *editItem = [[NSMenuItem alloc] init];

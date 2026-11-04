@@ -132,6 +132,42 @@ enum class Language { English, Spanish, Italian };
     X(SummaryNewDocument) \
     X(SummaryLoaded) \
     X(SummaryImportNotes) \
+    X(MenuPageSetup) \
+    X(MenuPrint) \
+    X(PrintTarget) \
+    X(PrintPartNumber) \
+    X(PrintRevisionNote) \
+    X(PrintPdfHint) \
+    X(PrintScaling) \
+    X(PrintFit) \
+    X(PrintActualSize) \
+    X(PrintMargins) \
+    X(PrintMarginTop) \
+    X(PrintMarginLeft) \
+    X(PrintMarginRight) \
+    X(PrintMarginBottom) \
+    X(PrintUnitMillimeters) \
+    X(PrintUnitInches) \
+    X(PrintPreparing) \
+    X(PrintFailedTitle) \
+    X(PrintNoticeTitle) \
+    X(ButtonContinue) \
+    X(PrintLayoutFailed) \
+    X(PrintNoPages) \
+    X(PrintPageInvalid) \
+    X(PrintUnsupported) \
+    X(PrintMissingGlyph) \
+    X(PrintSettingsInvalid) \
+    X(PrintRangeInvalid) \
+    X(PrintClipped) \
+    X(PrintBusy) \
+    X(PdfFailedTitle) \
+    X(PdfProtectedDestination) \
+    X(PdfDestinationInvalid) \
+    X(PdfDestinationExists) \
+    X(PdfWriteFailed) \
+    X(PdfInvalidOutput) \
+    X(PdfCleanupFailed) \
     X(InvalidTextEncoding)
 
 enum class TextId {

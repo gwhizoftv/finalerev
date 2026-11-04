@@ -28,8 +28,10 @@ New creates a one-staff starter score. Document windows show the current score o
 linked part with scrolling, zoom, fit controls and coverage diagnostics. [Stage 4](docs/EDITING.md) adds production editing commands,
 selection, undo/redo, native Save/Save As and automatic saving/recovery. Music entry
 is currently a C++ API. [Stage 5A](docs/LAYOUT.md) supplies portable layout and the
-macOS score view using installed Bravura (no font is bundled). Interactive note
-entry is Stage 5B; printing/PDF is Stage 5C. Playback remains unimplemented.
+macOS score view using installed Bravura (no font is bundled). [Stage 5C](docs/PRINTING.md)
+adds File > Print (Cmd-P) with native preview and PDF > Save as PDF for the current
+score or selected part, using the same layout and painter as the view. Interactive
+note entry is Stage 5B. Playback remains unimplemented.
 The same headless core tests run on macOS and Windows CI; Windows UI is deferred.
 The app is localized in English, Spanish and Italian. All user-visible strings go
 through the portable ICU-based catalog under the [localization requirements](docs/LOCALIZATION.md).
