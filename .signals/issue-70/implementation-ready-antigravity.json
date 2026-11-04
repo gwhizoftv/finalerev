@@ -1,0 +1,17 @@
+{
+  "protocolVersion": 1,
+  "issue": 70,
+  "issueSessionId": "issue-70:0d60c9136cfe3c29e9e636a345be65e5b06cbf66",
+  "agent": "antigravity",
+  "inputSetHash": "1f7759c046fc25786c76cab43a3dd04c058bf64fe5a4c721bcf421face129609",
+  "artifact": "plan-amendment-request",
+  "actionId": "ffe34c46-9239-43ea-be07-b413f24fd5d3",
+  "scopeHash": "9c00b7cc924aedd361b2a270fce99cca40a7714cfdccef1af24170bf3a1aba38",
+  "explanation": "app/layout/SystemLayout.cpp unconditionally calls ensurePage(view.pages.size()-1) at line 158 after arranging systems, which materializes accidental blank trailing pages whenever ScoreView::pages contains unused non-blank trailing pageSpec records or when systems reflow onto fewer pages. Because the selected plan requires no accidental blank trailing pages while forbidding trimming pages only in the print adapter, app/layout/SystemLayout.cpp must be included in the approved file map to materialize trailing pages beyond the last system only when PageSettings::blank is explicitly true.",
+  "additionalPaths": [
+    {
+      "path": "app/layout/SystemLayout.cpp",
+      "reason": "Fix detail::arrangeSystems (line 158) so trailing ScoreView::pages entries beyond the last system's page are materialized only when PageSettings::blank is true, preventing accidental blank trailing pages in shared layout and print/PDF output while preserving intentional blank pages."
+    }
+  ]
+}
