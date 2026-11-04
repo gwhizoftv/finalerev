@@ -14,6 +14,25 @@ enum class Language { English, Spanish, Italian };
 
 // Each ID names the ICU resource key holding its message in every language.
 #define FINALEREV_TEXT_IDS(X) \
+    X(MenuPrint) \
+    X(MenuPageSetup) \
+    X(PrintSettings) \
+    X(PrintInvalidSettings) \
+    X(PrintUnsupported) \
+    X(PrintFailure) \
+    X(PrintPath) \
+    X(PrintWarning) \
+    X(PrintContinue) \
+    X(PrintFit) \
+    X(PrintActual) \
+    X(PrintTop) \
+    X(PrintRight) \
+    X(PrintBottom) \
+    X(PrintLeft) \
+    X(PrintHint) \
+    X(PrintTarget) \
+    X(PrintPercent) \
+    X(PrintCleanup) \
     X(ViewScore) \
     X(ViewPart) \
     X(ViewZoom) \

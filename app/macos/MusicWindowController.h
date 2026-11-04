@@ -4,6 +4,7 @@
 #include "Localization.h"
 #include "UndoHistory.h"
 #import "MusView.h"
+#import "ScorePrinting.h"
 #include <initializer_list>
 #include <string_view>
 
@@ -32,4 +33,7 @@ NSURL *FCRecoveryDirectory(void);
 - (void)fitPage:(id)sender;
 - (void)fitWidth:(id)sender;
 - (void)showDiagnostics:(id)sender;
+- (void)printDocument:(id)sender;
+- (void)pageSetup:(id)sender;
+- (void)preparePrintJob:(void (^)(std::shared_ptr<const FCPrintJob>,NSString*))completion;
 @end

@@ -1,16 +1,8 @@
 #import "MusView.h"
+#include "ScoreDrawing.h"
 #import "MusicWindowController.h"
 #include <algorithm>
 using namespace finalerev::layout;
-namespace {
-NSRect rect(finalerev::layout::Rect r){return NSMakeRect(r.x,r.y,r.width,r.height);}
-void drawGlyph(CGContextRef context,CTFontRef font,std::uint32_t glyph,finalerev::layout::Point origin) {
-    if(!font)return;
-    CGContextSaveGState(context);CGContextTranslateCTM(context,origin.x,origin.y);CGContextScaleCTM(context,1,-1);
-    CGContextSetTextMatrix(context,CGAffineTransformIdentity);CGGlyph g=CGGlyph(glyph);CGPoint point{};
-    CTFontDrawGlyphs(font,&g,&point,1,context);CGContextRestoreGState(context);
-}
-}
 @implementation MusView {
     std::shared_ptr<const DisplayList> _list;
     std::shared_ptr<CoreTextFontMetrics> _fonts;
@@ -76,26 +68,7 @@ void drawGlyph(CGContextRef context,CTFontRef font,std::uint32_t glyph,finalerev
         if(!NSIntersectsRect(paper,dirty))continue;
         [NSColor.whiteColor setFill];NSRectFill(paper);
         CGContextSaveGState(context);CGContextTranslateCTM(context,start.x,start.y);CGContextScaleCTM(context,scale,scale);
-        CGContextSetRGBFillColor(context,0,0,0,1);CGContextSetRGBStrokeColor(context,0,0,0,1);
-        for(std::size_t i=p.first;i<p.first+p.count;++i) {
-            const auto& primitive=_list->primitives[i];
-            NSRect ink=NSMakeRect(start.x+primitive.ink.x*scale,start.y+primitive.ink.y*scale,primitive.ink.width*scale,primitive.ink.height*scale);
-            if(!NSIntersectsRect(ink,dirty))continue;
-            CGContextSaveGState(context);CGContextClipToRect(context,NSRectToCGRect(rect(primitive.clip)));
-            std::visit([&](const auto& d){using T=std::decay_t<decltype(d)>;
-                if constexpr(std::is_same_v<T,MusicGlyph>) {auto font=_fonts->copyFont(d.font,d.size);drawGlyph(context,font,d.glyph,d.origin);if(font)CFRelease(font);}
-                else if constexpr(std::is_same_v<T,Text>) {
-                    for(const auto& run:d.shaped.runs){auto font=_fonts->copyFont(run.font,d.size);
-                        for(const auto& g:run.glyphs)drawGlyph(context,font,g.glyph,{d.origin.x+g.origin.x,d.origin.y+g.origin.y});if(font)CFRelease(font);}
-                } else if constexpr(std::is_same_v<T,Line>) {
-                    CGContextSetLineWidth(context,d.width);CGContextMoveToPoint(context,d.from.x,d.from.y);CGContextAddLineToPoint(context,d.to.x,d.to.y);CGContextStrokePath(context);
-                } else if constexpr(std::is_same_v<T,Curve>) {
-                    CGContextSetLineWidth(context,d.width);CGContextMoveToPoint(context,d.from.x,d.from.y);CGContextAddCurveToPoint(context,d.c1.x,d.c1.y,d.c2.x,d.c2.y,d.to.x,d.to.y);CGContextStrokePath(context);
-                } else if constexpr(std::is_same_v<T,finalerev::layout::Polygon>) {
-                    if(!d.points.empty()){CGContextMoveToPoint(context,d.points[0].x,d.points[0].y);for(std::size_t j=1;j<d.points.size();++j)CGContextAddLineToPoint(context,d.points[j].x,d.points[j].y);CGContextClosePath(context);CGContextFillPath(context);}
-                }
-            },primitive.drawing);CGContextRestoreGState(context);
-        }
+        drawScorePage(context,*_list,page,*_fonts,finalerev::layout::Rect{(dirty.origin.x-start.x)/scale,(dirty.origin.y-start.y)/scale,dirty.size.width/scale,dirty.size.height/scale});
         CGContextRestoreGState(context);
     }
 }

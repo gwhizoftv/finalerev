@@ -55,7 +55,7 @@ separate native UI libraries, each with its own executable:
 | `app/editing/` | `finalerev-editing` | Production commands, musical selection, undo/redo and bounded note entry. |
 | `app/layout/` | `finalerev-layout` | Stage 5A measured notation, systems, pages, display list, hit regions, glyph mapping and font-metrics interface; see LAYOUT.md for coverage. |
 | `app/playback/` | `finalerev-playback` | Planned repeat traversal, performance-event timeline, settings and backend interface. |
-| `app/macos/` | `Fluidic` + `finalerev-macos-ui` | Stage 2 implements the AppKit UI library and a bundle containing `main.mm`. Drawing, printing and Audio Unit hosting follow their features. |
+| `app/macos/` | `Fluidic` + `finalerev-macos-ui` | Stage 2 implements the AppKit UI library and a bundle containing `main.mm`. Score drawing and native print/PDF are implemented; Audio Unit hosting follows playback. |
 | `app/windows/` | `finalerev-windows-ui` + `FluidicWin` | Planned native Windows application; UI framework, rendering and audio APIs remain open. |
 
 Portable libraries never depend on platform targets, neither UI library depends
@@ -98,7 +98,7 @@ not require an API rename.
 | 4 | new implementation | Implemented in issue 66: `EditCommand`, `UndoHistory`, `Selection`, `NoteEntry`, validated document reconstruction, native persistence, bounded MUSX copies and AppKit save/recovery. See [EDITING](EDITING.md) for the support boundary and recorded acceptance. |
 | 5A | new implementation | Current-model portable layout and macOS score/part viewing in issue 68. [LAYOUT](LAYOUT.md) records the declared subset and acceptance evidence. |
 | 5B | new implementation | Pending: interactive selection/note entry and editing UI. |
-| 5C | new implementation | Pending: print/PDF consumers of physical page geometry. |
+| 5C | new implementation | Native preview/Print/PDF consumers implemented in issue 70; [PRINTING](PRINTING.md) records the strict subset, local evidence and remaining acceptance limits. |
 | 6 | new implementation | Pending: playback timeline, repeat traversal and settings, then the macOS Audio Unit backend. |
 | 7 | new implementation | Pending: Windows UI library and `FluidicWin` after the Windows framework decision. |
 
@@ -109,7 +109,7 @@ playback acceptance requirements below continue to apply.
 
 `app/document/export/ScoreExport.h` provides `exportDocument(document, options)`
 and `writeExport(result, directory)`. The service is headless; Fluidic's File menu
-does not yet expose an Export command. Print/PDF, AIFF, MIDI, Dorico, Sibelius,
+does not yet expose an Export command. Score Print/PDF is documented separately in [PRINTING](PRINTING.md). AIFF, MIDI, Dorico, Sibelius,
 compressed MusicXML, unrestricted native Finale saving and complete score-page SVG remain
 separate work.
 

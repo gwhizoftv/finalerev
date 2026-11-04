@@ -69,6 +69,10 @@ NSURL *FCRecoveryDirectory(void) {
     NSURL *_recoveryURL;
     BOOL _recoveryOwned;
     BOOL _saving;
+    BOOL _printing;
+    NSPrintInfo* _printInfo;
+    FCScorePrintSession* _printSession;
+    std::shared_ptr<std::atomic<bool>> _printCancel;
     NSString *_lastSaveError;
     FCMusicUndoManager *_musicUndo;
     NSUndoManager *_textUndo;
@@ -234,10 +238,63 @@ NSURL *FCRecoveryDirectory(void) {
     body.string=_diagnosticText.length?_diagnosticText:FCText(TextId::LayoutReady);scroll.documentView=body;[panel.contentView addSubview:scroll];
     [panel center];[panel makeKeyAndOrderFront:nil];
 }
+- (void)preparePrintJob:(void (^)(std::shared_ptr<const FCPrintJob>,NSString*))completion {
+    if(!_document){completion({},FCText(TextId::EditClosed));return;}
+    if(_printCancel&&!_printCancel->load()){completion({},FCText(TextId::EditBusy));return;}
+    auto projection=_document->snapshot().scoreView(_part);
+    if(!projection){completion({},FCStringWithUTF8(projection.error().message()));return;}
+    auto captured=*projection;
+    std::string target=std::string(FCText(TextId::ViewScore).UTF8String);
+    for(const auto& part:captured->parts)if(part.id==_part&&_part)target=part.name.empty()?std::string(FCText(TextId::ViewPart).UTF8String):part.name;
+    auto title=_document->title()+" — "+target;
+    std::vector<std::filesystem::path> paths{_document->sourcePath(),_document->importedPath(),_document->nativePath()};
+    auto cancel=std::make_shared<std::atomic<bool>>(false);_printCancel=cancel;
+    finalerev::layout::LayoutOptions options;options.cancelled=[cancel]{return cancel->load();};
+    __weak MusicWindowController* weak=self;
+    dispatch_async(_layoutQueue,^{
+        auto result=FCPreparePrintJob(captured,title,paths,options);
+        dispatch_async(dispatch_get_main_queue(),^{
+            MusicWindowController* owner=weak;
+            if(cancel->exchange(true)||!owner||!owner->_document){completion({},FCText(TextId::EditCancelled));return;}
+            if(result)completion(*result,nil);else completion({},FCText(result.error().code));
+        });
+    });
+}
+- (void)finishPrinting:(NSPrintInfo*)settings error:(NSString*)error {
+    if(settings)_printInfo=settings;
+    _printSession=nil;_printing=NO;
+    [self scheduleAutoSave];
+    if(error&&_document){NSAlert* alert=[NSAlert new];alert.messageText=FCText(TextId::PrintFailure,{error.UTF8String});[alert runModal];}
+}
+- (void)printDocument:(id)sender {
+    (void)sender;if(!_document||_printing||_saving||NSPrintOperation.currentOperation)return;
+    _printing=YES;[_autoSaveTimer invalidate];_autoSaveTimer=nil;
+    __weak MusicWindowController* weak=self;
+    [self preparePrintJob:^(std::shared_ptr<const FCPrintJob> job,NSString* error){
+        MusicWindowController* owner=weak;if(!owner||!owner->_document)return;
+        if(!job){[owner finishPrinting:nil error:error];return;}
+        owner->_printSession=[[FCScorePrintSession alloc] initWithJob:job preferences:owner->_printInfo];
+        [owner->_printSession runForWindow:owner.window completion:^(BOOL success,NSPrintInfo* settings,NSString* failure){
+            (void)success;MusicWindowController* current=weak;if(current&&current->_document)[current finishPrinting:settings error:failure];
+        }];
+    }];
+}
+- (void)pageSetup:(id)sender {
+    (void)sender;if(!_document||_printing||_saving)return;
+    auto projection=_document->snapshot().scoreView(_part);
+    if(!projection){[self finishPrinting:nil error:FCStringWithUTF8(projection.error().message())];return;}
+    const auto& view=**projection;const auto& page=view.pages.empty()?view.defaults:view.pages.front();
+    _printing=YES;[_autoSaveTimer invalidate];_autoSaveTimer=nil;
+    NSPrintInfo* info=FCPrintInfoForPaper(NSMakeSize(page.width/4,page.height/4),_printInfo);
+    __weak MusicWindowController* weak=self;
+    [[NSPageLayout pageLayout] beginSheetUsingPrintInfo:info onWindow:self.window completionHandler:^(NSPageLayoutResult result){
+        MusicWindowController* owner=weak;if(owner&&owner->_document)[owner finishPrinting:result==NSModalResponseOK?info:nil error:nil];
+    }];
+}
 - (void)scheduleAutoSave {
     [_autoSaveTimer invalidate];
     _autoSaveTimer = nil;
-    if (_saving || !_document || !_document->capabilities().nativeSave || !_document->needsSave()) return;
+    if (_saving || _printing || !_document || !_document->capabilities().nativeSave || !_document->needsSave()) return;
     __weak MusicWindowController *weakSelf = self;
     _autoSaveTimer = [NSTimer scheduledTimerWithTimeInterval:2 repeats:NO block:^(NSTimer *) { [weakSelf flushAutoSave]; }];
 }
@@ -253,7 +310,7 @@ NSURL *FCRecoveryDirectory(void) {
 - (BOOL)flushAutoSave {
     [_autoSaveTimer invalidate]; _autoSaveTimer = nil;
     if (!_document || !_document->capabilities().nativeSave || !_document->needsSave()) return YES;
-    if (_saving) return NO;
+    if (_saving || _printing) return NO;
     _saving = YES;
     BOOL success;
     if (_document->nativePath().empty()) {
@@ -344,6 +401,7 @@ NSURL *FCRecoveryDirectory(void) {
         item.title = label ? FCText(undo ? TextId::MenuUndoAction : TextId::MenuRedoAction, {label->text()}) : FCText(undo ? TextId::MenuUndo : TextId::MenuRedo);
         return label.has_value();
     }
+    if (item.action == @selector(printDocument:) || item.action == @selector(pageSetup:)) return !_printing && !_saving;
     if (item.action == @selector(saveDocument:) || item.action == @selector(saveDocumentAs:)) return _document->capabilities().nativeSave && !_saving;
     return YES;
 }
@@ -370,6 +428,7 @@ NSURL *FCRecoveryDirectory(void) {
     (void)notification;
     [_autoSaveTimer invalidate]; _autoSaveTimer = nil;
     [self removeRecovery];
+    if(_printCancel)_printCancel->store(true);
     if(_generation)++*_generation;
     if(_scrollObserver)[NSNotificationCenter.defaultCenter removeObserver:_scrollObserver];_scrollObserver=nil;
     [_scoreView showMessage:@""];
@@ -379,6 +438,7 @@ NSURL *FCRecoveryDirectory(void) {
     _history.reset(); _document.reset();
 }
 - (void)dealloc {
+    if(_printCancel)_printCancel->store(true);
     if(_generation)++*_generation;
     if(_scrollObserver)[NSNotificationCenter.defaultCenter removeObserver:_scrollObserver];
     [_autoSaveTimer invalidate];

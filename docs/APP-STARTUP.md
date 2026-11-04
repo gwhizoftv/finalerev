@@ -18,7 +18,8 @@ Undo/Redo, native Save/Save As, automatic saving and recovery. [Stage 5A](LAYOUT
 adds the current-model score/part view, scrolling, zoom, fit and persistent
 coverage diagnostics. Install Bravura in Font Book before viewing music; missing
 notation fonts produce a visible failed view. No fonts are bundled. Interactive
-note entry, printing/PDF and playback remain future work.
+note entry and playback remain future work. Native print/PDF uses the current
+score/part snapshot; see [PRINTING](PRINTING.md).
 
 ## Source boundaries
 
@@ -497,3 +498,16 @@ The production layout contracts, font prerequisites, focused `layout-core` group
 native test/evidence commands and measured acceptance gaps are recorded in
 [LAYOUT.md](LAYOUT.md) and [the evidence index](layout/evidence.json). Historical
 startup screenshots above describe their original revisions.
+
+## Stage 5C print lifecycle
+
+File > Print (`printDocument:`) routes to MusicWindowController even while a
+text field owns focus. It captures one current projection and builds an owned
+job on its existing queue, using cancellation independent of screen publication.
+Page Setup and successful printing retain only per-window ephemeral preferences.
+The shared ScoreDrawing painter serves MusView and the native print view.
+
+[PRINTING](PRINTING.md) gives the focused layout-core/mac-editing commands and
+`--print-evidence INPUT OUTPUT_DIRECTORY PART` acceptance mode. The headless CI
+filter is `document-core|document-export|editing-core|layout-core|native-toolchain`;
+native desktop and physical-printer acceptance are separate.

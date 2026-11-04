@@ -155,7 +155,12 @@ std::vector<SystemLayout> arrangeSystems(Build& b, const ScoreView& view) {
         result.push_back(std::move(system));
         if(spec && view.measures[next-1].id==spec->last) ++specIndex;
     }
-    if(!view.pages.empty()) ensurePage(view.pages.size()-1);
+    // Keep explicitly blank imported sheets; unused nonblank records do not
+    // extend the shared screen/print pagination beyond the last occupied page.
+    // Keep the original page index of an intentional blank (page text and
+    // parity use it); discard only the unused nonblank suffix after that page.
+    for(std::size_t i=b.out.pages.size();i<view.pages.size();++i)
+        if(view.pages[i].blank)ensurePage(i);
     return result;
 }
 void drawSystem(Build& b,const ScoreView& view,const SystemLayout& s,std::size_t index,Connections& connections) {
