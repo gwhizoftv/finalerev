@@ -117,12 +117,48 @@ static std::shared_ptr<const FCPrintJob> prepareNativePrint(MusicWindowControlle
     auto deadline=[NSDate dateWithTimeIntervalSinceNow:8];while(!done&&deadline.timeIntervalSinceNow>0)pumpEvents(.01);
     if(!done||!job)throw std::runtime_error(failure?failure.UTF8String:"Print job timed out");return job;
 }
+// Exercise the private production view's last-line refusal without a test hook
+// in the shipping API or an actual printer queue.
+@interface NSView (FCPrintFailureRegression)
+- (instancetype)initWithJob:(std::shared_ptr<const FCPrintJob>)job;
+- (NSString*)outputError;
+@end
 static void nativePrintTests(const fs::path& root) {
     auto doc=MusicDocument::create("Print acceptance");
     MusicWindowController* owner=[[MusicWindowController alloc] initWithDocument:doc recoveryDirectory:url(root/"print-recovery")];
     auto original=prepareNativePrint(owner);NSString* error=nil;auto info=FCPrintInfoForJob(*original);
     require(FCWriteScorePDF(original,info,url(root/"new.pdf"),&error),error?error.UTF8String:"New PDF failed");
     comparePrintPage(root/"new.pdf",0,*original,info);
+    NSSize sharedPaper=NSPrintInfo.sharedPrintInfo.paperSize;
+    auto setup=FCPrintInfoForPaper(NSMakeSize(842,595));
+    require(std::abs(setup.paperSize.width-842)<.5&&std::abs(setup.paperSize.height-595)<.5&&setup.orientation==NSPaperOrientationLandscape,
+        "Initial Page Setup lost the score's oriented paper");
+    auto acceptedSetup=FCPrintInfoForJob(*original,setup);
+    require(NSEqualSizes(acceptedSetup.paperSize,setup.paperSize)&&NSEqualSizes(NSPrintInfo.sharedPrintInfo.paperSize,sharedPaper),
+        "Accepted Page Setup was reset or changed shared printer defaults");
+    // The first page clips at Actual size, but the selected second page fits.
+    auto mixed=std::make_shared<FCPrintJob>(*original);
+    auto pages=std::make_shared<layout::DisplayList>(*original->display);
+    auto second=pages->pages.front();second.number=2;second.first=pages->primitives.size();
+    auto repeated=pages->primitives;for(auto& p:repeated)p.page=1;
+    pages->primitives.insert(pages->primitives.end(),repeated.begin(),repeated.end());
+    pages->pages.front().bounds={0,0,4000,4000};pages->pages.push_back(second);mixed->display=pages;
+    NSPrintInfo* selected=[info copy];selected.dictionary[@"FCPrintActual"]=@YES;
+    require(!layout::planPrint(*mixed->display,FCPrintSettings(selected,true)),"Mixed fixture must clip the unselected page");
+    selected.dictionary[NSPrintAllPages]=@NO;selected.dictionary[NSPrintFirstPage]=@2;selected.dictionary[NSPrintLastPage]=@2;
+    auto selectedPlan=layout::planPrint(*mixed->display,FCPrintSettings(selected,true));
+    require(selectedPlan&&selectedPlan->pages.size()==1&&selectedPlan->pages[0].sourcePage==1,"Planner rejected a fitting selected page");
+    require(FCWriteScorePDF(mixed,selected,url(root/"selected-actual.pdf"),&error),"Actual-size sub-range PDF failed");
+    comparePrintPage(root/"selected-actual.pdf",0,*mixed,selected);
+    NSPrintInfo* rejected=[selected copy];rejected.dictionary[NSPrintAllPages]=@YES;
+    rejected.jobDisposition=NSPrintSaveJob;rejected.dictionary[NSPrintJobSavingURL]=url(root/"rejected-view.pdf");
+    NSView* invalidView=[[(id)NSClassFromString(@"FCPrintView") alloc] initWithJob:mixed];
+    auto invalidOperation=[NSPrintOperation printOperationWithView:invalidView printInfo:rejected];
+    invalidOperation.showsPrintPanel=NO;invalidOperation.showsProgressPanel=NO;
+    BOOL invalidRan=[invalidOperation runOperation];
+    require(!invalidRan&&[invalidView outputError]!=nil,"Invalid print view reported success");
+    auto invalidPDF=CGPDFDocumentCreateWithURL((__bridge CFURLRef)url(root/"rejected-view.pdf"));
+    require(!invalidPDF,"Invalid print view emitted a PDF containing error prose or blank sheets");
     const MusicalContext c{0,1,1,1,1};
     take([owner executeCommand:take(editing::NoteEntry::insertNote(*doc,{c,{0,1},{}},{0,0},{1024,0}))]);
     auto first=prepareNativePrint(owner);auto note=take(doc->entries(c))[0].notes[0].handle;

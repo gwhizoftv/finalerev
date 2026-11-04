@@ -311,5 +311,178 @@
     },
     "result": "pass: opened final score.pdf, showed Page 1 of 2 and both complete pages with readable title, staves, notes, rests and ties; closed the test PDF without editing it",
     "date": "2026-11-04"
+  },
+  "evidenceScope": "Top-level sources and acceptance records describe implementation 9b6e27416b6c568d8e9b312ed6c2d7a72dc00ec6 (repositoryChecks names its tested product ancestor). The revision object below records fresh checks and source hashes; historical observations are not asserted as rerun.",
+  "revision": {
+    "round": 1,
+    "actionId": "2971eaef-9548-469c-a4a8-4a2f08c6ea99",
+    "basedOn": "9b6e27416b6c568d8e9b312ed6c2d7a72dc00ec6",
+    "productPinAuthority": ".signals/issue-70/revision-ready-codex-round-1.json:revisedBranchHead",
+    "reviewPins": {
+      "claude": "812b0c1c5eac7a717203d9ca899d3c5338a4fdbd",
+      "antigravity": "1e5ee57b921560356048c97dccbe0ff27c5b5e78",
+      "muse": "d9943fd902455a72b067c81b6293cda9d0150081",
+      "codex": "e037d869016656df4b328edee20dfcac8b1f7f46"
+    },
+    "sources": [
+      {
+        "path": "app/layout/PrintLayout.h",
+        "sha256": "fe866368e4365636d84d9803794ba26eb3d163655e6847769a944db9f7e84aff"
+      },
+      {
+        "path": "app/layout/PrintLayout.cpp",
+        "sha256": "f6754bf6de496b640cc3f07bd90c50166cce2e02dfda22c7caf62f06214f4ec5"
+      },
+      {
+        "path": "app/layout/SystemLayout.cpp",
+        "sha256": "449f2be3ef3ab5505a7079cbe008359b08cfe3834a7679bd2f43ac49263ec7bc"
+      },
+      {
+        "path": "app/macos/ScoreDrawing.h",
+        "sha256": "78e7d93cfebe57d091606ae5cf5305f162de22e5e221129454b5693bea4b7320"
+      },
+      {
+        "path": "app/macos/ScoreDrawing.mm",
+        "sha256": "d36bbca56802b8a0a05a0cb1e401828bad243b5245bc98c95091d21e393700cd"
+      },
+      {
+        "path": "app/macos/ScorePrinting.h",
+        "sha256": "c58f7b1b730985355aaedc48cc1c5cac3088682dd0dc28b4caf6222e9e6eaf44"
+      },
+      {
+        "path": "app/macos/ScorePrinting.mm",
+        "sha256": "66c1b32dd89e2f37673edbda00af394857d806da2be85340dd6db08650560a20"
+      },
+      {
+        "path": "app/macos/MusView.mm",
+        "sha256": "4f4bcf551e5d94ccec1e027b6c432ce461119a1cea62f8be3aa32b4b083a974c"
+      },
+      {
+        "path": "app/macos/MusicWindowController.h",
+        "sha256": "e50f112803b9bea4ccdb7a54326b1a23d828c5aa186ed92ab70ed18a70e74413"
+      },
+      {
+        "path": "app/macos/MusicWindowController.mm",
+        "sha256": "6e308c72bc18436164dc015d08564456e45633898b11f78d80764c967d01adc2"
+      },
+      {
+        "path": "app/macos/ApplicationMenus.mm",
+        "sha256": "482b2381f4baae5297b4a8a44f226099d8771ba13cfdbc6e855b2b1bdc8aaef5"
+      },
+      {
+        "path": "tests/MusicDocumentTests.cpp",
+        "sha256": "dae5ffd0055b0a6f9a8307c5d929a3afcdd4d0e48e115ac1d1e23ad4fd0e44b9"
+      },
+      {
+        "path": "tests/MacEditingTests.mm",
+        "sha256": "ef3ab0be4f6bad6b855b9386e848ac4cf972f6e9f4bb4db5512eac27ab56a6b5"
+      },
+      {
+        "path": "app/localization/Localization.h",
+        "sha256": "ff746c2cfac6d0e5a92bab7bca4065a471222ced955b91079f33a30732d06c23"
+      },
+      {
+        "path": "app/localization/resources/root.txt",
+        "sha256": "557b1d6022a929e05d42797aa5813e97d62aee7c20b56192e945e93bde2e7349"
+      },
+      {
+        "path": "app/localization/resources/es.txt",
+        "sha256": "0deacd107120e8a2f1afa3e45c8906259c635d49ad2dad9646bbcbc21405c78b"
+      },
+      {
+        "path": "app/localization/resources/it.txt",
+        "sha256": "e37f3dd93ac056434bd1feebc1c5af87783133ca7b7bbe054ad68400a758c3e8"
+      }
+    ],
+    "dispositions": [
+      {
+        "finding": "claude C1",
+        "result": "fixed",
+        "details": "Page Setup and Print reuse FCPrintInfoForPaper; first Page Setup reads the active score/part first page before initializing per-window preferences. Native regression allows AppKit standard-A4 normalization (under 0.5pt); live Page Setup-first acceptance confirms A4 Landscape persists."
+      },
+      {
+        "finding": "claude C2; antigravity codex finding 4",
+        "result": "fixed",
+        "details": "Pagination and drawing validate the selected range, set NSPrintCancelJob on failure, and return the error through session/programmatic completion without drawing prose. Explicit full pagination avoids AppKit fallback pagination and its empty-range alert. Regression directly invokes the private production view and requires failed operation with no PDF; native invalid Save rejects outside the paper canvas."
+      },
+      {
+        "finding": "antigravity codex finding 1",
+        "result": "native consumer fixed; portable claim not reproduced",
+        "details": "The cited portable width/height clipping code does not exist at the bound pin: PrintLayout.cpp checks placed ink only inside the selected range. The native draw consumer did replan all pages, so a valid Actual-size sub-range could produce error prose. It now uses selected settings and maps by original sourcePage; portable and native two-page regressions reject All but accept and raster-check page 2 alone."
+      },
+      {
+        "finding": "antigravity codex finding 2",
+        "result": "policy retained",
+        "details": "A Line/Text-only synthetic list does not establish meaningful music under the selected strict preflight policy. Valid New scores contain musical clef/rest glyphs and already pass. Added a focused negative regression preserving this gate, consistent with muse finding 3."
+      },
+      {
+        "finding": "antigravity codex finding 3",
+        "result": "source-index policy retained",
+        "details": "An explicit blank page 3 after unused page 2 must retain its page index and parity in screen and print. Existing ensurePage preserves the intervening slot; trimming trailing unused nonblank records still works. No SystemLayout change; added selection of page 3 expecting sourcePage 2. Claude T1 and muse comparison recognize this trade-off, and the comparison probe found antigravity also retains three pages."
+      },
+      {
+        "finding": "muse finding 5",
+        "result": "fresh live evidence; platform limit retained",
+        "details": "Current revision exercised native PDF save, invalid acceptance and replacement of a protected hard-link destination. The protected score and alias remained byte-identical. Alternate delayed NSPDFPanel flow and other macOS versions remain unobserved; no claim of those routes passing."
+      },
+      {
+        "finding": "codex comparison",
+        "result": "selected-base findings covered",
+        "details": "The codex comparison raised no additional defect against the selected codex base; findings against other implementations are not imported into this revision."
+      }
+    ],
+    "focusedChecks": {
+      "receipt": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-revision-1/focused-checks.json",
+        "sha256": "f123483d90f0ac23abecfc0319cce1569a68d6a0d694dbde90351bdeecefcc15"
+      },
+      "result": "document-core and layout-core passed; final mac-editing passed (native-tests-3, 4.13s). Earlier A4 tolerance failure and empty-range modal hang are retained in the receipt, with the latter terminated after sampling. Both were corrected before final native pass.",
+      "finalNativeLog": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-revision-1/native-tests-3.log",
+        "sha256": "326ad8d29c00888bee96a4c37ab198a295032bf68f243d433470fbdd70f4a9ec"
+      }
+    },
+    "nativeEvidence": {
+      "receipt": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-revision-1/native-commands.json",
+        "sha256": "b1ba0a2bed9055da5ec3dc8880ccacdd6c8ee17a39608eca858f82a42dfc7ef4"
+      },
+      "result": "All six regenerated production PDF cases passed shared-painter ink comparison, MediaBox/count and last-page checks where applicable. Independent pdfinfo, pdffonts and pdfimages commands exited 0.",
+      "reports": [
+        {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-revision-1/native/atlas/printing.json",
+          "sha256": "45208252154688b657002f6d540199d8a2976899d7502ad45596687f9dabc3c0"
+        },
+        {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-revision-1/native/new/printing.json",
+          "sha256": "f719bcee8d14d66c89a4b17d7711da61c751b691eeb1ead56b68c8439003dca6"
+        },
+        {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-revision-1/native/part1/printing.json",
+          "sha256": "8cca61066e6a925d07aabc24110a4aae0344dfd8a348e8066957c51312e205b2"
+        },
+        {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-revision-1/native/part2/printing.json",
+          "sha256": "b83eaf4882e27915e88228299b0bde1d5749af669064ea882e0df14e9ad75dda"
+        },
+        {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-revision-1/native/reopened/printing.json",
+          "sha256": "22c36e732c553062fe9e94a010f95cfd04d84ec11685d1a01dd7fc479ba62317"
+        },
+        {
+          "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-revision-1/native/transposed/printing.json",
+          "sha256": "a6e72fbee9691945243782fb866eb915ca55bee10351b7bbd409669c6779b631"
+        }
+      ]
+    },
+    "liveNativePanels": {
+      "receipt": {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-revision-1/live-panels.json",
+        "sha256": "68241f9491673137cf230d570669792511e00e61606e09a1b2a63f8a5b1edb9b"
+      },
+      "result": "A4 landscape first-use Page Setup, invalid-to-valid preview recovery, valid PDF save, invalid acceptance rejection, and protected hard-link Replace rejection passed."
+    },
+    "notRun": "Top-level notRun limitations continue to apply. No physical printer, Windows, direct Finale-print comparison or alternate delayed PDF panel flow was exercised.",
+    "verificationOwnership": "Local focused checks and evidence only at this point. Mandatory checks belong to hooks and final acceptance belongs to the coordinator."
   }
 }

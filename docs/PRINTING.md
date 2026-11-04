@@ -5,6 +5,8 @@ selected score or linked part, named in the print accessory and job title. The
 native dialog supplies preview, paper, orientation and inclusive page range.
 Use its **PDF > Save as PDF** control to save a score PDF. File > Page Setup
 (Shift-Command-P) changes the window's paper preferences.
+The first Page Setup or Print starts with the active score/part's first page
+size and orientation; accepting Page Setup retains that choice for Print.
 
 The accessory offers four output margins in points (72 points per inch) and two
 policies. **Fit** uniformly shrinks the complete logical score page into the
@@ -14,7 +16,9 @@ settings that clip ink. Blank source margins may extend outside the imageable
 area. Paper/orientation changes place existing logical pages on sheets; they do
 not re-engrave or reflow music. Imported page and system scaling are already in
 the layout. One logical page per sheet is supported; driver imposition and
-selection-only jobs are rejected. Use All or a contiguous page range.
+selection-only jobs are rejected. Use All or a contiguous page range. Clipping
+on an unselected page does not prevent printing a fitting selected page at
+Actual size.
 
 Settings belong to that open window. Cancellation/failure discards the working
 copy. Success retains geometry preferences but resets ranges, destinations and
@@ -77,6 +81,9 @@ it does not subclass NSPrintOperation or inspect private controls. The print
 panel adapter checks final geometry before forwarding acceptance and handles a
 Save URL already returned by the panel. The PDF-panel adapter handles the
 separate later destination callback when the operation did not yet have a URL.
+Pagination and drawing also revalidate the selected range. Invalid plans cancel
+output and report an error through the session; error prose is never drawn on a
+score sheet. The accessory summary displays invalid settings during preview.
 
 Both routes validate the destination against captured sourcePath, importedPath
 and nativePath using canonical paths and existing-file equivalence. Symlink
@@ -103,6 +110,9 @@ against the shared painter, checks edit/undo/redo/native reopening and immutable
 capture, and verifies protected paths, collisions, invalid ranges, missing
 parents, cleanup and owner closure. Its ordinary field-editor test verifies that
 `printDocument:` routes to the correct music controller.
+It also checks initial landscape Page Setup preferences, a fitting Actual-size
+sub-range whose unselected page clips, and a direct invalid print-view operation
+that must produce neither a PDF nor a successful result.
 
 ```sh
 cmake --build --preset debug --target finalerev-document-tests --parallel 2

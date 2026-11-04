@@ -1153,6 +1153,15 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     trailing.pages.back().blank=true;auto intentional=PageLayout::build(trailing,metrics);
     require(intentional->pages.size()==3&&intentional->pages.back().count==0,"Explicit blank page lost or unused page fabricated");
     require(ly::planPrint(*intentional,{})->pages.size()==3,"Print dropped intentional blank page");
+    sheet={};sheet.range={{3,3}};
+    require(ly::planPrint(*intentional,sheet)->pages.front().sourcePage==2,"Selecting an intentional blank page lost its source index");
+    auto mixed=*blank;auto secondPage=mixed.pages.front();secondPage.number=2;secondPage.first=mixed.primitives.size();
+    auto repeated=mixed.primitives;for(auto& p:repeated)p.page=1;
+    mixed.primitives.insert(mixed.primitives.end(),repeated.begin(),repeated.end());mixed.pages.push_back(secondPage);
+    mixed.pages.front().bounds={0,0,4000,4000};sheet={};sheet.scale=ly::PrintScale::Actual;
+    require(!ly::planPrint(mixed,sheet),"Mixed-page fixture must clip at Actual size");sheet.range={{2,2}};
+    auto selected=ly::planPrint(mixed,sheet);
+    require(selected&&selected->pages.size()==1&&selected->pages[0].sourcePage==1,"Unselected clipping blocked a fitting page range");
     for(auto code:{localization::TextId::LayoutMissingGlyph,localization::TextId::LayoutOmitted,localization::TextId::LayoutLegacyCoverage,localization::TextId::LayoutMoreDiagnostics}) {
         auto bad=*blank;bad.outcome=ly::Outcome::Partial;bad.diagnostics.push_back({code});require(!ly::planPrint(bad,{}),"Unsupported partial print accepted");
     }
@@ -1166,6 +1175,8 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     invalidPrint=*blank;invalidPrint.pages[0].count=invalidPrint.primitives.size()+1;require(!ly::planPrint(invalidPrint,{}),"Invalid page slice accepted");
     invalidPrint=*blank;for(auto& primitive:invalidPrint.primitives)if(auto g=std::get_if<ly::MusicGlyph>(&primitive.drawing))g->glyph=0;
     require(!ly::planPrint(invalidPrint,{}),"Missing music glyph accepted");
+    invalidPrint=*blank;std::erase_if(invalidPrint.primitives,[](const auto& p){return std::holds_alternative<ly::MusicGlyph>(p.drawing);});
+    invalidPrint.pages[0].count=invalidPrint.primitives.size();require(!ly::planPrint(invalidPrint,{}),"Staff lines and text alone claimed meaningful music");
     invalidPrint=*blank;
     for(auto& primitive:invalidPrint.primitives)if(auto text=std::get_if<ly::Text>(&primitive.drawing))
         for(auto& run:text->shaped.runs)for(auto& glyph:run.glyphs)glyph.glyph=0;

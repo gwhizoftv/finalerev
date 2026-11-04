@@ -111,8 +111,12 @@ PrintSettings FCPrintSettings(NSPrintInfo* info,bool selectedRange) {
     return s;
 }
 NSPrintInfo* FCPrintInfoForJob(const FCPrintJob& job,NSPrintInfo* preferences) {
+    const auto& p=job.display->pages.front().bounds;
+    return FCPrintInfoForPaper(NSMakeSize(p.width/4,p.height/4),preferences);
+}
+NSPrintInfo* FCPrintInfoForPaper(NSSize paper,NSPrintInfo* preferences) {
     NSPrintInfo* info=[preferences?:NSPrintInfo.sharedPrintInfo copy];
-    if(!preferences){const auto& p=job.display->pages.front().bounds;info.paperSize=NSMakeSize(p.width/4,p.height/4);}
+    if(!preferences){info.orientation=paper.width>paper.height?NSPaperOrientationLandscape:NSPaperOrientationPortrait;info.paperSize=paper;}
     normalize(info);info.jobDisposition=NSPrintSpoolJob;
     [info.dictionary removeObjectForKey:NSPrintJobSavingURL];
     [info.dictionary removeObjectForKey:NSPrintJobSavingFileNameExtensionHidden];
@@ -126,11 +130,35 @@ NSPrintInfo* FCPrintInfoForJob(const FCPrintJob& job,NSPrintInfo* preferences) {
 
 @interface FCPrintView : NSView
 - (instancetype)initWithJob:(std::shared_ptr<const FCPrintJob>)job;
+- (NSString*)outputError;
 @end
-@implementation FCPrintView {std::shared_ptr<const FCPrintJob> _job;}
+@implementation FCPrintView {
+    std::shared_ptr<const FCPrintJob> _job;
+    NSString* _outputError;
+    NSPrintJobDispositionValue _blockedDisposition;
+}
 - (instancetype)initWithJob:(std::shared_ptr<const FCPrintJob>)job {if((self=[super initWithFrame:NSMakeRect(0,0,612,792)]))_job=std::move(job);return self;}
 - (BOOL)isFlipped{return YES;}
+- (NSString*)outputError{return _outputError;}
+- (PrintResult)currentPlan {
+    auto info=NSPrintOperation.currentOperation.printInfo;
+    auto plan=planPrint(*_job->display,FCPrintSettings(info,true));
+    if(!plan) {
+        _outputError=errorText(plan.error());
+        if(![info.jobDisposition isEqual:NSPrintCancelJob])_blockedDisposition=info.jobDisposition;
+        info.jobDisposition=NSPrintCancelJob;
+    } else {
+        _outputError=nil;
+        if(_blockedDisposition&&[info.jobDisposition isEqual:NSPrintCancelJob])info.jobDisposition=_blockedDisposition;
+        _blockedDisposition=nil;
+    }
+    return plan;
+}
 - (BOOL)knowsPageRange:(NSRangePointer)range {
+    // Keep explicit pagination even when cancelling; an empty range triggers
+    // AppKit's modal "nothing to print" alert before it honors cancellation.
+    *range=NSMakeRange(1,_job->display->pages.size());
+    if(![self currentPlan])return YES;
     auto s=FCPrintSettings(NSPrintOperation.currentOperation.printInfo);
     [self setFrameSize:NSMakeSize(s.width,s.height*_job->display->pages.size())];
     *range=NSMakeRange(1,_job->display->pages.size());return YES;
@@ -142,12 +170,14 @@ NSPrintInfo* FCPrintInfoForJob(const FCPrintJob& job,NSPrintInfo* preferences) {
 }
 - (NSPoint)locationOfPrintRect:(NSRect)rect {(void)rect;return NSZeroPoint;}
 - (void)drawRect:(NSRect)dirty {
+    (void)dirty;
     auto op=NSPrintOperation.currentOperation;auto s=FCPrintSettings(op.printInfo);
-    auto plan=planPrint(*_job->display,s);
-    if(!plan){[errorText(plan.error()) drawInRect:NSInsetRect(dirty,24,24) withAttributes:@{NSFontAttributeName:[NSFont systemFontOfSize:12]}];return;}
+    auto plan=[self currentPlan];if(!plan)return;
     NSInteger page=op.currentPage-1;
-    if(page<0||std::size_t(page)>=plan->pages.size())return;
-    auto p=plan->pages[page];CGContextRef c=NSGraphicsContext.currentContext.CGContext;
+    if(page<0)return;
+    auto placement=std::find_if(plan->pages.begin(),plan->pages.end(),[page](const auto& p){return p.sourcePage==std::size_t(page);});
+    if(placement==plan->pages.end())return;
+    auto p=*placement;CGContextRef c=NSGraphicsContext.currentContext.CGContext;
     CGContextSaveGState(c);CGContextTranslateCTM(c,0,page*s.height);
     CGContextClipToRect(c,CGRectMake(p.clip.x,p.clip.y,p.clip.width,p.clip.height));
     CGContextTranslateCTM(c,p.translation.x,p.translation.y);CGContextScaleCTM(c,p.pointsPerEvpu,p.pointsPerEvpu);
@@ -165,6 +195,7 @@ NSPrintInfo* FCPrintInfoForJob(const FCPrintJob& job,NSPrintInfo* preferences) {
 }
 + (NSSet*)keyPathsForValuesAffectingLocalizedSummaryItems {
     NSMutableSet* paths=[NSMutableSet setWithArray:@[@"representedObject.paperSize",@"representedObject.orientation",@"representedObject.dictionary.FCPrintActual"]];
+    for(NSString* key in @[NSPrintAllPages,NSPrintFirstPage,NSPrintLastPage])[paths addObject:[@"representedObject.dictionary." stringByAppendingString:key]];
     for(NSString* key in marginKeys())[paths addObject:[@"representedObject.dictionary." stringByAppendingString:key]];return paths;
 }
 - (void)loadView {
@@ -187,15 +218,14 @@ NSPrintInfo* FCPrintInfoForJob(const FCPrintJob& job,NSPrintInfo* preferences) {
 - (NSArray*)localizedSummaryItems {
     NSString* summary=self.target;
     if(self.representedObject) {
-        auto plan=planPrint(*_job->display,FCPrintSettings(self.representedObject));
+        auto plan=planPrint(*_job->display,FCPrintSettings(self.representedObject,true));
         NSString* scale=plan?FCText(TextId::PrintPercent,{plan->pages.front().pointsPerEvpu*400}):errorText(plan.error());
         summary=[summary stringByAppendingFormat:@" — %@",scale];
     }
     return @[@{NSPrintPanelAccessorySummaryItemNameKey:FCText(TextId::PrintSettings),NSPrintPanelAccessorySummaryItemDescriptionKey:summary}];
 }
 - (NSSet*)keyPathsForValuesAffectingPreview {
-    NSMutableSet* paths=[NSMutableSet setWithArray:@[@"representedObject.paperSize",@"representedObject.orientation",@"representedObject.dictionary.FCPrintActual"]];
-    for(NSString* key in marginKeys())[paths addObject:[@"representedObject.dictionary." stringByAppendingString:key]];return paths;
+    return [FCPrintAccessory keyPathsForValuesAffectingLocalizedSummaryItems];
 }
 @end
 
@@ -264,7 +294,8 @@ NSPrintInfo* FCPrintInfoForJob(const FCPrintJob& job,NSPrintInfo* preferences) {
 - (void)runForWindow:(NSWindow*)window completion:(void (^)(BOOL,NSPrintInfo*,NSString*))completion {
     _completion=[completion copy];_keepAlive=self;
     if(NSPrintOperation.currentOperation){_error=FCText(TextId::EditBusy);[self finish:NO];return;}
-    auto preliminary=planPrint(*_job->display,FCPrintSettings(_preferences));
+    // Notices concern the captured music; the panel can repair invalid saved geometry.
+    auto preliminary=planPrint(*_job->display,{});
     if(!preliminary){_error=errorText(preliminary.error());[self finish:NO];return;}
     if(!preliminary->warnings.empty()) {
         NSAlert* warning=[NSAlert new];warning.messageText=FCText(TextId::PrintWarning);std::string details;
@@ -295,6 +326,8 @@ NSPrintInfo* FCPrintInfoForJob(const FCPrintJob& job,NSPrintInfo* preferences) {
 }
 - (void)operation:(NSPrintOperation*)operation success:(BOOL)success context:(void*)context {
     (void)context;
+    NSString* drawingError=[(FCPrintView*)operation.view outputError];
+    if(drawingError){_error=drawingError;success=NO;}
     if(success&&[operation.printInfo.jobDisposition isEqual:NSPrintSaveJob]) {
         auto plan=planPrint(*_job->display,FCPrintSettings(operation.printInfo,true));
         NSString* failure=nil;success=plan&&_pdf.publish(*plan,&failure);if(failure)_error=failure;
@@ -325,7 +358,9 @@ BOOL FCWriteScorePDF(std::shared_ptr<const FCPrintJob> job,NSPrintInfo* info,NSU
             auto operation=[NSPrintOperation printOperationWithView:[[FCPrintView alloc] initWithJob:job] printInfo:settings];
             operation.showsPrintPanel=NO;operation.showsProgressPanel=NO;operation.canSpawnSeparateThread=NO;
             success=[operation runOperation];
-            if(success)success=pdf.publish(*plan,error);
+            NSString* drawingError=[(FCPrintView*)operation.view outputError];
+            if(drawingError){*error=drawingError;success=NO;}
+            else if(success)success=pdf.publish(*plan,error);
             else *error=FCText(TextId::PrintFailure,{"AppKit"});
         }@catch(NSException* exception){*error=exception.reason;}
     }

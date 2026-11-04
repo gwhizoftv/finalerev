@@ -281,8 +281,11 @@ NSURL *FCRecoveryDirectory(void) {
 }
 - (void)pageSetup:(id)sender {
     (void)sender;if(!_document||_printing||_saving)return;
+    auto projection=_document->snapshot().scoreView(_part);
+    if(!projection){[self finishPrinting:nil error:FCStringWithUTF8(projection.error().message())];return;}
+    const auto& view=**projection;const auto& page=view.pages.empty()?view.defaults:view.pages.front();
     _printing=YES;[_autoSaveTimer invalidate];_autoSaveTimer=nil;
-    NSPrintInfo* info=[_printInfo?:NSPrintInfo.sharedPrintInfo copy];
+    NSPrintInfo* info=FCPrintInfoForPaper(NSMakeSize(page.width/4,page.height/4),_printInfo);
     __weak MusicWindowController* weak=self;
     [[NSPageLayout pageLayout] beginSheetUsingPrintInfo:info onWindow:self.window completionHandler:^(NSPageLayoutResult result){
         MusicWindowController* owner=weak;if(owner&&owner->_document)[owner finishPrinting:result==NSModalResponseOK?info:nil error:nil];
