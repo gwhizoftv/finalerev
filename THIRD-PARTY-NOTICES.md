@@ -165,3 +165,19 @@ comparison remain subject to their supplying product licence and are not
 redistributed. Versions and file hashes actually used are in
 [the layout evidence](docs/layout/evidence.json). Existing smufl_mapping notices
 and its pinned dependency licence continue to apply.
+
+## Generated score PDFs (Stage 5C)
+
+Printing retains the same installed Core Text faces used for measurement and
+draws their glyph IDs through Core Graphics. Local output inspected with Poppler
+26.04.0 contains subset-embedded Bravura (Type 1C) and Helvetica (TrueType);
+`pdfimages -list` found no raster score images in the recorded PDFs. This is an
+observation of those outputs, not a guarantee about every installed fallback
+font. Exact versions and file hashes are recorded in the external reports linked
+from [print evidence](docs/printing/evidence.json).
+
+Bravura's SIL OFL 1.1 permits embedding in documents; the
+[official OFL FAQ](https://openfontlicense.org/ofl-faq/) distinguishes documents
+from redistribution of font software. Helvetica and other system/fallback faces
+retain their supplying platform/font licences; this project grants no additional
+rights to them. No font files are added to the application or repository.

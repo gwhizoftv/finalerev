@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "issue": 70,
+  "selectedPlan": "ea7a703bd1a9572c4b2d3af0f0d28404b54f8f3e",
+  "scopeHash": "a402bf4cb0a531881ab98e02c3f3a7f414fb77cc1b62c01f7816e94f6f80bb28",
+  "productPinAuthority": ".signals/issue-70/implementation-ready-codex.json:implementationCommitSha",
+  "host": "ProductName:\t\tmacOS\nProductVersion:\t\t26.4.1\nBuildVersion:\t\t25E253",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+  "sources": [
+    {
+      "path": "app/layout/PrintLayout.h",
+      "sha256": "fe866368e4365636d84d9803794ba26eb3d163655e6847769a944db9f7e84aff"
+    },
+    {
+      "path": "app/layout/PrintLayout.cpp",
+      "sha256": "f6754bf6de496b640cc3f07bd90c50166cce2e02dfda22c7caf62f06214f4ec5"
+    },
+    {
+      "path": "app/layout/SystemLayout.cpp",
+      "sha256": "449f2be3ef3ab5505a7079cbe008359b08cfe3834a7679bd2f43ac49263ec7bc"
+    },
+    {
+      "path": "app/macos/ScoreDrawing.h",
+      "sha256": "78e7d93cfebe57d091606ae5cf5305f162de22e5e221129454b5693bea4b7320"
+    },
+    {
+      "path": "app/macos/ScoreDrawing.mm",
+      "sha256": "d36bbca56802b8a0a05a0cb1e401828bad243b5245bc98c95091d21e393700cd"
+    },
+    {
+      "path": "app/macos/ScorePrinting.h",
+      "sha256": "cf7e7f294696f0f09c34fc24fd5c244dca614d5ca398c4e750b8b069839ca212"
+    },
+    {
+      "path": "app/macos/ScorePrinting.mm",
+      "sha256": "5329eff26e1b74ed5624687253efa10a7ff79709a61ddd94474d231b78d22dac"
+    },
+    {
+      "path": "app/macos/MusView.mm",
+      "sha256": "4f4bcf551e5d94ccec1e027b6c432ce461119a1cea62f8be3aa32b4b083a974c"
+    },
+    {
+      "path": "app/macos/MusicWindowController.h",
+      "sha256": "e50f112803b9bea4ccdb7a54326b1a23d828c5aa186ed92ab70ed18a70e74413"
+    },
+    {
+      "path": "app/macos/MusicWindowController.mm",
+      "sha256": "59a9bf7ffa06df19904035a5c8e07d511ccf3fca48703514cf5437a1c8343fe3"
+    },
+    {
+      "path": "app/macos/ApplicationMenus.mm",
+      "sha256": "482b2381f4baae5297b4a8a44f226099d8771ba13cfdbc6e855b2b1bdc8aaef5"
+    },
+    {
+      "path": "tests/MusicDocumentTests.cpp",
+      "sha256": "9af36f4b676aaaed0dabab86828b9d1a01678a42af71e06d2abb0304409dc530"
+    },
+    {
+      "path": "tests/MacEditingTests.mm",
+      "sha256": "1f3ff8f2c3bb40278a59f2ebd0491a35c6080970396b14be85a0db9303f93cd2"
+    },
+    {
+      "path": "app/localization/Localization.h",
+      "sha256": "ff746c2cfac6d0e5a92bab7bca4065a471222ced955b91079f33a30732d06c23"
+    },
+    {
+      "path": "app/localization/resources/root.txt",
+      "sha256": "557b1d6022a929e05d42797aa5813e97d62aee7c20b56192e945e93bde2e7349"
+    },
+    {
+      "path": "app/localization/resources/es.txt",
+      "sha256": "0deacd107120e8a2f1afa3e45c8906259c635d49ad2dad9646bbcbc21405c78b"
+    },
+    {
+      "path": "app/localization/resources/it.txt",
+      "sha256": "e37f3dd93ac056434bd1feebc1c5af87783133ca7b7bbe054ad68400a758c3e8"
+    }
+  ],
+  "externalRoot": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence",
+  "focusedChecks": {
+    "receipt": {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/focused-final.json",
+      "sha256": "42e60966e14131e48bfe6eccc2e74c975342d67b4200b1f2f056ff875ab8f49b"
+    },
+    "log": {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/focused-final.log",
+      "sha256": "b1e3467f2eebb41bb4a0d2f43f5f1f2d848269f05a1133f9094ece5191937f8e"
+    },
+    "result": "pass: document-core, layout-core, mac-editing"
+  },
+  "fixtures": [
+    {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/fixtures/atlas.fluidic",
+      "sha256": "5334eb1c89323d185a3feb4b1014eaffd4ee685c8ed9f805465c76f77c0e8dfa"
+    },
+    {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/fixtures/atlas.musx",
+      "sha256": "6ffc040a39f4fdb853c269576d934739489aa7ef6e0be95b597094ef40bb0232"
+    },
+    {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/fixtures/transposed.musx",
+      "sha256": "a36972d1fb17e135cc49485ceaa4c6d654cc4ce30b2579360dce0f3657aeea5a"
+    }
+  ],
+  "fixtureProvenance": "Generated through the existing --layout-atlas mode; controlled TestMetrics/XmlPatch fixtures, not Finale-readable compatibility files; no private score is committed.",
+  "nativeEvidence": {
+    "receiptPath": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/final/commands.json",
+    "cases": [
+      "New",
+      "two-page multi-staff atlas",
+      "linked part 1 (reordered three staves)",
+      "linked part 2 (one staff)",
+      "transposed score",
+      "native reopened atlas"
+    ],
+    "checks": "Production AppKit PDF operation; all page MediaBoxes and counts; rendered PDF/shared painter ink overlap; last-page range for multi-page output; per-job font hashes and physical transforms in printing.json.",
+    "receipt": {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/final/commands.json",
+      "sha256": "0c74bec21d6a8f7a96cb5a9073b7e4bb9b624f836b4851214bb78b435c823089"
+    },
+    "reports": [
+      {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/final/new/printing.json",
+        "sha256": "f719bcee8d14d66c89a4b17d7711da61c751b691eeb1ead56b68c8439003dca6",
+        "fonts": [
+          {
+            "postScript": "Bravura",
+            "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+            "version": "Version 1.450"
+          },
+          {
+            "postScript": "Helvetica",
+            "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+            "version": "17.0d1e1"
+          }
+        ],
+        "pages": 1
+      },
+      {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/final/atlas/printing.json",
+        "sha256": "45208252154688b657002f6d540199d8a2976899d7502ad45596687f9dabc3c0",
+        "fonts": [
+          {
+            "postScript": "Bravura",
+            "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+            "version": "Version 1.450"
+          },
+          {
+            "postScript": "Helvetica",
+            "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+            "version": "17.0d1e1"
+          }
+        ],
+        "pages": 2
+      },
+      {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/final/part1/printing.json",
+        "sha256": "8cca61066e6a925d07aabc24110a4aae0344dfd8a348e8066957c51312e205b2",
+        "fonts": [
+          {
+            "postScript": "Bravura",
+            "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+            "version": "Version 1.450"
+          },
+          {
+            "postScript": "Helvetica",
+            "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+            "version": "17.0d1e1"
+          }
+        ],
+        "pages": 1
+      },
+      {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/final/part2/printing.json",
+        "sha256": "b83eaf4882e27915e88228299b0bde1d5749af669064ea882e0df14e9ad75dda",
+        "fonts": [
+          {
+            "postScript": "Bravura",
+            "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+            "version": "Version 1.450"
+          },
+          {
+            "postScript": "Helvetica",
+            "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+            "version": "17.0d1e1"
+          }
+        ],
+        "pages": 1
+      },
+      {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/final/transposed/printing.json",
+        "sha256": "a6e72fbee9691945243782fb866eb915ca55bee10351b7bbd409669c6779b631",
+        "fonts": [
+          {
+            "postScript": "Bravura",
+            "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+            "version": "Version 1.450"
+          },
+          {
+            "postScript": "Helvetica",
+            "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+            "version": "17.0d1e1"
+          }
+        ],
+        "pages": 1
+      },
+      {
+        "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/final/reopened/printing.json",
+        "sha256": "22c36e732c553062fe9e94a010f95cfd04d84ec11685d1a01dd7fc479ba62317",
+        "fonts": [
+          {
+            "postScript": "Bravura",
+            "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+            "version": "Version 1.450"
+          },
+          {
+            "postScript": "Helvetica",
+            "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+            "version": "17.0d1e1"
+          }
+        ],
+        "pages": 2
+      }
+    ]
+  },
+  "independentRenderer": {
+    "tool": "Poppler 26.04.0",
+    "commands": [
+      "pdfinfo -box",
+      "pdffonts",
+      "pdfimages -list",
+      "pdftoppm -png -r 96"
+    ],
+    "observations": "Bravura Type 1C and Helvetica TrueType are embedded subsets; no raster images; inspected New, both atlas pages, both parts, transposed music, reopened pages and landscape pages. Final regenerated PNGs are byte-identical to the inspected renders."
+  },
+  "liveNativePanels": {
+    "app": "built Fluidic, macOS 26.4.1",
+    "method": "Computer-use native AX controls and screenshots; no simulated panel-success Boolean",
+    "preview": "pass: two pages; selected page 2; landscape and top margin 36 updated preview",
+    "savePDF": "pass: native PDF button and Save sheet; page 2 produced one 792x612-point page",
+    "settings": "pass: later print retained landscape and margin 36, but reset range to All 2 Pages",
+    "cancel": "pass: Print Cancel and PDF destination Cancel; existing PDF unchanged after native replacement Cancel",
+    "replacement": "pass: explicit native Replace confirmed; replacement output contains two landscape pages",
+    "invalidMargin": "pass: margin 1000 rejected with localized error; invalid-margin.pdf absent",
+    "locales": "English, Spanish and Italian accessory labels, target, margins, scaling and PDF hint visually inspected; margin accessibility descriptions matched; hint continues within the native scroll area",
+    "artifact": {
+      "path": "/Volumes/4TB-SOURCE/REPOS/finale/coord-runtime/issue-70/inputs/codex-print-evidence/panel-landscape.pdf",
+      "sha256": "806d98a14d013609bb4d936c8248690b5d0e15272d33f49d6eeb92dfe1a49143"
+    },
+    "note": "Live observations preceded the final one-page-per-sheet/selection-only guard and additional negative regressions; final native regressions and regenerated PDF evidence pass after those changes."
+  },
+  "notRun": [
+    {
+      "check": "physical printer",
+      "reason": "Configured HP DeskJet 3630 series 2 reports offline; no print job was sent."
+    },
+    {
+      "check": "browser PDF viewing",
+      "reason": "Computer-use browser policy rejected local file URLs; no workaround attempted; independent Poppler rendering/inspection used."
+    },
+    {
+      "check": "current print versus Finale PDF",
+      "reason": "Existing authorized controlled-bravura.musx has unsupported tuplets, annotations and staffGroup diagnostics and is rejected by the selected strict policy; existing independent Finale staff-anchor regression still passes in layout-core."
+    },
+    {
+      "check": "MSVC execution",
+      "reason": "No Windows execution environment in this local action; use actual coordinator/CI results."
+    },
+    {
+      "check": "separate delayed NSPDFPanel destination flow",
+      "reason": "Installed macOS returned destination through the native print panel Save flow; the public delayed panel callback adapter is implemented but that alternate OS flow was not observed."
+    },
+    {
+      "check": "unsaved-state autosave deferral during attended panel and local disk-full injection",
+      "reason": "No attended dirty named-document timer or disk-full scenario performed; code defers this window timer, tests verify output preserves current music/revision/saved state and failure paths cover absent parents and existing/protected destinations."
+    }
+  ],
+  "verificationOwnership": "Only the focused checks and evidence above are local claims; installed hooks and coordinator own required full checks at the product pin.",
+  "limitations": "Strict print subset rejects legacy and omitted notation even when the view shows safe partial music; one logical page per sheet, contiguous ranges and unencrypted PDF publication only."
+}

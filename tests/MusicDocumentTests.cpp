@@ -7,6 +7,7 @@
 #include "Localization.h"
 #include "export/ScoreExport.h"
 #include "PageLayout.h"
+#include "PrintLayout.h"
 #include "GlyphMapping.h"
 #include <pugixml.hpp>
 #include <nlohmann/json.hpp>
@@ -1131,6 +1132,46 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
         require(std::abs(std::get<ly::MusicGlyph>(glyphs(*blank,"restWhole")[0]->drawing).origin.y-r.bounds.y-24)<1e-6,
             "Whole rest must hang from the fourth staff line");
     require(!doc->isDirty() && doc->needsSave(),"Viewing changes save state");
+    // Printing consumes the same immutable page list and never changes the document.
+    ly::PrintSettings sheet;auto print=ly::planPrint(*blank,sheet);
+    require(bool(print)&&print->pages.size()==1&&print->pages[0].sourcePage==0,"New print plan");
+    require(print->pages[0].pointsPerEvpu*288==72&&print->pages[0].sheet==ly::Rect{0,0,612,792},"EVPU physical units");
+    sheet.imageable={18,18,576,756};sheet.scale=ly::PrintScale::Actual;
+    auto untitled=*initial;untitled.title.clear();auto untitledList=PageLayout::build(untitled,metrics);
+    require(bool(ly::planPrint(*untitledList,sheet)),"Actual size rejects harmless paper margins");
+    sheet.margins.left=600;require(!ly::planPrint(*blank,sheet),"Clipping settings accepted");
+    sheet={};sheet.width=792;sheet.height=612;sheet.imageable={12,24,750,560};sheet.margins={30,48,36,24};
+    print=ly::planPrint(*blank,sheet);require(bool(print)&&print->pages[0].sheet.width==792&&print->pages[0].clip.x==24,"Landscape/asymmetric margins");
+    auto placement=print->pages[0];
+    require(std::abs(placement.pointsPerEvpu-(612.0-36-30)/3168)<1e-9,"Fit uses printable height exactly once");
+    sheet={};sheet.width=std::numeric_limits<double>::infinity();require(!ly::planPrint(*blank,sheet),"Nonfinite paper accepted");
+    sheet={};sheet.margins.top=-1;require(!ly::planPrint(*blank,sheet),"Negative margin accepted");
+    for(auto range:{std::pair<std::size_t,std::size_t>{0,1},{2,1},{1,2}}){sheet={};sheet.range=range;require(!ly::planPrint(*blank,sheet),"Invalid print range");}
+    auto trailing=*initial;trailing.pages.assign(3,trailing.defaults);
+    trailing.pages[0].firstSystem=1;trailing.pages[1].firstSystem=99;trailing.pages[2].firstSystem=100;
+    auto trimmed=PageLayout::build(trailing,metrics);require(trimmed->pages.size()==1,"Unused nonblank trailing pages retained");
+    trailing.pages.back().blank=true;auto intentional=PageLayout::build(trailing,metrics);
+    require(intentional->pages.size()==3&&intentional->pages.back().count==0,"Explicit blank page lost or unused page fabricated");
+    require(ly::planPrint(*intentional,{})->pages.size()==3,"Print dropped intentional blank page");
+    for(auto code:{localization::TextId::LayoutMissingGlyph,localization::TextId::LayoutOmitted,localization::TextId::LayoutLegacyCoverage,localization::TextId::LayoutMoreDiagnostics}) {
+        auto bad=*blank;bad.outcome=ly::Outcome::Partial;bad.diagnostics.push_back({code});require(!ly::planPrint(bad,{}),"Unsupported partial print accepted");
+    }
+    for(auto code:{localization::TextId::LayoutReflow,localization::TextId::LayoutFontSubstitution,localization::TextId::LayoutTextFontSubstitution}) {
+        auto notice=*blank;notice.outcome=ly::Outcome::Partial;notice.diagnostics.push_back({code});
+        require(ly::planPrint(notice,{})->warnings.size()==1,"Safe warning lost");
+    }
+    auto invalidPrint=*blank;invalidPrint.outcome=ly::Outcome::Partial;require(!ly::planPrint(invalidPrint,{}),"Unexplained partial accepted");
+    invalidPrint=*blank;invalidPrint.primitives[0].source.kind=ly::SourceKind::Diagnostic;require(!ly::planPrint(invalidPrint,{}),"Diagnostic marker accepted");
+    invalidPrint=*blank;invalidPrint.primitives[0].ink.x=-100;require(!ly::planPrint(invalidPrint,{}),"Out-of-page ink accepted");
+    invalidPrint=*blank;invalidPrint.pages[0].count=invalidPrint.primitives.size()+1;require(!ly::planPrint(invalidPrint,{}),"Invalid page slice accepted");
+    invalidPrint=*blank;for(auto& primitive:invalidPrint.primitives)if(auto g=std::get_if<ly::MusicGlyph>(&primitive.drawing))g->glyph=0;
+    require(!ly::planPrint(invalidPrint,{}),"Missing music glyph accepted");
+    invalidPrint=*blank;
+    for(auto& primitive:invalidPrint.primitives)if(auto text=std::get_if<ly::Text>(&primitive.drawing))
+        for(auto& run:text->shaped.runs)for(auto& glyph:run.glyphs)glyph.glyph=0;
+    require(!ly::planPrint(invalidPrint,{}),"Missing shaped-text glyph accepted");
+    for(auto outcome:{ly::Outcome::Failed,ly::Outcome::Cancelled}){invalidPrint=*blank;invalidPrint.outcome=outcome;require(!ly::planPrint(invalidPrint,{}),"Failed/cancelled layout accepted");}
+
     std::vector<std::shared_ptr<const ly::DisplayList>> notifications;
     auto subscription=doc->subscribe([&](const DocumentChange& change){if(change.pitch||change.timing||change.layout)notifications.push_back(PageLayout::build(*take(doc->snapshot().scoreView()),metrics));});
     applied(history->execute(take(ed::NoteEntry::insertNote(*doc,{c,{0,1},{}},{0,1},{1024,0}))));
@@ -1140,10 +1181,14 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     require(glyphs(*first,"noteheadBlack").size()==1 && glyphs(*first,"accidentalSharp").size()==1,"Current edited note/accidental absent");
     require(glyphs(*first,"noteheadBlack")[0]->source.editableNote==note,"Hit note identity lost");
     auto oldY=glyphs(*first,"noteheadBlack")[0]->ink.y;
+    auto frozenPrint=ly::planPrint(*first,{});require(bool(frozenPrint),"Edited music print preflight");
     applied(history->execute(take(ed::NoteEntry::changePitch(*doc,note,{2,0}))));
     auto changed=notifications.back();require(glyphs(*changed,"noteheadBlack")[0]->ink.y==oldY-24,"Pitch refresh moves wrong direction/distance");
     require(glyphs(*changed,"accidentalSharp").empty(),"Stale showAcci rendered after pitch edit");
     require(view->measures[0].staves[0].entries[0].notes[0].pitch==WrittenPitch{0,1},"Old immutable view changed");
+    auto changedPrint=ly::planPrint(*changed,{});require(bool(changedPrint),"Changed music print preflight");
+    require(glyphs(*first,"noteheadBlack")[0]->ink.y==oldY&&
+        std::abs((glyphs(*changed,"noteheadBlack")[0]->ink.y-oldY)*changedPrint->pages[0].pointsPerEvpu+6)<1e-6,"Print uses stale pitch or wrong physical distance");
     applied(history->undo());require(glyphs(*notifications.back(),"noteheadBlack")[0]->ink.y==oldY,"Undo geometry");
     applied(history->redo());require(glyphs(*notifications.back(),"accidentalSharp").empty(),"Redo geometry");
     applied(history->execute(take(ed::NoteEntry::addChordNote(*doc,note.parent,{3,0}))));
@@ -1291,6 +1336,9 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
         applied(atlasHistory->execute(take(ed::NoteEntry::insertNote(*atlas,{context,{0,1},{}},{0,0},{4096,0}))));
     }
     auto atlasView=take(atlas->snapshot().scoreView());auto atlasList=PageLayout::build(*atlasView,metrics);goodLayout(*atlasList);
+    auto atlasPrint=ly::planPrint(*atlasList,{});require(bool(atlasPrint)&&atlasPrint->pages.size()==2,"Multi-page printing");
+    ly::PrintSettings lastSheet;lastSheet.range={{2,2}};auto lastPrint=ly::planPrint(*atlasList,lastSheet);
+    require(bool(lastPrint)&&lastPrint->pages.size()==1&&lastPrint->pages[0].sourcePage==1,"Range mapped twice");
     require(atlasList->pages.size()==2 && glyphs(*atlasList,"noteheadWhole").size()==6,"Imported pagination omitted entries");
     require(std::abs(std::get<ly::MusicGlyph>(glyphs(*atlasList,"gClef")[0]->drawing).size-57.6)<1e-6,"Page/system scale applied incorrectly");
     auto firstStaff=std::find_if(atlasList->regions.begin(),atlasList->regions.end(),[](const auto& r){return r.source.kind==ly::SourceKind::Staff;});
@@ -1317,6 +1365,7 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     auto partView=take(atlas->snapshot().scoreView(1));require(partView->staves[0].id==3 && partView->staves[1].id==7 && partView->staves[2].id==1,"Part staff order lost");
     auto narrow=take(atlas->snapshot().scoreView(2));require(narrow->staves.size()==1 && narrow->staves[0].id==7,"Part membership lost");
     auto partList=PageLayout::build(*narrow,metrics);goodLayout(*partList);
+    auto partPrint=ly::planPrint(*partList,{});require(bool(partPrint),"Linked part output rejected");
     for(auto p:glyphs(*partList,"noteheadWhole"))require(p->source.context.staff==7 && p->source.context.part==2,"Excluded staff rendered in part");
     applied(atlasHistory->execute(take(ed::NoteEntry::changePartMeasureWidth(*atlas,{atlas->token(),1,1},700))));
     require(take(atlas->snapshot().scoreView(1))->measures[0].width==700 && take(atlas->snapshot().scoreView(2))->measures[0].width==600,"Part width projection leaked");

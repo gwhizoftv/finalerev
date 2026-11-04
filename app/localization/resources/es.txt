@@ -1,5 +1,25 @@
 // UTF-8 ICU resources. Keep every message key in every shipped language.
 es {
+    MenuPrint { "Imprimir…" }
+    MenuPageSetup { "Configurar página…" }
+    PrintSettings { "Salida de la partitura" }
+    PrintInvalidSettings { "El papel, intervalo o los márgenes recortarían la música. Elija Ajustar o cambie los ajustes." }
+    PrintUnsupported { "Esta partitura no se puede imprimir fielmente con la notación y las fuentes compatibles. Consulte los diagnósticos." }
+    PrintFailure { "No se pudo imprimir la partitura. {0}" }
+    PrintPath { "Elija un destino PDF con permiso de escritura que no sea una partitura abierta ni un archivo existente sin confirmar su sustitución." }
+    PrintWarning { "La salida usa los siguientes ajustes de diseño. ¿Continuar?" }
+    PrintContinue { "Continuar" }
+    PrintFit { "Ajustar la página al área imprimible" }
+    PrintActual { "Tamaño real (sin recortes)" }
+    PrintTop { "Margen superior (puntos)" }
+    PrintRight { "Margen derecho (puntos)" }
+    PrintBottom { "Margen inferior (puntos)" }
+    PrintLeft { "Margen izquierdo (puntos)" }
+    PrintHint { "Use PDF > Guardar como PDF. Los ajustes escalan las páginas sin redistribuir la música. No se incluyen cambios posteriores a abrir Imprimir." }
+    PrintTarget { "Salida: {0}" }
+    PrintPercent { "Escala de página: {0,number,0.##}%" }
+    PrintCleanup { "No se pudo eliminar un PDF temporal: {0}" }
+
     SaveCleanupFailed { "El guardado falló y no se pudo eliminar un archivo temporal: {0}" }
 
     EditInvalid { "La edición contiene un valor o una posición musical no válidos." }

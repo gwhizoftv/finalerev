@@ -1,5 +1,25 @@
 // UTF-8 ICU resources. Keep every message key in every shipped language.
 root {
+    MenuPrint { "Print…" }
+    MenuPageSetup { "Page Setup…" }
+    PrintSettings { "Score output" }
+    PrintInvalidSettings { "The paper, range or margins would clip the music. Choose Fit or adjust the settings." }
+    PrintUnsupported { "This score cannot be printed faithfully with the supported notation and fonts. See layout diagnostics." }
+    PrintFailure { "Score output failed. {0}" }
+    PrintPath { "Choose a writable PDF destination that is not an open score or an existing file without replacement confirmation." }
+    PrintWarning { "Output uses the following layout adjustments. Continue?" }
+    PrintContinue { "Continue" }
+    PrintFit { "Fit score page to printable area" }
+    PrintActual { "Actual size (no clipping)" }
+    PrintTop { "Top margin (points)" }
+    PrintRight { "Right margin (points)" }
+    PrintBottom { "Bottom margin (points)" }
+    PrintLeft { "Left margin (points)" }
+    PrintHint { "Use PDF > Save as PDF to save. Settings scale existing pages; they do not reflow music. Edits after opening Print are excluded." }
+    PrintTarget { "Output: {0}" }
+    PrintPercent { "Page scale: {0,number,0.##}%" }
+    PrintCleanup { "A temporary PDF could not be removed: {0}" }
+
     SaveCleanupFailed { "The save failed and a temporary file could not be removed: {0}" }
 
     EditInvalid { "The edit has an invalid value or musical position." }
