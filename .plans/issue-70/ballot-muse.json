@@ -1,0 +1,56 @@
+{
+  "actionId": "98cd4af6-6ce9-4c2a-8583-4b0e2bd6889d",
+  "agent": "muse",
+  "artifact": "plan-ballot",
+  "choice": "codex",
+  "inputSetHash": "b4ce1436a72b7c7b2778f3325ba9e581124388588e98d0f93bb42204af5ecc90",
+  "issue": 70,
+  "issueSessionId": "issue-70:0d60c9136cfe3c29e9e636a345be65e5b06cbf66",
+  "plans": [
+    {
+      "agent": "antigravity",
+      "commitSha": "0117861d9c8f7f5ed0ed9a0f60a6c7389af25f60",
+      "path": ".plans/issue-70/plan.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "4d0ad9f00637b33c4d57a4f75406cb9a45cf0ff6",
+      "path": ".plans/issue-70/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "ea7a703bd1a9572c4b2d3af0f0d28404b54f8f3e",
+      "path": ".plans/issue-70/plan.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "56be42ca43f09cfedc102e000be8d6684dccd399",
+      "path": ".plans/issue-70/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Codex's plan is the only one needing just the shared trailing-page fix, with the most complete real-API reuse, destination protection, job lifecycle and focused tests, while muse, claude and antigravity each carry multiple blocking defects.",
+  "responseSha256": "888a727e12e705dd59a0110962cb323491f61942d06c4030b8293c89336d4d4f",
+  "reviews": [
+    {
+      "agent": "antigravity",
+      "commitSha": "74f6b164e7205c6dce9a96006e431536100e70b7",
+      "path": ".plans/issue-70/review.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "f10a6d73db54e53d2bd34096f84d562d8f7bf946",
+      "path": ".plans/issue-70/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "de8c8e92073500588d5384422ae97c200244c752",
+      "path": ".plans/issue-70/review.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "6f5330bf4e3d202b522d007eb3e821f6e34fcb93",
+      "path": ".plans/issue-70/review.md"
+    }
+  ]
+}
