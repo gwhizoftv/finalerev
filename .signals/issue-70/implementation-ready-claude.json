@@ -1,0 +1,17 @@
+{
+  "protocolVersion": 1,
+  "issue": 70,
+  "issueSessionId": "issue-70:0d60c9136cfe3c29e9e636a345be65e5b06cbf66",
+  "agent": "claude",
+  "inputSetHash": "1f7759c046fc25786c76cab43a3dd04c058bf64fe5a4c721bcf421face129609",
+  "artifact": "plan-amendment-request",
+  "actionId": "da6442a9-d861-4f7d-a5c4-eef2a2c3cc59",
+  "scopeHash": "9c00b7cc924aedd361b2a270fce99cca40a7714cfdccef1af24170bf3a1aba38",
+  "explanation": "The selected codex plan preserves the exact DisplayList page list and defers any shared-layout fix to an amendment (plan lines 122-129, 285-287, 464-466), but issue 70 required behavior 3 forbids accidental blank trailing pages and behavior 1 requires pagination fixes to stay in the shared Stage 5A layout. At the baseline, app/layout/SystemLayout.cpp:158 (`if(!view.pages.empty()) ensurePage(view.pages.size()-1);` at the end of detail::arrangeSystems) materializes every projected page record even when no system reaches it and the record is not marked blank. Example: a projection with one measure and three ordinary page records yields pages with primitive counts 10,0,0 and outcome CompleteForSubset (reproduced in codex's plan review de8c8e92, F2; also raised in the claude and muse reviews). Every print/PDF job through the approved PrintLayout would then emit two accidental blank sheets, and range validation and the output gate cannot detect them because the pages are legitimately in the DisplayList. Trimming only in PrintLayout or the adapter would make print differ from the screen for the same revision, which violates requirement 1. The approved tests/MusicDocumentTests.cpp already covers the regression: a nonblank trailing page record must not produce a page, while an explicitly blank record (PageSettings::blank) and any page reached by a system must still be kept.",
+  "additionalPaths": [
+    {
+      "path": "app/layout/SystemLayout.cpp",
+      "reason": "detail::arrangeSystems line 158 unconditionally creates every trailing projected page record after the last system; the fix (keep trailing records only when they are explicitly blank, never drop pages reached by systems) must be in this shared Stage 5A pagination function, so that screen and print/PDF share one page list without accidental blank trailing pages, as issue requirements 1 and 3 require."
+    }
+  ]
+}
