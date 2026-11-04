@@ -1,0 +1,17 @@
+{
+  "protocolVersion": 1,
+  "issue": 70,
+  "issueSessionId": "issue-70:0d60c9136cfe3c29e9e636a345be65e5b06cbf66",
+  "agent": "codex",
+  "inputSetHash": "1f7759c046fc25786c76cab43a3dd04c058bf64fe5a4c721bcf421face129609",
+  "artifact": "plan-amendment-request",
+  "actionId": "a0b31159-0705-420f-803c-4730a6bc2dc5",
+  "scopeHash": "9c00b7cc924aedd361b2a270fce99cca40a7714cfdccef1af24170bf3a1aba38",
+  "explanation": "The selected plan preserves every shared DisplayList page but omitted the shared pagination correction needed for issue 70's requirement to avoid accidental blank trailing pages. Review finding F2 and a focused baseline probe confirmed that one measure with three nonblank imported page records produces three pages with primitive counts 10, 0, 0: arrangeSystems unconditionally materializes every imported page at SystemLayout.cpp:158. Filtering only in the print adapter would diverge from the shared screen pagination and the selected plan's page-preservation contract. The correction must retain intentionally blank pages and pages reached by systems while avoiding unused nonblank trailing records; regression coverage belongs in the already approved tests/MusicDocumentTests.cpp. This requests one missing production file, with no additional feature or dependency.",
+  "additionalPaths": [
+    {
+      "path": "app/layout/SystemLayout.cpp",
+      "reason": "Correct detail::arrangeSystems' unconditional ensurePage(view.pages.size()-1) so unused nonblank imported trailing records do not create accidental empty pages in the shared screen, print and PDF DisplayList, while preserving intentional blank pages and occupied pages. The existing approved test file will cover both unused nonblank and explicitly blank trailing records."
+    }
+  ]
+}
