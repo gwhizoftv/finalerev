@@ -1,0 +1,10 @@
+{
+  "protocolVersion": 1,
+  "issue": 70,
+  "issueSessionId": "issue-70:0d60c9136cfe3c29e9e636a345be65e5b06cbf66",
+  "agent": "codex",
+  "artifact": "finalization",
+  "consensusSha": "f127319e285301e25d98a6810151326657cd1591",
+  "finalSha": "72c9853145ded8eb1c9c05f8dce62b8bd5012ae4",
+  "checks": []
+}
