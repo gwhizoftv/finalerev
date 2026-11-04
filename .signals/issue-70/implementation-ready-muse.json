@@ -1,0 +1,17 @@
+{
+  "protocolVersion": 1,
+  "issue": 70,
+  "issueSessionId": "issue-70:0d60c9136cfe3c29e9e636a345be65e5b06cbf66",
+  "agent": "muse",
+  "inputSetHash": "1f7759c046fc25786c76cab43a3dd04c058bf64fe5a4c721bcf421face129609",
+  "artifact": "plan-amendment-request",
+  "actionId": "45bcdbff-3814-4424-8267-4ee282b9bdae",
+  "scopeHash": "9c00b7cc924aedd361b2a270fce99cca40a7714cfdccef1af24170bf3a1aba38",
+  "explanation": "The approved map omits the one file that creates accidental blank trailing pages, so issue requirement 3 (no accidental blank trailing pages) cannot be met within the map: arrangeSystems in app/layout/SystemLayout.cpp ends with an unconditional ensurePage(view.pages.size()-1), which materializes a trailing DisplayList page with zero primitives whenever the imported ScoreView carries unused non-blank page records (a one-measure projection with three ordinary page records yields page primitive counts 10,0,0 at CompleteForSubset, as reproduced in the bound plan reviews). Trimming the page only in the print planner/adapter would leave screen and print pagination divergent and violate the issue's shared-layout rule (improvements must stay in the shared Stage 5A implementation), which the selected codex plan itself anticipates by routing shared-layout fixes through the amendment process. No other additional path is needed: the remaining implementation fits the approved map (portable planner in app/layout/PrintLayout.{h,cpp}, shared painter in app/macos/ScoreDrawing.{h,mm}, adapter in app/macos/ScorePrinting.{h,mm}, controller/menus/localization/CMake/tests/docs as listed).",
+  "additionalPaths": [
+    {
+      "path": "app/layout/SystemLayout.cpp",
+      "reason": "Only file that can remove the accidental trailing page at its source: change the final unconditional ensurePage(view.pages.size()-1) in arrangeSystems so trailing pages beyond the last system are materialized only when the corresponding ScoreView::PageSettings is explicitly blank (preserving intentional blank pages and pages used by systems), keeping MusView screen pagination and Stage 5C print/PDF pagination identical; its focused regression (unused non-blank trailing page record versus explicit blank page) joins the already-approved tests/MusicDocumentTests.cpp layout-core cases."
+    }
+  ]
+}
