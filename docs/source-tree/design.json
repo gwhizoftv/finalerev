@@ -67,7 +67,7 @@
       "external": [
         "smufl_mapping"
       ],
-      "responsibility": "Owned current-revision projection to measured notation, systems, physical pages, drawing commands, source-associated ink/pick regions and diagnostics; no platform types."
+      "responsibility": "Owned current-revision projection to measured notation, systems, physical pages, print/page-placement geometry, drawing commands, source-associated ink/pick regions and diagnostics; no platform types."
     },
     {
       "name": "finalerev-playback",
@@ -103,7 +103,7 @@
         "CoreGraphics",
         "AVFAudio"
       ],
-      "responsibility": "Native lifecycle, score/part viewing, Core Text metrics, per-window history and save/autosave/recovery. Printing, interactive note-entry UI and playback remain proposed."
+      "responsibility": "Native lifecycle, score/part viewing, Core Text metrics, per-window history, save/autosave/recovery and printing/PDF output. Interactive note-entry UI and playback remain proposed."
     },
     {
       "name": "Fluidic",
@@ -164,7 +164,7 @@
       "external": [
         "denigma"
       ],
-      "responsibility": "Headless document, localization, export, editing and layout CTest groups; controlled-metrics layout evidence and opt-in writer/corpus modes."
+      "responsibility": "Headless document, localization, export, editing, layout and print-geometry CTest groups; controlled-metrics layout/print evidence and opt-in writer/corpus modes."
     },
     {
       "name": "finalerev-mac-editing-tests",
@@ -178,7 +178,7 @@
       "external": [
         "AppKit"
       ],
-      "responsibility": "Opt-in local AppKit responder/save/recovery and score-view lifecycle acceptance, with real-font layout/redraw evidence. Disabled in routine headless CI."
+      "responsibility": "Opt-in local AppKit responder/save/recovery, score-view and native print/PDF acceptance, with real-font layout/redraw/PDF evidence. Disabled in routine headless CI."
     }
   ],
   "files": [
@@ -699,6 +699,40 @@
         "app/layout/PageLayout.h"
       ],
       "confidence": "medium",
+      "questions": []
+    },
+    {
+      "path": "app/layout/PrintLayout.h",
+      "target": "finalerev-layout",
+      "status": "existing",
+      "platform": "portable",
+      "implementation": "app",
+      "responsibility": "Portable print job contract: immutable snapshot/layout capture, EVPU-to-point conversion, paper/imageable placement, page ranges, preflight diagnostics and JSON evidence.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "entryPoints": [
+        "finalerev::layout::PrintLayout::prepare"
+      ],
+      "dependsOn": [
+        "app/layout/PageLayout.h"
+      ],
+      "confidence": "high",
+      "questions": []
+    },
+    {
+      "path": "app/layout/PrintLayout.cpp",
+      "target": "finalerev-layout",
+      "status": "existing",
+      "platform": "portable",
+      "implementation": "app",
+      "responsibility": "Print job preparation, page-range and scale-policy validation, point-space page placement and preflight whitelist classification.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "entryPoints": [],
+      "dependsOn": [
+        "app/layout/PrintLayout.h"
+      ],
+      "confidence": "high",
       "questions": []
     },
     {
@@ -1238,7 +1272,7 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Owns session/history/save/recovery, score/part controls and diagnostics, and generation-guarded serial asynchronous layout publication.",
+      "responsibility": "Owns session/history/save/recovery, score/part controls and diagnostics, generation-guarded serial asynchronous layout publication and ephemeral per-window print/PDF actions.",
       "finaleRefs": [
         "finale:range:013:MusicWindowController.mm"
       ],
@@ -1246,6 +1280,7 @@
       "entryPoints": [],
       "dependsOn": [
         "app/macos/MusicWindowController.h",
+        "app/macos/ScorePrinting.h",
         "app/document/MusicDocument.h"
       ],
       "confidence": "high",
@@ -1320,7 +1355,7 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Localized native menus with standard nil-target Save/Save As/Undo/Redo responder actions.",
+      "responsibility": "Localized native menus with standard nil-target Save/Save As/Page Setup/Print/Save as PDF/Undo/Redo responder actions.",
       "finaleRefs": [
         "finale:range:055:MenuUtilities.cpp"
       ],
@@ -1360,7 +1395,7 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Draws immutable physical-page commands with the exact measured Core Text fonts, culls by ink, and implements view-only scrolling/zoom/fit transforms.",
+      "responsibility": "Draws immutable physical-page commands through ScoreDrawing with the exact measured Core Text fonts, culls by ink, and implements view-only scrolling/zoom/fit transforms.",
       "finaleRefs": [
         "finale:range:027:MusView.mm",
         "finale:range:066:HardwareRoutines.mm"
@@ -1369,7 +1404,8 @@
       "entryPoints": [],
       "dependsOn": [
         "app/layout/DisplayList.h",
-        "app/macos/CoreTextFontMetrics.h"
+        "app/macos/CoreTextFontMetrics.h",
+        "app/macos/ScoreDrawing.h"
       ],
       "confidence": "medium",
       "questions": []
@@ -1408,23 +1444,64 @@
       "questions": []
     },
     {
-      "path": "app/macos/ScorePrinting.h",
+      "path": "app/macos/ScoreDrawing.h",
       "target": "finalerev-macos-ui",
-      "status": "proposed",
+      "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Printing of laid-out pages through NSPrintOperation.",
+      "responsibility": "Shared Core Graphics / Core Text page-command painter used by MusView and ScorePrinting so screen and PDF output share one command renderer.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "entryPoints": [
+        "finalerev::macos::drawPageCommands"
+      ],
+      "dependsOn": [
+        "app/layout/PageLayout.h",
+        "app/macos/CoreTextFontMetrics.h",
+        "CoreGraphics",
+        "CoreText"
+      ],
+      "confidence": "high",
+      "questions": []
+    },
+    {
+      "path": "app/macos/ScoreDrawing.mm",
+      "target": "finalerev-macos-ui",
+      "status": "existing",
+      "platform": "macos",
+      "implementation": "app",
+      "responsibility": "Shared Core Graphics / Core Text glyph, line, rectangle, curve and text-run drawing in top-left EVPU coordinates.",
+      "finaleRefs": [],
+      "dependencyRefs": [],
+      "entryPoints": [],
+      "dependsOn": [
+        "app/macos/ScoreDrawing.h"
+      ],
+      "confidence": "high",
+      "questions": []
+    },
+    {
+      "path": "app/macos/ScorePrinting.h",
+      "target": "finalerev-macos-ui",
+      "status": "existing",
+      "platform": "macos",
+      "implementation": "app",
+      "responsibility": "Native macOS print/page-setup/PDF controller, immutable job execution, accessory view and atomic PDF publication over NSPrintOperation.",
       "finaleRefs": [
         "finale:range:038:CMSYS.cpp",
         "finale:range:056:SnappyPalette.mm"
       ],
       "dependencyRefs": [],
-      "entryPoints": [],
+      "entryPoints": [
+        "finalerev::macos::writePdfFile",
+        "finalerev::macos::createPrintOperation"
+      ],
       "dependsOn": [
-        "app/layout/PageLayout.h",
+        "app/layout/PrintLayout.h",
+        "app/macos/ScoreDrawing.h",
         "AppKit"
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "questions": [
         "Finale's print classes (FinCocoaPrintDataObject, FinCocoaPrintView) sit in ranges named after other files; the cited ranges are ambiguous."
       ]
@@ -1432,17 +1509,17 @@
     {
       "path": "app/macos/ScorePrinting.mm",
       "target": "finalerev-macos-ui",
-      "status": "proposed",
+      "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Printing implementation.",
+      "responsibility": "Paging NSView subclass, PrintLayout placement transform, accessory controls, preflight sheets and sibling-temporary atomic PDF export.",
       "finaleRefs": [],
       "dependencyRefs": [],
       "entryPoints": [],
       "dependsOn": [
         "app/macos/ScorePrinting.h"
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "questions": []
     },
     {
@@ -1799,7 +1876,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Portable import/localization/export/editing regressions, fault injection and an opt-in production mutation/writer gate using controlled external copies.",
+      "responsibility": "Portable import/localization/export/editing/layout/print-geometry regressions, fault injection and opt-in production mutation/writer/layout-atlas gates using controlled external copies.",
       "finaleRefs": [],
       "dependencyRefs": [],
       "entryPoints": [
@@ -1807,7 +1884,8 @@
       ],
       "dependsOn": [
         "app/document/MusicDocument.h",
-        "app/document/export/ScoreExport.h"
+        "app/document/export/ScoreExport.h",
+        "app/layout/PrintLayout.h"
       ],
       "confidence": "high",
       "questions": []
@@ -1955,14 +2033,15 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Opt-in attended AppKit acceptance: two document histories, localized responder/text/field-editor actions, close/Save Cancel, autosave/recovery and termination.",
+      "responsibility": "Opt-in attended AppKit acceptance: two document histories, localized responder/text/field-editor actions, close/Save Cancel, autosave/recovery, score/part view, native print/PDF output and `--print-evidence`.",
       "finaleRefs": [],
       "dependencyRefs": [],
       "entryPoints": [],
       "dependsOn": [
         "app/macos/MusicWindowController.h",
         "app/macos/ApplicationMenus.h",
-        "app/macos/FinaleAppDelegate.h"
+        "app/macos/FinaleAppDelegate.h",
+        "app/macos/ScorePrinting.h"
       ],
       "confidence": "high",
       "questions": []
@@ -2517,6 +2596,54 @@
       ],
       "change": "implemented for Stage 5A score viewing in issue 68",
       "stage": 0
+    },
+    {
+      "path": "app/layout/PrintLayout.h",
+      "proposed": [
+        "app/layout/PrintLayout.h"
+      ],
+      "change": "implemented for Stage 5C printing/PDF output in issue 70",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/PrintLayout.cpp",
+      "proposed": [
+        "app/layout/PrintLayout.cpp"
+      ],
+      "change": "implemented for Stage 5C printing/PDF output in issue 70",
+      "stage": 0
+    },
+    {
+      "path": "app/macos/ScoreDrawing.h",
+      "proposed": [
+        "app/macos/ScoreDrawing.h"
+      ],
+      "change": "implemented for Stage 5C printing/PDF output in issue 70",
+      "stage": 0
+    },
+    {
+      "path": "app/macos/ScoreDrawing.mm",
+      "proposed": [
+        "app/macos/ScoreDrawing.mm"
+      ],
+      "change": "implemented for Stage 5C printing/PDF output in issue 70",
+      "stage": 0
+    },
+    {
+      "path": "app/macos/ScorePrinting.h",
+      "proposed": [
+        "app/macos/ScorePrinting.h"
+      ],
+      "change": "implemented for Stage 5C printing/PDF output in issue 70",
+      "stage": 0
+    },
+    {
+      "path": "app/macos/ScorePrinting.mm",
+      "proposed": [
+        "app/macos/ScorePrinting.mm"
+      ],
+      "change": "implemented for Stage 5C printing/PDF output in issue 70",
+      "stage": 0
     }
   ],
   "migration": [
@@ -2543,7 +2670,7 @@
     {
       "stage": 5,
       "kind": "new implementation",
-      "summary": "5A: current-model portable layout, exact-font macOS score/part view and explicit diagnostics (issue 68; acceptance in LAYOUT.md). 5B: interactive editing UI remains proposed. 5C: printing/PDF remains proposed."
+      "summary": "5A: current-model portable layout, exact-font macOS score/part view and explicit diagnostics (issue 68; acceptance in LAYOUT.md). 5B: interactive editing UI remains proposed. 5C: native macOS score/part printing and PDF output (issue 70; acceptance in PRINTING.md)."
     },
     {
       "stage": 6,

@@ -4,6 +4,7 @@
 #include "Localization.h"
 #include "UndoHistory.h"
 #import "MusView.h"
+#import "ScorePrinting.h"
 #include <initializer_list>
 #include <string_view>
 
@@ -24,8 +25,23 @@ NSURL *FCRecoveryDirectory(void);
 - (void)redo:(id)sender;
 - (void)saveDocument:(id)sender;
 - (void)saveDocumentAs:(id)sender;
+- (void)runPageLayout:(id)sender;
+- (void)printDocument:(id)sender;
 - (MusView*)scoreView;
 - (void)selectPart:(std::uint16_t)part;
+- (std::uint16_t)selectedPart;
+- (finalerev::macos::FCWindowPrintSettings&)windowPrintSettings;
+- (finalerev::layout::PrintResult<std::shared_ptr<finalerev::macos::FCPreparedPrintJob>>)preparePrintJobSynchronously;
+- (void)preparePrintJobAsynchronously:(void (^)(finalerev::layout::PrintResult<std::shared_ptr<finalerev::macos::FCPreparedPrintJob>>))completion;
+- (finalerev::layout::PrintResult<finalerev::layout::PrintPlan>)writePDFToURL:(NSURL *)url
+                                                                     settings:(const finalerev::layout::PrintSettings&)settings
+                                                                    overwrite:(BOOL)overwrite;
+- (void)beginPrintSession;
+- (void)endPrintSession;
+- (BOOL)isPrintSessionActive;
+- (BOOL)hasDeferredAutoSave;
+- (void)setPrintActionObserverForTesting:(void (^)(MusicWindowController *controller,
+    finalerev::layout::PrintResult<std::shared_ptr<finalerev::macos::FCPreparedPrintJob>> result))observer;
 - (void)zoomIn:(id)sender;
 - (void)zoomOut:(id)sender;
 - (void)actualSize:(id)sender;

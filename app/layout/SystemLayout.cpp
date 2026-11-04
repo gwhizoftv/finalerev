@@ -155,7 +155,8 @@ std::vector<SystemLayout> arrangeSystems(Build& b, const ScoreView& view) {
         result.push_back(std::move(system));
         if(spec && view.measures[next-1].id==spec->last) ++specIndex;
     }
-    if(!view.pages.empty()) ensurePage(view.pages.size()-1);
+    for(std::size_t p=b.out.pages.size();p<view.pages.size();++p)
+        if(view.pages[p].blank) ensurePage(p);
     return result;
 }
 void drawSystem(Build& b,const ScoreView& view,const SystemLayout& s,std::size_t index,Connections& connections) {

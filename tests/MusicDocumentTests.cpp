@@ -7,6 +7,7 @@
 #include "Localization.h"
 #include "export/ScoreExport.h"
 #include "PageLayout.h"
+#include "PrintLayout.h"
 #include "GlyphMapping.h"
 #include <pugixml.hpp>
 #include <nlohmann/json.hpp>
@@ -148,6 +149,10 @@ static void localization(const fs::path& missing) {
     require(l10n::format(TextId::LayoutLimit, {"pages"}, Language::Spanish).find("límite de páginas")!=std::string::npos
         && l10n::format(TextId::LayoutLimit, {"pages"}, Language::Italian).find("limite di pagine")!=std::string::npos,
         "Fatal layout reasons must remain specific in translated diagnostics");
+    require(l10n::format(TextId::PrintScaleSummary, {l10n::text(TextId::PrintScaleFit, Language::English), 0.85}, Language::English).find("85%")!=std::string::npos
+        && l10n::format(TextId::PrintPaperValue, {612.0, 792.0}, Language::Spanish).find("612")!=std::string::npos
+        && l10n::format(TextId::PrintInvalidRange, {std::int64_t(3), std::int64_t(2), std::int64_t(2)}, Language::Italian).find("3")!=std::string::npos,
+        "Print numeric/range formatters must substitute localized numbers");
     require(l10n::formatMessage("L'importazione {0}", {"楽譜 中文 𝄞"}, Language::Italian) == "L'importazione 楽譜 中文 𝄞"
         && l10n::formatMessage("'{0}' {0}", {"{0}"}, Language::English) == "{0} {0}", "ICU apostrophe quoting");
     require(l10n::format(TextId::ErrorUnsupportedScore, {"bad \xFF byte"}, Language::English).ends_with("bad \xEF\xBF\xBD byte"),
@@ -534,6 +539,10 @@ Result<SaveReceipt> saveDocumentForTest(MusicDocument&,const fs::path&,const Sav
     const std::function<void(std::string_view,const fs::path&,std::ofstream*)>&);
 }
 template<class T> static T take(finalerev::Result<T> result) {
+    if (!result) throw std::runtime_error(result.error().message()+" ["+result.error().detail+"]");
+    return std::move(*result);
+}
+template<class T> static T take(finalerev::layout::PrintResult<T> result) {
     if (!result) throw std::runtime_error(result.error().message()+" ["+result.error().detail+"]");
     return std::move(*result);
 }
@@ -1370,6 +1379,322 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
             return d.code==localization::TextId::LayoutLimit && d.value=="pages" && d.message().find("page limit")!=std::string::npos;}),"Diagnostic cap concealed the fatal reason");
     require(failedWithDiagnostics->diagnostics.back().code==localization::TextId::LayoutMoreDiagnostics &&
         failedWithDiagnostics->diagnostics.back().count==52,"Fatal diagnostic displaced an omission without counting it");
+
+    // Stage 5C portable PrintLayout geometry, page ranges, production content and preflight.
+    require(std::abs(ly::evpuToPoints(288.0) - 72.0) < 1e-9 &&
+            std::abs(ly::pointsToEvpu(72.0) - 288.0) < 1e-9 &&
+            std::abs(ly::evpuToPoints(2448.0) - 612.0) < 1e-9 &&
+            std::abs(ly::evpuToPoints(3168.0) - 792.0) < 1e-9,
+            "EVPU-to-point conversion constants drifted");
+    {
+        // Lower-left AppKit imageable conversion and clamping to physical sheet.
+        const auto topLeft = ly::topLeftImageableFromAppKit(612.0, 792.0, {18.0, 36.0, 576.0, 738.0});
+        require(std::abs(topLeft.x - 18.0) < 1e-6 &&
+                std::abs(topLeft.y - 18.0) < 1e-6 &&
+                std::abs(topLeft.width - 576.0) < 1e-6 &&
+                std::abs(topLeft.height - 738.0) < 1e-6,
+                "AppKit lower-left imageable conversion failed");
+        const auto borderless = ly::topLeftImageableFromAppKit(612.0, 792.0, {-12.0, -12.0, 640.0, 820.0});
+        require(std::abs(borderless.x) < 1e-6 && std::abs(borderless.y) < 1e-6 &&
+                std::abs(borderless.width - 612.0) < 1e-6 && std::abs(borderless.height - 792.0) < 1e-6,
+                "Borderless imageable bounds outside sheet were not clamped");
+
+        // New one-page layout and two-page multi-staff atlas placement.
+        auto newPlan = ly::planPrint(*blank);
+        require(newPlan.has_value() && newPlan->pages.size() == 1 &&
+                newPlan->pages[0].sourcePage == 0 && newPlan->pages[0].pageNumber == 1 &&
+                std::abs(newPlan->pages[0].sheetPoints.width - 612.0) < 1e-6 &&
+                std::abs(newPlan->pages[0].sheetPoints.height - 792.0) < 1e-6 &&
+                std::abs(newPlan->pages[0].pointsPerEvpu - 0.25) < 1e-9 &&
+                std::abs(newPlan->pages[0].scaleFactor - 1.0) < 1e-9,
+                "New one-page default Letter print plan failed");
+
+        auto atlasPlan = ly::planPrint(*atlasList);
+        require(atlasPlan.has_value() && atlasPlan->pages.size() == 2 &&
+                atlasPlan->pages[0].sourcePage == 0 && atlasPlan->pages[0].pageNumber == 1 &&
+                atlasPlan->pages[1].sourcePage == 1 && atlasPlan->pages[1].pageNumber == 2,
+                "Two-page atlas print plan changed page count or source indices");
+
+        // Landscape orientation and asymmetric margins + hardware imageable intersection.
+        ly::PrintSettings landscapeSettings;
+        landscapeSettings.paperWidthPoints = 792.0;
+        landscapeSettings.paperHeightPoints = 612.0;
+        landscapeSettings.imageablePoints = ly::topLeftImageableFromAppKit(792.0, 612.0, {12.0, 14.0, 760.0, 580.0});
+        landscapeSettings.marginsPoints = {24.0, 36.0, 48.0, 30.0};
+        landscapeSettings.scalePolicy = ly::PrintScalePolicy::FitToPrintableArea;
+        auto landscapePlan = ly::planPrint(*atlasList, landscapeSettings);
+        require(landscapePlan.has_value() && landscapePlan->pages.size() == 2, "Landscape fit plan failed");
+        const auto& lp0 = landscapePlan->pages[0];
+        require(std::abs(lp0.sheetPoints.width - 792.0) < 1e-6 &&
+                std::abs(lp0.sheetPoints.height - 612.0) < 1e-6 &&
+                std::abs(lp0.usablePoints.x - 48.0) < 1e-6 &&
+                std::abs(lp0.usablePoints.y - 24.0) < 1e-6 &&
+                std::abs(lp0.usablePoints.right() - 762.0) < 1e-6 &&
+                std::abs(lp0.usablePoints.bottom() - 576.0) < 1e-6,
+                "Asymmetric margins and hardware imageable intersection failed");
+        const double expectedFitScale = std::min({1.0,
+            (4.0 * lp0.usablePoints.width) / 2448.0,
+            (4.0 * lp0.usablePoints.height) / 3168.0});
+        require(std::abs(lp0.scaleFactor - expectedFitScale) < 1e-9 &&
+                std::abs(lp0.pointsPerEvpu - expectedFitScale * 0.25) < 1e-9 &&
+                std::abs(lp0.placedPagePoints.x - (lp0.usablePoints.x + (lp0.usablePoints.width - 612.0 * expectedFitScale) * 0.5)) < 1e-6 &&
+                std::abs(lp0.placedPagePoints.y - (lp0.usablePoints.y + (lp0.usablePoints.height - 792.0 * expectedFitScale) * 0.5)) < 1e-6,
+                "FitToPrintableArea scale or centering drifted");
+
+        // ActualSize policy: 1/4 pt per EVPU, centered on physical sheet; succeeds when ink fits usable area,
+        // even if blank source page margins extend outside printer imageable bounds.
+        ly::PrintSettings actualSettings;
+        actualSettings.paperWidthPoints = 612.0;
+        actualSettings.paperHeightPoints = 792.0;
+        actualSettings.imageablePoints = {12.0, 12.0, 588.0, 768.0};
+        actualSettings.marginsPoints = {12.0, 12.0, 12.0, 12.0};
+        actualSettings.scalePolicy = ly::PrintScalePolicy::ActualSize;
+        auto actualOk = ly::planPrint(*blank, actualSettings);
+        require(actualOk.has_value() &&
+                std::abs(actualOk->pages[0].pointsPerEvpu - 0.25) < 1e-9 &&
+                std::abs(actualOk->pages[0].scaleFactor - 1.0) < 1e-9 &&
+                std::abs(actualOk->pages[0].translationPoints.x) < 1e-6 &&
+                std::abs(actualOk->pages[0].translationPoints.y) < 1e-6,
+                "ActualSize rejected blank source margins when all ink fit usable area");
+
+        // ActualSize clipping rejection when ink falls outside usable area.
+        ly::PrintSettings clippedActual = actualSettings;
+        clippedActual.marginsPoints = {300.0, 300.0, 260.0, 260.0};
+        auto actualClipped = ly::planPrint(*atlasList, clippedActual);
+        require(!actualClipped && actualClipped.error().code == ly::PrintErrorCode::ActualSizeClips &&
+                actualClipped.error().textId == localization::TextId::PrintActualSizeClips,
+                "ActualSize ink clipping was not rejected");
+
+        // Mixed source page sizes fit the selected sheet size predictably and never enlarge > 100%.
+        auto mixedView = *atlasView;
+        mixedView.pages[0].width = 2448; mixedView.pages[0].height = 3168;
+        mixedView.pages[1].width = 3168; mixedView.pages[1].height = 2448;
+        auto mixedList = PageLayout::build(mixedView, metrics);
+        goodLayout(*mixedList);
+        auto mixedPlan = ly::planPrint(*mixedList);
+        require(mixedPlan.has_value() && mixedPlan->pages.size() == 2 &&
+                std::abs(mixedPlan->pages[0].scaleFactor - 1.0) < 1e-6 &&
+                std::abs(mixedPlan->pages[1].scaleFactor - (612.0 / 792.0)) < 1e-6 &&
+                mixedPlan->minScaleFactor <= mixedPlan->maxScaleFactor,
+                "Mixed source page sizes did not fit selected sheet predictably");
+
+        // Distinguish an intentional blank source page from an accidental extra output page.
+        auto unusedPageView = *initial;
+        unusedPageView.pages = {initial->defaults, {2, 2448, 3168, 144, 144, 144, 144, 1.0, 99, false}};
+        auto noExtraList = PageLayout::build(unusedPageView, metrics);
+        require(noExtraList->pages.size() == 1 && take(ly::planPrint(*noExtraList)).pages.size() == 1,
+                "Unused non-blank pageSpec created an accidental trailing blank page");
+        auto intentionalBlankView = *initial;
+        intentionalBlankView.pages = {initial->defaults, {2, 2448, 3168, 144, 144, 144, 144, 1.0, 0, true}};
+        auto intentionalBlankList = PageLayout::build(intentionalBlankView, metrics);
+        auto intentionalBlankPlan = ly::planPrint(*intentionalBlankList);
+        require(intentionalBlankList->pages.size() == 2 && intentionalBlankList->pages[1].count == 0 &&
+                intentionalBlankPlan.has_value() && intentionalBlankPlan->pages.size() == 2 &&
+                intentionalBlankPlan->pages[1].sourcePage == 1,
+                "Intentional blank source page was dropped");
+
+        // Inclusive 1-based page ranges: all, first, last, middle, and invalid range rejections.
+        auto threePageView = *atlasView;
+        threePageView.pages.push_back({3, 2448, 3168, 144, 144, 144, 144, 1.0, 0, true});
+        auto threePageList = PageLayout::build(threePageView, metrics);
+        auto allPagesPlan = ly::planPrint(*threePageList);
+        require(allPagesPlan && allPagesPlan->pages.size() == 3, "All-pages range failed");
+        ly::PrintSettings rangeSettings;
+        rangeSettings.pageRange = ly::PrintPageRange{1, 1};
+        auto firstOnly = ly::planPrint(*threePageList, rangeSettings);
+        require(firstOnly && firstOnly->pages.size() == 1 && firstOnly->pages[0].sourcePage == 0 && firstOnly->pages[0].pageNumber == 1,
+                "First-page range failed");
+        rangeSettings.pageRange = ly::PrintPageRange{3, 3};
+        auto lastOnly = ly::planPrint(*threePageList, rangeSettings);
+        require(lastOnly && lastOnly->pages.size() == 1 && lastOnly->pages[0].sourcePage == 2 && lastOnly->pages[0].pageNumber == 3,
+                "Last-page range failed");
+        rangeSettings.pageRange = ly::PrintPageRange{2, 2};
+        auto middleOnly = ly::planPrint(*threePageList, rangeSettings);
+        require(middleOnly && middleOnly->pages.size() == 1 && middleOnly->pages[0].sourcePage == 1 && middleOnly->pages[0].pageNumber == 2,
+                "Middle-page range failed");
+        for (const auto badRange : {ly::PrintPageRange{0, 1}, ly::PrintPageRange{2, 1}, ly::PrintPageRange{1, 4}, ly::PrintPageRange{4, 4}}) {
+            rangeSettings.pageRange = badRange;
+            auto rejectedRange = ly::planPrint(*threePageList, rangeSettings);
+            require(!rejectedRange && rejectedRange.error().code == ly::PrintErrorCode::InvalidRange &&
+                    rejectedRange.error().textId == localization::TextId::PrintInvalidRange,
+                    "Invalid page range was not rejected");
+        }
+
+        // Degenerate/nonfinite paper and margin settings reject.
+        for (double badDim : {0.0, -612.0, 36.0, std::numeric_limits<double>::quiet_NaN(), std::numeric_limits<double>::infinity()}) {
+            ly::PrintSettings badPaper;
+            badPaper.paperWidthPoints = badDim;
+            require(!ly::planPrint(*blank, badPaper), "Invalid paper dimension was accepted");
+        }
+        for (const auto badMargins : {
+            ly::PrintMarginsPoints{-1.0, 0.0, 0.0, 0.0},
+            ly::PrintMarginsPoints{400.0, 400.0, 0.0, 0.0},
+            ly::PrintMarginsPoints{0.0, 0.0, 310.0, 310.0},
+            ly::PrintMarginsPoints{std::numeric_limits<double>::quiet_NaN(), 0.0, 0.0, 0.0}}) {
+            ly::PrintSettings s;
+            s.marginsPoints = badMargins;
+            auto res = ly::planPrint(*blank, s);
+            require(!res && res.error().code == ly::PrintErrorCode::InvalidMargins, "Invalid margins were accepted");
+        }
+
+        // Part order/membership and transposition content and transformed anchors.
+        auto part1List = PageLayout::build(*partView, metrics);
+        auto part1Plan = ly::planPrint(*part1List, landscapeSettings);
+        auto part2Plan = ly::planPrint(*partList, landscapeSettings);
+        require(part1Plan.has_value() && part2Plan.has_value(), "Linked-part print plans failed");
+        std::vector<int> part1StaffOrder;
+        for (const auto& r : part1List->regions) {
+            if (r.source.kind == ly::SourceKind::Staff && r.page == 0 && part1StaffOrder.size() < 3) {
+                part1StaffOrder.push_back(r.source.context.staff);
+            }
+        }
+        require(part1StaffOrder == std::vector<int>({3, 7, 1}), "Part 1 staff order in print source differed");
+        for (const auto* head : glyphs(*partList, "noteheadWhole")) {
+            const auto& pagePlacement = part2Plan->pages[head->page];
+            const double placedX = pagePlacement.translationPoints.x + head->ink.x * pagePlacement.pointsPerEvpu;
+            const double placedY = pagePlacement.translationPoints.y + head->ink.y * pagePlacement.pointsPerEvpu;
+            require(head->source.context.staff == 7 && head->source.context.part == 2 &&
+                    placedX >= pagePlacement.usablePoints.x - 1e-4 &&
+                    placedY >= pagePlacement.usablePoints.y - 1e-4,
+                    "Part 2 transformed note anchor out of bounds or leaked staff");
+        }
+        auto transList = PageLayout::build(*transView, metrics);
+        auto transPlan = ly::planPrint(*transList);
+        require(transPlan.has_value() && glyphs(*transList, "accidentalSharp").size() >= 2,
+                "Transposed score print plan lost written key signature/pitches");
+
+        // Immutability across edit/undo/redo and native reopen, and zero document side effects.
+        auto editDoc = MusicDocument::create("Print Edit");
+        auto editHistory = take(ed::UndoHistory::attach(editDoc));
+        applied(editHistory->execute(take(ed::NoteEntry::insertNote(*editDoc, {c, {0, 1}, {}}, {0, 0}, {1024, 0}))));
+        const auto xmlBeforePrint = editDoc->snapshot().currentXml();
+        const bool dirtyBeforePrint = editDoc->isDirty();
+        const bool needsSaveBeforePrint = editDoc->needsSave();
+        const auto revBeforePrint = editDoc->snapshot().revision();
+        const auto highBeforePrint = editDoc->highestAllocatedEntry();
+
+        auto jobView1 = take(editDoc->snapshot().scoreView());
+        auto jobList1 = PageLayout::build(*jobView1, metrics);
+        auto jobPlan1 = take(ly::planPrint(*jobList1, landscapeSettings));
+        const double noteY1 = jobPlan1.pages[0].translationPoints.y +
+            glyphs(*jobList1, "noteheadBlack")[0]->ink.y * jobPlan1.pages[0].pointsPerEvpu;
+
+        require(editDoc->snapshot().currentXml() == xmlBeforePrint &&
+                editDoc->isDirty() == dirtyBeforePrint &&
+                editDoc->needsSave() == needsSaveBeforePrint &&
+                editDoc->snapshot().revision() == revBeforePrint &&
+                editDoc->highestAllocatedEntry() == highBeforePrint &&
+                editHistory->canUndo() && !editHistory->canRedo(),
+                "Print preparation mutated document, save state or undo history");
+
+        auto editNoteHandle = take(editDoc->entries(c))[0].notes[0].handle;
+        applied(editHistory->execute(take(ed::NoteEntry::changePitch(*editDoc, editNoteHandle, {2, 0}))));
+        auto jobView2 = take(editDoc->snapshot().scoreView());
+        auto jobList2 = PageLayout::build(*jobView2, metrics);
+        auto jobPlan2 = take(ly::planPrint(*jobList2, landscapeSettings));
+        const double noteY2 = jobPlan2.pages[0].translationPoints.y +
+            glyphs(*jobList2, "noteheadBlack")[0]->ink.y * jobPlan2.pages[0].pointsPerEvpu;
+        const double noteY1AfterEdit = jobPlan1.pages[0].translationPoints.y +
+            glyphs(*jobList1, "noteheadBlack")[0]->ink.y * jobPlan1.pages[0].pointsPerEvpu;
+        require(std::abs(noteY1AfterEdit - noteY1) < 1e-9 &&
+                std::abs(noteY2 - (noteY1 - 24.0 * jobPlan1.pages[0].pointsPerEvpu)) < 1e-6 &&
+                jobPlan1.key.revision != jobPlan2.key.revision,
+                "Captured print job mutated or fresh job missed pitch edit");
+
+        applied(editHistory->undo());
+        auto jobListUndo = PageLayout::build(*take(editDoc->snapshot().scoreView()), metrics);
+        auto jobPlanUndo = take(ly::planPrint(*jobListUndo, landscapeSettings));
+        const double noteYUndo = jobPlanUndo.pages[0].translationPoints.y +
+            glyphs(*jobListUndo, "noteheadBlack")[0]->ink.y * jobPlanUndo.pages[0].pointsPerEvpu;
+        require(std::abs(noteYUndo - noteY1) < 1e-6, "Print job after undo did not restore original anchor");
+
+        applied(editHistory->redo());
+        auto jobListRedo = PageLayout::build(*take(editDoc->snapshot().scoreView()), metrics);
+        auto jobPlanRedo = take(ly::planPrint(*jobListRedo, landscapeSettings));
+        const double noteYRedo = jobPlanRedo.pages[0].translationPoints.y +
+            glyphs(*jobListRedo, "noteheadBlack")[0]->ink.y * jobPlanRedo.pages[0].pointsPerEvpu;
+        require(std::abs(noteYRedo - noteY2) < 1e-6, "Print job after redo did not restore edited anchor");
+
+        take(save::saveDocument(*editDoc, scratch.path / "print-reopen.fluidic"));
+        auto reopenedPrintDoc = MusicDocument::open(scratch.path / "print-reopen.fluidic");
+        auto reopenedPrintList = PageLayout::build(*take(reopenedPrintDoc->snapshot().scoreView()), metrics);
+        auto reopenedPrintPlan = take(ly::planPrint(*reopenedPrintList, landscapeSettings));
+        const double noteYReopen = reopenedPrintPlan.pages[0].translationPoints.y +
+            glyphs(*reopenedPrintList, "noteheadBlack")[0]->ink.y * reopenedPrintPlan.pages[0].pointsPerEvpu;
+        require(reopenedPrintPlan.pages.size() == jobPlanRedo.pages.size() &&
+                std::abs(noteYReopen - noteYRedo) < 1e-6 &&
+                reopenedPrintList->primitives.size() == jobListRedo->primitives.size(),
+                "Reopened native save changed print geometry");
+
+        // Table-test the diagnostic whitelist and preflight rejections.
+        for (auto allowedCode : {
+            localization::TextId::LayoutFontSubstitution,
+            localization::TextId::LayoutTextFontSubstitution,
+            localization::TextId::LayoutReflow}) {
+            auto partialAllowed = *first;
+            partialAllowed.outcome = ly::Outcome::Partial;
+            partialAllowed.diagnostics = {LayoutDiagnostic{allowedCode, localization::TextId::NotationOther, {}, "test", 1}};
+            auto res = ly::planPrint(partialAllowed);
+            require(res.has_value() && res->warnings.size() == 1 && res->warnings[0].code == allowedCode,
+                    "Whitelisted partial diagnostic was rejected");
+        }
+        for (auto blockedCode : {
+            localization::TextId::LayoutMissingFont,
+            localization::TextId::LayoutMissingGlyph,
+            localization::TextId::LayoutOmitted,
+            localization::TextId::LayoutLegacyCoverage,
+            localization::TextId::LayoutMoreDiagnostics,
+            localization::TextId::LayoutLimit,
+            localization::TextId::LayoutInvalid}) {
+            auto blockedList = *first;
+            blockedList.outcome = ly::Outcome::Partial;
+            blockedList.diagnostics = {LayoutDiagnostic{blockedCode, localization::TextId::NotationOther, {}, "blocked", 1}};
+            require(!ly::planPrint(blockedList), "Disallowed diagnostic was accepted for printing");
+        }
+        {
+            auto unexplainedPartial = *first;
+            unexplainedPartial.outcome = ly::Outcome::Partial;
+            unexplainedPartial.diagnostics.clear();
+            require(!ly::planPrint(unexplainedPartial), "Unexplained Partial outcome was accepted");
+        }
+        require(!ly::planPrint(*graceList) && !ly::planPrint(*withheld) &&
+                !ly::planPrint(*legacyList) && !ly::planPrint(*limited) &&
+                !ly::planPrint(*failedWithDiagnostics) && !ly::planPrint(*missingSymbols),
+                "Partial/legacy/overflow/failed display lists were accepted for printing");
+        {
+            auto diagMarkerList = *first;
+            diagMarkerList.diagnostics.clear();
+            diagMarkerList.outcome = ly::Outcome::CompleteForSubset;
+            diagMarkerList.primitives[0].source.kind = ly::SourceKind::Diagnostic;
+            require(!ly::planPrint(diagMarkerList), "Diagnostic marker primitive was accepted");
+        }
+        {
+            auto zeroMusicGlyph = *first;
+            for (auto& prim : zeroMusicGlyph.primitives) {
+                if (auto* g = std::get_if<ly::MusicGlyph>(&prim.drawing)) { g->glyph = 0; break; }
+            }
+            require(!ly::planPrint(zeroMusicGlyph), "MusicGlyph with glyph 0 was accepted");
+        }
+        {
+            auto zeroTextGlyph = *tupleList;
+            bool injectedZero = false;
+            for (auto& prim : zeroTextGlyph.primitives) {
+                if (auto* t = std::get_if<ly::Text>(&prim.drawing)) {
+                    if (!t->shaped.runs.empty() && !t->shaped.runs[0].glyphs.empty()) {
+                        t->shaped.runs[0].glyphs[0].glyph = 0;
+                        injectedZero = true;
+                        break;
+                    }
+                }
+            }
+            require(injectedZero && !ly::planPrint(zeroTextGlyph), "Shaped text with glyph 0 was accepted");
+        }
+        {
+            auto outOfPageInk = *first;
+            outOfPageInk.primitives[0].ink.x = -50.0;
+            require(!ly::planPrint(outOfPageInk), "Out-of-page primitive ink was accepted");
+        }
+    }
     if(!evidence.empty()) {
         fs::create_directories(evidence);
         container(evidence/"atlas.musx",tied.xml());container(evidence/"transposed.musx",transposed.xml());

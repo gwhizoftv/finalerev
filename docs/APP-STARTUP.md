@@ -16,9 +16,10 @@ import is not a claim that every feature is understood. The UI presents that
 limit and the diagnostics. [Stage 4](EDITING.md) supplies the editing API, per-window
 Undo/Redo, native Save/Save As, automatic saving and recovery. [Stage 5A](LAYOUT.md)
 adds the current-model score/part view, scrolling, zoom, fit and persistent
-coverage diagnostics. Install Bravura in Font Book before viewing music; missing
+coverage diagnostics. [Stage 5C](PRINTING.md) adds native macOS Page Setup, Print
+and Save as PDF for score and part views. Install Bravura in Font Book before viewing or printing music; missing
 notation fonts produce a visible failed view. No fonts are bundled. Interactive
-note entry, printing/PDF and playback remain future work.
+note entry and playback remain future work.
 
 ## Source boundaries
 
@@ -497,3 +498,10 @@ The production layout contracts, font prerequisites, focused `layout-core` group
 native test/evidence commands and measured acceptance gaps are recorded in
 [LAYOUT.md](LAYOUT.md) and [the evidence index](layout/evidence.json). Historical
 startup screenshots above describe their original revisions.
+
+## Stage 5C printing validation
+
+Native macOS score/part printing, Page Setup, Save as PDF, portable `PrintLayout`
+geometry, shared `ScoreDrawing` page command rendering and recorded acceptance
+evidence are documented in [PRINTING.md](PRINTING.md) and
+[the printing evidence index](printing/evidence.json).

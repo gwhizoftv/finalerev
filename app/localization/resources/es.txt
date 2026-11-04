@@ -123,4 +123,38 @@ es {
     NotationTuplet { "grupo irregular" }
     NotationTie { "ligadura de prolongación" }
     NotationAnnotations { "anotaciones o grabado personalizado" }
+    MenuPageSetup { "Configurar página…" }
+    MenuPrint { "Imprimir…" }
+    MenuSaveAsPdf { "Guardar como PDF…" }
+    PrintTargetScore { "{0} — Partitura" }
+    PrintTargetPart { "{0} — {1}" }
+    PrintAccessoryTarget { "Salida" }
+    PrintAccessoryNotice { "Imprime la partitura o parte tal como se capturó al abrir Imprimir; los cambios posteriores se aplican al siguiente trabajo. Los ajustes de papel y márgenes escalan o colocan las páginas existentes sin reajustar los compases." }
+    PrintAccessoryPdfHint { "Usa el menú PDF del diálogo de impresión o Archivo ▸ Guardar como PDF… para guardar un PDF vectorial." }
+    PrintScalePolicy { "Escala" }
+    PrintScaleFit { "Ajustar al área imprimible" }
+    PrintScaleActual { "Tamaño real (100 %)" }
+    PrintScaleSummary { "{0} ({1, number, percent})" }
+    PrintMargins { "Márgenes de salida (pt)" }
+    PrintMarginTop { "Superior" }
+    PrintMarginBottom { "Inferior" }
+    PrintMarginLeft { "Izquierdo" }
+    PrintMarginRight { "Derecho" }
+    PrintPaperSummary { "Papel" }
+    PrintPaperValue { "{0} × {1} pt" }
+    PrintFailedTitle { "No se pudo imprimir ni guardar el PDF" }
+    PrintWarningTitle { "¿Imprimir con avisos de diseño?" }
+    PrintWarningDetails { "{0, plural, one {Se aplica # aviso de diseño a esta salida} other {Se aplican # avisos de diseño a esta salida}}:\n{1}" }
+    ButtonContinue { "Continuar" }
+    PrintInvalidLayout { "El diseño de la partitura está incompleto o falló y no se puede imprimir." }
+    PrintEmptyPages { "La partitura no tiene páginas imprimibles ni notación musical." }
+    PrintInvalidPaper { "El tamaño de papel, la orientación o el área imprimible seleccionados no son válidos." }
+    PrintInvalidMargins { "Los márgenes de salida seleccionados no dejan área imprimible en la hoja." }
+    PrintInvalidRange { "El intervalo de páginas seleccionado ({0}–{1}) está fuera de {2, plural, one {la # página} other {las # páginas}} del documento." }
+    PrintActualSizeClips { "La página {0} supera el área imprimible a tamaño real. Elige Ajustar al área imprimible o selecciona un papel más grande o márgenes más pequeños." }
+    PrintUnsupportedContent { "Esta partitura contiene símbolos musicales faltantes o notación no compatible que no se puede imprimir con precisión." }
+    PrintProtectedDestination { "El destino del PDF no puede sobrescribir la partitura abierta ni su archivo de origen." }
+    PrintDestinationExists { "{0} ya existe y no se ha reemplazado." }
+    PrintWriteFailed { "No se pudo escribir o verificar el PDF: {0}" }
+    PrintCleanupFailed { "La salida PDF falló y no se pudo eliminar un archivo temporal: {0}" }
 }

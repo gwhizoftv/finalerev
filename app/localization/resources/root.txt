@@ -123,4 +123,38 @@ root {
     NotationTuplet { "tuplet" }
     NotationTie { "tie" }
     NotationAnnotations { "annotations or custom engraving" }
+    MenuPageSetup { "Page Setup…" }
+    MenuPrint { "Print…" }
+    MenuSaveAsPdf { "Save as PDF…" }
+    PrintTargetScore { "{0} — Score" }
+    PrintTargetPart { "{0} — {1}" }
+    PrintAccessoryTarget { "Output" }
+    PrintAccessoryNotice { "Prints the score or part as captured when Print opened; later edits apply to the next job. Paper and margin settings scale or place existing score pages without reflowing measures." }
+    PrintAccessoryPdfHint { "Use the PDF menu in the print dialog or File ▸ Save as PDF… to save a vector PDF." }
+    PrintScalePolicy { "Scaling" }
+    PrintScaleFit { "Fit to Printable Area" }
+    PrintScaleActual { "Actual Size (100%)" }
+    PrintScaleSummary { "{0} ({1, number, percent})" }
+    PrintMargins { "Output Margins (pt)" }
+    PrintMarginTop { "Top" }
+    PrintMarginBottom { "Bottom" }
+    PrintMarginLeft { "Left" }
+    PrintMarginRight { "Right" }
+    PrintPaperSummary { "Paper" }
+    PrintPaperValue { "{0} × {1} pt" }
+    PrintFailedTitle { "Could not print or save PDF" }
+    PrintWarningTitle { "Print with layout notices?" }
+    PrintWarningDetails { "{0, plural, one {# layout notice applies to this output} other {# layout notices apply to this output}}:\n{1}" }
+    ButtonContinue { "Continue" }
+    PrintInvalidLayout { "The score layout is incomplete or failed and cannot be printed." }
+    PrintEmptyPages { "The score has no printable pages or musical notation." }
+    PrintInvalidPaper { "The selected paper size, orientation, or printable area is invalid." }
+    PrintInvalidMargins { "The selected output margins leave no printable area on the sheet." }
+    PrintInvalidRange { "The selected page range ({0}–{1}) is outside the document’s {2, plural, one {# page} other {# pages}}." }
+    PrintActualSizeClips { "Page {0} exceeds the printable area at Actual Size. Choose Fit to Printable Area or select larger paper or smaller margins." }
+    PrintUnsupportedContent { "This score contains missing notation glyphs or unsupported notation that cannot be printed accurately." }
+    PrintProtectedDestination { "The PDF destination cannot overwrite the open score or its original source file." }
+    PrintDestinationExists { "{0} already exists and was not replaced." }
+    PrintWriteFailed { "The PDF could not be written or verified: {0}" }
+    PrintCleanupFailed { "The PDF output failed and a temporary file could not be removed: {0}" }
 }

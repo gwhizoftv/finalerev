@@ -123,4 +123,38 @@ it {
     NotationTuplet { "gruppo irregolare" }
     NotationTie { "legatura di valore" }
     NotationAnnotations { "annotazioni o incisione personalizzata" }
+    MenuPageSetup { "Formato di stampa…" }
+    MenuPrint { "Stampa…" }
+    MenuSaveAsPdf { "Salva come PDF…" }
+    PrintTargetScore { "{0} — Partitura" }
+    PrintTargetPart { "{0} — {1}" }
+    PrintAccessoryTarget { "Output" }
+    PrintAccessoryNotice { "Stampa la partitura o la parte così come acquisita all’apertura di Stampa; le modifiche successive si applicano al lavoro seguente. Le impostazioni di carta e margini ridimensionano o posizionano le pagine esistenti senza reimpaginare le battute." }
+    PrintAccessoryPdfHint { "Usa il menu PDF nella finestra di stampa o File ▸ Salva come PDF… per salvare un PDF vettoriale." }
+    PrintScalePolicy { "Scala" }
+    PrintScaleFit { "Adatta all’area stampabile" }
+    PrintScaleActual { "Dimensioni reali (100%)" }
+    PrintScaleSummary { "{0} ({1, number, percent})" }
+    PrintMargins { "Margini di stampa (pt)" }
+    PrintMarginTop { "Superiore" }
+    PrintMarginBottom { "Inferiore" }
+    PrintMarginLeft { "Sinistro" }
+    PrintMarginRight { "Destro" }
+    PrintPaperSummary { "Carta" }
+    PrintPaperValue { "{0} × {1} pt" }
+    PrintFailedTitle { "Impossibile stampare o salvare il PDF" }
+    PrintWarningTitle { "Stampare con avvisi di impaginazione?" }
+    PrintWarningDetails { "{0, plural, one {Si applica # avviso di impaginazione a questo output} other {Si applicano # avvisi di impaginazione a questo output}}:\n{1}" }
+    ButtonContinue { "Continua" }
+    PrintInvalidLayout { "L’impaginazione della partitura è incompleta o non è riuscita e non può essere stampata." }
+    PrintEmptyPages { "La partitura non contiene pagine stampabili né notazione musicale." }
+    PrintInvalidPaper { "Il formato carta, l’orientamento o l’area stampabile selezionati non sono validi." }
+    PrintInvalidMargins { "I margini di stampa selezionati non lasciano area stampabile sul foglio." }
+    PrintInvalidRange { "L’intervallo di pagine selezionato ({0}–{1}) è fuori {2, plural, one {dalla # pagina} other {dalle # pagine}} del documento." }
+    PrintActualSizeClips { "La pagina {0} supera l’area stampabile a dimensioni reali. Scegli Adatta all’area stampabile oppure seleziona un formato carta più grande o margini più ridotti." }
+    PrintUnsupportedContent { "Questa partitura contiene simboli musicali mancanti o notazione non supportata che non può essere stampata con precisione." }
+    PrintProtectedDestination { "La destinazione del PDF non può sovrascrivere la partitura aperta o il relativo file di origine." }
+    PrintDestinationExists { "{0} esiste già e non è stato sostituito." }
+    PrintWriteFailed { "Impossibile scrivere o verificare il PDF: {0}" }
+    PrintCleanupFailed { "L’output PDF non è riuscito e non è stato possibile rimuovere un file temporaneo: {0}" }
 }

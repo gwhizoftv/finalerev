@@ -132,7 +132,41 @@ enum class Language { English, Spanish, Italian };
     X(SummaryNewDocument) \
     X(SummaryLoaded) \
     X(SummaryImportNotes) \
-    X(InvalidTextEncoding)
+    X(InvalidTextEncoding) \
+    X(MenuPageSetup) \
+    X(MenuPrint) \
+    X(MenuSaveAsPdf) \
+    X(PrintTargetScore) \
+    X(PrintTargetPart) \
+    X(PrintAccessoryTarget) \
+    X(PrintAccessoryNotice) \
+    X(PrintAccessoryPdfHint) \
+    X(PrintScalePolicy) \
+    X(PrintScaleFit) \
+    X(PrintScaleActual) \
+    X(PrintScaleSummary) \
+    X(PrintMargins) \
+    X(PrintMarginTop) \
+    X(PrintMarginBottom) \
+    X(PrintMarginLeft) \
+    X(PrintMarginRight) \
+    X(PrintPaperSummary) \
+    X(PrintPaperValue) \
+    X(PrintFailedTitle) \
+    X(PrintWarningTitle) \
+    X(PrintWarningDetails) \
+    X(ButtonContinue) \
+    X(PrintInvalidLayout) \
+    X(PrintEmptyPages) \
+    X(PrintInvalidPaper) \
+    X(PrintInvalidMargins) \
+    X(PrintInvalidRange) \
+    X(PrintActualSizeClips) \
+    X(PrintUnsupportedContent) \
+    X(PrintProtectedDestination) \
+    X(PrintDestinationExists) \
+    X(PrintWriteFailed) \
+    X(PrintCleanupFailed)
 
 enum class TextId {
 #define FINALEREV_TEXT_ID(name) name,

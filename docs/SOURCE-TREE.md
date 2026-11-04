@@ -240,7 +240,8 @@ layout and MusView. The rows labelled proposed below remain future work.
 | Welcome window | `FinaleLaunchDialog.{h,mm}` | `FCMacDocumentController` | range 471 |
 | Menus | `ApplicationMenus.{h,mm}` | Document operations through `FCMacDocumentController`; editing commands remain proposed | ranges 055, 019 |
 | Fonts (5A) | `CoreTextFontMetrics.{h,mm}` | `FontMetrics` | Core Text |
-| Printing (proposed) | `ScorePrinting.{h,mm}` | `PageLayout` | ranges 038, 056 (ambiguous) |
+| Shared drawing (5C) | `ScoreDrawing.{h,mm}` | `PageLayout`, `CoreTextFontMetrics` | Core Graphics, Core Text |
+| Printing and PDF (5C) | `ScorePrinting.{h,mm}` | `PrintLayout`, `ScoreDrawing` | ranges 038, 056 (ambiguous); [PRINTING](PRINTING.md) |
 | Playback (proposed) | `AudioUnitPlaybackBackend.{h,mm}` | `PlaybackBackend`, `PerformanceTimeline` | ranges 012, 021; [ROADMAP](ROADMAP.md#native-playback-strategy) |
 | Feature dialogs (proposed) | added with each feature | the feature's portable operations | 84 dialog records are `deferred` in the crosswalk |
 
@@ -419,6 +420,8 @@ Generated from [design.json](source-tree/design.json) and the two crosswalk tabl
 │   │   ├── NotationLayout.h
 │   │   ├── PageLayout.cpp
 │   │   ├── PageLayout.h
+│   │   ├── PrintLayout.cpp
+│   │   ├── PrintLayout.h
 │   │   ├── SystemLayout.cpp
 │   │   └── SystemLayout.h
 │   ├── localization/
@@ -453,6 +456,8 @@ Generated from [design.json](source-tree/design.json) and the two crosswalk tabl
 │   │   ├── MusicWindowController.mm
 │   │   ├── MusView.h
 │   │   ├── MusView.mm
+│   │   ├── ScoreDrawing.h
+│   │   ├── ScoreDrawing.mm
 │   │   ├── ScorePrinting.h
 │   │   └── ScorePrinting.mm
 │   ├── playback/
@@ -497,14 +502,14 @@ Generated from [design.json](source-tree/design.json) and the two crosswalk tabl
 | `finalerev-localization` | `app/localization` | static-library | portable | existing |  | icu | User-visible text catalog (issue 62): text IDs, English, Spanish and Italian ICU resources, ICU locale matching, the process language and typed ICU MessageFormat formatting. Used by the document core and every platform UI. |
 | `finalerev-document` | `app/document` | static-library | portable | existing | `finalerev-localization` | musx, finale_mus_reader, denigma, pugixml, zlib, nlohmann_json | Immutable published musical states, import/reconstruction, bounded preservation/native save and current-state portable exports; open-document registry remains proposed. |
 | `finalerev-editing` | `app/editing` | static-library | portable | existing | `finalerev-document` |  | Production commands, exclusive transaction/history ownership, stable musical selection and bounded note/tuplet/part edits over the document reconstruction API. |
-| `finalerev-layout` | `app/layout` | static-library | portable | existing | `finalerev-document` | smufl_mapping | Owned current-revision projection to measured notation, systems, physical pages, drawing commands, source-associated ink/pick regions and diagnostics; no platform types. |
+| `finalerev-layout` | `app/layout` | static-library | portable | existing | `finalerev-document` | smufl_mapping | Owned current-revision projection to measured notation, systems, physical pages, print/page-placement geometry, drawing commands, source-associated ink/pick regions and diagnostics; no platform types. |
 | `finalerev-playback` | `app/playback` | static-library | portable | proposed | `finalerev-document` | musx | Repeat traversal, tempo and the performance-event timeline, document playback settings and the backend interface that platforms implement. |
-| `finalerev-macos-ui` | `app/macos` | static-library | macos | existing | `finalerev-document`, `finalerev-localization`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | AppKit, UniformTypeIdentifiers, CoreText, CoreGraphics, AVFAudio | Native lifecycle, score/part viewing, Core Text metrics, per-window history and save/autosave/recovery. Printing, interactive note-entry UI and playback remain proposed. |
+| `finalerev-macos-ui` | `app/macos` | static-library | macos | existing | `finalerev-document`, `finalerev-localization`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | AppKit, UniformTypeIdentifiers, CoreText, CoreGraphics, AVFAudio | Native lifecycle, score/part viewing, Core Text metrics, per-window history, save/autosave/recovery and printing/PDF output. Interactive note-entry UI and playback remain proposed. |
 | `Fluidic` | `app/macos` | macos-bundle-executable | macos | existing | `finalerev-macos-ui` | AppKit | Bundle entry point: compiles main.mm and links finalerev-macos-ui (stage 2); --inspect uses MusicDocument through the UI library's public document dependency. |
 | `finalerev-windows-ui` | `app/windows` | static-library | windows | proposed | `finalerev-document`, `finalerev-localization`, `finalerev-editing`, `finalerev-layout`, `finalerev-playback` | Windows SDK (UI framework is an open decision) | Separate Windows UI library with the same responsibilities as the macOS library. Framework (Win32 with Direct2D/DirectWrite or WinUI 3) is an open decision; no Windows file name is recovered evidence. |
 | `FluidicWin` | `app/windows` | windows-executable | windows | proposed | `finalerev-windows-ui` |  | Windows entry point only (output name Fluidic.exe). |
-| `finalerev-document-tests` | `tests` | test-executable | portable | existing | `finalerev-document`, `finalerev-localization`, `finalerev-editing`, `finalerev-layout` | denigma | Headless document, localization, export, editing and layout CTest groups; controlled-metrics layout evidence and opt-in writer/corpus modes. |
-| `finalerev-mac-editing-tests` | `tests` | test-executable | macos | existing | `finalerev-macos-ui` | AppKit | Opt-in local AppKit responder/save/recovery and score-view lifecycle acceptance, with real-font layout/redraw evidence. Disabled in routine headless CI. |
+| `finalerev-document-tests` | `tests` | test-executable | portable | existing | `finalerev-document`, `finalerev-localization`, `finalerev-editing`, `finalerev-layout` | denigma | Headless document, localization, export, editing, layout and print-geometry CTest groups; controlled-metrics layout/print evidence and opt-in writer/corpus modes. |
+| `finalerev-mac-editing-tests` | `tests` | test-executable | macos | existing | `finalerev-macos-ui` | AppKit | Opt-in local AppKit responder/save/recovery, score-view and native print/PDF acceptance, with real-font layout/redraw/PDF evidence. Disabled in routine headless CI. |
 
 ### File catalog
 
@@ -571,6 +576,8 @@ Every existing or proposed application file, by build target. *Implementation* i
 | `app/layout/CMakeLists.txt` | existing | build | Declares finalerev-layout; links finalerev-document and smufl_mapping, and adds layout-core to the existing portable test executable. |  |  |  | high |
 | `app/layout/PageLayout.h` | existing | app | Pages, margins and system placement for score and parts. | [482 EPageMgr.cpp](source-files/482-EPageMgr.cpp.md), [547 pagespec.cpp](source-files/547-pagespec.cpp.md) | `musx@cfbc896e3375:src/musx/dom/Others.h` | `finalerev::layout::PageLayout::build`; app/document/ScoreView.h, app/layout/FontMetrics.h, app/layout/DisplayList.h | medium; edraw::EPageMgr functions also occur in other ranges (for example 307 PAIRIMT.CPP). |
 | `app/layout/PageLayout.cpp` | existing | app | Page layout implementation. | [482 EPageMgr.cpp](source-files/482-EPageMgr.cpp.md) |  | app/layout/PageLayout.h | medium |
+| `app/layout/PrintLayout.h` | existing | app | Portable print job contract: immutable snapshot/layout capture, EVPU-to-point conversion, paper/imageable placement, page ranges, preflight diagnostics and JSON evidence. |  |  | `finalerev::layout::PrintLayout::prepare`; app/layout/PageLayout.h | high |
+| `app/layout/PrintLayout.cpp` | existing | app | Print job preparation, page-range and scale-policy validation, point-space page placement and preflight whitelist classification. |  |  | app/layout/PrintLayout.h | high |
 | `app/layout/SystemLayout.h` | existing | app | Fitting measures into systems and music spacing within a system. | [493 FitSystems.cpp](source-files/493-FitSystems.cpp.md), [412 MusicSpacingOptions.cpp](source-files/412-MusicSpacingOptions.cpp.md) |  | `finalerev::layout::detail::arrangeSystems`; app/layout/NotationLayout.h | low |
 | `app/layout/SystemLayout.cpp` | existing | app | System fitting and spacing implementation. | [493 FitSystems.cpp](source-files/493-FitSystems.cpp.md) |  | app/layout/SystemLayout.h | low |
 | `app/layout/NotationLayout.h` | existing | app | Placement of staves, entries, beams, ties, tuplets, expressions and shapes into the display list. | [410 DRAWSTAV.CPP](source-files/410-DRAWSTAV.CPP.md) |  | `finalerev::layout::detail::measureNotation`, `finalerev::layout::detail::drawMeasure`; app/layout/DisplayList.h | low; Group per notation family once implementation starts; the recovered DRAW*.CPP ranges are evidence of families, not file boundaries. |
@@ -604,17 +611,19 @@ Every existing or proposed application file, by build target. *Implementation* i
 | `app/macos/FCMacDocumentController.h` | existing | app | NSObject document controller interface: Open/New actions and file opening; NSDocumentController adoption and recent documents remain future work. | [020 FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md) |  | `FCMacDocumentController`; AppKit | high |
 | `app/macos/FCMacDocumentController.mm` | existing | app | Open/New/native/recovery routing and ownership of score-window controllers, removed when closed. | [020 FCMacDocumentController.mm](source-files/020-FCMacDocumentController.mm.md) |  | app/macos/FCMacDocumentController.h, app/macos/MusicWindowController.h, app/document/MusicDocument.h, UniformTypeIdentifiers | high |
 | `app/macos/MusicWindowController.h` | existing | app | Score window controller interface and the shared UTF-8 and catalog-text conversions to NSString. | [013 MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) |  | `MusicWindowController`, `FCStringWithUTF8`, `FCText`; AppKit, app/document/MusicDocument.h, app/localization/Localization.h | high |
-| `app/macos/MusicWindowController.mm` | existing | app | Owns session/history/save/recovery, score/part controls and diagnostics, and generation-guarded serial asynchronous layout publication. | [013 MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) |  | app/macos/MusicWindowController.h, app/document/MusicDocument.h | high |
+| `app/macos/MusicWindowController.mm` | existing | app | Owns session/history/save/recovery, score/part controls and diagnostics, generation-guarded serial asynchronous layout publication and ephemeral per-window print/PDF actions. | [013 MusicWindowController.mm](source-files/013-MusicWindowController.mm.md) |  | app/macos/MusicWindowController.h, app/macos/ScorePrinting.h, app/document/MusicDocument.h | high |
 | `app/macos/FinaleLaunchDialog.h` | existing | app | Welcome/startup window interface. | [471 FinaleLaunchDialog.cpp](source-files/471-FinaleLaunchDialog.cpp.md) |  | `FinaleLaunchDialog`; AppKit, app/macos/FCMacDocumentController.h | medium |
 | `app/macos/FinaleLaunchDialog.mm` | existing | app | Welcome window with Open/New and catalog text; Objective-C++ adaptation of Finale's portable fcdlg::FinaleLaunchDialog. | [471 FinaleLaunchDialog.cpp](source-files/471-FinaleLaunchDialog.cpp.md) |  | app/macos/FinaleLaunchDialog.h, app/macos/FCMacDocumentController.h, app/macos/MusicWindowController.h | medium; Finale's file is .cpp (fcdlg dialog framework); ours is AppKit .mm, and the Windows welcome window is separate. |
 | `app/macos/ApplicationMenus.h` | existing | app | Main menu construction and dispatch to the document controller and standard AppKit responders; editing commands remain future work. | [055 MenuUtilities.cpp](source-files/055-MenuUtilities.cpp.md), [019 DOMENUCOMMAND.CPP](source-files/019-DOMENUCOMMAND.CPP.md) |  | AppKit, app/macos/FCMacDocumentController.h | medium |
-| `app/macos/ApplicationMenus.mm` | existing | app | Localized native menus with standard nil-target Save/Save As/Undo/Redo responder actions. | [055 MenuUtilities.cpp](source-files/055-MenuUtilities.cpp.md) |  | app/macos/ApplicationMenus.h, app/macos/FCMacDocumentController.h, app/macos/MusicWindowController.h | medium |
+| `app/macos/ApplicationMenus.mm` | existing | app | Localized native menus with standard nil-target Save/Save As/Page Setup/Print/Save as PDF/Undo/Redo responder actions. | [055 MenuUtilities.cpp](source-files/055-MenuUtilities.cpp.md) |  | app/macos/ApplicationMenus.h, app/macos/FCMacDocumentController.h, app/macos/MusicWindowController.h | medium |
 | `app/macos/MusView.h` | existing | app | Read-only AppKit score view, displayed output and invertible page/view transforms; interactive editing remains Stage 5B. | [027 MusView.mm](source-files/027-MusView.mm.md) |  | `MusView`; AppKit | medium |
-| `app/macos/MusView.mm` | existing | app | Draws immutable physical-page commands with the exact measured Core Text fonts, culls by ink, and implements view-only scrolling/zoom/fit transforms. | [027 MusView.mm](source-files/027-MusView.mm.md), [066 HardwareRoutines.mm](source-files/066-HardwareRoutines.mm.md) |  | app/layout/DisplayList.h, app/macos/CoreTextFontMetrics.h | medium |
+| `app/macos/MusView.mm` | existing | app | Draws immutable physical-page commands through ScoreDrawing with the exact measured Core Text fonts, culls by ink, and implements view-only scrolling/zoom/fit transforms. | [027 MusView.mm](source-files/027-MusView.mm.md), [066 HardwareRoutines.mm](source-files/066-HardwareRoutines.mm.md) |  | app/layout/DisplayList.h, app/macos/CoreTextFontMetrics.h, app/macos/ScoreDrawing.h | medium |
 | `app/macos/CoreTextFontMetrics.h` | existing | app | Core Text implementation of layout/FontMetrics. |  |  | app/layout/FontMetrics.h, CoreText | medium |
 | `app/macos/CoreTextFontMetrics.mm` | existing | app | Font metrics implementation. |  |  | app/macos/CoreTextFontMetrics.h | medium |
-| `app/macos/ScorePrinting.h` | proposed | app | Printing of laid-out pages through NSPrintOperation. | [038 CMSYS.cpp](source-files/038-CMSYS.cpp.md), [056 SnappyPalette.mm](source-files/056-SnappyPalette.mm.md) |  | app/layout/PageLayout.h, AppKit | low; Finale's print classes (FinCocoaPrintDataObject, FinCocoaPrintView) sit in ranges named after other files; the cited ranges are ambiguous. |
-| `app/macos/ScorePrinting.mm` | proposed | app | Printing implementation. |  |  | app/macos/ScorePrinting.h | low |
+| `app/macos/ScoreDrawing.h` | existing | app | Shared Core Graphics / Core Text page-command painter used by MusView and ScorePrinting so screen and PDF output share one command renderer. |  |  | `finalerev::macos::drawPageCommands`; app/layout/PageLayout.h, app/macos/CoreTextFontMetrics.h, CoreGraphics, CoreText | high |
+| `app/macos/ScoreDrawing.mm` | existing | app | Shared Core Graphics / Core Text glyph, line, rectangle, curve and text-run drawing in top-left EVPU coordinates. |  |  | app/macos/ScoreDrawing.h | high |
+| `app/macos/ScorePrinting.h` | existing | app | Native macOS print/page-setup/PDF controller, immutable job execution, accessory view and atomic PDF publication over NSPrintOperation. | [038 CMSYS.cpp](source-files/038-CMSYS.cpp.md), [056 SnappyPalette.mm](source-files/056-SnappyPalette.mm.md) |  | `finalerev::macos::writePdfFile`, `finalerev::macos::createPrintOperation`; app/layout/PrintLayout.h, app/macos/ScoreDrawing.h, AppKit | medium; Finale's print classes (FinCocoaPrintDataObject, FinCocoaPrintView) sit in ranges named after other files; the cited ranges are ambiguous. |
+| `app/macos/ScorePrinting.mm` | existing | app | Paging NSView subclass, PrintLayout placement transform, accessory controls, preflight sheets and sibling-temporary atomic PDF export. |  |  | app/macos/ScorePrinting.h | medium |
 | `app/macos/AudioUnitPlaybackBackend.h` | proposed | app | Implements playback/PlaybackBackend with AVAudioEngine, AVAudioUnitSampler and hosted AU instruments. | [012 AUEditWindowCocoaController.mm](source-files/012-AUEditWindowCocoaController.mm.md), [021 AudioUnitSetup.cpp](source-files/021-AudioUnitSetup.cpp.md) |  | app/playback/PlaybackBackend.h, AVFAudio | medium; NotePerformer compatibility with our host is unverified (ROADMAP.md). |
 | `app/macos/AudioUnitPlaybackBackend.mm` | proposed | app | AU host implementation. | [021 AudioUnitSetup.cpp](source-files/021-AudioUnitSetup.cpp.md) |  | app/macos/AudioUnitPlaybackBackend.h | medium |
 
@@ -660,13 +669,13 @@ Every existing or proposed application file, by build target. *Implementation* i
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `tests/MusicDocumentTests.cpp` | existing | app | Portable import/localization/export/editing regressions, fault injection and an opt-in production mutation/writer gate using controlled external copies. |  |  | `main`; app/document/MusicDocument.h, app/document/export/ScoreExport.h | high |
+| `tests/MusicDocumentTests.cpp` | existing | app | Portable import/localization/export/editing/layout/print-geometry regressions, fault injection and opt-in production mutation/writer/layout-atlas gates using controlled external copies. |  |  | `main`; app/document/MusicDocument.h, app/document/export/ScoreExport.h, app/layout/PrintLayout.h | high |
 
 #### `finalerev-mac-editing-tests`
 
 | Path | Status | Implementation | Responsibility | Finale references | Dependency references | Entry points and dependencies | Confidence and open questions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `tests/MacEditingTests.mm` | existing | app | Opt-in attended AppKit acceptance: two document histories, localized responder/text/field-editor actions, close/Save Cancel, autosave/recovery and termination. |  |  | app/macos/MusicWindowController.h, app/macos/ApplicationMenus.h, app/macos/FinaleAppDelegate.h | high |
+| `tests/MacEditingTests.mm` | existing | app | Opt-in attended AppKit acceptance: two document histories, localized responder/text/field-editor actions, close/Save Cancel, autosave/recovery, score/part view, native print/PDF output and `--print-evidence`. |  |  | app/macos/MusicWindowController.h, app/macos/ApplicationMenus.h, app/macos/FinaleAppDelegate.h, app/macos/ScorePrinting.h | high |
 
 ### Current-to-proposed paths
 
@@ -736,6 +745,12 @@ Every existing or proposed application file, by build target. *Implementation* i
 | `app/macos/MusView.mm` | `app/macos/MusView.mm` | implemented for Stage 5A score viewing in issue 68 | 0 |
 | `app/macos/CoreTextFontMetrics.h` | `app/macos/CoreTextFontMetrics.h` | implemented for Stage 5A score viewing in issue 68 | 0 |
 | `app/macos/CoreTextFontMetrics.mm` | `app/macos/CoreTextFontMetrics.mm` | implemented for Stage 5A score viewing in issue 68 | 0 |
+| `app/layout/PrintLayout.h` | `app/layout/PrintLayout.h` | implemented for Stage 5C printing/PDF output in issue 70 | 0 |
+| `app/layout/PrintLayout.cpp` | `app/layout/PrintLayout.cpp` | implemented for Stage 5C printing/PDF output in issue 70 | 0 |
+| `app/macos/ScoreDrawing.h` | `app/macos/ScoreDrawing.h` | implemented for Stage 5C printing/PDF output in issue 70 | 0 |
+| `app/macos/ScoreDrawing.mm` | `app/macos/ScoreDrawing.mm` | implemented for Stage 5C printing/PDF output in issue 70 | 0 |
+| `app/macos/ScorePrinting.h` | `app/macos/ScorePrinting.h` | implemented for Stage 5C printing/PDF output in issue 70 | 0 |
+| `app/macos/ScorePrinting.mm` | `app/macos/ScorePrinting.mm` | implemented for Stage 5C printing/PDF output in issue 70 | 0 |
 
 ### Migration stages
 
@@ -745,7 +760,7 @@ Every existing or proposed application file, by build target. *Implementation* i
 | 2 | component extraction | Completed in issue 60: extracted FinaleAppDelegate, FCMacDocumentController, MusicWindowController, FinaleLaunchDialog and ApplicationMenus into finalerev-macos-ui; Fluidic keeps main.mm and its unchanged --inspect path. Behaviour and CI scope unchanged. |
 | 3 | dependency reuse | Completed in issue 64: portable ScoreExport for MusicXML, MNX, MuseScore style sheets and Finale Shape Designer SVGs, with retained-input routing, multiple outputs, options, diagnostics and a no-overwrite directory writer; native Export UI remains a follow-up. |
 | 4 | new implementation | Implemented in issue 66: production EditCommand, UndoHistory, Selection and NoteEntry, validated document reconstruction, bounded preservation/native save and AppKit save/autosave/recovery. EDITING.md and its evidence index define the support boundary and recorded checks. |
-| 5 | new implementation | 5A: current-model portable layout, exact-font macOS score/part view and explicit diagnostics (issue 68; acceptance in LAYOUT.md). 5B: interactive editing UI remains proposed. 5C: printing/PDF remains proposed. |
+| 5 | new implementation | 5A: current-model portable layout, exact-font macOS score/part view and explicit diagnostics (issue 68; acceptance in LAYOUT.md). 5B: interactive editing UI remains proposed. 5C: native macOS score/part printing and PDF output (issue 70; acceptance in PRINTING.md). |
 | 6 | new implementation | Playback timeline, repeat traversal and settings, then the macOS Audio Unit backend. |
 | 7 | new implementation | Windows UI library and FluidicWin after the Windows framework decision. |
 

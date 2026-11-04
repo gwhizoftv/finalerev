@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 1,
+  "issue": 70,
+  "stage": "5C",
+  "generatedAt": "2026-11-04T04:28:00Z",
+  "status": "Stage 5C native macOS score/part printing and PDF output implemented and verified locally; remaining platform/hardware acceptance gaps are explicit.",
+  "scopeHash": "a402bf4cb0a531881ab98e02c3f3a7f414fb77cc1b62c01f7816e94f6f80bb28",
+  "actionId": "c54d59d6-175c-4b4d-bbea-ddd1c551ef29",
+  "testedSourceFileHashes": {
+    "app/layout/CMakeLists.txt": "c82df3b3b33705cd44b3365c8fff368a1de4ba7f38ef5813622818824cb179f1",
+    "app/layout/PrintLayout.cpp": "9792f2b516b0e441a3182bfd2888f7729dc6b0e3f062b7dc94a7a92b8326d56e",
+    "app/layout/PrintLayout.h": "47df4ad31da82e57fd78376e8cfd77e1b76043e5b35b34178c8e274b01bc85cd",
+    "app/layout/SystemLayout.cpp": "64982ffa39a881f5f3bdfe7e6136e3ee0af0314a91b18a99b0c58ca4c889a560",
+    "app/localization/Localization.h": "c43e3099e4f099f8c0acb517988096a9988fd6afcc91728cac98f146ce23a6e4",
+    "app/localization/resources/es.txt": "5f727ae7de4fef6a032f20b5255348f3fbdffc4ec7d2cdddbd13c1bcfd946697",
+    "app/localization/resources/it.txt": "661d7fe9d491ac5c34a45dcfbef5824a67a8bd564ff6f439793f37dae0a3d140",
+    "app/localization/resources/root.txt": "683fd34cd37612b757e11188f1ba6225c1913cd4d42796b050c63334d17efdd4",
+    "app/macos/ApplicationMenus.mm": "db8e8dcbef524040793957bf1a76ba2fa4f94bfec0d6a904f38c75971daf5cb3",
+    "app/macos/CMakeLists.txt": "dd6da918c10c00fe50bdc6d5281610785097f6c4e1aa15c8ac952593e5d0d12e",
+    "app/macos/MusView.mm": "84bc66c87fff9df2ec6b01000722fb6b7299c8595a88c1cd385ffa99a2a5db64",
+    "app/macos/MusicWindowController.h": "365bd93b84f8a8cd1d8f553c164d6bf091969ae8ffc51474cf5a04d7b5b73561",
+    "app/macos/MusicWindowController.mm": "06a4fc506c66d244bfee39ac7f43783e12002498f00abb7c390180c6187dc362",
+    "app/macos/ScoreDrawing.h": "d9689dd9563d9683f758d16bd49f46fea830cff11e8f46bd9cebe213229af8cb",
+    "app/macos/ScoreDrawing.mm": "e2289da20be37559b66083d50f2b8ce631202e9d73cdef602071d24092cb136c",
+    "app/macos/ScorePrinting.h": "13e6808075dd7ba01a2f157ed93acb6ba46cae23eb7e4e22e20eb3926497db2b",
+    "app/macos/ScorePrinting.mm": "487ba9b20d8c7bdfdfe61fcf11082efdfb6b2a17a4ca0fe303717553bca4e729",
+    "tests/MacEditingTests.mm": "190c95b1a14e7325e18359a7f602fb6c8464d24ec2178520651c3ac9b46dd245",
+    "tests/MusicDocumentTests.cpp": "7421ee9ea61f960433758912c9f163f0e6cc3cd72ad48825c45001b7a6c69322"
+  },
+  "testedSourceManifestSha256": "b6ffcdf57dd1fa6fe2aab687a9616715e97fc587549a9b791dd21314fe9d14bb",
+  "environment": {
+    "os": "macOS 26.4.1 (25E253)",
+    "compiler": "Apple clang 21.0.0 (clang-2100.1.1.101)",
+    "architecture": "arm64",
+    "buildMode": "Debug",
+    "pdfTools": {
+      "pdfinfo": "poppler 26.02.0",
+      "pdffonts": "poppler 26.02.0",
+      "pdftoppm": "poppler 26.02.0"
+    },
+    "fonts": [
+      {
+        "postScript": "Bravura",
+        "version": "Version 1.450",
+        "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47"
+      },
+      {
+        "postScript": "Helvetica",
+        "version": "17.0d1e1",
+        "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a"
+      }
+    ]
+  },
+  "commands": [
+    {
+      "argv": [
+        "cmake",
+        "--preset",
+        "debug",
+        "-DFINALEREV_APPKIT_EDITING_TESTS=ON"
+      ],
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "cmake",
+        "--build",
+        "--preset",
+        "debug",
+        "--parallel",
+        "2"
+      ],
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "ctest",
+        "--preset",
+        "debug",
+        "--output-on-failure",
+        "--no-tests=error"
+      ],
+      "exitCode": 0,
+      "testsPassed": [
+        "native-toolchain",
+        "document-core",
+        "document-export",
+        "editing-core",
+        "layout-core",
+        "mac-editing"
+      ]
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/source_tree.py",
+        "--write"
+      ],
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/source_tree.py"
+      ],
+      "exitCode": 0
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/app-dependencies.py",
+        "verify"
+      ],
+      "exitCode": 0
+    }
+  ],
+  "cases": [
+    {
+      "case": "atlas-score",
+      "inputFile": "atlas.musx",
+      "inputSha256": "6ffc040a39f4fdb853c269576d934739489aa7ef6e0be95b597094ef40bb0232",
+      "part": 0,
+      "partName": "",
+      "outcome": 0,
+      "minScaleFactor": 0.9725796568627451,
+      "maxScaleFactor": 0.9725796568627451,
+      "pageCount": 2,
+      "prepareMs": 3.414584,
+      "pdfWriteMs": 27.480458,
+      "peakRssBytes": 112558080,
+      "pdfBytes": 80544,
+      "pdfSha256": "e09a0b6ee5e9a7cf8fff2414477b2d52aa95c6dd52e9686babad398e496db7cd",
+      "mediaBoxPoints": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "embeddedFonts": [
+        {
+          "name": "Bravura",
+          "type": "Type 1C",
+          "embedded": true,
+          "subset": true
+        },
+        {
+          "name": "Helvetica",
+          "type": "TrueType",
+          "embedded": true,
+          "subset": true
+        }
+      ],
+      "pages": [
+        {
+          "clipPoints": [
+            8.390600204467773,
+            10.858455882352985,
+            595.21875,
+            770.2830882352941
+          ],
+          "pageNumber": 1,
+          "pdfInkPixelBounds": [
+            36,
+            26,
+            575,
+            241
+          ],
+          "pdfNonWhitePixels": 18463,
+          "placedInkPoints": [
+            36.313362152997186,
+            25.956235399433254,
+            539.3732261029411,
+            214.69867342409623
+          ],
+          "placedPagePoints": [
+            8.390600204467773,
+            10.858455882352985,
+            595.21875,
+            770.283088235294
+          ],
+          "pointsPerEvpu": 0.24314491421568626,
+          "scaleFactor": 0.9725796568627451,
+          "sheetPoints": [
+            0.0,
+            0.0,
+            611.9999752044678,
+            792.0
+          ],
+          "sourcePage": 0,
+          "translationPoints": [
+            8.390600204467773,
+            10.858455882352985
+          ],
+          "usablePoints": [
+            8.390600204467773,
+            8.390625,
+            595.21875,
+            775.21875
+          ]
+        },
+        {
+          "clipPoints": [
+            8.390600204467773,
+            10.858455882352985,
+            595.21875,
+            770.2830882352941
+          ],
+          "pageNumber": 2,
+          "pdfInkPixelBounds": [
+            36,
+            55,
+            575,
+            150
+          ],
+          "pdfNonWhitePixels": 8481,
+          "placedInkPoints": [
+            36.313362152997186,
+            55.00267941176476,
+            539.3732261029411,
+            94.61877352941177
+          ],
+          "placedPagePoints": [
+            8.390600204467773,
+            10.858455882352985,
+            595.21875,
+            770.283088235294
+          ],
+          "pointsPerEvpu": 0.24314491421568626,
+          "scaleFactor": 0.9725796568627451,
+          "sheetPoints": [
+            0.0,
+            0.0,
+            611.9999752044678,
+            792.0
+          ],
+          "sourcePage": 1,
+          "translationPoints": [
+            8.390600204467773,
+            10.858455882352985
+          ],
+          "usablePoints": [
+            8.390600204467773,
+            8.390625,
+            595.21875,
+            775.21875
+          ]
+        }
+      ],
+      "renderedPngSha256": {
+        "score-page-1.png": "26344b9fb12f2b2692c71daf90b1396bc18322e4a032f620f40deef521a44743",
+        "score-page-2.png": "177823f6000fe36f38b6a440b35698bcffb0f5c1347147801875c32751e5eea7"
+      },
+      "reportSha256": "ea318fbc5cc5e56aaea4ff4dd1c56f221c5a8bcb8a17100a06c1d31015a8dddf"
+    },
+    {
+      "case": "atlas-part-1",
+      "inputFile": "atlas.musx",
+      "inputSha256": "6ffc040a39f4fdb853c269576d934739489aa7ef6e0be95b597094ef40bb0232",
+      "part": 1,
+      "partName": "",
+      "outcome": 0,
+      "minScaleFactor": 0.9267676767676768,
+      "maxScaleFactor": 0.9267676767676768,
+      "pageCount": 1,
+      "prepareMs": 3.384708,
+      "pdfWriteMs": 29.486041,
+      "peakRssBytes": 113819648,
+      "pdfBytes": 79745,
+      "pdfSha256": "134cfb0ef712bd8694400f43628528fead93f176b905a01cdfa90212777e0491",
+      "mediaBoxPoints": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "embeddedFonts": [
+        {
+          "name": "Bravura",
+          "type": "Type 1C",
+          "embedded": true,
+          "subset": true
+        },
+        {
+          "name": "Helvetica",
+          "type": "TrueType",
+          "embedded": true,
+          "subset": true
+        }
+      ],
+      "pages": [
+        {
+          "clipPoints": [
+            22.409090909090878,
+            18.0,
+            567.1818181818182,
+            734.0
+          ],
+          "pageNumber": 1,
+          "pdfInkPixelBounds": [
+            55,
+            33,
+            556,
+            257
+          ],
+          "pdfNonWhitePixels": 11207,
+          "placedInkPoints": [
+            55.63371212121209,
+            32.38662010732323,
+            500.73257575757583,
+            225.18282433712122
+          ],
+          "placedPagePoints": [
+            22.409090909090878,
+            18.0,
+            567.1818181818182,
+            734.0
+          ],
+          "pointsPerEvpu": 0.2316919191919192,
+          "scaleFactor": 0.9267676767676768,
+          "sheetPoints": [
+            0.0,
+            0.0,
+            612.0,
+            792.0
+          ],
+          "sourcePage": 0,
+          "translationPoints": [
+            22.409090909090878,
+            18.0
+          ],
+          "usablePoints": [
+            18.0,
+            18.0,
+            576.0,
+            734.0
+          ]
+        }
+      ],
+      "renderedPngSha256": {
+        "part1-page-1.png": "9c7aaf1a3142ee6844e941a948d4c9558ce10b53d421edf5c6f37e282c96df14"
+      },
+      "reportSha256": "2c336b661cbc169b271bdc479f6be2c7e3a7f5af7fd352b79150b6dd1c6fd2a7"
+    },
+    {
+      "case": "atlas-part-2",
+      "inputFile": "atlas.musx",
+      "inputSha256": "6ffc040a39f4fdb853c269576d934739489aa7ef6e0be95b597094ef40bb0232",
+      "part": 2,
+      "partName": "",
+      "outcome": 0,
+      "minScaleFactor": 0.9267676767676768,
+      "maxScaleFactor": 0.9267676767676768,
+      "pageCount": 1,
+      "prepareMs": 3.020125,
+      "pdfWriteMs": 27.293125,
+      "peakRssBytes": 113295360,
+      "pdfBytes": 79137,
+      "pdfSha256": "860964961293791a381fa02b62873c7abf64fef624dd9992e8071ebc87fb59e5",
+      "mediaBoxPoints": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "embeddedFonts": [
+        {
+          "name": "Bravura",
+          "type": "Type 1C",
+          "embedded": true,
+          "subset": true
+        },
+        {
+          "name": "Helvetica",
+          "type": "TrueType",
+          "embedded": true,
+          "subset": true
+        }
+      ],
+      "pages": [
+        {
+          "clipPoints": [
+            22.409090909090878,
+            18.0,
+            567.1818181818182,
+            734.0
+          ],
+          "pageNumber": 1,
+          "pdfInkPixelBounds": [
+            55,
+            33,
+            556,
+            96
+          ],
+          "pdfNonWhitePixels": 3977,
+          "placedInkPoints": [
+            55.63371212121209,
+            32.38662010732323,
+            500.73257575757583,
+            64.19586474116161
+          ],
+          "placedPagePoints": [
+            22.409090909090878,
+            18.0,
+            567.1818181818182,
+            734.0
+          ],
+          "pointsPerEvpu": 0.2316919191919192,
+          "scaleFactor": 0.9267676767676768,
+          "sheetPoints": [
+            0.0,
+            0.0,
+            612.0,
+            792.0
+          ],
+          "sourcePage": 0,
+          "translationPoints": [
+            22.409090909090878,
+            18.0
+          ],
+          "usablePoints": [
+            18.0,
+            18.0,
+            576.0,
+            734.0
+          ]
+        }
+      ],
+      "renderedPngSha256": {
+        "part2-page-1.png": "5d8d034f4fa9d32bad31da14a54bdd9e9d76701e2f3a39e71542fe9ddd30d789"
+      },
+      "reportSha256": "e2787d561dac0b5de963c327628b6993f051bc507ce7704729eedaef04447b10"
+    },
+    {
+      "case": "atlas-fluidic-score",
+      "inputFile": "atlas.fluidic",
+      "inputSha256": "5cf70b58996e70263d23c45022a725bd03651d5018829bfbb7d52e0bae67f39d",
+      "part": 0,
+      "partName": "",
+      "outcome": 0,
+      "minScaleFactor": 0.9725796568627451,
+      "maxScaleFactor": 0.9725796568627451,
+      "pageCount": 2,
+      "prepareMs": 3.47525,
+      "pdfWriteMs": 26.414917,
+      "peakRssBytes": 113950720,
+      "pdfBytes": 80740,
+      "pdfSha256": "71afc6ccbb29d860573090b7677907505bc42d22d3949f6471c94ae502330d0b",
+      "mediaBoxPoints": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "embeddedFonts": [
+        {
+          "name": "Bravura",
+          "type": "Type 1C",
+          "embedded": true,
+          "subset": true
+        },
+        {
+          "name": "Helvetica",
+          "type": "TrueType",
+          "embedded": true,
+          "subset": true
+        }
+      ],
+      "pages": [
+        {
+          "clipPoints": [
+            8.390600204467773,
+            10.858455882352985,
+            595.21875,
+            770.2830882352941
+          ],
+          "pageNumber": 1,
+          "pdfInkPixelBounds": [
+            36,
+            26,
+            575,
+            241
+          ],
+          "pdfNonWhitePixels": 18400,
+          "placedInkPoints": [
+            36.313362152997186,
+            25.918244006587052,
+            539.3732261029411,
+            214.73666481694244
+          ],
+          "placedPagePoints": [
+            8.390600204467773,
+            10.858455882352985,
+            595.21875,
+            770.283088235294
+          ],
+          "pointsPerEvpu": 0.24314491421568626,
+          "scaleFactor": 0.9725796568627451,
+          "sheetPoints": [
+            0.0,
+            0.0,
+            611.9999752044678,
+            792.0
+          ],
+          "sourcePage": 0,
+          "translationPoints": [
+            8.390600204467773,
+            10.858455882352985
+          ],
+          "usablePoints": [
+            8.390600204467773,
+            8.390625,
+            595.21875,
+            775.21875
+          ]
+        },
+        {
+          "clipPoints": [
+            8.390600204467773,
+            10.858455882352985,
+            595.21875,
+            770.2830882352941
+          ],
+          "pageNumber": 2,
+          "pdfInkPixelBounds": [
+            36,
+            55,
+            575,
+            150
+          ],
+          "pdfNonWhitePixels": 8481,
+          "placedInkPoints": [
+            36.313362152997186,
+            55.00267941176476,
+            539.3732261029411,
+            94.61877352941177
+          ],
+          "placedPagePoints": [
+            8.390600204467773,
+            10.858455882352985,
+            595.21875,
+            770.283088235294
+          ],
+          "pointsPerEvpu": 0.24314491421568626,
+          "scaleFactor": 0.9725796568627451,
+          "sheetPoints": [
+            0.0,
+            0.0,
+            611.9999752044678,
+            792.0
+          ],
+          "sourcePage": 1,
+          "translationPoints": [
+            8.390600204467773,
+            10.858455882352985
+          ],
+          "usablePoints": [
+            8.390600204467773,
+            8.390625,
+            595.21875,
+            775.21875
+          ]
+        }
+      ],
+      "renderedPngSha256": {},
+      "reportSha256": "6fbe0d531572aeed39c03aaae9a2bc564dbc7e55a6a100a1e9695d46433f80ed"
+    },
+    {
+      "case": "transposed-score",
+      "inputFile": "transposed.musx",
+      "inputSha256": "a36972d1fb17e135cc49485ceaa4c6d654cc4ce30b2579360dce0f3657aeea5a",
+      "part": 0,
+      "partName": "",
+      "outcome": 0,
+      "minScaleFactor": 0.9267676767676768,
+      "maxScaleFactor": 0.9267676767676768,
+      "pageCount": 1,
+      "prepareMs": 2.552833,
+      "pdfWriteMs": 28.029167,
+      "peakRssBytes": 112689152,
+      "pdfBytes": 80255,
+      "pdfSha256": "2f8f4cbd41772ce3e2209fc341b101bc1f5de731481538dfc0fc18708ab4da7c",
+      "mediaBoxPoints": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "embeddedFonts": [
+        {
+          "name": "Bravura",
+          "type": "Type 1C",
+          "embedded": true,
+          "subset": true
+        },
+        {
+          "name": "Helvetica",
+          "type": "TrueType",
+          "embedded": true,
+          "subset": true
+        }
+      ],
+      "pages": [
+        {
+          "clipPoints": [
+            22.409090909090878,
+            18.0,
+            567.1818181818182,
+            734.0
+          ],
+          "pageNumber": 1,
+          "pdfInkPixelBounds": [
+            55,
+            33,
+            556,
+            98
+          ],
+          "pdfNonWhitePixels": 4566,
+          "placedInkPoints": [
+            55.63371212121209,
+            32.350418244949495,
+            500.7325757575757,
+            65.67782417929294
+          ],
+          "placedPagePoints": [
+            22.409090909090878,
+            18.0,
+            567.1818181818182,
+            734.0
+          ],
+          "pointsPerEvpu": 0.2316919191919192,
+          "scaleFactor": 0.9267676767676768,
+          "sheetPoints": [
+            0.0,
+            0.0,
+            612.0,
+            792.0
+          ],
+          "sourcePage": 0,
+          "translationPoints": [
+            22.409090909090878,
+            18.0
+          ],
+          "usablePoints": [
+            18.0,
+            18.0,
+            576.0,
+            734.0
+          ]
+        }
+      ],
+      "renderedPngSha256": {
+        "transposed-page-1.png": "b1b8a8d2cac2ff13ae20bceaad517605477af51dc2fb7bb638b7d4fc4532c290"
+      },
+      "reportSha256": "3d5ca1bf1055760dd55b7094732cdc5cf1d36c565000d221ca4a363cc4bb7f05"
+    }
+  ],
+  "remainingAcceptanceGaps": [
+    "Windows native print UI consumer (app/windows/ScorePrinting.{h,cpp}) remains proposed until the Stage 7 Windows UI framework decision.",
+    "Physical hardware printer spooling depends on an attached printer queue; local acceptance verifies NSPrintOperation pagination, Core Graphics / Core Text drawing, and Quartz PDF generation.",
+    "Horizontal minimum-spacing reflow and unsupported notation families from Stage 5A (LAYOUT.md) carry over to print/PDF output and are surfaced by preflight confirmation."
+  ]
+}

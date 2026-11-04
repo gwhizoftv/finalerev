@@ -5,7 +5,9 @@
 #include <sstream>
 #include <utility>
 #include "PageLayout.h"
+#include <algorithm>
 #include <atomic>
+#include <vector>
 
 using finalerev::localization::TextId;
 
@@ -72,6 +74,12 @@ NSURL *FCRecoveryDirectory(void) {
     NSString *_lastSaveError;
     FCMusicUndoManager *_musicUndo;
     NSUndoManager *_textUndo;
+    finalerev::macos::FCWindowPrintSettings _printSettings;
+    std::vector<std::shared_ptr<std::atomic<bool>>> _pendingPrintPreparations;
+    BOOL _printSessionActive;
+    BOOL _deferredAutoSave;
+    void (^_printActionObserver)(MusicWindowController *,
+        finalerev::layout::PrintResult<std::shared_ptr<finalerev::macos::FCPreparedPrintJob>>);
 }
 - (instancetype)initWithDocument:(std::shared_ptr<finalerev::MusicDocument>)document {
     return [self initWithDocument:std::move(document) recoveryDirectory:FCRecoveryDirectory()];
@@ -209,6 +217,31 @@ NSURL *FCRecoveryDirectory(void) {
     });
 }
 - (void)selectPart:(std::uint16_t)part{if(_part!=part && _document){_part=part;[self requestLayout];}}
+- (std::uint16_t)selectedPart{return _part;}
+- (finalerev::macos::FCWindowPrintSettings&)windowPrintSettings{return _printSettings;}
+- (void)beginPrintSession {
+    if (_autoSaveTimer != nil) {
+        [_autoSaveTimer invalidate];
+        _autoSaveTimer = nil;
+        _deferredAutoSave = YES;
+    } else if (_document && _document->capabilities().nativeSave && _document->needsSave()) {
+        _deferredAutoSave = YES;
+    }
+    _printSessionActive = YES;
+}
+- (void)endPrintSession {
+    _printSessionActive = NO;
+    if (_deferredAutoSave) {
+        _deferredAutoSave = NO;
+        [self scheduleAutoSave];
+    }
+}
+- (BOOL)isPrintSessionActive { return _printSessionActive; }
+- (BOOL)hasDeferredAutoSave { return _deferredAutoSave; }
+- (void)setPrintActionObserverForTesting:(void (^)(MusicWindowController *controller,
+    finalerev::layout::PrintResult<std::shared_ptr<finalerev::macos::FCPreparedPrintJob>> result))observer {
+    _printActionObserver = [observer copy];
+}
 - (void)partChanged:(id)sender{(void)sender;[self selectPart:std::uint16_t(_parts.selectedItem.tag)];}
 - (void)updateViewStatus {
     _zoomLabel.stringValue=FCText(TextId::ViewZoomPercent,{double(_scoreView.zoom)});
@@ -238,6 +271,10 @@ NSURL *FCRecoveryDirectory(void) {
     [_autoSaveTimer invalidate];
     _autoSaveTimer = nil;
     if (_saving || !_document || !_document->capabilities().nativeSave || !_document->needsSave()) return;
+    if (_printSessionActive) {
+        _deferredAutoSave = YES;
+        return;
+    }
     __weak MusicWindowController *weakSelf = self;
     _autoSaveTimer = [NSTimer scheduledTimerWithTimeInterval:2 repeats:NO block:^(NSTimer *) { [weakSelf flushAutoSave]; }];
 }
@@ -253,6 +290,10 @@ NSURL *FCRecoveryDirectory(void) {
 - (BOOL)flushAutoSave {
     [_autoSaveTimer invalidate]; _autoSaveTimer = nil;
     if (!_document || !_document->capabilities().nativeSave || !_document->needsSave()) return YES;
+    if (_printSessionActive) {
+        _deferredAutoSave = YES;
+        return NO;
+    }
     if (_saving) return NO;
     _saving = YES;
     BOOL success;
@@ -310,6 +351,173 @@ NSURL *FCRecoveryDirectory(void) {
     else if (![self saveToURL:[NSURL fileURLWithPath:FCStringWithUTF8(_document->nativePath().string())] overwrite:YES]) [self showSaveError];
 }
 - (void)saveDocumentAs:(id)sender { (void)sender; if (_document && _document->capabilities().nativeSave) [self saveWithPanel]; }
+- (finalerev::layout::PrintResult<std::shared_ptr<finalerev::macos::FCPreparedPrintJob>>)preparePrintJobSynchronously {
+    using namespace finalerev::layout;
+    if (!_document) {
+        return std::unexpected(PrintError{PrintErrorCode::InvalidLayout, TextId::PrintInvalidLayout,
+            std::string(finalerev::localization::text(TextId::PrintInvalidLayout)), "closed document"});
+    }
+    auto snapshot = _document->snapshot();
+    auto projection = snapshot.scoreView(_part);
+    if (!projection) {
+        return std::unexpected(PrintError{PrintErrorCode::InvalidLayout, TextId::PrintInvalidLayout,
+            std::string(finalerev::localization::text(TextId::PrintInvalidLayout)),
+            projection.error().message() + "\n" + projection.error().detail});
+    }
+    auto view = *projection;
+    if (!_printSettings.printInfo) {
+        _printSettings.printInfo = finalerev::macos::copyConfiguredPrintInfo(view.get(), nil);
+    }
+    std::string partName;
+    for (const auto& p : view->parts) {
+        if (p.id == _part) {
+            partName = p.name;
+            break;
+        }
+    }
+    const auto token = snapshot.token();
+    const auto revision = snapshot.revision();
+    const auto partId = _part;
+    const auto title = _document->title();
+    const auto sourcePath = _document->sourcePath();
+    const auto importedPath = _document->importedPath();
+    const auto nativePath = _document->nativePath();
+
+    __block PrintResult<std::shared_ptr<finalerev::macos::FCPreparedPrintJob>> result =
+        std::unexpected(PrintError{PrintErrorCode::InvalidLayout, TextId::PrintInvalidLayout,
+            std::string(finalerev::localization::text(TextId::PrintInvalidLayout)), "uninitialized"});
+    dispatch_sync(_layoutQueue, ^{
+        result = finalerev::macos::preparePrintJob(
+            view, token, revision, partId, partName, title, sourcePath, importedPath, nativePath);
+    });
+    return result;
+}
+- (void)preparePrintJobAsynchronously:(void (^)(finalerev::layout::PrintResult<std::shared_ptr<finalerev::macos::FCPreparedPrintJob>>))completion {
+    using namespace finalerev::layout;
+    if (!_document) {
+        if (completion) {
+            completion(std::unexpected(PrintError{PrintErrorCode::InvalidLayout, TextId::PrintInvalidLayout,
+                std::string(finalerev::localization::text(TextId::PrintInvalidLayout)), "closed document"}));
+        }
+        return;
+    }
+    auto snapshot = _document->snapshot();
+    auto projection = snapshot.scoreView(_part);
+    if (!projection) {
+        if (completion) {
+            completion(std::unexpected(PrintError{PrintErrorCode::InvalidLayout, TextId::PrintInvalidLayout,
+                std::string(finalerev::localization::text(TextId::PrintInvalidLayout)),
+                projection.error().message() + "\n" + projection.error().detail}));
+        }
+        return;
+    }
+    auto view = *projection;
+    if (!_printSettings.printInfo) {
+        _printSettings.printInfo = finalerev::macos::copyConfiguredPrintInfo(view.get(), nil);
+    }
+    std::string partName;
+    for (const auto& p : view->parts) {
+        if (p.id == _part) {
+            partName = p.name;
+            break;
+        }
+    }
+    const auto token = snapshot.token();
+    const auto revision = snapshot.revision();
+    const auto partId = _part;
+    const auto title = _document->title();
+    const auto sourcePath = _document->sourcePath();
+    const auto importedPath = _document->importedPath();
+    const auto nativePath = _document->nativePath();
+    auto cancel = std::make_shared<std::atomic<bool>>(false);
+    _pendingPrintPreparations.push_back(cancel);
+
+    __weak MusicWindowController *weakSelf = self;
+    dispatch_async(_layoutQueue, ^{
+        auto prepared = finalerev::macos::preparePrintJob(
+            view, token, revision, partId, partName, title, sourcePath, importedPath, nativePath, cancel);
+        dispatch_async(dispatch_get_main_queue(), ^{
+            MusicWindowController *owner = weakSelf;
+            if (owner) {
+                auto& pending = owner->_pendingPrintPreparations;
+                pending.erase(std::remove(pending.begin(), pending.end(), cancel), pending.end());
+            }
+            if (!owner || !owner->_document || cancel->load()) {
+                if (completion) {
+                    completion(std::unexpected(PrintError{PrintErrorCode::InvalidLayout, TextId::PrintInvalidLayout,
+                        std::string(finalerev::localization::text(TextId::PrintInvalidLayout)), "cancelled"}));
+                }
+                return;
+            }
+            if (completion) completion(std::move(prepared));
+        });
+    });
+}
+- (finalerev::layout::PrintResult<finalerev::layout::PrintPlan>)writePDFToURL:(NSURL *)url
+                                                                     settings:(const finalerev::layout::PrintSettings&)settings
+                                                                    overwrite:(BOOL)overwrite {
+    using namespace finalerev::layout;
+    if (!url || !url.isFileURL) {
+        return std::unexpected(PrintError{PrintErrorCode::InvalidLayout, TextId::PrintWriteFailed,
+            std::string(finalerev::localization::text(TextId::PrintWriteFailed)), "invalid file URL"});
+    }
+    auto job = [self preparePrintJobSynchronously];
+    if (!job) return std::unexpected(job.error());
+    return finalerev::macos::writePrintJobToPDF(*job, std::filesystem::path(url.fileSystemRepresentation), settings, bool(overwrite));
+}
+- (void)runPageLayout:(id)sender {
+    (void)sender;
+    if (!_document || _saving || _printSessionActive) return;
+    std::shared_ptr<const finalerev::ScoreView> view;
+    if (auto proj = _document->snapshot().scoreView(_part)) view = *proj;
+    if (!_printSettings.printInfo) {
+        _printSettings.printInfo = finalerev::macos::copyConfiguredPrintInfo(view.get(), nil);
+    }
+    [self beginPrintSession];
+    __weak MusicWindowController *weakSelf = self;
+    finalerev::macos::runInteractivePageSetupSheet(self.window, view.get(), _printSettings, ^(bool accepted) {
+        (void)accepted;
+        [weakSelf endPrintSession];
+    });
+}
+- (void)printDocument:(id)sender {
+    (void)sender;
+    if (!_document || _saving || _printSessionActive) return;
+    [self beginPrintSession];
+    __weak MusicWindowController *weakSelf = self;
+    [self preparePrintJobAsynchronously:^(finalerev::layout::PrintResult<std::shared_ptr<finalerev::macos::FCPreparedPrintJob>> result) {
+        MusicWindowController *owner = weakSelf;
+        if (!owner) return;
+        if (owner->_printActionObserver) {
+            auto observer = owner->_printActionObserver;
+            [owner endPrintSession];
+            observer(owner, std::move(result));
+            return;
+        }
+        if (!owner->_document) {
+            [owner endPrintSession];
+            return;
+        }
+        if (!result) {
+            [owner endPrintSession];
+            if (result.error().detail != "cancelled") {
+                NSAlert *alert = [[NSAlert alloc] init];
+                alert.messageText = FCText(TextId::PrintFailedTitle);
+                alert.informativeText = FCStringWithUTF8(result.error().message());
+                [alert addButtonWithTitle:FCText(TextId::ButtonOK)];
+                [alert runModal];
+            }
+            return;
+        }
+        finalerev::macos::runInteractivePrintSheet(owner.window, *result, owner->_printSettings,
+            ^(bool completed, bool cancelled, std::optional<finalerev::layout::PrintError> error) {
+                (void)completed;
+                (void)cancelled;
+                (void)error;
+                [weakSelf endPrintSession];
+            });
+    }];
+}
 - (finalerev::Result<finalerev::ChangeOutcome>)executeCommand:(std::unique_ptr<finalerev::editing::EditCommand>)command {
     if (!_history) return std::unexpected(finalerev::editError(finalerev::EditErrorCode::Closed));
     return _history->execute(std::move(command));
@@ -345,6 +553,7 @@ NSURL *FCRecoveryDirectory(void) {
         return label.has_value();
     }
     if (item.action == @selector(saveDocument:) || item.action == @selector(saveDocumentAs:)) return _document->capabilities().nativeSave && !_saving;
+    if (item.action == @selector(printDocument:) || item.action == @selector(runPageLayout:)) return !_saving && !_printSessionActive;
     return YES;
 }
 - (BOOL)canCloseDocument {
@@ -369,6 +578,13 @@ NSURL *FCRecoveryDirectory(void) {
 - (void)windowWillClose:(NSNotification *)notification {
     (void)notification;
     [_autoSaveTimer invalidate]; _autoSaveTimer = nil;
+    for (auto& cancel : _pendingPrintPreparations) {
+        if (cancel) cancel->store(true);
+    }
+    _pendingPrintPreparations.clear();
+    _printSessionActive = NO;
+    _deferredAutoSave = NO;
+    _printActionObserver = nil;
     [self removeRecovery];
     if(_generation)++*_generation;
     if(_scrollObserver)[NSNotificationCenter.defaultCenter removeObserver:_scrollObserver];_scrollObserver=nil;
@@ -379,6 +595,9 @@ NSURL *FCRecoveryDirectory(void) {
     _history.reset(); _document.reset();
 }
 - (void)dealloc {
+    for (auto& cancel : _pendingPrintPreparations) {
+        if (cancel) cancel->store(true);
+    }
     if(_generation)++*_generation;
     if(_scrollObserver)[NSNotificationCenter.defaultCenter removeObserver:_scrollObserver];
     [_autoSaveTimer invalidate];
