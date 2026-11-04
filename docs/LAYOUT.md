@@ -4,7 +4,7 @@ The production macOS score view consumes portable C++ layout of the current
 document snapshot. New, MUSX/FTMX, native reopen and legacy MUS use the same
 pipeline. Save/recovery/history remain document operations. Viewing a part,
 scrolling, zooming or fitting a page never edits music or acknowledges a save.
-Interactive note entry and selection gestures are Stage 5B; printing/PDF is 5C.
+Interactive note entry and selection gestures are Stage 5B. Stage 5C printing/PDF (issue 70) consumes this same layout and painter; see [PRINTING](PRINTING.md).
 
 ## Data and publication
 
@@ -57,8 +57,10 @@ not a claim to reproduce Finale or all Bravura engraving defaults.
 page, full ink and a separate pick rectangle padded by 6 EVPU by default.
 Editable note targets use existing `NoteHandle`s. Legacy notes are explicitly
 non-editable and retain entry/note/slot locators scoped by the output revision.
-Primitive indices are never musical identity. A future printing consumer can
-draw the page slices at `1/4` point per EVPU without repagination. A future
+Primitive indices are never musical identity. The Stage 5C printing consumer
+draws the page slices at `1/4` point per EVPU without repagination (see
+PRINTING.md); portable print planning, ranges and preflight live in
+`app/layout/PrintLayout.{h,cpp}` and join the `layout-core` cases below. A future
 editing consumer can test the pick rectangle and validate its source handle
 against the current snapshot before issuing an existing command.
 

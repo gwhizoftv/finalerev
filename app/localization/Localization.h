@@ -51,6 +51,19 @@ enum class Language { English, Spanish, Italian };
     X(NotationTuplet) \
     X(NotationTie) \
     X(NotationAnnotations) \
+    X(MenuPageSetup) \
+    X(MenuPrint) \
+    X(PrintScaling) \
+    X(PrintFitToPage) \
+    X(PrintActualSize) \
+    X(PrintSummary) \
+    X(PrintFailed) \
+    X(PrintInvalidPaper) \
+    X(PrintInvalidRange) \
+    X(PrintNoPages) \
+    X(PrintTooLarge) \
+    X(PrintUnsupported) \
+    X(PrintPdfFailed) \
     X(MenuSave) \
     X(MenuSaveAs) \
     X(MenuUndo) \

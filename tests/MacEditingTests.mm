@@ -17,6 +17,10 @@ namespace fs = std::filesystem;
 static void require(bool condition, const char *message) { if (!condition) throw std::runtime_error(message); }
 template<class T> static T take(Result<T> value) { if (!value) throw std::runtime_error(value.error().message()); return std::move(*value); }
 static NSURL *url(const fs::path& path) { return [NSURL fileURLWithPath:FCStringWithUTF8(path.string())]; }
+static std::vector<char> readBytes(const fs::path& path) {
+    std::ifstream file(path, std::ios::binary);
+    return {std::istreambuf_iterator<char>(file), std::istreambuf_iterator<char>()};
+}
 static void pumpEvents(NSTimeInterval seconds) {
     NSDate *end = [NSDate dateWithTimeIntervalSinceNow:seconds];
     while (end.timeIntervalSinceNow > 0) {
@@ -95,6 +99,28 @@ int main(int argc,char** argv) {
             try{return nativeLayoutEvidence(argv[2],argv[3],argc==5?std::stoi(argv[4]):0);}
             catch(const std::exception& error){std::cerr<<"FAIL: "<<error.what()<<'\n';return 1;}
         }
+        if((argc==4||argc==5) && std::string_view(argv[1])=="--print-evidence") {
+            try{
+                auto doc=MusicDocument::open(argv[2]); fs::path output=argv[3]; fs::create_directories(output);
+                MusicWindowController* owner=[[MusicWindowController alloc] initWithDocument:doc recoveryDirectory:url(output/"recovery")];
+                std::uint16_t part=argc==5?std::uint16_t(std::stoi(argv[4])):0;
+                if(part)[owner selectPart:part];
+                [owner showWindow:nil]; waitLayout(owner,doc,part);
+                auto list=[owner.scoreView displayList];
+                NSString* error=nil; NSURL* pdfURL=url(output/"score.pdf");
+                require([owner exportPDFToURL:pdfURL firstPage:1 lastPage:0 error:&error],"Print-evidence PDF export failed");
+                CGPDFDocumentRef pdf=CGPDFDocumentCreateWithURL((__bridge CFURLRef)pdfURL);
+                require(pdf,"Print-evidence PDF unreadable");
+                nlohmann::json report={{"input",std::string(argv[2])},{"part",part},{"pages",CGPDFDocumentGetNumberOfPages(pdf)},
+                    {"displayPages",list->pages.size()},{"outcome",int(list->outcome)},{"fonts",nlohmann::json::array()}};
+                CGRect box=CGPDFPageGetBoxRect(CGPDFDocumentGetPage(pdf,1),kCGPDFMediaBox);
+                report["mediaBox"]={box.size.width,box.size.height};
+                for(const auto& f:list->fonts)report["fonts"].push_back({{"postScript",f.postScript},{"version",f.version},{"sha256",f.fingerprint}});
+                CGPDFDocumentRelease(pdf);
+                std::ofstream(output/"print.json")<<report.dump(2)<<'\n';
+                [owner.window close]; return 0;
+            }catch(const std::exception& error){std::cerr<<"FAIL: "<<error.what()<<'\n';return 1;}
+        }
         const fs::path root = fs::temp_directory_path() / ("fluidic-appkit-" + std::string(NSUUID.UUID.UUIDString.UTF8String));
         fs::create_directory(root);
         MusicWindowController *a = nil, *b = nil;
@@ -126,6 +152,30 @@ int main(int argc,char** argv) {
             waitLayout(a,first);waitLayout(b,second);
             auto displayed=[b.scoreView displayList];
             require(!displayed->primitives.empty() && displayed->fonts.front().postScript=="Bravura","Native measured face missing");
+            // Stage 5C: programmatic PDF through the production print job.
+            {
+                auto xmlBefore=second->snapshot().currentXml();
+                bool dirtyBefore=second->isDirty(), saveBefore=second->needsSave();
+                NSString *pdfError=nil;
+                NSURL *pdfURL=url(root/"b-print.pdf");
+                require([b exportPDFToURL:pdfURL firstPage:1 lastPage:0 error:&pdfError],
+                    "Production PDF export failed");
+                std::ifstream pdfFile(root/"b-print.pdf",std::ios::binary); char magic[4]={};
+                pdfFile.read(magic,4); require(std::string(magic,4)=="%PDF","PDF magic missing");
+                CGPDFDocumentRef pdf=CGPDFDocumentCreateWithURL((__bridge CFURLRef)pdfURL);
+                require(pdf && CGPDFDocumentGetNumberOfPages(pdf)==displayed->pages.size(),"PDF page count differs from display list");
+                CGRect box=CGPDFPageGetBoxRect(CGPDFDocumentGetPage(pdf,1),kCGPDFMediaBox);
+                require(std::abs(box.size.width-612)<0.5 && std::abs(box.size.height-792)<0.5,"PDF MediaBox is not Letter points");
+                CGPDFDocumentRelease(pdf);
+                auto pdfBytes=readBytes(root/"b-print.pdf");
+                require(![b exportPDFToURL:pdfURL firstPage:1 lastPage:0 error:&pdfError],
+                    "Create-only PDF export replaced an existing file");
+                require(readBytes(root/"b-print.pdf")==pdfBytes,"Rejected PDF export changed the existing file");
+                require(![b exportPDFToURL:url(root/"missing"/"x.pdf") firstPage:1 lastPage:0 error:&pdfError],
+                    "PDF export into a missing directory succeeded");
+                require(second->snapshot().currentXml()==xmlBefore && second->isDirty()==dirtyBefore &&
+                    second->needsSave()==saveBefore,"PDF export changed musical or save state");
+            }
             auto originalXml=second->snapshot().currentXml();bool dirty=second->isDirty(),needsSave=second->needsSave();
             for(double zoom:{.25,1.0,4.0}) {
                 b.scoreView.zoom=zoom;
@@ -205,6 +255,10 @@ int main(int argc,char** argv) {
             require(first->needsSave() && second->needsSave(),"Recovery marked an untitled document saved");
             require([a saveToURL:url(root / "a.fluidic") overwrite:NO],"First Save failed");
             require([b saveToURL:url(root / "b.fluidic") overwrite:NO],"Second Save failed");
+            { NSString *pdfError=nil; auto before=readBytes(root/"b.fluidic");
+              require(![b exportPDFToURL:url(root/"b.fluidic") firstPage:1 lastPage:0 error:&pdfError],
+                  "PDF export overwrote the native score");
+              require(readBytes(root/"b.fluidic")==before,"Protected native score changed by PDF export"); }
             require(fs::is_empty(root / "recovery"),"Save retained stale recovery copies");
             take([b executeCommand:take(editing::NoteEntry::changePitch(*second,note,{2,0}))]);
             require(![b.scoreView displayList],"Stale music remains visible while rebuilding");

@@ -55,7 +55,7 @@ separate native UI libraries, each with its own executable:
 | `app/editing/` | `finalerev-editing` | Production commands, musical selection, undo/redo and bounded note entry. |
 | `app/layout/` | `finalerev-layout` | Stage 5A measured notation, systems, pages, display list, hit regions, glyph mapping and font-metrics interface; see LAYOUT.md for coverage. |
 | `app/playback/` | `finalerev-playback` | Planned repeat traversal, performance-event timeline, settings and backend interface. |
-| `app/macos/` | `Fluidic` + `finalerev-macos-ui` | Stage 2 implements the AppKit UI library and a bundle containing `main.mm`. Drawing, printing and Audio Unit hosting follow their features. |
+| `app/macos/` | `Fluidic` + `finalerev-macos-ui` | Stage 2 implements the AppKit UI library and a bundle containing `main.mm`. Drawing and Stage 5C printing/PDF are implemented; Audio Unit hosting follows its feature. |
 | `app/windows/` | `finalerev-windows-ui` + `FluidicWin` | Planned native Windows application; UI framework, rendering and audio APIs remain open. |
 
 Portable libraries never depend on platform targets, neither UI library depends
@@ -109,7 +109,7 @@ playback acceptance requirements below continue to apply.
 
 `app/document/export/ScoreExport.h` provides `exportDocument(document, options)`
 and `writeExport(result, directory)`. The service is headless; Fluidic's File menu
-does not yet expose an Export command. Print/PDF, AIFF, MIDI, Dorico, Sibelius,
+does not yet expose an Export command. Score printing/PDF is Stage 5C (see PRINTING.md), separate from these format exports. AIFF, MIDI, Dorico, Sibelius,
 compressed MusicXML, unrestricted native Finale saving and complete score-page SVG remain
 separate work.
 

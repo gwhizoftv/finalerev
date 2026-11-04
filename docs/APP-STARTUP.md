@@ -18,7 +18,7 @@ Undo/Redo, native Save/Save As, automatic saving and recovery. [Stage 5A](LAYOUT
 adds the current-model score/part view, scrolling, zoom, fit and persistent
 coverage diagnostics. Install Bravura in Font Book before viewing music; missing
 notation fonts produce a visible failed view. No fonts are bundled. Interactive
-note entry, printing/PDF and playback remain future work.
+note entry and playback remain future work. Stage 5C printing/PDF is implemented (File > Page Setup/Print, ephemeral per-window settings; see PRINTING.md).
 
 ## Source boundaries
 

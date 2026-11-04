@@ -18,6 +18,19 @@ es {
     NewNativeOnly { "Las partituras nuevas se pueden guardar en formato nativo; una copia MUSX requiere una plantilla compatible de Finale." }
     MusxCopyUnsupported { "Este archivo de origen o su estructura XML no se puede copiar de forma segura a MUSX. Se puede guardar en formato nativo." }
 
+    MenuPageSetup { "Configurar página…" }
+    MenuPrint { "Imprimir…" }
+    PrintScaling { "Escala" }
+    PrintFitToPage { "Ajustar al área imprimible" }
+    PrintActualSize { "Tamaño real" }
+    PrintSummary { "{0} — {1}" }
+    PrintFailed { "La impresión falló." }
+    PrintInvalidPaper { "El papel o los márgenes no son válidos para imprimir." }
+    PrintInvalidRange { "El intervalo de páginas seleccionado no es válido para esta partitura." }
+    PrintNoPages { "No hay páginas para imprimir." }
+    PrintTooLarge { "La página de la partitura no cabe en el área imprimible a tamaño real. Usa Ajustar al área imprimible o elige otro papel u otros márgenes." }
+    PrintUnsupported { "Esta partitura contiene notación que aún no se puede imprimir por completo." }
+    PrintPdfFailed { "No se pudo crear el PDF. Tu partitura y cualquier archivo existente no se modificaron." }
     MenuSave { "Guardar" }
     MenuSaveAs { "Guardar como…" }
     MenuUndo { "Deshacer" }

@@ -18,6 +18,19 @@ root {
     NewNativeOnly { "New scores can be saved natively; a compatible Finale template is required for a MUSX copy." }
     MusxCopyUnsupported { "This source archive or XML layout cannot be copied safely to MUSX. Native saving is available." }
 
+    MenuPageSetup { "Page Setup…" }
+    MenuPrint { "Print…" }
+    PrintScaling { "Scaling" }
+    PrintFitToPage { "Fit to Printable Area" }
+    PrintActualSize { "Actual Size" }
+    PrintSummary { "{0} — {1}" }
+    PrintFailed { "Printing failed." }
+    PrintInvalidPaper { "The paper or margins are not valid for printing." }
+    PrintInvalidRange { "The selected page range is not valid for this score." }
+    PrintNoPages { "There are no pages to print." }
+    PrintTooLarge { "The score page does not fit the printable area at actual size. Use Fit to Printable Area or choose different paper or margins." }
+    PrintUnsupported { "This score contains notation that cannot be printed completely yet." }
+    PrintPdfFailed { "The PDF could not be created. Your score and any existing file were not changed." }
     MenuSave { "Save" }
     MenuSaveAs { "Save As…" }
     MenuUndo { "Undo" }

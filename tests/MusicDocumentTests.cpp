@@ -7,6 +7,7 @@
 #include "Localization.h"
 #include "export/ScoreExport.h"
 #include "PageLayout.h"
+#include "PrintLayout.h"
 #include "GlyphMapping.h"
 #include <pugixml.hpp>
 #include <nlohmann/json.hpp>
@@ -1318,6 +1319,43 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     auto narrow=take(atlas->snapshot().scoreView(2));require(narrow->staves.size()==1 && narrow->staves[0].id==7,"Part membership lost");
     auto partList=PageLayout::build(*narrow,metrics);goodLayout(*partList);
     for(auto p:glyphs(*partList,"noteheadWhole"))require(p->source.context.staff==7 && p->source.context.part==2,"Excluded staff rendered in part");
+    // Stage 5C portable print planning over the same immutable lists.
+    {
+        require(std::abs(ly::evpuToPoints(288)-72)<1e-9 && std::abs(ly::pointsToEvpu(72)-288)<1e-9,"EVPU/point conversion");
+        auto dirtyBefore=doc->isDirty(),saveBefore=doc->needsSave();
+        ly::PrintSettings settings;
+        auto plan=ly::planPrint(*blank,settings);
+        require(plan && plan->pages.size()==1 && std::abs(plan->pages[0].pointsPerEvpu-0.25)<1e-9,"New score print plan");
+        require(plan->pages[0].paperPoints.width==612 && plan->pages[0].paperPoints.height==792,"Letter print paper");
+        require(plan->pages[0].inkPoints.x>=plan->pages[0].usablePoints.x-1e-9 &&
+            plan->pages[0].inkPoints.right()<=plan->pages[0].usablePoints.right()+1e-9,"Print ink outside usable area");
+        settings.paper.imageablePoints={0,0,306,396};
+        auto fit=ly::planPrint(*blank,settings);
+        require(fit && std::abs(fit->pages[0].pointsPerEvpu-0.125)<1e-9,"Fit-to-printable scale");
+        settings={}; settings.policy=ly::PrintScalePolicy::ActualSize; settings.paper={420,595,{0,0,420,595}};
+        require(!ly::planPrint(*blank,settings),"Actual size must reject clipped ink instead of clipping");
+        settings={}; settings.firstPage=2; settings.lastPage=2;
+        require(!ly::planPrint(*blank,settings),"Out-of-range print range accepted");
+        settings={}; settings.firstPage=2; settings.lastPage=1;
+        require(!ly::planPrint(*blank,settings),"Reversed print range accepted");
+        settings={}; auto atlasPlan=ly::planPrint(*atlasList,settings);
+        require(atlasPlan && atlasPlan->pages.size()==2 && atlasPlan->pages[1].sourcePage==1,"Multi-page print plan");
+        settings.firstPage=2; settings.lastPage=2; auto second=ly::planPrint(*atlasList,settings);
+        require(second && second->pages.size()==1 && second->pages[0].sourcePage==1,"Single-page print range");
+        settings={}; auto partPlan=ly::planPrint(*partList,settings);
+        require(partPlan && !partPlan->pages.empty(),"Linked-part print plan");
+        settings.marginsPoints={72,72,72,72}; auto margined=ly::planPrint(*atlasList,settings);
+        require(margined && margined->pages[0].usablePoints.x==72 && margined->pages[0].inkPoints.x>=72-1e-9,"Print margins ignored");
+        require(doc->isDirty()==dirtyBefore && doc->needsSave()==saveBefore,"Print planning changed save state");
+        // Trailing-page regression: unused non-blank records create no sheet,
+        // an explicitly blank trailing record is preserved.
+        auto trailing=*atlasView; trailing.pages.push_back(trailing.pages.back()); trailing.pages.back().blank=false; trailing.pages.back().firstSystem=0;
+        auto trailingList=PageLayout::build(trailing,metrics); goodLayout(*trailingList);
+        require(trailingList->pages.size()==2,"Unused non-blank trailing page record printed a blank sheet");
+        trailing.pages.back().blank=true;
+        auto blankTrailing=PageLayout::build(trailing,metrics); goodLayout(*blankTrailing);
+        require(blankTrailing->pages.size()==3,"Explicit blank trailing page was dropped");
+    }
     applied(atlasHistory->execute(take(ed::NoteEntry::changePartMeasureWidth(*atlas,{atlas->token(),1,1},700))));
     require(take(atlas->snapshot().scoreView(1))->measures[0].width==700 && take(atlas->snapshot().scoreView(2))->measures[0].width==600,"Part width projection leaked");
     applied(atlasHistory->undo());require(take(atlas->snapshot().scoreView(1))->measures[0].width==500,"Part width undo projection");
@@ -1354,6 +1392,9 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     for(int mutation=0;mutation<7;++mutation){auto other=key;switch(mutation){case 0:++other.revision;break;case 1:++other.document.serial;break;case 2:++other.part;break;case 3:++other.generation;break;case 4:other.fonts+="changed";break;case 5:other.options+="changed";break;case 6:++other.coverageVersion;}require(!ly::canPublish(key,other),"Stale full key accepted");}
     TestMetrics missing;missing.missingFont=true;require(PageLayout::build(*initial,missing)->outcome==ly::Outcome::Failed,"Missing face silently substituted");
     missing.missingFont=false;missing.missingGlyph=true;auto missingSymbols=PageLayout::build(*initial,missing);require(missingSymbols->outcome==ly::Outcome::Partial && glyphs(*missingSymbols,"gClef").empty(),"Missing glyph fabricated music");
+    require(!ly::planPrint(*missingSymbols,{}),"Missing-glyph markers must not print");
+    { TestMetrics noFont; noFont.missingFont=true; require(!ly::planPrint(*PageLayout::build(*initial,noFont),{}),"Failed layout must not print"); }
+    require(!ly::planPrint(*legacyList,{}),"Legacy-coverage list must not silently print as complete");
     missing.missingGlyph=false;missing.invalid=true;require(PageLayout::build(*initial,missing)->outcome==ly::Outcome::Failed,"Nonfinite metrics accepted");
     ly::LayoutOptions options;options.maxPrimitives=1;require(PageLayout::build(*initial,metrics,options)->outcome==ly::Outcome::Failed,"Primitive cap ignored");
     options={};options.cancelled=[] {return true;};require(PageLayout::build(*initial,metrics,options)->outcome==ly::Outcome::Cancelled,"Cancellation ignored");

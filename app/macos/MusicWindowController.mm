@@ -5,6 +5,8 @@
 #include <sstream>
 #include <utility>
 #include "PageLayout.h"
+#include "PrintLayout.h"
+#import "ScorePrinting.h"
 #include <atomic>
 
 using finalerev::localization::TextId;
@@ -72,6 +74,9 @@ NSURL *FCRecoveryDirectory(void) {
     NSString *_lastSaveError;
     FCMusicUndoManager *_musicUndo;
     NSUndoManager *_textUndo;
+    NSPrintInfo *_printInfo;
+    BOOL _printing;
+    std::shared_ptr<std::atomic<std::uint64_t>> _printGeneration;
 }
 - (instancetype)initWithDocument:(std::shared_ptr<finalerev::MusicDocument>)document {
     return [self initWithDocument:std::move(document) recoveryDirectory:FCRecoveryDirectory()];
@@ -101,6 +106,7 @@ NSURL *FCRecoveryDirectory(void) {
         window.releasedWhenClosed = NO;
         _layoutQueue=dispatch_queue_create("org.finalerev.score-layout",DISPATCH_QUEUE_SERIAL);
         _generation=std::make_shared<std::atomic<std::uint64_t>>(0);
+        _printGeneration=std::make_shared<std::atomic<std::uint64_t>>(0);
         _scoreScroll=[[NSScrollView alloc] init];
         _scoreScroll.hasVerticalScroller=YES;_scoreScroll.hasHorizontalScroller=YES;
         _scoreScroll.translatesAutoresizingMaskIntoConstraints=NO;
@@ -237,7 +243,7 @@ NSURL *FCRecoveryDirectory(void) {
 - (void)scheduleAutoSave {
     [_autoSaveTimer invalidate];
     _autoSaveTimer = nil;
-    if (_saving || !_document || !_document->capabilities().nativeSave || !_document->needsSave()) return;
+    if (_printing || _saving || !_document || !_document->capabilities().nativeSave || !_document->needsSave()) return;
     __weak MusicWindowController *weakSelf = self;
     _autoSaveTimer = [NSTimer scheduledTimerWithTimeInterval:2 repeats:NO block:^(NSTimer *) { [weakSelf flushAutoSave]; }];
 }
@@ -310,6 +316,111 @@ NSURL *FCRecoveryDirectory(void) {
     else if (![self saveToURL:[NSURL fileURLWithPath:FCStringWithUTF8(_document->nativePath().string())] overwrite:YES]) [self showSaveError];
 }
 - (void)saveDocumentAs:(id)sender { (void)sender; if (_document && _document->capabilities().nativeSave) [self saveWithPanel]; }
+// Builds one immutable print job from the current snapshot. Extraction and
+// layout follow requestLayout's ownership; the job never reads file bytes.
+- (ScorePrinting *)makePrintJobFirst:(NSUInteger)firstPage last:(NSUInteger)lastPage
+    view:(std::shared_ptr<const finalerev::ScoreView>)view error:(NSString **)error {
+    std::string outputName = FCText(TextId::ViewScore).UTF8String ?: "";
+    for (const auto& part : view->parts) if (part.id == _part && part.id)
+        outputName = part.name.empty() ? FCText(TextId::ViewPart).UTF8String : part.name;
+    std::vector<std::filesystem::path> protectedPaths;
+    for (const auto& path : {_document->sourcePath(), _document->nativePath(), _document->importedPath()})
+        if (!path.empty()) protectedPaths.push_back(path);
+    return [self makePrintJobFirst:firstPage last:lastPage view:view title:_document->title()
+        protectedPaths:protectedPaths outputName:outputName error:error];
+}
+- (ScorePrinting *)makePrintJobFirst:(NSUInteger)firstPage last:(NSUInteger)lastPage
+    view:(std::shared_ptr<const finalerev::ScoreView>)view title:(std::string)title
+    protectedPaths:(std::vector<std::filesystem::path>)protectedPaths
+    outputName:(std::string)outputName error:(NSString **)error {
+    using namespace finalerev::layout;
+    auto fonts = std::make_shared<CoreTextFontMetrics>();
+    auto display = PageLayout::build(*view, *fonts, {});
+    FCPrintJobData data;
+    data.list = display; data.fonts = fonts;
+    data.settings.firstPage = firstPage; data.settings.lastPage = lastPage;
+    if (!display->pages.empty()) {
+        data.settings.paper.widthPoints = evpuToPoints(display->pages[0].bounds.width);
+        data.settings.paper.heightPoints = evpuToPoints(display->pages[0].bounds.height);
+        data.settings.paper.imageablePoints = {0, 0, data.settings.paper.widthPoints, data.settings.paper.heightPoints};
+    }
+    data.title = std::move(title);
+    data.outputName = std::move(outputName);
+    data.protectedPaths = std::move(protectedPaths);
+    auto plan = planPrint(*display, data.settings);
+    if (!plan) { if (error) *error = FCStringWithUTF8(plan.error().message() + (plan.error().detail.empty() ? "" : ": " + plan.error().detail)); return nil; }
+    return [ScorePrinting jobWithData:std::move(data)];
+}
+- (BOOL)exportPDFToURL:(NSURL *)url firstPage:(NSUInteger)firstPage lastPage:(NSUInteger)lastPage error:(NSString **)error {
+    if (!_document) { if (error) *error = FCText(TextId::PrintFailed); return NO; }
+    auto projection = _document->snapshot().scoreView(_part);
+    if (!projection) { if (error) *error = FCStringWithUTF8(projection.error().message()); return NO; }
+    ScorePrinting *job = [self makePrintJobFirst:firstPage last:lastPage view:*projection error:error];
+    return job && [job writePDFToURL:url overwrite:NO error:error];
+}
+- (void)showPrintError:(NSString *)message {
+    NSAlert *alert = [[NSAlert alloc] init];
+    alert.messageText = FCText(TextId::PrintFailed);
+    alert.informativeText = message ?: FCText(TextId::PrintUnsupported);
+    [alert addButtonWithTitle:FCText(TextId::ButtonOK)];
+    [alert runModal];
+}
+- (void)printDocument:(id)sender {
+    (void)sender;
+    if (!_document || _printing) return;
+    auto projection = _document->snapshot().scoreView(_part);
+    if (!projection) { [self showPrintError:FCStringWithUTF8(projection.error().message())]; return; }
+    _printing = YES;
+    auto generation = ++*_printGeneration;
+    auto view = *projection;
+    // Capture document-derived strings on this (owner) thread; the queue
+    // block below must not touch _document.
+    std::string title = _document->title();
+    std::string outputName = FCText(TextId::ViewScore).UTF8String ?: "";
+    for (const auto& part : view->parts) if (part.id == _part && part.id)
+        outputName = part.name.empty() ? FCText(TextId::ViewPart).UTF8String : part.name;
+    std::vector<std::filesystem::path> protectedPaths;
+    for (const auto& path : {_document->sourcePath(), _document->nativePath(), _document->importedPath()})
+        if (!path.empty()) protectedPaths.push_back(path);
+    __weak MusicWindowController *weakSelf = self;
+    dispatch_async(_layoutQueue, ^{
+        NSString *error = nil;
+        MusicWindowController *strong = weakSelf;
+        ScorePrinting *job = nil;
+        @autoreleasepool {
+            job = [strong makePrintJobFirst:1 last:0 view:view title:title
+                protectedPaths:protectedPaths outputName:outputName error:&error];
+        }
+        dispatch_async(dispatch_get_main_queue(), ^{
+            MusicWindowController *owner = weakSelf;
+            if (!owner || owner->_printGeneration->load() != generation) { if (owner) owner->_printing = NO; return; }
+            if (!job) { owner->_printing = NO; [owner showPrintError:error]; return; }
+            NSPrintOperation *operation = [job printOperation];
+            if (!operation) { owner->_printing = NO; [owner showPrintError:nil]; return; }
+            [operation runOperationModalForWindow:owner.window delegate:owner
+                didRunSelector:@selector(printOperationDidRun:success:contextInfo:) contextInfo:nullptr];
+        });
+    });
+}
+- (void)printOperationDidRun:(NSPrintOperation *)operation success:(BOOL)success contextInfo:(void *)context {
+    (void)operation; (void)success; (void)context;
+    _printing = NO;
+    [self scheduleAutoSave];
+}
+- (void)runPageLayout:(id)sender {
+    (void)sender;
+    if (!_document) return;
+    if (!_printInfo) {
+        if (_scoreView.displayList && !_scoreView.displayList->pages.empty()) {
+            const auto& bounds = _scoreView.displayList->pages[0].bounds;
+            _printInfo = [[NSPrintInfo alloc] init];
+            _printInfo.paperSize = NSMakeSize(finalerev::layout::evpuToPoints(bounds.width), finalerev::layout::evpuToPoints(bounds.height));
+            _printInfo.leftMargin = _printInfo.rightMargin = _printInfo.topMargin = _printInfo.bottomMargin = 0;
+        } else _printInfo = [[NSPrintInfo alloc] init];
+    }
+    [[NSPageLayout pageLayout] beginSheetWithPrintInfo:_printInfo modalForWindow:self.window
+        delegate:nil didEndSelector:NULL contextInfo:nullptr];
+}
 - (finalerev::Result<finalerev::ChangeOutcome>)executeCommand:(std::unique_ptr<finalerev::editing::EditCommand>)command {
     if (!_history) return std::unexpected(finalerev::editError(finalerev::EditErrorCode::Closed));
     return _history->execute(std::move(command));
@@ -345,6 +456,7 @@ NSURL *FCRecoveryDirectory(void) {
         return label.has_value();
     }
     if (item.action == @selector(saveDocument:) || item.action == @selector(saveDocumentAs:)) return _document->capabilities().nativeSave && !_saving;
+    if (item.action == @selector(printDocument:) || item.action == @selector(runPageLayout:)) return !_printing && !_saving;
     return YES;
 }
 - (BOOL)canCloseDocument {
@@ -371,6 +483,7 @@ NSURL *FCRecoveryDirectory(void) {
     [_autoSaveTimer invalidate]; _autoSaveTimer = nil;
     [self removeRecovery];
     if(_generation)++*_generation;
+    if(_printGeneration)++*_printGeneration;
     if(_scrollObserver)[NSNotificationCenter.defaultCenter removeObserver:_scrollObserver];_scrollObserver=nil;
     [_scoreView showMessage:@""];
     [_diagnosticsController close];_diagnosticsController=nil;

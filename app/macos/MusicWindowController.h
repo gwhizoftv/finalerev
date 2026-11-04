@@ -24,6 +24,11 @@ NSURL *FCRecoveryDirectory(void);
 - (void)redo:(id)sender;
 - (void)saveDocument:(id)sender;
 - (void)saveDocumentAs:(id)sender;
+- (void)printDocument:(id)sender;
+- (void)runPageLayout:(id)sender;
+// Narrow production print-job preparation used by native acceptance:
+// builds the current score/part job and publishes a verified PDF.
+- (BOOL)exportPDFToURL:(NSURL *)url firstPage:(NSUInteger)firstPage lastPage:(NSUInteger)lastPage error:(NSString **)error;
 - (MusView*)scoreView;
 - (void)selectPart:(std::uint16_t)part;
 - (void)zoomIn:(id)sender;

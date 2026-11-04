@@ -155,7 +155,14 @@ std::vector<SystemLayout> arrangeSystems(Build& b, const ScoreView& view) {
         result.push_back(std::move(system));
         if(spec && view.measures[next-1].id==spec->last) ++specIndex;
     }
-    if(!view.pages.empty()) ensurePage(view.pages.size()-1);
+    // Materialize only trailing pages the source explicitly marks blank.
+    // Unused non-blank page records must not become accidental blank sheets;
+    // pages reached by systems above are already ensured.
+    if(!result.empty()) {
+        std::size_t lastUsed=0;
+        for(const auto& system:result) lastUsed=std::max(lastUsed,system.page);
+        for(std::size_t i=lastUsed+1;i<view.pages.size() && settings(i).blank;++i) ensurePage(i);
+    }
     return result;
 }
 void drawSystem(Build& b,const ScoreView& view,const SystemLayout& s,std::size_t index,Connections& connections) {

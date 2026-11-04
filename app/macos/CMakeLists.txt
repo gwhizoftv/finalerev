@@ -4,7 +4,8 @@ find_library(CORETEXT_FRAMEWORK CoreText REQUIRED)
 find_library(COREGRAPHICS_FRAMEWORK CoreGraphics REQUIRED)
 add_library(finalerev-macos-ui STATIC
   FinaleAppDelegate.mm FCMacDocumentController.mm MusicWindowController.mm
-  FinaleLaunchDialog.mm ApplicationMenus.mm MusView.mm CoreTextFontMetrics.mm)
+  FinaleLaunchDialog.mm ApplicationMenus.mm MusView.mm CoreTextFontMetrics.mm
+  ScoreDrawing.mm ScorePrinting.mm)
 set_target_properties(finalerev-macos-ui PROPERTIES
   OBJCXX_STANDARD 23 OBJCXX_STANDARD_REQUIRED YES OBJCXX_EXTENSIONS NO)
 target_include_directories(finalerev-macos-ui PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")

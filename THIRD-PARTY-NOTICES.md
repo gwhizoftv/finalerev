@@ -154,7 +154,7 @@ the repository. No new score, font or third-party source is redistributed.
 
 ## Runtime score-view fonts (Stage 5A)
 
-The score view uses the user-installed Bravura face for standard semantic notation
+Printed and PDF output embeds subsets of the drawn installed faces through the macOS Quartz PDF path (verified embedded/subset for Bravura and Helvetica); no font file is bundled or redistributed by the application, and Bravura's SIL OFL 1.1 permits embedding in documents. The score view uses the user-installed Bravura face for standard semantic notation
 and installed Helvetica for plain score text. Core Text may resolve additional
 faces for Unicode scripts; the display list records every actual face. No Bravura,
 Helvetica, Maestro or Finale Maestro font bytes are copied into the repository

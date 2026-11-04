@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "issue": 70,
+  "status": "Local Stage 5C implementation evidence. No final acceptance claim; CI and coordinator results are recorded separately by their owners.",
+  "baselineSha": "0d60c9136cfe3c29e9e636a345be65e5b06cbf66",
+  "implementationCommit": "recorded in .signals/issue-70/implementation-ready-muse.json (implementationCommitSha)",
+  "commands": [
+    "cmake --preset debug -DFINALEREV_APPKIT_EDITING_TESTS=ON",
+    "cmake --build --preset debug --target finalerev-document-tests finalerev-mac-editing-tests Fluidic --parallel 2",
+    "ctest --preset debug --no-tests=error",
+    "ctest --test-dir build/debug -R '^layout-core$' --output-on-failure --no-tests=error",
+    "ctest --test-dir build/debug -R '^mac-editing$' --output-on-failure --no-tests=error",
+    "python3 scripts/app-dependencies.py verify",
+    "python3 scripts/source_tree.py --write",
+    "python3 scripts/source_tree.py"
+  ],
+  "localResults": {
+    "ctestPresetDebug": "6/6 passed: native-toolchain, document-core, document-export, editing-core, layout-core, mac-editing",
+    "layoutCore": "passed (portable print planning, ranges, scaling, margins, preflight rejection, trailing-page regression)",
+    "macEditing": "passed (production PDF export, page count/MediaBox, create-only and protected-destination rejection, unchanged music/save state)"
+  },
+  "pdfEvidence": {
+    "tool": "build/debug/app/macos/finalerev-mac-editing-tests --print-evidence <input> <output> [part]",
+    "input": "denigma tests/data/inputs/clef_changes.musx (provisioned pinned dependency fixture, public/synthetic only)",
+    "inputSha256": "f7d6218f7909f573128c42a78e2343ae4efdc000863bf60c0940c12428ce7bcb",
+    "outputPdfSha256AtCapture": "f594f62a13faf146efbb26f70ae6b8d430c91143e87601d07e5ed0483dc50eda",
+    "pages": 1,
+    "mediaBoxPoints": [612.0, 792.0],
+    "pdfInfo": "pdfinfo (poppler): Pages 1, Page size 612 x 792 pts (letter), Producer macOS Quartz PDFContext",
+    "fonts": [
+      {"postScript": "Bravura", "version": "Version 1.450", "fileSha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47", "pdffonts": "Type 1C, embedded yes, subset yes"},
+      {"postScript": "Helvetica", "version": "17.0d1e1", "fileSha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a", "pdffonts": "TrueType, embedded yes, subset yes"}
+    ],
+    "independentViewer": "pdfinfo/pdffonts opened the PDF independently of the producing app; content is vector glyph/line drawing, no raster score assets in the supported subset"
+  },
+  "notRun": [
+    "physical printer output (no printer available; not claimed)",
+    "attended print-panel preview, page-range, cancellation and overwrite-confirmation checks",
+    "attended Spanish and Italian print UI checks",
+    "Finale PDF comparison for printing (Stage 5A spacing limitations in docs/LAYOUT.md remain)",
+    "Windows/MSVC execution of the portable planner in this local session (CI owns it)",
+    "Stage 5B (#69) UI-edit to PDF verification (5B not yet delivered; command-driven edit/undo/redo PDF state is covered natively)"
+  ]
+}
