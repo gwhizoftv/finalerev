@@ -1,0 +1,17 @@
+{
+  "protocolVersion": 1,
+  "issue": 69,
+  "issueSessionId": "issue-69:a4ad8b571d9f0491894faf8e7f82e9efcec8177c",
+  "agent": "codex",
+  "inputSetHash": "866ea96dd7844593f79cc9850c6e551d1ef1680bcdd906e501338b561e983372",
+  "artifact": "plan-amendment-request",
+  "actionId": "317f18ee-d15b-40a6-a147-4ce9fa07d60f",
+  "scopeHash": "7be42e06bb8fa079c080b7f58f90d323bdb884efe76fbd802a410c87aab85e2d",
+  "explanation": "The selected plan and approved map omit docs/ROADMAP.md, whose source-tree migration table still describes Stage 5B as pending; this omission was also identified in claude's bound plan review (3772e1ec1957e59e39529f5b4f310ad6b345c5fc, finding X1), and leaving that row unchanged would contradict issue 69's requirement to update affected documentation when delivering interactive editing.",
+  "additionalPaths": [
+    {
+      "path": "docs/ROADMAP.md",
+      "reason": "Update only the Stage 5B migration-stage status and its documentation link to accurately describe the delivered selection, note-entry and bounded editing UI and recorded acceptance limits, consistent with README.md, docs/EDITING.md and docs/INTERACTION.md; this documents the original issue outcome and adds no product capability."
+    }
+  ]
+}
