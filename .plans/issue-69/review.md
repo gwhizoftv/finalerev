@@ -1,6 +1,13 @@
 # Issue 69 plan review — Stage 5B score interaction
 
-Reviewed the four bound plans against the repo at baseline
+Bound plans reviewed (exact pins from this action):
+
+- plan from muse: `7fc07254a8a1ac930d12f2d0df15a9df034b5afd`
+- plan from antigravity: `1526f96609228f4ea55e5891d1bde8b8ab32339e`
+- plan from codex: `d6d58757a7085cf2d58cc33badc2983309b24da7`
+- plan from claude: `93818f17d98c93c03c85dec275a5841c44ad7028`
+
+Reviewed the four bound plans above against the repo at baseline
 `a4ad8b571d9f0491894faf8e7f82e9efcec8177c`: `app/editing/Selection.h`,
 `app/editing/NoteEntry.h`, `app/editing/UndoHistory.h`,
 `app/document/MusicDocument.h`, `app/document/ScoreView.h`,
@@ -18,7 +25,7 @@ were run; this is an evidence-only plan review.
 
 ## Findings
 
-### Antigravity (`1526f966`) — reuse surface names APIs that do not exist
+### Antigravity (`1526f96609228f4ea55e5891d1bde8b8ab32339e`) — reuse surface names APIs that do not exist
 
 - Plan claim: Reuse section builds on `ScoreView::Layer`, `PageDisplay`,
   `HitTarget`, `HitKind`, `RegionSpan`, `RegionKind`, `PrimitiveSource`,
@@ -44,7 +51,7 @@ were run; this is an evidence-only plan review.
 - Correction: rewrite the reuse surface to the verified names above and
   point projection work at `app/document/import/ScoreView.cpp`.
 
-### Antigravity (`1526f966`) — factory signatures, test modes and fixtures are wrong
+### Antigravity (`1526f96609228f4ea55e5891d1bde8b8ab32339e`) — factory signatures, test modes and fixtures are wrong
 
 - Plan claim: `NoteEntry::changeTupletRatio(TupletHandle, symbolicCount,
   symbolicDuration, referenceCount, referenceDuration)`,
@@ -65,7 +72,7 @@ were run; this is an evidence-only plan review.
 - Correction: use the `NoteEntry.h` signatures, `--layout` / `--editing`
   modes, and the existing in-test synthetic fixtures plus denigma inputs.
 
-### Antigravity (`1526f966`) — tuplet redistribution via paired duration edits is rejected by the core
+### Antigravity (`1526f96609228f4ea55e5891d1bde8b8ab32339e`) — tuplet redistribution via paired duration edits is rejected by the core
 
 - Plan claim (Reuse §3, Tests §1): "supported simple-tuplet duration
   redistribution across a 2-entry simple tuplet in a single transaction
@@ -81,7 +88,7 @@ were run; this is an evidence-only plan review.
 - Correction: redistribution only via `changeTupletRatio`, or drop the route
   and keep ratio-only editing.
 
-### Codex (`d6d58757`) — Model-level tuplet query duplicates the projection's eligibility logic
+### Codex (`d6d58757a7085cf2d58cc33badc2983309b24da7`) — Model-level tuplet query duplicates the projection's eligibility logic
 
 - Plan claim (Reuse §"Read-only inspection"): new `TupletView`, internal
   `MusxImport` contextual query, and `DocumentSnapshot::tuplets(context)` for
@@ -99,7 +106,7 @@ were run; this is an evidence-only plan review.
   already-consumed projection (the muse/claude approach); add no
   Model/`MusxImport` query API.
 
-### Codex (`d6d58757`) — second evidence file splits single-issue acceptance
+### Codex (`d6d58757a7085cf2d58cc33badc2983309b24da7`) — second evidence file splits single-issue acceptance
 
 - Plan claim: new `docs/editing/interaction-evidence.json` alongside the
   existing `docs/editing/evidence.json`.
@@ -110,7 +117,7 @@ were run; this is an evidence-only plan review.
   unsure which file certifies 5B.
 - Correction: extend the existing `evidence.json` with a `stage5b` section.
 
-### Claude (`93818f17`) — prechecks return error codes that do not exist
+### Claude (`93818f17d98c93c03c85dec275a5841c44ad7028`) — prechecks return error codes that do not exist
 
 - Plan claim (ScoreInteraction §Prechecks): "Note edits return
   `EditPartScope` ... `EditMeasureFull` is returned ... `EditNoTarget` ...
@@ -127,7 +134,7 @@ were run; this is an evidence-only plan review.
   `Invalid` for no-target/full-measure) paired with the four new catalog
   `TextId`s.
 
-### Claude (`93818f17`) — page/view transform implemented twice
+### Claude (`93818f17d98c93c03c85dec275a5841c44ad7028`) — page/view transform implemented twice
 
 - Plan claim: portable `layout::pageOrigin` and `layout::locate`
   re-implementing the MusView stacking rule (16 pt top gutter, 24 pt gap,
@@ -144,7 +151,7 @@ were run; this is an evidence-only plan review.
   points into `HitTesting`; drop `pageOrigin`/`locate` from the portable
   API (or move the transform wholesale with its tests, not as a copy).
 
-### Muse (`7fc0725`, own plan) — generated source-tree outputs missing from the file map
+### Muse (`7fc07254a8a1ac930d12f2d0df15a9df034b5afd`, own plan) — generated source-tree outputs missing from the file map
 
 - Plan claim: change list contains `docs/source-tree/design.json` ("run
   `scripts/source_tree.py --write`") but not its outputs.
@@ -159,7 +166,7 @@ were run; this is an evidence-only plan review.
 - Correction: add those four generated paths to the change list as `--write`
   outputs.
 
-### Muse (`7fc0725`, own plan) — tuplet incident binding is assumed, not shown
+### Muse (`7fc07254a8a1ac930d12f2d0df15a9df034b5afd`, own plan) — tuplet incident binding is assumed, not shown
 
 - Plan claim: `ScoreView::Tuplet::incident` "populated from the frame tuplet
   record", with fallback to omit the ratio control when unusable.
@@ -185,17 +192,17 @@ unchanged, trilingual catalog additions, extended `editing-core` /
 the issue (no Windows UI, printing, clipboard, playback, or engraving
 scope).
 
-- Codex (`d6d58757`): sound basis after corrections — replace the
+- Codex (`d6d58757a7085cf2d58cc33badc2983309b24da7`): sound basis after corrections — replace the
   Model/`MusxImport` query layer with projection fields and merge the
   evidence file. Its insertion-anchor design, dispatch/lifetime rules and
   validation commands are the most detailed of the four.
-- Claude (`93818f17`): sound basis after corrections — use existing error
+- Claude (`93818f17d98c93c03c85dec275a5841c44ad7028`): sound basis after corrections — use existing error
   codes with the new catalog IDs and keep the view transform single-owned.
   Its musxdom field claims verify against the pinned sources, and its menu /
   focus / bare-key analysis is correct.
-- Muse (`7fc0725`): sound basis after the two corrections above; narrowest
+- Muse (`7fc07254a8a1ac930d12f2d0df15a9df034b5afd`): sound basis after the two corrections above; narrowest
   file map of the four.
-- Antigravity (`1526f966`): not implementable as written — the reuse surface
+- Antigravity (`1526f96609228f4ea55e5891d1bde8b8ab32339e`): not implementable as written — the reuse surface
   must be rewritten to real APIs, signatures/flags/fixtures corrected, and
   the redistribution path redesigned; needs a revised plan, not just
   corrections at implementation time.
