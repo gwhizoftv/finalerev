@@ -1,0 +1,56 @@
+{
+  "actionId": "3842f760-6a60-4e62-a605-84d922fb25ef",
+  "agent": "codex",
+  "artifact": "plan-ballot",
+  "choice": "codex",
+  "inputSetHash": "982f62097ccfb4f619cba4c034ec98b191df7e996147bae6f4d3c44c6eb9bfd3",
+  "issue": 69,
+  "issueSessionId": "issue-69:a4ad8b571d9f0491894faf8e7f82e9efcec8177c",
+  "plans": [
+    {
+      "agent": "antigravity",
+      "commitSha": "1526f96609228f4ea55e5891d1bde8b8ab32339e",
+      "path": ".plans/issue-69/plan.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "93818f17d98c93c03c85dec275a5841c44ad7028",
+      "path": ".plans/issue-69/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "d6d58757a7085cf2d58cc33badc2983309b24da7",
+      "path": ".plans/issue-69/plan.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "7fc07254a8a1ac930d12f2d0df15a9df034b5afd",
+      "path": ".plans/issue-69/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Codex most completely covers legal insertion boundaries, persistent tuplet inspection and atomic member-duration editing through existing commands, with focused validation and bounded documentation and query-caching corrections identified by review.",
+  "responseSha256": "120a120b71203cbcdc00b2f5b7f30c812191dfb894b2ad7d040f43fdb8ba3980",
+  "reviews": [
+    {
+      "agent": "antigravity",
+      "commitSha": "5e1bf7f1170edf9a0b09d41e5a3e1e2d44ad5ad7",
+      "path": ".plans/issue-69/review.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "3772e1ec1957e59e39529f5b4f310ad6b345c5fc",
+      "path": ".plans/issue-69/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "57db70989c03238f3ada8cf17e239ce43774177a",
+      "path": ".plans/issue-69/review.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "194a14298ec79d9fc506449e815db91b98478098",
+      "path": ".plans/issue-69/review.md"
+    }
+  ]
+}
