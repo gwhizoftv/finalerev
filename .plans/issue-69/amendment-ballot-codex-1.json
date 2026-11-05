@@ -1,0 +1,26 @@
+{
+  "actionId": "d8e73828-148b-4018-adca-a341e9262704",
+  "agent": "codex",
+  "artifact": "amendment-ballot",
+  "disposition": "approve",
+  "inputSetHash": "f183da87a2c97ac61c1e3b210d0f961a6778ac3f1e6ac77b62d5aeb442752a45",
+  "issue": 69,
+  "issueSessionId": "issue-69:a4ad8b571d9f0491894faf8e7f82e9efcec8177c",
+  "plans": [
+    {
+      "agent": "codex",
+      "commitSha": "d6d58757a7085cf2d58cc33badc2983309b24da7",
+      "path": ".plans/issue-69/plan.md"
+    }
+  ],
+  "priorApprovals": [],
+  "protocolVersion": 2,
+  "rationale": "Adding docs/ROADMAP.md is necessary to replace the obsolete Stage 5B pending status with the delivered scope and documentation links, fulfilling the original documentation requirement without expanding product behavior.",
+  "request": {
+    "agent": "codex",
+    "commitSha": "d9efd8f967767b6bba476fd559c42cf5f4e33a07",
+    "path": ".signals/issue-69/implementation-ready-codex.json"
+  },
+  "responseSha256": "9bfb9566dd9dbdbdf300b54c2a3ec13106961e02d5d155d1cd1512d6339db1fe",
+  "sequence": 1
+}
