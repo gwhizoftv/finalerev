@@ -4,8 +4,9 @@ Fluidic now has a production C++ editing API, musical selection, per-document
 undo/redo, native `.fluidic` persistence and bounded preservation copies for
 Finale. [Stage 5A](LAYOUT.md) displays current snapshots in the native score view.
 Music edits, undo and redo invalidate the selected part; navigation changes only
-view state. Pointer/keyboard note-entry UI (5B), printing/PDF (5C) and playback
-remain later stages.
+view state. [Stage 5B](INTERACTION.md) exposes these commands through pointer,
+keyboard, inspector and menu routes in the score window, and
+[Stage 5C](PRINTING.md) prints the current snapshot. Playback remains later work.
 
 The macOS adapter exposes Save, Save As, Undo and Redo. It automatically saves
 changed named native documents after a two-second debounce. Before the first
@@ -57,10 +58,24 @@ auto outcome = (*history)->execute(std::move(*command));
 // Check outcome before updating UI. The subscription observes committed changes.
 ```
 
+Two read-only snapshot queries support the score-window controls.
+`DocumentSnapshot::tuplets(context)` returns each complete, nonnested voice-1
+simple tuplet in one layer: its start and member handles, its native incident and
+its four ratio fields. It reads the resolved musxdom frame, so a supported ratio
+such as 3:3 remains discoverable even when the score view does not label it. An
+unsafe frame is Unsupported, not empty. `explicitPartMeasureWidth(part, measure)`
+returns a linked part's explicit `measSpec` width, or nothing when the part
+inherits the score width. Neither query exposes a mutable model or XML.
+
 `Selection` accepts entry/note handles or an anchored staff/measure rectangle
 with part, layer and voice masks. Extension uses that part's musical staff order,
 including sparse/reordered IDs, and rejects staves absent from the part.
-Selection-only changes do not create musical history.
+Selection-only changes do not create musical history. Navigation (`stepEntry`,
+`stepStaff`, `extendStep`, `stepChord`, `selectAll`) orders entries by exact
+rational onset within the part's staff and measure order. An empty target becomes
+a one-cell range, and the score limits leave the selection unchanged. Extending
+from an entry carries explicit layer/voice masks; `cells()` enumerates a range's
+cells for highlighting.
 Deleting a selected note/entry clears it; undo restores the selection and identity.
 Changed-record keys and affected musical contexts reach observers. Shared music
 invalidates linked parts containing the staff, while a part-width change reports
@@ -169,6 +184,9 @@ registered as `editing-core`. It covers identity exhaustion/reuse, history and
 private groups, selection scope/order, pitch/transposition, frame/chord/attachment
 edits, exact tuplet timing, part notifications, native reopen/allocator validation,
 unknown-data preservation, cancellation and injected filesystem failures.
+Stage 5B adds navigation and range cells on sparse/part staff orders, tuplet and
+explicit-width inspection (including a nonzero incident and the unlabeled 3:3
+ratio) and failed/net-zero/cancelled grouped Apply with Redo retained.
 `document-export` additionally verifies current MusicXML/MNX pitches after
 edit/undo/redo/native reopening and unchanged style/shape resources. Existing
 document/localization and concurrent import/export tests remain active.

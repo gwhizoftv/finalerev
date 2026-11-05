@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "issue": 69,
+  "stage": "5B score interaction",
+  "agent": "claude",
+  "implementationPin": {
+    "source": ".signals/issue-69/implementation-ready-claude.json",
+    "field": "implementationCommitSha",
+    "reason": "The evidence is committed with the product change it describes; the signal pins that commit."
+  },
+  "baselineSha": "a4ad8b571d9f0491894faf8e7f82e9efcec8177c",
+  "selectedPlan": {
+    "agent": "codex",
+    "sha": "d6d58757a7085cf2d58cc33badc2983309b24da7",
+    "path": ".plans/issue-69/plan.md"
+  },
+  "source": {
+    "path": "/Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx",
+    "sha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+    "provenance": "The controlled Finale-authored tuplet fixture already cited by docs/editing/evidence.json. No score contents are committed."
+  },
+  "dependencyLock": {
+    "path": "cmake/dependencies.json",
+    "sha256": "994cea35162dc579054b849eea8c3dae766e33615384f27f499b3400019da28d"
+  },
+  "fonts": [
+    {
+      "postScript": "Bravura",
+      "version": "Version 1.450",
+      "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47"
+    },
+    {
+      "postScript": "Helvetica",
+      "version": "17.0d1e1",
+      "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a"
+    }
+  ],
+  "environment": {
+    "macOS": "26.4.1",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.1.1.101)",
+    "cmake": "4.4.4",
+    "generator": "Ninja (debug preset)"
+  },
+  "localChecks": [
+    {
+      "command": "cmake --preset debug && cmake --build --preset debug --parallel 4",
+      "result": "pass",
+      "note": "No compiler warnings in the changed targets."
+    },
+    {
+      "command": "ctest --test-dir build/debug --output-on-failure --no-tests=error",
+      "result": "pass",
+      "tests": [
+        "native-toolchain",
+        "document-core",
+        "document-export",
+        "editing-core",
+        "layout-core",
+        "mac-editing"
+      ],
+      "note": "mac-editing is the opt-in AppKit target (FINALEREV_APPKIT_EDITING_TESTS=ON) run in the logged-in desktop session."
+    },
+    {
+      "command": "python3 scripts/source_tree.py --write && python3 scripts/source_tree.py",
+      "result": "pass"
+    },
+    {
+      "command": "build/debug/app/macos/finalerev-mac-editing-tests --interaction-evidence SOURCE OUTPUT",
+      "result": "pass",
+      "steps": [
+        {
+          "detail": "",
+          "result": "pass",
+          "step": "pointer selects drawn note"
+        },
+        {
+          "detail": "",
+          "result": "pass",
+          "step": "apply pitch via responder chain"
+        },
+        {
+          "detail": "",
+          "result": "pass",
+          "step": "undo restores pitch"
+        },
+        {
+          "detail": "",
+          "result": "pass",
+          "step": "redo reapplies pitch"
+        },
+        {
+          "detail": "",
+          "result": "pass",
+          "step": "tuplet ratio through inspector Apply"
+        },
+        {
+          "detail": "",
+          "result": "pass",
+          "step": "native reopen keeps music, identities and allocation"
+        },
+        {
+          "detail": "",
+          "result": "pass",
+          "step": "original input bytes unchanged"
+        }
+      ],
+      "artifacts": "External scratch directory (not committed): interaction.json, interaction.fluidic, ui-en.png, ui-es.png, ui-it.png."
+    }
+  ],
+  "localizedUi": {
+    "languages": [
+      "en",
+      "es",
+      "it"
+    ],
+    "method": "--interaction-evidence window captures in the light appearance, plus catalog completeness/placeholder checks in document-core and localized Notes-menu wiring/context checks in mac-editing.",
+    "result": "Spanish and Italian captures inspected: both inspector rows, labels, popups and buttons legible; long labels scroll horizontally instead of clipping.",
+    "findingsFixed": [
+      "The horizontal scroller covered the second inspector row; its height is now reserved.",
+      "New windows focused the measure field; the score view is now the initial first responder."
+    ]
+  },
+  "finaleComparison": {
+    "status": "not run for this stage",
+    "basis": "The UI issues only the Stage 4 NoteEntry commands, whose musical and undo results were compared with Finale in docs/editing/evidence.json (pitch, insertion/chord, deletion, tuplet duration/ratio, part width, undo/redo).",
+    "intentionalDifferences": [
+      "Explicit draft controls and an insertion point instead of Finale's Simple/Speedy Entry tools.",
+      "Insertion before an entry ripples only within its measure; overflow is rejected.",
+      "Linked parts allow only explicit measure-width edits.",
+      "Stage 5A layout and notation-coverage limits still apply."
+    ]
+  },
+  "platformStatus": {
+    "localAppleClang": "pass (commands above)",
+    "msvc": "not run locally; portable additions are exercised by the existing layout-core/editing-core CTest groups that the Windows CI job selects",
+    "ci": "pending: no CI run exists for this pin yet",
+    "coordinator": "not claimed; coordinator-owned checks are reported only by the coordinator"
+  },
+  "limitations": [
+    "A fresh attended Finale UI comparison was not performed for this stage.",
+    "Individual score symbols are not VoiceOver elements; navigation uses keys plus the spoken context value.",
+    "Voice 2, part-only note edits, range bulk deletion, clipboard, MIDI input and Windows UI are out of scope.",
+    "The opt-in AppKit test routes menu/button actions through the score window's own responder chain, so a background-launched process that is refused keyboard focus still exercises the same handlers."
+  ]
+}

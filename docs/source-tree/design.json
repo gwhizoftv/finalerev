@@ -218,7 +218,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Portable session, immutable snapshots, copied musical/attachment values, stable handles, capabilities, subscriptions and saved/allocator state.",
+      "responsibility": "Portable session, immutable snapshots, copied musical/attachment values, stable handles, read-only simple-tuplet and explicit part-width inspection, capabilities, subscriptions and saved/allocator state.",
       "finaleRefs": [
         "finale:range:063:MusicDocument.mm"
       ],
@@ -572,7 +572,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Value selection of entries/notes or anchored musical ranges with part, layer and voice masks.",
+      "responsibility": "Value selection of entries/notes or anchored musical ranges with part, layer and voice masks; selection-only navigation, extension, chord cycling, Select All and range cells.",
       "finaleRefs": [
         "finale:range:459:SELECTRO.CPP",
         "finale:range:566:XSELGRP.CPP"
@@ -593,7 +593,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Validated selection, backwards range extension in musical staff order and deletion/undo restoration.",
+      "responsibility": "Validated selection, backwards range extension in musical staff order, exact-onset entry/staff navigation, chord cycling, range cells and deletion/undo restoration.",
       "finaleRefs": [
         "finale:range:459:SELECTRO.CPP",
         "finale:range:566:XSELGRP.CPP"
@@ -787,7 +787,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Portable positioned glyphs, lines, curves and text runs in page coordinates; the only thing platform drawing consumes.",
+      "responsibility": "Portable positioned glyphs, lines, curves and text runs in page coordinates, plus hit regions and legal insertion anchors; the only thing platform drawing and interaction consume.",
       "finaleRefs": [
         "finale:range:460:PLROTS.CPP"
       ],
@@ -802,10 +802,10 @@
     {
       "path": "app/layout/HitTesting.h",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Hit regions from layout output back to musx identities for selection.",
+      "responsibility": "Portable, value-only hit testing from a current DisplayList back to validated entry/note handles, staff/measure cells and legal insertion boundaries, with deterministic overlap, layer and edge ranking.",
       "finaleRefs": [
         "finale:range:318:eregion.cpp"
       ],
@@ -814,16 +814,16 @@
       "dependsOn": [
         "app/layout/DisplayList.h"
       ],
-      "confidence": "low",
+      "confidence": "high",
       "questions": []
     },
     {
       "path": "app/layout/HitTesting.cpp",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Hit-testing implementation.",
+      "responsibility": "Hit-testing implementation: full-key/revision staleness checks, notehead-centred chord ranking, candidate cycling, cell fallback and selection geometry.",
       "finaleRefs": [
         "finale:range:318:eregion.cpp"
       ],
@@ -832,7 +832,7 @@
       "dependsOn": [
         "app/layout/HitTesting.h"
       ],
-      "confidence": "low",
+      "confidence": "high",
       "questions": []
     },
     {
@@ -1238,7 +1238,7 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Owns session/history/save/recovery, score/part controls and diagnostics, and generation-guarded serial asynchronous layout publication.",
+      "responsibility": "Owns session/history/save/recovery, score/part controls and diagnostics, generation-guarded serial asynchronous layout publication, the note-entry inspector, caret and score-interaction dispatch to NoteEntry/UndoHistory.",
       "finaleRefs": [
         "finale:range:013:MusicWindowController.mm"
       ],
@@ -1300,7 +1300,7 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Main menu construction and dispatch to the document controller and standard AppKit responders; editing commands remain future work.",
+      "responsibility": "Main menu construction and dispatch to the document controller and standard AppKit responders, including the score-editing Notes menu.",
       "finaleRefs": [
         "finale:range:055:MenuUtilities.cpp",
         "finale:range:019:DOMENUCOMMAND.CPP"
@@ -1320,7 +1320,7 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Localized native menus with standard nil-target Save/Save As/Undo/Redo responder actions.",
+      "responsibility": "Localized native menus with standard nil-target Save/Save As/Undo/Redo responder actions and the Notes menu's editing and navigation actions.",
       "finaleRefs": [
         "finale:range:055:MenuUtilities.cpp"
       ],
@@ -1340,7 +1340,7 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Read-only AppKit score view, displayed output and invertible page/view transforms; interactive editing remains Stage 5B.",
+      "responsibility": "AppKit score view: displayed output, invertible page/view transforms, score-focused pointer/keyboard input forwarded as page EVPU, and a view-only selection/caret overlay never used by printing.",
       "finaleRefs": [
         "finale:range:027:MusView.mm"
       ],
@@ -1360,7 +1360,7 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Draws immutable physical-page commands with the exact measured Core Text fonts, culls by ink, and implements view-only scrolling/zoom/fit transforms.",
+      "responsibility": "Draws immutable physical-page commands with the exact measured Core Text fonts, culls by ink, implements view-only scrolling/zoom/fit transforms, forwards score-focused input and draws the view-only selection/caret overlay.",
       "finaleRefs": [
         "finale:range:027:MusView.mm",
         "finale:range:066:HardwareRoutines.mm"
@@ -2605,6 +2605,22 @@
         "app/layout/PrintLayout.cpp"
       ],
       "change": "implemented for Stage 5C native score printing and PDF in issue 70",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/HitTesting.h",
+      "proposed": [
+        "app/layout/HitTesting.h"
+      ],
+      "change": "implemented for Stage 5B score interaction in issue 69",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/HitTesting.cpp",
+      "proposed": [
+        "app/layout/HitTesting.cpp"
+      ],
+      "change": "implemented for Stage 5B score interaction in issue 69",
       "stage": 0
     },
     {

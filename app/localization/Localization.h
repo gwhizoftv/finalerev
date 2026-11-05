@@ -131,6 +131,67 @@ enum class Language { English, Spanish, Italian };
     X(MenuCopy) \
     X(MenuPaste) \
     X(MenuSelectAll) \
+    X(MenuNotes) \
+    X(MenuInsertNote) \
+    X(MenuInsertRest) \
+    X(MenuAddChordNote) \
+    X(MenuApplyPitch) \
+    X(MenuApplyDuration) \
+    X(MenuDeleteNote) \
+    X(MenuDeleteEntry) \
+    X(MenuSelectEntry) \
+    X(MenuEditTuplet) \
+    X(MenuPartWidth) \
+    X(MenuNextEntry) \
+    X(MenuPreviousEntry) \
+    X(MenuNextStaff) \
+    X(MenuPreviousStaff) \
+    X(MenuClearSelection) \
+    X(InspectorControls) \
+    X(InspectorStaff) \
+    X(InspectorMeasure) \
+    X(InspectorLayer) \
+    X(InspectorLayerNumber) \
+    X(InspectorVoice) \
+    X(InspectorVoiceOne) \
+    X(InspectorVoiceTwo) \
+    X(InspectorPosition) \
+    X(InspectorBefore) \
+    X(InspectorEnd) \
+    X(InspectorPitch) \
+    X(InspectorOctave) \
+    X(InspectorAccidental) \
+    X(InspectorDuration) \
+    X(InspectorDots) \
+    X(PitchName) \
+    X(AccidentalName) \
+    X(DurationName) \
+    X(DotCount) \
+    X(ScoreContext) \
+    X(SelectionNone) \
+    X(SelectionNote) \
+    X(SelectionEntry) \
+    X(SelectionRest) \
+    X(SelectionRange) \
+    X(ScoreViewHelp) \
+    X(EditStatusLabel) \
+    X(EditNoInsertion) \
+    X(EditNoNote) \
+    X(EditNoEntry) \
+    X(EditPartScope) \
+    X(EditNoTuplet) \
+    X(EditPartWidthScore) \
+    X(EditPartWidthInherited) \
+    X(EditChanged) \
+    X(EditNoChange) \
+    X(TupletTitle) \
+    X(TupletDetails) \
+    X(TupletMember) \
+    X(TupletSymbolic) \
+    X(TupletReference) \
+    X(ButtonApply) \
+    X(PartWidthTitle) \
+    X(PartWidthDetails) \
     X(OpenErrorTitle) \
     X(ButtonOK) \
     X(OpenPanelTitle) \

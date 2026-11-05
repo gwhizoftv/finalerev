@@ -4,7 +4,7 @@ The production macOS score view consumes portable C++ layout of the current
 document snapshot. New, MUSX/FTMX, native reopen and legacy MUS use the same
 pipeline. Save/recovery/history remain document operations. Viewing a part,
 scrolling, zooming or fitting a page never edits music or acknowledges a save.
-Interactive note entry and selection gestures are Stage 5B; [printing/PDF](PRINTING.md) is the Stage 5C consumer.
+[Stage 5B interaction](INTERACTION.md) adds hit testing, insertion anchors and a view-only selection overlay; [printing/PDF](PRINTING.md) is the Stage 5C consumer.
 
 ## Data and publication
 
@@ -58,9 +58,27 @@ page, full ink and a separate pick rectangle padded by 6 EVPU by default.
 Editable note targets use existing `NoteHandle`s. Legacy notes are explicitly
 non-editable and retain entry/note/slot locators scoped by the output revision.
 Primitive indices are never musical identity. The Stage 5C print consumer draws these slices through shared `ScoreDrawing`
-at `1/4` point per EVPU (or a uniform fit reduction), without repagination. A future
-editing consumer can test the pick rectangle and validate its source handle
-against the current snapshot before issuing an existing command.
+at `1/4` point per EVPU (or a uniform fit reduction), without repagination.
+
+`InsertionAnchor` records each legal note-entry boundary in a supported staff
+measure, for layers 1–4 in voice 1. Each anchor sits before an entry, or at the
+exact end of the layer (onset zero when the layer is empty). Anchors use the same
+onset columns and staff transform as the drawing. A layer holding withheld or
+voice-2 entries offers none. Anchors count against the primitive bound and are
+cleared with all other output on failure or cancellation.
+
+`HitTesting` accepts only a drawable list whose full key equals the expected
+published key and whose document and revision equal the live snapshot. It
+validates every returned handle against that snapshot. Ranking within the
+active layer and voice is: notehead/rest/stem ink before padded picks or other
+note symbols; then a note before an entry; then distance to that note's own
+notehead; then entry/note identity. Repeated queries can cycle the ranked
+candidates. Diagnostics, text, beams, ties, default rests and legacy notes never
+become editable targets. A miss falls back to the staff/measure cell: a shared
+edge belongs to the following measure, and vertical ties go to the earlier staff.
+Selection and caret overlays are drawn by MusView over the list they were
+computed from. They are never DisplayList primitives, so printing cannot include
+them.
 
 MusView stacks pages with a view-only gutter, uses `zoom/4` points per EVPU,
 and exposes inverse page/view transforms. Zoom ranges from 25% to 400%. Fit

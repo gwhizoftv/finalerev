@@ -143,4 +143,65 @@ it {
     NotationTuplet { "gruppo irregolare" }
     NotationTie { "legatura di valore" }
     NotationAnnotations { "annotazioni o incisione personalizzata" }
+    MenuNotes { "Note" }
+    MenuInsertNote { "Inserisci nota" }
+    MenuInsertRest { "Inserisci pausa" }
+    MenuAddChordNote { "Aggiungi nota all'accordo" }
+    MenuApplyPitch { "Applica altezza" }
+    MenuApplyDuration { "Applica durata" }
+    MenuDeleteNote { "Elimina nota" }
+    MenuDeleteEntry { "Elimina figura" }
+    MenuSelectEntry { "Seleziona figura" }
+    MenuEditTuplet { "Modifica gruppo irregolare…" }
+    MenuPartWidth { "Larghezza della battuta nella parte…" }
+    MenuNextEntry { "Figura successiva" }
+    MenuPreviousEntry { "Figura precedente" }
+    MenuNextStaff { "Pentagramma successivo" }
+    MenuPreviousStaff { "Pentagramma precedente" }
+    MenuClearSelection { "Annulla selezione" }
+    InspectorControls { "Inserimento e modifica delle note" }
+    InspectorStaff { "Pentagramma" }
+    InspectorMeasure { "Battuta" }
+    InspectorLayer { "Livello" }
+    InspectorLayerNumber { "Livello {0}" }
+    InspectorVoice { "Voce" }
+    InspectorVoiceOne { "Voce 1" }
+    InspectorVoiceTwo { "Voce 2 (non modificabile)" }
+    InspectorPosition { "Punto di inserimento" }
+    InspectorBefore { "Prima della figura a {0}/{1}" }
+    InspectorEnd { "Fine del livello a {0}/{1}" }
+    InspectorPitch { "Altezza" }
+    InspectorOctave { "Ottava" }
+    InspectorAccidental { "Alterazione" }
+    InspectorDuration { "Durata" }
+    InspectorDots { "Punti" }
+    PitchName { "{0, select, c {Do} d {Re} e {Mi} f {Fa} g {Sol} a {La} b {Si} other {?}}" }
+    AccidentalName { "{0, select, doubleflat {Doppio bemolle} flat {Bemolle} natural {Bequadro} sharp {Diesis} doublesharp {Doppio diesis} other {?}}" }
+    DurationName { "{0, select, breve {Breve} whole {Semibreve} half {Minima} quarter {Semiminima} eighth {Croma} sixteenth {Semicroma} thirtysecond {Biscroma} sixtyfourth {Semibiscroma} other {?}}" }
+    DotCount { "{0, plural, =0 {Senza punto} one {# punto} other {# punti}}" }
+    ScoreContext { "{0}, {1}, battuta {2}, livello {3}, voce {4}" }
+    SelectionNone { "Nessuna selezione" }
+    SelectionNote { "Nota selezionata: {0}" }
+    SelectionEntry { "Figura selezionata: {0}" }
+    SelectionRest { "pausa" }
+    SelectionRange { "Intervallo selezionato: {0, plural, one {# pentagramma} other {# pentagrammi}}, {1, plural, one {# battuta} other {# battute}}" }
+    ScoreViewHelp { "Le frecce spostano la selezione e Maiuscole la estende. Opzione-Su e Opzione-Giù passano tra le note dell'accordo. Invio inserisce la nota scelta e R una pausa nel punto di inserimento." }
+    EditStatusLabel { "Stato della modifica" }
+    EditNoInsertion { "Scegli un punto di inserimento: fai clic all'interno di una battuta o usa i controlli del contesto." }
+    EditNoNote { "Seleziona prima una singola nota." }
+    EditNoEntry { "Seleziona prima una nota, una pausa o un accordo." }
+    EditPartScope { "Le note si possono modificare solo nella partitura completa. Una parte collegata consente solo di cambiare la larghezza delle battute." }
+    EditNoTuplet { "La selezione non fa parte di un gruppo irregolare semplice supportato." }
+    EditPartWidthScore { "Seleziona una battuta in una parte collegata per cambiarne la larghezza." }
+    EditPartWidthInherited { "Questa battuta della parte usa la larghezza della partitura; si può cambiare solo una larghezza esplicita della parte." }
+    EditChanged { "La partitura è cambiata mentre questo pannello era aperto. Non è stato applicato nulla." }
+    EditNoChange { "La partitura non è cambiata." }
+    TupletTitle { "Modifica gruppo irregolare" }
+    TupletDetails { "Le durate dei membri devono completare il gruppo. Tutte le modifiche si applicano come un unico passaggio annullabile." }
+    TupletMember { "Elemento {0}" }
+    TupletSymbolic { "Numero mostrato" }
+    TupletReference { "Nel tempo di" }
+    ButtonApply { "Applica" }
+    PartWidthTitle { "Larghezza della battuta nella parte" }
+    PartWidthDetails { "Larghezza della battuta {0} in EVPU (0–32767)." }
 }

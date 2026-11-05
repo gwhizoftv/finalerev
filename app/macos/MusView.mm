@@ -9,9 +9,13 @@ using namespace finalerev::layout;
     NSString* _message;
     double _zoom;
     NSInteger _fitMode;
+    std::optional<finalerev::layout::LayoutKey> _overlayKey;
+    std::vector<std::pair<std::size_t,finalerev::layout::Rect>> _selected;
+    std::optional<std::pair<std::size_t,finalerev::layout::Rect>> _caret;
 }
 - (instancetype)initWithFrame:(NSRect)frame {
-    if((self=[super initWithFrame:frame])){_zoom=1;self.accessibilityElement=YES;self.accessibilityLabel=FCText(finalerev::localization::TextId::ViewAccessibility);}
+    if((self=[super initWithFrame:frame])){_zoom=1;self.accessibilityElement=YES;self.accessibilityLabel=FCText(finalerev::localization::TextId::ViewAccessibility);
+        self.accessibilityHelp=FCText(finalerev::localization::TextId::ScoreViewHelp);}
     return self;
 }
 - (BOOL)isFlipped{return YES;}
@@ -27,7 +31,40 @@ using namespace finalerev::layout;
 - (void)display:(std::shared_ptr<const DisplayList>)list fonts:(std::shared_ptr<CoreTextFontMetrics>)fonts {
     _list=std::move(list);_fonts=std::move(fonts);_message=nil;[self resizeViewport];
 }
-- (void)showMessage:(NSString*)message{_list.reset();_fonts.reset();_message=message;[self resizeViewport];}
+- (void)showMessage:(NSString*)message{_list.reset();_fonts.reset();_message=message;[self clearOverlay];[self resizeViewport];}
+- (BOOL)locate:(NSPoint)p page:(NSUInteger*)page evpu:(finalerev::layout::Point*)evpu {
+    if(!_list||!std::isfinite(p.x)||!std::isfinite(p.y))return NO;
+    for(NSUInteger i=0;i<_list->pages.size();++i) {
+        const auto& bounds=_list->pages[i].bounds;NSPoint origin=[self viewPoint:{} page:i];double s=_zoom/4;
+        if(p.x>=origin.x&&p.y>=origin.y&&p.x<=origin.x+bounds.width*s&&p.y<=origin.y+bounds.height*s){*page=i;*evpu=[self pagePoint:p page:i];return YES;}
+    }
+    return NO;
+}
+- (void)setOverlayKey:(finalerev::layout::LayoutKey)key selected:(std::vector<std::pair<std::size_t,finalerev::layout::Rect>>)selected
+    caret:(std::optional<std::pair<std::size_t,finalerev::layout::Rect>>)caret {
+    _overlayKey=std::move(key);_selected=std::move(selected);_caret=std::move(caret);self.needsDisplay=YES;
+}
+- (void)clearOverlay{_overlayKey.reset();_selected.clear();_caret.reset();self.needsDisplay=YES;}
+- (BOOL)hasOverlay{return _list&&_overlayKey&&*_overlayKey==_list->key&&(!_selected.empty()||_caret);}
+- (void)reveal:(std::size_t)page rect:(finalerev::layout::Rect)r {
+    if(!_list||page>=_list->pages.size())return;
+    NSPoint a=[self viewPoint:{r.x,r.y} page:page],b=[self viewPoint:{r.right(),r.bottom()} page:page];
+    [self scrollRectToVisible:NSInsetRect(NSMakeRect(a.x,a.y,b.x-a.x,b.y-a.y),-24,-24)];
+}
+- (void)mouseDown:(NSEvent*)event {
+    [self.window makeFirstResponder:self];
+    NSUInteger page=0;finalerev::layout::Point point;
+    if([self locate:[self convertPoint:event.locationInWindow fromView:nil] page:&page evpu:&point])
+        [self.input scoreView:self pointerDown:page point:point modifiers:event.modifierFlags clickCount:event.clickCount];
+}
+- (void)mouseDragged:(NSEvent*)event {
+    NSUInteger page=0;finalerev::layout::Point point;
+    if([self locate:[self convertPoint:event.locationInWindow fromView:nil] page:&page evpu:&point])
+        [self.input scoreView:self pointerDragged:page point:point];
+}
+- (void)keyDown:(NSEvent*)event { if(![self.input scoreView:self keyDown:event])[super keyDown:event]; }
+- (void)selectAll:(id)sender { (void)sender; [self.input scoreViewSelectAll:self]; }
+- (BOOL)validateMenuItem:(NSMenuItem*)item { return item.action!=@selector(selectAll:) || self.input!=nil; }
 - (NSPoint)viewPoint:(finalerev::layout::Point)p page:(NSUInteger)page {
     double y=16,s=_zoom/4;
     if(!_list||page>=_list->pages.size())return NSZeroPoint;
@@ -71,5 +108,11 @@ using namespace finalerev::layout;
         drawScorePage(context,*_list,page,*_fonts,finalerev::layout::Rect{(dirty.origin.x-start.x)/scale,(dirty.origin.y-start.y)/scale,dirty.size.width/scale,dirty.size.height/scale});
         CGContextRestoreGState(context);
     }
+    // View-only interaction feedback over the exact list it was computed from.
+    if(!_overlayKey||*_overlayKey!=_list->key)return;
+    auto rect=[&](std::size_t page,finalerev::layout::Rect r){NSPoint a=[self viewPoint:{r.x,r.y} page:page],b=[self viewPoint:{r.right(),r.bottom()} page:page];return NSMakeRect(a.x,a.y,b.x-a.x,b.y-a.y);};
+    [[NSColor.selectedContentBackgroundColor colorWithAlphaComponent:0.3] setFill];
+    for(const auto& [page,r]:_selected)if(page<_list->pages.size())NSRectFillUsingOperation(NSInsetRect(rect(page,r),-2,-2),NSCompositingOperationSourceOver);
+    if(_caret&&_caret->first<_list->pages.size()){[NSColor.controlAccentColor setFill];NSRectFill(rect(_caret->first,_caret->second));}
 }
 @end

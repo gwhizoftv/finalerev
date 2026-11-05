@@ -1,4 +1,4 @@
-add_library(finalerev-layout GlyphMapping.cpp NotationLayout.cpp SystemLayout.cpp PageLayout.cpp PrintLayout.cpp)
+add_library(finalerev-layout GlyphMapping.cpp NotationLayout.cpp SystemLayout.cpp PageLayout.cpp PrintLayout.cpp HitTesting.cpp)
 target_include_directories(finalerev-layout PUBLIC "${CMAKE_CURRENT_SOURCE_DIR}")
 target_link_libraries(finalerev-layout PUBLIC finalerev-document PRIVATE smufl_mapping)
 if(MSVC)

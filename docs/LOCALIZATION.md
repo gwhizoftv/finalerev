@@ -124,6 +124,21 @@ Standard menu and button terms follow Apple's macOS terms for each language.
 The other Spanish and Italian text is a first translation and needs
 native-speaker review before a release.
 
+## Score-interaction strings
+
+Stage 5B adds catalog IDs for the Notes menu, the inspector controls and their
+accessibility labels, pitch, accidental, duration and dot names, the score's
+context/selection description and help text, and every interaction rejection
+reason. Pitch names use an ICU `select`: C–B in English, Do–Si in Spanish and
+Italian. Duration names follow each language's tradition (for example *Negra*,
+*Semiminima*). The `document-core` catalog test checks completeness, UTF-8, ICU
+validity and placeholder parity. The opt-in AppKit test checks the localized
+Notes menu wiring and context text in all three languages. The
+`--interaction-evidence` mode captures the window in English, Spanish and
+Italian; these captures were inspected for clipped or overlapping controls (see
+[interaction evidence](editing/interaction-evidence.json)). The new Spanish and
+Italian text is a first translation awaiting native-speaker review.
+
 ## Score-view strings
 
 Stage 5A adds catalog IDs for part/zoom/fit controls, page status, accessibility,

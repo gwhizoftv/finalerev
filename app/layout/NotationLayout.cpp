@@ -355,6 +355,40 @@ void drawMeasure(Build& b,const MeasureLayout& m,Point origin,double overall,std
                 b.line({x1,bracketY},{x1,bracketY+hook},1.2*scale,src);b.line({x2,bracketY},{x2,bracketY+hook},1.2*scale,src);
             }
         }
+        // Legal insertion boundaries for each layer in voice 1, from the same
+        // onset columns and staff transform as the music above. A layer holding
+        // withheld/unsupported entries or voice 2 offers no boundary.
+        const Rect staffRect{origin.x,staffY,m.width*overall,96*scale};
+        const double right=origin.x+m.width*overall-12*scale;
+        auto timeX=[&](Rational t) {
+            t=time(t);
+            if(auto it=m.columns.find(t);it!=m.columns.end())
+                return origin.x+(it->second+extra*value(t)/value(measure.duration))*overall;
+            return origin.x+(m.prefix+(m.width-m.prefix)*std::min(1.0,value(t)/value(measure.duration)))*overall;
+        };
+        for(unsigned layer=1;layer<=4;++layer) {
+            std::vector<const Event*> events;bool safe=true;
+            for(const auto& event:l.events)if(event.entry->handle.context.layer==layer) {
+                if(!event.valid || event.entry->handle.context.voice!=1)safe=false;
+                events.push_back(&event);
+            }
+            if(!safe)continue;
+            MusicalContext context{b.out.key.part,std::int16_t(sm.staff),std::int16_t(measure.id),layer,1};
+            auto anchor=[&](Rational onset,std::optional<EntryHandle> before,double x) {
+                if(b.out.anchors.size()>=std::min<std::size_t>(b.options.maxPrimitives,2000000))throw Stop{false,"anchors"};
+                b.out.anchors.push_back({b.page,context,time(onset),before,staffRect,std::clamp(x,origin.x,right)});
+            };
+            Rational end{0,1};double endX=timeX(end);
+            for(const auto* event:events) {
+                const auto& e=*event->entry;
+                const double center=e.hidden?timeX(e.onset):origin.x+column(*event)*overall;
+                anchor(e.onset,e.handle,e.hidden?center:center-event->left*scale);
+                const auto onset=time(e.onset),length=time(e.duration);
+                end=time({onset.numerator*length.denominator+length.numerator*onset.denominator,onset.denominator*length.denominator});
+                endX=e.hidden?center:center+event->right*scale+6*scale;
+            }
+            anchor(end,{},value(end)>=value(measure.duration)?right:std::max(endX,events.empty()?endX:timeX(end)));
+        }
     }
 }
 void drawTies(Build& b,Connections& connections) {

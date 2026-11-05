@@ -9,6 +9,7 @@
 #include <nlohmann/json.hpp>
 #include <chrono>
 #include <fstream>
+#include <iterator>
 #include <sys/resource.h>
 #include <filesystem>
 #include <iostream>
@@ -215,6 +216,194 @@ static int nativePrintEvidence(const fs::path& input,const fs::path& output,std:
         require(FCWriteScorePDF(*job,range,url(output/"last-page.pdf"),&error),"Last-page evidence failed");comparePrintPage(output/"last-page.pdf",0,**job,range);report["lastPageRange"]="pass";}
     std::ofstream(output/"printing.json")<<report.dump(2)<<'\n';std::cout<<"PASS: print evidence "<<output<<'\n';return 0;
 }
+// Stage 5B: real pointer/keyboard/menu routes through MusView and the window controller.
+static NSEvent* keyEvent(NSWindow* window,unichar character,NSEventModifierFlags flags=0) {
+    NSString* chars=[NSString stringWithCharacters:&character length:1];
+    return [NSEvent keyEventWithType:NSEventTypeKeyDown location:NSZeroPoint modifierFlags:flags timestamp:0 windowNumber:window.windowNumber
+        context:nil characters:chars charactersIgnoringModifiers:chars isARepeat:NO keyCode:0];
+}
+static void press(MusicWindowController* owner,unichar character,NSEventModifierFlags flags=0) {
+    [owner.window makeFirstResponder:owner.scoreView];[owner.scoreView keyDown:keyEvent(owner.window,character,flags)];
+}
+static void click(MusicWindowController* owner,std::size_t page,layout::Rect target,NSEventModifierFlags flags=0) {
+    NSPoint view=[owner.scoreView viewPoint:{target.x+target.width/2,target.y+target.height/2} page:page];
+    NSEvent* event=[NSEvent mouseEventWithType:NSEventTypeLeftMouseDown location:[owner.scoreView convertPoint:view toView:nil] modifierFlags:flags
+        timestamp:0 windowNumber:owner.window.windowNumber context:nil eventNumber:0 clickCount:1 pressure:1];
+    [owner.scoreView mouseDown:event];
+}
+static std::pair<std::size_t,layout::Rect> headOf(const layout::DisplayList& list,NoteHandle note) {
+    for(const auto& p:list.primitives)if(p.source.editableNote==note)
+        if(auto g=std::get_if<layout::MusicGlyph>(&p.drawing);g&&g->semantic.starts_with("notehead"))return {p.page,p.ink};
+    throw std::runtime_error("Displayed notehead absent");
+}
+static std::pair<std::size_t,layout::Rect> cellOf(const layout::DisplayList& list,int staff,int measure) {
+    for(const auto& r:list.regions)if(r.source.kind==layout::SourceKind::Measure&&r.source.context.staff==staff&&r.source.context.measure==measure)return {r.page,r.bounds};
+    throw std::runtime_error("Displayed measure absent");
+}
+static void activate(MusicWindowController* owner) {
+    [owner.window makeKeyAndOrderFront:nil];[NSApp activateIgnoringOtherApps:YES];
+    NSDate* deadline=[NSDate dateWithTimeIntervalSinceNow:3];
+    while((!NSApp.active||NSApp.keyWindow!=owner.window)&&deadline.timeIntervalSinceNow>0){[owner.window makeKeyWindow];pumpEvents(.05);}
+    // Best effort: a background-launched process may be refused focus. The checks
+    // below route through this window's own responder chain, not the key window.
+}
+// Responder-chain dispatch from the score view, as menus and buttons do for the key window.
+static bool perform(MusicWindowController* owner,SEL action) {
+    [owner.window makeFirstResponder:owner.scoreView];
+    return [owner.scoreView tryToPerform:action with:nil];
+}
+static void interactionTests(const fs::path& root) {
+    auto doc=MusicDocument::create("Interaction");const MusicalContext l1{0,1,1,1,1};
+    MusicWindowController* owner=[[MusicWindowController alloc] initWithDocument:doc recoveryDirectory:url(root/"interaction-recovery")];
+    [owner showWindow:nil];activate(owner);waitLayout(owner,doc);
+    const auto revision=doc->snapshot().revision();const bool needsSave=doc->needsSave();
+    // Background click selects a one-cell range and places the caret, identically at every zoom.
+    for(double zoom:{.25,1.0,4.0}) {
+        owner.scoreView.zoom=zoom;auto [page,cell]=cellOf(*[owner.scoreView displayList],1,1);
+        click(owner,page,{cell.right()-8,cell.y+cell.height/2,0,0});
+        auto point=[owner insertionPoint];
+        require(std::holds_alternative<editing::MusicalRange>([owner selectionValue])&&point&&point->context==l1&&point->onset==Rational{0,1}&&!point->before,
+            "Pointer caret depends on zoom or missed the measure");
+    }
+    owner.scoreView.zoom=1;
+    require(doc->snapshot().revision()==revision&&doc->needsSave()==needsSave&&!editing::UndoHistory::attach(doc),"Selection changed music or released the lease");
+    // Keyboard entry: E, quarter, Return; then G, Return; then R. The caret follows each insertion.
+    press(owner,'e');press(owner,'5');press(owner,'\r');press(owner,'g');press(owner,'\r');press(owner,'r');
+    auto entries=take(doc->entries(l1));
+    require(entries.size()==3&&entries[0].notes.front().pitch==WrittenPitch{2,0}&&entries[1].notes.front().pitch==WrittenPitch{4,0}&&
+        entries[1].onset==Rational{1,4}&&entries[2].rest&&entries[2].onset==Rational{1,2},"Keyboard note entry/caret progression");
+    waitLayout(owner,doc);
+    // Pointer selects the drawn note; Up/Down navigate and never change pitch.
+    auto g4=entries[1].notes.front().handle;auto [gPage,gHead]=headOf(*[owner.scoreView displayList],g4);
+    click(owner,gPage,gHead);require([owner selectionValue]==editing::SelectionValue{g4},"Pointer did not select the drawn note");
+    press(owner,NSUpArrowFunctionKey);require(take(doc->snapshot().note(g4)).pitch==WrittenPitch{4,0},"Arrow key changed pitch");
+    // Menu/responder routes: Apply Pitch with the A draft; Apply Duration with a half note.
+    press(owner,'a');require(perform(owner,@selector(applyPitch:)),"Apply Pitch did not route");
+    require(take(doc->snapshot().note(g4)).pitch==WrittenPitch{5,0},"Apply Pitch result");
+    press(owner,'6');require(perform(owner,@selector(applyDuration:))&&take(doc->entry(g4.parent)).duration==WrittenDuration{2048,0},"Apply Duration");
+    // Shift-Return adds the C draft as a chord member; Option-Up cycles members; Delete removes a member, then the last note becomes a rest.
+    press(owner,'c');press(owner,'\r',NSEventModifierFlagShift);
+    auto chord=take(doc->entry(g4.parent));require(chord.notes.size()==2,"Add Chord Note");
+    press(owner,NSUpArrowFunctionKey,NSEventModifierFlagOption);
+    auto member=std::get_if<NoteHandle>(&[owner selectionValue]);
+    require(member&&take(doc->snapshot().note(*member)).pitch==WrittenPitch{0,0},"Option-Up did not cycle to the lowest chord member");
+    press(owner,NSDeleteCharacter);require(take(doc->entry(g4.parent)).notes.size()==1,"Delete Note removed the entry");
+    waitLayout(owner,doc);
+    auto single=take(doc->entry(g4.parent)).notes.front().handle;auto [sPage,sHead]=headOf(*[owner.scoreView displayList],single);click(owner,sPage,sHead);
+    require(perform(owner,@selector(selectEntry:))&&[owner selectionValue]==editing::SelectionValue{g4.parent},"Select Entry route");
+    click(owner,sPage,sHead);press(owner,NSDeleteCharacter);auto rest=take(doc->entry(g4.parent));
+    require(rest.rest&&rest.handle.entry==g4.parent.entry,"Last-note deletion must keep the entry as a rest");
+    waitLayout(owner,doc);
+    for(const auto& p:[owner.scoreView displayList]->primitives)if(p.source.kind==layout::SourceKind::Entry&&p.source.entry==g4.parent.entry){click(owner,p.page,p.ink);break;}
+    require([owner selectionValue]==editing::SelectionValue{g4.parent},"Pointer did not select the rest entry");
+    press(owner,NSDeleteCharacter,NSEventModifierFlagShift);require(take(doc->entries(l1)).size()==2,"Shift-Delete did not delete the entry");
+    for(int i=0;i<2;++i)require(perform(owner,@selector(undo:)),"Undo route");
+    require(take(doc->entries(l1)).size()==3&&take(doc->entry(g4.parent)).notes.size()==1,"Undo did not restore the entry/note");
+    require(perform(owner,@selector(redo:))&&take(doc->entry(g4.parent)).rest,"Redo route");
+    // Invalid operations are explained, add no history and keep redo.
+    const auto before=doc->snapshot().revision();
+    [owner clearSelection:nil];[owner clearSelection:nil];
+    for(SEL action:{@selector(applyPitch:),@selector(insertNote:),@selector(editTuplet:),@selector(editPartWidth:)})require(perform(owner,action),"Rejected action did not route");
+    require(doc->snapshot().revision()==before&&[owner.editStatus containsString:FCText(localization::TextId::EditPartWidthScore)],"Rejected action changed music or hid its reason");
+    auto stale=[owner applyPartWidth:200 measure:1 revision:before+1];
+    require(!stale&&stale.error().textId==localization::TextId::EditChanged,"Stale sheet Apply was not rejected");
+    // A focused text field keeps ordinary typing: score shortcuts never reach music.
+    NSTextField* field=[[NSTextField alloc] initWithFrame:NSMakeRect(20,20,180,24)];[owner.window.contentView addSubview:field];
+    [owner.window makeFirstResponder:field];const auto typed=doc->snapshot().revision();
+    for(unichar c:{u'5',u'r',u'a',u'\r'})[owner.window sendEvent:keyEvent(owner.window,c)];
+    require(doc->snapshot().revision()==typed&&[owner.window.firstResponder isKindOfClass:NSTextView.class],"Typing in a text field edited music");
+    [owner.window makeFirstResponder:owner.scoreView];[field removeFromSuperview];
+    // Localized interaction controls and menu.
+    for(auto language:localization::languages()) {
+        localization::setLanguage(language);
+        NSMenu* menu=[ApplicationMenus mainMenuWithDocumentController:nil];
+        NSMenu* notes=nil;for(NSMenuItem* item in menu.itemArray)if([item.submenu.title isEqualToString:FCText(localization::TextId::MenuNotes)])notes=item.submenu;
+        require(notes&&[notes itemWithTitle:FCText(localization::TextId::MenuInsertNote)].action==@selector(insertNote:)&&
+            [notes itemWithTitle:FCText(localization::TextId::MenuEditTuplet)].action==@selector(editTuplet:),"Notes menu not localized or not wired");
+        require([[owner contextDescription] containsString:FCText(localization::TextId::ViewScore)],"Context description not localized");
+    }
+    localization::setLanguage(localization::Language::English);
+    require([owner.scoreView.accessibilityValue length]>0&&owner.scoreView.accessibilityHelp.length>0,"Score accessibility context missing");
+    // A second window is independent: its edits and keys never target the first session.
+    auto other=MusicDocument::create("Interaction B");
+    MusicWindowController* second=[[MusicWindowController alloc] initWithDocument:other recoveryDirectory:url(root/"interaction-recovery")];
+    [second showWindow:nil];activate(second);waitLayout(second,other);
+    require([second placeCaret:l1 before:std::nullopt],"Second caret");press(second,'\r');
+    require(take(other->entries(l1)).size()==1&&take(doc->entries(l1)).size()==3,"Keyboard entry targeted another window");
+    // Save As .fluidic, close and reopen: musical contents, native IDs and visible targets survive.
+    waitLayout(owner,doc);
+    require([owner saveToURL:url(root/"interaction.fluidic") overwrite:NO],"Interaction save");
+    auto saved=take(doc->entries(l1));const auto highest=doc->highestAllocatedEntry();
+    [owner.window close];[second.window close];
+    auto reopened=MusicDocument::open(root/"interaction.fluidic");
+    MusicWindowController* again=[[MusicWindowController alloc] initWithDocument:reopened recoveryDirectory:url(root/"interaction-recovery")];
+    [again showWindow:nil];activate(again);waitLayout(again,reopened);
+    auto restored=take(reopened->entries(l1));
+    require(restored.size()==saved.size()&&reopened->highestAllocatedEntry()==highest,"Reopened entry count/allocation");
+    for(std::size_t i=0;i<saved.size();++i)require(saved[i].handle.entry==restored[i].handle.entry&&saved[i].rest==restored[i].rest&&
+        saved[i].duration==restored[i].duration&&saved[i].onset==restored[i].onset,"Reopened music/identity");
+    auto [page,head]=headOf(*[again.scoreView displayList],restored[0].notes.front().handle);click(again,page,head);
+    auto reselected=std::get_if<NoteHandle>(&[again selectionValue]);
+    require(reselected&&reselected->parent.entry==saved[0].handle.entry&&reselected->parent.document==reopened->token(),"Reopened visible target identity");
+    [again.window close];
+    std::cout<<"PASS: AppKit pointer/keyboard/menu note entry, chord/delete/undo routes, rejected actions, text focus, localization, two windows and native reopen\n";
+}
+static int interactionEvidence(const fs::path& input,const fs::path& output) {
+    fs::create_directories(output);
+    auto bytes=[](const fs::path& path){std::ifstream in(path,std::ios::binary);return std::vector<std::uint8_t>(std::istreambuf_iterator<char>(in),{});};
+    const auto sourceBytes=input=="-"?std::vector<std::uint8_t>{}:bytes(input);
+    auto doc=input=="-"?MusicDocument::create("New score"):MusicDocument::open(input);
+    MusicWindowController* owner=[[MusicWindowController alloc] initWithDocument:doc recoveryDirectory:url(output/"recovery")];
+    [owner showWindow:nil];activate(owner);waitLayout(owner,doc);
+    nlohmann::json report={{"input",input.string()},{"steps",nlohmann::json::array()}};
+    auto step=[&](std::string name,bool ok,std::string detail={}){report["steps"].push_back({{"step",name},{"result",ok?"pass":"fail"},{"detail",detail}});require(ok,name.c_str());};
+    auto list=[owner.scoreView displayList];
+    std::optional<NoteHandle> target;
+    for(const auto& p:list->primitives)if(p.source.editableNote&&p.source.context.part==0){target=p.source.editableNote;break;}
+    if(target) {
+        auto [page,head]=headOf(*list,*target);click(owner,page,head);
+        step("pointer selects drawn note",[owner selectionValue]==editing::SelectionValue{*target});
+        auto pitch=take(doc->snapshot().note(*target)).pitch;press(owner,"cdefgab"[((pitch.diatonicFromMiddleC+1)%7+7)%7]);
+        perform(owner,@selector(applyPitch:));
+        auto changed=doc->snapshot().note(*target);step("apply pitch via responder chain",changed&&changed->pitch.diatonicFromMiddleC!=pitch.diatonicFromMiddleC,
+            std::string([owner.editStatus UTF8String]));
+        perform(owner,@selector(undo:));step("undo restores pitch",take(doc->snapshot().note(*target)).pitch==pitch);
+        perform(owner,@selector(redo:));step("redo reapplies pitch",take(doc->snapshot().note(*target)).pitch!=pitch);
+    }
+    auto snapshot=doc->snapshot();std::optional<TupletView> tuplet;
+    for(int staff:snapshot.summary().staffIds)for(int measure:snapshot.summary().measureIds)for(unsigned layer=1;layer<=4&&!tuplet;++layer)
+        if(auto found=snapshot.tuplets({0,std::int16_t(staff),std::int16_t(measure),layer,1});found&&!found->empty())tuplet=found->front();
+    if(tuplet) {
+        auto result=[owner applyTuplet:*tuplet revision:doc->snapshot().revision() durations:std::vector<WrittenDuration>(tuplet->members.size(),tuplet->symbolic)
+            ratio:{tuplet->symbolicCount,tuplet->symbolicCount,tuplet->symbolic,tuplet->symbolic}];
+        step("tuplet ratio through inspector Apply",bool(result),result?"":result.error().detail);
+    }
+    take(saving::saveDocument(*doc,output/"interaction.fluidic",{true,{}}));
+    std::vector<std::vector<EntryView>> before;std::vector<MusicalContext> contexts;
+    for(int staff:snapshot.summary().staffIds)for(int measure:snapshot.summary().measureIds){contexts.push_back({0,std::int16_t(staff),std::int16_t(measure),1,1});before.push_back(take(doc->entries(contexts.back())));}
+    const auto highest=doc->highestAllocatedEntry();[owner.window close];
+    auto reopened=MusicDocument::open(output/"interaction.fluidic");bool same=reopened->highestAllocatedEntry()==highest;
+    for(std::size_t i=0;i<contexts.size();++i){auto now=take(reopened->entries(contexts[i]));same=same&&now.size()==before[i].size();
+        for(std::size_t j=0;same&&j<now.size();++j)same=now[j].handle.entry==before[i][j].handle.entry&&now[j].duration==before[i][j].duration&&now[j].onset==before[i][j].onset&&now[j].notes.size()==before[i][j].notes.size();}
+    step("native reopen keeps music, identities and allocation",same);
+    if(input!="-")step("original input bytes unchanged",bytes(input)==sourceBytes&&doc->originalBytes()==sourceBytes);
+    // Localized window captures for attended Spanish/Italian inspection of the new controls.
+    for(auto language:localization::languages()) {
+        localization::setLanguage(language);auto score=MusicDocument::create("UI");
+        MusicWindowController* window=[[MusicWindowController alloc] initWithDocument:score recoveryDirectory:url(output/"recovery")];
+        window.window.appearance=[NSAppearance appearanceNamed:NSAppearanceNameAqua]; // Legible capture regardless of system appearance.
+        [window showWindow:nil];waitLayout(window,score);[window placeCaret:{0,1,1,1,1} before:std::nullopt];pumpEvents(.1);
+        require(window.window.firstResponder==window.scoreView,"Score view is not the initial keyboard focus");
+        NSView* content=window.window.contentView;
+        NSBitmapImageRep* bitmap=[content bitmapImageRepForCachingDisplayInRect:content.bounds];
+        [content cacheDisplayInRect:content.bounds toBitmapImageRep:bitmap];
+        auto name="ui-"+std::string(localization::languageTag(language))+".png";
+        require([[bitmap representationUsingType:NSBitmapImageFileTypePNG properties:@{}] writeToURL:url(output/name) atomically:YES],"UI capture");
+        report["localizedCaptures"].push_back(name);[window.window close];
+    }
+    localization::setLanguage(localization::Language::English);
+    std::ofstream(output/"interaction.json")<<report.dump(2)<<'\n';std::cout<<"PASS: interaction evidence "<<output<<'\n';return 0;
+}
 int main(int argc,char** argv) {
     @autoreleasepool {
         [NSApplication sharedApplication];
@@ -222,6 +411,10 @@ int main(int argc,char** argv) {
         [NSApp finishLaunching];
         if(argc==5 && std::string_view(argv[1])=="--print-evidence") {
             try{return nativePrintEvidence(argv[2],argv[3],std::stoi(argv[4]));}
+            catch(const std::exception& error){std::cerr<<"FAIL: "<<error.what()<<'\n';return 1;}
+        }
+        if(argc==4 && std::string_view(argv[1])=="--interaction-evidence") {
+            try{return interactionEvidence(argv[2],argv[3]);}
             catch(const std::exception& error){std::cerr<<"FAIL: "<<error.what()<<'\n';return 1;}
         }
         if((argc==4||argc==5) && std::string_view(argv[1])=="--layout-evidence") {
@@ -232,6 +425,7 @@ int main(int argc,char** argv) {
         fs::create_directory(root);
         MusicWindowController *a = nil, *b = nil;
         try {
+            interactionTests(root);
             nativePrintTests(root);
             auto first = MusicDocument::create("Editing A");
             auto second = MusicDocument::create("Editing B");

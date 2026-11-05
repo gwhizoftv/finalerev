@@ -17,9 +17,11 @@ limit and the diagnostics. [Stage 4](EDITING.md) supplies the editing API, per-w
 Undo/Redo, native Save/Save As, automatic saving and recovery. [Stage 5A](LAYOUT.md)
 adds the current-model score/part view, scrolling, zoom, fit and persistent
 coverage diagnostics. Install Bravura in Font Book before viewing music; missing
-notation fonts produce a visible failed view. No fonts are bundled. Interactive
-note entry and playback remain future work. Native print/PDF uses the current
-score/part snapshot; see [PRINTING](PRINTING.md).
+notation fonts produce a visible failed view. No fonts are bundled.
+[Stage 5B](INTERACTION.md) adds pointer/keyboard selection, an insertion point,
+note entry and bounded editing in the score window. Playback remains future
+work. Native print/PDF uses the current score/part snapshot; see
+[PRINTING](PRINTING.md).
 
 ## Source boundaries
 

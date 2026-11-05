@@ -177,6 +177,38 @@ Result<std::vector<EntryView>> DocumentSnapshot::entries(MusicalContext c) const
         return result;
     } catch (const std::exception& e) { return std::unexpected(editError(EditErrorCode::Invalid,e.what())); }
 }
+Result<std::vector<TupletView>> DocumentSnapshot::tuplets(MusicalContext c) const {
+    auto control = control_.lock();
+    if (!state_ || !control || !control->alive || token_ != control->token)
+        return std::unexpected(editError(EditErrorCode::Closed));
+    if (state_->xml.empty()) return std::unexpected(editError(EditErrorCode::Unsupported,"Legacy notation is read-only"));
+    std::vector<TupletView> result;
+    try { result = state_->model->tuplets(c); }
+    catch (const std::exception& e) { return std::unexpected(editError(EditErrorCode::Unsupported,e.what())); }
+    for (auto& tuplet : result) {
+        tuplet.start.document = token_;
+        for (auto& member : tuplet.members) member.document = token_;
+    }
+    return result;
+}
+Result<std::optional<std::int32_t>> DocumentSnapshot::explicitPartMeasureWidth(std::uint16_t part, std::int16_t measure) const {
+    auto control = control_.lock();
+    if (!state_ || !control || !control->alive || token_ != control->token)
+        return std::unexpected(editError(EditErrorCode::Closed));
+    if (!part || measure <= 0) return std::unexpected(editError(EditErrorCode::Invalid,"Linked part and measure required"));
+    if (state_->xml.empty()) return std::unexpected(editError(EditErrorCode::Unsupported,"Legacy notation is read-only"));
+    try {
+        integration::XmlPatch xml(state_->xml);
+        if (!xml.record("others","partDef",{{"cmper",part},{"part",0}})) return std::unexpected(editError(EditErrorCode::Invalid,"Unknown linked part"));
+        auto summary = state_->summary;
+        if (std::find(summary.measureIds.begin(),summary.measureIds.end(),measure)==summary.measureIds.end())
+            return std::unexpected(editError(EditErrorCode::Invalid,"Unknown measure"));
+        // Absence of a part record or its width field means inherited score width.
+        auto record = xml.record("others","measSpec",{{"cmper",measure},{"part",part}});
+        if (!record || !xml.child(*record,"width")) return std::optional<std::int32_t>{};
+        return std::optional<std::int32_t>{xml.integer(*record,"width")};
+    } catch (const std::exception& e) { return std::unexpected(editError(EditErrorCode::Invalid,e.what())); }
+}
 Result<EntryView> DocumentSnapshot::entry(EntryHandle h) const {
     if (h.document != token_ || h.entry <= 0) return std::unexpected(editError(EditErrorCode::StaleHandle));
     auto all = entries(h.context); if (!all) return std::unexpected(all.error());

@@ -75,6 +75,17 @@ struct EntryView {
     std::vector<NoteView> notes;
     bool operator==(const EntryView&) const = default;
 };
+// Read-only locator and current ratio of one complete, nonnested voice-1 simple
+// tuplet. Independent of drawing coverage: command-supported ratios such as 3:3
+// remain inspectable even when the score view does not label them.
+struct TupletView {
+    EntryHandle start;
+    std::vector<EntryHandle> members;
+    std::int16_t incident{};
+    unsigned symbolicCount{}, referenceCount{};
+    WrittenDuration symbolic, reference;
+    bool operator==(const TupletView&) const = default;
+};
 struct Summary {
     std::vector<int> staffIds, measureIds, entryIds;
     int firstClef = -1, firstKey = -1, firstBeats = 0, firstBeatDuration = 0;
@@ -112,6 +123,11 @@ public:
     Result<EntryView> entry(EntryHandle) const;
     Result<std::vector<EntryView>> entries(MusicalContext) const;
     Result<NoteView> note(NoteHandle) const;
+    // Simple tuplets in one score/part layer. An unsafe frame (nested,
+    // overlapping, incomplete or voice-2 tuplets) is Unsupported, not empty.
+    Result<std::vector<TupletView>> tuplets(MusicalContext) const;
+    // Explicit linked-part measure width; nullopt when the part inherits the score width.
+    Result<std::optional<std::int32_t>> explicitPartMeasureWidth(std::uint16_t part, std::int16_t measure) const;
     Summary summary() const;
     Result<std::shared_ptr<const ScoreView>> scoreView(std::uint16_t part = 0) const;
     // The returned bytes are a copy of one immutable published revision.

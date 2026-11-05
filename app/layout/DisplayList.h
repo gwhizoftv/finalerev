@@ -36,6 +36,12 @@ using Drawing = std::variant<MusicGlyph,Text,Line,Polygon,Curve>;
 struct Primitive { std::size_t page{}; Rect ink, clip; Source source; Drawing drawing; };
 struct HitRegion { std::size_t page{}; Source source; Rect ink, pick; };
 struct Region { std::size_t page{}; Source source; Rect bounds; };
+// A legal note-entry boundary in one supported score/part layer (voice 1),
+// placed with the same onset columns and staff transform as the drawn music.
+// `before` names the entry the boundary precedes; empty means the frame end
+// (onset zero for an empty layer). Meaningful only with the enclosing key; a
+// command still revalidates the boundary against a fresh snapshot.
+struct InsertionAnchor { std::size_t page{}; MusicalContext context; Rational onset; std::optional<EntryHandle> before; Rect staff; double x{}; };
 struct Page { int number{}; Rect bounds; std::size_t first{}, count{}; };
 enum class Outcome { CompleteForSubset, Partial, Failed, Cancelled };
 struct DisplayList {
@@ -45,6 +51,7 @@ struct DisplayList {
     std::vector<Primitive> primitives;
     std::vector<HitRegion> hits;
     std::vector<Region> regions;
+    std::vector<InsertionAnchor> anchors;
     std::vector<LayoutDiagnostic> diagnostics;
     std::vector<FontId> fonts;
 };

@@ -143,4 +143,65 @@ es {
     NotationTuplet { "grupo irregular" }
     NotationTie { "ligadura de prolongación" }
     NotationAnnotations { "anotaciones o grabado personalizado" }
+    MenuNotes { "Notas" }
+    MenuInsertNote { "Insertar nota" }
+    MenuInsertRest { "Insertar silencio" }
+    MenuAddChordNote { "Añadir nota al acorde" }
+    MenuApplyPitch { "Aplicar altura" }
+    MenuApplyDuration { "Aplicar duración" }
+    MenuDeleteNote { "Eliminar nota" }
+    MenuDeleteEntry { "Eliminar figura" }
+    MenuSelectEntry { "Seleccionar figura" }
+    MenuEditTuplet { "Editar grupo irregular…" }
+    MenuPartWidth { "Ancho del compás en la parte…" }
+    MenuNextEntry { "Figura siguiente" }
+    MenuPreviousEntry { "Figura anterior" }
+    MenuNextStaff { "Pentagrama siguiente" }
+    MenuPreviousStaff { "Pentagrama anterior" }
+    MenuClearSelection { "Borrar selección" }
+    InspectorControls { "Entrada y edición de notas" }
+    InspectorStaff { "Pentagrama" }
+    InspectorMeasure { "Compás" }
+    InspectorLayer { "Capa" }
+    InspectorLayerNumber { "Capa {0}" }
+    InspectorVoice { "Voz" }
+    InspectorVoiceOne { "Voz 1" }
+    InspectorVoiceTwo { "Voz 2 (no editable)" }
+    InspectorPosition { "Punto de inserción" }
+    InspectorBefore { "Antes de la figura en {0}/{1}" }
+    InspectorEnd { "Final de la capa en {0}/{1}" }
+    InspectorPitch { "Altura" }
+    InspectorOctave { "Octava" }
+    InspectorAccidental { "Alteración" }
+    InspectorDuration { "Duración" }
+    InspectorDots { "Puntillos" }
+    PitchName { "{0, select, c {Do} d {Re} e {Mi} f {Fa} g {Sol} a {La} b {Si} other {?}}" }
+    AccidentalName { "{0, select, doubleflat {Doble bemol} flat {Bemol} natural {Becuadro} sharp {Sostenido} doublesharp {Doble sostenido} other {?}}" }
+    DurationName { "{0, select, breve {Cuadrada} whole {Redonda} half {Blanca} quarter {Negra} eighth {Corchea} sixteenth {Semicorchea} thirtysecond {Fusa} sixtyfourth {Semifusa} other {?}}" }
+    DotCount { "{0, plural, =0 {Sin puntillo} one {# puntillo} other {# puntillos}}" }
+    ScoreContext { "{0}, {1}, compás {2}, capa {3}, voz {4}" }
+    SelectionNone { "Sin selección" }
+    SelectionNote { "Nota seleccionada: {0}" }
+    SelectionEntry { "Figura seleccionada: {0}" }
+    SelectionRest { "silencio" }
+    SelectionRange { "Rango seleccionado: {0, plural, one {# pentagrama} other {# pentagramas}}, {1, plural, one {# compás} other {# compases}}" }
+    ScoreViewHelp { "Las flechas mueven la selección y Mayúsculas la amplía. Opción-Arriba y Opción-Abajo recorren las notas del acorde. Retorno inserta la nota elegida y R un silencio en el punto de inserción." }
+    EditStatusLabel { "Estado de edición" }
+    EditNoInsertion { "Elija un punto de inserción: haga clic dentro de un compás o use los controles de contexto." }
+    EditNoNote { "Seleccione primero una sola nota." }
+    EditNoEntry { "Seleccione primero una nota, un silencio o un acorde." }
+    EditPartScope { "Las notas solo se pueden editar en la partitura completa. Una parte vinculada solo permite cambiar el ancho de los compases." }
+    EditNoTuplet { "La selección no forma parte de un grupo irregular simple compatible." }
+    EditPartWidthScore { "Seleccione un compás en una parte vinculada para cambiar su ancho." }
+    EditPartWidthInherited { "Este compás de la parte usa el ancho de la partitura; solo se puede cambiar un ancho explícito de la parte." }
+    EditChanged { "La partitura cambió mientras esta hoja estaba abierta. No se aplicó nada." }
+    EditNoChange { "La partitura no ha cambiado." }
+    TupletTitle { "Editar grupo irregular" }
+    TupletDetails { "Las duraciones de los miembros deben completar el grupo. Todos los cambios se aplican como un solo paso que se puede deshacer." }
+    TupletMember { "Miembro {0}" }
+    TupletSymbolic { "Número mostrado" }
+    TupletReference { "En el tiempo de" }
+    ButtonApply { "Aplicar" }
+    PartWidthTitle { "Ancho del compás en la parte" }
+    PartWidthDetails { "Ancho del compás {0} en EVPU (0–32767)." }
 }

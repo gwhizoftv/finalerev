@@ -40,6 +40,32 @@ using finalerev::localization::TextId;
     [edit addItemWithTitle:FCText(TextId::MenuPaste) action:@selector(paste:) keyEquivalent:@"v"];
     [edit addItemWithTitle:FCText(TextId::MenuSelectAll) action:@selector(selectAll:) keyEquivalent:@"a"];
     editItem.submenu = edit;
+    // Score editing and navigation dispatch through the responder chain to the
+    // key score window. Their bare-key shortcuts are handled only while the score
+    // view has focus (see docs/INTERACTION.md), so text fields keep ordinary typing.
+    NSMenuItem *notesItem = [[NSMenuItem alloc] init];
+    [menu addItem:notesItem];
+    NSMenu *notes = [[NSMenu alloc] initWithTitle:FCText(TextId::MenuNotes)];
+    auto add = [&](TextId title, SEL action) { [notes addItemWithTitle:FCText(title) action:action keyEquivalent:@""]; };
+    add(TextId::MenuInsertNote, @selector(insertNote:));
+    add(TextId::MenuInsertRest, @selector(insertRest:));
+    add(TextId::MenuAddChordNote, @selector(addChordNote:));
+    add(TextId::MenuApplyPitch, @selector(applyPitch:));
+    add(TextId::MenuApplyDuration, @selector(applyDuration:));
+    [notes addItem:[NSMenuItem separatorItem]];
+    add(TextId::MenuDeleteNote, @selector(deleteNote:));
+    add(TextId::MenuDeleteEntry, @selector(deleteEntry:));
+    [notes addItem:[NSMenuItem separatorItem]];
+    add(TextId::MenuSelectEntry, @selector(selectEntry:));
+    add(TextId::MenuPreviousEntry, @selector(previousEntry:));
+    add(TextId::MenuNextEntry, @selector(nextEntry:));
+    add(TextId::MenuPreviousStaff, @selector(previousStaff:));
+    add(TextId::MenuNextStaff, @selector(nextStaff:));
+    add(TextId::MenuClearSelection, @selector(clearSelection:));
+    [notes addItem:[NSMenuItem separatorItem]];
+    add(TextId::MenuEditTuplet, @selector(editTuplet:));
+    add(TextId::MenuPartWidth, @selector(editPartWidth:));
+    notesItem.submenu = notes;
     return menu;
 }
 @end

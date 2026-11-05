@@ -14,6 +14,8 @@ public:
     explicit Model(std::shared_ptr<musx::dom::Document>);
     std::vector<int> staffIds(std::uint16_t part) const;
     std::vector<EntryView> entries(MusicalContext) const;
+    // Frame-resolved simple tuplets; throws for unsafe tuplet structure.
+    std::vector<TupletView> tuplets(MusicalContext) const;
     void validateTiming(MusicalContext) const;
     std::vector<std::pair<EntryId, NoteId>> noteIdentities() const;
     std::pair<int, int> nativePitch(MusicalContext, Rational, WrittenPitch) const;

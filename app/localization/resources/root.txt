@@ -143,4 +143,65 @@ root {
     NotationTuplet { "tuplet" }
     NotationTie { "tie" }
     NotationAnnotations { "annotations or custom engraving" }
+    MenuNotes { "Notes" }
+    MenuInsertNote { "Insert Note" }
+    MenuInsertRest { "Insert Rest" }
+    MenuAddChordNote { "Add Chord Note" }
+    MenuApplyPitch { "Apply Pitch" }
+    MenuApplyDuration { "Apply Duration" }
+    MenuDeleteNote { "Delete Note" }
+    MenuDeleteEntry { "Delete Entry" }
+    MenuSelectEntry { "Select Entry" }
+    MenuEditTuplet { "Edit Tuplet…" }
+    MenuPartWidth { "Part Measure Width…" }
+    MenuNextEntry { "Next Entry" }
+    MenuPreviousEntry { "Previous Entry" }
+    MenuNextStaff { "Next Staff" }
+    MenuPreviousStaff { "Previous Staff" }
+    MenuClearSelection { "Clear Selection" }
+    InspectorControls { "Note entry and editing" }
+    InspectorStaff { "Staff" }
+    InspectorMeasure { "Measure" }
+    InspectorLayer { "Layer" }
+    InspectorLayerNumber { "Layer {0}" }
+    InspectorVoice { "Voice" }
+    InspectorVoiceOne { "Voice 1" }
+    InspectorVoiceTwo { "Voice 2 (not editable)" }
+    InspectorPosition { "Insertion point" }
+    InspectorBefore { "Before entry at {0}/{1}" }
+    InspectorEnd { "End of layer at {0}/{1}" }
+    InspectorPitch { "Pitch" }
+    InspectorOctave { "Octave" }
+    InspectorAccidental { "Accidental" }
+    InspectorDuration { "Duration" }
+    InspectorDots { "Dots" }
+    PitchName { "{0, select, c {C} d {D} e {E} f {F} g {G} a {A} b {B} other {?}}" }
+    AccidentalName { "{0, select, doubleflat {Double flat} flat {Flat} natural {Natural} sharp {Sharp} doublesharp {Double sharp} other {?}}" }
+    DurationName { "{0, select, breve {Double whole} whole {Whole} half {Half} quarter {Quarter} eighth {Eighth} sixteenth {16th} thirtysecond {32nd} sixtyfourth {64th} other {?}}" }
+    DotCount { "{0, plural, =0 {No dots} one {# dot} other {# dots}}" }
+    ScoreContext { "{0}, {1}, measure {2}, layer {3}, voice {4}" }
+    SelectionNone { "No selection" }
+    SelectionNote { "Selected note: {0}" }
+    SelectionEntry { "Selected entry: {0}" }
+    SelectionRest { "rest" }
+    SelectionRange { "Selected range: {0, plural, one {# staff} other {# staves}}, {1, plural, one {# measure} other {# measures}}" }
+    ScoreViewHelp { "Arrow keys move the selection. Shift extends it. Option-Up and Option-Down move between chord notes. Return inserts the chosen note and R a rest at the insertion point." }
+    EditStatusLabel { "Editing status" }
+    EditNoInsertion { "Choose an insertion point: click inside a measure or use the context controls." }
+    EditNoNote { "Select a single note first." }
+    EditNoEntry { "Select a note, rest or chord first." }
+    EditPartScope { "Notes can be edited only in the full score. A linked part allows only measure-width changes." }
+    EditNoTuplet { "The selection is not part of a supported simple tuplet." }
+    EditPartWidthScore { "Select a measure in a linked part to change its width." }
+    EditPartWidthInherited { "This part measure uses the score width; only an explicit part width can be changed." }
+    EditChanged { "The score changed while this sheet was open. Nothing was applied." }
+    EditNoChange { "The score is unchanged." }
+    TupletTitle { "Edit Tuplet" }
+    TupletDetails { "Member durations must fill the tuplet span. All changes apply as one undoable step." }
+    TupletMember { "Member {0}" }
+    TupletSymbolic { "Number shown" }
+    TupletReference { "In the time of" }
+    ButtonApply { "Apply" }
+    PartWidthTitle { "Part Measure Width" }
+    PartWidthDetails { "Width of measure {0} in EVPU (0–32767)." }
 }
