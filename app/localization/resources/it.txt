@@ -143,4 +143,52 @@ it {
     NotationTuplet { "gruppo irregolare" }
     NotationTie { "legatura di valore" }
     NotationAnnotations { "annotazioni o incisione personalizzata" }
+
+    MenuNote { "Nota" }
+    MenuInsertNote { "Inserisci nota" }
+    MenuInsertRest { "Inserisci pausa" }
+    MenuAddChordNote { "Aggiungi nota all'accordo" }
+    MenuDeleteNote { "Elimina nota dall'accordo" }
+    MenuDeleteEntry { "Elimina nota o pausa" }
+    MenuSelectEntry { "Seleziona nota o pausa" }
+    MenuClearSelection { "Cancella selezione" }
+    MenuApplyPitch { "Applica altezza" }
+    MenuApplyDuration { "Applica durata" }
+    MenuTupletRatio { "Rapporto di gruppo irregolare…" }
+    MenuPartWidth { "Larghezza misura della parte…" }
+    InspLayer { "Strato" }
+    InspDuration { "Durata" }
+    InspDots { "Punti" }
+    InspPitch { "Altezza" }
+    InspOctave { "Ottava" }
+    InspAccidental { "Alterazione" }
+    InspStaff { "Rigo" }
+    InspStaffName { "Rigo {0}" }
+    InspMeasure { "Misura" }
+    InspMeasureName { "Misura {0}" }
+    InspOnset { "Posizione {0}/{1}" }
+    InspTupletMember { "Membro {0}" }
+    InspTupletTitle { "Rapporto di gruppo irregolare" }
+    InspTupletSymbolic { "Simbolico" }
+    InspTupletReference { "Riferimento" }
+    InspPartWidthTitle { "Larghezza misura della parte" }
+    InspWidthValue { "Larghezza (EVPU)" }
+    DurationDoubleWhole { "Breve" }
+    DurationWhole { "Semibreve" }
+    DurationHalf { "Minima" }
+    DurationQuarter { "Semiminima" }
+    DurationEighth { "Croma" }
+    Duration16th { "Semicroma" }
+    Duration32nd { "Biscroma" }
+    Duration64th { "Semibiscroma" }
+    ScoreContext { "{0}, rigo {1}, misura {2}" }
+    ScoreCaret { "Punto di inserimento: {0}" }
+    ScoreSelectionNote { "Nota selezionata: {0}" }
+    ScoreSelectionEntry { "Elemento selezionato" }
+    ScoreSelectionRest { "Pausa selezionata" }
+    ScoreSelectionRange { "Intervallo selezionato" }
+    ScoreNoSelection { "Nessuna selezione" }
+    EditNoTarget { "Non c'è nulla da modificare nella selezione corrente." }
+    EditNotEditable { "La notazione selezionata non può essere modificata." }
+    EditMeasureFull { "La misura non ha spazio per questa durata." }
 }

@@ -188,6 +188,33 @@ Result<NoteView> DocumentSnapshot::note(NoteHandle h) const {
     for (const auto& n : e->notes) if (n.handle == h) return n;
     return std::unexpected(editError(EditErrorCode::StaleHandle));
 }
+Result<std::vector<TupletView>> DocumentSnapshot::tuplets(MusicalContext c) const {
+    auto control = control_.lock();
+    if (!state_ || !control || !control->alive || token_ != control->token)
+        return std::unexpected(editError(EditErrorCode::Closed));
+    try {
+        auto result = state_->model->tuplets(c);
+        for (auto& view : result) {
+            view.start.document = token_;
+            for (auto& member : view.members) member.document = token_;
+        }
+        return result;
+    } catch (const std::exception& e) { return std::unexpected(editError(EditErrorCode::Invalid,e.what())); }
+}
+Result<std::optional<std::int32_t>> DocumentSnapshot::explicitPartMeasureWidth(std::uint16_t part, std::int16_t measure) const {
+    auto control = control_.lock();
+    if (!state_ || !control || !control->alive || token_ != control->token)
+        return std::unexpected(editError(EditErrorCode::Closed));
+    if (!part || measure <= 0) return std::unexpected(editError(EditErrorCode::Invalid));
+    try {
+        integration::XmlPatch xml(state_->xml);
+        if (!xml.record("others","partDef",{{"cmper",part},{"part",0}}))
+            return std::unexpected(editError(EditErrorCode::Invalid));
+        auto index = xml.record("others","measSpec",{{"cmper",measure},{"part",part}});
+        if (!index || !xml.child(*index,"width")) return std::optional<std::int32_t>{};
+        return xml.integer(*index,"width");
+    } catch (const std::exception& e) { return std::unexpected(editError(EditErrorCode::Invalid,e.what())); }
+}
 EntryId MusicDocument::highestAllocatedEntry() const { return highest_; }
 bool MusicDocument::isDirty() const { return std::atomic_load(&state_)->comparison != savedMusic_; }
 bool MusicDocument::needsSave() const { return isDirty() || highest_ != savedHighest_ || (new_ && !saved_) || recovered_; }

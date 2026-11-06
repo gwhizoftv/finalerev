@@ -355,6 +355,41 @@ void drawMeasure(Build& b,const MeasureLayout& m,Point origin,double overall,std
                 b.line({x1,bracketY},{x1,bracketY+hook},1.2*scale,src);b.line({x2,bracketY},{x2,bracketY+hook},1.2*scale,src);
             }
         }
+        // Insertion anchors: before each supported event, the exact frame end,
+        // and an onset-zero anchor for layers without events. These carry no
+        // music and are never drawn; HitTesting resolves clicks to them.
+        {
+            if (b.out.anchors.size() >= 200000) throw Stop{false,"anchors"};
+            MusicalContext base{b.out.key.part, std::int16_t(sm.staff), std::int16_t(measure.id), 1, 1};
+            Rect band{origin.x, staffY, m.width*overall, 96*scale};
+            for (unsigned layer = 1; layer <= 4; ++layer) {
+                MusicalContext context = base; context.layer = layer;
+                const Event* tail = nullptr;
+                for (const auto& event : l.events) {
+                    const auto* e = event.entry;
+                    if (!e || e->hidden || !event.valid) continue;
+                    if (e->handle.context.layer != layer) continue;
+                    double cx = origin.x + column(event)*overall;
+                    b.out.anchors.push_back({b.page, context, time(event.onset), e->handle.entry,
+                        {cx - 1, staffY, 2, 96*scale}, band});
+                    tail = &event;
+                }
+                if (!tail) {
+                    b.out.anchors.push_back({b.page, context, {0,1}, std::nullopt,
+                        {origin.x + m.prefix*overall - 1, staffY, 2, 96*scale}, band});
+                } else {
+                    // Same bounded arithmetic the command layer uses for frame ends.
+                    Rational end{tail->onset.numerator * tail->entry->duration.denominator +
+                        tail->entry->duration.numerator * tail->onset.denominator,
+                        tail->onset.denominator * tail->entry->duration.denominator};
+                    end = time(end);
+                    double ex = origin.x + (m.columns.at(tail->onset) +
+                        extra*value(tail->onset)/value(measure.duration) + tail->right)*overall;
+                    b.out.anchors.push_back({b.page, context, end, std::nullopt,
+                        {ex - 1, staffY, 2, 96*scale}, band});
+                }
+            }
+        }
     }
 }
 void drawTies(Build& b,Connections& connections) {

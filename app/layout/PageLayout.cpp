@@ -174,10 +174,10 @@ std::shared_ptr<const DisplayList> PageLayout::build(const ScoreView& view, Font
     } catch(const detail::Stop& e) {
         if (!e.cancelled) b.diagnostic(TextId::LayoutLimit,e.reason);
         b.out.outcome=e.cancelled?Outcome::Cancelled:Outcome::Failed;
-        b.out.pages.clear(); b.out.primitives.clear();b.out.hits.clear();b.out.regions.clear();
+        b.out.pages.clear(); b.out.primitives.clear();b.out.hits.clear();b.out.regions.clear();b.out.anchors.clear();
     } catch(const std::exception& e) {
         b.diagnostic(TextId::LayoutInvalid,e.what()); b.out.outcome=Outcome::Failed;
-        b.out.pages.clear();b.out.primitives.clear();b.out.hits.clear();b.out.regions.clear();
+        b.out.pages.clear();b.out.primitives.clear();b.out.hits.clear();b.out.regions.clear();b.out.anchors.clear();
     }
     b.out.key.fonts=fonts.fingerprint();
     return std::make_shared<const DisplayList>(std::move(b.out));

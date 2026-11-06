@@ -84,6 +84,18 @@ struct DocumentCapabilities {
     std::string reason;
 };
 struct CommandDescription { localization::TextId textId; std::string argument; std::string text() const; };
+// Read-only inspection of one supported simple-tuplet span: the member entry
+// handles in frame order, the native tuplet incident, and the symbolic and
+// reference counts/durations the ratio command requires. Spans outside the
+// command-supported rules are withheld, never approximated.
+struct TupletView {
+    MusicalContext context{};
+    EntryHandle start{};
+    std::vector<EntryHandle> members{};
+    std::int16_t incident{};
+    unsigned symbolicCount{}, referenceCount{};
+    std::uint32_t symbolicEdu{}, referenceEdu{};
+};
 enum class ChangeOutcome { Applied, NoChange };
 struct DocumentChange {
     std::uint64_t revision{};
@@ -112,6 +124,10 @@ public:
     Result<EntryView> entry(EntryHandle) const;
     Result<std::vector<EntryView>> entries(MusicalContext) const;
     Result<NoteView> note(NoteHandle) const;
+    Result<std::vector<TupletView>> tuplets(MusicalContext) const;
+    // Explicit linked-part measure width override in EVPU, or nullopt when the
+    // part inherits the score width. Unknown parts are an error.
+    Result<std::optional<std::int32_t>> explicitPartMeasureWidth(std::uint16_t part, std::int16_t measure) const;
     Summary summary() const;
     Result<std::shared_ptr<const ScoreView>> scoreView(std::uint16_t part = 0) const;
     // The returned bytes are a copy of one immutable published revision.

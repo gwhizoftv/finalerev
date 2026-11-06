@@ -1,11 +1,13 @@
-# Stage 4 editing and persistence
+# Editing, persistence and Stage 5B interaction
 
 Fluidic now has a production C++ editing API, musical selection, per-document
 undo/redo, native `.fluidic` persistence and bounded preservation copies for
 Finale. [Stage 5A](LAYOUT.md) displays current snapshots in the native score view.
-Music edits, undo and redo invalidate the selected part; navigation changes only
-view state. Pointer/keyboard note-entry UI (5B), printing/PDF (5C) and playback
-remain later stages.
+[Stage 5B](INTERACTION.md) adds visual selection, caret placement, keyboard
+navigation and bounded note entry in the macOS score view; printing/PDF (5C)
+and playback remain later stages.
+Music edits, undo and redo invalidate the selected part; navigation and
+selection-only changes never create history.
 
 The macOS adapter exposes Save, Save As, Undo and Redo. It automatically saves
 changed named native documents after a two-second debounce. Before the first
@@ -14,7 +16,9 @@ Save, it writes recovery copies under
 state and is offered at the next launch. It does not overwrite the imported score.
 Save removes the owned recovery copy after successful native publication.
 Close and Quit offer Save/Cancel/Discard for an unsaved document; cancelling Quit
-keeps all document windows available.
+keeps all document windows available. The score window adds pointer/keyboard
+editing routes, an inspector, tuplet and part-width sheets and editing menus;
+[INTERACTION.md](INTERACTION.md) owns that contract.
 
 ## Ownership and API
 
@@ -67,6 +71,24 @@ invalidates linked parts containing the staff, while a part-width change reports
 only that part's layout. Notification and timing checks follow changed native
 entry/frame/gfhold records to affected contexts. Retained measure overrides for
 absent parts do not create contexts or prevent an otherwise valid edit.
+
+## Read-only inspection for editing UI
+
+`MusxImport::tuplets` and `MusicDocument` snapshot queries expose the values
+the inspector and sheets need without touching music: simple-tuplet spans in
+frame order with member entry handles, native incident and symbolic/reference
+counts and durations; an existing explicit linked-part measure width; private
+transaction candidates for dependent duration/ratio steps; and per-entry
+effective durations for redistribution checks. Eligibility matches the command
+layer (simple, non-overlapping, voice-1 spans; bounded ratios), and unsupported
+scopes fail instead of returning partial spans.
+
+`DisplayList::InsertionAnchor` records mark every legal insertion boundary
+(before each supported event, the exact frame end, onset zero for empty layers)
+for the controller's gap clicks. `layout::hitTest` resolves a point to a note,
+an entry or a measure insertion; `caretGeometry` and `selectionGeometry`
+project the same anchors and entries to the overlay. See
+[INTERACTION.md](INTERACTION.md) and [LAYOUT.md](LAYOUT.md).
 
 ## Supported commands
 
@@ -169,18 +191,26 @@ registered as `editing-core`. It covers identity exhaustion/reuse, history and
 private groups, selection scope/order, pitch/transposition, frame/chord/attachment
 edits, exact tuplet timing, part notifications, native reopen/allocator validation,
 unknown-data preservation, cancellation and injected filesystem failures.
+`editingInteraction` extends it with navigation, inspection and UI-result
+persistence: endpoint extension and chord/layer cycling, inspector-equivalent
+dependent duration/ratio groups with undo, cancel, invalid, stale and net-zero
+cases, full-measure refusal at execution and overfull-free reopening.
+`hitTesting` extends `layout-core` with ink/pick/gap probes, anchor resolution,
+stale-key rejection and highlight geometry.
 `document-export` additionally verifies current MusicXML/MNX pitches after
 edit/undo/redo/native reopening and unchanged style/shape resources. Existing
 document/localization and concurrent import/export tests remain active.
 
 ```sh
 cmake --build --preset debug --target finalerev-document-tests --parallel 2
-ctest --test-dir build/debug -R '^(document-core|document-export|editing-core)$' --output-on-failure
+ctest --test-dir build/debug -R '^(document-core|document-export|editing-core|layout-core)$' --output-on-failure
 # Opt-in local test: run in an interactive terminal in the logged-in desktop.
 # Opens disposable windows and changes focus.
 cmake --preset debug -DFINALEREV_APPKIT_EDITING_TESTS=ON
 cmake --build --preset debug --target finalerev-mac-editing-tests --parallel 2
 ctest --test-dir build/debug -R '^mac-editing$' --output-on-failure
+# Attended/headless interaction evidence on the controlled fixture:
+build/debug/app/macos/finalerev-mac-editing-tests --interaction-evidence INPUT.musx NEW_OUTPUT_DIRECTORY [PART]
 ```
 
 The local gate uses the production test executable:

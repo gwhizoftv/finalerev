@@ -1,0 +1,69 @@
+{
+  "actionId": "efdef69c-7b1b-4edc-b949-3e39c23fcc71",
+  "actionSha256": "6a05975946bc9823a707a4bb05c3a9033054c6abe6920d9e41248101c761b2ee",
+  "attendedRuns": [
+    {
+      "commands": [
+        "click-note",
+        "add-chord-note",
+        "delete-note",
+        "undo",
+        "undo",
+        "redo",
+        "redo",
+        "new-click-gap",
+        "new-insert-return",
+        "new-save",
+        "new-close",
+        "screenshot",
+        "save",
+        "save-as-cancel",
+        "discard-close"
+      ],
+      "editedBytes": 2541554,
+      "exit": "PASS: interaction evidence",
+      "fixtureUnchanged": true,
+      "fonts": [
+        {
+          "postScript": "Bravura",
+          "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47"
+        },
+        {
+          "postScript": "Helvetica",
+          "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a"
+        }
+      ],
+      "highestEntry": 452,
+      "host": "local Apple Clang headless session",
+      "input": "/Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx",
+      "measuredAt": "2026-11-05",
+      "measures": 32,
+      "outputNote": "Screenshots, logs and derived scores went to the supplied external directory only; the fixture is not committed",
+      "pristineBytes": 2541526,
+      "reopenedEntries": 4,
+      "revision": 6,
+      "saveReopenIdentities": "pass",
+      "sha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+      "staves": 3,
+      "undoRedo": "pass"
+    }
+  ],
+  "fixture": {
+    "originalBaselineSha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+    "path": "/Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx",
+    "provenance": "Controlled Finale-authored I12 copy, edited by the issue-46 tuplet run; external to the checkout and never committed"
+  },
+  "gaps": [
+    "Save and quit panels are dismissed programmatically in every run; shown-panel behavior is covered by the attended main flow, not the evidence mode",
+    "Full VoiceOver score exploration remains outside this slice",
+    "Spanish and Italian windows were not opened in the recorded runs; English-catalog execution only",
+    "MSVC/Windows execution, CI results and coordinator-owned final verification are recorded separately"
+  ],
+  "issue": 69,
+  "portableTests": {
+    "editing-core": "pass: editingInteraction (navigation, inspector-equivalent groups, overfull refusal, reopening) plus all pre-existing cases",
+    "layout-core": "pass: hitTesting (ink/pick/gap probes, anchor resolution, stale keys, highlight geometry) plus all pre-existing cases"
+  },
+  "scopeHash": "aa60d5643e5384df998aaa72e6f080889b0ccbaecdc19e51a458d6e1b40aa6",
+  "status": "Stage 5B interaction checks pass locally on Apple Clang; coordinator final verification pending"
+}

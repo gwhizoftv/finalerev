@@ -499,6 +499,32 @@ native test/evidence commands and measured acceptance gaps are recorded in
 [LAYOUT.md](LAYOUT.md) and [the evidence index](layout/evidence.json). Historical
 startup screenshots above describe their original revisions.
 
+## Stage 5B interaction acceptance
+
+`FINALEREV_APPKIT_EDITING_TESTS=ON` also builds the interaction checks in
+`tests/MacEditingTests.mm`: production pointer/keyboard/menu routes on a New
+score (caret placement, insertion, zoom/scroll independence, arrows, ranges,
+chord cycling, inspector drafts, layers, window independence) and, on the
+controlled Finale-authored fixture, tuplet sheets, linked-part width,
+cross-measure/staff navigation, native save/reopen identities and close paths.
+The checks drive real events and buttons, never direct core commands for the
+covered routes, and stay headless-safe (no activation, panels or modal runs).
+
+`--interaction-evidence INPUT.musx NEW_OUTPUT_DIRECTORY [PART]` records one
+evidence run to external storage only: open plus a New window, pointer/keyboard
+edits, undo/redo, screenshot, native save, Save-As cancellation, dirty close
+with Discard, reopen comparison (entry identities, allocator, stale handles)
+and the fixture hash before and after. Results and gaps go to
+`interaction-evidence.json` in the output directory; the curated record lives
+in [editing/interaction-evidence.json](editing/interaction-evidence.json).
+
+```sh
+cmake --preset debug -DFINALEREV_APPKIT_EDITING_TESTS=ON
+cmake --build --preset debug --target finalerev-mac-editing-tests --parallel 2
+ctest --test-dir build/debug -R '^mac-editing$' --output-on-failure --no-tests=error
+build/debug/app/macos/finalerev-mac-editing-tests --interaction-evidence "$I12_TUPLET" "$INTERACTION_OUT" 0
+```
+
 ## Stage 5C print lifecycle
 
 File > Print (`printDocument:`) routes to MusicWindowController even while a

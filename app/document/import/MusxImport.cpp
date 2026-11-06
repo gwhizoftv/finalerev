@@ -267,6 +267,50 @@ std::pair<int, int> Model::nativePitch(MusicalContext c, Rational onset, Written
     }
     throw std::invalid_argument("Written pitch is not representable");
 }
+std::vector<TupletView> Model::tuplets(MusicalContext c) const {
+    std::lock_guard lock(musxLogMutex());
+    if (c.layer < 1 || c.layer > 4 || c.voice != 1 || c.part != 0 || c.staff <= 0 || c.measure <= 0)
+        throw std::invalid_argument("Tuplet inspection requires a score voice-1 frame context");
+    if (!document_->getOthers()->get<others::Staff>(c.part, c.staff) ||
+        !document_->getOthers()->get<others::Measure>(c.part, c.measure))
+        throw std::invalid_argument("Absent musical context");
+    std::vector<TupletView> result;
+    details::GFrameHoldContext context(document_, c.part, c.staff, c.measure);
+    if (!context) return result;
+    auto frame = context.createEntryFrame(static_cast<LayerIndex>(c.layer - 1));
+    if (!frame) return result;
+    const auto& entries = frame->getEntries();
+    const auto& infos = frame->tupletInfo;
+    for (std::size_t i = 0; i < infos.size(); ++i) {
+        const auto& t = infos[i];
+        if (t.voice2) continue;
+        if (t.endIndex >= entries.size() || t.startIndex > t.endIndex) continue;
+        if (t.endDura - t.startDura != t.tuplet->calcReferenceDuration()) continue;
+        bool overlap = false;
+        for (std::size_t j = 0; j < infos.size(); ++j)
+            if (j != i && t.startIndex <= infos[j].endIndex && infos[j].startIndex <= t.endIndex) { overlap = true; break; }
+        if (overlap) continue;
+        if (t.tuplet->displayNumber < 1 || t.tuplet->displayNumber > 32 ||
+            t.tuplet->referenceNumber < 1 || t.tuplet->referenceNumber > 32 ||
+            t.tuplet->displayDuration < 16 || t.tuplet->referenceDuration < 16)
+            continue;
+        TupletView view;
+        view.context = c;
+        for (std::size_t k = t.startIndex; k <= t.endIndex; ++k) {
+            EntryHandle h; h.context = c; h.entry = entries[k]->getEntry()->getEntryNumber();
+            view.members.push_back(h);
+        }
+        if (view.members.empty()) continue;
+        view.start = view.members.front();
+        view.incident = t.tuplet->getInci().value_or(0);
+        view.symbolicCount = static_cast<unsigned>(t.tuplet->displayNumber);
+        view.referenceCount = static_cast<unsigned>(t.tuplet->referenceNumber);
+        view.symbolicEdu = static_cast<std::uint32_t>(t.tuplet->displayDuration);
+        view.referenceEdu = static_cast<std::uint32_t>(t.tuplet->referenceDuration);
+        result.push_back(std::move(view));
+    }
+    return result;
+}
 void Model::validateTiming(MusicalContext c) const {
     std::lock_guard lock(musxLogMutex());
     details::GFrameHoldContext context(document_, c.part, c.staff, c.measure);

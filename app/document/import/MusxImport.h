@@ -16,6 +16,10 @@ public:
     std::vector<EntryView> entries(MusicalContext) const;
     void validateTiming(MusicalContext) const;
     std::vector<std::pair<EntryId, NoteId>> noteIdentities() const;
+    // Supported voice-1 simple-tuplet spans in one frame, with the native
+    // incident and ratio fields. Uses the same frame/tupletInfo access as
+    // entries, validateTiming and the score projection.
+    std::vector<TupletView> tuplets(MusicalContext) const;
     std::pair<int, int> nativePitch(MusicalContext, Rational, WrittenPitch) const;
     int inheritedClef(MusicalContext) const;
     std::shared_ptr<ScoreView> scoreView(std::uint16_t part, const std::string& retainedXml) const;

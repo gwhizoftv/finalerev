@@ -118,6 +118,23 @@ entry spacing, arbitrary shaping, full justification and Finale engraving parity
 are not implemented. Persistent partial status and the diagnostics window remain
 available even when supported regions can be drawn.
 
+## Insertion anchors and hit testing
+
+Stage 5B adds two portable layout deliverables in `app/layout/` for the
+editing UI. `DisplayList::InsertionAnchor` records every legal insertion
+boundary alongside the drawn primitives: one anchor before each supported
+event, one at each exact frame end and onset-zero anchors for empty layers.
+Anchors carry no music and are never drawn; `NotationLayout` emits them from
+the same event walk as the notation.
+
+`HitTesting.{h,cpp}` resolves a page-local EVPU probe to one `Hit` over an
+immutable display list: a note bound to its snapshot entry, an entry, or a
+measure with the nearest anchor's insertion boundary. Note ink wins over
+entry picks; shared pick edges belong to the region starting there; staggered
+picks and unresolvable handles fail instead of guessing. `caretGeometry` and
+`selectionGeometry` project the same anchors and entries to caret lines and
+highlight boxes in `MusView` coordinates. See [INTERACTION.md](INTERACTION.md).
+
 ## Fonts
 
 Install Bravura through Font Book; the application does not download or bundle

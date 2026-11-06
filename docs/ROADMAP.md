@@ -97,7 +97,7 @@ not require an API rename.
 | 3 | dependency reuse | **Implemented in issue 64.** Portable `document/export/ScoreExport` over Denigma's MusicXML, MNX, MuseScore style sheet (`.mss`) and Finale Shape Designer SVG converters, with input routing, multiple outputs, options, diagnostics and a protected directory writer. Native Export UI is a follow-up. |
 | 4 | new implementation | Implemented in issue 66: `EditCommand`, `UndoHistory`, `Selection`, `NoteEntry`, validated document reconstruction, native persistence, bounded MUSX copies and AppKit save/recovery. See [EDITING](EDITING.md) for the support boundary and recorded acceptance. |
 | 5A | new implementation | Current-model portable layout and macOS score/part viewing in issue 68. [LAYOUT](LAYOUT.md) records the declared subset and acceptance evidence. |
-| 5B | new implementation | Pending: interactive selection/note entry and editing UI. |
+| 5B | new implementation | Implemented in issue 69: portable selection navigation, hit-testing with insertion anchors, note/entry/range pointer and keyboard routes, inspector drafts, tuplet and part-width sheets, editing menus and trilingual status text. [INTERACTION](INTERACTION.md) records the contract and acceptance limits. |
 | 5C | new implementation | Native preview/Print/PDF consumers implemented in issue 70; [PRINTING](PRINTING.md) records the strict subset, local evidence and remaining acceptance limits. |
 | 6 | new implementation | Pending: playback timeline, repeat traversal and settings, then the macOS Audio Unit backend. |
 | 7 | new implementation | Pending: Windows UI library and `FluidicWin` after the Windows framework decision. |

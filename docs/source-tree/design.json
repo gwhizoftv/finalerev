@@ -802,25 +802,29 @@
     {
       "path": "app/layout/HitTesting.h",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Hit regions from layout output back to musx identities for selection.",
+      "responsibility": "Value-only hit, insertion and geometry queries over an immutable display list; snapshot-backed note/entry resolution, gap preimages and caret/selection geometry.",
       "finaleRefs": [
         "finale:range:318:eregion.cpp"
       ],
       "dependencyRefs": [],
-      "entryPoints": [],
+      "entryPoints": [
+        "finalerev::layout::hitTest",
+        "finalerev::layout::caretGeometry",
+        "finalerev::layout::selectionGeometry"
+      ],
       "dependsOn": [
         "app/layout/DisplayList.h"
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "questions": []
     },
     {
       "path": "app/layout/HitTesting.cpp",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "app",
       "responsibility": "Hit-testing implementation.",
@@ -832,7 +836,7 @@
       "dependsOn": [
         "app/layout/HitTesting.h"
       ],
-      "confidence": "low",
+      "confidence": "medium",
       "questions": []
     },
     {
@@ -2637,6 +2641,22 @@
         "app/macos/ScorePrinting.mm"
       ],
       "change": "implemented for Stage 5C native score printing and PDF in issue 70",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/HitTesting.h",
+      "proposed": [
+        "app/layout/HitTesting.h"
+      ],
+      "change": "added portable hit/insertion/geometry queries in issue 69",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/HitTesting.cpp",
+      "proposed": [
+        "app/layout/HitTesting.cpp"
+      ],
+      "change": "added portable hit/insertion/geometry queries in issue 69",
       "stage": 0
     }
   ],

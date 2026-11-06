@@ -143,4 +143,52 @@ es {
     NotationTuplet { "grupo irregular" }
     NotationTie { "ligadura de prolongación" }
     NotationAnnotations { "anotaciones o grabado personalizado" }
+
+    MenuNote { "Nota" }
+    MenuInsertNote { "Insertar nota" }
+    MenuInsertRest { "Insertar silencio" }
+    MenuAddChordNote { "Añadir nota al acorde" }
+    MenuDeleteNote { "Eliminar nota del acorde" }
+    MenuDeleteEntry { "Eliminar nota o silencio" }
+    MenuSelectEntry { "Seleccionar nota o silencio" }
+    MenuClearSelection { "Borrar selección" }
+    MenuApplyPitch { "Aplicar altura" }
+    MenuApplyDuration { "Aplicar duración" }
+    MenuTupletRatio { "Proporción de grupo irregular…" }
+    MenuPartWidth { "Ancho de compás de parte…" }
+    InspLayer { "Capa" }
+    InspDuration { "Duración" }
+    InspDots { "Puntillos" }
+    InspPitch { "Altura" }
+    InspOctave { "Octava" }
+    InspAccidental { "Alteración" }
+    InspStaff { "Pentagrama" }
+    InspStaffName { "Pentagrama {0}" }
+    InspMeasure { "Compás" }
+    InspMeasureName { "Compás {0}" }
+    InspOnset { "Posición {0}/{1}" }
+    InspTupletMember { "Miembro {0}" }
+    InspTupletTitle { "Proporción de grupo irregular" }
+    InspTupletSymbolic { "Simbólico" }
+    InspTupletReference { "Referencia" }
+    InspPartWidthTitle { "Ancho de compás de parte" }
+    InspWidthValue { "Ancho (EVPU)" }
+    DurationDoubleWhole { "Cuadrada" }
+    DurationWhole { "Redonda" }
+    DurationHalf { "Blanca" }
+    DurationQuarter { "Negra" }
+    DurationEighth { "Corchea" }
+    Duration16th { "Semicorchea" }
+    Duration32nd { "Fusa" }
+    Duration64th { "Semifusa" }
+    ScoreContext { "{0}, pentagrama {1}, compás {2}" }
+    ScoreCaret { "Punto de inserción: {0}" }
+    ScoreSelectionNote { "Nota seleccionada: {0}" }
+    ScoreSelectionEntry { "Elemento seleccionado" }
+    ScoreSelectionRest { "Silencio seleccionado" }
+    ScoreSelectionRange { "Rango seleccionado" }
+    ScoreNoSelection { "Sin selección" }
+    EditNoTarget { "No hay nada que editar en la selección actual." }
+    EditNotEditable { "La notación seleccionada no se puede editar." }
+    EditMeasureFull { "El compás no tiene espacio para esta duración." }
 }

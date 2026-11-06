@@ -36,6 +36,18 @@ using Drawing = std::variant<MusicGlyph,Text,Line,Polygon,Curve>;
 struct Primitive { std::size_t page{}; Rect ink, clip; Source source; Drawing drawing; };
 struct HitRegion { std::size_t page{}; Source source; Rect ink, pick; };
 struct Region { std::size_t page{}; Source source; Rect bounds; };
+// A legal insertion boundary: an existing entry to insert before, or the frame
+// end (null before) with the exact onset the command layer requires. Anchors
+// carry no music and are never drawn; HitTesting resolves clicks to them.
+struct InsertionAnchor {
+    std::size_t page{};
+    MusicalContext context; // layer set; voice is always 1
+    Rational onset{};
+    std::optional<EntryId> before;
+    Rect caret;      // page-local EVPU caret line bounds
+    Rect staffBand;  // page-local EVPU staff band for y matching
+    bool operator==(const InsertionAnchor&) const = default;
+};
 struct Page { int number{}; Rect bounds; std::size_t first{}, count{}; };
 enum class Outcome { CompleteForSubset, Partial, Failed, Cancelled };
 struct DisplayList {
@@ -45,6 +57,7 @@ struct DisplayList {
     std::vector<Primitive> primitives;
     std::vector<HitRegion> hits;
     std::vector<Region> regions;
+    std::vector<InsertionAnchor> anchors;
     std::vector<LayoutDiagnostic> diagnostics;
     std::vector<FontId> fonts;
 };

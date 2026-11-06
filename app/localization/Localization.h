@@ -151,7 +151,54 @@ enum class Language { English, Spanish, Italian };
     X(SummaryNewDocument) \
     X(SummaryLoaded) \
     X(SummaryImportNotes) \
-    X(InvalidTextEncoding)
+    X(InvalidTextEncoding) \
+    X(MenuNote) \
+    X(MenuInsertNote) \
+    X(MenuInsertRest) \
+    X(MenuAddChordNote) \
+    X(MenuDeleteNote) \
+    X(MenuDeleteEntry) \
+    X(MenuSelectEntry) \
+    X(MenuClearSelection) \
+    X(MenuApplyPitch) \
+    X(MenuApplyDuration) \
+    X(MenuTupletRatio) \
+    X(MenuPartWidth) \
+    X(InspLayer) \
+    X(InspDuration) \
+    X(InspDots) \
+    X(InspPitch) \
+    X(InspOctave) \
+    X(InspAccidental) \
+    X(InspStaff) \
+    X(InspStaffName) \
+    X(InspMeasure) \
+    X(InspMeasureName) \
+    X(InspOnset) \
+    X(InspTupletMember) \
+    X(InspTupletTitle) \
+    X(InspTupletSymbolic) \
+    X(InspTupletReference) \
+    X(InspPartWidthTitle) \
+    X(InspWidthValue) \
+    X(DurationDoubleWhole) \
+    X(DurationWhole) \
+    X(DurationHalf) \
+    X(DurationQuarter) \
+    X(DurationEighth) \
+    X(Duration16th) \
+    X(Duration32nd) \
+    X(Duration64th) \
+    X(ScoreContext) \
+    X(ScoreCaret) \
+    X(ScoreSelectionNote) \
+    X(ScoreSelectionEntry) \
+    X(ScoreSelectionRest) \
+    X(ScoreSelectionRange) \
+    X(ScoreNoSelection) \
+    X(EditNoTarget) \
+    X(EditNotEditable) \
+    X(EditMeasureFull)
 
 enum class TextId {
 #define FINALEREV_TEXT_ID(name) name,

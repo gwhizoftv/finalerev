@@ -143,4 +143,52 @@ root {
     NotationTuplet { "tuplet" }
     NotationTie { "tie" }
     NotationAnnotations { "annotations or custom engraving" }
+
+    MenuNote { "Note" }
+    MenuInsertNote { "Insert Note" }
+    MenuInsertRest { "Insert Rest" }
+    MenuAddChordNote { "Add Chord Note" }
+    MenuDeleteNote { "Delete Note" }
+    MenuDeleteEntry { "Delete Entry" }
+    MenuSelectEntry { "Select Entry" }
+    MenuClearSelection { "Clear Selection" }
+    MenuApplyPitch { "Apply Pitch" }
+    MenuApplyDuration { "Apply Duration" }
+    MenuTupletRatio { "Tuplet Ratio…" }
+    MenuPartWidth { "Part Measure Width…" }
+    InspLayer { "Layer" }
+    InspDuration { "Duration" }
+    InspDots { "Dots" }
+    InspPitch { "Pitch" }
+    InspOctave { "Octave" }
+    InspAccidental { "Accidental" }
+    InspStaff { "Staff" }
+    InspStaffName { "Staff {0}" }
+    InspMeasure { "Measure" }
+    InspMeasureName { "Measure {0}" }
+    InspOnset { "Onset {0}/{1}" }
+    InspTupletMember { "Member {0}" }
+    InspTupletTitle { "Tuplet Ratio" }
+    InspTupletSymbolic { "Symbolic" }
+    InspTupletReference { "Reference" }
+    InspPartWidthTitle { "Part Measure Width" }
+    InspWidthValue { "Width (EVPU)" }
+    DurationDoubleWhole { "Double whole" }
+    DurationWhole { "Whole" }
+    DurationHalf { "Half" }
+    DurationQuarter { "Quarter" }
+    DurationEighth { "Eighth" }
+    Duration16th { "16th" }
+    Duration32nd { "32nd" }
+    Duration64th { "64th" }
+    ScoreContext { "{0}, staff {1}, measure {2}" }
+    ScoreCaret { "Insertion point: {0}" }
+    ScoreSelectionNote { "Selected note: {0}" }
+    ScoreSelectionEntry { "Selected entry" }
+    ScoreSelectionRest { "Selected rest" }
+    ScoreSelectionRange { "Selected range" }
+    ScoreNoSelection { "No selection" }
+    EditNoTarget { "There is nothing to edit at the current selection." }
+    EditNotEditable { "The selected notation cannot be edited." }
+    EditMeasureFull { "The measure has no room for this duration." }
 }

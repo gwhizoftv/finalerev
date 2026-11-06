@@ -9,6 +9,7 @@
 #include "PageLayout.h"
 #include "PrintLayout.h"
 #include "GlyphMapping.h"
+#include "HitTesting.h"
 #include <pugixml.hpp>
 #include <nlohmann/json.hpp>
 #include <score_encoder/score_encoder.h>
@@ -541,6 +542,158 @@ template<class T> static T take(finalerev::Result<T> result) {
 static void applied(finalerev::Result<finalerev::ChangeOutcome> result) {
     require(take(std::move(result)) == finalerev::ChangeOutcome::Applied,"Expected a musical change");
 }
+static void editingInteraction() {
+    using namespace finalerev;
+    Scratch scratch;
+    const MusicalContext c{0,1,1,1,1};
+    // Tuplet inspection and explicit width on supported spans.
+    auto tupleSeed=MusicDocument::create();
+    auto tupleSeedHistory=take(ed::UndoHistory::attach(tupleSeed));
+    for(unsigned i=0;i<4;++i) applied(tupleSeedHistory->execute(take(ed::NoteEntry::insertNote(*tupleSeed,{c,{i,8},{}},{static_cast<int>(i),0},{512,0}))));
+    integration::XmlPatch xml(tupleSeed->snapshot().currentXml());
+    xml.flag(*xml.record("entries","entry",{{"entnum",1}}),"tupletStart",true);
+    xml.insert(*xml.child(0,"details"),"<tupletDef entnum=\"1\" inci=\"0\"><symbolicNum>3</symbolicNum><symbolicDur>512</symbolicDur><refNum>2</refNum><refDur>512</refDur></tupletDef>");
+    xml.insert(*xml.child(0,"others"),"<partDef cmper=\"1\"/><partDef cmper=\"2\"/><partDef cmper=\"3\"/>");
+    xml.insert(*xml.child(0,"others"),"<measSpec cmper=\"1\" part=\"1\" shared=\"true\"><width>116</width></measSpec>");
+    xml.insert(*xml.child(0,"others"),"<measSpec cmper=\"1\" part=\"2\" shared=\"true\"><width>168</width></measSpec>");
+    xml.insert(*xml.child(0,"others"),"<instUsed cmper=\"0\" inci=\"0\"><inst>1</inst></instUsed>");
+    for (int part:{1,2}) xml.insert(*xml.child(0,"others"),"<instUsed cmper=\"0\" inci=\"0\" part=\""+std::to_string(part)+"\" shared=\"false\"><inst>1</inst></instUsed>");
+    container(scratch.path/"inspect-tuplet.musx",xml.xml());
+    auto tupleDoc=MusicDocument::open(scratch.path/"inspect-tuplet.musx");
+    auto tupleHistory=take(ed::UndoHistory::attach(tupleDoc));
+    auto tuplets=take(tupleDoc->snapshot().tuplets(c));
+    require(tuplets.size()==1 && tuplets[0].start.entry==1 && tuplets[0].incident==0 &&
+        tuplets[0].symbolicCount==3 && tuplets[0].referenceCount==2 &&
+        tuplets[0].symbolicEdu==512 && tuplets[0].referenceEdu==512 &&
+        !tuplets[0].members.empty() && tuplets[0].members.front().entry==1,
+        "Tuplet inspection lost handle, incident or ratio");
+    require(take(tupleDoc->snapshot().tuplets({0,1,1,2,1})).empty(),"Empty layer reported tuplet spans");
+    require(!tupleDoc->snapshot().tuplets({1,1,1,1,1}) && !tupleDoc->snapshot().tuplets({0,1,99,1,1}),
+        "Unsupported tuplet scope accepted");
+    require(take(tupleDoc->snapshot().explicitPartMeasureWidth(1,1))==116,"Explicit width query lost the override");
+    require(take(tupleDoc->snapshot().explicitPartMeasureWidth(2,1))==168,"Second explicit width lost");
+    require(!take(tupleDoc->snapshot().explicitPartMeasureWidth(3,1)).has_value(),"Inherited width reported an override");
+    require(!tupleDoc->snapshot().explicitPartMeasureWidth(9,1) &&
+        tupleDoc->snapshot().explicitPartMeasureWidth(9,1).error().code==EditErrorCode::Invalid,"Unknown part width accepted");
+    // A ratio change through one group publishes once and survives reopen.
+    auto ratioGroup=take(tupleHistory->begin({localization::TextId::EditDuration,{}}));
+    applied(ratioGroup.execute(take(ed::NoteEntry::changeTupletRatio(take(ratioGroup.snapshot()),
+        {tupleDoc->token(),0,1,0},{3,3,{512,0},{512,0}}))));
+    applied(ratioGroup.commit());
+    require(take(tupleDoc->entries(c))[0].effectiveDuration==Rational{1,8},"Grouped ratio change timing");
+    take(save::saveDocument(*tupleDoc,scratch.path/"inspect-tuplet.fluidic"));
+    require(take(MusicDocument::open(scratch.path/"inspect-tuplet.fluidic")->entries(c))[0].effectiveDuration==Rational{1,8},
+        "Grouped ratio change lost on reopen");
+    // Inspector-equivalent dispatch: one publication with Undo/Redo, Cancel,
+    // invalid durations, mid-group staleness and net-zero Apply with redo kept.
+    applied(tupleHistory->undo());
+    require(take(tupleDoc->entries(c))[0].effectiveDuration==Rational{1,12} && tupleHistory->canRedo(),"Ratio undo lost timing or redo");
+    {
+        auto draft=take(tupleHistory->begin({localization::TextId::EditDuration,{}}));
+        auto members=take(take(draft.snapshot()).entries(c));
+        applied(draft.execute(take(ed::NoteEntry::changeDuration(take(draft.snapshot()),members[0].handle,{256,0}))));
+        // No commit: Cancel keeps music and the pending redo.
+    }
+    require(take(tupleDoc->entries(c))[0].effectiveDuration==Rational{1,12} && tupleHistory->canRedo(),"Cancelled draft changed music or cleared redo");
+    applied(tupleHistory->redo());
+    require(take(tupleDoc->entries(c))[0].effectiveDuration==Rational{1,8},"Ratio redo lost timing");
+    auto members=take(tupleDoc->entries(c));
+    require(!ed::NoteEntry::changeDuration(tupleDoc->snapshot(),members[0].handle,{512,4}),"Invalid dots accepted");
+    auto prebuilt=take(ed::NoteEntry::changeDuration(tupleDoc->snapshot(),members[1].handle,{1024,0}));
+    {
+        auto draft=take(tupleHistory->begin({localization::TextId::EditDuration,{}}));
+        applied(draft.execute(take(ed::NoteEntry::changeDuration(take(draft.snapshot()),members[1].handle,{256,0}))));
+        require(!draft.execute(std::move(prebuilt)),"Stale dependent command executed");
+        require(!draft.commit(),"Failed group committed");
+    }
+    require(take(tupleDoc->entries(c))[0].effectiveDuration==Rational{1,8} &&
+        take(tupleDoc->entries(c))[1].effectiveDuration==Rational{1,8},"Failed group published music");
+    {
+        auto same=take(tupleHistory->begin({localization::TextId::EditDuration,{}}));
+        auto current=take(take(same.snapshot()).entries(c));
+        require(bool(same.execute(take(ed::NoteEntry::changeDuration(take(same.snapshot()),current[0].handle,current[0].duration)))) &&
+            take(same.commit())==finalerev::ChangeOutcome::NoChange,"Net-zero Apply changed music");
+    }
+    require(take(tupleDoc->entries(c))[0].effectiveDuration==Rational{1,8},"Net-zero Apply changed timing");
+    // Selection navigation on a New score in two staves.
+    auto sparse=MusicDocument::create();
+    integration::XmlPatch sparseXml(sparse->snapshot().currentXml());
+    for (int staff:{2,1}) sparseXml.insert(*sparseXml.child(0,"others"),"<staffSpec cmper=\""+std::to_string(staff)+"\"><staffLines>5</staffLines><lineSpace>24</lineSpace><defaultClef>0</defaultClef></staffSpec>");
+    sparseXml.insert(*sparseXml.child(0,"others"),"<partDef cmper=\"1\"/>");
+    sparseXml.insert(*sparseXml.child(0,"others"),"<instUsed cmper=\"0\" inci=\"0\" part=\"1\" shared=\"false\"><inst>2</inst></instUsed>");
+    sparseXml.insert(*sparseXml.child(0,"others"),"<instUsed cmper=\"0\" inci=\"1\" part=\"1\" shared=\"false\"><inst>1</inst></instUsed>");
+    container(scratch.path/"sparse-nav.musx",sparseXml.xml());
+    auto navDoc=MusicDocument::open(scratch.path/"sparse-nav.musx");
+    auto navHistory=take(ed::UndoHistory::attach(navDoc));
+    std::map<int,EntryHandle> firsts;
+    for (int staff:{2,1}) for (int k=0;k<2;++k) {
+        MusicalContext context{0,static_cast<std::int16_t>(staff),1,1,1};
+        Rational onset = k == 0 ? Rational{0,1} : Rational{1,4};
+        applied(navHistory->execute(take(ed::NoteEntry::insertNote(*navDoc,{context,onset,{}},{k,0},{1024,0}))));
+        if (k==0) firsts.emplace(staff,take(navDoc->entries(context)).front().handle);
+    }
+    auto& selection=navHistory->selection();
+    require(bool(selection.select(firsts.at(1))),"Navigation anchor failed");
+    auto second=take(selection.stepEntry(ed::StepDirection::Next));
+    require(second.context.staff==1 && take(navDoc->entry(second)).onset==Rational{1,4},"Entry step missed onset order");
+    require(bool(selection.select(second)),"Step selection failed");
+    require(take(selection.stepEntry(ed::StepDirection::Previous))==firsts.at(1),"Entry step back failed");
+    auto toTwo=selection.stepStaff(ed::StepDirection::Previous);
+    ed::StepDirection away=ed::StepDirection::Previous;
+    if (!toTwo) { toTwo=selection.stepStaff(ed::StepDirection::Next); away=ed::StepDirection::Next; }
+    require(toTwo && toTwo->context.staff==2,"Staff step missed the adjacent staff");
+    require(bool(selection.select(*toTwo)),"Adjacent staff selection failed");
+    require(!selection.stepStaff(away),"Staff step passed the score edge");
+    auto contexts=selection.rangeContexts();
+    require(contexts.size()==1 && contexts.front()==toTwo->context,"Range contexts lost the entry");
+    require(bool(selection.select(ed::MusicalRange{{navDoc->token(),0,2,1},{navDoc->token(),0,1,1},1,1})),"Range anchor failed");
+    require(selection.rangeContexts().size()==2,"Range contexts missed a staff");
+    require(bool(selection.extendEndpoint({navDoc->token(),0,2,1})),"Range extension failed");
+    require(bool(selection.select(firsts.at(2))),"Layer anchor failed");
+    require(bool(selection.extendEndpoint({navDoc->token(),0,2,1})),"Extension from an entry failed");
+    auto ranged=std::get_if<ed::MusicalRange>(&selection.value());
+    require(ranged && ranged->layerMask==1u && ranged->voiceMask==1u,"Extension widened the layer/voice masks");
+    // Chord cycling and empty-selection reports.
+    applied(navHistory->execute(take(ed::NoteEntry::addChordNote(*navDoc,firsts.at(2),{4,0}))));
+    auto chord=take(navDoc->entry(firsts.at(2)));
+    require(bool(selection.select(chord.notes.front().handle)),"Chord selection failed");
+    auto upper=take(selection.stepChord(ed::StepDirection::Next));
+    require(upper==chord.notes.back().handle,"Chord cycle missed the upper member");
+    require(bool(selection.select(upper)),"Chord step selection failed");
+    require(take(selection.stepChord(ed::StepDirection::Next))==chord.notes.front().handle,"Chord cycle did not wrap");
+    selection.clear();
+    require(!selection.stepEntry(ed::StepDirection::Next) && !selection.stepChord(ed::StepDirection::Next),"Empty selection navigated");
+    auto musicBefore=navDoc->snapshot().currentXml();
+    require(bool(selection.select(firsts.at(1))),"Reselection failed");
+    require(navDoc->snapshot().currentXml()==musicBefore,"Selection changed music");
+    // Failed commands preserve music, counters and redo.
+    auto full=MusicDocument::create();
+    auto fullHistory=take(ed::UndoHistory::attach(full));
+    applied(fullHistory->execute(take(ed::NoteEntry::insertNote(*full,{c,{0,1},{}},{0,0},{1024,0}))));
+    auto quarter=take(full->entries(c)).front().handle;
+    applied(fullHistory->undo());
+    require(fullHistory->canRedo(),"Undo lost redo");
+    auto fullBefore=full->snapshot().currentXml();
+    require(!ed::NoteEntry::changeDuration(full->snapshot(),quarter,{512,0}),"Stale command accepted");
+    require(full->snapshot().currentXml()==fullBefore && fullHistory->canRedo(),"Failed command changed music or redo");
+    applied(fullHistory->redo());
+    // A full measure rejects further insertion at execution without recording
+    // history: the command builds, but validateTiming refuses the overflow.
+    auto packed=MusicDocument::create();
+    auto packedHistory=take(ed::UndoHistory::attach(packed));
+    applied(packedHistory->execute(take(ed::NoteEntry::insertNote(*packed,{c,{0,1},{}},{0,0},{4096,0}))));
+    auto overfull=take(ed::NoteEntry::insertNote(*packed,{c,{0,1},take(packed->entries(c)).front().handle},{0,0},{1024,0}));
+    require(!packedHistory->execute(std::move(overfull)),"Measure-full insertion executed");
+    require(take(packed->entries(c)).size()==1,"Failed insertion changed music");
+    applied(packedHistory->undo());
+    require(take(packed->entries(c)).empty(),"Failed insertion recorded history");
+    // Append boundary: a null before with the exact frame-end onset.
+    applied(packedHistory->execute(take(ed::NoteEntry::insertNote(*packed,{c,{0,1},{}},{1,0},{1024,0}))));
+    applied(packedHistory->execute(take(ed::NoteEntry::insertNote(*packed,{c,{1,4},{}},{2,0},{1024,0}))));
+    auto appended=take(packed->entries(c));
+    require(appended.size()==2 && appended[1].onset==Rational{1,4},"Append boundary onset wrong");
+    std::cout << "PASS: score interaction inspection, navigation, append and rejection\n";
+}
 static void editing() {
     using namespace finalerev;
     Scratch scratch;
@@ -904,6 +1057,7 @@ static void editing() {
         std::all_of(lastChange.contexts.begin(),lastChange.contexts.end(),[](const auto& context){return context.part==1;}),"Part-only notification invalidated unrelated music");
     take(save::saveDocument(*tupleDoc,scratch.path/"tuplet.fluidic"));
     require(take(MusicDocument::open(scratch.path/"tuplet.fluidic")->entries(c))[3].onset==Rational{3,8},"Saved tuplet timing lost");
+    editingInteraction();
     history->close(); require(!doc->entry(first),"Closed history left live handles");
     std::cout << "PASS: editing production commands, identities, history, private groups, tuplets, part width and native save/reopen\n";
 }
@@ -1118,6 +1272,96 @@ static void goodLayout(const ly::DisplayList& list) {
     require(list.primitives.size()==list.hits.size(),"Primitive/hit count");
     for(const auto& hit:list.hits)require(hit.ink.valid()&&hit.pick.valid()&&hit.pick.contains({hit.ink.x,hit.ink.y})&&hit.pick.contains({hit.ink.right(),hit.ink.bottom()}),"Pick bounds exclude ink");
     for(const auto& p:list.pages)require(p.first+p.count<=list.primitives.size(),"Page slice outside display list");
+}
+static void hitTesting(TestMetrics& metrics) {
+    using namespace finalerev;using ly::PageLayout;
+    const MusicalContext c{0,1,1,1,1};
+    auto doc=MusicDocument::create("Hits");
+    auto history=take(ed::UndoHistory::attach(doc));
+    applied(history->execute(take(ed::NoteEntry::insertNote(*doc,{c,{0,1},{}},{0,0},{1024,0}))));
+    auto first=take(doc->entries(c)).front().handle;
+    applied(history->execute(take(ed::NoteEntry::addChordNote(*doc,first,{4,0}))));
+    applied(history->execute(take(ed::NoteEntry::insertRest(*doc,{c,{1,4},{}},{512,0}))));
+    applied(history->execute(take(ed::NoteEntry::insertNote(*doc,{c,{3,8},{}},{2,0},{1024,0}))));
+    auto view=take(doc->snapshot().scoreView());
+    auto list=PageLayout::build(*view,metrics);goodLayout(*list);
+    require(list->outcome==ly::Outcome::CompleteForSubset,"Hit layout incomplete");
+    // Anchors: one before each layer-1 entry, the exact frame end, and an
+    // onset-zero anchor for each of layers 2-4.
+    std::size_t befores=0, ends=0, empties=0;
+    for (const auto& a:list->anchors) {
+        require(a.page==0 && a.context.layer>=1 && a.context.layer<=4 && a.caret.valid(),"Anchor geometry");
+        if (a.context.layer!=1) {
+            require(!a.before && a.onset==Rational{0,1},"Nonempty empty-layer anchor");
+            ++empties;
+            continue;
+        }
+        if (a.before) ++befores;
+        else { ++ends; require(a.onset==Rational{5,8},"Frame-end anchor onset"); }
+    }
+    require(befores==3 && ends==1 && empties==3,"Anchor coverage");
+    auto key=list->key;
+    auto snapshot=doc->snapshot();
+    auto center=[](const ly::HitRegion& hit) {
+        return ly::PagePoint{hit.page,hit.ink.x+hit.ink.width/2,hit.ink.y+hit.ink.height/2};
+    };
+    // Every laid-out note resolves through its ink and its padded pick.
+    std::size_t noteHits=0;
+    for (const auto& hit:list->hits) {
+        if (hit.page!=0 || hit.source.kind!=ly::SourceKind::Note || !hit.source.editableNote) continue;
+        auto at=take(ly::hitTest(*list,snapshot,key,0,center(hit),1));
+        require(at.kind==ly::HitKind::Note && at.note && at.note->note==hit.source.note && at.editable,"Note ink missed");
+        auto edge=take(ly::hitTest(*list,snapshot,key,0,
+            {hit.page,hit.pick.x+hit.pick.width-1,hit.pick.y+hit.pick.height-1},1));
+        require(edge.kind==ly::HitKind::Note,"Padded pick missed");
+        ++noteHits;
+    }
+    require(noteHits>=3,"Chord members withheld from hit testing");
+    // Rests resolve to their entry; other layers never match.
+    auto entries=take(doc->entries(c));
+    const ly::HitRegion* restHit=nullptr;
+    for (const auto& hit:list->hits)
+        if (hit.page==0 && hit.source.kind==ly::SourceKind::Entry && hit.source.entry==entries[1].handle.entry)
+            restHit=&hit;
+    require(restHit,"Rest produced no entry hit");
+    auto rest=take(ly::hitTest(*list,snapshot,key,0,center(*restHit),1));
+    require(rest.kind==ly::HitKind::Entry && rest.entry==entries[1].handle && rest.editable,"Rest entry missed");
+    auto foreign=ly::hitTest(*list,snapshot,key,0,center(*restHit),2);
+    require(foreign && foreign->kind==ly::HitKind::Measure,"Active layer not restricted");
+    // Stale keys, wrong parts and bad layers never become targets.
+    auto stale=key; ++stale.revision;
+    require(!ly::hitTest(*list,snapshot,stale,0,{0,0,0},1),"Stale revision accepted");
+    require(!ly::hitTest(*list,snapshot,key,1,{0,0,0},1),"Wrong part accepted");
+    require(!ly::hitTest(*list,snapshot,key,0,{0,0,0},5),"Bad layer accepted");
+    auto failed=*list; failed.outcome=ly::Outcome::Failed;
+    require(!ly::hitTest(failed,snapshot,key,0,{0,0,0},1),"Failed layout accepted");
+    // A click in the gap before an entry resolves that entry as `before`.
+    const ly::InsertionAnchor* second=nullptr;
+    for (const auto& a:list->anchors)
+        if (a.context.layer==1 && a.before) { second=&a; break; }
+    require(second && second->before==entries[0].handle.entry,"First entry anchor missing");
+    const ly::InsertionAnchor* third=nullptr;
+    for (const auto& a:list->anchors)
+        if (a.context.layer==1 && a.before && a.before!=second->before) { third=&a; break; }
+    require(third && third->onset==Rational{1,4},"Second entry anchor missing");
+    auto probe=ly::PagePoint{0,third->caret.x-10,third->staffBand.y+third->staffBand.height/2};
+    for (int nudge=0;nudge<6;++nudge) {
+        bool clean=true;
+        for (const auto& hit:list->hits)
+            if (hit.page==0 && hit.pick.valid() && hit.pick.contains({probe.x,probe.y}) &&
+                (hit.source.kind==ly::SourceKind::Note || hit.source.kind==ly::SourceKind::Entry)) { clean=false; break; }
+        if (clean) break;
+        probe.x-=6;
+    }
+    auto gap=take(ly::hitTest(*list,snapshot,key,0,probe,1));
+    require(gap.kind==ly::HitKind::Measure && gap.insertion && gap.before==entries[1].handle.entry &&
+        gap.onset==Rational{1,4},"Gap click missed its entry boundary");
+    auto geometry=ly::selectionGeometry(*list,{first},{},{c});
+    require(!geometry.empty() && geometry.front().page==0,"Selection geometry empty");
+    auto caret=ly::caretGeometry(*list,c,first.entry);
+    require(caret && caret->first==0 && caret->second.x>0,"Caret geometry missed");
+    require(!ly::caretGeometry(*list,c,9999),"Unknown caret boundary accepted");
+    std::cout << "PASS: hit testing, insertion anchors and highlight geometry\n";
 }
 static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     using namespace finalerev;using ly::PageLayout;
@@ -1436,6 +1680,7 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
         take(save::saveDocument(*td,evidence/"atlas.fluidic",{true,{}}));
     }
     auto oldSnapshot=doc->snapshot();history->close();require(!oldSnapshot.scoreView(),"Closed projection accepted");
+    hitTesting(metrics);
     std::cout<<"PASS: current-model layout, sources, notation, fonts, lifetime and bounded failure\n";
 }
 static void layoutEvidence(const fs::path& input,const fs::path& output,std::uint16_t part=0) {

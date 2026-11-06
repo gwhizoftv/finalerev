@@ -580,8 +580,8 @@ Every existing or proposed application file, by build target. *Implementation* i
 | `app/layout/NotationLayout.h` | existing | app | Placement of staves, entries, beams, ties, tuplets, expressions and shapes into the display list. | [410 DRAWSTAV.CPP](source-files/410-DRAWSTAV.CPP.md) |  | `finalerev::layout::detail::measureNotation`, `finalerev::layout::detail::drawMeasure`; app/layout/DisplayList.h | low; Group per notation family once implementation starts; the recovered DRAW*.CPP ranges are evidence of families, not file boundaries. |
 | `app/layout/NotationLayout.cpp` | existing | app | Notation placement implementation. | [410 DRAWSTAV.CPP](source-files/410-DRAWSTAV.CPP.md) |  | app/layout/NotationLayout.h | low |
 | `app/layout/DisplayList.h` | existing | app | Portable positioned glyphs, lines, curves and text runs in page coordinates; the only thing platform drawing consumes. | [460 PLROTS.CPP](source-files/460-PLROTS.CPP.md) |  | `finalerev::DisplayList` | medium |
-| `app/layout/HitTesting.h` | proposed | app | Hit regions from layout output back to musx identities for selection. | [318 eregion.cpp](source-files/318-eregion.cpp.md) |  | app/layout/DisplayList.h | low |
-| `app/layout/HitTesting.cpp` | proposed | app | Hit-testing implementation. | [318 eregion.cpp](source-files/318-eregion.cpp.md) |  | app/layout/HitTesting.h | low |
+| `app/layout/HitTesting.h` | existing | app | Value-only hit, insertion and geometry queries over an immutable display list; snapshot-backed note/entry resolution, gap preimages and caret/selection geometry. | [318 eregion.cpp](source-files/318-eregion.cpp.md) |  | `finalerev::layout::hitTest`, `finalerev::layout::caretGeometry`, `finalerev::layout::selectionGeometry`; app/layout/DisplayList.h | medium |
+| `app/layout/HitTesting.cpp` | existing | app | Hit-testing implementation. | [318 eregion.cpp](source-files/318-eregion.cpp.md) |  | app/layout/HitTesting.h | medium |
 | `app/layout/FontMetrics.h` | existing | app | Interface for glyph and text metrics; implemented by each platform library (or a portable FreeType provider) under controlled font inputs. | [409 EFontManager.cpp](source-files/409-EFontManager.cpp.md), [146 EFONT.CPP](source-files/146-EFONT.CPP.md) |  | `finalerev::FontMetrics` | medium; Whether a portable FreeType provider replaces the platform providers is an open decision (FreeType is already pinned for Denigma). |
 | `app/layout/GlyphMapping.h` | existing | adapter | Maps Finale legacy music-font characters and SMuFL names to glyphs for layout. | [181 RealizedInstalledFontSMuFL.cpp](source-files/181-RealizedInstalledFontSMuFL.cpp.md) | `smufl_mapping@0d40955ab3d7:src/smufl_mapping.h` | smufl_mapping | medium |
 | `app/layout/GlyphMapping.cpp` | existing | adapter | Glyph mapping adapter implementation. |  |  | app/layout/GlyphMapping.h | medium |
@@ -750,6 +750,8 @@ Every existing or proposed application file, by build target. *Implementation* i
 | `app/macos/ScoreDrawing.mm` | `app/macos/ScoreDrawing.mm` | implemented for Stage 5C native score printing and PDF in issue 70 | 0 |
 | `app/macos/ScorePrinting.h` | `app/macos/ScorePrinting.h` | implemented for Stage 5C native score printing and PDF in issue 70 | 0 |
 | `app/macos/ScorePrinting.mm` | `app/macos/ScorePrinting.mm` | implemented for Stage 5C native score printing and PDF in issue 70 | 0 |
+| `app/layout/HitTesting.h` | `app/layout/HitTesting.h` | added portable hit/insertion/geometry queries in issue 69 | 0 |
+| `app/layout/HitTesting.cpp` | `app/layout/HitTesting.cpp` | added portable hit/insertion/geometry queries in issue 69 | 0 |
 
 ### Migration stages
 

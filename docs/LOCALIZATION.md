@@ -131,3 +131,12 @@ busy/partial/failed states and bounded notation/font diagnostics. `LayoutDiagnos
 keeps typed IDs, counts and musical context; technical source-record names may be
 shown in brackets. All three shipped catalogs cover these IDs. Portable catalog
 validation still checks UTF-8, ICU patterns and placeholder parity.
+
+Stage 5B adds the interaction catalog in the same three bundles: selection and
+caret context lines, insertion and deletion verbs, pitch/duration/dots/layer
+drafts, tuplet and part-width sheet labels and validation, menus and their
+keyboard equivalents, inspector field labels and the full edit-status set
+(no target, not editable, full measure, stale handle, invalid input, busy and
+cancelled). Spanish and Italian are first translations and need native-speaker
+review before a release. Attended AppKit runs exercise the English catalog;
+spot-check Spanish and Italian windows separately per release.

@@ -1894,5 +1894,75 @@
       },
       "limits": "Controlled fixture and supported editing families only. Automatic Finale spacing/layout changes are observed differences, not writer equivalence claims. No broad unsupported-score compatibility claim."
     }
+  },
+  "stage5b": {
+    "issue": 69,
+    "actionId": "efdef69c-7b1b-4edc-b949-3e39c23fcc71",
+    "actionSha256": "6a05975946bc9823a707a4bb05c3a9033054c6abe6920d9e41248101c761b2ee",
+    "scopeHash": "aa60d5643e5384df998aaa72e6f080889b0ccbaecdc19e51a458d6e1b40aa6",
+    "source": {
+      "path": "/Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx",
+      "sha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+      "provenance": "Controlled Finale-authored I12 copy, edited by the issue-46 tuplet run; external to the checkout and never committed"
+    },
+    "implementationPin": {
+      "source": ".signals/issue-69/implementation-ready-muse.json",
+      "field": "implementationCommitSha",
+      "reason": "The later readiness commit names the product pin; embedding this document's own commit hash would be circular."
+    },
+    "localChecks": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "--preset",
+          "debug",
+          "--parallel",
+          "2"
+        ],
+        "exitCode": 0
+      },
+      {
+        "argv": [
+          "ctest",
+          "--preset",
+          "debug",
+          "-R",
+          "^(editing-core|layout-core)$",
+          "--output-on-failure"
+        ],
+        "exitCode": 0
+      },
+      {
+        "argv": [
+          "build/debug/app/macos/finalerev-mac-editing-tests"
+        ],
+        "exitCode": 0,
+        "note": "mac-editing with FINALEREV_APPKIT_EDITING_TESTS=ON: interaction checks plus the full pre-existing suite"
+      },
+      {
+        "argv": [
+          "build/debug/app/macos/finalerev-mac-editing-tests",
+          "--interaction-evidence",
+          "INPUT.musx",
+          "NEW_OUTPUT_DIRECTORY"
+        ],
+        "exitCode": 0,
+        "note": "Recorded run in docs/editing/interaction-evidence.json"
+      }
+    ],
+    "cases": [
+      "Portable HitTesting over immutable display lists with insertion anchors, gap preimages and highlight geometry",
+      "Simple-tuplet and explicit part-width snapshot queries with eligibility rules",
+      "Selection endpoint extension, onset stepping, chord cycling and layer navigation",
+      "macOS pointer/keyboard/menu routes, inspector drafts, tuplet and part-width sheets, close paths",
+      "Native save, Save-As cancellation, dirty close with Discard, reopen identities and allocator preservation"
+    ],
+    "gaps": [
+      "MSVC/Windows execution, CI results and coordinator-owned final verification are recorded separately",
+      "Spanish and Italian windows were not opened in the recorded runs; English-catalog execution only",
+      "Save/close panels are dismissed programmatically; shown-panel behavior is covered by the attended main flow",
+      "Full VoiceOver score exploration remains outside this slice"
+    ]
   }
 }
