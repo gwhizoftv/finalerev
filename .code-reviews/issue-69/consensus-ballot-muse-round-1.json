@@ -1,0 +1,14 @@
+{
+  "actionId": "abd9e225-2b67-4845-b0ea-6f63e1a7d819",
+  "agent": "muse",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "81b39cfb14e835f74d8ce13a3052e2679504fc133bd56fa9ba4732c95303297e",
+  "issue": 69,
+  "issueSessionId": "issue-69:a4ad8b571d9f0491894faf8e7f82e9efcec8177c",
+  "protocolVersion": 2,
+  "rationale": "The revision keeps the preferred codex base and fixes the carried range-scroll finding by revealing the range focus cell instead of the first layout-order highlight, with no file-map expansion.",
+  "responseSha256": "59c3ec0f49644d526dbc4507e0175ce0aaa5721b317aada23f466d2c14e11805",
+  "revisionCommitSha": "a4c93d400d829d874ccbc400bd4f444245511202",
+  "round": 1
+}

@@ -1,0 +1,14 @@
+{
+  "actionId": "de243742-597b-4622-b3a6-62ea0eb1a3c2",
+  "agent": "codex",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "81b39cfb14e835f74d8ce13a3052e2679504fc133bd56fa9ba4732c95303297e",
+  "issue": 69,
+  "issueSessionId": "issue-69:a4ad8b571d9f0491894faf8e7f82e9efcec8177c",
+  "protocolVersion": 2,
+  "rationale": "Revision a4c93d400d829d874ccbc400bd4f444245511202 resolves the four findings within the approved scope with verified source/evidence hashes and passing interaction and strict attended AppKit regressions, while Windows/MSVC, coordinator final verification and fresh live Finale comparison remain explicitly documented acceptance limits.",
+  "responseSha256": "bf7fb26b12114742cb24fc93514dc28f841e4384c04e9f8ffb7b3f45e996ab51",
+  "revisionCommitSha": "a4c93d400d829d874ccbc400bd4f444245511202",
+  "round": 1
+}
