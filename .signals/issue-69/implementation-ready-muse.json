@@ -1,7 +1,7 @@
 {
   "protocolVersion": 1,
   "issue": 69,
-  "issueSessionId": "issue-69:a4ad8b571d9f0491894faf8f82e9efcec8177c",
+  "issueSessionId": "issue-69:a4ad8b571d9f0491894faf8e7f82e9efcec8177c",
   "agent": "muse",
   "artifact": "implementation-ready",
   "implementationCommitSha": "2a942654a3db23ef87b9bce279191065ef518a94",
