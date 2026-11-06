@@ -75,6 +75,13 @@ struct EntryView {
     std::vector<NoteView> notes;
     bool operator==(const EntryView&) const = default;
 };
+struct TupletView {
+    MusicalContext context;
+    std::vector<EntryHandle> members;
+    std::int16_t incident{};
+    unsigned symbolicCount{}, referenceCount{};
+    WrittenDuration symbolic, reference;
+};
 struct Summary {
     std::vector<int> staffIds, measureIds, entryIds;
     int firstClef = -1, firstKey = -1, firstBeats = 0, firstBeatDuration = 0;
@@ -112,6 +119,8 @@ public:
     Result<EntryView> entry(EntryHandle) const;
     Result<std::vector<EntryView>> entries(MusicalContext) const;
     Result<NoteView> note(NoteHandle) const;
+    Result<std::vector<TupletView>> tuplets(MusicalContext) const;
+    Result<std::optional<int>> explicitPartMeasureWidth(std::uint16_t part, std::int16_t measure) const;
     Summary summary() const;
     Result<std::shared_ptr<const ScoreView>> scoreView(std::uint16_t part = 0) const;
     // The returned bytes are a copy of one immutable published revision.

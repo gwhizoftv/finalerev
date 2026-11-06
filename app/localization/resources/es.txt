@@ -1,5 +1,52 @@
 // UTF-8 ICU resources. Keep every message key in every shipped language.
 es {
+    InteractionTitle { "Edición de partitura" }
+    InteractionStaff { "Pentagrama" }
+    InteractionStaffNumber { "Pentagrama {0}" }
+    InteractionMeasure { "Compás" }
+    InteractionLayer { "Capa" }
+    InteractionVoice { "Voz 1" }
+    InteractionBoundary { "Posición de inserción" }
+    InteractionAt { "Inicio {0}/{1}" }
+    InteractionPitch { "Nombre de nota" }
+    InteractionOctave { "Octava" }
+    InteractionAlteration { "Alteración" }
+    InteractionDuration { "Duración" }
+    InteractionDots { "Puntillos" }
+    InteractionInsertNote { "Insertar nota" }
+    InteractionInsertRest { "Insertar silencio" }
+    InteractionAddNote { "Añadir nota al acorde" }
+    InteractionDeleteNote { "Eliminar nota" }
+    InteractionDeleteEntry { "Eliminar evento" }
+    InteractionSelectEntry { "Seleccionar evento" }
+    InteractionApplyPitch { "Aplicar altura" }
+    InteractionApplyDuration { "Aplicar duración" }
+    InteractionTuplet { "Editar grupo irregular…" }
+    InteractionWidth { "Anchura en la particella…" }
+    InteractionWidthValue { "Anchura del compás (EVPU)" }
+    InteractionApply { "Aplicar" }
+    InteractionSymbolicCount { "Número de notas escritas" }
+    InteractionReferenceCount { "Número de notas de referencia" }
+    InteractionSymbolicDuration { "Unidad escrita" }
+    InteractionReferenceDuration { "Unidad de referencia" }
+    InteractionMember { "Miembro {0}" }
+    InteractionContext { "{0}; compás {1}, capa {2}, voz 1" }
+    InteractionSelection { "Seleccione una nota, evento o compás para editar." }
+    InteractionPitchValue { "{0}{1}, alteración {2}" }
+    InteractionRest { "Silencio" }
+    InteractionSelectedValue { "{0}; {1}, puntillos {2}" }
+    InteractionReadOnly { "La edición requiere un contexto compatible de la partitura en la voz 1; no se pueden editar alturas en particellas ni archivos antiguos." }
+    InteractionDoubleWhole { "Cuadrada" }
+    InteractionWhole { "Redonda" }
+    InteractionHalf { "Blanca" }
+    InteractionQuarter { "Negra" }
+    InteractionEighth { "Corchea" }
+    InteractionSixteenth { "Semicorchea" }
+    InteractionThirtySecond { "Fusa" }
+    InteractionSixtyFourth { "Semifusa" }
+    Interaction128th { "Garrapatea" }
+    Interaction256th { "Semigarrapatea" }
+
     MenuPrint { "Imprimir…" }
     MenuPageSetup { "Configurar página…" }
     PrintSettings { "Salida de la partitura" }

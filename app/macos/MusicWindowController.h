@@ -14,7 +14,7 @@ NSString *FCText(finalerev::localization::TextId id, std::initializer_list<final
 
 NSURL *FCRecoveryDirectory(void);
 
-@interface MusicWindowController : NSWindowController <NSWindowDelegate, NSMenuItemValidation>
+@interface MusicWindowController : NSWindowController <NSWindowDelegate, NSMenuItemValidation, FCMusInteraction>
 - (instancetype)initWithDocument:(std::shared_ptr<finalerev::MusicDocument>)document;
 - (instancetype)initWithDocument:(std::shared_ptr<finalerev::MusicDocument>)document recoveryDirectory:(NSURL *)directory;
 - (finalerev::Result<finalerev::ChangeOutcome>)executeCommand:(std::unique_ptr<finalerev::editing::EditCommand>)command;
@@ -26,6 +26,17 @@ NSURL *FCRecoveryDirectory(void);
 - (void)saveDocument:(id)sender;
 - (void)saveDocumentAs:(id)sender;
 - (MusView*)scoreView;
+- (finalerev::editing::SelectionValue)musicalSelection;
+- (void)insertNote:(id)sender;
+- (void)insertRest:(id)sender;
+- (void)addChordNote:(id)sender;
+- (void)deleteNote:(id)sender;
+- (void)deleteEntry:(id)sender;
+- (void)selectEntry:(id)sender;
+- (void)applyPitch:(id)sender;
+- (void)applyDuration:(id)sender;
+- (void)editTuplet:(id)sender;
+- (void)editPartWidth:(id)sender;
 - (void)selectPart:(std::uint16_t)part;
 - (void)zoomIn:(id)sender;
 - (void)zoomOut:(id)sender;

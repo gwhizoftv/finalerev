@@ -14,6 +14,52 @@ enum class Language { English, Spanish, Italian };
 
 // Each ID names the ICU resource key holding its message in every language.
 #define FINALEREV_TEXT_IDS(X) \
+    X(InteractionTitle) \
+    X(InteractionStaff) \
+    X(InteractionStaffNumber) \
+    X(InteractionMeasure) \
+    X(InteractionLayer) \
+    X(InteractionVoice) \
+    X(InteractionBoundary) \
+    X(InteractionAt) \
+    X(InteractionPitch) \
+    X(InteractionOctave) \
+    X(InteractionAlteration) \
+    X(InteractionDuration) \
+    X(InteractionDots) \
+    X(InteractionInsertNote) \
+    X(InteractionInsertRest) \
+    X(InteractionAddNote) \
+    X(InteractionDeleteNote) \
+    X(InteractionDeleteEntry) \
+    X(InteractionSelectEntry) \
+    X(InteractionApplyPitch) \
+    X(InteractionApplyDuration) \
+    X(InteractionTuplet) \
+    X(InteractionWidth) \
+    X(InteractionWidthValue) \
+    X(InteractionApply) \
+    X(InteractionSymbolicCount) \
+    X(InteractionReferenceCount) \
+    X(InteractionSymbolicDuration) \
+    X(InteractionReferenceDuration) \
+    X(InteractionMember) \
+    X(InteractionContext) \
+    X(InteractionSelection) \
+    X(InteractionPitchValue) \
+    X(InteractionRest) \
+    X(InteractionSelectedValue) \
+    X(InteractionReadOnly) \
+    X(InteractionDoubleWhole) \
+    X(InteractionWhole) \
+    X(InteractionHalf) \
+    X(InteractionQuarter) \
+    X(InteractionEighth) \
+    X(InteractionSixteenth) \
+    X(InteractionThirtySecond) \
+    X(InteractionSixtyFourth) \
+    X(Interaction128th) \
+    X(Interaction256th) \
     X(MenuPrint) \
     X(MenuPageSetup) \
     X(PrintSettings) \

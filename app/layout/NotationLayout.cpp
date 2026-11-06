@@ -226,6 +226,37 @@ void drawMeasure(Build& b,const MeasureLayout& m,Point origin,double overall,std
             for(unsigned dot=0;dot<sm.defaultRest.dots;++dot)centeredGlyph(b,"augmentationDot",
                 {x+metric.ink.width/2+(12+16*dot)*scale,staffY+36*scale},96*scale,staffSource);
         }
+        // Boundary metadata shares the exact columns and staff transform used by
+        // notation. Never infer an arbitrary musical onset from pixel distance.
+        if(b.out.editable) for(unsigned layer=1;layer<=4;++layer) {
+            std::vector<const Event*> events;
+            bool safe=true;
+            for(const auto& e:l.events) if(e.entry->handle.context.layer==layer) {
+                safe &= e.valid && !e.entry->hidden && e.entry->handle.context.voice==1;
+                events.push_back(&e);
+            }
+            if(!safe)continue;
+            auto add=[&](Rational onset,std::optional<EntryHandle> before,double x) {
+                b.checkpoint();
+                if(b.out.primitives.size()+b.out.insertions.size()>=std::min<std::size_t>(b.options.maxPrimitives,2000000))
+                    throw Stop{false,"insertion boundaries"};
+                auto context=staffSource.context;context.layer=layer;
+                x=std::clamp(x,origin.x+4*scale,end-4*scale);
+                b.out.insertions.push_back({b.page,context,onset,before,{x-1.5*scale,staffY-12*scale,3*scale,120*scale}});
+            };
+            for(auto e:events)add(e->entry->onset,e->entry->handle,origin.x+column(*e)*overall);
+            Rational finish{};
+            double x=origin.x+(m.prefix+12)*overall;
+            if(!events.empty()) {
+                const auto& last=*events.back();auto a=time(last.entry->onset),d=time(last.entry->duration);
+                // The supported source fractions are bounded before multiplication.
+                finish=time({a.numerator*d.denominator+d.numerator*a.denominator,a.denominator*d.denominator});
+                x=origin.x+(column(last)+std::max(24.0,last.right*l.scale+12))*overall;
+                auto following=m.columns.find(finish);
+                if(following!=m.columns.end())x=origin.x+(following->second+extra*value(finish)/value(measure.duration))*overall;
+            }
+            add(finish,{},x);
+        }
         struct Stem {const ScoreView::Entry* entry;Point start,end;double scale;};
         std::map<EntryId,Stem> stems;
         std::map<EntryId,double> centers;

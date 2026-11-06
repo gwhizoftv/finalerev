@@ -1,5 +1,52 @@
 // UTF-8 ICU resources. Keep every message key in every shipped language.
 it {
+    InteractionTitle { "Modifica partitura" }
+    InteractionStaff { "Pentagramma" }
+    InteractionStaffNumber { "Pentagramma {0}" }
+    InteractionMeasure { "Battuta" }
+    InteractionLayer { "Livello" }
+    InteractionVoice { "Voce 1" }
+    InteractionBoundary { "Posizione di inserimento" }
+    InteractionAt { "Inizio {0}/{1}" }
+    InteractionPitch { "Nome della nota" }
+    InteractionOctave { "Ottava" }
+    InteractionAlteration { "Alterazione" }
+    InteractionDuration { "Durata" }
+    InteractionDots { "Punti" }
+    InteractionInsertNote { "Inserisci nota" }
+    InteractionInsertRest { "Inserisci pausa" }
+    InteractionAddNote { "Aggiungi nota all’accordo" }
+    InteractionDeleteNote { "Elimina nota" }
+    InteractionDeleteEntry { "Elimina evento" }
+    InteractionSelectEntry { "Seleziona evento" }
+    InteractionApplyPitch { "Applica altezza" }
+    InteractionApplyDuration { "Applica durata" }
+    InteractionTuplet { "Modifica gruppo irregolare…" }
+    InteractionWidth { "Larghezza nella parte…" }
+    InteractionWidthValue { "Larghezza della battuta (EVPU)" }
+    InteractionApply { "Applica" }
+    InteractionSymbolicCount { "Numero di note scritte" }
+    InteractionReferenceCount { "Numero di note di riferimento" }
+    InteractionSymbolicDuration { "Unità scritta" }
+    InteractionReferenceDuration { "Unità di riferimento" }
+    InteractionMember { "Elemento {0}" }
+    InteractionContext { "{0}; battuta {1}, livello {2}, voce 1" }
+    InteractionSelection { "Seleziona una nota, un evento o una battuta da modificare." }
+    InteractionPitchValue { "{0}{1}, alterazione {2}" }
+    InteractionRest { "Pausa" }
+    InteractionSelectedValue { "{0}; {1}, punti {2}" }
+    InteractionReadOnly { "La modifica richiede un contesto supportato della partitura nella voce 1; non sono disponibili modifiche di altezza nelle parti o nei file legacy." }
+    InteractionDoubleWhole { "Breve" }
+    InteractionWhole { "Semibreve" }
+    InteractionHalf { "Minima" }
+    InteractionQuarter { "Semiminima" }
+    InteractionEighth { "Croma" }
+    InteractionSixteenth { "Semicroma" }
+    InteractionThirtySecond { "Biscroma" }
+    InteractionSixtyFourth { "Semibiscroma" }
+    Interaction128th { "Fusa" }
+    Interaction256th { "Semifusa" }
+
     MenuPrint { "Stampa…" }
     MenuPageSetup { "Imposta pagina…" }
     PrintSettings { "Stampa della partitura" }

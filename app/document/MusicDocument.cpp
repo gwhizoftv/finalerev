@@ -177,6 +177,32 @@ Result<std::vector<EntryView>> DocumentSnapshot::entries(MusicalContext c) const
         return result;
     } catch (const std::exception& e) { return std::unexpected(editError(EditErrorCode::Invalid,e.what())); }
 }
+Result<std::vector<TupletView>> DocumentSnapshot::tuplets(MusicalContext c) const {
+    auto control=control_.lock();
+    if (!state_ || !control || !control->alive || token_!=control->token)
+        return std::unexpected(editError(EditErrorCode::Closed));
+    if (state_->xml.empty()) return std::unexpected(editError(EditErrorCode::Unsupported));
+    try {
+        auto result=state_->model->tuplets(c);
+        for (auto& t:result) for (auto& h:t.members) h.document=token_;
+        return result;
+    } catch (const std::exception& e) { return std::unexpected(editError(EditErrorCode::Unsupported,e.what())); }
+}
+Result<std::optional<int>> DocumentSnapshot::explicitPartMeasureWidth(std::uint16_t part,std::int16_t measure) const {
+    auto control=control_.lock();
+    if (!state_ || !control || !control->alive || token_!=control->token)
+        return std::unexpected(editError(EditErrorCode::Closed));
+    if (state_->xml.empty()) return std::unexpected(editError(EditErrorCode::Unsupported));
+    try {
+        integration::XmlPatch xml(state_->xml);
+        if (!part || !xml.record("others","partDef",{{"cmper",part},{"part",0}}) ||
+            std::find(state_->summary.measureIds.begin(),state_->summary.measureIds.end(),measure)==state_->summary.measureIds.end())
+            return std::unexpected(editError(EditErrorCode::Invalid));
+        auto record=xml.record("others","measSpec",{{"cmper",measure},{"part",part}});
+        if (!record || !xml.child(*record,"width")) return std::optional<int>{};
+        return std::optional<int>{xml.integer(*record,"width")};
+    } catch (const std::exception& e) { return std::unexpected(editError(EditErrorCode::Invalid,e.what())); }
+}
 Result<EntryView> DocumentSnapshot::entry(EntryHandle h) const {
     if (h.document != token_ || h.entry <= 0) return std::unexpected(editError(EditErrorCode::StaleHandle));
     auto all = entries(h.context); if (!all) return std::unexpected(all.error());
