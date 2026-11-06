@@ -46,5 +46,6 @@
     "docs/source-tree/finale-crosswalk.tsv",
     "tests/MacEditingTests.mm",
     "tests/MusicDocumentTests.cpp"
-  ]
+  ],
+  "inputSetHash": "866ea96dd7844593f79cc9850c6e501d1ef1680bcdd906e501338b561e983372"
 }
