@@ -3,15 +3,10 @@
   "agent": "claude",
   "artifact": "plan-ballot",
   "choice": "codex",
-  "inputSetHash": "982f62097ccfb4f619cba4c034ec98b191df7e996147bae6f4d3c44c6eb9bfd3",
+  "inputSetHash": "d90f31125f4ed4dba0747dd0772477e64baab9269f82948d0b56a971f773892c",
   "issue": 69,
   "issueSessionId": "issue-69:a4ad8b571d9f0491894faf8e7f82e9efcec8177c",
   "plans": [
-    {
-      "agent": "antigravity",
-      "commitSha": "1526f96609228f4ea55e5891d1bde8b8ab32339e",
-      "path": ".plans/issue-69/plan.md"
-    },
     {
       "agent": "claude",
       "commitSha": "93818f17d98c93c03c85dec275a5841c44ad7028",
@@ -32,11 +27,6 @@
   "rationale": "Codex's plan is the only one that keeps command-supported tuplets such as 3:3 inspectable after a ratio change and gives an atomic, documented tuplet-duration redistribution route, and it also defines frame-end append insertion and covers every generated source-tree output, leaving only minor corrections (ROADMAP.md and caching the part-width query), whereas the claude, muse and antigravity plans each have blocking gaps.",
   "responseSha256": "534d45d6ef646a59cec58bd74c9b3bba190ad0a2e73b20051aaaefe18c1a0c69",
   "reviews": [
-    {
-      "agent": "antigravity",
-      "commitSha": "5e1bf7f1170edf9a0b09d41e5a3e1e2d44ad5ad7",
-      "path": ".plans/issue-69/review.md"
-    },
     {
       "agent": "claude",
       "commitSha": "3772e1ec1957e59e39529f5b4f310ad6b345c5fc",

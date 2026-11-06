@@ -3,15 +3,10 @@
   "agent": "muse",
   "artifact": "plan-ballot",
   "choice": "codex",
-  "inputSetHash": "982f62097ccfb4f619cba4c034ec98b191df7e996147bae6f4d3c44c6eb9bfd3",
+  "inputSetHash": "d90f31125f4ed4dba0747dd0772477e64baab9269f82948d0b56a971f773892c",
   "issue": 69,
   "issueSessionId": "issue-69:a4ad8b571d9f0491894faf8e7f82e9efcec8177c",
   "plans": [
-    {
-      "agent": "antigravity",
-      "commitSha": "1526f96609228f4ea55e5891d1bde8b8ab32339e",
-      "path": ".plans/issue-69/plan.md"
-    },
     {
       "agent": "claude",
       "commitSha": "93818f17d98c93c03c85dec275a5841c44ad7028",
@@ -32,11 +27,6 @@
   "rationale": "The codex plan is the only one all four reviews find implementable: it covers append boundaries, 3:3 tuplet discovery, atomic redistribution, generated-file outputs and evidence, needing only minor corrections.",
   "responseSha256": "49b9a1a9d4f80f268eea32e6c0353213404bfc040e837c0c551f31e6181d8322",
   "reviews": [
-    {
-      "agent": "antigravity",
-      "commitSha": "5e1bf7f1170edf9a0b09d41e5a3e1e2d44ad5ad7",
-      "path": ".plans/issue-69/review.md"
-    },
     {
       "agent": "claude",
       "commitSha": "3772e1ec1957e59e39529f5b4f310ad6b345c5fc",
