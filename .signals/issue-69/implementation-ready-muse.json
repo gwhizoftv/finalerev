@@ -1,0 +1,13 @@
+{
+  "protocolVersion": 1,
+  "issue": 69,
+  "issueSessionId": "issue-69:a4ad8b571d9f0491894faf8f82e9efcec8177c",
+  "agent": "muse",
+  "inputSetHash": "866ee96dd4f9050c6e501d1efb806932bfb90f5061f36950bce392a86dc",
+  "artifact": "implementation",
+  "actionId": "efdef69c-7b1b-4edc-b949-3e39c23fcc71",
+  "scopeHash": "aa60d5643e5384df998aaa72e6f080889b0ccbaecdc19e51a458d6e1b40aa6",
+  "explanation": "Stage 5B selection, note entry and editing UI: stateless portable hit-testing with document-aware handles and insertion carets, anchored layout hits, document spotlight queries, visible checklist range selection and navigation by step/staff/measure/chord, single-owner macOS pointer/keyboard/menu editing routes with inspector/sheet/dialog state, plus tests and docs.",
+  "implementationCommitSha": "2a942654a3db23ef87b9bce279191065ef518a94",
+  "signalDigest": "146d294581d61033af643530abb9573f9548fa274b6e3648c000ef32c1a26ec0"
+}
