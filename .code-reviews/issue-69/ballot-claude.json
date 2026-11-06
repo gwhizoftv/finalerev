@@ -1,0 +1,29 @@
+{
+  "actionId": "a5193c5e-ec2e-455b-89c7-6d29fbd9bd14",
+  "agent": "claude",
+  "artifact": "comparison-ballot",
+  "choice": "claude",
+  "implementations": [
+    {
+      "agent": "claude",
+      "commitSha": "a20e1ecb9b4102289be9e8ac19d776db8c9ea2b0",
+      "path": ".signals/issue-69/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "adaad8841e90d019af385ea3fe747b42d981a291",
+      "path": ".signals/issue-69/implementation-ready-codex.json"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "2a942654a3db23ef87b9bce279191065ef518a94",
+      "path": ".signals/issue-69/implementation-ready-muse.json"
+    }
+  ],
+  "inputSetHash": "847b02cd7a03b4473ef51e7e2f96a9a809f46663a133246e4ae66ca75b90e21c",
+  "issue": 69,
+  "issueSessionId": "issue-69:a4ad8b571d9f0491894faf8e7f82e9efcec8177c",
+  "protocolVersion": 2,
+  "rationale": "Claude's pin (a20e1ecb) is the only one with no correctness findings against the selected plan: it covers the full interaction table, including chord-safe hit ranking, Option-click cycling, empty-measure navigation, keyboard entry while layout is pending and accurate rejection messages, whereas codex (adaad884) drops keystrokes during relayout and overwrites drafts after each edit, and muse (2a942654) has portable hit-ranking/navigation defects and malformed evidence citations (disclosed: I authored the claude pin).",
+  "responseSha256": "50a167da5aebe636f7e8e08f994aa388c63110c0b11565988bc00ae752150202"
+}

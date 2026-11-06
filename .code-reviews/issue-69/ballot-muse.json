@@ -1,0 +1,29 @@
+{
+  "actionId": "a1c029bd-e3bc-4922-bf10-278a666f56b4",
+  "agent": "muse",
+  "artifact": "comparison-ballot",
+  "choice": "codex",
+  "implementations": [
+    {
+      "agent": "claude",
+      "commitSha": "a20e1ecb9b4102289be9e8ac19d776db8c9ea2b0",
+      "path": ".signals/issue-69/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "adaad8841e90d019af385ea3fe747b42d981a291",
+      "path": ".signals/issue-69/implementation-ready-codex.json"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "2a942654a3db23ef87b9bce279191065ef518a94",
+      "path": ".signals/issue-69/implementation-ready-muse.json"
+    }
+  ],
+  "inputSetHash": "847b02cd7a03b4473ef51e7e2f96a9a809f46663a133246e4ae66ca75b90e21c",
+  "issue": 69,
+  "issueSessionId": "issue-69:a4ad8b571d9f0491894faf8e7f82e9efcec8177c",
+  "protocolVersion": 2,
+  "rationale": "Codex adaad884 conforms most closely to the selected plan (handle-typed insertion anchors, explicit extension masks, bound-counted insertion output) with the most compact controller and equal menu/print/test behavior.",
+  "responseSha256": "6ec4a568c5508c9394dfbce29d02f6e0d421f99bee145a1e4cd3834556acc665"
+}
