@@ -105,7 +105,8 @@ NSURL *FCRecoveryDirectory(void) {
     ed::SelectionValue _shownSelection;
     std::optional<ed::InsertionPoint> _caret;
     bool _caretSuppressed;
-    std::vector<ly::InsertionBoundary> _boundaries;
+    std::vector<ed::InsertionPoint> _boundaries;
+    bool _scrollSelectionPending;
     std::optional<TupletView> _selectedTuplet;
     std::optional<int> _selectedWidth;
     std::uint64_t _inspectionRevision;
@@ -288,10 +289,11 @@ NSURL *FCRecoveryDirectory(void) {
 }
 - (void)refreshInteraction {
     if(!_document||!_history)return;
-    auto list=[_scoreView displayList];if(![self interactionReady]||!_projection){for(NSButton* b in _editButtons)b.enabled=NO;return;}
+    if(!_projection){for(NSButton* b in _editButtons)b.enabled=NO;return;}
+    auto list=[_scoreView displayList];bool geometryReady=[self interactionReady];
     auto snapshot=_document->snapshot();auto selection=_history->selection().value();
     bool selectionChanged=selection!=_shownSelection;
-    bool changed=selectionChanged||_inspectionRevision!=snapshot.revision();_shownSelection=selection;
+    _shownSelection=selection;
     auto entry=[self selectedEntry];
     if(entry) {
         _context=entry->context;
@@ -308,32 +310,41 @@ NSURL *FCRecoveryDirectory(void) {
     if(![_measure selectItemWithTag:_context.measure]){[_measure selectItemAtIndex:0];_context.measure=std::int16_t(_measure.selectedItem.tag);}
     [_layer selectItemWithTag:_context.layer];
     _boundaries.clear();[_onset removeAllItems];
-    for(const auto& b:list->insertions)if(b.context==_context) {
-        _boundaries.push_back(b);[_onset addItemWithTitle:FCText(TextId::InteractionAt,{b.onset.numerator,b.onset.denominator})];
+    // Keyboard entry uses live musical boundaries, independent of asynchronous
+    // layout. Pointer hits and overlay geometry still require the full key.
+    if(auto entries=snapshot.entries(_context)) {
+        for(const auto& e:*entries)_boundaries.push_back({_context,e.onset,e.handle});
+        _boundaries.push_back({_context,entries->empty()?Rational{0,1}:endTime(entries->back()),{}});
     }
-    std::optional<ly::InsertionBoundary> caret;
+    for(const auto& b:_boundaries)[_onset addItemWithTitle:FCText(TextId::InteractionAt,{b.onset.numerator,b.onset.denominator})];
+    bool foundCaret=false;
     for(std::size_t i=0;i<_boundaries.size();++i) {
         const auto& b=_boundaries[i];
         if(_caret&&_caret->context==b.context&&_caret->before==b.before&&sameTime(_caret->onset,b.onset)) {
-            caret=b;[_onset selectItemAtIndex:i];break;
+            foundCaret=true;[_onset selectItemAtIndex:i];break;
         }
     }
-    if(!caret&&!_boundaries.empty()&&!_caretSuppressed) {
-        auto b=_boundaries.front();caret=b;_caret=ed::InsertionPoint{b.context,b.onset,b.before};[_onset selectItemAtIndex:0];
+    if(!foundCaret&&!_boundaries.empty()&&!_caretSuppressed) {
+        _caret=_boundaries.front();foundCaret=true;[_onset selectItemAtIndex:0];
     }
-    if(!caret)_caret.reset();
+    if(!foundCaret)_caret.reset();
+    std::optional<ly::InsertionBoundary> caret;
     std::vector<ly::Region> regions;
     std::optional<NoteHandle> note;if(auto n=std::get_if<NoteHandle>(&selection))note=*n;
-    if(entry)regions=ly::HitTesting::highlights(*list,*entry,note);
-    else if(auto contexts=_history->selection().contexts())regions=ly::HitTesting::highlights(*list,*contexts);
+    if(geometryReady) {
+        if(_caret)for(const auto& b:list->insertions)
+            if(b.context==_caret->context&&b.before==_caret->before&&sameTime(b.onset,_caret->onset)){caret=b;break;}
+        if(entry)regions=ly::HitTesting::highlights(*list,*entry,note);
+        else if(auto contexts=_history->selection().contexts())regions=ly::HitTesting::highlights(*list,*contexts);
+    }
     [_scoreView overlays:std::move(regions) caret:caret];
     NSString* description=FCText(TextId::InteractionContext,{std::string(_staff.titleOfSelectedItem.UTF8String?:""),std::int64_t(_measure.indexOfSelectedItem+1),std::int64_t(_context.layer)});
     if(entry)if(auto e=snapshot.entry(*entry)) {
-        if(changed){[_duration selectItemWithTag:e->duration.baseEdu];[_dots selectItemWithTag:e->duration.dots];}
+        if(selectionChanged){[_duration selectItemWithTag:e->duration.baseEdu];[_dots selectItemWithTag:e->duration.dots];}
         NSString* pitch=FCText(TextId::InteractionRest);
         if(note)if(auto n=snapshot.note(*note)) {
             int letter=(n->pitch.diatonicFromMiddleC%7+7)%7,octave=(n->pitch.diatonicFromMiddleC-letter)/7+4;
-            if(changed){[_pitch selectItemWithTag:letter];[_octave selectItemWithTag:octave];[_alteration selectItemWithTag:n->pitch.alteration];}
+            if(selectionChanged){[_pitch selectItemWithTag:letter];[_octave selectItemWithTag:octave];[_alteration selectItemWithTag:n->pitch.alteration];}
             pitch=FCText(TextId::InteractionPitchValue,{std::string([_pitch itemAtIndex:letter].title.UTF8String),std::int64_t(octave),std::int64_t(n->pitch.alteration)});
         }
         for(auto [duration,title]:durations)if(duration==e->duration.baseEdu)
@@ -350,21 +361,41 @@ NSURL *FCRecoveryDirectory(void) {
         if(_part)if(auto width=snapshot.explicitPartMeasureWidth(_part,_context.measure))_selectedWidth=*width;
     }
     for(NSButton* b in _editButtons)b.enabled=[self canScoreAction:b.action];
+    if(_scrollSelectionPending)[self scrollSelection];
 }
-- (BOOL)canScoreAction:(SEL)action {
-    if(![self interactionReady]||_draftSheet)return NO;
+- (std::optional<EditError>)scoreActionError:(SEL)action {
+    if(!_document||!_history)return editError(EditErrorCode::Closed);
+    if(_draftSheet)return editError(EditErrorCode::Busy);
     auto entry=[self selectedEntry];auto value=[self musicalSelection];
     bool note=std::holds_alternative<NoteHandle>(value),music=_document->capabilities().editing&&!_part&&_context.voice==1;
-    if(action==@selector(selectEntry:))return note;
+    auto selectionError=EditError{EditErrorCode::Invalid,TextId::InteractionSelection,{}};
+    if(action==@selector(selectEntry:))return note?std::nullopt:std::optional{selectionError};
     if(action==@selector(editPartWidth:)) {
-        if(auto range=std::get_if<ed::MusicalRange>(&value))if(range->anchor.measure!=range->focus.measure)return NO;
-        return _selectedWidth.has_value();
+        if(auto range=std::get_if<ed::MusicalRange>(&value))if(range->anchor.measure!=range->focus.measure)return selectionError;
+        return _selectedWidth?std::nullopt:std::optional{editError(EditErrorCode::Unsupported)};
     }
-    if(!music)return NO;
-    if(action==@selector(insertNote:)||action==@selector(insertRest:))return _caret.has_value();
-    if(action==@selector(deleteNote:)||action==@selector(applyPitch:))return note;
-    if(action==@selector(editTuplet:))return _selectedTuplet.has_value();
-    return entry.has_value();
+    if(!music)return EditError{EditErrorCode::Unsupported,TextId::InteractionReadOnly,{}};
+    if(action==@selector(insertNote:)||action==@selector(insertRest:))return _caret?std::nullopt:std::optional{selectionError};
+    if(action==@selector(deleteNote:)||action==@selector(applyPitch:))return note?std::nullopt:std::optional{selectionError};
+    if(!entry)return selectionError;
+    if(action==@selector(editTuplet:)&&!_selectedTuplet)return editError(EditErrorCode::Unsupported);
+    return {};
+}
+- (BOOL)canScoreAction:(SEL)action {return ![self scoreActionError:action];}
+- (void)scrollSelection {
+    _scrollSelectionPending=true;
+    if(![self interactionReady])return;
+    auto list=[_scoreView displayList];auto selection=[self musicalSelection];
+    std::vector<ly::Region> regions;
+    if(auto range=std::get_if<ed::MusicalRange>(&selection)) {
+        auto focus=_context;focus.part=range->focus.part;focus.staff=range->focus.staff;focus.measure=range->focus.measure;
+        regions=ly::HitTesting::highlights(*list,std::vector{focus});
+    } else if(auto entry=[self selectedEntry]) {
+        std::optional<NoteHandle> note;if(auto n=std::get_if<NoteHandle>(&selection))note=*n;
+        regions=ly::HitTesting::highlights(*list,*entry,note);
+    }
+    if(!regions.empty())[_scoreView scrollRegion:regions.front()];
+    _scrollSelectionPending=false;
 }
 - (void)contextChanged:(id)sender {
     (void)sender;if(!_document)return;
@@ -412,14 +443,14 @@ NSURL *FCRecoveryDirectory(void) {
     if(modifiers&(NSEventModifierFlagCommand|NSEventModifierFlagControl))return NO;
     bool shift=modifiers&NSEventModifierFlagShift,option=modifiers&NSEventModifierFlagOption;
     NSString* chars=event.charactersIgnoringModifiers;if(!chars.length)return NO;unichar key=[chars characterAtIndex:0];
-    if(key==0x1b){if(_draftSheet)[self cancelDraft:nil];else {_caretSuppressed=true;_caret.reset();_history->selection().clear();[_scoreView overlays:{} caret:{}];}return YES;}
-    if(![self interactionReady]||_draftSheet)return NO;
+    if(key==0x1b){if(_draftSheet)[self cancelDraft:nil];else {_scrollSelectionPending=false;_caretSuppressed=true;_caret.reset();_history->selection().clear();[_scoreView overlays:{} caret:{}];}return YES;}
+    if(!_document||!_history||_draftSheet)return NO;
     if(key==NSLeftArrowFunctionKey||key==NSRightArrowFunctionKey||key==NSUpArrowFunctionKey||key==NSDownArrowFunctionKey) {
         auto direction=key==NSLeftArrowFunctionKey?ed::Navigation::Previous:key==NSRightArrowFunctionKey?ed::Navigation::Next:
             key==NSUpArrowFunctionKey?(option?ed::Navigation::PreviousNote:ed::Navigation::StaffAbove):(option?ed::Navigation::NextNote:ed::Navigation::StaffBelow);
         _caretSuppressed=false;
         auto result=_history->selection().navigate(direction,_context,shift);
-        if(!result)[self interactionError:result.error()];else {[_scoreView scrollSelection];}return YES;
+        if(!result)[self interactionError:result.error()];else {[self scrollSelection];}return YES;
     }
     if(key=='\r'||key=='\n'){if(shift)[self addChordNote:nil];else [self insertNote:nil];return YES;}
     if(key=='r'||key=='R'){[self insertRest:nil];return YES;}
@@ -427,7 +458,7 @@ NSURL *FCRecoveryDirectory(void) {
     return NO;
 }
 - (void)selectAll:(id)sender {
-    (void)sender;if(self.window.firstResponder!=_scoreView||!_projection||!_history||![self interactionReady])return;
+    (void)sender;if(self.window.firstResponder!=_scoreView||!_projection||!_history||_draftSheet)return;
     auto first=_projection->staves.front().id,last=_projection->staves.back().id;
     auto a=_projection->measures.front().id,z=_projection->measures.back().id;
     auto token=_document->token();
@@ -438,7 +469,7 @@ NSURL *FCRecoveryDirectory(void) {
 - (WrittenPitch)draftPitch{return {int((_octave.selectedItem.tag-4)*7+_pitch.selectedItem.tag),int(_alteration.selectedItem.tag)};}
 - (WrittenDuration)draftDuration{return {std::uint32_t(_duration.selectedItem.tag),unsigned(_dots.selectedItem.tag)};}
 - (void)performScoreAction:(SEL)action {
-    if(![self canScoreAction:action]){[self interactionError:EditError{EditErrorCode::Unsupported,TextId::InteractionReadOnly,{}}];return;}
+    if(auto error=[self scoreActionError:action]){[self interactionError:*error];return;}
     auto snapshot=_document->snapshot();auto entry=[self selectedEntry];auto selection=[self musicalSelection];
     auto note=std::get_if<NoteHandle>(&selection);auto caret=_caret;
     Result<std::unique_ptr<ed::EditCommand>> command=std::unexpected(editError(EditErrorCode::Invalid));
@@ -456,6 +487,7 @@ NSURL *FCRecoveryDirectory(void) {
         if(entries)for(auto i=entries->begin();i!=entries->end();++i)if(sameTime(i->onset,caret->onset)) {
             auto next=std::next(i);_caret=ed::InsertionPoint{caret->context,endTime(*i),next==entries->end()?std::nullopt:std::optional{next->handle}};break;
         }
+        [self refreshInteraction];
     }
 }
 - (void)insertNote:(id)sender{(void)sender;[self performScoreAction:_cmd];}
@@ -490,7 +522,7 @@ NSURL *FCRecoveryDirectory(void) {
     [self.window beginSheet:_draftSheet completionHandler:nil];[self refreshInteraction];
 }
 - (void)editTuplet:(id)sender {
-    (void)sender;if(![self canScoreAction:_cmd]){[self interactionError:editError(EditErrorCode::Unsupported)];return;}
+    (void)sender;if(auto error=[self scoreActionError:_cmd]){[self interactionError:*error];return;}
     _draftSnapshot=_document->snapshot();_draftTuplet=_selectedTuplet;_draftContext=_context;
     _draftMembers.clear();_memberDuration=[NSMutableArray array];_memberDots=[NSMutableArray array];
     auto stack=[FCInspectorStack stackViewWithViews:@[]];
@@ -514,7 +546,7 @@ NSURL *FCRecoveryDirectory(void) {
     [self showDraft:stack title:TextId::InteractionTuplet];
 }
 - (void)editPartWidth:(id)sender {
-    (void)sender;if(![self canScoreAction:_cmd]){[self interactionError:editError(EditErrorCode::Unsupported)];return;}
+    (void)sender;if(auto error=[self scoreActionError:_cmd]){[self interactionError:*error];return;}
     _draftSnapshot=_document->snapshot();_draftContext=_context;_draftTuplet.reset();
     _widthValue=[NSTextField textFieldWithString:[NSString stringWithFormat:@"%d",*_selectedWidth]];
     _widthValue.accessibilityLabel=FCText(TextId::InteractionWidthValue);_widthValue.identifier=@"score.width";
@@ -588,6 +620,7 @@ NSURL *FCRecoveryDirectory(void) {
     [_scoreView showMessage:FCText(TextId::LayoutBusy)];_layoutStatus.stringValue=FCText(TextId::LayoutBusy);
     _pageStatus.stringValue=@"";
     auto projection=snapshot.scoreView(_part);
+    _projection=projection?*projection:nullptr;
     if(!projection) {
         _diagnosticText=FCStringWithUTF8(projection.error().message()+"\n"+projection.error().detail);
         [_scoreView showMessage:_diagnosticText];_layoutStatus.stringValue=FCText(TextId::LayoutInvalid);return;
@@ -629,7 +662,7 @@ NSURL *FCRecoveryDirectory(void) {
 }
 - (void)selectPart:(std::uint16_t)part {
     if(_part!=part&&_document) {
-        [self cancelDraft:nil];_part=part;_context.part=part;_caret.reset();_cycleKey={};
+        [self cancelDraft:nil];_part=part;_context.part=part;_caret.reset();_cycleKey={};_scrollSelectionPending=false;
         _history->selection().clear();[self requestLayout];
     }
 }

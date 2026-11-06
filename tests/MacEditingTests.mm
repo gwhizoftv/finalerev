@@ -276,6 +276,13 @@ static fs::path interactionFixture(const fs::path& root) {
     xml.flag(*xml.record("entries","entry",{{"entnum",1}}),"tupletStart",true);
     xml.insert(*xml.child(0,"details"),"<tupletDef entnum=\"1\" inci=\"0\"><symbolicNum>3</symbolicNum><symbolicDur>512</symbolicDur><refNum>2</refNum><refDur>512</refDur><numStyle>number</numStyle></tupletDef>");
     xml.insert(*xml.child(0,"others"),"<partDef cmper=\"1\"/><instUsed cmper=\"0\" inci=\"0\"><inst>1</inst></instUsed><instUsed cmper=\"0\" inci=\"0\" part=\"1\" shared=\"false\"><inst>1</inst></instUsed><measSpec cmper=\"1\" part=\"1\" shared=\"true\"><width>900</width></measSpec>");
+    // Reuse the portable layout fixture's explicit systems/pages for range scrolling.
+    xml.insert(*xml.child(0,"others"),"<measSpec cmper=\"2\"><keySig><key>0</key></keySig><beats>4</beats><divbeat>1024</divbeat><width>500</width></measSpec>");
+    for(int page:{1,2}) {
+        auto id=std::to_string(page);
+        xml.insert(*xml.child(0,"others"),"<instUsed cmper=\""+id+"\" inci=\"0\"><inst>1</inst></instUsed><staffSystemSpec cmper=\""+id+"\"><startMeas>"+id+"</startMeas><endMeas>"+std::to_string(page+1)+"</endMeas><ssysPercent>100</ssysPercent><staffHeight>6144</staffHeight><distanceToPrev>-144</distanceToPrev></staffSystemSpec>");
+        xml.insert(*xml.child(0,"others"),"<pageSpec cmper=\""+id+"\"><height>3168</height><width>2448</width><percent>100</percent><firstSystem>"+id+"</firstSystem><margTop>-144</margTop><margLeft>144</margLeft><margBottom>144</margBottom><margRight>-144</margRight></pageSpec>");
+    }
     nlohmann::json manifest{{"format","org.finalerev.document"},{"version",1},{"title","Interaction fixture"},{"sourceKind","new"},{"highestAllocatedEntry",seed->highestAllocatedEntry()}};
     auto encoded=manifest.dump();auto bytes=integration::MusxArchive::package({{"manifest.json",{encoded.begin(),encoded.end()}},
         {"source.xml",{xml.xml().begin(),xml.xml().end()}},{"current.xml",{xml.xml().begin(),xml.xml().end()}}});
@@ -306,6 +313,31 @@ static void nativeInteractionTests(const fs::path& root,bool attended=true) {
             require(std::holds_alternative<NoteHandle>(selected)&&std::get<NoteHandle>(selected)==originalNote,"Scrolled/zoomed pointer changed musical target");
         }
         require(doc->snapshot().revision()==revision,"Pointer selection changed music");
+        // Repeated entry must retain every draft field while the preexisting
+        // musical selection stays selected, both before and after publication.
+        choose(owner,@"score.pitch",2);choose(owner,@"score.octave",5);choose(owner,@"score.alteration",1);
+        choose(owner,@"score.duration",256);choose(owner,@"score.dots",1);
+        scoreKey(owner,@"\r");scoreKey(owner,@"\r"); // no run-loop/layout wait
+        require(![owner.scoreView displayList],"Rapid-entry regression accidentally waited for layout");
+        require(take(doc->entries(c)).size()==3,"Return was dropped during pending layout");
+        waitLayout(owner,doc);scoreKey(owner,@"\r");waitLayout(owner,doc);
+        auto repeated=take(doc->entries(c));
+        require(repeated.size()==4&&std::get<NoteHandle>([owner musicalSelection])==originalNote,"Insertion changed selection or lost an entry");
+        for(std::size_t i=0;i<3;++i)require(repeated[i].notes.front().pitch==WrittenPitch{9,1}&&repeated[i].duration==WrittenDuration{256,1},
+            "Selected entry overwrote pitch/octave/alteration/duration/dot drafts");
+        scoreKey(owner,@"r");
+        require(take(doc->entries(c)).size()==5&&take(doc->entries(c))[3].rest,"Rest input was dropped during layout");
+        NSString* left=[NSString stringWithFormat:@"%C",unichar(NSLeftArrowFunctionKey)];
+        scoreKey(owner,left);scoreKey(owner,@"\177",NSEventModifierFlagShift);
+        require(take(doc->entries(c)).size()==4,"Navigation or Delete was dropped during layout");
+        for(int i=0;i<5;++i)[owner undo:nil];waitLayout(owner,doc);
+        require(take(doc->entries(c)).size()==1&&std::get<NoteHandle>([owner musicalSelection])==originalNote,"Rapid-entry Undo did not restore original selection");
+        scoreKey(owner,@"\033");scoreKey(owner,@"\177");
+        auto feedback=(NSTextField*)control(owner.window.contentView,@"score.feedback");
+        require([feedback.stringValue isEqualToString:FCText(localization::TextId::InteractionSelection)],"Empty Delete misreported a read-only score");
+        [owner.scoreView selectAll:nil];scoreKey(owner,@"\177");
+        require([feedback.stringValue isEqualToString:FCText(localization::TextId::InteractionSelection)],"Range Delete misreported a read-only score");
+        pointer(owner,head(owner,originalNote));
         choose(owner,@"score.pitch",2);scoreKey(owner,@"\r",NSEventModifierFlagShift);waitLayout(owner,doc);
         require(take(doc->entries(c))[0].notes.size()==2,"Shift-Return did not add a chord member");
         pointer(owner,head(owner,originalNote));choose(owner,@"score.pitch",3);button(owner,@"applyPitch:");waitLayout(owner,doc);
@@ -337,6 +369,26 @@ static void nativeInteractionTests(const fs::path& root,bool attended=true) {
     auto doc=MusicDocument::open(interactionFixture(root));
     MusicWindowController* owner=[[MusicWindowController alloc] initWithDocument:doc recoveryDirectory:url(root/"interaction-recovery")];
     [owner showWindow:nil];[owner.window makeKeyAndOrderFront:nil];waitLayout(owner,doc);
+    auto list=[owner.scoreView displayList];require(list->pages.size()==2,"Range fixture needs two pages");
+    choose(owner,@"score.layer",2);
+    auto unchanged=doc->snapshot().currentXml();auto revision=doc->snapshot().revision();auto allocated=doc->highestAllocatedEntry();
+    NSString* right=[NSString stringWithFormat:@"%C",unichar(NSRightArrowFunctionKey)];
+    NSString* left=[NSString stringWithFormat:@"%C",unichar(NSLeftArrowFunctionKey)];
+    auto checkFocus=[&](int measure) {
+        auto value=[owner musicalSelection];auto range=std::get_if<editing::MusicalRange>(&value);
+        require(range&&range->anchor.measure==1&&range->focus.measure==measure&&range->layerMask==2&&range->voiceMask==1,"Range extension changed anchor or masks");
+        auto regions=layout::HitTesting::highlights(*[owner.scoreView displayList],std::vector<MusicalContext>{{0,1,std::int16_t(measure),2,1}});
+        require(!regions.empty(),"Missing range focus geometry");
+        const auto& region=regions.front();
+        auto point=[owner.scoreView viewPoint:{region.bounds.x+region.bounds.width/2,region.bounds.y+region.bounds.height/2} page:region.page];
+        require(NSPointInRect(point,owner.scoreView.visibleRect),"Range scrolled the anchor instead of the focus");
+    };
+    scoreKey(owner,right,NSEventModifierFlagShift);checkFocus(2);
+    scoreKey(owner,left,NSEventModifierFlagShift);checkFocus(1);
+    require(doc->snapshot().currentXml()==unchanged&&doc->snapshot().revision()==revision&&doc->highestAllocatedEntry()==allocated,"Range navigation mutated music or allocation");
+    // Navigation during relayout must reveal its focus once fresh geometry arrives.
+    scoreKey(owner,@"r");scoreKey(owner,right,NSEventModifierFlagShift);waitLayout(owner,doc);checkFocus(2);
+    [owner undo:nil];waitLayout(owner,doc);choose(owner,@"score.layer",1);
     auto note=take(doc->entries(c)).front().notes.front().handle;pointer(owner,head(owner,note));
     auto original=doc->snapshot().currentXml();button(owner,@"editTuplet:");
     require(owner.window.attachedSheet,"Tuplet did not open a draft sheet");button(owner,@"score.draft.cancel",true);
@@ -464,7 +516,7 @@ static int interactionEvidence(const fs::path& input,const fs::path& output) {
             {"matches",{"full measure 2 staff 1 layer 2 entry 453, note IDs 1/2 and C4/E4 insertion/chord/delete", "tuplet 352/354 duration redistribution and 3:3; following entry 355 at 1/2", "part 1 measure 1 explicit width 132"}},
             {"limit","Compared with recorded independent Finale assertions; prior temporary Finale files are absent, so no fresh raw-byte or live Finale comparison is claimed."}};
         report["sourceUnchanged"]=true;report["newLocalizedControls"]={"en","es","it"};
-        report["checks"]={"New pointer/keyboard/control editing", "zoom/scroll target identity", "tuplet duration group and ratio", "Cancel", "stale draft rejection", "explicit part width", "field editor undo", "Open edit/undo/redo/native save/reopen", "native IDs and allocator", "original bytes"};
+        report["checks"]={"New pointer/keyboard/control editing", "rapid Return/rest/navigation/Delete during relayout", "persistent pitch/octave/alteration/duration/dot drafts", "localized empty/range selection rejection", "two-page focus scrolling and reversal with masks, including pending layout", "zoom/scroll target identity", "tuplet duration group and ratio", "Cancel", "stale draft rejection", "explicit part width", "field editor undo", "Open edit/undo/redo/native save/reopen", "native IDs and allocator", "original bytes"};
         std::ofstream(output/"interaction.json")<<report.dump(2)<<'\n';return 0;
     } catch(const std::exception& error) {
         report["status"]="failed";report["error"]=error.what();std::ofstream(output/"interaction.json")<<report.dump(2)<<'\n';throw;

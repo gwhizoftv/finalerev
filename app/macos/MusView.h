@@ -11,7 +11,7 @@
 @interface MusView : NSView
 @property(nonatomic,weak) id<FCMusInteraction> interactionDelegate;
 - (void)overlays:(std::vector<finalerev::layout::Region>)regions caret:(std::optional<finalerev::layout::InsertionBoundary>)caret;
-- (void)scrollSelection;
+- (void)scrollRegion:(const finalerev::layout::Region&)region;
 @property(nonatomic) double zoom;
 - (void)display:(std::shared_ptr<const finalerev::layout::DisplayList>)list fonts:(std::shared_ptr<finalerev::layout::CoreTextFontMetrics>)fonts;
 - (void)showMessage:(NSString*)message;

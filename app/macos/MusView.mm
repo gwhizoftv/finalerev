@@ -61,9 +61,9 @@ using namespace finalerev::layout;
 - (void)overlays:(std::vector<Region>)regions caret:(std::optional<InsertionBoundary>)caret {
     _overlays=std::move(regions);_caret=caret;self.needsDisplay=YES;
 }
-- (void)scrollSelection {
-    if(_overlays.empty())return;
-    const auto& r=_overlays.front();NSPoint p=[self viewPoint:{r.bounds.x,r.bounds.y} page:r.page];
+- (void)scrollRegion:(const Region&)r {
+    if(!_list||r.page>=_list->pages.size())return;
+    NSPoint p=[self viewPoint:{r.bounds.x,r.bounds.y} page:r.page];
     [self scrollRectToVisible:NSMakeRect(p.x-16,p.y-16,r.bounds.width*_zoom/4+32,r.bounds.height*_zoom/4+32)];
 }
 - (void)sendPointer:(NSEvent*)event dragging:(BOOL)dragging {

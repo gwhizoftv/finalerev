@@ -23,7 +23,7 @@ All musical operations also have labeled buttons and Edit menu actions.
 | Shift-click or drag | Extend a staff/measure rectangle from the anchor, in either direction. |
 | Left / Right | Previous / next entry, crossing measures; empty measures remain reachable. |
 | Up / Down | Adjacent staff in the active part's order, nearest onset. |
-| Shift + arrow | Extend the anchored staff/measure selection without widening its masks. |
+| Shift + arrow | Extend the anchored staff/measure selection without widening its masks; reveal the moved focus across systems/pages. |
 | Option-Up / Option-Down | Cycle individual chord members. |
 | Escape | Cancel a sheet, or clear the score selection and caret. |
 | Command-A | Select the current part's staff/measure rectangle in the active layer. |
@@ -47,6 +47,14 @@ rhythm from a pixel location. The core's within-measure ripple and overflow rule
 remain authoritative. Successful insertion advances the disposable caret without
 replacing the history's musical selection snapshot; failure and no-op do not.
 Deleting the last chord note converts the same entry to a floating rest.
+
+Keyboard entry, deletion and navigation use the current document snapshot even
+while layout is pending. Pointer targeting and overlays wait for matching fresh
+geometry; a pending navigation reveals its focus when that geometry arrives.
+Draft pitch, octave, alteration, duration and dots persist across edits while the
+same target remains selected. Selecting a different target loads its values.
+Delete on an empty selection or range asks for a selection instead of reporting
+that the score is read-only.
 
 ## Tuplets and linked parts
 
