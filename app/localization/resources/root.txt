@@ -1,5 +1,52 @@
 // UTF-8 ICU resources. Keep every message key in every shipped language.
 root {
+    InteractionTitle { "Score editing" }
+    InteractionStaff { "Staff" }
+    InteractionStaffNumber { "Staff {0}" }
+    InteractionMeasure { "Measure" }
+    InteractionLayer { "Layer" }
+    InteractionVoice { "Voice 1" }
+    InteractionBoundary { "Insertion boundary" }
+    InteractionAt { "Onset {0}/{1}" }
+    InteractionPitch { "Pitch letter" }
+    InteractionOctave { "Octave" }
+    InteractionAlteration { "Alteration" }
+    InteractionDuration { "Duration" }
+    InteractionDots { "Dots" }
+    InteractionInsertNote { "Insert Note" }
+    InteractionInsertRest { "Insert Rest" }
+    InteractionAddNote { "Add Chord Note" }
+    InteractionDeleteNote { "Delete Note" }
+    InteractionDeleteEntry { "Delete Entry" }
+    InteractionSelectEntry { "Select Entry" }
+    InteractionApplyPitch { "Apply Pitch" }
+    InteractionApplyDuration { "Apply Duration" }
+    InteractionTuplet { "Edit Tuplet…" }
+    InteractionWidth { "Part Width…" }
+    InteractionWidthValue { "Measure width (EVPU)" }
+    InteractionApply { "Apply" }
+    InteractionSymbolicCount { "Written note count" }
+    InteractionReferenceCount { "Reference note count" }
+    InteractionSymbolicDuration { "Written unit" }
+    InteractionReferenceDuration { "Reference unit" }
+    InteractionMember { "Member {0}" }
+    InteractionContext { "{0}; measure {1}, layer {2}, voice 1" }
+    InteractionSelection { "Select a note, entry or measure to edit." }
+    InteractionPitchValue { "{0}{1}, alteration {2}" }
+    InteractionRest { "Rest" }
+    InteractionSelectedValue { "{0}; {1}, dots {2}" }
+    InteractionReadOnly { "Editing requires a supported score context in voice 1; part pitch and legacy edits are unavailable." }
+    InteractionDoubleWhole { "Double whole" }
+    InteractionWhole { "Whole" }
+    InteractionHalf { "Half" }
+    InteractionQuarter { "Quarter" }
+    InteractionEighth { "Eighth" }
+    InteractionSixteenth { "Sixteenth" }
+    InteractionThirtySecond { "Thirty-second" }
+    InteractionSixtyFourth { "Sixty-fourth" }
+    Interaction128th { "128th" }
+    Interaction256th { "256th" }
+
     MenuPrint { "Print…" }
     MenuPageSetup { "Page Setup…" }
     PrintSettings { "Score output" }

@@ -185,13 +185,18 @@ std::vector<std::pair<EntryId, NoteId>> Model::noteIdentities() const {
     });
     return result;
 }
+namespace {
+void validateContext(const std::shared_ptr<musx::dom::Document>& document,MusicalContext c) {
+    if (c.layer < 1 || c.layer > 4 || c.voice < 1 || c.voice > 2 || c.staff <= 0 || c.measure <= 0 ||
+        (c.part && !document->getOthers()->get<others::PartDefinition>(SCORE_PARTID,c.part)) ||
+        !document->getOthers()->get<others::Staff>(c.part, c.staff) ||
+        !document->getOthers()->get<others::Measure>(c.part, c.measure))
+        throw std::invalid_argument("Absent musical context");
+}
+}
 std::vector<EntryView> Model::entries(MusicalContext c) const {
     std::lock_guard lock(musxLogMutex());
-    if (c.layer < 1 || c.layer > 4 || c.voice < 1 || c.voice > 2 || c.staff <= 0 || c.measure <= 0 ||
-        (c.part && !document_->getOthers()->get<others::PartDefinition>(SCORE_PARTID,c.part)) ||
-        !document_->getOthers()->get<others::Staff>(c.part, c.staff) ||
-        !document_->getOthers()->get<others::Measure>(c.part, c.measure))
-        throw std::invalid_argument("Absent musical context");
+    validateContext(document_,c);
     std::vector<EntryView> result;
     details::GFrameHoldContext context(document_, c.part, c.staff, c.measure);
     if (!context) return result;
@@ -267,12 +272,8 @@ std::pair<int, int> Model::nativePitch(MusicalContext c, Rational onset, Written
     }
     throw std::invalid_argument("Written pitch is not representable");
 }
-void Model::validateTiming(MusicalContext c) const {
-    std::lock_guard lock(musxLogMutex());
-    details::GFrameHoldContext context(document_, c.part, c.staff, c.measure);
-    if (!context) return;
-    auto frame = context.createEntryFrame(static_cast<LayerIndex>(c.layer - 1));
-    if (!frame) return;
+namespace {
+template<class Frame> void validateFrame(const Frame& frame) {
     for (const auto& e : frame->getEntries()) {
         if (e->getEntry()->voice2 || e->getEntry()->v2Launch || e->getEntry()->graceNote ||
             e->actualDuration <= 0 || e->actualDuration != e->untruncatedActualDuration ||
@@ -281,12 +282,48 @@ void Model::validateTiming(MusicalContext c) const {
     }
     for (std::size_t i = 0; i < frame->tupletInfo.size(); ++i) {
         const auto& t = frame->tupletInfo[i];
-        if (t.endIndex >= frame->getEntries().size() || t.endDura - t.startDura != t.tuplet->calcReferenceDuration())
+        if (t.startIndex > t.endIndex || t.voice2 || t.endIndex >= frame->getEntries().size() || t.endDura - t.startDura != t.tuplet->calcReferenceDuration())
             throw std::invalid_argument("Incomplete tuplet");
         for (std::size_t j = 0; j < i; ++j)
             if (t.startIndex <= frame->tupletInfo[j].endIndex && frame->tupletInfo[j].startIndex <= t.endIndex)
                 throw std::invalid_argument("Nested or overlapping tuplets are unsupported");
     }
+}
+}
+void Model::validateTiming(MusicalContext c) const {
+    std::lock_guard lock(musxLogMutex());
+    details::GFrameHoldContext context(document_, c.part, c.staff, c.measure);
+    if (!context) return;
+    auto frame = context.createEntryFrame(static_cast<LayerIndex>(c.layer - 1));
+    if (!frame) return;
+    validateFrame(frame);
+}
+
+std::vector<TupletView> Model::tuplets(MusicalContext c) const {
+    std::lock_guard lock(musxLogMutex());
+    validateContext(document_,c);
+    if (c.voice != 1) throw std::invalid_argument("Tuplet inspection requires voice 1");
+    std::vector<TupletView> result;
+    details::GFrameHoldContext context(document_,c.part,c.staff,c.measure);
+    if (!context) return result;
+    auto frame=context.createEntryFrame(static_cast<LayerIndex>(c.layer-1));
+    if (!frame) return result;
+    validateFrame(frame);
+    for (const auto& t:frame->tupletInfo) {
+        if (t.voice2 || t.startIndex>t.endIndex) throw std::invalid_argument("Unsupported tuplet span");
+        const auto& def=*t.tuplet;
+        auto symbolic=calcDurationInfoFromEdu(def.displayDuration);
+        auto reference=calcDurationInfoFromEdu(def.referenceDuration);
+        TupletView view;
+        view.context=c; view.incident=def.getInci().value_or(0);
+        view.symbolicCount=def.displayNumber;view.referenceCount=def.referenceNumber;
+        view.symbolic={static_cast<std::uint32_t>(symbolic.first),symbolic.second};
+        view.reference={static_cast<std::uint32_t>(reference.first),reference.second};
+        for (auto i=t.startIndex;i<=t.endIndex;++i)
+            view.members.push_back({{},c,frame->getEntries()[i]->getEntry()->getEntryNumber()});
+        result.push_back(std::move(view));
+    }
+    return result;
 }
 
 namespace {

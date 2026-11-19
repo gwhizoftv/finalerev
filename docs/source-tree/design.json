@@ -218,7 +218,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Portable session, immutable snapshots, copied musical/attachment values, stable handles, capabilities, subscriptions and saved/allocator state.",
+      "responsibility": "Document sessions, immutable musical values and snapshots, with read-only simple-tuplet membership/ratio and explicit linked-part width inspection.",
       "finaleRefs": [
         "finale:range:063:MusicDocument.mm"
       ],
@@ -240,7 +240,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Open/New/native reopen, immutable state ownership, monotonic identity initialization, capability checks and notifications.",
+      "responsibility": "Document/session lifetime, persistent native identities and snapshot queries including token-bound tuplets and explicit part widths.",
       "finaleRefs": [
         "finale:range:063:MusicDocument.mm"
       ],
@@ -298,7 +298,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "adapter",
-      "responsibility": "Internal immutable Model and import/reconstruction interfaces, contextual pitch/timing and pinned-schema ownership checks.",
+      "responsibility": "Internal musxdom import, timing and contextual tuplet inspection declarations; no mutable UI-facing model.",
       "finaleRefs": [
         "finale:range:553:MarkupFileRead.cpp"
       ],
@@ -319,7 +319,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "adapter",
-      "responsibility": "Pinned parser/factory/legacy import, copied entry/attachment values, written-pitch conversion, rational timing and musical staff order; serialized logger capture.",
+      "responsibility": "Import/reconstruct through pinned musxdom, serialize logger use and extract complete simple-tuplet identities independent of engraving coverage.",
       "finaleRefs": [
         "finale:range:553:MarkupFileRead.cpp"
       ],
@@ -572,7 +572,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Value selection of entries/notes or anchored musical ranges with part, layer and voice masks.",
+      "responsibility": "Authoritative selection values, range-context queries and portable musical navigation.",
       "finaleRefs": [
         "finale:range:459:SELECTRO.CPP",
         "finale:range:566:XSELGRP.CPP"
@@ -593,7 +593,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Validated selection, backwards range extension in musical staff order and deletion/undo restoration.",
+      "responsibility": "Validated selection, navigation in score/part staff order, exact onset comparisons and explicit range masks; no musical mutation.",
       "finaleRefs": [
         "finale:range:459:SELECTRO.CPP",
         "finale:range:566:XSELGRP.CPP"
@@ -769,7 +769,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Notation placement implementation.",
+      "responsibility": "Bounded notation geometry and legal insertion boundaries using shared onset columns and staff transforms.",
       "finaleRefs": [
         "finale:range:410:DRAWSTAV.CPP"
       ],
@@ -787,7 +787,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Portable positioned glyphs, lines, curves and text runs in page coordinates; the only thing platform drawing consumes.",
+      "responsibility": "Immutable page drawing, source identities, insertion-boundary metadata and full publication keys.",
       "finaleRefs": [
         "finale:range:460:PLROTS.CPP"
       ],
@@ -802,10 +802,10 @@
     {
       "path": "app/layout/HitTesting.h",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Hit regions from layout output back to musx identities for selection.",
+      "responsibility": "Value-only current-key hit targets, insertion boundaries and overlay geometry, independent of native UI and editing state.",
       "finaleRefs": [
         "finale:range:318:eregion.cpp"
       ],
@@ -814,16 +814,16 @@
       "dependsOn": [
         "app/layout/DisplayList.h"
       ],
-      "confidence": "low",
+      "confidence": "high",
       "questions": []
     },
     {
       "path": "app/layout/HitTesting.cpp",
       "target": "finalerev-layout",
-      "status": "proposed",
+      "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Hit-testing implementation.",
+      "responsibility": "Deterministic active-layer notehead/rest/stem hit ranking, live identity validation, measure-edge rules and boundary queries.",
       "finaleRefs": [
         "finale:range:318:eregion.cpp"
       ],
@@ -832,7 +832,7 @@
       "dependsOn": [
         "app/layout/HitTesting.h"
       ],
-      "confidence": "low",
+      "confidence": "high",
       "questions": []
     },
     {
@@ -1214,7 +1214,7 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Score window controller interface and the shared UTF-8 and catalog-text conversions to NSString.",
+      "responsibility": "Score window interaction/save/print actions and narrow read-only selection access for acceptance tests.",
       "finaleRefs": [
         "finale:range:013:MusicWindowController.mm"
       ],
@@ -1238,7 +1238,7 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Owns session/history/save/recovery, score/part controls and diagnostics, and generation-guarded serial asynchronous layout publication.",
+      "responsibility": "Per-window history, inspectors and value-only drafts; factory dispatch, atomic tuplet Apply, cached inspection and guarded asynchronous layout publication.",
       "finaleRefs": [
         "finale:range:013:MusicWindowController.mm"
       ],
@@ -1320,7 +1320,7 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Localized native menus with standard nil-target Save/Save As/Undo/Redo responder actions.",
+      "responsibility": "Localized document/edit menus with responder-chain score actions and standard text editing shortcuts.",
       "finaleRefs": [
         "finale:range:055:MenuUtilities.cpp"
       ],
@@ -1340,7 +1340,7 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Read-only AppKit score view, displayed output and invertible page/view transforms; interactive editing remains Stage 5B.",
+      "responsibility": "Score view interface, weak interaction delegate and disposable selection/caret overlay presentation.",
       "finaleRefs": [
         "finale:range:027:MusView.mm"
       ],
@@ -1360,7 +1360,7 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Draws immutable physical-page commands with the exact measured Core Text fonts, culls by ink, and implements view-only scrolling/zoom/fit transforms.",
+      "responsibility": "Native coordinate/input translation, score drawing and nonprinting selection/caret overlays.",
       "finaleRefs": [
         "finale:range:027:MusView.mm",
         "finale:range:066:HardwareRoutines.mm"
@@ -1807,7 +1807,7 @@
       "status": "existing",
       "platform": "portable",
       "implementation": "app",
-      "responsibility": "Portable import/localization/export/editing regressions, fault injection and an opt-in production mutation/writer gate using controlled external copies.",
+      "responsibility": "Portable document/editing/export/layout regression groups including navigation, stale hit keys, tuplets and legal insertion boundaries.",
       "finaleRefs": [],
       "dependencyRefs": [],
       "entryPoints": [
@@ -1963,7 +1963,7 @@
       "status": "existing",
       "platform": "macos",
       "implementation": "app",
-      "responsibility": "Opt-in attended AppKit acceptance: two document histories, localized responder/text/field-editor actions, close/Save Cancel, autosave/recovery and termination.",
+      "responsibility": "Opt-in native pointer/keyboard/control, save/reopen, text undo, printing and localized interaction acceptance with external evidence modes.",
       "finaleRefs": [],
       "dependencyRefs": [],
       "entryPoints": [],
@@ -2638,6 +2638,22 @@
       ],
       "change": "implemented for Stage 5C native score printing and PDF in issue 70",
       "stage": 0
+    },
+    {
+      "path": "app/layout/HitTesting.h",
+      "proposed": [
+        "app/layout/HitTesting.h"
+      ],
+      "change": "implemented for Stage 5B portable score interaction in issue 69",
+      "stage": 0
+    },
+    {
+      "path": "app/layout/HitTesting.cpp",
+      "proposed": [
+        "app/layout/HitTesting.cpp"
+      ],
+      "change": "implemented for Stage 5B portable score interaction in issue 69",
+      "stage": 0
     }
   ],
   "migration": [
@@ -2664,7 +2680,7 @@
     {
       "stage": 5,
       "kind": "new implementation",
-      "summary": "5A: current-model portable layout, exact-font macOS score/part view and explicit diagnostics (issue 68; acceptance in LAYOUT.md). 5B: interactive editing UI remains proposed. 5C: native printing/PDF implemented in issue 70; PRINTING.md records support and acceptance limits."
+      "summary": "5A: current-model portable layout, exact-font macOS score/part view and explicit diagnostics (issue 68; acceptance in LAYOUT.md). 5B: portable hit testing/navigation and native editing controls implemented in issue 69; INTERACTION.md records gestures and acceptance limits. 5C: native printing/PDF implemented in issue 70; PRINTING.md records support and acceptance limits."
     },
     {
       "stage": 6,

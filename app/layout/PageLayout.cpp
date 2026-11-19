@@ -61,7 +61,7 @@ ShapedText Build::shape(const std::string& text, double size) {
     return std::move(*shaped);
 }
 void Build::add(Drawing drawing, Rect ink, Source source) {
-    if (out.primitives.size() >= std::min<std::size_t>(options.maxPrimitives,2000000)) throw Stop{false,"primitives"};
+    if (out.primitives.size()+out.insertions.size() >= std::min<std::size_t>(options.maxPrimitives,2000000)) throw Stop{false,"primitives"};
     if (!ink.valid() || std::abs(ink.x)+std::abs(ink.y)+ink.width+ink.height > 1e8 || page >= out.pages.size())
         throw Stop{false,"geometry"};
     out.primitives.push_back({page,ink,out.pages[page].bounds,source,std::move(drawing)});
@@ -105,6 +105,8 @@ void Build::marker(Point p, MusicalContext c) { text("!",p,36,{SourceKind::Diagn
 
 std::shared_ptr<const DisplayList> PageLayout::build(const ScoreView& view, FontMetrics& fonts, const LayoutOptions& options) {
     detail::Build b{{},fonts,options,{},options.clock()};
+    b.out.editable=!view.legacy;
+    b.out.pickPadding=options.pickPadding;
     b.out.key={view.token,view.revision,options.generation,view.part,1,options.fingerprint(),fonts.fingerprint()};
     try {
         if (view.measures.empty() || view.measures.size()>10000 || view.staves.empty() || view.staves.size()>256 ||
@@ -174,10 +176,10 @@ std::shared_ptr<const DisplayList> PageLayout::build(const ScoreView& view, Font
     } catch(const detail::Stop& e) {
         if (!e.cancelled) b.diagnostic(TextId::LayoutLimit,e.reason);
         b.out.outcome=e.cancelled?Outcome::Cancelled:Outcome::Failed;
-        b.out.pages.clear(); b.out.primitives.clear();b.out.hits.clear();b.out.regions.clear();
+        b.out.pages.clear(); b.out.primitives.clear();b.out.hits.clear();b.out.regions.clear();b.out.insertions.clear();
     } catch(const std::exception& e) {
         b.diagnostic(TextId::LayoutInvalid,e.what()); b.out.outcome=Outcome::Failed;
-        b.out.pages.clear();b.out.primitives.clear();b.out.hits.clear();b.out.regions.clear();
+        b.out.pages.clear();b.out.primitives.clear();b.out.hits.clear();b.out.regions.clear();b.out.insertions.clear();
     }
     b.out.key.fonts=fonts.fingerprint();
     return std::make_shared<const DisplayList>(std::move(b.out));

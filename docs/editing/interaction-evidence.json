@@ -1,0 +1,553 @@
+{
+  "schemaVersion": 1,
+  "issue": 69,
+  "generatedAt": "2026-11-06T01:08:26.781525+00:00",
+  "implementationPin": {
+    "source": ".signals/issue-69/implementation-ready-codex.json",
+    "field": "implementationCommitSha",
+    "reason": "Retained baseline product evidence; the revised product pin is identified by revisionRound1.implementationPin.",
+    "commit": "adaad8841e90d019af385ea3fe747b42d981a291"
+  },
+  "actionId": "a29b1c83-c709-45bf-a59a-b742edb23c1d",
+  "actionSha256": "374450214b840ed9451d4f0a7555f9a594887f7418baefd3c484bfbf6a695dd7",
+  "scopeHash": "d8bef10960b779d2702e78bcdd20a802d62c3fccae4d1f23c4f10c126b8ab461",
+  "selectedPlan": {
+    "commit": "d6d58757a7085cf2d58cc33badc2983309b24da7",
+    "path": ".plans/issue-69/plan.md"
+  },
+  "environment": {
+    "system": "macOS 26.4.1 (25E253)",
+    "architecture": "arm64",
+    "compiler": "Apple clang 21.0.0 (clang-2100.1.1.101)",
+    "configuration": "Debug; FINALEREV_APPKIT_EDITING_TESTS=ON for desktop checks, restored to default OFF afterward"
+  },
+  "source": {
+    "path": "/Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx",
+    "sha256": "b97e60a585ffbb7f1e649d482dbbb0ba676aad65b0d2ec9ef9c9c96984aff5e7",
+    "provenance": "Existing authorized controlled Finale-authored I12 tuplet input, retained from issue 46. Score contents and generated native packages remain outside Git."
+  },
+  "dependencyLock": {
+    "path": "cmake/dependencies.json",
+    "sha256": "994cea35162dc579054b849eea8c3dae766e33615384f27f499b3400019da28d"
+  },
+  "dependencyPins": [
+    {
+      "id": "denigma",
+      "commit": "d76250e70c67a70a356182837f7e22b81b4f8deb"
+    },
+    {
+      "id": "musx",
+      "commit": "cfbc896e3375dda487266a43001b9a0a2c370bde"
+    },
+    {
+      "id": "finale_mus_reader",
+      "commit": "f4b1a33c668ca76cb9b3bd58cbbf9f5ff3eba167"
+    },
+    {
+      "id": "mnxdom",
+      "commit": "e21521f6802d4f801bac75e5a7c2daef714bf846"
+    },
+    {
+      "id": "smufl_mapping",
+      "commit": "0d40955ab3d7acf7b171026d7fc15befd6d5b830"
+    },
+    {
+      "id": "mx",
+      "commit": "0d3dba28a188c3273c24d52f1b15f7b63bcca765"
+    },
+    {
+      "id": "json_schema_validator",
+      "commit": "c780404a84dd9ba978ba26bc58d17cb43fa7bc80"
+    },
+    {
+      "id": "pugixml",
+      "sha256": "655ade57fa703fb421c2eb9a0113b5064bddb145d415dd1f88c79353d90d511a"
+    },
+    {
+      "id": "nlohmann_json",
+      "sha256": "42f6e95cad6ec532fd372391373363b62a14af6d771056dbfc86160e6dfff7aa"
+    },
+    {
+      "id": "zlib",
+      "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23"
+    },
+    {
+      "id": "freetype",
+      "sha256": "32427e8c471ac095853212a37aef816c60b42052d4d9e48230bab3bdf2936ccc"
+    },
+    {
+      "id": "icu",
+      "sha256": "06fa63ecb521048f8082f12ad988f6b678d90cbd88aafce24cbc94902b191d99"
+    }
+  ],
+  "sourceFileHashes": {
+    "app/document/MusicDocument.cpp": "bff7aefe0e225b83fe4d3a45e3939b80ce55b4ab85d51b72fe3a221c3c70bdec",
+    "app/document/MusicDocument.h": "8b5f23e5d25becaae2eeb0c618c0a0091ccda61d354b4fdd1956654bee124d65",
+    "app/document/import/MusxImport.cpp": "4fd57048d746298d0a324aaaadf1b13b97b16780c1c43b6be88d55b693d8cb16",
+    "app/document/import/MusxImport.h": "afa0fd91dd6637053a391375e524f0d96c15de4174208ba3bb29be00a68d33d0",
+    "app/editing/Selection.cpp": "bca5496f357cf821971562f12b9067d6878863874670c19b380eddeee5a4a1ca",
+    "app/editing/Selection.h": "68c65ac26f040cb848adc528b14027eb6ae3889a40a31e2b20c2e5d406e15a3b",
+    "app/layout/CMakeLists.txt": "8c9b5e6692c1374914a404604c61777d9bb45c0d6341ffee356ddd3fe577d80a",
+    "app/layout/DisplayList.h": "6de9734f1bb0cfeb8fd86fb1dde8e04d129259c90987a7e39370b90ffd8a2c1c",
+    "app/layout/HitTesting.cpp": "15e2182de9ad557555b7fa610be2bc3cbd0bf6f2881cb71b401c58ea2658aafc",
+    "app/layout/HitTesting.h": "8d10cc3e844edf1fbcc8ed348baa375110c0ec0cb2c28acecdc34f6e5652fa17",
+    "app/layout/NotationLayout.cpp": "9cd10d2db3c35e792f6a5d325103291e8d72082b274fd2baa57cd1101c3fe40b",
+    "app/layout/PageLayout.cpp": "f42d389c6ae5c5c81da83fd0162e7c031531eefae0da7520ca528d1bbfe1e8f7",
+    "app/localization/Localization.h": "00d1cec9663fe27d1c54db09b57577d0fffbe14ae661c870fc45c2623382e827",
+    "app/localization/resources/es.txt": "e1c9e3cf4e29b47d858a0a6291efc54e8f6042940d7c39ccf693b37076ce485b",
+    "app/localization/resources/it.txt": "3a4a924861097318b6c00caec4132c22f51aaa6ded8b90852ddf75e12669e503",
+    "app/localization/resources/root.txt": "121e28360084eb2eeb314e1c720a6084ef2d2fa276db5239d3d01607b0ba6432",
+    "app/macos/ApplicationMenus.mm": "d976fe16c3fd9996647020b527c8a5e80120b9867fecf52f4eaecffbd3f30329",
+    "app/macos/MusView.h": "040ad31fd01cdcb76c29c8177f5d951d82037e308754d1ba13b202bb3ee7462e",
+    "app/macos/MusView.mm": "aa9908ddc33d891d1e4e4b9a21feacd131fef61f8a3c1609154b8d3cfa420606",
+    "app/macos/MusicWindowController.h": "d6cbe86af014bd171838e3b2e043da1d8b19ed70e5c438417544f22336486f6d",
+    "app/macos/MusicWindowController.mm": "8dc76dc8c6384be16796846fa243bbb1c27180cc92f1ff7848e8cd6f9485b300",
+    "tests/MacEditingTests.mm": "25fe9339c3ebc3b57f4bf90a81a459be28cb034e1b268de86e15c80889414f16",
+    "tests/MusicDocumentTests.cpp": "a03d3fa3043133d19b6ae3949a78fcb6e27daa8b6e2d2896f9cfe7186be5c83d"
+  },
+  "fonts": [
+    {
+      "postScript": "Bravura",
+      "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+      "version": "Version 1.450"
+    },
+    {
+      "postScript": "Helvetica",
+      "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+      "version": "17.0d1e1"
+    }
+  ],
+  "checks": [
+    {
+      "command": "cmake --preset debug -DFINALEREV_APPKIT_EDITING_TESTS=ON",
+      "result": "passed"
+    },
+    {
+      "command": "cmake --build --preset debug --target finalerev-document-tests finalerev-macos-ui finalerev-mac-editing-tests Fluidic",
+      "result": "passed; targets built during development"
+    },
+    {
+      "command": "ctest --test-dir build/debug --output-on-failure --no-tests=error -R '^(document-core|document-export|editing-core|layout-core)$'",
+      "result": "4/4 passed",
+      "log": {
+        "path": "/private/tmp/issue69-codex-portable.log",
+        "sha256": "435ca99b83771216544aa8dd580661344997adca7af3124950dfdcb35a167f7b"
+      }
+    },
+    {
+      "command": "ctest --test-dir build/debug --output-on-failure --no-tests=error -R '^(editing-core|layout-core)$'",
+      "result": "2/2 passed after final coincident-target tests and context validation",
+      "log": {
+        "path": "/private/tmp/issue69-codex-portable-final.log",
+        "sha256": "9733675b16b0849bb704e9891ca88b82f7703b786599436642d178699d266f4f"
+      }
+    },
+    {
+      "command": "python3 scripts/app-dependencies.py verify",
+      "result": "passed"
+    },
+    {
+      "command": "python3 scripts/source_tree.py --write",
+      "result": "passed; 644 Finale records, 8256 dependency inventory entries"
+    },
+    {
+      "command": "python3 scripts/source_tree.py --structure-only",
+      "result": "passed"
+    },
+    {
+      "command": "build/debug/app/macos/finalerev-mac-editing-tests --interaction-evidence /Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx /private/tmp/issue69-codex-interaction-04",
+      "result": "passed",
+      "report": {
+        "path": "/private/tmp/issue69-codex-interaction-04/interaction.json",
+        "sha256": "a6fbf0e96d623e466ded56ac721f0caa5606193e95ced41b02eb30a58b5d33ed"
+      },
+      "eventDelivery": "Production NSResponder mouse/key events and NSControl actions; global application activation and menu focus require separate attended mac-editing acceptance."
+    },
+    {
+      "command": "ctest --test-dir build/debug --output-on-failure -R ^mac-editing$",
+      "result": "not passed in tool-launched desktop environment: NSApp remained inactive and the window could not become key. Strict activation requirement remains in the attended test; evidence mode does not substitute for it."
+    },
+    {
+      "command": "cmake --preset debug -DFINALEREV_APPKIT_EDITING_TESTS=OFF",
+      "result": "passed; restored the normal headless profile after opt-in desktop checks"
+    }
+  ],
+  "interactionRun": {
+    "attendedFocus": "not tested by this mode",
+    "checks": [
+      "New pointer/keyboard/control editing",
+      "zoom/scroll target identity",
+      "tuplet duration group and ratio",
+      "Cancel",
+      "stale draft rejection",
+      "explicit part width",
+      "field editor undo",
+      "Open edit/undo/redo/native save/reopen",
+      "native IDs and allocator",
+      "original bytes"
+    ],
+    "duration": {
+      "baseEdu": 512,
+      "dots": 1
+    },
+    "entryId": 453,
+    "eventDelivery": "Production NSResponder mouse/key events and NSControl actions; global application activation and menu focus require separate attended mac-editing acceptance.",
+    "fonts": [
+      {
+        "postScript": "Bravura",
+        "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+        "version": "Version 1.450"
+      },
+      {
+        "postScript": "Helvetica",
+        "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+        "version": "17.0d1e1"
+      }
+    ],
+    "highestAllocatedEntry": 453,
+    "input": "/Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx",
+    "newLocalizedControls": [
+      "en",
+      "es",
+      "it"
+    ],
+    "notes": [
+      {
+        "alteration": 1,
+        "diatonicFromMiddleC": 1,
+        "id": 1
+      },
+      {
+        "alteration": 0,
+        "diatonicFromMiddleC": 2,
+        "id": 2
+      }
+    ],
+    "recordedFinaleComparison": {
+      "limit": "Compared with recorded independent Finale assertions; prior temporary Finale files are absent, so no fresh raw-byte or live Finale comparison is claimed.",
+      "matches": [
+        "full measure 2 staff 1 layer 2 entry 453, note IDs 1/2 and C4/E4 insertion/chord/delete",
+        "tuplet 352/354 duration redistribution and 3:3; following entry 355 at 1/2",
+        "part 1 measure 1 explicit width 132"
+      ],
+      "reference": "docs/editing/evidence.json revisionRound1.independentFinale"
+    },
+    "sourceUnchanged": true,
+    "status": "passed"
+  },
+  "screenshots": [
+    {
+      "path": "/private/tmp/issue69-codex-interaction-04/interaction-0.png",
+      "sha256": "e1db7d45d832fe58fc2ab6ce03e053fcddb129a9f4d1e22580f912bf79083bd9"
+    },
+    {
+      "path": "/private/tmp/issue69-codex-interaction-04/interaction-1.png",
+      "sha256": "cdd3def27106d7a0406f5769d3aa8a4abc228231f8f47890bdfab091da0c6f50"
+    },
+    {
+      "path": "/private/tmp/issue69-codex-interaction-04/interaction-2.png",
+      "sha256": "4c80b0e0101becf2b09c5a2648a2f56a6ce5518bdda1b8338701364fe050ac7d"
+    },
+    {
+      "path": "/private/tmp/issue69-codex-interaction-04/imported-edited.png",
+      "sha256": "e4ceb1209afa84a35a683fb25fc90ac1f13a07d8f19ca1ea14606a73a3338aca"
+    },
+    {
+      "path": "/private/tmp/issue69-codex-interaction-04/imported-reopened.png",
+      "sha256": "37cc05a1712d3a57f5217fc7dc2aec7d06c7b87e6460ad84b256492b10f5a6ff"
+    }
+  ],
+  "nativeOutputs": [
+    {
+      "path": "/private/tmp/issue69-codex-interaction-04/imported-edited.fluidic",
+      "sha256": "f224e3a0f577d67ffb9d523038f7d2aaa48f41573dcb1eb60ed6df0885f0d8fc"
+    },
+    {
+      "path": "/private/tmp/issue69-codex-interaction-04/interaction-0.fluidic",
+      "sha256": "b1f958b348c38ef13a1eb11e5ab68729b1eb3a8331bf1e2462e4b06187ad2a99"
+    },
+    {
+      "path": "/private/tmp/issue69-codex-interaction-04/interaction-1.fluidic",
+      "sha256": "b1f958b348c38ef13a1eb11e5ab68729b1eb3a8331bf1e2462e4b06187ad2a99"
+    },
+    {
+      "path": "/private/tmp/issue69-codex-interaction-04/interaction-2.fluidic",
+      "sha256": "b1f958b348c38ef13a1eb11e5ab68729b1eb3a8331bf1e2462e4b06187ad2a99"
+    },
+    {
+      "path": "/private/tmp/issue69-codex-interaction-04/interaction-fixture.fluidic",
+      "sha256": "7fbece242aec790df7e6634f6430b2087f4f9c77da1ed94cd6cd6ae3aee50861"
+    },
+    {
+      "path": "/private/tmp/issue69-codex-interaction-04/interaction-tuplet.fluidic",
+      "sha256": "1208ef864ea959abb4a26721631bce653e319a93ab64d738a37f9405804948c6"
+    }
+  ],
+  "manualDesktop": {
+    "application": "build/debug/Fluidic.app",
+    "delivery": "Native computer-use clicks and keys in the application",
+    "result": "New score, Return insertion, pointer selection, chord insertion, Undo/Redo, Save, close and reopen completed. The reopened native package retained entry 1 and note IDs 1, 2, 3.",
+    "artifact": {
+      "path": "/private/tmp/issue69-codex-appkit/manual-interaction.fluidic",
+      "sha256": "6fe335a91c0f5aac4f20ca8860e17cd4b35b82cdf7fec099c145cb2a507315c6"
+    },
+    "limit": "One attended New/save workflow, not the complete mac-editing suite or all locales."
+  },
+  "reportedCrash": {
+    "process": "finalerev-mac-editing-tests",
+    "exception": "EXC_BAD_ACCESS / SIGSEGV, invalid address 0x88",
+    "examinedReport": "/Users/MGW/Library/Logs/DiagnosticReports/finalerev-mac-editing-tests-2026-11-05-164931.ips",
+    "reportedBinaryUuid": "D9735299-B380-3C14-8B10-24DF95B6A44F",
+    "currentBinaryUuid": "FC79E6D6-D24E-3B54-98DF-0D1C7BC9B103",
+    "finding": "Report frames identify hitFor at MacEditingTests.mm:215 called by nativeInteractionNewScore. Those helpers are absent in this Codex source and the UUID differs. The exact crashed binary was not reproduced or changed.",
+    "currentGuard": "head() checks the display-list pointer and throws a test failure before traversing primitives when layout is absent.",
+    "currentResult": "The current interaction evidence run completed without SIGSEGV."
+  },
+  "developmentFailures": [
+    "Sandboxed AppKit test launch lacked desktop XPC access and timed out waiting for layout; desktop checks required authorized escalation.",
+    "An early attended pointer run reached no selection while NSApp was inactive; the helper now reports activation failure before that workflow.",
+    "Evidence run 01 exposed a test revision-count assumption; it was corrected to capture the revision after insertion.",
+    "Evidence run 03 used a duration that was valid under tuplet membership redistribution; the invalid-span assertion now uses 8192 EDU. Run 04 passes.",
+    "Italian insertion-label clipping observed in the earlier screenshot was corrected with wrapping inspector labels and checked in run 04."
+  ],
+  "acceptanceGaps": [
+    "Full attended mac-editing global activation/menu-focus, multiwindow and existing print/recovery suite has not passed in this tool-launched environment for this candidate.",
+    "No fresh live Finale or raw-byte comparison: prior independent Finale output files are absent. Current UI results match the explicitly recorded assertions in the historical Stage 4 evidence.",
+    "Current Windows/MSVC CI has not run locally. Coordinator candidate/final verification is pending; historical checks are not claimed for this product pin."
+  ],
+  "evidenceScope": "Fields outside revisionRound1 retain the original adaad884 implementation evidence and its then-current limitations; revisionRound1 records the current revision and superseding attended result.",
+  "revisionRound1": {
+    "generatedAt": "2026-11-06T21:12:53.499013+00:00",
+    "actionId": "7d6c5dea-b8fe-4535-a542-06745ddd4509",
+    "actionSha256": "f583699619b92734b001b2efb060f655a9bc4a7e04728e03e325eaef5f9b6fed",
+    "inputSetHash": "14facedfa1d6a5b19e8d775fe9bf82b3f83e4392f65337b8ebf3d84313d60e37",
+    "scopeHash": "d8bef10960b779d2702e78bcdd20a802d62c3fccae4d1f23c4f10c126b8ab461",
+    "basedOn": [
+      "adaad8841e90d019af385ea3fe747b42d981a291"
+    ],
+    "implementationPin": {
+      "source": ".signals/issue-69/revision-ready-codex-round-1.json",
+      "field": "revisedBranchHead",
+      "reason": "The following readiness commit pins this product tree without a circular self-hash."
+    },
+    "resolvedFindings": [
+      {
+        "review": "3ba99a0113e6503a78cb870326a273912fcf7774",
+        "finding": "F5",
+        "change": "Keyboard actions and insertion boundaries use the live snapshot while layout is pending; pointer hits and overlays retain full-key validation.",
+        "regression": "Consecutive Return events without pumping insert all notes; rest, arrow navigation and Delete also execute while layout is pending."
+      },
+      {
+        "review": "3ba99a0113e6503a78cb870326a273912fcf7774",
+        "finding": "F6",
+        "change": "Only a changed musical selection reloads pitch/duration drafts; revisions still refresh inspection caches and context descriptions.",
+        "regression": "Repeated insertion before and after layout retains pitch, octave, alteration, duration and dots while preserving the preexisting selection; Undo restores the original note."
+      },
+      {
+        "review": "3ba99a0113e6503a78cb870326a273912fcf7774",
+        "finding": "F7",
+        "change": "Action eligibility returns selection, unsupported-context, busy or closed errors as appropriate, reusing existing localized messages.",
+        "regression": "Empty and range Delete report InteractionSelection in English, Spanish and Italian."
+      },
+      {
+        "review": "474df6e3d49a8eb100ec3429fcb0b134131b6941",
+        "finding": "P2 range-focus scrolling",
+        "change": "Navigation reveals the range focus cell, deferring the reveal until fresh geometry publishes when needed.",
+        "regression": "Two-page Shift-Right/Left and pending-layout extension reveal the focus without changing anchor/masks or mutating music/allocation."
+      }
+    ],
+    "scope": "Existing approved controller/view/test/docs files only; no new files, dependencies or test entry points.",
+    "sourceFileHashes": {
+      "app/document/MusicDocument.cpp": "bff7aefe0e225b83fe4d3a45e3939b80ce55b4ab85d51b72fe3a221c3c70bdec",
+      "app/document/MusicDocument.h": "8b5f23e5d25becaae2eeb0c618c0a0091ccda61d354b4fdd1956654bee124d65",
+      "app/document/import/MusxImport.cpp": "4fd57048d746298d0a324aaaadf1b13b97b16780c1c43b6be88d55b693d8cb16",
+      "app/document/import/MusxImport.h": "afa0fd91dd6637053a391375e524f0d96c15de4174208ba3bb29be00a68d33d0",
+      "app/editing/Selection.cpp": "bca5496f357cf821971562f12b9067d6878863874670c19b380eddeee5a4a1ca",
+      "app/editing/Selection.h": "68c65ac26f040cb848adc528b14027eb6ae3889a40a31e2b20c2e5d406e15a3b",
+      "app/layout/CMakeLists.txt": "8c9b5e6692c1374914a404604c61777d9bb45c0d6341ffee356ddd3fe577d80a",
+      "app/layout/DisplayList.h": "6de9734f1bb0cfeb8fd86fb1dde8e04d129259c90987a7e39370b90ffd8a2c1c",
+      "app/layout/HitTesting.cpp": "15e2182de9ad557555b7fa610be2bc3cbd0bf6f2881cb71b401c58ea2658aafc",
+      "app/layout/HitTesting.h": "8d10cc3e844edf1fbcc8ed348baa375110c0ec0cb2c28acecdc34f6e5652fa17",
+      "app/layout/NotationLayout.cpp": "9cd10d2db3c35e792f6a5d325103291e8d72082b274fd2baa57cd1101c3fe40b",
+      "app/layout/PageLayout.cpp": "f42d389c6ae5c5c81da83fd0162e7c031531eefae0da7520ca528d1bbfe1e8f7",
+      "app/localization/Localization.h": "00d1cec9663fe27d1c54db09b57577d0fffbe14ae661c870fc45c2623382e827",
+      "app/localization/resources/es.txt": "e1c9e3cf4e29b47d858a0a6291efc54e8f6042940d7c39ccf693b37076ce485b",
+      "app/localization/resources/it.txt": "3a4a924861097318b6c00caec4132c22f51aaa6ded8b90852ddf75e12669e503",
+      "app/localization/resources/root.txt": "121e28360084eb2eeb314e1c720a6084ef2d2fa276db5239d3d01607b0ba6432",
+      "app/macos/ApplicationMenus.mm": "d976fe16c3fd9996647020b527c8a5e80120b9867fecf52f4eaecffbd3f30329",
+      "app/macos/MusView.h": "d7288de6c75e5ce553ad00cbf39d74c94ee9bafe5c9ebbe8f8187a4d9e92396b",
+      "app/macos/MusView.mm": "15605ae1a870ec9af40d7a9e3a54f8c3a63238974519ce02c432173b149f3565",
+      "app/macos/MusicWindowController.h": "d6cbe86af014bd171838e3b2e043da1d8b19ed70e5c438417544f22336486f6d",
+      "app/macos/MusicWindowController.mm": "63746d44e9ea52cd8e870a8870a6e9bcbb2bc5bc2194b7aca15ee1b3e3530d40",
+      "tests/MacEditingTests.mm": "fcb26a378b558ef288cc74c552b4f8b4328e55b43d65f8071fd39efe3fea2ee0",
+      "tests/MusicDocumentTests.cpp": "a03d3fa3043133d19b6ae3949a78fcb6e27daa8b6e2d2896f9cfe7186be5c83d"
+    },
+    "binary": {
+      "path": "build/debug/app/macos/finalerev-mac-editing-tests",
+      "sha256": "bf65889ba44e6621bc5c44203fa0afaaebc7d92b329ad1d29f08939f882a0a10"
+    },
+    "checks": [
+      {
+        "command": "cmake --preset debug -DFINALEREV_APPKIT_EDITING_TESTS=ON",
+        "result": "passed"
+      },
+      {
+        "command": "cmake --build --preset debug --target finalerev-mac-editing-tests Fluidic --parallel 2",
+        "result": "passed; final test-only rebuild after correcting unichar format arguments also passed without those warnings"
+      },
+      {
+        "command": "build/debug/app/macos/finalerev-mac-editing-tests --interaction-evidence /Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx /private/tmp/issue69-codex-revision1-01",
+        "result": "passed",
+        "report": {
+          "path": "/private/tmp/issue69-codex-revision1-01/interaction.json",
+          "sha256": "296ac8037704a2a3024fd347259fa10bfea5b350eb45c1cc6270b54b57d24278"
+        },
+        "log": {
+          "path": "/private/tmp/issue69-codex-revision1-01.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      {
+        "command": "ctest --test-dir build/debug -R '^mac-editing$' --output-on-failure --no-tests=error",
+        "result": "1/1 passed in 12.57 seconds; strict activation, key-window/menu routing, two-window history, field-editor Undo, print, save/recovery and termination assertions executed",
+        "log": {
+          "path": "/private/tmp/issue69-codex-revision1-attended.log",
+          "sha256": "9faf8d1f626520fddae258bbf13f38a5c2b69e24269f488e097b223a55b5dd5a"
+        },
+        "detailedLog": {
+          "path": "/private/tmp/issue69-codex-revision1-attended-detail.log",
+          "sha256": "5ec04dfb87d757045629c777816fc15d9e3634726ad7dfce77dbf84a03ab8a19"
+        }
+      },
+      {
+        "command": "cmake --preset debug -DFINALEREV_APPKIT_EDITING_TESTS=OFF",
+        "result": "passed; restored the normal headless profile",
+        "log": {
+          "path": "/private/tmp/issue69-codex-revision1-configure.log",
+          "sha256": "da595dabb5a1f04e4a7b9a66a7a907702efc9070b274c55549c512eabc40759a"
+        }
+      }
+    ],
+    "interactionRun": {
+      "attendedFocus": "not tested by this mode",
+      "checks": [
+        "New pointer/keyboard/control editing",
+        "rapid Return/rest/navigation/Delete during relayout",
+        "persistent pitch/octave/alteration/duration/dot drafts",
+        "localized empty/range selection rejection",
+        "two-page focus scrolling and reversal with masks, including pending layout",
+        "zoom/scroll target identity",
+        "tuplet duration group and ratio",
+        "Cancel",
+        "stale draft rejection",
+        "explicit part width",
+        "field editor undo",
+        "Open edit/undo/redo/native save/reopen",
+        "native IDs and allocator",
+        "original bytes"
+      ],
+      "duration": {
+        "baseEdu": 512,
+        "dots": 1
+      },
+      "entryId": 453,
+      "eventDelivery": "Production NSResponder mouse/key events and NSControl actions; global application activation and menu focus require separate attended mac-editing acceptance.",
+      "fonts": [
+        {
+          "postScript": "Bravura",
+          "sha256": "1acac6740f1d711fcffa6293c907d3133d78609b19d4662a5a405a92289cba47",
+          "version": "Version 1.450"
+        },
+        {
+          "postScript": "Helvetica",
+          "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a",
+          "version": "17.0d1e1"
+        }
+      ],
+      "highestAllocatedEntry": 453,
+      "input": "/Users/MGW/.local/share/finalerev/work/issue-46/codex-run-364neyt1/fixtures/I12-tuplet-edited.musx",
+      "newLocalizedControls": [
+        "en",
+        "es",
+        "it"
+      ],
+      "notes": [
+        {
+          "alteration": 1,
+          "diatonicFromMiddleC": 1,
+          "id": 1
+        },
+        {
+          "alteration": 0,
+          "diatonicFromMiddleC": 2,
+          "id": 2
+        }
+      ],
+      "recordedFinaleComparison": {
+        "limit": "Compared with recorded independent Finale assertions; prior temporary Finale files are absent, so no fresh raw-byte or live Finale comparison is claimed.",
+        "matches": [
+          "full measure 2 staff 1 layer 2 entry 453, note IDs 1/2 and C4/E4 insertion/chord/delete",
+          "tuplet 352/354 duration redistribution and 3:3; following entry 355 at 1/2",
+          "part 1 measure 1 explicit width 132"
+        ],
+        "reference": "docs/editing/evidence.json revisionRound1.independentFinale"
+      },
+      "sourceUnchanged": true,
+      "status": "passed"
+    },
+    "screenshots": [
+      {
+        "path": "/private/tmp/issue69-codex-revision1-01/imported-edited.png",
+        "sha256": "483376dfd0e450366003112bd0fbc2c97290c50e99aa746b5c2f009e05415861"
+      },
+      {
+        "path": "/private/tmp/issue69-codex-revision1-01/imported-reopened.png",
+        "sha256": "4fc3ed2c43bdf3f7bf135c7763376cd8137a5df411ed4563d8e613000fe050c9"
+      },
+      {
+        "path": "/private/tmp/issue69-codex-revision1-01/interaction-0.png",
+        "sha256": "44a2adb127de46a3302d60779eeb0955c51f3f188154ae1c7858f4f12d0939b9"
+      },
+      {
+        "path": "/private/tmp/issue69-codex-revision1-01/interaction-1.png",
+        "sha256": "b667898c5df46645481b1e791982c708189c61f3d2829546b434979d13d86afd"
+      },
+      {
+        "path": "/private/tmp/issue69-codex-revision1-01/interaction-2.png",
+        "sha256": "aeaa111896aa916358b7e12b9cd72f8094ceac05c1b9e20f39894beaecab0f02"
+      }
+    ],
+    "nativeOutputs": [
+      {
+        "path": "/private/tmp/issue69-codex-revision1-01/imported-edited.fluidic",
+        "sha256": "f224e3a0f577d67ffb9d523038f7d2aaa48f41573dcb1eb60ed6df0885f0d8fc"
+      },
+      {
+        "path": "/private/tmp/issue69-codex-revision1-01/interaction-0.fluidic",
+        "sha256": "fdc05d79f5cafa14370f7fb1b177e3f454b591c347a9d587dcf8bc30b20aa723"
+      },
+      {
+        "path": "/private/tmp/issue69-codex-revision1-01/interaction-1.fluidic",
+        "sha256": "fdc05d79f5cafa14370f7fb1b177e3f454b591c347a9d587dcf8bc30b20aa723"
+      },
+      {
+        "path": "/private/tmp/issue69-codex-revision1-01/interaction-2.fluidic",
+        "sha256": "fdc05d79f5cafa14370f7fb1b177e3f454b591c347a9d587dcf8bc30b20aa723"
+      },
+      {
+        "path": "/private/tmp/issue69-codex-revision1-01/interaction-fixture.fluidic",
+        "sha256": "20ac0183f34c066147689be89491633c1256bee991a80a7f638eaf48a973b057"
+      },
+      {
+        "path": "/private/tmp/issue69-codex-revision1-01/interaction-tuplet.fluidic",
+        "sha256": "dded98d1011a24fee68bfba8eb2059f61f9f436c4cc25d3ecc3996bf98c68720"
+      }
+    ],
+    "visualInspection": "Inspected the current English, Spanish and Italian interaction captures; inspector labels wrap within their rows and controls remain visible in the scrollable inspector.",
+    "resolvedAcceptanceGap": "The earlier full attended mac-editing activation/menu-focus gap is closed by this revision run; the strict activation assertion was retained.",
+    "acceptanceGaps": [
+      "No fresh live Finale or raw-byte comparison; the current UI workflow matches the historical recorded independent assertions, whose raw output files remain absent.",
+      "Current Windows/MSVC CI has not run locally. Coordinator candidate/final verification remains separately owned; no such result is claimed here."
+    ]
+  }
+}

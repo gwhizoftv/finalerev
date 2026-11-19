@@ -4,7 +4,7 @@ The production macOS score view consumes portable C++ layout of the current
 document snapshot. New, MUSX/FTMX, native reopen and legacy MUS use the same
 pipeline. Save/recovery/history remain document operations. Viewing a part,
 scrolling, zooming or fitting a page never edits music or acknowledges a save.
-Interactive note entry and selection gestures are Stage 5B; [printing/PDF](PRINTING.md) is the Stage 5C consumer.
+[Interactive note entry and selection gestures](INTERACTION.md) are implemented in Stage 5B; [printing/PDF](PRINTING.md) is the Stage 5C consumer.
 
 ## Data and publication
 
@@ -206,3 +206,22 @@ diagnosed and has not been accepted as Finale engraving parity. The synthetic
 atlas was rejected by Finale's opener, so its independent notation comparison
 remains open. Windows execution, a second backing scale, and an attended
 missing-font UI check have not been performed locally.
+
+## Interaction metadata
+
+`DisplayList::insertions` stores bounded page/context/onset/before-entry/caret
+values built by NotationLayout from its existing onset columns and staff scales.
+Their onset values use the staff-local timing of `EntryView` and editing commands.
+`ScoreView::Entry` retains those insertion endpoints separately from the global
+onset/duration used to align drawing across independent staff time signatures.
+Empty layers receive onset zero; unsafe/withheld frames do not receive anchors.
+Failed or cancelled builds clear this metadata with the drawing. It shares the
+primitive work limit, and legacy lists are explicitly read-only.
+
+Portable `HitTesting` compares every full `LayoutKey` field and snapshot
+token/revision, validates live identities, ranks actual notehead/rest ink before
+padded picks, deduplicates identities and resolves shared measure edges to the
+following measure. See [the interaction specification](INTERACTION.md) for
+layer/chord cycling and boundary rules. Highlight/caret rectangles are disposable
+UI query results; MusView paints them after ScoreDrawing, so printing continues
+to use only musical primitives.

@@ -39,6 +39,14 @@ using finalerev::localization::TextId;
     [edit addItemWithTitle:FCText(TextId::MenuCopy) action:@selector(copy:) keyEquivalent:@"c"];
     [edit addItemWithTitle:FCText(TextId::MenuPaste) action:@selector(paste:) keyEquivalent:@"v"];
     [edit addItemWithTitle:FCText(TextId::MenuSelectAll) action:@selector(selectAll:) keyEquivalent:@"a"];
+    [edit addItem:[NSMenuItem separatorItem]];
+    for(auto [title,action]:std::initializer_list<std::pair<TextId,SEL>>{
+        {TextId::InteractionInsertNote,@selector(insertNote:)},{TextId::InteractionInsertRest,@selector(insertRest:)},
+        {TextId::InteractionAddNote,@selector(addChordNote:)},{TextId::InteractionSelectEntry,@selector(selectEntry:)},
+        {TextId::InteractionDeleteNote,@selector(deleteNote:)},{TextId::InteractionDeleteEntry,@selector(deleteEntry:)},
+        {TextId::InteractionApplyPitch,@selector(applyPitch:)},{TextId::InteractionApplyDuration,@selector(applyDuration:)},
+        {TextId::InteractionTuplet,@selector(editTuplet:)},{TextId::InteractionWidth,@selector(editPartWidth:)}})
+        [edit addItemWithTitle:FCText(title) action:action keyEquivalent:@""];
     editItem.submenu = edit;
     return menu;
 }

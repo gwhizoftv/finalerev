@@ -36,15 +36,25 @@ using Drawing = std::variant<MusicGlyph,Text,Line,Polygon,Curve>;
 struct Primitive { std::size_t page{}; Rect ink, clip; Source source; Drawing drawing; };
 struct HitRegion { std::size_t page{}; Source source; Rect ink, pick; };
 struct Region { std::size_t page{}; Source source; Rect bounds; };
+struct InsertionBoundary {
+    std::size_t page{};
+    MusicalContext context;
+    Rational onset;
+    std::optional<EntryHandle> before;
+    Rect caret;
+};
 struct Page { int number{}; Rect bounds; std::size_t first{}, count{}; };
 enum class Outcome { CompleteForSubset, Partial, Failed, Cancelled };
 struct DisplayList {
     LayoutKey key;
+    bool editable{true};
+    double pickPadding{6};
     Outcome outcome{Outcome::CompleteForSubset};
     std::vector<Page> pages;
     std::vector<Primitive> primitives;
     std::vector<HitRegion> hits;
     std::vector<Region> regions;
+    std::vector<InsertionBoundary> insertions;
     std::vector<LayoutDiagnostic> diagnostics;
     std::vector<FontId> fonts;
 };

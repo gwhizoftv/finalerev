@@ -26,10 +26,9 @@ and the required early Windows core tests.
 C++ document core. Open loads `.musx`, `.ftmx`, `.fluidic`, and legacy `.mus` into memory;
 New creates a one-staff starter score. Document windows show the current score or
 linked part with scrolling, zoom, fit controls and coverage diagnostics. [Stage 4](docs/EDITING.md) adds production editing commands,
-selection, undo/redo, native Save/Save As and automatic saving/recovery. Music entry
-is currently a C++ API. [Stage 5A](docs/LAYOUT.md) supplies portable layout and the
-macOS score view using installed Bravura (no font is bundled). Interactive note
-entry is Stage 5B. [Stage 5C](docs/PRINTING.md) adds native Print preview and
+selection, undo/redo, native Save/Save As and automatic saving/recovery. [Stage 5B](docs/INTERACTION.md) exposes selection, note/rest/chord entry, pitch and
+duration controls, simple-tuplet edits and explicit part widths in the score window. [Stage 5A](docs/LAYOUT.md) supplies portable layout and the
+macOS score view using installed Bravura (no font is bundled). [Stage 5C](docs/PRINTING.md) adds native Print preview and
 vector PDF output for the declared supported subset. Playback remains unimplemented.
 The same headless core tests run on macOS and Windows CI; Windows UI is deferred.
 The app is localized in English, Spanish and Italian. All user-visible strings go

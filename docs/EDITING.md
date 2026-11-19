@@ -221,3 +221,21 @@ passed at `4035244e944dba5b209df53a603154101b34f29f`: four macOS tests and three
 Windows/MSVC tests, plus clean builds and dependency verification on both hosts.
 The evidence index retains historical base results separately from the revision,
 including run/job identifiers, decoded log hashes and the tested source hashes.
+
+## Stage 5B interaction and inspection
+
+[Score interaction](INTERACTION.md) exposes the existing factories/history in the
+AppKit window. `DocumentSnapshot::tuplets(context)` returns owned complete simple
+span membership, native incident and ratio units independently from engraving
+coverage, including 3:3. `explicitPartMeasureWidth(part, measure)` distinguishes
+an absent override from a retained explicit field. Both queries enforce session
+lifetime and retain the queried immutable revision. The controller caches
+inspection by revision/context; menu enablement never reparses preserved XML.
+
+`Selection::navigate` follows the active part's musical staff order and exact
+bounded rational onset distance. `contexts()` enumerates selected contexts with
+the range masks. The layout target remains independent of editing. Tuplet Apply
+uses successive `Transaction::snapshot()` candidates and one commit; sheet Cancel
+holds no transaction and preserves history. The original Stage 4 evidence below
+remains historical; [Stage 5B evidence](editing/interaction-evidence.json) records
+the new UI checks separately.

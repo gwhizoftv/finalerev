@@ -7,6 +7,7 @@
 #include "Localization.h"
 #include "export/ScoreExport.h"
 #include "PageLayout.h"
+#include "HitTesting.h"
 #include "PrintLayout.h"
 #include "GlyphMapping.h"
 #include <pugixml.hpp>
@@ -536,7 +537,7 @@ Result<SaveReceipt> saveDocumentForTest(MusicDocument&,const fs::path&,const Sav
 }
 template<class T> static T take(finalerev::Result<T> result) {
     if (!result) throw std::runtime_error(result.error().message()+" ["+result.error().detail+"]");
-    return std::move(*result);
+    if constexpr(!std::is_void_v<T>) return std::move(*result);
 }
 static void applied(finalerev::Result<finalerev::ChangeOutcome> result) {
     require(take(std::move(result)) == finalerev::ChangeOutcome::Applied,"Expected a musical change");
@@ -867,6 +868,25 @@ static void editing() {
         !rangeHistory->selection().contains(partEntry(3)) && rangeHistory->selection().contains(partEntry(1)),"Backwards part range used score staff order");
     require(!rangeHistory->selection().select(ed::MusicalRange{{rangeDoc->token(),2,1,1},{rangeDoc->token(),2,1,1},1,1}) &&
         bool(rangeHistory->selection().select(ed::MusicalRange{{rangeDoc->token(),2,7,1},{rangeDoc->token(),2,7,1},1,1})),"Part range accepted a nonmember staff or rejected its member");
+    // Navigation and range enumeration retain part order and active masks,
+    // without publishing music, consuming identities or changing history.
+    auto navigationRevision=rangeDoc->snapshot().revision();auto navigationHighest=rangeDoc->highestAllocatedEntry();
+    auto navigationDirty=rangeDoc->needsSave();auto navigationLabel=rangeHistory->undoLabel()->text();
+    take(rangeHistory->selection().select(partEntry(3)));
+    take(rangeHistory->selection().navigate(ed::Navigation::StaffBelow,{1,3,1,1,1}));
+    require(std::get<EntryHandle>(rangeHistory->selection().value())==partEntry(7),"Navigation used numeric staff IDs instead of part order");
+    take(rangeHistory->selection().navigate(ed::Navigation::StaffBelow,{1,7,1,1,1},true));
+    auto selectedContexts=take(rangeHistory->selection().contexts());
+    require(selectedContexts==std::vector<MusicalContext>({{1,7,1,1,1},{1,1,1,1,1}}),"Shift navigation widened masks or lost part order");
+    take(rangeHistory->selection().navigate(ed::Navigation::StaffAbove,{1,1,1,1,1},true));
+    take(rangeHistory->selection().navigate(ed::Navigation::StaffAbove,{1,7,1,1,1},true));
+    require(take(rangeHistory->selection().contexts())==std::vector<MusicalContext>({{1,3,1,1,1},{1,7,1,1,1}}),"Reversing extension lost its anchor");
+    take(rangeHistory->selection().select(ed::MusicalRange{{rangeDoc->token(),0,7,1},{rangeDoc->token(),0,7,1},2,1}));
+    take(rangeHistory->selection().navigate(ed::Navigation::StaffBelow,{0,7,1,2,1}));
+    require(take(rangeHistory->selection().contexts())==std::vector<MusicalContext>({{0,1,1,2,1}}),"Empty-layer navigation skipped a cell");
+    require(rangeDoc->snapshot().revision()==navigationRevision&&rangeDoc->highestAllocatedEntry()==navigationHighest&&
+        rangeDoc->needsSave()==navigationDirty&&rangeHistory->undoLabel()->text()==navigationLabel,"Navigation changed music, history or allocation");
+    require(!take(rangeDoc->snapshot().explicitPartMeasureWidth(1,1)),"Inherited width was reported as explicit");
     DocumentChange rangeChange;auto rangeSubscription=rangeDoc->subscribe([&](const auto& change){rangeChange=change;});
     applied(rangeHistory->execute(take(ed::NoteEntry::changeDuration(*rangeDoc,rangeEntries.at(1),{1024,0}))));
     require(rangeChange.contexts==std::vector<MusicalContext>({{0,1,1,1,1},{1,1,1,1,1}}),"Shared edit notified a part that excludes the staff");
@@ -885,15 +905,29 @@ static void editing() {
     DocumentChange lastChange;auto changeSubscription=tupleDoc->subscribe([&](const auto& value){lastChange=value;});
     auto notes=take(tupleDoc->entries(c));
     require(notes[0].effectiveDuration==Rational{1,12} && notes[3].onset==Rational{1,4},"Initial tuplet timing");
+    const auto inspectedSnapshot=tupleDoc->snapshot();
+    auto inspected=take(inspectedSnapshot.tuplets(c));
+    require(inspected.size()==1&&inspected[0].members==std::vector<EntryHandle>({notes[0].handle,notes[1].handle,notes[2].handle})&&
+        inspected[0].incident==0&&inspected[0].symbolicCount==3&&inspected[0].referenceCount==2&&inspected[0].symbolic==WrittenDuration{512,0},"Tuplet inspection lost native membership/ratio");
+    require(!tupleDoc->snapshot().tuplets({0,1,1,1,2})&&!tupleDoc->snapshot().tuplets({99,1,1,1,1}),"Unsafe tuplet context accepted");
+    require(take(tupleDoc->snapshot().explicitPartMeasureWidth(1,1))==116&&!tupleDoc->snapshot().explicitPartMeasureWidth(99,1),"Explicit-width presence/context check failed");
     auto group=take(tupleHistory->begin({localization::TextId::EditDuration,{}}));
     applied(group.execute(take(ed::NoteEntry::changeDuration(*tupleDoc,notes[0].handle,{512,1}))));
-    applied(group.execute(take(ed::NoteEntry::changeDuration(*tupleDoc,notes[2].handle,{256,0}))));
+    applied(group.execute(take(ed::NoteEntry::changeDuration(take(group.snapshot()),notes[2].handle,{256,0}))));
     applied(group.commit());
     notes=take(tupleDoc->entries(c));
     require(notes[0].effectiveDuration==Rational{1,8} && notes[1].onset==Rational{1,8} && notes[2].onset==Rational{5,24} && notes[3].onset==Rational{1,4},"Tuplet redistribution timing");
     applied(tupleHistory->undo()); applied(tupleHistory->redo());
     applied(tupleHistory->execute(take(ed::NoteEntry::changeTupletRatio(*tupleDoc,{tupleDoc->token(),0,1,0},{3,3,{512,0},{512,0}}))));
     require(take(tupleDoc->entries(c))[3].onset==Rational{3,8},"Tuplet ratio subsequent onset");
+    auto equalTuplet=take(tupleDoc->snapshot().tuplets(c));
+    require(equalTuplet.size()==1&&equalTuplet[0].referenceCount==3&&take(inspectedSnapshot.tuplets(c))[0].referenceCount==2,
+        "Inspection lost non-rendered 3:3 ratio or changed a retained snapshot");
+    auto cancelDraft=take(tupleHistory->begin({localization::TextId::EditTuplet,{}}));
+    auto privateSnapshot=take(cancelDraft.snapshot());
+    applied(cancelDraft.execute(take(ed::NoteEntry::changeDuration(privateSnapshot,notes[0].handle,{512,0}))));
+    cancelDraft.cancel();
+    require(take(tupleDoc->snapshot().tuplets(c))[0].referenceCount==3&&take(tupleDoc->entry(notes[0].handle)).duration==WrittenDuration{512,1},"Cancelled inspector candidate leaked");
     for (unsigned part:{0,1,2}) require(std::any_of(lastChange.contexts.begin(),lastChange.contexts.end(),[&](const auto& context){return context.part==part;}),"Shared music did not invalidate every linked part");
     applied(tupleHistory->execute(take(ed::NoteEntry::changePartMeasureWidth(*tupleDoc,{tupleDoc->token(),1,1},132))));
     integration::XmlPatch changed(tupleDoc->snapshot().currentXml());
@@ -904,6 +938,12 @@ static void editing() {
         std::all_of(lastChange.contexts.begin(),lastChange.contexts.end(),[](const auto& context){return context.part==1;}),"Part-only notification invalidated unrelated music");
     take(save::saveDocument(*tupleDoc,scratch.path/"tuplet.fluidic"));
     require(take(MusicDocument::open(scratch.path/"tuplet.fluidic")->entries(c))[3].onset==Rational{3,8},"Saved tuplet timing lost");
+    integration::XmlPatch incidentTuplet(xml.xml());
+    incidentTuplet.attribute(*incidentTuplet.record("details","tupletDef",{{"entnum",1},{"inci",0}}),"inci",7);
+    container(scratch.path/"incident-tuplet.musx",incidentTuplet.xml());
+    auto incidentDoc=MusicDocument::open(scratch.path/"incident-tuplet.musx");
+    require(take(incidentDoc->snapshot().tuplets(c)).front().incident==7,"Tuplet inspection fabricated incident zero");
+    tupleHistory->close();require(!inspectedSnapshot.tuplets(c)&&!inspectedSnapshot.explicitPartMeasureWidth(1,1),"Closed snapshot inspection remained live");
     history->close(); require(!doc->entry(first),"Closed history left live handles");
     std::cout << "PASS: editing production commands, identities, history, private groups, tuplets, part width and native save/reopen\n";
 }
@@ -1132,6 +1172,23 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
         require(std::abs(std::get<ly::MusicGlyph>(glyphs(*blank,"restWhole")[0]->drawing).origin.y-r.bounds.y-24)<1e-6,
             "Whole rest must hang from the fourth staff line");
     require(!doc->isDirty() && doc->needsSave(),"Viewing changes save state");
+    require(blank->insertions.size()==4,"Empty active layers lack insertion boundaries");
+    for(const auto& b:blank->insertions) {
+        auto hit=take(ly::HitTesting::insertion(*blank,doc->snapshot(),blank->key,b.page,{b.caret.x,b.caret.y+30},b.context));
+        require(hit&&hit->onset==Rational{}&&!hit->before,"Empty-layer onset is not a legal initial boundary");
+    }
+    const auto& defaultRest=*glyphs(*blank,"restWhole")[0];
+    auto center=[](ly::Rect r){return ly::Point{r.x+r.width/2,r.y+r.height/2};};
+    require(take(ly::HitTesting::targets(*blank,doc->snapshot(),blank->key,0,center(defaultRest.ink))).empty(),"Default rest fabricated an editable identity");
+    require(take(ly::HitTesting::targets(*blank,doc->snapshot(),blank->key,0,{-1,0})).empty(),"Off-page hit snapped onto music");
+    require(!ly::HitTesting::targets(*blank,doc->snapshot(),blank->key,0,{NAN,0}),"Nonfinite hit accepted");
+    for(int changedKey=0;changedKey<7;++changedKey) {
+        auto key=blank->key;
+        if(changedKey==0)++key.document.serial;else if(changedKey==1)++key.revision;else if(changedKey==2)++key.generation;
+        else if(changedKey==3)++key.part;else if(changedKey==4)++key.coverageVersion;else if(changedKey==5)key.options+="stale";else key.fonts+="stale";
+        require(!ly::HitTesting::targets(*blank,doc->snapshot(),key,0,center(defaultRest.ink)),"Incomplete layout-key comparison");
+    }
+
     // Printing consumes the same immutable page list and never changes the document.
     ly::PrintSettings sheet;auto print=ly::planPrint(*blank,sheet);
     require(bool(print)&&print->pages.size()==1&&print->pages[0].sourcePage==0,"New print plan");
@@ -1205,6 +1262,38 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     applied(history->execute(take(ed::NoteEntry::addChordNote(*doc,note.parent,{3,0}))));
     auto chord=PageLayout::build(*take(doc->snapshot().scoreView()),metrics);auto heads=glyphs(*chord,"noteheadBlack");
     require(heads.size()==2 && std::abs(heads[0]->ink.x-heads[1]->ink.x)>=24,"Chord seconds not displaced");
+    for(const auto* head:heads) {
+        auto hits=take(ly::HitTesting::targets(*chord,doc->snapshot(),chord->key,head->page,center(head->ink)));
+        require(!hits.empty()&&hits[0].note==head->source.editableNote,"Displaced chord member hit lost incarnation identity");
+        require(ly::HitTesting::highlights(*chord,hits[0].entry,hits[0].note).size()==1,"Note highlight missing");
+    }
+    require(!ly::HitTesting::targets(*blank,doc->snapshot(),blank->key,0,{}),"Old revision remained hittable");
+    auto legacyHits=*chord;legacyHits.editable=false;
+    require(take(ly::HitTesting::targets(legacyHits,doc->snapshot(),legacyHits.key,0,center(heads[0]->ink))).empty(),"Legacy geometry became editable");
+    require(std::count_if(chord->insertions.begin(),chord->insertions.end(),[](const auto& b){return b.context.layer==2&&b.onset==Rational{};})==1,"Empty layer hidden by populated layer");
+    auto boundary=chord->insertions[1];
+    require(!boundary.before&&boundary.onset==Rational{1,4},"Append boundary fabricated an onset");
+    require(take(ly::HitTesting::insertion(*chord,doc->snapshot(),chord->key,boundary.page,center(boundary.caret),c)).has_value(),"Current append boundary rejected");
+
+    MusicalContext overlapLayer{0,1,1,2,1};
+    applied(history->execute(take(ed::NoteEntry::insertNote(*doc,{overlapLayer,{0,1},{}},{2,0},{1024,0}))));
+    auto overlapEntry=take(doc->entries(overlapLayer)).front().handle;
+    for(int i=0;i<2;++i)applied(history->execute(take(ed::NoteEntry::addChordNote(*doc,overlapEntry,{2,0}))));
+    auto overlapList=PageLayout::build(*take(doc->snapshot().scoreView()),metrics);
+    auto overlapHeads=glyphs(*overlapList,"noteheadBlack");
+    auto target=*std::find_if(overlapHeads.begin(),overlapHeads.end(),[&](auto p){return p->source.context.layer==2;});
+    auto point=center(target->ink);
+    auto candidates=take(ly::HitTesting::targets(*overlapList,doc->snapshot(),overlapList->key,target->page,point,2));
+    std::set<NoteHandle> candidateNotes;
+    for(const auto& hit:candidates){require(hit.entry.context.layer==2,"Hit escaped the active layer");if(hit.note)candidateNotes.insert(*hit.note);}
+    require(candidateNotes.size()>=2,"Coincident chord notes are not separately targetable");
+    auto reversed=*overlapList;std::reverse(reversed.primitives.begin(),reversed.primitives.end());
+    auto reordered=take(ly::HitTesting::targets(reversed,doc->snapshot(),reversed.key,target->page,point,2));
+    require(candidates.size()==reordered.size(),"Draw order changed hit candidates");
+    for(std::size_t i=0;i<candidates.size();++i)require(candidates[i].entry==reordered[i].entry&&candidates[i].note==reordered[i].note,"Candidate cycling depends on primitive order");
+    auto firstLayer=take(ly::HitTesting::targets(*overlapList,doc->snapshot(),overlapList->key,target->page,point,1));
+    require(!firstLayer.empty()&&firstLayer[0].entry.context.layer==1,"Coincident layer did not select its own target");
+    for(int i=0;i<3;++i)applied(history->undo());
     applied(history->execute(take(ed::NoteEntry::insertRest(*doc,{c,{1,4},{}},{512,1}))));
     auto rests=PageLayout::build(*take(doc->snapshot().scoreView()),metrics);goodLayout(*rests);
     require(glyphs(*rests,"rest8th").size()==1 && !glyphs(*rests,"augmentationDot").empty(),"Dotted rest absent");
@@ -1235,6 +1324,29 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     // natural cancellation, measure reset, and imported source retention.
     auto seed=MusicDocument::create();auto seedHistory=take(ed::UndoHistory::attach(seed));
     for(unsigned i=0;i<4;++i)applied(seedHistory->execute(take(ed::NoteEntry::insertNote(*seed,{c,{i,8},{}},{int(i),i==0?1:0},{512,0}))));
+    // Staff-local 3/4 timing is stretched to the score's 4/4 for drawing only.
+    integration::XmlPatch independent(seed->snapshot().currentXml());
+    independent.flag(*independent.record("others","staffSpec",{{"cmper",1}}),"floatTime",true);
+    independent.insert(*independent.child(0,"details"),"<floats cmper1=\"1\" cmper2=\"1\"><beats>3</beats><divBeat>1024</divBeat><hasTime/></floats>");
+    container(scratch.path/"independent-time.musx",independent.xml());
+    auto independentDoc=MusicDocument::open(scratch.path/"independent-time.musx");
+    auto independentView=take(independentDoc->snapshot().scoreView());
+    require(independentView->measures[0].staves[0].entries[1].onset==Rational{1,6},"Independent timing fixture did not stretch drawing time");
+    auto independentList=PageLayout::build(*independentView,metrics);goodLayout(*independentList);
+    std::vector<ly::InsertionBoundary> localBoundaries;
+    for(const auto& b:independentList->insertions)if(b.context==c)localBoundaries.push_back(b);
+    require(localBoundaries.size()==5,"Independent staff lost insertion boundaries");
+    const auto localEntries=take(independentDoc->entries(c));
+    for(std::size_t i=0;i<localBoundaries.size();++i) {
+        const auto& b=localBoundaries[i];
+        auto hit=take(ly::HitTesting::insertion(*independentList,independentDoc->snapshot(),independentList->key,b.page,center(b.caret),c));
+        require(hit&&hit->onset==b.onset&&hit->before==b.before,"Independent staff pointer boundary rejected");
+        require(b.onset==(i<localEntries.size()?localEntries[i].onset:Rational{1,2}),"Insertion boundary used stretched score time");
+    }
+    const auto& append=localBoundaries.back();
+    auto independentInsert=ed::NoteEntry::insertRest(*independentDoc,{c,append.onset,append.before},{512,0});
+    require(!independentInsert&&independentInsert.error().code==EditErrorCode::Unsupported&&take(independentDoc->entries(c))==localEntries,
+        "Caret metadata widened the independent-time editing support boundary");
     integration::XmlPatch graceXml(seed->snapshot().currentXml());
     graceXml.flag(*graceXml.record("entries","entry",{{"entnum",1}}),"graceNote",true);
     container(scratch.path/"grace-layout.musx",graceXml.xml());auto graceDoc=MusicDocument::open(scratch.path/"grace-layout.musx");

@@ -131,3 +131,14 @@ busy/partial/failed states and bounded notation/font diagnostics. `LayoutDiagnos
 keeps typed IDs, counts and musical context; technical source-record names may be
 shown in brackets. All three shipped catalogs cover these IDs. Portable catalog
 validation still checks UTF-8, ICU patterns and placeholder parity.
+
+## Score editing controls
+
+Stage 5B adds catalog IDs for context, boundaries, pitch/duration/dots, musical
+actions, tuplet members/ratios and explicit part width in English, Spanish and
+Italian. Context and selected musical values use whole ICU messages. Inspector
+controls carry accessible labels; the score exposes current context and localized
+operation failures. Full per-symbol VoiceOver score exploration remains outside
+this slice. Native acceptance creates each language's controls and exercises
+ordinary field-editor Undo; actual results and screenshots are indexed in
+[interaction-evidence.json](editing/interaction-evidence.json).

@@ -511,3 +511,29 @@ The shared ScoreDrawing painter serves MusView and the native print view.
 `--print-evidence INPUT OUTPUT_DIRECTORY PART` acceptance mode. The headless CI
 filter is `document-core|document-export|editing-core|layout-core|native-toolchain`;
 native desktop and physical-printer acceptance are separate.
+
+## Stage 5B interaction acceptance
+
+The score window has a scrollable localized inspector and routes score events to
+its own controller/history. [INTERACTION.md](INTERACTION.md) documents the actual
+gestures and [the evidence index](editing/interaction-evidence.json) distinguishes
+local, attended, Windows/CI and coordinator results.
+
+```sh
+cmake --preset debug -DFINALEREV_APPKIT_EDITING_TESTS=ON
+cmake --build --preset debug --target finalerev-document-tests finalerev-mac-editing-tests Fluidic --parallel 2
+ctest --test-dir build/debug --output-on-failure --no-tests=error -R '^(document-core|document-export|editing-core|layout-core)$'
+# Run from an interactive logged-in desktop; keyboard focus is required.
+ctest --test-dir build/debug --output-on-failure --no-tests=error -R '^mac-editing$'
+build/debug/app/macos/finalerev-mac-editing-tests --interaction-evidence INPUT.musx NEW_OUTPUT_DIRECTORY
+```
+
+The evidence command exercises production responder/control dispatch; its report
+explicitly excludes global activation/menu focus. Run the attended CTest check
+separately for those focus guarantees.
+
+The existing CI filter already executes the portable groups on macOS/MSVC.
+Desktop services and installed Bravura are prerequisites for attended acceptance.
+A successful compile or portable test run is not evidence that native focus or
+localized controls passed. Coordinator-owned `sh scripts/check.sh` suites remain
+separate from these focused development checks.
