@@ -57,6 +57,9 @@ struct ScoreView {
     struct Entry {
         EntryHandle handle;
         Rational onset, duration;
+        // Staff-local command boundaries; onset/duration above are stretched
+        // to the score's meter for horizontal alignment across staves.
+        Rational insertionOnset, insertionEnd;
         WrittenDuration written;
         Clef clef;
         bool rest{}, fullRest{}, hidden{}, up{true}, beamStart{}, beamStubLeft{}, supported{true};

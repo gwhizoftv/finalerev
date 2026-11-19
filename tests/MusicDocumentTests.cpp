@@ -1324,6 +1324,29 @@ static void layoutTests(const fs::path& inputs,const fs::path& evidence={}) {
     // natural cancellation, measure reset, and imported source retention.
     auto seed=MusicDocument::create();auto seedHistory=take(ed::UndoHistory::attach(seed));
     for(unsigned i=0;i<4;++i)applied(seedHistory->execute(take(ed::NoteEntry::insertNote(*seed,{c,{i,8},{}},{int(i),i==0?1:0},{512,0}))));
+    // Staff-local 3/4 timing is stretched to the score's 4/4 for drawing only.
+    integration::XmlPatch independent(seed->snapshot().currentXml());
+    independent.flag(*independent.record("others","staffSpec",{{"cmper",1}}),"floatTime",true);
+    independent.insert(*independent.child(0,"details"),"<floats cmper1=\"1\" cmper2=\"1\"><beats>3</beats><divBeat>1024</divBeat><hasTime/></floats>");
+    container(scratch.path/"independent-time.musx",independent.xml());
+    auto independentDoc=MusicDocument::open(scratch.path/"independent-time.musx");
+    auto independentView=take(independentDoc->snapshot().scoreView());
+    require(independentView->measures[0].staves[0].entries[1].onset==Rational{1,6},"Independent timing fixture did not stretch drawing time");
+    auto independentList=PageLayout::build(*independentView,metrics);goodLayout(*independentList);
+    std::vector<ly::InsertionBoundary> localBoundaries;
+    for(const auto& b:independentList->insertions)if(b.context==c)localBoundaries.push_back(b);
+    require(localBoundaries.size()==5,"Independent staff lost insertion boundaries");
+    const auto localEntries=take(independentDoc->entries(c));
+    for(std::size_t i=0;i<localBoundaries.size();++i) {
+        const auto& b=localBoundaries[i];
+        auto hit=take(ly::HitTesting::insertion(*independentList,independentDoc->snapshot(),independentList->key,b.page,center(b.caret),c));
+        require(hit&&hit->onset==b.onset&&hit->before==b.before,"Independent staff pointer boundary rejected");
+        require(b.onset==(i<localEntries.size()?localEntries[i].onset:Rational{1,2}),"Insertion boundary used stretched score time");
+    }
+    const auto& append=localBoundaries.back();
+    auto independentInsert=ed::NoteEntry::insertRest(*independentDoc,{c,append.onset,append.before},{512,0});
+    require(!independentInsert&&independentInsert.error().code==EditErrorCode::Unsupported&&take(independentDoc->entries(c))==localEntries,
+        "Caret metadata widened the independent-time editing support boundary");
     integration::XmlPatch graceXml(seed->snapshot().currentXml());
     graceXml.flag(*graceXml.record("entries","entry",{{"entnum",1}}),"graceNote",true);
     container(scratch.path/"grace-layout.musx",graceXml.xml());auto graceDoc=MusicDocument::open(scratch.path/"grace-layout.musx");

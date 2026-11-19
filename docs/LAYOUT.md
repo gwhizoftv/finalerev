@@ -211,6 +211,9 @@ missing-font UI check have not been performed locally.
 
 `DisplayList::insertions` stores bounded page/context/onset/before-entry/caret
 values built by NotationLayout from its existing onset columns and staff scales.
+Their onset values use the staff-local timing of `EntryView` and editing commands.
+`ScoreView::Entry` retains those insertion endpoints separately from the global
+onset/duration used to align drawing across independent staff time signatures.
 Empty layers receive onset zero; unsafe/withheld frames do not receive anchors.
 Failed or cancelled builds clear this metadata with the drawing. It shares the
 primitive work limit, and legacy lists are explicitly read-only.
