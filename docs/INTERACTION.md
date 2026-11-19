@@ -46,6 +46,9 @@ entry, at the frame end, or at zero in an empty layer. It never interpolates a
 rhythm from a pixel location. The core's within-measure ripple and overflow rules
 remain authoritative. Successful insertion advances the disposable caret without
 replacing the history's musical selection snapshot; failure and no-op do not.
+If a background click has no valid insertion boundary, it clears the caret and
+reports the reason. Insertion stays disabled until a valid boundary is chosen;
+the click does not fall back to the first slot or retain a previous caret.
 Deleting the last chord note converts the same entry to a floating rest.
 
 Keyboard entry, deletion and navigation use the current document snapshot even

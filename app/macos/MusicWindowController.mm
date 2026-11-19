@@ -327,7 +327,7 @@ NSURL *FCRecoveryDirectory(void) {
     if(!foundCaret&&!_boundaries.empty()&&!_caretSuppressed) {
         _caret=_boundaries.front();foundCaret=true;[_onset selectItemAtIndex:0];
     }
-    if(!foundCaret)_caret.reset();
+    if(!foundCaret){_caret.reset();[_onset selectItemAtIndex:-1];}
     std::optional<ly::InsertionBoundary> caret;
     std::vector<ly::Region> regions;
     std::optional<NoteHandle> note;if(auto n=std::get_if<NoteHandle>(&selection))note=*n;
@@ -404,12 +404,11 @@ NSURL *FCRecoveryDirectory(void) {
 }
 - (void)boundaryChanged:(id)sender {
     (void)sender;auto i=_onset.indexOfSelectedItem;
-    if(i>=0&&std::size_t(i)<_boundaries.size()) {const auto& b=_boundaries[i];_caret=ed::InsertionPoint{b.context,b.onset,b.before};[self refreshInteraction];}
+    if(i>=0&&std::size_t(i)<_boundaries.size()) {const auto& b=_boundaries[i];_caretSuppressed=false;_caret=ed::InsertionPoint{b.context,b.onset,b.before};[self refreshInteraction];}
 }
 - (void)scorePointer:(ly::Point)point page:(NSUInteger)page modifiers:(NSEventModifierFlags)flags dragging:(BOOL)dragging {
     if(![self interactionReady]||_draftSheet)return;
     auto list=[_scoreView displayList];auto snapshot=_document->snapshot();
-    _caretSuppressed=false;
     bool extend=dragging||(flags&NSEventModifierFlagShift);
     auto hits=ly::HitTesting::targets(*list,snapshot,_requested,page,point,_context.layer,1);
     if(!hits){[self interactionError:hits.error()];return;}
@@ -417,6 +416,7 @@ NSURL *FCRecoveryDirectory(void) {
         bool cycle=(flags&NSEventModifierFlagOption)&&_cycleKey==list->key&&_cyclePoint==point&&_cyclePage==page&&_cycleLayer==_context.layer;
         _cycleIndex=cycle?(_cycleIndex+1)%hits->size():0;_cycleKey=list->key;_cyclePoint=point;_cyclePage=page;_cycleLayer=_context.layer;
         const auto& hit=(*hits)[_cycleIndex];_context=hit.entry.context;
+        _caretSuppressed=false;
         auto result=hit.note?_history->selection().select(*hit.note):_history->selection().select(hit.entry);
         if(!result)[self interactionError:result.error()];return;
     }
@@ -424,6 +424,13 @@ NSURL *FCRecoveryDirectory(void) {
     auto context=ly::HitTesting::context(*list,snapshot,_requested,page,point,_context.layer,1);
     if(!context){[self interactionError:context.error()];return;}if(!*context)return;
     _context=**context;ed::MusicalEndpoint end{snapshot.token(),_part,_context.staff,_context.measure};
+    // Selection notifies synchronously. Install the pointer result first so a
+    // failed or absent boundary cannot retain a caret or fall back to slot zero.
+    auto boundary=ly::HitTesting::insertion(*list,snapshot,_requested,page,point,_context);
+    _caret.reset();_caretSuppressed=true;
+    if(boundary&&*boundary) {
+        const auto& b=**boundary;_caret=ed::InsertionPoint{b.context,b.onset,b.before};_caretSuppressed=false;
+    }
     auto result=extend&&!std::holds_alternative<std::monostate>(_history->selection().value())?
         _history->selection().extend(end):_history->selection().select(ed::MusicalRange{end,end,1u<<(_context.layer-1),1});
     // extend() retains masks for a range; for an entry anchor the active masks
@@ -433,9 +440,9 @@ NSURL *FCRecoveryDirectory(void) {
         result=_history->selection().select(bounded);
     }
     if(!result){[self interactionError:result.error()];return;}
-    auto boundary=ly::HitTesting::insertion(*list,snapshot,_requested,page,point,_context);
-    if(boundary&&*boundary){const auto& b=**boundary;_caret=ed::InsertionPoint{b.context,b.onset,b.before};}
     [self refreshInteraction];
+    if(!boundary)[self interactionError:boundary.error()];
+    else if(!*boundary)[self interactionError:editError(EditErrorCode::Unsupported)];
 }
 - (BOOL)scoreKey:(NSEvent*)event {
     if(self.window.firstResponder!=_scoreView)return NO;

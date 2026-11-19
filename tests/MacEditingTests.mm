@@ -266,13 +266,17 @@ static void captureWindow(MusicWindowController* owner,const fs::path& path) {
     NSData* png=[bitmap representationUsingType:NSBitmapImageFileTypePNG properties:@{}];
     require([png writeToURL:url(path) atomically:YES],"Interaction screenshot write failed");
 }
-static fs::path interactionFixture(const fs::path& root) {
+static fs::path interactionFixture(const fs::path& root,bool independentTime=false) {
     // Reuse the core test's New + simple triplet + explicit part-width shape.
     // Both native projections contain the same synthetic source; no private score
     // contents or implementation-only mutable API enter this fixture.
     auto seed=MusicDocument::create();auto history=take(editing::UndoHistory::attach(seed));MusicalContext c{0,1,1,1,1};
     for(int i=0;i<4;++i)take(history->execute(take(editing::NoteEntry::insertNote(*seed,{c,{i,8},{}},{i,0},{512,0}))));
     integration::XmlPatch xml(seed->snapshot().currentXml());
+    if(independentTime) {
+        xml.flag(*xml.record("others","staffSpec",{{"cmper",1}}),"floatTime",true);
+        xml.insert(*xml.child(0,"details"),"<floats cmper1=\"1\" cmper2=\"1\"><beats>3</beats><divBeat>1024</divBeat><hasTime/></floats>");
+    }
     xml.flag(*xml.record("entries","entry",{{"entnum",1}}),"tupletStart",true);
     xml.insert(*xml.child(0,"details"),"<tupletDef entnum=\"1\" inci=\"0\"><symbolicNum>3</symbolicNum><symbolicDur>512</symbolicDur><refNum>2</refNum><refDur>512</refDur><numStyle>number</numStyle></tupletDef>");
     xml.insert(*xml.child(0,"others"),"<partDef cmper=\"1\"/><instUsed cmper=\"0\" inci=\"0\"><inst>1</inst></instUsed><instUsed cmper=\"0\" inci=\"0\" part=\"1\" shared=\"false\"><inst>1</inst></instUsed><measSpec cmper=\"1\" part=\"1\" shared=\"true\"><width>900</width></measSpec>");
@@ -366,6 +370,53 @@ static void nativeInteractionTests(const fs::path& root,bool attended=true) {
             current[0].duration==WrittenDuration{512,1}&&reopened->highestAllocatedEntry()==allocated&&!reopened->snapshot().note(originalNote),"Native reopen lost values/IDs or accepted old-session handle");
     }
     localization::setLanguage(localization::Language::English);NSApp.mainMenu=[ApplicationMenus mainMenuWithDocumentController:nil];
+    for(bool independentTime:{false,true}) {
+        auto independent=independentTime?MusicDocument::open(interactionFixture(root,true)):MusicDocument::create("Caret boundaries");
+        MusicWindowController* window=[[MusicWindowController alloc] initWithDocument:independent recoveryDirectory:url(root/"interaction-recovery")];
+        if(!independentTime)for(int i=0;i<4;++i)
+            take([window executeCommand:take(editing::NoteEntry::insertNote(*independent,{c,{i,8},{}},{i,0},{512,0}))]);
+        [window showWindow:nil];waitLayout(window,independent);
+        auto fonts=std::make_shared<layout::CoreTextFontMetrics>();
+        auto list=std::make_shared<layout::DisplayList>(*layout::PageLayout::build(*take(independent->snapshot().scoreView()),*fonts));
+        list->key=[window.scoreView displayList]->key;
+        auto append=std::find_if(list->insertions.begin(),list->insertions.end(),[&](const auto& b){return b.context==c&&!b.before;});
+        require(append!=list->insertions.end(),"Independent staff has no append caret");
+        const layout::Point point{append->caret.x+append->caret.width/2,append->caret.y+18};
+        require(take(layout::HitTesting::targets(*list,independent->snapshot(),list->key,append->page,point)).empty(),"Caret test must click the staff background");
+        auto onset=(NSPopUpButton*)control(window.window.contentView,@"score.onset");
+        auto insert=(NSButton*)control(window.window.contentView,@"insertRest:");
+        const auto before=take(independent->entries(c));
+        for(bool missing:{false,true}) {
+            auto invalid=std::make_shared<layout::DisplayList>(*list);
+            if(missing)invalid->insertions.clear();
+            else for(auto& b:invalid->insertions)if(b.context==c&&!b.before)b.onset={99,1};
+            [window.scoreView display:invalid fonts:fonts];
+            [window scorePointer:point page:append->page modifiers:0 dragging:NO];
+            require(!insert.enabled&&onset.indexOfSelectedItem==-1,"Failed pointer placement silently enabled a fallback caret");
+            auto feedback=(NSTextField*)control(window.window.contentView,@"score.feedback");
+            auto error=editError(missing?EditErrorCode::Unsupported:EditErrorCode::StaleHandle);
+            require([feedback.stringValue isEqualToString:FCStringWithUTF8(error.message())],"Pointer failure lost its localized diagnostic");
+            [window insertRest:nil];
+            require(take(independent->entries(c))==before,"Failed pointer placement allowed insertion elsewhere");
+        }
+        [window.scoreView display:list fonts:fonts];
+        [window scorePointer:point page:append->page modifiers:0 dragging:NO];
+        require(insert.enabled&&onset.indexOfSelectedItem==NSInteger(before.size()),"Pointer append disagrees with the inspector boundary");
+        auto revision=independent->snapshot().revision();
+        [window insertRest:nil];waitLayout(window,independent);
+        auto after=take(independent->entries(c));
+        if(independentTime) {
+            auto feedback=(NSTextField*)control(window.window.contentView,@"score.feedback");
+            require(after==before&&independent->snapshot().revision()==revision&&
+                [feedback.stringValue isEqualToString:FCStringWithUTF8(editError(EditErrorCode::Unsupported).message())],
+                "Independent-time edit must retain the core's unsupported diagnostic without changing music");
+        } else {
+            require(after.size()==before.size()+1&&after.back().rest&&after.back().onset==Rational{1,2},"Pointer append fell back to the opening slot");
+            [window undo:nil];waitLayout(window,independent);
+            require(take(independent->entries(c))==before,"Pointer insertion failed Undo");
+        }
+        [window.window close];
+    }
     auto doc=MusicDocument::open(interactionFixture(root));
     MusicWindowController* owner=[[MusicWindowController alloc] initWithDocument:doc recoveryDirectory:url(root/"interaction-recovery")];
     [owner showWindow:nil];[owner.window makeKeyAndOrderFront:nil];waitLayout(owner,doc);

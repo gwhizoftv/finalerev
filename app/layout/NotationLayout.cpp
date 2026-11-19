@@ -242,9 +242,9 @@ void drawMeasure(Build& b,const MeasureLayout& m,Point origin,double overall,std
                     throw Stop{false,"insertion boundaries"};
                 auto context=staffSource.context;context.layer=layer;
                 x=std::clamp(x,origin.x+4*scale,end-4*scale);
-                b.out.insertions.push_back({b.page,context,onset,before,{x-1.5*scale,staffY-12*scale,3*scale,120*scale}});
+                b.out.insertions.push_back({b.page,context,time(onset),before,{x-1.5*scale,staffY-12*scale,3*scale,120*scale}});
             };
-            for(auto e:events)add(e->entry->onset,e->entry->handle,origin.x+column(*e)*overall);
+            for(auto e:events)add(e->entry->insertionOnset,e->entry->handle,origin.x+column(*e)*overall);
             Rational finish{};
             double x=origin.x+(m.prefix+12)*overall;
             if(!events.empty()) {
@@ -255,7 +255,7 @@ void drawMeasure(Build& b,const MeasureLayout& m,Point origin,double overall,std
                 auto following=m.columns.find(finish);
                 if(following!=m.columns.end())x=origin.x+(following->second+extra*value(finish)/value(measure.duration))*overall;
             }
-            add(finish,{},x);
+            add(events.empty()?Rational{}:events.back()->entry->insertionEnd,{},x);
         }
         struct Stem {const ScoreView::Entry* entry;Point start,end;double scale;};
         std::map<EntryId,Stem> stems;

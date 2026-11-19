@@ -198,6 +198,8 @@ std::shared_ptr<ScoreView> Model::scoreView(std::uint16_t part, const std::strin
                         out.handle.context.voice = unsigned(info.getVoice());
                         out.onset = rational(info.calcGlobalElapsedDuration());
                         out.duration = rational(info.calcGlobalActualDuration());
+                        out.insertionOnset = rational(info->elapsedDuration);
+                        out.insertionEnd = rational(info->elapsedDuration + info->actualDuration);
                         auto duration = calcDurationInfoFromEdu(e->duration);
                         out.written = {std::uint32_t(duration.first), duration.second};
                         out.rest = info.calcDisplaysAsRest(); out.hidden = e->isHidden || (out.rest && staff->hideRests);
