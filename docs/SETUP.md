@@ -367,8 +367,10 @@ The [startup application](APP-STARTUP.md) implements the first bounded document
 core: creation, import, source retention and identities. Its CMake core tests
 configure without Objective-C on Windows; the AppKit adapter and native
 toolchain probe are conditional on Apple. Editing, undo, serialization and
-playback contracts remain future work. See that page for executed validation
-and the exact private dependency provisioning/build commands.
+playback contracts remain future work. For a public build, provision with
+`python3 scripts/app-dependencies.py provision --network --public-baseline`.
+The startup guide documents this path, the authenticated maintainer path and
+the recorded validation results.
 
 [Maestro](https://maestroscore.app/) is a useful product comparison: its
 [manual](https://maestroscore.app/manual/files/) describes Mac/Windows use,
@@ -745,15 +747,16 @@ Before expanding the prototype, resolve these product questions:
 | Accessibility | How will score navigation, keyboard editing and assistive technology expose musical structure? |
 | Performance | Which representative large scores set parsing, layout, memory and interaction budgets? |
 | Packaging | What deployment target, signing, notarization, updates and sandbox/file-access behavior will distribution need? |
-| Dependencies and samples | Which licenses permit the intended dependency use and fixture distribution, and which privately supplied scores must stay outside the repository? |
+| Dependencies and samples | The [MIT License](../LICENSE) covers original project work. Check the [dependency lock](../cmake/dependencies.json) and [third-party notices](../THIRD-PARTY-NOTICES.md) for each dependency and fixture. Finale binaries, fonts and privately supplied scores stay outside the repository. |
 
 The setup run is recorded in [TOOLING.md](TOOLING.md); only its live
 five-client MCP test remains. The next deliverable is running
 [PROCESS.md](PROCESS.md): first the corpus, container survey, `score.dat`
 decoding and feature inventory, then the write experiments and the
-import/edit/create decision. Perfect compatibility, a complete native
-format specification, redistribution rights, and legal clearance are not
-established by this guide.
+import/edit/create decision. Perfect compatibility and a complete native format
+specification remain open questions. The [MIT License](../LICENSE) permits
+redistribution of original project work. Rights to distribute Finale binaries,
+fonts and owner scores remain with their respective rights holders.
 
 Documentation validation covers the numbered sections, shell syntax, JSON/TOML
 syntax, and review against the linked primary sources. Only the stated

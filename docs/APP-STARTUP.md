@@ -126,11 +126,24 @@ the project-code versus third-party-data distinctions for smufl-mapping.
 
 ## Provision and build
 
-Requirements: CMake >= 3.25, Ninja, Python >= 3.12, Git, GitHub CLI, and Apple
-Clang with the macOS SDK. Git LFS is needed for history copies if LFS objects
-exist. GitHub authentication must grant read access to all six private repos;
-repository creation additionally requires permission to create private repos
-under `gwhizoftv`. Do not put credentials in a lock, URL or CMake cache.
+For a public macOS build, install CMake >= 3.25, Ninja, Python >= 3.12, Git and
+Apple Clang with the macOS SDK. The following command provisions the evaluated
+public sources without credentials for the six private mirrors. In a fresh
+directory it fetches each mirror's recorded upstream at its evaluated commit
+and refuses a differing lock pin.
+
+```sh
+python3 scripts/app-dependencies.py provision --network --public-baseline
+cmake --preset debug
+cmake --build --preset debug --parallel 2
+ctest --preset debug --no-tests=error
+open build/debug/Fluidic.app
+```
+
+**Maintainer build from private mirrors.** GitHub CLI authentication must grant
+read access to all six private repositories. Creating a mirror also requires
+permission to create private repositories under `gwhizoftv` and Git LFS for
+histories with LFS objects. Keep credentials out of locks, URLs and CMake caches.
 
 ```sh
 brew install cmake ninja python gh git-lfs
@@ -217,11 +230,15 @@ On Windows, from a Visual Studio 2026 developer environment with Python 3.12+
 and CMake >= 4.2 (the [VS 2026 generator](https://cmake.org/cmake/help/v4.2/generator/Visual%20Studio%2018%202026.html)):
 
 ```powershell
-python scripts/app-dependencies.py provision --network --tools C:/finalerev-tools/app-dependencies
+python scripts/app-dependencies.py provision --network --public-baseline --tools C:/finalerev-tools/app-dependencies
 cmake -S . -B build/windows -G "Visual Studio 18 2026" -A x64 -DFINALEREV_DEPENDENCIES=C:/finalerev-tools/app-dependencies
 cmake --build build/windows --config Debug --parallel 2
 ctest --test-dir build/windows -C Debug --output-on-failure --no-tests=error
 ```
+
+For an authenticated Windows build from the private mirrors, substitute
+`python scripts/app-dependencies.py provision --network --tools C:/finalerev-tools/app-dependencies`
+for the first command.
 
 CI uses `provision --network --public-baseline` because its repository-scoped
 token cannot read the other private repositories. This explicitly fetches the

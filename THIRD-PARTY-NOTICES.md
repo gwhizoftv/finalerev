@@ -1,5 +1,8 @@
 # Third-party notices
 
+The [MIT License](LICENSE) covers original project work. Third-party components
+and reference material retain the terms and attributions recorded below.
+
 The archived Swift package in `archive/swift/` has no external runtime
 dependencies. These notices cover
 source/reference reuse; they do not license Finale binaries, stock scores,
