@@ -4,14 +4,17 @@
   "issueSessionId": "issue-75:b2b3c3876233731adae027e7e3db057bbf2d4e6e",
   "agent": "antigravity",
   "inputSetHash": "083cb68f32b1bfc35faa35b1a6f690dbbf5304a1c86d03a13066bbdd60ca39a2",
-  "artifact": "plan-amendment-request",
-  "actionId": "43d740ca-d3c2-4604-99ec-4d9fb4aa22d6",
-  "scopeHash": "e166f64e3f4bc762e453a31c86c9925b62c9598519de04caf0c573884b5977f8",
-  "explanation": "The selected plan (cursor 449dc45ecd6cfdcc154514191c8f5537d6419f66) specifies creating root LICENSE in Exact file list to be created and checks for LICENSE in scripts/check.sh, README.md, CONTRIBUTING.md, docs/SETUP.md, and THIRD-PARTY-NOTICES.md, but LICENSE was omitted from approvedPaths.",
-  "additionalPaths": [
-    {
-      "path": "LICENSE",
-      "reason": "Required by the selected plan's Exact file list to be created and asserted by scripts/check.sh to publish the MIT license at the repository root."
-    }
+  "artifact": "implementation-ready",
+  "implementationCommitSha": "a1e422bd01afb76fc634d00575ef01298f598e43",
+  "scopeHash": "26db823e4f84194bb2a9058b5853488697366f94fac3a605e874879e500076b0",
+  "approvedPaths": [
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "README.md",
+    "THIRD-PARTY-NOTICES.md",
+    "archive/swift/",
+    "docs/APP-STARTUP.md",
+    "docs/SETUP.md",
+    "scripts/check.sh"
   ]
 }
