@@ -1,0 +1,39 @@
+{
+  "actionId": "3a9c70c4-64f3-4dc9-98a5-24f1d02c8be8",
+  "agent": "muse",
+  "artifact": "comparison-ballot",
+  "choice": "codex",
+  "implementations": [
+    {
+      "agent": "antigravity",
+      "commitSha": "a1e422bd01afb76fc634d00575ef01298f598e43",
+      "path": ".signals/issue-75/implementation-ready-antigravity.json"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "dfb246c451f4d0d0178eb79b306c1043305fa1eb",
+      "path": ".signals/issue-75/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "33a151461938cb1d9e3ba4bd9e9f68ec5d151e90",
+      "path": ".signals/issue-75/implementation-ready-codex.json"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "ca2f655d69b330f5a302ed5bf75a99ad6e0f6f4a",
+      "path": ".signals/issue-75/implementation-ready-cursor.json"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "250d36697d04e83f293dee2721e2676fff056875",
+      "path": ".signals/issue-75/implementation-ready-muse.json"
+    }
+  ],
+  "inputSetHash": "4fb94e4378b917f80caa9692f816578b82e4310ad3c5ec18c88d9d8800ad9eb9",
+  "issue": 75,
+  "issueSessionId": "issue-75:b2b3c3876233731adae027e7e3db057bbf2d4e6e",
+  "protocolVersion": 2,
+  "rationale": "All five implementations converge on identical correct behavior, but codex 33a15146 carries the strongest regression guard with its exact full-line assertion loop over README and APP-STARTUP, verified passing against its own tree.",
+  "responseSha256": "971d90ef310c81a6f649d81224e13756577b706d7f1b1e728641c027aea4f97f"
+}

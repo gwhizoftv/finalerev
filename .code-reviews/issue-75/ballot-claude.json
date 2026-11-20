@@ -1,0 +1,39 @@
+{
+  "actionId": "3d573afe-86b1-41b1-bfc6-ca4d2f239a5d",
+  "agent": "claude",
+  "artifact": "comparison-ballot",
+  "choice": "antigravity",
+  "implementations": [
+    {
+      "agent": "antigravity",
+      "commitSha": "a1e422bd01afb76fc634d00575ef01298f598e43",
+      "path": ".signals/issue-75/implementation-ready-antigravity.json"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "dfb246c451f4d0d0178eb79b306c1043305fa1eb",
+      "path": ".signals/issue-75/implementation-ready-claude.json"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "33a151461938cb1d9e3ba4bd9e9f68ec5d151e90",
+      "path": ".signals/issue-75/implementation-ready-codex.json"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "ca2f655d69b330f5a302ed5bf75a99ad6e0f6f4a",
+      "path": ".signals/issue-75/implementation-ready-cursor.json"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "250d36697d04e83f293dee2721e2676fff056875",
+      "path": ".signals/issue-75/implementation-ready-muse.json"
+    }
+  ],
+  "inputSetHash": "4fb94e4378b917f80caa9692f816578b82e4310ad3c5ec18c88d9d8800ad9eb9",
+  "issue": 75,
+  "issueSessionId": "issue-75:b2b3c3876233731adae027e7e3db057bbf2d4e6e",
+  "protocolVersion": 2,
+  "rationale": "Antigravity (a1e422bd01afb76fc634d00575ef01298f598e43) is the only pin whose APP-STARTUP check actually fails on the baseline, that moves both docs/SETUP.md build references to the public command, and that keeps both the legal-clearance disclaimer and the open third-party distribution review; it shares only the one-sentence Node.js prerequisite gap, while the other four each carry two or more of those defects.",
+  "responseSha256": "3183cfa5c763942a5efd19859658214d21c9681c802ab8434882a8f94f3db45d"
+}
