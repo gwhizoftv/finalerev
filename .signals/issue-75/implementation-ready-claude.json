@@ -4,14 +4,17 @@
   "issueSessionId": "issue-75:b2b3c3876233731adae027e7e3db057bbf2d4e6e",
   "agent": "claude",
   "inputSetHash": "083cb68f32b1bfc35faa35b1a6f690dbbf5304a1c86d03a13066bbdd60ca39a2",
-  "artifact": "plan-amendment-request",
-  "actionId": "6cb78390-7d56-4a9f-b4f8-9288eed1e611",
-  "scopeHash": "e166f64e3f4bc762e453a31c86c9925b62c9598519de04caf0c573884b5977f8",
-  "explanation": "The selected cursor plan (449dc45ecd6cfdcc154514191c8f5537d6419f66) lists `LICENSE` first under 'Exact file list to be created' and gives its verbatim MIT text, but the approved map omits it, probably because the root filename has no extension or directory separator. It does include `archive/swift/`, which the plan mentions only in passing. Without `LICENSE` the plan cannot be implemented as approved: issue 75 asks for the MIT license, and the plan's own README, CONTRIBUTING.md, docs/SETUP.md and THIRD-PARTY-NOTICES.md links to LICENSE, plus its scripts/check.sh assertions (`[ -f LICENSE ]`, copyright and permission-grant lines), would fail on a tree that lacks the file.",
-  "additionalPaths": [
-    {
-      "path": "LICENSE",
-      "reason": "This is the root MIT license file the selected plan creates with exact text (`Copyright (c) 2026 gwhizoftv` plus the standard MIT grant). It is the deliverable issue 75 names, and every other approved edit links to it or asserts it exists."
-    }
+  "artifact": "implementation-ready",
+  "implementationCommitSha": "dfb246c451f4d0d0178eb79b306c1043305fa1eb",
+  "scopeHash": "26db823e4f84194bb2a9058b5853488697366f94fac3a605e874879e500076b0",
+  "approvedPaths": [
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "README.md",
+    "THIRD-PARTY-NOTICES.md",
+    "archive/swift/",
+    "docs/APP-STARTUP.md",
+    "docs/SETUP.md",
+    "scripts/check.sh"
   ]
 }
