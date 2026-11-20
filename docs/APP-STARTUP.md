@@ -132,6 +132,16 @@ exist. GitHub authentication must grant read access to all six private repos;
 repository creation additionally requires permission to create private repos
 under `gwhizoftv`. Do not put credentials in a lock, URL or CMake cache.
 
+Public contributors need no credential for the six private mirrors:
+
+```bash
+python3 scripts/app-dependencies.py provision --network --public-baseline
+```
+
+The public command clones the upstream URL already stored for each mirrored
+source at its evaluated commit, and refuses a commit that differs from that
+evaluated commit. Owner private path:
+
 ```sh
 brew install cmake ninja python gh git-lfs
 gh auth login
@@ -217,6 +227,9 @@ On Windows, from a Visual Studio 2026 developer environment with Python 3.12+
 and CMake >= 4.2 (the [VS 2026 generator](https://cmake.org/cmake/help/v4.2/generator/Visual%20Studio%2018%202026.html)):
 
 ```powershell
+# Public form (no private access needed):
+python scripts/app-dependencies.py provision --network --public-baseline --tools C:/finalerev-tools/app-dependencies
+# Owner private form:
 python scripts/app-dependencies.py provision --network --tools C:/finalerev-tools/app-dependencies
 cmake -S . -B build/windows -G "Visual Studio 18 2026" -A x64 -DFINALEREV_DEPENDENCIES=C:/finalerev-tools/app-dependencies
 cmake --build build/windows --config Debug --parallel 2

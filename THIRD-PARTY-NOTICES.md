@@ -1,5 +1,9 @@
 # Third-party notices
 
+Original files in this repository are licensed under the [MIT License](LICENSE).
+The notices below are additional. They do not replace that grant and do not
+extend it to Finale binaries, stock scores, fonts, or owner documents.
+
 The archived Swift package in `archive/swift/` has no external runtime
 dependencies. These notices cover
 source/reference reuse; they do not license Finale binaries, stock scores,
