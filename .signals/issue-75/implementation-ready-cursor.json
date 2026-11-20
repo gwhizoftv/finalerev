@@ -1,0 +1,17 @@
+{
+  "protocolVersion": 1,
+  "issue": 75,
+  "issueSessionId": "issue-75:b2b3c3876233731adae027e7e3db057bbf2d4e6e",
+  "agent": "cursor",
+  "inputSetHash": "083cb68f32b1bfc35faa35b1a6f690dbbf5304a1c86d03a13066bbdd60ca39a2",
+  "artifact": "plan-amendment-request",
+  "actionId": "0187b24c-f976-48fa-a29a-36cff0323117",
+  "scopeHash": "e166f64e3f4bc762e453a31c86c9925b62c9598519de04caf0c573884b5977f8",
+  "explanation": "The selected plan creates the root MIT license at LICENSE and tells scripts/check.sh to require that file, but LICENSE is absent from the approved path list. A one-segment name with no dot is not extracted as a file path, so the grant cannot be committed on the current map.",
+  "additionalPaths": [
+    {
+      "path": "LICENSE",
+      "reason": "The plan's created-file list, README license link, and check.sh assertions all require a root LICENSE containing the MIT grant and Copyright (c) 2026 gwhizoftv. No approved path can hold that file."
+    }
+  ]
+}
