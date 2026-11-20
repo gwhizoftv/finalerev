@@ -70,12 +70,17 @@ case "$snippet" in *'"mcp"'*) ;; *) fail "--mcp-snippet lacks the mcp argument" 
 
 # License, public onboarding links, and relative Markdown links resolve.
 [ -f LICENSE ] || fail "missing LICENSE"
-grep -q 'Copyright (c) 2026 gwhizoftv' LICENSE || fail "LICENSE missing expected copyright notice"
-grep -q 'Permission is hereby granted, free of charge, to any person obtaining a copy' LICENSE || fail "LICENSE missing MIT permission text"
-grep -q '](LICENSE)' README.md || fail "README.md does not link LICENSE"
-grep -q '](CONTRIBUTING.md)' README.md || fail "README.md does not link CONTRIBUTING.md"
-grep -q 'provision --network --public-baseline' README.md || fail "README.md does not document --public-baseline provisioning"
-awk '/^## Provision and build$/,/^## CI scope$/' docs/APP-STARTUP.md | grep -q 'provision --network --public-baseline' || fail "docs/APP-STARTUP.md Provision and build does not document --public-baseline provisioning"
+grep -Fxq 'MIT License' LICENSE || fail "LICENSE missing MIT header"
+grep -Fxq 'Copyright (c) 2026 gwhizoftv' LICENSE || fail "LICENSE missing expected copyright notice"
+grep -Fq 'Permission is hereby granted, free of charge, to any person obtaining a copy' LICENSE || fail "LICENSE missing MIT permission text"
+grep -Fq 'The above copyright notice and this permission notice shall be included' LICENSE || fail "LICENSE missing MIT notice condition"
+grep -Fq 'THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND' LICENSE || fail "LICENSE missing MIT warranty disclaimer"
+grep -Fq '](LICENSE)' README.md || fail "README.md does not link LICENSE"
+grep -Fq '](CONTRIBUTING.md)' README.md || fail "README.md does not link CONTRIBUTING.md"
+grep -Fxq 'python3 scripts/app-dependencies.py provision --network --public-baseline' README.md || fail "README.md does not document --public-baseline provisioning"
+awk '/^## Provision and build$/,/^## CI scope$/' docs/APP-STARTUP.md | grep -Fxq 'python3 scripts/app-dependencies.py provision --network --public-baseline' || fail "docs/APP-STARTUP.md Provision and build does not document --public-baseline provisioning"
+awk '/^## 3\. Native development/,/^## 4\./' docs/SETUP.md | grep -Fxq 'python3 scripts/app-dependencies.py provision --network --public-baseline' || fail "docs/SETUP.md section 3 does not document --public-baseline provisioning"
+! grep -Fq 'First authenticate and provision the private sources' docs/SETUP.md || fail "docs/SETUP.md still requires private-source authentication first"
 
 for doc in README.md CONTRIBUTING.md THIRD-PARTY-NOTICES.md archive/swift/README.md docs/*.md docs/source-tree/*.md; do
   for link in $(grep -oE '\]\([^)]+\)' "$doc" | sed 's/^](//; s/)$//; s/#.*//'); do
