@@ -4,14 +4,17 @@
   "issueSessionId": "issue-75:b2b3c3876233731adae027e7e3db057bbf2d4e6e",
   "agent": "codex",
   "inputSetHash": "083cb68f32b1bfc35faa35b1a6f690dbbf5304a1c86d03a13066bbdd60ca39a2",
-  "artifact": "plan-amendment-request",
-  "actionId": "3fd443ef-604b-4064-9ca2-245743d0af80",
-  "scopeHash": "e166f64e3f4bc762e453a31c86c9925b62c9598519de04caf0c573884b5977f8",
-  "explanation": "The selected plan explicitly lists a root LICENSE for creation, but the approved paths omit it.",
-  "additionalPaths": [
-    {
-      "path": "LICENSE",
-      "reason": "Issue 75 requires the project MIT grant in this root file, which the planned documentation links and scripts/check.sh assertions require."
-    }
+  "artifact": "implementation-ready",
+  "implementationCommitSha": "33a151461938cb1d9e3ba4bd9e9f68ec5d151e90",
+  "scopeHash": "26db823e4f84194bb2a9058b5853488697366f94fac3a605e874879e500076b0",
+  "approvedPaths": [
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "README.md",
+    "THIRD-PARTY-NOTICES.md",
+    "archive/swift/",
+    "docs/APP-STARTUP.md",
+    "docs/SETUP.md",
+    "scripts/check.sh"
   ]
 }
