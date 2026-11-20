@@ -367,8 +367,10 @@ The [startup application](APP-STARTUP.md) implements the first bounded document
 core: creation, import, source retention and identities. Its CMake core tests
 configure without Objective-C on Windows; the AppKit adapter and native
 toolchain probe are conditional on Apple. Editing, undo, serialization and
-playback contracts remain future work. See that page for executed validation
-and the exact private dependency provisioning/build commands.
+playback contracts remain future work. Public reproduction uses
+`python3 scripts/app-dependencies.py provision --network --public-baseline`; see
+that page for executed validation and both the public and owner private
+dependency provisioning/build commands.
 
 [Maestro](https://maestroscore.app/) is a useful product comparison: its
 [manual](https://maestroscore.app/manual/files/) describes Mac/Windows use,
@@ -649,12 +651,12 @@ ninja --version
 ```
 
 The shared [CMake presets](../CMakePresets.json) offer Debug and Release builds
-with Ninja, plus an Xcode generator. First authenticate and provision the
-private sources as described in [application setup](APP-STARTUP.md). From the
-repository root:
+with Ninja, plus an Xcode generator. First provision the evaluated sources
+publicly with `--public-baseline` (or authenticate for owner private mirrors as
+described in [application setup](APP-STARTUP.md)). From the repository root:
 
 ```bash
-python3 scripts/app-dependencies.py provision --network
+python3 scripts/app-dependencies.py provision --network --public-baseline
 cmake --preset debug
 cmake --build --preset debug
 ctest --preset debug --no-tests=error
@@ -745,14 +747,16 @@ Before expanding the prototype, resolve these product questions:
 | Accessibility | How will score navigation, keyboard editing and assistive technology expose musical structure? |
 | Performance | Which representative large scores set parsing, layout, memory and interaction budgets? |
 | Packaging | What deployment target, signing, notarization, updates and sandbox/file-access behavior will distribution need? |
-| Dependencies and samples | Which licenses permit the intended dependency use and fixture distribution, and which privately supplied scores must stay outside the repository? |
+| Dependencies and samples | Original files in this repository use the MIT License ([../LICENSE](../LICENSE)); dependency use follows [../THIRD-PARTY-NOTICES.md](../THIRD-PARTY-NOTICES.md) and the lock, while distribution review of third-party mapping/font metadata and keeping privately supplied scores outside the repository remain required. |
 
 The setup run is recorded in [TOOLING.md](TOOLING.md); only its live
 five-client MCP test remains. The next deliverable is running
 [PROCESS.md](PROCESS.md): first the corpus, container survey, `score.dat`
 decoding and feature inventory, then the write experiments and the
-import/edit/create decision. Perfect compatibility, a complete native
-format specification, redistribution rights, and legal clearance are not
+import/edit/create decision. Redistribution of original files in this
+repository is governed by the MIT License ([../LICENSE](../LICENSE)); perfect
+compatibility, a complete native format specification, and redistribution
+rights or legal clearance for Finale binaries, fonts, or owner scores are not
 established by this guide.
 
 Documentation validation covers the numbered sections, shell syntax, JSON/TOML
