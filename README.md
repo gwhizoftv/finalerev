@@ -44,18 +44,21 @@ core owns the musical timeline; a later Windows audio backend will consume
 the same events.
 
 Install the build tools with `brew install cmake ninja python gh git-lfs`.
-Authenticate Git for the six private dependency repositories, then provision
-their pinned sources outside this checkout (the only network build step):
+Provision the pinned dependency sources outside this checkout from their public
+upstreams at the evaluated commits (the only network build step), then build:
 
 ```bash
-gh auth login
-gh auth setup-git
-python3 scripts/app-dependencies.py provision --network
+python3 scripts/app-dependencies.py provision --network --public-baseline
 cmake --preset debug
 cmake --build --preset debug
 ctest --preset debug --no-tests=error
 open build/debug/Fluidic.app
 ```
+
+Advancing a dependency past its evaluated commit is an owner step: it still uses
+`python3 scripts/app-dependencies.py provision --network` after `gh auth login`
+and `gh auth setup-git`, and credentials are never committed. See
+[CONTRIBUTING.md](CONTRIBUTING.md) for contribution rules.
 
 See [startup application setup and evidence](docs/APP-STARTUP.md) for dependency
 ownership, authentication, source updates, offline validation, MSVC commands,
@@ -77,6 +80,13 @@ also builds and tests the package and compiles the decoder.
 coverage and unfinished work. The viewer supports structural display and
 in-memory pitch edits with undo; it cannot save. Source reuse notices remain
 in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## License
+
+Original work in this repository is released under the [MIT License](LICENSE).
+Copyright (c) 2026 gwhizoftv. Third-party components keep their own notices in
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). This license does not grant
+rights to Finale binaries, notation fonts, or privately supplied scores.
 
 ## Next step
 

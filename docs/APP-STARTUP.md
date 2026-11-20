@@ -128,9 +128,21 @@ the project-code versus third-party-data distinctions for smufl-mapping.
 
 Requirements: CMake >= 3.25, Ninja, Python >= 3.12, Git, GitHub CLI, and Apple
 Clang with the macOS SDK. Git LFS is needed for history copies if LFS objects
-exist. GitHub authentication must grant read access to all six private repos;
+exist. For the owner private path, GitHub authentication must grant read access
+to all six private repos;
 repository creation additionally requires permission to create private repos
 under `gwhizoftv`. Do not put credentials in a lock, URL or CMake cache.
+
+Public reproduction needs no credential for the six private copies:
+
+```sh
+python3 scripts/app-dependencies.py provision --network --public-baseline
+```
+
+This clones the upstream URL already stored for each copied source at its
+evaluated commit, and refuses any lock commit that differs from that evaluated
+commit. Then configure, build and test with the commands below. The owner
+private path, which also creates or verifies the private copies, is:
 
 ```sh
 brew install cmake ninja python gh git-lfs
@@ -217,7 +229,8 @@ On Windows, from a Visual Studio 2026 developer environment with Python 3.12+
 and CMake >= 4.2 (the [VS 2026 generator](https://cmake.org/cmake/help/v4.2/generator/Visual%20Studio%2018%202026.html)):
 
 ```powershell
-python scripts/app-dependencies.py provision --network --tools C:/finalerev-tools/app-dependencies
+# Public form; the owner private form omits --public-baseline.
+python scripts/app-dependencies.py provision --network --public-baseline --tools C:/finalerev-tools/app-dependencies
 cmake -S . -B build/windows -G "Visual Studio 18 2026" -A x64 -DFINALEREV_DEPENDENCIES=C:/finalerev-tools/app-dependencies
 cmake --build build/windows --config Debug --parallel 2
 ctest --test-dir build/windows -C Debug --output-on-failure --no-tests=error

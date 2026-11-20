@@ -68,8 +68,17 @@ done
 case "$snippet" in *"\"$tmp/tools/rea/node_modules/.bin/rea\""*) ;; *) fail "--mcp-snippet lacks the REA entrypoint" ;; esac
 case "$snippet" in *'"mcp"'*) ;; *) fail "--mcp-snippet lacks the mcp argument" ;; esac
 
+# The MIT grant is present and linked, and README.md documents the public build.
+[ -f LICENSE ] || fail "LICENSE is missing"
+grep -qF 'Copyright (c) 2026 gwhizoftv' LICENSE || fail "LICENSE lacks the copyright line"
+grep -qF 'Permission is hereby granted, free of charge, to any person obtaining a copy' LICENSE || fail "LICENSE lacks the MIT grant"
+grep -qF '](LICENSE)' README.md || fail "README.md does not link LICENSE"
+grep -qF '](CONTRIBUTING.md)' README.md || fail "README.md does not link CONTRIBUTING.md"
+grep -qF 'provision --network --public-baseline' README.md || fail "README.md lacks the public provision command"
+grep -qF 'provision --network --public-baseline' docs/APP-STARTUP.md || fail "docs/APP-STARTUP.md lacks the public provision command"
+
 # Relative Markdown links in the docs resolve, and README.md links the process.
-for doc in README.md THIRD-PARTY-NOTICES.md archive/swift/README.md docs/*.md docs/source-tree/*.md; do
+for doc in README.md THIRD-PARTY-NOTICES.md CONTRIBUTING.md archive/swift/README.md docs/*.md docs/source-tree/*.md; do
   for link in $(grep -oE '\]\([^)]+\)' "$doc" | sed 's/^](//; s/)$//; s/#.*//'); do
     case "$link" in ''|http://*|https://*|mailto:*) continue ;; esac
     [ -e "$(dirname "$doc")/$link" ] || fail "$doc links missing $link"
