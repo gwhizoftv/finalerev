@@ -44,22 +44,25 @@ core owns the musical timeline; a later Windows audio backend will consume
 the same events.
 
 Install the build tools with `brew install cmake ninja python gh git-lfs`.
-Authenticate Git for the six private dependency repositories, then provision
-their pinned sources outside this checkout (the only network build step):
+Public reproduction provisions the evaluated dependency commits from their
+public upstreams. That is the network step, and it does not need access to
+the private dependency mirrors:
 
 ```bash
-gh auth login
-gh auth setup-git
-python3 scripts/app-dependencies.py provision --network
+python3 scripts/app-dependencies.py provision --network --public-baseline
 cmake --preset debug
 cmake --build --preset debug
 ctest --preset debug --no-tests=error
 open build/debug/Fluidic.app
 ```
 
+Advancing a dependency past its evaluated commit still uses
+`python3 scripts/app-dependencies.py provision --network` after `gh auth login`
+and `gh auth setup-git`. Do not commit credentials.
 See [startup application setup and evidence](docs/APP-STARTUP.md) for dependency
 ownership, authentication, source updates, offline validation, MSVC commands,
-and a direct binary import check. Stage 1 of the
+and a direct binary import check. Contributor boundaries are in
+[CONTRIBUTING.md](CONTRIBUTING.md). Stage 1 of the
 [source-tree migration](docs/ROADMAP.md#source-tree-migration-stages) is complete:
 the document session and import adapter live in `app/document/`, with separate
 document and macOS CMake files. `release` and `xcode` presets are also
@@ -77,6 +80,13 @@ also builds and tests the package and compiles the decoder.
 coverage and unfinished work. The viewer supports structural display and
 in-memory pitch edits with undo; it cannot save. Source reuse notices remain
 in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## License
+
+Original work in this repository is released under the [MIT License](LICENSE).
+Copyright (c) 2026 gwhizoftv. Third-party components keep their own notices in
+[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). This license does not grant
+rights to Finale binaries, notation fonts, or privately supplied scores.
 
 ## Next step
 

@@ -128,9 +128,15 @@ the project-code versus third-party-data distinctions for smufl-mapping.
 
 Requirements: CMake >= 3.25, Ninja, Python >= 3.12, Git, GitHub CLI, and Apple
 Clang with the macOS SDK. Git LFS is needed for history copies if LFS objects
-exist. GitHub authentication must grant read access to all six private repos;
-repository creation additionally requires permission to create private repos
-under `gwhizoftv`. Do not put credentials in a lock, URL or CMake cache.
+exist. Do not put credentials in a lock, URL or CMake cache.
+
+Public reproduction of the evaluated commits uses a new tools directory and needs no credential for the six private mirrors. On that new directory the command clones each mirrored source from the upstream URL stored in the lock, at its evaluated commit, and refuses a commit that differs from that evaluated commit. An existing tools directory is verified as-is and is not fetched again.
+
+```bash
+python3 scripts/app-dependencies.py provision --network --public-baseline
+```
+
+The following block is the owner private path. It requires GitHub authentication with read access to all six private repos; repository creation additionally requires permission to create private repos under `gwhizoftv`.
 
 ```sh
 brew install cmake ninja python gh git-lfs
@@ -217,6 +223,9 @@ On Windows, from a Visual Studio 2026 developer environment with Python 3.12+
 and CMake >= 4.2 (the [VS 2026 generator](https://cmake.org/cmake/help/v4.2/generator/Visual%20Studio%2018%202026.html)):
 
 ```powershell
+# Public reproduction of the evaluated commits, on a new tools directory:
+python scripts/app-dependencies.py provision --network --public-baseline --tools C:/finalerev-tools/app-dependencies
+# Owner private path:
 python scripts/app-dependencies.py provision --network --tools C:/finalerev-tools/app-dependencies
 cmake -S . -B build/windows -G "Visual Studio 18 2026" -A x64 -DFINALEREV_DEPENDENCIES=C:/finalerev-tools/app-dependencies
 cmake --build build/windows --config Debug --parallel 2
