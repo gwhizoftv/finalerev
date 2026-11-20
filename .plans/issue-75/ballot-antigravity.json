@@ -1,0 +1,66 @@
+{
+  "actionId": "8a06f994-8606-4e43-8e03-ede23a0f3cf9",
+  "agent": "antigravity",
+  "artifact": "plan-ballot",
+  "choice": "cursor",
+  "inputSetHash": "dcb7a9d4e6195184115d9bb16686eaaffe561a95da3aa897965bb6fe943fce46",
+  "issue": 75,
+  "issueSessionId": "issue-75:b2b3c3876233731adae027e7e3db057bbf2d4e6e",
+  "plans": [
+    {
+      "agent": "antigravity",
+      "commitSha": "55f4599e1d1837ffed3b8f4189649f7ec4e0e3b8",
+      "path": ".plans/issue-75/plan.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "f19760a3c2863fd9454723b3a6b9de1f8f18aa08",
+      "path": ".plans/issue-75/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "741c178f5d0b02b2111a46de9e618c7fd07f865f",
+      "path": ".plans/issue-75/plan.md"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "449dc45ecd6cfdcc154514191c8f5537d6419f66",
+      "path": ".plans/issue-75/plan.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "733bc5329fbe0cc0f53106960b5d5a5ec689bbe2",
+      "path": ".plans/issue-75/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Cursor's plan provides the most mechanically complete and verifiable baseline—exact MIT text with holder gwhizoftv, public-first --public-baseline instructions across README.md and docs/APP-STARTUP.md without publishing personal email, THIRD-PARTY-NOTICES.md scope clarification, and persistent scripts/check.sh guards—requiring only minor fixes for ../ relative links in docs/SETUP.md and adding SECURITY.md and binary-analysis scope notes.",
+  "responseSha256": "dcc337a6429b068bfd1dabf9e7bb161af5c7682272ab62f7c748fd6e98ad84bf",
+  "reviews": [
+    {
+      "agent": "antigravity",
+      "commitSha": "eb321a3388e4a15b7d48f874a6c85d17d5f1c838",
+      "path": ".plans/issue-75/review.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "4548051d79bd618cf4286eb4693922f07d65a008",
+      "path": ".plans/issue-75/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "f60d085aab1ab2152a8e966b1adf86328ac9e314",
+      "path": ".plans/issue-75/review.md"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "b327d2b20152c1c6818fd99e20034fc006038953",
+      "path": ".plans/issue-75/review.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "ef68cc3223466c2f3b48ca606aa0b05d1456df5b",
+      "path": ".plans/issue-75/review.md"
+    }
+  ]
+}

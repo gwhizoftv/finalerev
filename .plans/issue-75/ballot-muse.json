@@ -1,0 +1,66 @@
+{
+  "actionId": "0e132a31-2f77-4ed3-9e57-d4fed74ac1c9",
+  "agent": "muse",
+  "artifact": "plan-ballot",
+  "choice": "claude",
+  "inputSetHash": "dcb7a9d4e6195184115d9bb16686eaaffe561a95da3aa897965bb6fe943fce46",
+  "issue": 75,
+  "issueSessionId": "issue-75:b2b3c3876233731adae027e7e3db057bbf2d4e6e",
+  "plans": [
+    {
+      "agent": "antigravity",
+      "commitSha": "55f4599e1d1837ffed3b8f4189649f7ec4e0e3b8",
+      "path": ".plans/issue-75/plan.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "f19760a3c2863fd9454723b3a6b9de1f8f18aa08",
+      "path": ".plans/issue-75/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "741c178f5d0b02b2111a46de9e618c7fd07f865f",
+      "path": ".plans/issue-75/plan.md"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "449dc45ecd6cfdcc154514191c8f5537d6419f66",
+      "path": ".plans/issue-75/plan.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "733bc5329fbe0cc0f53106960b5d5a5ec689bbe2",
+      "path": ".plans/issue-75/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Claude plan f19760a3 is the most implementable: exact MIT text and holder, line-anchored check.sh assertions reusing existing patterns, and owner decisions kept as explicit non-commit steps, needing only the small public-route-first, grep, and CoC-channel corrections.",
+  "responseSha256": "d2cb68e89380bec3f408445846baf82b3e664528c336459e97c619dc6e02e26e",
+  "reviews": [
+    {
+      "agent": "antigravity",
+      "commitSha": "eb321a3388e4a15b7d48f874a6c85d17d5f1c838",
+      "path": ".plans/issue-75/review.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "4548051d79bd618cf4286eb4693922f07d65a008",
+      "path": ".plans/issue-75/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "f60d085aab1ab2152a8e966b1adf86328ac9e314",
+      "path": ".plans/issue-75/review.md"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "b327d2b20152c1c6818fd99e20034fc006038953",
+      "path": ".plans/issue-75/review.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "ef68cc3223466c2f3b48ca606aa0b05d1456df5b",
+      "path": ".plans/issue-75/review.md"
+    }
+  ]
+}

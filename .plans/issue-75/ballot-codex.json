@@ -1,0 +1,66 @@
+{
+  "actionId": "40e3d8c7-646c-4a3f-a58d-65983ad79a0a",
+  "agent": "codex",
+  "artifact": "plan-ballot",
+  "choice": "cursor",
+  "inputSetHash": "dcb7a9d4e6195184115d9bb16686eaaffe561a95da3aa897965bb6fe943fce46",
+  "issue": 75,
+  "issueSessionId": "issue-75:b2b3c3876233731adae027e7e3db057bbf2d4e6e",
+  "plans": [
+    {
+      "agent": "antigravity",
+      "commitSha": "55f4599e1d1837ffed3b8f4189649f7ec4e0e3b8",
+      "path": ".plans/issue-75/plan.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "f19760a3c2863fd9454723b3a6b9de1f8f18aa08",
+      "path": ".plans/issue-75/plan.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "741c178f5d0b02b2111a46de9e618c7fd07f865f",
+      "path": ".plans/issue-75/plan.md"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "449dc45ecd6cfdcc154514191c8f5537d6419f66",
+      "path": ".plans/issue-75/plan.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "733bc5329fbe0cc0f53106960b5d5a5ec689bbe2",
+      "path": ".plans/issue-75/plan.md"
+    }
+  ],
+  "protocolVersion": 2,
+  "rationale": "Cursor provides the standard MIT text, makes public provisioning the first build path, and covers both setup guides and the existing link checks within a file list that also permits correcting the two relative links identified in review.",
+  "responseSha256": "0b20ed8243e6a60661406416949397ea055b1a3995a56855e91d26d925b34048",
+  "reviews": [
+    {
+      "agent": "antigravity",
+      "commitSha": "eb321a3388e4a15b7d48f874a6c85d17d5f1c838",
+      "path": ".plans/issue-75/review.md"
+    },
+    {
+      "agent": "claude",
+      "commitSha": "4548051d79bd618cf4286eb4693922f07d65a008",
+      "path": ".plans/issue-75/review.md"
+    },
+    {
+      "agent": "codex",
+      "commitSha": "f60d085aab1ab2152a8e966b1adf86328ac9e314",
+      "path": ".plans/issue-75/review.md"
+    },
+    {
+      "agent": "cursor",
+      "commitSha": "b327d2b20152c1c6818fd99e20034fc006038953",
+      "path": ".plans/issue-75/review.md"
+    },
+    {
+      "agent": "muse",
+      "commitSha": "ef68cc3223466c2f3b48ca606aa0b05d1456df5b",
+      "path": ".plans/issue-75/review.md"
+    }
+  ]
+}
