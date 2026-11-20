@@ -1,0 +1,14 @@
+{
+  "actionId": "85afb877-7443-41b0-be00-c45486f3d889",
+  "agent": "muse",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "453cdb9508baa26e7edace12bd5837a518d917a83e8c104616b8c138fdfacc68",
+  "issue": 75,
+  "issueSessionId": "issue-75:b2b3c3876233731adae027e7e3db057bbf2d4e6e",
+  "protocolVersion": 2,
+  "rationale": "The revision strengthens the license and public-onboarding assertions with exact-line and section-scoped checks plus a negative guard against private-first wording, all verified passing against its own tree with no scope expansion.",
+  "responseSha256": "6f768d7f0772924caa41527c247688cedf07b7a576ad230a726c6542b8dd9fc5",
+  "revisionCommitSha": "1ac0562c524d03be4e97f09175f76ead144092fe",
+  "round": 1
+}

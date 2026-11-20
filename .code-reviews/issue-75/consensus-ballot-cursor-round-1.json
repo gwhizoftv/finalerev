@@ -1,0 +1,14 @@
+{
+  "actionId": "c1678c82-30d7-46ad-9b80-19263b8e51da",
+  "agent": "cursor",
+  "artifact": "consensus-ballot",
+  "disposition": "approve",
+  "inputSetHash": "453cdb9508baa26e7edace12bd5837a518d917a83e8c104616b8c138fdfacc68",
+  "issue": 75,
+  "issueSessionId": "issue-75:b2b3c3876233731adae027e7e3db057bbf2d4e6e",
+  "protocolVersion": 2,
+  "rationale": "The revision keeps the MIT grant under Copyright (c) 2026 gwhizoftv, leads the CMake and startup sections with a public --public-baseline build, limits upstream cloning to a new tools directory, and locks those commands into scripts/check.sh.",
+  "responseSha256": "f1a29af868b64383242fa87234e871cc99ac75d016affef7780850ec209be6fb",
+  "revisionCommitSha": "1ac0562c524d03be4e97f09175f76ead144092fe",
+  "round": 1
+}
