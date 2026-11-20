@@ -1,0 +1,26 @@
+{
+  "actionId": "be935540-40d1-4a88-a39c-9f1421e467f6",
+  "agent": "antigravity",
+  "artifact": "amendment-ballot",
+  "disposition": "approve",
+  "inputSetHash": "4e1b0327a78cf57b2dbc5dec4db2d6ddf381dd520f4cb2e94d40c47c5ad214f1",
+  "issue": 75,
+  "issueSessionId": "issue-75:b2b3c3876233731adae027e7e3db057bbf2d4e6e",
+  "plans": [
+    {
+      "agent": "cursor",
+      "commitSha": "449dc45ecd6cfdcc154514191c8f5537d6419f66",
+      "path": ".plans/issue-75/plan.md"
+    }
+  ],
+  "priorApprovals": [],
+  "protocolVersion": 2,
+  "rationale": "Adding LICENSE is strictly necessary to execute the selected cursor plan (449dc45ecd6cfdcc154514191c8f5537d6419f66), which explicitly specifies creating root LICENSE and checking it in scripts/check.sh without expanding scope.",
+  "request": {
+    "agent": "claude",
+    "commitSha": "64886ff33b61d41f255c8d1f6d52c87918d04a5e",
+    "path": ".signals/issue-75/implementation-ready-claude.json"
+  },
+  "responseSha256": "66c95254718948e28bb22025203fe08c4d98ac03128e8f4c814222bbfc038381",
+  "sequence": 1
+}

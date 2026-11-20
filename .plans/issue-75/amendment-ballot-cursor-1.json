@@ -1,0 +1,26 @@
+{
+  "actionId": "1eacab5a-da67-466a-8efd-a0356aa06b21",
+  "agent": "cursor",
+  "artifact": "amendment-ballot",
+  "disposition": "approve",
+  "inputSetHash": "4e1b0327a78cf57b2dbc5dec4db2d6ddf381dd520f4cb2e94d40c47c5ad214f1",
+  "issue": 75,
+  "issueSessionId": "issue-75:b2b3c3876233731adae027e7e3db057bbf2d4e6e",
+  "plans": [
+    {
+      "agent": "cursor",
+      "commitSha": "449dc45ecd6cfdcc154514191c8f5537d6419f66",
+      "path": ".plans/issue-75/plan.md"
+    }
+  ],
+  "priorApprovals": [],
+  "protocolVersion": 2,
+  "rationale": "LICENSE is necessary to finish the selected plan because that plan creates the root MIT file and the approved README, setup, notices, and check.sh edits all link to or assert that file, and the request adds no other path.",
+  "request": {
+    "agent": "claude",
+    "commitSha": "64886ff33b61d41f255c8d1f6d52c87918d04a5e",
+    "path": ".signals/issue-75/implementation-ready-claude.json"
+  },
+  "responseSha256": "21779a46d3f5caf4b30b1df87ff9b42a3bc9aee1a445e698f4a8a744fa6dd180",
+  "sequence": 1
+}

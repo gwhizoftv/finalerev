@@ -1,0 +1,26 @@
+{
+  "actionId": "532f2f06-5ec5-4152-ae06-6e5372d4c0b3",
+  "agent": "codex",
+  "artifact": "amendment-ballot",
+  "disposition": "approve",
+  "inputSetHash": "4e1b0327a78cf57b2dbc5dec4db2d6ddf381dd520f4cb2e94d40c47c5ad214f1",
+  "issue": 75,
+  "issueSessionId": "issue-75:b2b3c3876233731adae027e7e3db057bbf2d4e6e",
+  "plans": [
+    {
+      "agent": "cursor",
+      "commitSha": "449dc45ecd6cfdcc154514191c8f5537d6419f66",
+      "path": ".plans/issue-75/plan.md"
+    }
+  ],
+  "priorApprovals": [],
+  "protocolVersion": 2,
+  "rationale": "The selected plan explicitly requires a root LICENSE to publish the MIT grant and satisfy its documentation links and license checks.",
+  "request": {
+    "agent": "claude",
+    "commitSha": "64886ff33b61d41f255c8d1f6d52c87918d04a5e",
+    "path": ".signals/issue-75/implementation-ready-claude.json"
+  },
+  "responseSha256": "0401c6c6646461b340f8d3bfab1f894d5cabc2a7db7ff3fb8bef5d53c73155c7",
+  "sequence": 1
+}
