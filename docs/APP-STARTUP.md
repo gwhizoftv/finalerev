@@ -128,7 +128,23 @@ the project-code versus third-party-data distinctions for smufl-mapping.
 
 Requirements: CMake >= 3.25, Ninja, Python >= 3.12, Git, GitHub CLI, and Apple
 Clang with the macOS SDK. Git LFS is needed for history copies if LFS objects
-exist. GitHub authentication must grant read access to all six private repos;
+exist. For public reproduction without private repository access, pass
+`--public-baseline` on a new tools directory; on a new directory it clones the
+upstream URLs already recorded in [the application lock](../cmake/dependencies.json)
+at `evaluatedCommit` and refuses any lock `commit` that differs from
+`evaluatedCommit` (an existing tools directory is verified as-is and is not
+re-fetched):
+
+```sh
+python3 scripts/app-dependencies.py provision --network --public-baseline
+cmake --preset debug
+cmake --build --preset debug --parallel 2
+ctest --preset debug --no-tests=error
+open build/debug/Fluidic.app
+```
+
+For the owner private path (or advancing a dependency past `evaluatedCommit`),
+GitHub authentication must grant read access to all six private repos;
 repository creation additionally requires permission to create private repos
 under `gwhizoftv`. Do not put credentials in a lock, URL or CMake cache.
 
@@ -217,11 +233,14 @@ On Windows, from a Visual Studio 2026 developer environment with Python 3.12+
 and CMake >= 4.2 (the [VS 2026 generator](https://cmake.org/cmake/help/v4.2/generator/Visual%20Studio%2018%202026.html)):
 
 ```powershell
-python scripts/app-dependencies.py provision --network --tools C:/finalerev-tools/app-dependencies
+python scripts/app-dependencies.py provision --network --public-baseline --tools C:/finalerev-tools/app-dependencies
 cmake -S . -B build/windows -G "Visual Studio 18 2026" -A x64 -DFINALEREV_DEPENDENCIES=C:/finalerev-tools/app-dependencies
 cmake --build build/windows --config Debug --parallel 2
 ctest --test-dir build/windows -C Debug --output-on-failure --no-tests=error
 ```
+
+For the authenticated owner private path on Windows, omit `--public-baseline`
+from the `provision` command above (`python scripts/app-dependencies.py provision --network --tools C:/finalerev-tools/app-dependencies`).
 
 CI uses `provision --network --public-baseline` because its repository-scoped
 token cannot read the other private repositories. This explicitly fetches the
